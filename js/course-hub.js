@@ -121,9 +121,10 @@ function rebuildCourseSpecificDropdowns() {
     examPresetSel.innerHTML =
       '<option value="standard37">' + escapeHtml(stdLabel) + '</option>' +
       '<option value="quick20">Đề phản xạ nhanh: 20 câu ngẫu nhiên (15 phút)</option>' +
+      '<option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y2/Y3/Y5)</option>' +
       partPresetsHtml +
       '<option value="topic">Thi theo Chuyên đề / Chủ đề tự chọn</option>' +
-      '<option value="wrong_only">Đề ôn tập các câu từng làm sai / Đánh dấu ⭐</option>' +
+      '<option value="wrong_only">Đề ôn tập các câu từng làm sai / SRS / Đánh dấu ⭐</option>' +
       '<option value="full160">Toàn bộ ngân hàng câu hỏi (' + totalQ + ' câu)</option>';
   }
   const examTimeInp = document.getElementById('examTimeMinutes');
@@ -250,6 +251,7 @@ function resetUserProgressMemoryForCourseSwitch() {
     answers: {},
     bookmarks: {},
     flashcards: {},
+    srsMap: {},
     sessions: [],
     profile: {
       name: 'Sinh viên Y khoa ĐHYHN',
@@ -286,6 +288,8 @@ function resetUserProgressMemoryForCourseSwitch() {
   };
   studyHintOpen = {};
   studyExpOpen = {};
+  studyFullExpExpanded = {};
+  activeRecallSessionAnswers = {};
 }
 
 function switchActiveCourse(courseId, closeHubAfter) {
@@ -332,11 +336,15 @@ function switchActiveCourse(courseId, closeHubAfter) {
   updateTopStats();
   applyStudyFilters();
   applyFlashcardFilters();
+  if (typeof updateExamPresetSettings === 'function') updateExamPresetSettings();
+  if (typeof clinicalDrawerOpen !== 'undefined' && clinicalDrawerOpen && typeof renderClinicalDrawerContent === 'function') {
+    renderClinicalDrawerContent();
+  }
   if (currentTab === 'analytics') renderAnalyticsDashboard();
   if (currentTab === 'user') renderUserProfileAndAdvisor();
   if (currentTab === 'manage') {
     renderManageQuestionsList();
-    renderStemClustersManager();
+    if (typeof renderStemClustersManagerList === 'function') renderStemClustersManagerList();
   }
   if (closeHubAfter !== false) closeCourseHubModal();
   showToast('🎓 Đã chuyển sang học phần [' + activeCourseObj.year + ']: ' + activeCourseObj.shortName + ' (' + QUESTIONS_BANK.length + ' câu)');

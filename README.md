@@ -1,6 +1,6 @@
 # Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)
 
-Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.3.1** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
+Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.3.2** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
 
 Dùng thử tại:
 - **Vercel:** https://tewnpuck.vercel.app/
@@ -29,14 +29,15 @@ webapp-hoc-dhyhn/
 │       ├── s37_s38_ung_thu.js
 │       └── ... (13 học phần khác)
 ├── js/
-│   ├── state.js                      # State toàn cục, localStorage, modal, chuyển tab, quy tắc chấm điểm
-│   ├── study.js                      # Chế độ Ôn tập & Giải đáp, lọc, tìm kiếm, bookmark
-│   ├── exam.js                       # Chế độ Thi thử tính giờ, bảng câu hỏi, chấm điểm
-│   ├── flashcard.js                  # Chế độ Flashcard 3D
-│   ├── analytics.js                  # Tổng kết Session, xuất/nhập JSON, hồ sơ & cố vấn học tập
+│   ├── state.js                      # State toàn cục, SRS SM-2, định dạng văn bản y khoa, Focus/Font scale
+│   ├── study.js                      # Chế độ Ôn tập, 3 mức hiển thị đáp án, Active Recall, Quick Filter Chips
+│   ├── exam.js                       # Thi thử tính giờ, giữ nguyên cụm Case, Liên môn, gạch bỏ phương án nhiễu
+│   ├── flashcard.js                  # Chế độ Flashcard 3D tích hợp lịch ôn SRS
+│   ├── analytics.js                  # Dashboard 18 học phần, Study Streak, sao lưu All-in-One, phím tắt
 │   ├── profiles-cloud.js             # Đa profile, đồng bộ Google/Microsoft & Apps Script
-│   ├── question-manager.js           # Quản lý/biên soạn câu hỏi, media, case thân chung, lịch sử sửa
+│   ├── question-manager.js           # Quản lý câu hỏi, media, case thân chung, Errata Patch & chống trùng lặp
 │   ├── annotations.js                # Bôi đậm (highlight) & ghi chú (comment) trực tiếp trên văn bản
+│   ├── clinical-tools.js             # Tra cứu Hằng số Xét nghiệm & Thang điểm Lâm sàng (GCS, CURB-65...)
 │   ├── course-hub.js                 # Quản lý danh sách học phần, đổi môn, tạo môn mới, prompt AI
 │   └── init.js                       # Khởi chạy ứng dụng khi tải trang (DOMContentLoaded)
 └── scripts/

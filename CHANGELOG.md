@@ -2,6 +2,28 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.3.2] - 2026-12-07
+
+### ✨ Hiển thị Đáp án & Giải thích Y khoa Chuẩn mực + Điều khiển Linh hoạt
+- **Định dạng văn bản Y khoa giàu cấu trúc (`renderFormattedMedicalText`):** Tự động nhận diện và hiển thị chuẩn xuống dòng, tiêu đề phân mục (`📖`, `🔍`, `🛠️`, `• Phân tích các phương án khác:`, `• Ghi chú hiệu đính:`...), danh sách dấu đầu dòng (`-`, `•`, `*`), danh sách đánh số (`1.`, `2.`) và định dạng `**in đậm**` / `*in nghiêng*` trên toàn bộ Ôn tập, Thi thử (đề & review) và Flashcard 3D — bảo toàn 100% tính năng Highlight & Comment kiểu Google Docs.
+- **3 chế độ hiển thị khu vực Đáp án + Tùy chọn tắt tự động mở giải thích:**
+  - Chuyển nhanh giữa **Đầy đủ**, **Vắn tắt** (tóm tắt cốt lõi) và **Chỉ hiện đáp án đúng (Ẩn giải thích)** kèm nút mở rộng/thu gọn riêng từng câu hỏi.
+  - Công tắc **"Tự hiện giải thích"** cho phép tắt tự động bung giải thích khi chọn phương án (chỉ chấm Đúng/Sai trên phương án; mở giải thích khi nhấn nút hoặc phím `E`).
+- **Sửa lỗi hiển thị nguồn tham chiếu (`undefined`):** Khắc phục triệt để tình trạng hiển thị `undefined` ở các câu hỏi không có `ref_url`/`ref_label` (như 700 câu S2.8 & S2.11).
+
+### 🧠 Nâng cấp Ôn thi, Thi thử, Tra cứu Lâm sàng & Quản trị Dữ liệu
+- **Ôn tập Thông minh theo Chu kỳ (Spaced Repetition — SRS SM-2 rút gọn):** Tự động lên lịch hẹn ôn dựa trên kết quả làm bài & đánh giá Flashcard 3D; bổ sung bộ lọc và chip đếm **"🧠 Đến hạn SRS"** ở cả Ôn tập và Flashcard 3D.
+- **Dải Chip Lọc nhanh 1 chạm & Chế độ Active Recall:** Lọc nhanh `⚠️ Chỉ câu bẫy`, `🔗 Chỉ chùm Case`, `✗ Câu sai`, `🧠 Đến hạn SRS`, `⭐ Đã lưu`; bật/tắt **Active Recall** để tạm ẩn đáp án đã làm từ trước mà không mất tiến độ.
+- **Thi thử Giữ nguyên Cụm Case Thân chung, Đề Liên môn & Strike-through:**
+  - Thuật toán bốc/trộn đề luôn giữ nguyên vẹn các tiểu câu thuộc cùng 1 Case thân chung đi liền kề nhau.
+  - Thêm chế độ **Đề tổng hợp Liên môn** (chọn nhanh khối Y3, khối Y5, khối S3.12 hoặc từng học phần) và **Gạch bỏ phương án nhiễu (Strike-through)** bằng chuột phải hoặc nút `✕`.
+- **Ngăn Tra cứu Lâm sàng Tích hợp (`js/clinical-tools.js`, phím `L`):** Bảng hằng số xét nghiệm chuẩn ĐHYHN/Bộ Y tế (CTM, Đông máu, Sinh hóa, Điện giải, Khí máu ABG, Dịch não tủy đối chiếu Mủ/Lao/Virus, Nước tiểu) & 9 Thang điểm/Phân độ lâm sàng hay thi (kèm bộ tính tương tác GCS & CURB-65, Phản vệ TT 51/2017, WHO 3 bậc đau, Child-Pugh, CHA₂DS₂-VASc, Wells PE, NIHSS, TNM/FIGO 2018).
+- **Dashboard Tổng hợp Toàn khóa (18 học phần) & Study Streak:** Theo dõi tiến độ toàn hệ thống theo năm Y2/Y3/Y5, chuỗi ngày học liên tục và danh sách học phần cần ưu tiên ôn gấp.
+- **Sao lưu All-in-One (18 môn trong 1 file JSON), Xuất Errata Patch Y khoa & Chống trùng lặp khi Nhập JSON:** Xuất/nhập toàn bộ dữ liệu 18 học phần bằng 1 file duy nhất; xuất riêng patch sửa lỗi y khoa (`editedQuestions` đối chiếu bản gốc + `customQuestions`); kiểm tra và tự động lọc câu trùng ≥ 85% khi nhập mảng JSON.
+- **Chế độ Đọc tập trung (Focus / Zen Mode, phím `Z`) & Tùy chỉnh Cỡ chữ (`A- / A+`).**
+
+---
+
 ## [v2.3.1] - 2026-11-20
 
 ### 📚 Bổ sung 2 Học phần mới thuộc Năm Y3 (+700 Câu hỏi & 40 Case Thân chung)

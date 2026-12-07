@@ -23,6 +23,7 @@ let userProgress = {
   answers: {},
   bookmarks: {},
   flashcards: {},
+  srsMap: {},
   sessions: [],
   profile: {
     name: 'Sinh viên Y khoa ĐHYHN',
@@ -70,15 +71,19 @@ let currentTab = 'study';
 let showAllExplanations = false;
 let studyHintOpen = {};
 let studyExpOpen = {};
+let studyFullExpExpanded = {};
+let activeRecallSessionAnswers = {};
 let globalSessionSeconds = 0;
 let globalTimerInterval = null;
 let fcList = [];
 let fcCurrentIndex = 0;
 let fcIsFlipped = false;
 let fcHintVisible = false;
+let fcBackFullExpanded = false;
 let examState = {
   active: false, paused: false, submitted: false, title: '', questions: [],
-  currentIndex: 0, userAnswers: {}, flagged: {}, hintsShown: {}, allowHints: true,
+  currentIndex: 0, userAnswers: {}, flagged: {}, hintsShown: {}, eliminated: {},
+  allowHints: true, isCrossCourse: false,
   durationSec: 1800, remainingSec: 1800, elapsedSec: 0, timerId: null, reviewFilter: 'all'
 };
 let modalCallback = null;
@@ -92,6 +97,7 @@ function loadProgress() {
       userProgress.answers = parsed.answers || {};
       userProgress.bookmarks = parsed.bookmarks || {};
       userProgress.flashcards = parsed.flashcards || {};
+      userProgress.srsMap = (parsed.srsMap && typeof parsed.srsMap === 'object') ? parsed.srsMap : {};
       userProgress.sessions = Array.isArray(parsed.sessions) ? parsed.sessions : [];
       if (parsed.profile && typeof parsed.profile === 'object') {
         userProgress.profile = Object.assign({}, userProgress.profile, parsed.profile);
@@ -702,4 +708,441 @@ function populateTopicDropdowns() {
   if (studySelect && Array.from(studySelect.options).some(o => o.value === prevStudy)) studySelect.value = prevStudy;
   if (fcSelect && Array.from(fcSelect.options).some(o => o.value === prevFc)) fcSelect.value = prevFc;
 }
+
+// =========================================================================
+// v2.4.0 STUDY DISPLAY PREFERENCES, FOCUS MODE & FONT SCALING
+// =========================================================================
+const STUDY_DISPLAY_PREFS_KEY = 'hmu_study_display_prefs_v1';
+const STUDY_ACTIVITY_DATES_KEY = 'hmu_study_activity_dates_v1';
+
+let studyDisplayPrefs = {
+  autoShowExplanation: true, // Tự động mở khung đáp án/giải thích khi chọn phương án
+  answerDisplayMode: 'full', // 'full' | 'brief' | 'answer_only'
+  activeRecallMask: false,   // Ẩn tạm đáp án đã làm từ trước để tự luyện lại
+  fontScale: 100,            // 85..124 (%)
+  zenMode: false             // Chế độ Đọc tập trung (Focus Mode)
+};
+
+function initStudyDisplayPrefs() {
+  try {
+    const raw = localStorage.getItem(STUDY_DISPLAY_PREFS_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (typeof parsed.autoShowExplanation === 'boolean') studyDisplayPrefs.autoShowExplanation = parsed.autoShowExplanation;
+      if (['full', 'brief', 'answer_only'].includes(parsed.answerDisplayMode)) studyDisplayPrefs.answerDisplayMode = parsed.answerDisplayMode;
+      if (typeof parsed.activeRecallMask === 'boolean') studyDisplayPrefs.activeRecallMask = parsed.activeRecallMask;
+      if (typeof parsed.fontScale === 'number' && parsed.fontScale >= 85 && parsed.fontScale <= 125) studyDisplayPrefs.fontScale = parsed.fontScale;
+    }
+  } catch (e) {}
+  applyFontScaleUI();
+  syncStudyDisplayPrefsUI();
+}
+
+function saveStudyDisplayPrefs() {
+  try {
+    localStorage.setItem(STUDY_DISPLAY_PREFS_KEY, JSON.stringify({
+      autoShowExplanation: studyDisplayPrefs.autoShowExplanation,
+      answerDisplayMode: studyDisplayPrefs.answerDisplayMode,
+      activeRecallMask: studyDisplayPrefs.activeRecallMask,
+      fontScale: studyDisplayPrefs.fontScale
+    }));
+  } catch (e) {}
+}
+
+function applyFontScaleUI() {
+  const pct = Math.min(124, Math.max(85, Number(studyDisplayPrefs.fontScale) || 100));
+  studyDisplayPrefs.fontScale = pct;
+  document.documentElement.style.setProperty('--study-font-scale', (pct / 100).toFixed(2));
+  document.querySelectorAll('.font-scale-label').forEach(el => {
+    el.textContent = pct + '%';
+  });
+}
+
+function adjustFontScale(delta) {
+  if (delta === 0) studyDisplayPrefs.fontScale = 100;
+  else studyDisplayPrefs.fontScale = Math.min(124, Math.max(85, (Number(studyDisplayPrefs.fontScale) || 100) + delta));
+  applyFontScaleUI();
+  saveStudyDisplayPrefs();
+  showToast('🔤 Cỡ chữ hiển thị: ' + studyDisplayPrefs.fontScale + '%');
+}
+
+function toggleZenMode(forceState) {
+  const next = typeof forceState === 'boolean' ? forceState : !document.body.classList.contains('zen-mode');
+  studyDisplayPrefs.zenMode = next;
+  document.body.classList.toggle('zen-mode', next);
+  const exitBtn = document.getElementById('zenModeExitFloatingBtn');
+  if (exitBtn) exitBtn.classList.toggle('hidden', !next);
+  document.querySelectorAll('.zen-mode-toggle-btn').forEach(btn => {
+    btn.classList.toggle('bg-teal-700', next);
+    btn.classList.toggle('text-white', next);
+    btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+  });
+  if (next) showToast('🧘 Đã bật Chế độ Đọc tập trung (Nhấn Z hoặc Esc để thoát)');
+}
+
+function setAnswerDisplayMode(mode) {
+  if (!['full', 'brief', 'answer_only'].includes(mode)) return;
+  studyDisplayPrefs.answerDisplayMode = mode;
+  studyFullExpExpanded = {};
+  fcBackFullExpanded = false;
+  saveStudyDisplayPrefs();
+  syncStudyDisplayPrefsUI();
+  if (currentTab === 'study' && typeof applyStudyFilters === 'function') applyStudyFilters();
+  if (currentTab === 'flashcard' && typeof renderCurrentFlashcard === 'function') renderCurrentFlashcard();
+  if (currentTab === 'exam' && examState && examState.submitted && typeof filterExamReview === 'function') {
+    filterExamReview(examState.reviewFilter || 'all');
+  }
+  const labels = {
+    full: 'Đầy đủ (Đáp án + Giải thích chi tiết)',
+    brief: 'Vắn tắt (Đáp án + Tóm tắt cốt lõi)',
+    answer_only: 'Ẩn giải thích (Chỉ hiện Đáp án chuẩn)'
+  };
+  showToast('👁️ Chế độ hiển thị đáp án: ' + labels[mode]);
+}
+
+function toggleAutoShowExplanation(checked) {
+  studyDisplayPrefs.autoShowExplanation = typeof checked === 'boolean' ? checked : !studyDisplayPrefs.autoShowExplanation;
+  saveStudyDisplayPrefs();
+  syncStudyDisplayPrefsUI();
+  if (currentTab === 'study' && typeof applyStudyFilters === 'function') applyStudyFilters();
+  showToast(studyDisplayPrefs.autoShowExplanation
+    ? '✅ Đã BẬT tự động mở giải thích ngay sau khi chọn đáp án'
+    : '🙈 Đã TẮT tự động mở giải thích (chỉ chấm Đúng/Sai; nhấn nút hoặc phím E khi cần xem)');
+}
+
+function toggleActiveRecallMask() {
+  studyDisplayPrefs.activeRecallMask = !studyDisplayPrefs.activeRecallMask;
+  activeRecallSessionAnswers = {};
+  if (studyDisplayPrefs.activeRecallMask) {
+    studyExpOpen = {};
+  }
+  saveStudyDisplayPrefs();
+  syncStudyDisplayPrefsUI();
+  if (currentTab === 'study' && typeof applyStudyFilters === 'function') applyStudyFilters();
+  showToast(studyDisplayPrefs.activeRecallMask
+    ? '🧠 Đã bật Active Recall: Tạm ẩn đáp án đã làm trước đó để tự kiểm tra lại (không mất tiến độ cũ)'
+    : '📚 Đã tắt Active Recall: Hiển thị lại tiến độ đã lưu');
+}
+
+function syncStudyDisplayPrefsUI() {
+  const modeSel = document.getElementById('studyAnswerDisplayModeSelect');
+  if (modeSel) modeSel.value = studyDisplayPrefs.answerDisplayMode || 'full';
+
+  const autoChk = document.getElementById('studyAutoShowExpToggle');
+  if (autoChk) autoChk.checked = !!studyDisplayPrefs.autoShowExplanation;
+
+  const recallBtn = document.getElementById('btnToggleActiveRecall');
+  if (recallBtn) {
+    if (studyDisplayPrefs.activeRecallMask) {
+      recallBtn.className = 'px-2.5 py-1.5 rounded-lg border border-indigo-600 bg-indigo-600 text-white text-xs font-bold shadow-xs transition';
+      recallBtn.textContent = '🧠 Active Recall: BẬT';
+    } else {
+      recallBtn.className = 'px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition';
+      recallBtn.textContent = '🧠 Active Recall';
+    }
+  }
+}
+
+// =========================================================================
+// v2.4.0 SPACED REPETITION (SRS SM-2 RÚT GỌN) & STUDY STREAK
+// =========================================================================
+
+function getLocalDateKey(dateObj) {
+  const d = dateObj || new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return y + '-' + m + '-' + day;
+}
+
+function recordStudyActivityDate() {
+  try {
+    const today = getLocalDateKey();
+    const raw = localStorage.getItem(STUDY_ACTIVITY_DATES_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    if (Array.isArray(arr) && !arr.includes(today)) {
+      arr.push(today);
+      if (arr.length > 365) arr.splice(0, arr.length - 365);
+      localStorage.setItem(STUDY_ACTIVITY_DATES_KEY, JSON.stringify(arr));
+    }
+  } catch (e) {}
+}
+
+function getStudyStreakInfo() {
+  let dates = [];
+  try {
+    const raw = localStorage.getItem(STUDY_ACTIVITY_DATES_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    if (Array.isArray(parsed)) dates = Array.from(new Set(parsed)).sort();
+  } catch (e) {}
+  if (dates.length === 0) {
+    return { currentStreak: 0, bestStreak: 0, totalDays: 0, last7DaysCount: 0 };
+  }
+  const dateSet = new Set(dates);
+  const now = new Date();
+  let currentStreak = 0;
+  let probe = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  if (!dateSet.has(getLocalDateKey(probe))) {
+    probe.setDate(probe.getDate() - 1);
+  }
+  while (dateSet.has(getLocalDateKey(probe))) {
+    currentStreak++;
+    probe.setDate(probe.getDate() - 1);
+  }
+
+  let last7DaysCount = 0;
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+    if (dateSet.has(getLocalDateKey(d))) last7DaysCount++;
+  }
+
+  let bestStreak = 1;
+  let run = 1;
+  for (let i = 1; i < dates.length; i++) {
+    const prev = new Date(dates[i - 1] + 'T00:00:00');
+    const cur = new Date(dates[i] + 'T00:00:00');
+    const diffDays = Math.round((cur - prev) / 86400000);
+    if (diffDays === 1) {
+      run++;
+      if (run > bestStreak) bestStreak = run;
+    } else if (diffDays > 1) {
+      run = 1;
+    }
+  }
+
+  return { currentStreak, bestStreak, totalDays: dates.length, last7DaysCount };
+}
+
+function updateQuestionSrs(qId, quality) {
+  if (!qId) return;
+  if (!userProgress.srsMap || typeof userProgress.srsMap !== 'object') userProgress.srsMap = {};
+  const now = Date.now();
+  const DAY_MS = 24 * 60 * 60 * 1000;
+  const prev = userProgress.srsMap[qId] || {
+    intervalDays: 0,
+    easeFactor: 2.5,
+    reps: 0,
+    lapses: 0,
+    lastReviewAt: 0,
+    nextDueAt: 0
+  };
+
+  let intervalDays = prev.intervalDays || 0;
+  let ease = typeof prev.easeFactor === 'number' ? prev.easeFactor : 2.5;
+  let reps = prev.reps || 0;
+  let lapses = prev.lapses || 0;
+  let nextDueAt = now;
+
+  if (quality === 'wrong' || quality === 'hard') {
+    reps = 0;
+    lapses += 1;
+    intervalDays = 0;
+    ease = Math.max(1.3, +(ease - 0.2).toFixed(2));
+    // Hard / Wrong: hẹn ôn lại ngay sau 10 phút (vẫn tính là đến hạn hôm nay)
+    nextDueAt = now + (quality === 'hard' ? 10 * 60 * 1000 : 0);
+  } else if (quality === 'medium') {
+    reps = Math.max(1, reps + 1);
+    intervalDays = intervalDays < 1 ? 1 : Math.min(7, Math.round(intervalDays * 1.4));
+    ease = Math.max(1.3, +(ease - 0.05).toFixed(2));
+    nextDueAt = now + intervalDays * DAY_MS;
+  } else {
+    // 'correct' or 'easy'
+    reps += 1;
+    if (reps === 1) intervalDays = quality === 'easy' ? 4 : 2;
+    else if (reps === 2) intervalDays = quality === 'easy' ? 10 : 6;
+    else intervalDays = Math.min(90, Math.round(intervalDays * ease));
+    ease = Math.min(3.0, +(ease + (quality === 'easy' ? 0.15 : 0.05)).toFixed(2));
+    nextDueAt = now + intervalDays * DAY_MS;
+  }
+
+  userProgress.srsMap[qId] = {
+    intervalDays: intervalDays,
+    easeFactor: ease,
+    reps: reps,
+    lapses: lapses,
+    lastReviewAt: now,
+    nextDueAt: nextDueAt
+  };
+  recordStudyActivityDate();
+}
+
+function isQuestionSrsDue(qId, qObj) {
+  const now = Date.now();
+  const srs = userProgress.srsMap && userProgress.srsMap[qId];
+  if (srs) {
+    // Câu bị đánh dấu hard/wrong trong vòng 10 phút tới hoặc đã đến hạn nextDueAt <= now
+    return (srs.intervalDays === 0) || (Number(srs.nextDueAt) <= now);
+  }
+  // Tương thích ngược: câu từng trả lời sai hoặc thẻ đánh dấu 'hard' trước khi có srsMap cũng cần ôn hôm nay
+  const hasAns = userProgress.answers && userProgress.answers.hasOwnProperty(qId);
+  if (hasAns && qObj && userProgress.answers[qId] !== qObj.correct_idx) return true;
+  if (userProgress.flashcards && userProgress.flashcards[qId] === 'hard') return true;
+  return false;
+}
+
+function getDueSrsCount(pool) {
+  const list = Array.isArray(pool) ? pool : QUESTIONS_BANK;
+  let c = 0;
+  for (let i = 0; i < list.length; i++) {
+    if (isQuestionSrsDue(list[i].id, list[i])) c++;
+  }
+  return c;
+}
+
+function formatSrsNextDueLabel(qId) {
+  const srs = userProgress.srsMap && userProgress.srsMap[qId];
+  if (!srs) return 'Chưa lên lịch SRS';
+  const diffMs = (Number(srs.nextDueAt) || 0) - Date.now();
+  if (srs.intervalDays === 0 || diffMs <= 0) return '🔥 Đến hạn ôn ngay';
+  const diffHours = Math.round(diffMs / (60 * 60 * 1000));
+  if (diffHours < 24) return '⏰ Ôn lại sau ' + Math.max(1, diffHours) + ' giờ';
+  const diffDays = Math.max(1, Math.round(diffMs / (24 * 60 * 60 * 1000)));
+  return '📅 Hẹn ôn sau ' + diffDays + ' ngày (Chuỗi ' + (srs.reps || 0) + ')';
+}
+
+// =========================================================================
+// v2.4.0 STRUCTURED MEDICAL TEXT FORMATTER & REFERENCE RENDERER
+// =========================================================================
+
+function applyInlineMarkdownSafe(htmlStr) {
+  // Chỉ xử lý **in đậm** và *in nghiêng* ở các đoạn văn bản ngoài thẻ HTML (<mark ...>)
+  const parts = String(htmlStr || '').split(/(<[^>]+>)/g);
+  for (let i = 0; i < parts.length; i++) {
+    if (parts[i].startsWith('<')) continue;
+    let t = parts[i];
+    t = t.replace(/\*\*([^*\n]+?)\*\*/g, '<strong>$1</strong>');
+    t = t.replace(/(^|[\s(„"'])(\*(?!\s)([^*\n]+?)(?<!\s)\*)(?=[\s.,;:!?)"']|$)/g, '$1<em>$3</em>');
+    parts[i] = t;
+  }
+  return parts.join('');
+}
+
+function renderSingleMedicalLine(lineText, qId) {
+  const highlighted = (qId && typeof renderTextWithDocHighlights === 'function')
+    ? renderTextWithDocHighlights(lineText, qId)
+    : escapeHtml(lineText);
+  return applyInlineMarkdownSafe(highlighted);
+}
+
+function isMedicalSectionHeadingLine(trimmed) {
+  if (!trimmed || trimmed.length > 165) return false;
+  if (/^(📖|🔍|🛠️|⚠️|📌|✅|💡|🔬|📋|🎯)\s*/.test(trimmed)) return true;
+  if (/^[•\-–—]\s*(Phân tích|Ghi chú|Lưu ý|Đính chính|Tóm tắt|Cơ chế|Chẩn đoán|Điều trị|Kết luận)[^:]{0,65}:\s*$/i.test(trimmed)) return true;
+  if (/^[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ0-9\s/()&\-–—]{6,110}:$/.test(trimmed)) return true;
+  return false;
+}
+
+function renderFormattedMedicalText(rawText, qId, opts) {
+  const str = String(rawText || '').replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim();
+  if (!str) return '';
+  opts = opts || {};
+
+  const hasMultiline = str.includes('\n');
+  if (opts.inlineOnly && !hasMultiline) {
+    return renderSingleMedicalLine(str, qId);
+  }
+
+  const lines = str.split('\n');
+  let html = '';
+  let listType = null; // 'ul' | 'ol'
+
+  const closeList = function () {
+    if (listType === 'ul') html += '</ul>';
+    else if (listType === 'ol') html += '</ol>';
+    listType = null;
+  };
+
+  for (let i = 0; i < lines.length; i++) {
+    const rawLine = lines[i];
+    const trimmed = rawLine.trim();
+    if (!trimmed) {
+      closeList();
+      continue;
+    }
+
+    if (opts.structured !== false && isMedicalSectionHeadingLine(trimmed)) {
+      closeList();
+      html += '<div class="exp-section-heading">' + renderSingleMedicalLine(trimmed, qId) + '</div>';
+      continue;
+    }
+
+    const bulletMatch = trimmed.match(/^([-•*+–—])\s+(.+)$/);
+    if (bulletMatch) {
+      if (listType !== 'ul') {
+        closeList();
+        html += '<ul class="exp-bullet-list">';
+        listType = 'ul';
+      }
+      html += '<li>' + renderSingleMedicalLine(bulletMatch[2], qId) + '</li>';
+      continue;
+    }
+
+    const orderedMatch = trimmed.match(/^(\d+)[.)]\s+(.+)$/);
+    if (orderedMatch && lines.length > 1) {
+      if (listType !== 'ol') {
+        closeList();
+        const startNum = parseInt(orderedMatch[1], 10);
+        html += '<ol class="exp-ordered-list"' + (startNum > 1 ? (' start="' + startNum + '"') : '') + '>';
+        listType = 'ol';
+      }
+      html += '<li>' + renderSingleMedicalLine(orderedMatch[2], qId) + '</li>';
+      continue;
+    }
+
+    closeList();
+    html += '<p class="exp-paragraph">' + renderSingleMedicalLine(trimmed, qId) + '</p>';
+  }
+
+  closeList();
+  const darkCls = opts.darkSurface ? ' exp-dark-surface' : '';
+  return '<div class="exp-rich-body' + darkCls + '">' + html + '</div>';
+}
+
+function extractBriefExplanation(rawExp) {
+  const str = String(rawExp || '').replace(/\r\n/g, '\n').trim();
+  if (!str) return '';
+  // Cắt bỏ phần phân tích phương án nhiễu / ghi chú hiệu đính phía sau để giữ phần giải thích cốt lõi
+  const cutMarkers = [
+    '\n• Phân tích các phương án',
+    '\n🔍 PHÂN TÍCH',
+    '\n🛠️ HIỆU ĐÍNH',
+    '\n• Ghi chú hiệu đính',
+    '\n• Ghi chú tài liệu gốc'
+  ];
+  let core = str;
+  for (let i = 0; i < cutMarkers.length; i++) {
+    const idx = core.indexOf(cutMarkers[i]);
+    if (idx > 25) core = core.slice(0, idx);
+  }
+  // Bỏ dòng tiêu đề chung "📖 GIẢI THÍCH CHI TIẾT..." ở đầu nếu ngay sau đó có nội dung
+  const lines = core.split('\n').map(l => l.trim()).filter(Boolean);
+  if (lines.length > 1 && isMedicalSectionHeadingLine(lines[0])) {
+    lines.shift();
+  }
+  const joined = lines.join(' ').replace(/\s+/g, ' ').trim();
+  if (joined.length <= 280) return joined;
+  // Cắt gọn ở dấu chấm câu gần nhất trong khoảng 160..300 ký tự
+  const dotIdx = joined.indexOf('. ', 160);
+  if (dotIdx !== -1 && dotIdx <= 320) {
+    return joined.slice(0, dotIdx + 1);
+  }
+  return joined.slice(0, 275).trim() + '…';
+}
+
+function renderQuestionRefHtml(q) {
+  const fallbackLabel = (typeof activeCourseObj !== 'undefined' && activeCourseObj && activeCourseObj.defaultRefLabel)
+    ? activeCourseObj.defaultRefLabel
+    : 'Giáo trình Đại học Y Hà Nội & Hướng dẫn Bộ Y tế';
+  const label = (q && q.ref_label && String(q.ref_label).trim() && String(q.ref_label).trim() !== 'undefined')
+    ? String(q.ref_label).trim()
+    : fallbackLabel;
+  const url = (q && q.ref_url && /^https?:\/\//i.test(String(q.ref_url).trim()))
+    ? String(q.ref_url).trim()
+    : '';
+  if (url) {
+    return '📖 Căn cứ: <a href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:text-teal-950">' + escapeHtml(label) + '</a>';
+  }
+  return '📖 Căn cứ: <span class="font-semibold">' + escapeHtml(label) + '</span>';
+}
+
 

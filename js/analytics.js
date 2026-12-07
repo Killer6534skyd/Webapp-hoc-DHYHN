@@ -86,11 +86,139 @@ function renderAnalyticsDashboard() {
   document.getElementById('anaTrapCardsContainer').innerHTML = traps.map(q => (
     '<div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200 space-y-1.5">' +
       '<div class="text-xs font-bold text-amber-900">' + escapeHtml(q.part) + ' • ' + escapeHtml(q.topic) + '</div>' +
-      '<div class="text-xs sm:text-sm font-bold text-slate-900">' + escapeHtml(q.q) + '</div>' +
-      '<div class="text-xs font-semibold text-emerald-800">→ Đáp án chuẩn: ' + escapeHtml(q.ans) + '</div>' +
-      '<div class="text-xs text-amber-950 leading-relaxed">' + escapeHtml(q.trap_note) + '</div>' +
+      '<div class="text-xs sm:text-sm font-bold text-slate-900">' + renderFormattedMedicalText(q.q, null, { inlineOnly: true }) + '</div>' +
+      '<div class="text-xs font-semibold text-emerald-800">→ Đáp án chuẩn: ' + renderFormattedMedicalText(q.ans, null, { inlineOnly: true }) + '</div>' +
+      '<div class="text-xs text-amber-950 leading-relaxed">' + renderFormattedMedicalText(q.trap_note, null, { structured: true }) + '</div>' +
     '</div>'
   )).join('');
+
+  renderCrossCourseAnalyticsSummary();
+}
+
+function renderCrossCourseAnalyticsSummary() {
+  const host = document.getElementById('anaCrossCourseOverviewContainer');
+  if (!host || typeof COURSE_BANKS_DATA === 'undefined') return;
+
+  const courses = Object.values(COURSE_BANKS_DATA);
+  let grandTotal = 0, grandDone = 0, grandCorr = 0, grandWrong = 0, grandDueSrs = 0;
+  const yearMap = {};
+  const courseStats = [];
+  const now = Date.now();
+
+  courses.forEach(c => {
+    const qs = c.questions || [];
+    const total = qs.length;
+    let done = 0, corr = 0, wrong = 0, due = 0;
+    try {
+      const raw = localStorage.getItem(c.storageNamespace + '_progress');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        const ansMap = parsed.answers || {};
+        const srsMap = parsed.srsMap || {};
+        const fcMap = parsed.flashcards || {};
+        qs.forEach(q => {
+          const hasAns = ansMap.hasOwnProperty(q.id);
+          if (hasAns) {
+            done++;
+            if (ansMap[q.id] === q.correct_idx) corr++;
+            else wrong++;
+          }
+          const srs = srsMap[q.id];
+          if (srs) {
+            if (srs.intervalDays === 0 || Number(srs.nextDueAt) <= now) due++;
+          } else if ((hasAns && ansMap[q.id] !== q.correct_idx) || fcMap[q.id] === 'hard') {
+            due++;
+          }
+        });
+      }
+    } catch (e) {}
+
+    grandTotal += total;
+    grandDone += done;
+    grandCorr += corr;
+    grandWrong += wrong;
+    grandDueSrs += due;
+
+    const yr = c.year || 'Khác';
+    if (!yearMap[yr]) yearMap[yr] = { year: yr, courses: 0, total: 0, done: 0, corr: 0 };
+    yearMap[yr].courses++;
+    yearMap[yr].total += total;
+    yearMap[yr].done += done;
+    yearMap[yr].corr += corr;
+
+    const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+    const acc = done > 0 ? Math.round((corr / done) * 100) : null;
+    courseStats.push({ id: c.id, year: yr, icon: c.icon || '📘', shortName: c.shortName || c.subjectName, total, done, corr, wrong, due, pct, acc });
+  });
+
+  const streak = getStudyStreakInfo();
+  const grandPct = grandTotal > 0 ? Math.round((grandDone / grandTotal) * 100) : 0;
+  const grandAcc = grandDone > 0 ? Math.round((grandCorr / grandDone) * 100) : 0;
+
+  const yearCardsHtml = Object.keys(yearMap).sort().map(yr => {
+    const y = yearMap[yr];
+    const yPct = y.total > 0 ? Math.round((y.done / y.total) * 100) : 0;
+    const yAcc = y.done > 0 ? Math.round((y.corr / y.done) * 100) : 0;
+    return '<div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 space-y-1.5">' +
+      '<div class="flex items-center justify-between text-xs">' +
+        '<span class="font-extrabold text-slate-900">Năm ' + escapeHtml(yr) + ' (' + y.courses + ' môn)</span>' +
+        '<span class="font-mono font-bold text-teal-800">' + yPct + '%</span>' +
+      '</div>' +
+      '<div class="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden"><div class="h-full bg-teal-600 rounded-full" style="width:' + yPct + '%"></div></div>' +
+      '<div class="text-[11px] text-slate-500 flex items-center justify-between">' +
+        '<span>' + y.done + '/' + y.total + ' câu</span>' +
+        '<span>Đúng ' + yAcc + '%</span>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+
+  const priorityCourses = courseStats
+    .slice()
+    .sort((a, b) => {
+      const aScore = (a.wrong * 10) + (a.due * 4) + (a.acc !== null && a.acc < 75 ? (75 - a.acc) : 0);
+      const bScore = (b.wrong * 10) + (b.due * 4) + (b.acc !== null && b.acc < 75 ? (75 - b.acc) : 0);
+      return bScore - aScore;
+    })
+    .slice(0, 6);
+
+  const priorityHtml = priorityCourses.map(cs =>
+    '<div class="p-2.5 rounded-xl border border-slate-200 bg-white flex items-center justify-between gap-2">' +
+      '<div class="min-w-0">' +
+        '<div class="text-xs font-bold text-slate-900 truncate">' + escapeHtml(cs.icon) + ' [' + escapeHtml(cs.year) + '] ' + escapeHtml(cs.shortName) + '</div>' +
+        '<div class="text-[11px] text-slate-500">' + cs.done + '/' + cs.total + ' câu (' + cs.pct + '%) • ' + (cs.acc !== null ? ('Đúng ' + cs.acc + '%') : 'Chưa làm') + (cs.due > 0 ? (' • <span class="text-indigo-700 font-semibold">🔥 ' + cs.due + ' SRS</span>') : '') + '</div>' +
+      '</div>' +
+      '<button type="button" onclick="switchActiveCourse(\'' + escapeHtml(cs.id) + '\', true)" class="px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-[11px] font-bold shrink-0">Mở môn →</button>' +
+    '</div>'
+  ).join('');
+
+  host.innerHTML =
+    '<div class="grid grid-cols-2 lg:grid-cols-4 gap-3">' +
+      '<div class="p-3.5 rounded-xl bg-teal-50/80 border border-teal-200">' +
+        '<div class="text-[11px] font-semibold text-teal-800 uppercase">Toàn khóa (' + courses.length + ' môn)</div>' +
+        '<div class="text-lg sm:text-xl font-black font-mono text-teal-950 mt-0.5">' + grandDone + ' / ' + grandTotal + '</div>' +
+        '<div class="text-[11px] text-teal-700">Hoàn thành ' + grandPct + '% toàn hệ thống</div>' +
+      '</div>' +
+      '<div class="p-3.5 rounded-xl bg-emerald-50/80 border border-emerald-200">' +
+        '<div class="text-[11px] font-semibold text-emerald-800 uppercase">Chính xác Toàn khóa</div>' +
+        '<div class="text-lg sm:text-xl font-black font-mono text-emerald-900 mt-0.5">' + grandAcc + '%</div>' +
+        '<div class="text-[11px] text-emerald-700">' + grandCorr + ' đúng / ' + grandWrong + ' sai</div>' +
+      '</div>' +
+      '<div class="p-3.5 rounded-xl bg-amber-50/80 border border-amber-200">' +
+        '<div class="text-[11px] font-semibold text-amber-800 uppercase">🔥 Chuỗi ngày học</div>' +
+        '<div class="text-lg sm:text-xl font-black font-mono text-amber-950 mt-0.5">' + streak.currentStreak + ' ngày</div>' +
+        '<div class="text-[11px] text-amber-800">Kỷ lục: ' + streak.bestStreak + ' • 7 ngày qua: ' + streak.last7DaysCount + '/7</div>' +
+      '</div>' +
+      '<div class="p-3.5 rounded-xl bg-indigo-50/80 border border-indigo-200">' +
+        '<div class="text-[11px] font-semibold text-indigo-800 uppercase">🧠 Đến hạn SRS Toàn khóa</div>' +
+        '<div class="text-lg sm:text-xl font-black font-mono text-indigo-950 mt-0.5">' + grandDueSrs + ' câu</div>' +
+        '<div class="text-[11px] text-indigo-700">Câu sai &amp; thẻ cần ôn hôm nay</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">' + yearCardsHtml + '</div>' +
+    '<div class="space-y-2">' +
+      '<div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Ưu tiên ôn tập theo Học phần</div>' +
+      '<div class="grid grid-cols-1 md:grid-cols-2 gap-2">' + priorityHtml + '</div>' +
+    '</div>';
 }
 
 function jumpToTopicStudy(topicName) {
@@ -200,7 +328,7 @@ function openKeyboardShortcutsHelpModal() {
   const footerEl = document.getElementById('customDataModalFooter');
   if (!modal || !titleEl || !bodyEl || !footerEl) return;
 
-  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.3.1)';
+  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.3.2)';
   bodyEl.innerHTML = '<div class="space-y-4 text-xs">' +
     '<div class="p-3 rounded-xl bg-teal-50 border border-teal-200 text-teal-950">' +
       'Sử dụng phím tắt trên bàn phím máy tính giúp tăng tốc độ làm đề, lật Flashcard và tra cứu câu hỏi. Nhấn <kbd class="px-1.5 py-0.5 rounded bg-white border border-teal-300 font-mono font-bold">?</kbd> bất kỳ lúc nào để mở bảng này.' +
@@ -212,7 +340,7 @@ function openKeyboardShortcutsHelpModal() {
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1–4</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">A–D</kbd>: Chọn đáp án cho câu đang xem</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">J</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">K</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">→</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">←</kbd>: Chuyển câu tiếp / trước</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Bật/tắt gợi ý lâm sàng câu đang xem</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">E</kbd>: Bật/tắt giải thích chi tiết câu đang xem</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">E</kbd>: Bật/tắt đáp án &amp; giải thích câu đang xem</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">B</kbd>: Đánh dấu ⭐ lưu câu hỏi đang xem</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">/</kbd>: Nhảy nhanh vào ô tìm kiếm câu hỏi</li>' +
         '</ul>' +
@@ -221,10 +349,9 @@ function openKeyboardShortcutsHelpModal() {
         '<div class="font-extrabold text-teal-900 text-sm">⏱️ Chế độ Thi thử Tính giờ</div>' +
         '<ul class="space-y-1.5 text-slate-700">' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1–4</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">A–D</kbd>: Chọn phương án trả lời</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Chuột phải</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">✕</kbd>: Gạch bỏ phương án nhiễu</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">→</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Enter</kbd> và <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">←</kbd>: Câu tiếp theo / Câu trước</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">F</kbd>: Đặt cờ 🚩 xem lại câu hiện tại</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Hiện/ẩn gợi ý lâm sàng (nếu bật)</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">P</kbd>: Tạm dừng / Tiếp tục đồng hồ thi</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">F</kbd>: Đặt cờ 🚩 xem lại • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Gợi ý • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">P</kbd>: Tạm dừng</li>' +
         '</ul>' +
       '</div>' +
       '<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">' +
@@ -232,7 +359,7 @@ function openKeyboardShortcutsHelpModal() {
         '<ul class="space-y-1.5 text-slate-700">' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Space</kbd>: Lật thẻ Flashcard 3D</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">←</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">→</kbd>: Thẻ trước / Thẻ tiếp theo</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">2</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">3</kbd>: Đánh giá Khó / Vừa / Dễ</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">2</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">3</kbd>: Đánh giá SRS Khó / Vừa / Dễ</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Xem gợi ý • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">R</kbd>: Trộn ngẫu nhiên thẻ</li>' +
         '</ul>' +
       '</div>' +
@@ -241,8 +368,9 @@ function openKeyboardShortcutsHelpModal() {
         '<ul class="space-y-1.5 text-slate-700">' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Alt + 1..7</kbd>: Chuyển nhanh giữa 7 Tab chức năng</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 18 Học phần (Y1–Y6)</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">?</kbd>: Mở bảng hướng dẫn phím tắt này</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Esc</kbd>: Đóng hộp thoại / ngăn chọn đang mở</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">L</kbd>: Mở/đóng Tra cứu Xét nghiệm &amp; Thang điểm Lâm sàng</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Z</kbd>: Bật/tắt Chế độ Đọc tập trung (Focus Mode)</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">?</kbd>: Bảng phím tắt • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Esc</kbd>: Đóng hộp thoại / Thoát Focus</li>' +
         '</ul>' +
       '</div>' +
     '</div>' +
@@ -254,11 +382,13 @@ function openKeyboardShortcutsHelpModal() {
 
 document.addEventListener('keydown', function (e) {
   if (e.key === 'Escape') {
+    if (typeof closeClinicalDrawer === 'function') closeClinicalDrawer();
     if (typeof closeCustomDataModal === 'function') closeCustomDataModal();
     if (typeof closeAppModal === 'function') closeAppModal();
     if (typeof closeCourseHubModal === 'function') closeCourseHubModal();
     if (typeof closeMobileNavDrawer === 'function') closeMobileNavDrawer();
     if (typeof closeTopBarYearCourses === 'function') closeTopBarYearCourses();
+    if (document.body.classList.contains('zen-mode') && typeof toggleZenMode === 'function') toggleZenMode(false);
     return;
   }
 
@@ -286,6 +416,16 @@ document.addEventListener('keydown', function (e) {
   if (e.key === 'm' || e.key === 'M') {
     e.preventDefault();
     openCourseHubModal();
+    return;
+  }
+  if (e.key === 'l' || e.key === 'L') {
+    e.preventDefault();
+    if (typeof toggleClinicalDrawer === 'function') toggleClinicalDrawer();
+    return;
+  }
+  if (e.key === 'z' || e.key === 'Z') {
+    e.preventDefault();
+    if (typeof toggleZenMode === 'function') toggleZenMode();
     return;
   }
 
@@ -430,6 +570,57 @@ function exportAllLearningData() {
   downloadJsonObject(payload, buildUserExportFilename(userProgress.profile && userProgress.profile.name));
 }
 
+function exportAllCoursesFullBackup() {
+  saveProgress();
+  const coursesDump = {};
+  let includedCourses = 0;
+  if (typeof COURSE_BANKS_DATA !== 'undefined') {
+    Object.values(COURSE_BANKS_DATA).forEach(c => {
+      if (!c || !c.storageNamespace) return;
+      const ns = c.storageNamespace;
+      const progRaw = localStorage.getItem(ns + '_progress');
+      const profRaw = localStorage.getItem(ns + '_profiles');
+      const cloudRaw = localStorage.getItem(ns + '_cloud_vault');
+      if (progRaw || profRaw || cloudRaw) {
+        coursesDump[ns] = {
+          courseId: c.id,
+          shortName: c.shortName || c.subjectName,
+          progress: progRaw ? JSON.parse(progRaw) : null,
+          profiles: profRaw ? JSON.parse(profRaw) : null,
+          cloudVault: cloudRaw ? JSON.parse(cloudRaw) : null
+        };
+        includedCourses++;
+      }
+    });
+  }
+  let customCatalog = null;
+  let activityDates = null;
+  let displayPrefs = null;
+  try {
+    const rawCat = localStorage.getItem('hmu_custom_courses_catalog_v1');
+    if (rawCat) customCatalog = JSON.parse(rawCat);
+    const rawAct = localStorage.getItem(STUDY_ACTIVITY_DATES_KEY);
+    if (rawAct) activityDates = JSON.parse(rawAct);
+    const rawPref = localStorage.getItem(STUDY_DISPLAY_PREFS_KEY);
+    if (rawPref) displayPrefs = JSON.parse(rawPref);
+  } catch (e) {}
+
+  const payload = {
+    format: 'HMU_ALL_COURSES_BACKUP_V1',
+    version: '2.3.2',
+    exportedAt: new Date().toLocaleString('vi-VN'),
+    activeCourseId: activeCourseId,
+    courseCount: includedCourses,
+    courses: coursesDump,
+    customCoursesCatalog: customCatalog,
+    studyActivityDates: activityDates,
+    studyDisplayPrefs: displayPrefs
+  };
+  const fname = buildUserExportFilename(userProgress.profile && userProgress.profile.name, 'toan-bo-18-mon');
+  downloadJsonObject(payload, fname);
+  showToast('📦 Đã xuất sao lưu Toàn bộ Hệ thống (' + includedCourses + ' học phần có dữ liệu)!');
+}
+
 function triggerImportSessionFile() {
   const inp = document.getElementById('sessionFileInput');
   if (inp) {
@@ -453,6 +644,54 @@ function processImportedJsonString(rawStr) {
     const parsed = JSON.parse(rawStr);
     let importedCount = 0;
 
+    if (parsed.format === 'HMU_ALL_COURSES_BACKUP_V1' && parsed.courses && typeof parsed.courses === 'object') {
+      let restoredCourses = 0;
+      if (parsed.customCoursesCatalog && typeof parsed.customCoursesCatalog === 'object') {
+        try {
+          const existingCatRaw = localStorage.getItem('hmu_custom_courses_catalog_v1');
+          const existingCat = existingCatRaw ? JSON.parse(existingCatRaw) : {};
+          const mergedCat = Object.assign({}, existingCat, parsed.customCoursesCatalog);
+          localStorage.setItem('hmu_custom_courses_catalog_v1', JSON.stringify(mergedCat));
+          Object.keys(mergedCat).forEach(cid => {
+            if (!COURSE_BANKS_DATA[cid]) COURSE_BANKS_DATA[cid] = mergedCat[cid];
+          });
+        } catch (e) {}
+      }
+      if (Array.isArray(parsed.studyActivityDates)) {
+        try {
+          const oldActRaw = localStorage.getItem(STUDY_ACTIVITY_DATES_KEY);
+          const oldAct = oldActRaw ? JSON.parse(oldActRaw) : [];
+          const mergedDates = Array.from(new Set((Array.isArray(oldAct) ? oldAct : []).concat(parsed.studyActivityDates))).sort();
+          localStorage.setItem(STUDY_ACTIVITY_DATES_KEY, JSON.stringify(mergedDates));
+        } catch (e) {}
+      }
+      if (parsed.studyDisplayPrefs && typeof parsed.studyDisplayPrefs === 'object') {
+        try {
+          localStorage.setItem(STUDY_DISPLAY_PREFS_KEY, JSON.stringify(parsed.studyDisplayPrefs));
+          initStudyDisplayPrefs();
+        } catch (e) {}
+      }
+      Object.keys(parsed.courses).forEach(ns => {
+        const entry = parsed.courses[ns];
+        if (!entry) return;
+        try {
+          if (entry.progress) localStorage.setItem(ns + '_progress', JSON.stringify(entry.progress));
+          if (entry.profiles) localStorage.setItem(ns + '_profiles', JSON.stringify(entry.profiles));
+          if (entry.cloudVault) localStorage.setItem(ns + '_cloud_vault', JSON.stringify(entry.cloudVault));
+          restoredCourses++;
+        } catch (e) {}
+      });
+      loadProgress();
+      populateTopicDropdowns();
+      updateTopStats();
+      if (currentTab === 'study') applyStudyFilters();
+      else if (currentTab === 'analytics') renderAnalyticsDashboard();
+      else if (currentTab === 'user') renderUserProfileAndAdvisor();
+      else if (currentTab === 'manage') renderManageQuestionsList();
+      showToast('📦 Đã khôi phục thành công dữ liệu của ' + restoredCourses + ' học phần từ file sao lưu Toàn bộ!');
+      return;
+    }
+
     if (parsed.format === 'HMU_INFECTIOUS_DISEASE_SINGLE_SESSION_V1' && parsed.session) {
       userProgress.sessions.unshift(parsed.session);
       if (parsed.session.answersSnapshot && typeof parsed.session.answersSnapshot === 'object') {
@@ -472,6 +711,7 @@ function processImportedJsonString(rawStr) {
       if (d.answers) Object.assign(userProgress.answers, d.answers);
       if (d.bookmarks) Object.assign(userProgress.bookmarks, d.bookmarks);
       if (d.flashcards) Object.assign(userProgress.flashcards, d.flashcards);
+      if (d.srsMap) Object.assign(userProgress.srsMap, d.srsMap);
       if (Array.isArray(d.sessions)) {
         userProgress.sessions = d.sessions.concat(userProgress.sessions);
         importedCount = d.sessions.length;

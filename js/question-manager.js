@@ -1094,6 +1094,98 @@ function exportQuestionsBankJson() {
   downloadJsonObject(QUESTIONS_BANK, buildUserExportFilename(courseName + '-' + QUESTIONS_BANK.length + '-cau'));
 }
 
+function exportMedicalErrataPatch() {
+  const editedMap = userProgress.editedQuestions || {};
+  const editedIds = Object.keys(editedMap);
+  const customList = Array.isArray(userProgress.customQuestions) ? userProgress.customQuestions : [];
+
+  if (editedIds.length === 0 && customList.length === 0) {
+    showToast('Chưa có câu hỏi chỉnh sửa hoặc bổ sung nào trong học phần này để xuất Errata Patch!');
+    return;
+  }
+
+  const editedEntries = editedIds.map(qId => {
+    const orig = ORIGINAL_BANK_SNAPSHOT.find(x => x.id === qId) || null;
+    const edited = editedMap[qId];
+    const hist = (userProgress.questionEditHistory && userProgress.questionEditHistory[qId]) ? userProgress.questionEditHistory[qId] : [];
+    return {
+      id: qId,
+      num: orig ? orig.num : (edited.num || null),
+      original: orig ? {
+        q: orig.q,
+        options: orig.options,
+        correct_idx: orig.correct_idx,
+        ans: orig.ans,
+        hint: orig.hint,
+        exp: orig.exp,
+        is_trap: !!orig.is_trap,
+        trap_note: orig.trap_note || '',
+        ref_label: orig.ref_label || '',
+        ref_url: orig.ref_url || ''
+      } : null,
+      edited: edited,
+      history: hist
+    };
+  });
+
+  const payload = {
+    format: 'HMU_MEDICAL_ERRATA_PATCH_V1',
+    version: '2.3.2',
+    exportedAt: new Date().toLocaleString('vi-VN'),
+    courseId: activeCourseId,
+    courseName: (activeCourseObj && activeCourseObj.shortName) || activeCourseId,
+    author: (userProgress.profile && userProgress.profile.name) || 'Sinh viên Y khoa ĐHYHN',
+    editedCount: editedEntries.length,
+    customCount: customList.length,
+    editedEntries: editedEntries,
+    customQuestions: customList
+  };
+
+  const fname = buildUserExportFilename((activeCourseObj && activeCourseObj.id) || 'errata', 'errata-patch');
+  downloadJsonObject(payload, fname);
+  showToast('🩺 Đã xuất Errata Patch (' + editedEntries.length + ' câu sửa, ' + customList.length + ' câu mới)!');
+}
+
+function normalizeQuestionForDedup(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/^câu\s*\d+[a-z0-9._-]*\s*(\([^)]*\))?\s*[.:–—-]?\s*/i, '')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function computeQuestionSimilarity(normA, normB) {
+  if (!normA || !normB) return 0;
+  if (normA === normB) return 1;
+  if (normA.length >= 25 && normB.length >= 25 && (normA.includes(normB) || normB.includes(normA))) {
+    return Math.min(normA.length, normB.length) / Math.max(normA.length, normB.length) >= 0.8 ? 0.92 : 0.78;
+  }
+  const setA = new Set(normA.split(' ').filter(w => w.length > 1));
+  const setB = new Set(normB.split(' ').filter(w => w.length > 1));
+  if (setA.size === 0 || setB.size === 0) return 0;
+  let inter = 0;
+  setA.forEach(w => { if (setB.has(w)) inter++; });
+  const union = setA.size + setB.size - inter;
+  return union > 0 ? (inter / union) : 0;
+}
+
+function findDuplicateMatchInBank(qText, existingNormList, threshold) {
+  const th = typeof threshold === 'number' ? threshold : 0.85;
+  const normQ = normalizeQuestionForDedup(qText);
+  if (!normQ || normQ.length < 10) return null;
+  let best = null;
+  for (let i = 0; i < existingNormList.length; i++) {
+    const ref = existingNormList[i];
+    const sim = computeQuestionSimilarity(normQ, ref.norm);
+    if (sim >= th && (!best || sim > best.similarity)) {
+      best = { num: ref.num, id: ref.id, q: ref.q, similarity: sim };
+      if (sim >= 0.99) break;
+    }
+  }
+  return best;
+}
+
 function openBulkQuestionImportModal() {
   const modal = document.getElementById('customDataModal');
   const titleEl = document.getElementById('customDataModalTitle');
@@ -1116,8 +1208,20 @@ function openBulkQuestionImportModal() {
     }
   ], null, 2);
 
-  titleEl.textContent = '📥 Nhập hàng loạt câu hỏi (Định dạng JSON)';
-  bodyEl.innerHTML = '<p class="text-xs text-slate-600">Dán danh sách câu hỏi theo cấu trúc mảng JSON bên dưới để thêm hàng loạt vào ngân hàng câu hỏi:</p><textarea id="bulkQuestionsTextarea" rows="10" class="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-teal-600"></textarea>';
+  titleEl.textContent = '📥 Nhập hàng loạt câu hỏi (Định dạng JSON & Chống trùng lặp)';
+  bodyEl.innerHTML =
+    '<div class="space-y-3">' +
+      '<p class="text-xs text-slate-600">Dán danh sách câu hỏi theo cấu trúc mảng JSON bên dưới để thêm hàng loạt vào ngân hàng câu hỏi:</p>' +
+      '<textarea id="bulkQuestionsTextarea" rows="9" class="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-teal-600"></textarea>' +
+      '<div class="flex flex-wrap items-center justify-between gap-2">' +
+        '<label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer">' +
+          '<input type="checkbox" id="bulkSkipDuplicatesChk" checked class="w-4 h-4 rounded text-teal-700" />' +
+          '<span>🛡️ Tự động bỏ qua câu hỏi trùng lặp (≥ 85% tương đồng)</span>' +
+        '</label>' +
+        '<button type="button" onclick="previewBulkImportDuplicates()" class="px-3 py-1.5 rounded-lg border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-bold transition">🔍 Kiểm tra trùng lặp</button>' +
+      '</div>' +
+      '<div id="bulkDuplicatePreviewBox" class="hidden rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs space-y-1.5 max-h-40 overflow-y-auto"></div>' +
+    '</div>';
   setTimeout(() => {
     const ta = document.getElementById('bulkQuestionsTextarea');
     if (ta) ta.value = sampleJson;
@@ -1125,6 +1229,45 @@ function openBulkQuestionImportModal() {
 
   footerEl.innerHTML = '<button type="button" onclick="confirmBulkQuestionsImport()" class="px-4 py-2 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold">📥 Nhập vào Ngân hàng đề</button><button type="button" onclick="closeCustomDataModal()" class="px-4 py-2 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700">Đóng</button>';
   modal.classList.remove('hidden');
+}
+
+function previewBulkImportDuplicates() {
+  const ta = document.getElementById('bulkQuestionsTextarea');
+  const box = document.getElementById('bulkDuplicatePreviewBox');
+  if (!ta || !box) return;
+  try {
+    const arr = JSON.parse(ta.value.trim());
+    if (!Array.isArray(arr)) {
+      showToast('Dữ liệu phải là một mảng JSON [...]!');
+      return;
+    }
+    const existingNorms = QUESTIONS_BANK.map(q => ({ num: q.num, id: q.id, q: q.q, norm: normalizeQuestionForDedup(q.q) }));
+    let validCount = 0;
+    const dupRows = [];
+    arr.forEach((item, idx) => {
+      if (!item || !item.q || !Array.isArray(item.options) || item.options.length < 2) return;
+      validCount++;
+      const hit = findDuplicateMatchInBank(item.q, existingNorms, 0.85);
+      if (hit) {
+        dupRows.push({ idx: idx + 1, incoming: item.q, matchNum: hit.num, sim: Math.round(hit.similarity * 100) });
+      } else {
+        existingNorms.push({ num: 'Mới #' + (idx + 1), id: 'new_' + idx, q: item.q, norm: normalizeQuestionForDedup(item.q) });
+      }
+    });
+    box.classList.remove('hidden');
+    if (dupRows.length === 0) {
+      box.innerHTML = '<div class="text-emerald-800 font-bold">✅ Không phát hiện câu trùng lặp nào trong ' + validCount + ' câu hợp lệ! Sẵn sàng nhập.</div>';
+    } else {
+      box.innerHTML = '<div class="text-amber-900 font-bold">⚠️ Phát hiện ' + dupRows.length + ' / ' + validCount + ' câu nghi trùng lặp (≥ 85%):</div>' +
+        dupRows.slice(0, 15).map(d =>
+          '<div class="p-1.5 rounded bg-white border border-amber-200 text-[11px]">' +
+            '<strong>Mục #' + d.idx + '</strong> trùng <strong>' + d.sim + '%</strong> với <strong>Câu #' + escapeHtml(String(d.matchNum)) + '</strong>: ' + escapeHtml(d.incoming.slice(0, 110)) +
+          '</div>'
+        ).join('');
+    }
+  } catch (e) {
+    showToast('Lỗi cú pháp JSON! Vui lòng kiểm tra lại.');
+  }
 }
 
 function confirmBulkQuestionsImport() {
@@ -1136,31 +1279,54 @@ function confirmBulkQuestionsImport() {
       showToast('Dữ liệu phải là một mảng JSON [...]!');
       return;
     }
-    importQuestionsArray(arr);
+    const skipDupChk = document.getElementById('bulkSkipDuplicatesChk');
+    const skipDuplicates = skipDupChk ? !!skipDupChk.checked : true;
+    importQuestionsArray(arr, { skipDuplicates: skipDuplicates });
     closeCustomDataModal();
   } catch (e) {
     showToast('Lỗi cú pháp JSON! Vui lòng kiểm tra lại.');
   }
 }
 
-function importQuestionsArray(arr) {
+function importQuestionsArray(arr, options) {
+  const skipDuplicates = options && typeof options.skipDuplicates === 'boolean' ? options.skipDuplicates : false;
+  const existingNorms = skipDuplicates
+    ? QUESTIONS_BANK.map(q => ({ num: q.num, id: q.id, q: q.q, norm: normalizeQuestionForDedup(q.q) }))
+    : [];
+
   let added = 0;
+  let skippedDup = 0;
+  const defaultPart = (activeCourseObj && Array.isArray(activeCourseObj.partOrder) && activeCourseObj.partOrder.length > 0)
+    ? activeCourseObj.partOrder[activeCourseObj.partOrder.length - 1]
+    : 'Phần VI';
+  const defaultTopic = (activeCourseObj && Array.isArray(activeCourseObj.topicsList) && activeCourseObj.topicsList.length > 0)
+    ? activeCourseObj.topicsList[0]
+    : 'Tổng hợp';
+
   arr.forEach((item, idx) => {
     if (!item || !item.q || !Array.isArray(item.options) || item.options.length < 2) return;
-    const cIdx = typeof item.correct_idx === 'number' ? item.correct_idx : 0;
+    if (skipDuplicates) {
+      const hit = findDuplicateMatchInBank(item.q, existingNorms, 0.85);
+      if (hit) {
+        skippedDup++;
+        return;
+      }
+      existingNorms.push({ num: 'Mới', id: 'new_' + idx, q: item.q, norm: normalizeQuestionForDedup(item.q) });
+    }
+    const cIdx = (typeof item.correct_idx === 'number' && item.correct_idx >= 0 && item.correct_idx < item.options.length) ? item.correct_idx : 0;
     userProgress.customQuestions.push({
       id: 'q_custom_' + Date.now() + '_' + idx,
-      part: item.part || 'Phần VI',
-      part_title: 'PHẦN VI: CÂU HỎI TỰ BIÊN SOẠN & BỔ SUNG',
-      topic: item.topic || 'Truyền nhiễm tổng hợp',
+      part: item.part || defaultPart,
+      part_title: item.part_title || (defaultPart.toUpperCase() + ': CÂU HỎI TỰ BIÊN SOẠN & BỔ SUNG'),
+      topic: item.topic || defaultTopic,
       q: item.q,
       options: item.options,
       correct_idx: cIdx,
       ans: item.ans || item.options[cIdx] || '',
-      hint: item.hint || 'Gợi ý: Đối chiếu hướng dẫn chẩn đoán và điều trị của Bộ Y tế.',
+      hint: item.hint || 'Gợi ý: Đối chiếu Giáo trình Đại học Y Hà Nội & Hướng dẫn Bộ Y tế.',
       exp: item.exp || ('Đáp án chuẩn: ' + (item.ans || item.options[cIdx])),
-      ref_label: item.ref_label || 'Quyết định 5642/QĐ-BYT của Bộ Y tế',
-      ref_url: item.ref_url || 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5642-QD-BYT-2015-Huong-dan-chan-doan-va-dieu-tri-mot-so-benh-truyen-nhiem-379633.aspx',
+      ref_label: item.ref_label || ((activeCourseObj && activeCourseObj.defaultRefLabel) || 'Giáo trình Đại học Y Hà Nội & Bộ Y tế'),
+      ref_url: item.ref_url || '',
       is_trap: !!item.is_trap,
       trap_note: item.trap_note || ''
     });
@@ -1171,6 +1337,7 @@ function importQuestionsArray(arr) {
   saveProgress();
   updateTopStats();
   renderManageQuestionsList();
-  showToast('Đã thêm thành công ' + added + ' câu hỏi mới!');
+  showToast('Đã thêm thành công ' + added + ' câu hỏi mới!' + (skippedDup > 0 ? (' (Đã lọc bỏ ' + skippedDup + ' câu trùng lặp)') : ''));
 }
+
 

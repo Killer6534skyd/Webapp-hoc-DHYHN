@@ -74,6 +74,7 @@ function getFilteredStudyQuestions() {
     if (statusVal === 'unanswered' && hasAns) return false;
     if (statusVal === 'correct' && !isCorrect) return false;
     if (statusVal === 'wrong' && (!hasAns || isCorrect)) return false;
+    if (statusVal === 'due_srs' && !isQuestionSrsDue(q.id, q)) return false;
     const qComments = (userProgress.inlineComments && userProgress.inlineComments[q.id]) ? userProgress.inlineComments[q.id] : [];
     const qHighlights = (userProgress.inlineHighlights && userProgress.inlineHighlights[q.id]) ? userProgress.inlineHighlights[q.id] : [];
     if (statusVal === 'bookmarked' && !isBookmarked) return false;
@@ -88,6 +89,60 @@ function getFilteredStudyQuestions() {
     }
     return true;
   });
+}
+
+function applyStudyQuickFilter(statusVal) {
+  const sel = document.getElementById('studyFilterStatus');
+  if (sel) sel.value = statusVal;
+  applyStudyFilters();
+}
+
+function renderStudyQuickFilterChips() {
+  const bar = document.getElementById('studyQuickFilterChips');
+  if (!bar) return;
+  const sel = document.getElementById('studyFilterStatus');
+  const curStatus = sel ? sel.value : 'all';
+
+  let dueCount = 0, wrongCount = 0, trapCount = 0, stemCount = 0, bmCount = 0, unansCount = 0;
+  for (let i = 0; i < QUESTIONS_BANK.length; i++) {
+    const q = QUESTIONS_BANK[i];
+    const hasAns = userProgress.answers.hasOwnProperty(q.id);
+    if (!hasAns) unansCount++;
+    else if (userProgress.answers[q.id] !== q.correct_idx) wrongCount++;
+    if (q.is_trap) trapCount++;
+    if (q.stem_id && q.stem_total > 1) stemCount++;
+    if (userProgress.bookmarks[q.id]) bmCount++;
+    if (isQuestionSrsDue(q.id, q)) dueCount++;
+  }
+
+  const chips = [
+    { key: 'all', label: 'Tất cả (' + QUESTIONS_BANK.length + ')', tone: 'teal' },
+    { key: 'due_srs', label: '🧠 Đến hạn SRS (' + dueCount + ')', tone: 'indigo' },
+    { key: 'wrong', label: '✗ Câu sai (' + wrongCount + ')', tone: 'rose' },
+    { key: 'trap', label: '⚠️ Chỉ câu bẫy (' + trapCount + ')', tone: 'amber' },
+    { key: 'stem', label: '🔗 Chỉ chùm Case (' + stemCount + ')', tone: 'sky' },
+    { key: 'bookmarked', label: '⭐ Đã lưu (' + bmCount + ')', tone: 'amber' },
+    { key: 'unanswered', label: 'Chưa làm (' + unansCount + ')', tone: 'slate' }
+  ];
+
+  bar.innerHTML = chips.map(ch => {
+    const active = curStatus === ch.key;
+    let cls = 'px-2.5 py-1 rounded-full text-[11px] font-semibold border transition whitespace-nowrap ';
+    if (active) {
+      cls += 'bg-teal-700 text-white border-teal-700 shadow-2xs';
+    } else if (ch.key === 'due_srs' && dueCount > 0) {
+      cls += 'bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100';
+    } else if (ch.key === 'trap' && trapCount > 0) {
+      cls += 'bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100';
+    } else if (ch.key === 'stem' && stemCount > 0) {
+      cls += 'bg-sky-50 text-sky-800 border-sky-200 hover:bg-sky-100';
+    } else if (ch.key === 'wrong' && wrongCount > 0) {
+      cls += 'bg-rose-50 text-rose-800 border-rose-200 hover:bg-rose-100';
+    } else {
+      cls += 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100';
+    }
+    return '<button type="button" onclick="applyStudyQuickFilter(\'' + ch.key + '\')" class="' + cls + '">' + ch.label + '</button>';
+  }).join('');
 }
 
 
@@ -114,6 +169,7 @@ function debouncedRenderManageQuestionsList() {
 }
 
 function applyStudyFilters() {
+  renderStudyQuickFilterChips();
   const list = getFilteredStudyQuestions();
   document.getElementById('studyFilteredCount').textContent = String(list.length);
   const container = document.getElementById('studyQuestionsContainer');
@@ -297,11 +353,17 @@ function renderQuestionStemBanner(q, mode) {
     ? '<span class="px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-semibold" title="Đúng vẫn cộng +1 điểm câu bình thường; Sai bị trừ hệ số ' + cfg.wrongDeductionFactor + ' điểm câu">Sai trừ ' + (cfg.wrongDeductionFactor * 100) + '%' + (cfg.clusterExtraPenalty > 0 ? ' (+' + (cfg.clusterExtraPenalty * 100) + '% nếu sai ≥2)' : '') + '</span>'
     : '<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-500 text-[11px]">Tắt trừ điểm</span>';
 
+  const lookupPool = (mode === 'exam' || mode === 'review') && examState && Array.isArray(examState.questions) && examState.questions.length > 0
+    ? examState.questions
+    : QUESTIONS_BANK;
+
   const siblingPills = (q.stem_siblings || []).map((sibId, sIdx) => {
-    const sibQ = QUESTIONS_BANK.find(x => x.id === sibId);
+    const sibQ = lookupPool.find(x => x.id === sibId) || QUESTIONS_BANK.find(x => x.id === sibId);
     const isCurrent = sibId === q.id;
-    const sibAnswered = userProgress.answers.hasOwnProperty(sibId);
-    const sibCorr = sibAnswered && sibQ && userProgress.answers[sibId] === sibQ.correct_idx;
+    const isMasked = mode === 'study' && studyDisplayPrefs && studyDisplayPrefs.activeRecallMask;
+    const sibAnswered = isMasked ? activeRecallSessionAnswers.hasOwnProperty(sibId) : userProgress.answers.hasOwnProperty(sibId);
+    const sibChoice = isMasked ? activeRecallSessionAnswers[sibId] : userProgress.answers[sibId];
+    const sibCorr = sibAnswered && sibQ && sibChoice === sibQ.correct_idx;
     let dot = '';
     if (sibAnswered && mode === 'study') {
       dot = sibCorr ? ' ✓' : ' ✗';
@@ -309,7 +371,7 @@ function renderQuestionStemBanner(q, mode) {
     const clickAction = mode === 'study'
       ? 'jumpToStudyQuestionCard(\'' + sibId + '\')'
       : (mode === 'exam' ? 'jumpToExamQuestionById(\'' + sibId + '\')' : '');
-    return '<button type="button" ' + (clickAction ? 'onclick="' + clickAction + '"' : '') + ' class="px-2 py-0.5 rounded-lg text-[11px] font-bold transition ' + (isCurrent ? 'bg-sky-700 text-white shadow-2xs' : 'bg-white text-sky-900 border border-sky-200 hover:bg-sky-100') + '">Câu ' + (sIdx + 1) + '/' + q.stem_total + ' (#' + (sibQ ? sibQ.num : '') + ')' + dot + '</button>';
+    return '<button type="button" ' + (clickAction ? 'onclick="' + clickAction + '"' : '') + ' class="px-2 py-0.5 rounded-lg text-[11px] font-bold transition ' + (isCurrent ? 'bg-sky-700 text-white shadow-2xs' : 'bg-white text-sky-900 border border-sky-200 hover:bg-sky-100') + '">Câu ' + (sIdx + 1) + '/' + q.stem_total + (sibQ && sibQ.num ? ' (#' + sibQ.num + ')' : '') + dot + '</button>';
   }).join('');
 
   return '<div class="stem-banner-box rounded-xl bg-sky-50/70 border border-sky-200 border-l-4 border-l-sky-600 p-3.5 space-y-2">' +
@@ -320,7 +382,7 @@ function renderQuestionStemBanner(q, mode) {
       '</div>' +
       penaltyBadge +
     '</div>' +
-    (q.stem_vignette ? '<div class="text-xs sm:text-[13px] text-slate-800 bg-white rounded-lg border border-sky-200/80 px-3 py-2 leading-relaxed"><strong>📋 Tình huống chung:</strong> ' + renderTextWithDocHighlights(q.stem_vignette, q.id) + '</div>' : '') +
+    (q.stem_vignette ? '<div class="text-xs sm:text-[13px] text-slate-800 bg-white rounded-lg border border-sky-200/80 px-3 py-2 leading-relaxed study-scalable-text"><div class="font-bold text-sky-950 mb-1">📋 Tình huống chung:</div>' + renderFormattedMedicalText(q.stem_vignette, q.id, { structured: true }) + '</div>' : '') +
     (q.stem_total > 1 ? '<div class="flex items-center gap-1.5 flex-wrap pt-0.5"><span class="text-[11px] font-semibold text-sky-900">Chuyển câu trong Case:</span>' + siblingPills + '</div>' : '') +
   '</div>';
 }
@@ -382,16 +444,79 @@ function openMediaLightboxModal(imgUrl, caption) {
   modal.classList.remove('hidden');
 }
 
+function isStudyCardExpOpen(qId, effectiveHasAnswered) {
+  if (showAllExplanations) return true;
+  if (studyExpOpen[qId] === true) return true;
+  if (studyExpOpen[qId] === false) return false;
+  return !!(effectiveHasAnswered && studyDisplayPrefs && studyDisplayPrefs.autoShowExplanation);
+}
+
+function renderAnswerBoxContentHtml(q, mode, isExpandedFull, hasAnswered, allowRetryBtn) {
+  const ansHtml = renderFormattedMedicalText(q.ans || (q.options && q.options[q.correct_idx]) || '', q.id, { inlineOnly: true });
+  const trapBox = (q.is_trap && q.trap_note)
+    ? '<div class="rounded-xl bg-amber-50 border border-amber-300 px-3.5 py-2.5 text-xs text-amber-950 leading-relaxed annotatable-region" data-q-id="' + q.id + '"><div class="font-extrabold mb-1">⚠️ Đính chính &amp; Lưu ý:</div>' + renderFormattedMedicalText(q.trap_note, q.id, { structured: true }) + '</div>'
+    : '';
+  const refRow = '<div class="pt-2 flex items-center justify-between flex-wrap gap-2 text-xs text-teal-800 border-t border-teal-200/70"><span>' + renderQuestionRefHtml(q) + '</span>' + (allowRetryBtn && hasAnswered ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="text-slate-500 hover:text-rose-700 font-semibold underline">Làm lại câu này</button>' : '') + '</div>';
+
+  const effectiveMode = isExpandedFull ? 'full' : (mode || 'full');
+
+  if (effectiveMode === 'answer_only') {
+    return '<div class="rounded-xl bg-teal-50/70 border border-teal-200 p-3.5 space-y-2 text-xs sm:text-[13.5px] annotatable-region study-scalable-text" data-q-id="' + q.id + '">' +
+      '<div class="flex items-start justify-between gap-2 flex-wrap">' +
+        '<div class="font-extrabold text-emerald-800 text-sm flex-1 min-w-0">→ Đáp án chuẩn: <span class="font-bold">' + ansHtml + '</span></div>' +
+        '<div class="flex items-center gap-2 shrink-0">' +
+          '<button type="button" onclick="toggleStudyFullExp(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-teal-100 border border-teal-300 text-teal-800 text-[11px] font-bold transition">📖 Xem giải thích ▾</button>' +
+          (allowRetryBtn && hasAnswered ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="text-[11px] text-slate-500 hover:text-rose-700 font-semibold underline">Làm lại</button>' : '') +
+        '</div>' +
+      '</div>' +
+      (q.is_trap ? '<div class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">⚠️ Câu bẫy / có đính chính đề gốc — nhấn "Xem giải thích" để đọc lưu ý.</div>' : '') +
+    '</div>';
+  }
+
+  if (effectiveMode === 'brief') {
+    const briefText = extractBriefExplanation(q.exp);
+    const hasMore = String(q.exp || '').trim().length > briefText.length + 20;
+    return '<div class="rounded-xl bg-teal-50/70 border border-teal-200 p-4 space-y-2.5 text-xs sm:text-[13.5px] annotatable-region study-scalable-text" data-q-id="' + q.id + '">' +
+      '<div class="font-extrabold text-emerald-800 text-sm">→ Đáp án chuẩn: <span class="font-bold">' + ansHtml + '</span></div>' +
+      trapBox +
+      (briefText ? '<div class="text-slate-800 leading-relaxed"><span class="font-bold text-teal-900">Giải thích vắn tắt: </span>' + renderFormattedMedicalText(briefText, q.id, { inlineOnly: true }) + '</div>' : '') +
+      '<div class="pt-1.5 flex items-center justify-between flex-wrap gap-2 text-xs text-teal-800 border-t border-teal-200/70">' +
+        (hasMore
+          ? '<button type="button" onclick="toggleStudyFullExp(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-teal-100 border border-teal-300 text-teal-800 text-[11px] font-bold transition">📖 Mở rộng giải thích đầy đủ ▾</button>'
+          : '<span>' + renderQuestionRefHtml(q) + '</span>') +
+        (allowRetryBtn && hasAnswered ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="text-slate-500 hover:text-rose-700 font-semibold underline">Làm lại câu này</button>' : '') +
+      '</div>' +
+    '</div>';
+  }
+
+  // Full structured explanation
+  const collapseBtn = (mode && mode !== 'full' && isExpandedFull)
+    ? '<button type="button" onclick="toggleStudyFullExp(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-teal-100 border border-teal-300 text-teal-800 text-[11px] font-bold transition">Thu gọn giải thích ▴</button>'
+    : '';
+  return '<div class="rounded-xl bg-teal-50/70 border border-teal-200 p-4 space-y-2.5 text-xs sm:text-[13.5px] annotatable-region study-scalable-text" data-q-id="' + q.id + '">' +
+    '<div class="flex items-start justify-between gap-2 flex-wrap">' +
+      '<div class="font-extrabold text-emerald-800 text-sm flex-1 min-w-0">→ Đáp án chuẩn: <span class="font-bold">' + ansHtml + '</span></div>' +
+      collapseBtn +
+    '</div>' +
+    trapBox +
+    '<div class="text-slate-800 space-y-1.5"><div class="font-extrabold text-slate-900">Giải thích chuyên môn:</div>' + renderFormattedMedicalText(q.exp, q.id, { structured: true }) + '</div>' +
+    refRow +
+  '</div>';
+}
+
 function renderStudyQuestionCard(q) {
-  const hasAnswered = userProgress.answers.hasOwnProperty(q.id);
-  const userChoice = hasAnswered ? userProgress.answers[q.id] : null;
+  const isRecallMasked = !!(studyDisplayPrefs && studyDisplayPrefs.activeRecallMask);
+  const hadPreviousSavedAnswer = userProgress.answers.hasOwnProperty(q.id);
+  const hasAnswered = isRecallMasked ? activeRecallSessionAnswers.hasOwnProperty(q.id) : hadPreviousSavedAnswer;
+  const userChoice = hasAnswered ? (isRecallMasked ? activeRecallSessionAnswers[q.id] : userProgress.answers[q.id]) : null;
   const isCorrect = hasAnswered && userChoice === q.correct_idx;
   const isBookmarked = !!userProgress.bookmarks[q.id];
   const hintOpen = !!studyHintOpen[q.id];
-  const expOpen = showAllExplanations || hasAnswered || !!studyExpOpen[q.id];
+  const expOpen = isStudyCardExpOpen(q.id, hasAnswered);
   const qComments = (userProgress.inlineComments && Array.isArray(userProgress.inlineComments[q.id])) ? userProgress.inlineComments[q.id] : [];
   const qHighlights = (userProgress.inlineHighlights && Array.isArray(userProgress.inlineHighlights[q.id])) ? userProgress.inlineHighlights[q.id] : [];
   const isStem = !!(q.stem_id && q.stem_total > 1);
+  const isSrsDue = isQuestionSrsDue(q.id, q);
   const cfg = userProgress.stemPenaltyConfig || { enabled: true, wrongDeductionFactor: 0.5, clusterExtraPenalty: 0.25 };
 
   let statusBadge = '';
@@ -402,7 +527,12 @@ function renderStudyQuestionCard(q) {
       const penText = (isStem && cfg.enabled) ? ' (-' + cfg.wrongDeductionFactor + 'đ)' : '';
       statusBadge = '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-50 text-rose-800 border border-rose-200">✗ Sai' + penText + '</span>';
     }
+  } else if (isRecallMasked && hadPreviousSavedAnswer) {
+    statusBadge = '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-indigo-50 text-indigo-800 border border-indigo-200" title="Đang ẩn tạm đáp án cũ (Active Recall)">🧠 Luyện lại</span>';
   }
+  const srsBadge = isSrsDue
+    ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-50 text-indigo-800 border border-indigo-200" title="' + escapeHtml(formatSrsNextDueLabel(q.id)) + '">🔥 SRS</span>'
+    : '';
   const trapBadge = q.is_trap
     ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-300">⚠️ Câu bẫy</span>'
     : '';
@@ -431,17 +561,16 @@ function renderStudyQuestionCard(q) {
         iconHtml = '<span class="w-6 h-6 rounded-lg bg-rose-600 text-white flex items-center justify-center text-xs font-bold shrink-0">✗</span>';
       }
     }
-    return '<button type="button" onclick="handleStudyOptionClick(event, \'' + q.id + '\', ' + idx + ')" class="w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] annotatable-region ' + btnClass + '" data-q-id="' + q.id + '">' + iconHtml + '<span class="flex-1 leading-relaxed pt-0.5">' + renderTextWithDocHighlights(optText, q.id) + '</span></button>';
+    return '<button type="button" onclick="handleStudyOptionClick(event, \'' + q.id + '\', ' + idx + ')" class="w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] study-scalable-text annotatable-region ' + btnClass + '" data-q-id="' + q.id + '">' + iconHtml + '<span class="flex-1 leading-relaxed pt-0.5">' + renderFormattedMedicalText(optText, q.id, { inlineOnly: true }) + '</span></button>';
   }).join('');
 
   const hintSection = hintOpen
-    ? '<div class="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-xs sm:text-[13px] text-amber-950 leading-relaxed annotatable-region" data-q-id="' + q.id + '"><strong>💡 Gợi ý:</strong> ' + renderTextWithDocHighlights(q.hint, q.id) + '</div>'
+    ? '<div class="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-xs sm:text-[13px] text-amber-950 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '"><div class="font-extrabold mb-1">💡 Gợi ý:</div>' + renderFormattedMedicalText(q.hint, q.id, { structured: true }) + '</div>'
     : '';
-  const trapBox = (q.is_trap && q.trap_note)
-    ? '<div class="rounded-xl bg-amber-50 border border-amber-300 px-3.5 py-2.5 text-xs text-amber-950 leading-relaxed annotatable-region" data-q-id="' + q.id + '"><strong>⚠️ Đính chính &amp; Lưu ý:</strong> ' + renderTextWithDocHighlights(q.trap_note, q.id) + '</div>'
-    : '';
+
+  const answerMode = (studyDisplayPrefs && studyDisplayPrefs.answerDisplayMode) || 'full';
   const expSection = expOpen
-    ? '<div class="rounded-xl bg-teal-50/70 border border-teal-200 p-4 space-y-2.5 text-xs sm:text-[13.5px] annotatable-region" data-q-id="' + q.id + '"><div class="font-extrabold text-emerald-800 text-sm">→ Đáp án chuẩn: ' + renderTextWithDocHighlights(q.ans, q.id) + '</div>' + trapBox + '<div class="text-slate-800 leading-relaxed"><strong>Giải thích chuyên môn:</strong> ' + renderTextWithDocHighlights(q.exp, q.id) + '</div><div class="pt-2 flex items-center justify-between flex-wrap gap-2 text-xs text-teal-800 border-t border-teal-200/70"><span>📖 Căn cứ: <a href="' + escapeHtml(q.ref_url) + '" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:text-teal-950">' + escapeHtml(q.ref_label) + '</a></span>' + (hasAnswered ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="text-slate-500 hover:text-rose-700 font-semibold underline">Làm lại câu này</button>' : '') + '</div></div>'
+    ? renderAnswerBoxContentHtml(q, answerMode, !!studyFullExpExpanded[q.id], hasAnswered, true)
     : '';
 
   const stemBannerHtml = renderQuestionStemBanner(q, 'study');
@@ -454,19 +583,20 @@ function renderStudyQuestionCard(q) {
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold font-mono bg-slate-900 text-white" title="Mã câu hỏi: #' + q.num + ' (' + escapeHtml(q.id) + ')">#' + q.num + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-teal-50 text-teal-800 border border-teal-200">' + escapeHtml(q.part) + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-600">' + escapeHtml(q.topic) + '</span>' +
-        statusBadge + trapBadge + customBadge + highlightCountBadge + commentCountBadge + mediaBadge +
+        statusBadge + srsBadge + trapBadge + customBadge + highlightCountBadge + commentCountBadge + mediaBadge +
       '</div>' +
       '<div class="flex items-center gap-1.5">' +
         '<button type="button" onclick="openManualDocCommentComposer(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-xs font-semibold transition" title="Bôi đen chữ bất kỳ trên câu hỏi hoặc nhấn vào đây để ghi chú">🖍️ Ghi chú</button>' +
         '<button type="button" onclick="toggleBookmark(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg border text-xs font-semibold transition ' + (isBookmarked ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-100') + '">' + (isBookmarked ? '⭐ Đã lưu' : '☆ Lưu') + '</button>' +
       '</div>' +
     '</div>' +
-    '<h3 class="text-[14.5px] sm:text-[15.5px] font-bold text-slate-900 leading-relaxed annotatable-region" data-q-id="' + q.id + '">' + renderTextWithDocHighlights(q.q, q.id) + '</h3>' +
+    '<div class="text-[14.5px] sm:text-[15.5px] font-bold text-slate-900 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '">' + renderFormattedMedicalText(q.q, q.id, { inlineOnly: true }) + '</div>' +
     mediaGalleryHtml +
     '<div class="space-y-2">' + optionsHtml + '</div>' +
     '<div class="flex flex-wrap items-center gap-2 pt-0.5">' +
       '<button type="button" onclick="toggleStudyHint(\'' + q.id + '\')" class="px-3 py-1.5 rounded-lg border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">' + (hintOpen ? 'Ẩn gợi ý' : '💡 Gợi ý') + '</button>' +
-      '<button type="button" onclick="toggleStudyExp(\'' + q.id + '\')" class="px-3 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">' + (expOpen ? 'Ẩn giải thích' : '👁️ Đáp án &amp; Giải thích') + '</button>' +
+      '<button type="button" onclick="toggleStudyExp(\'' + q.id + '\')" class="px-3 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">' + (expOpen ? '🙈 Ẩn đáp án &amp; giải thích' : '👁️ Đáp án &amp; Giải thích') + '</button>' +
+      (hasAnswered && !expOpen ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-rose-50 hover:text-rose-700 text-slate-500 text-xs font-semibold transition">↺ Làm lại</button>' : '') +
     '</div>' +
     hintSection + expSection +
   '</article>';
@@ -479,18 +609,31 @@ function handleStudyOptionClick(e, qId, optionIdx) {
 }
 
 function selectStudyAnswer(qId, optionIdx) {
+  const qObj = QUESTIONS_BANK.find(x => x.id === qId);
+  const isCorrect = !!(qObj && optionIdx === qObj.correct_idx);
+  if (studyDisplayPrefs && studyDisplayPrefs.activeRecallMask) {
+    activeRecallSessionAnswers[qId] = optionIdx;
+  }
   userProgress.answers[qId] = optionIdx;
-  studyExpOpen[qId] = true;
+  updateQuestionSrs(qId, isCorrect ? 'correct' : 'wrong');
+  studyExpOpen[qId] = !!(studyDisplayPrefs && studyDisplayPrefs.autoShowExplanation);
   saveProgress();
   updateTopStats();
+  renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
 }
 
 function clearSingleStudyAnswer(qId) {
-  delete userProgress.answers[qId];
+  if (studyDisplayPrefs && studyDisplayPrefs.activeRecallMask) {
+    delete activeRecallSessionAnswers[qId];
+  } else {
+    delete userProgress.answers[qId];
+  }
   studyExpOpen[qId] = false;
+  delete studyFullExpExpanded[qId];
   saveProgress();
   updateTopStats();
+  renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
 }
 
@@ -499,6 +642,7 @@ function toggleBookmark(qId) {
   else userProgress.bookmarks[qId] = true;
   saveProgress();
   updateTopStats();
+  renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
 }
 
@@ -508,7 +652,15 @@ function toggleStudyHint(qId) {
 }
 
 function toggleStudyExp(qId) {
-  studyExpOpen[qId] = !studyExpOpen[qId];
+  const isRecallMasked = !!(studyDisplayPrefs && studyDisplayPrefs.activeRecallMask);
+  const hasAnswered = isRecallMasked ? activeRecallSessionAnswers.hasOwnProperty(qId) : userProgress.answers.hasOwnProperty(qId);
+  const currentlyOpen = isStudyCardExpOpen(qId, hasAnswered);
+  studyExpOpen[qId] = !currentlyOpen;
+  rerenderSingleStudyCard(qId);
+}
+
+function toggleStudyFullExp(qId) {
+  studyFullExpExpanded[qId] = !studyFullExpExpanded[qId];
   rerenderSingleStudyCard(qId);
 }
 
@@ -529,8 +681,10 @@ function toggleShowAllExplanations() {
 function openResetStudyModal() {
   openAppModal('Đặt lại tiến độ luyện tập', 'Bạn có chắc muốn xóa toàn bộ câu trả lời trong chế độ Ôn tập để làm lại từ đầu không?', function () {
     userProgress.answers = {};
+    activeRecallSessionAnswers = {};
     studyExpOpen = {};
     studyHintOpen = {};
+    studyFullExpExpanded = {};
     saveProgress();
     updateTopStats();
     applyStudyFilters();
