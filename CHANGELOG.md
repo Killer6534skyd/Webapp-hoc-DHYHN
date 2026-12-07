@@ -2,6 +2,26 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.3.3] - 2026-12-07
+
+### ✒️ Bổ sung Bộ 5 Phông Chữ Đọc Học thuật & Tùy chỉnh Phông trực tiếp
+- **Tích hợp đầy đủ 5 họ phông chữ chuẩn đọc tài liệu Y khoa & Khoa học** (kèm phông mặc định *Plus Jakarta Sans*):
+  - **IBM Plex Sans** (Regular & Italic)
+  - **Inter** (Regular & Italic)
+  - **Source Sans 3** (Regular & Italic)
+  - **Source Serif 4** (Regular & Italic — tối ưu đọc văn bản giải thích dài)
+  - **STIX Two Math** (Regular — tối ưu hiển thị công thức toán, hóa học, nhiệt động học & ký hiệu y khoa `ΔH°`, `⇄`, `α`, `β`, `≥`, `≤`; đồng thời làm lớp fallback ký hiệu toán học cho toàn hệ thống)
+- **Bộ chọn Phông chữ nhanh (Desktop Topbar & Mobile Extra Bar):** Chuyển đổi tức thì toàn giao diện, tự động lưu vào `localStorage` (`hmu_study_display_prefs_v1`), nạp sớm chống nháy phông (anti-FOUC) và được Service Worker (`sw.js`) lưu cache sử dụng cả khi offline.
+
+### ⚛️ Bổ sung Học phần Mới Năm Y1: Module S1.2 — Nguyên tử, Phân tử & Tế bào (+669 Câu hỏi)
+- **Module S1.2 — Nguyên tử, Phân tử & Tế bào (`data/courses/s12_nguyen_tu_phan_tu_te_bao.js`, Năm Y1):**
+  - Tích hợp **669 câu hỏi** chuẩn hóa tuyệt đối về mặt y khoa theo Giáo trình ĐHYHN (Hóa Đại cương, Sinh học Tế bào, Di truyền Y học, Hóa sinh đại cương), phân thành **8 Phần tài liệu** (*Phần I: Thi thử HTTC-NCKH — 90 câu*, *Phần II: Thi thử HĐH Nghệ An — 90 câu*, *Phần III: Review K117 — 44 câu*, *Phần IV: Review K118 — 41 câu*, *Phần V: Review 2020 — 76 câu*, *Phần VI: Hóa Đại cương ISSR — 45 câu*, *Phần VII: Di truyền YHP — 272 câu*, *Phần VIII: Kiểm định MinhAnh — 11 câu*) và **6 Chuyên đề**.
+  - Gắn tự động **2 Chùm câu hỏi thân chung (Case)** (`case_s12_co_hb` — Ngộ độc khí CO & Hemoglobin; `case_s12_fever_thermo` — Nhiệt động học cơn sốt) và gắn cờ **20 câu bẫy / đính chính đề gốc (`is_trap`)** bao gồm hiệu đính chuẩn ĐHYHN cho các câu đề gốc bị thiếu/lỗi đáp án (Biotin trong chuyển hóa acid béo, chức năng lưới nội sinh chất trơn, acid amin thiết yếu Leu & Val), lược bỏ 1 dòng lỗi ký tự rác (`/.qgvb7`).
+- **Mở khóa nhóm Năm Y1 trên toàn hệ thống:** Cập nhật Cổng chọn Học phần (`Y1 (1)`), thanh chuyển môn nhanh theo năm, bộ ghép Đề thi Liên môn (nút chọn nhanh `Năm Y1`), Dashboard Tổng hợp Toàn khóa và Sao lưu All-in-One — nâng tổng ngân hàng toàn hệ thống lên **19 học phần / 3.996 câu hỏi**.
+- Bảo toàn **100% dữ liệu & tương thích ngược** cho 18 học phần cũ (3.327 câu hỏi) và toàn bộ khóa `localStorage`.
+
+---
+
 ## [v2.3.2] - 2026-12-07
 
 ### ✨ Hiển thị Đáp án & Giải thích Y khoa Chuẩn mực + Điều khiển Linh hoạt

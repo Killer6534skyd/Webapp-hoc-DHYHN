@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 18 Học Phần (3327 Câu Hỏi) | Phiên bản 2.3.2 — Copyright © 2026 CorruptedP</title>
+  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 19 Học Phần (3996 Câu Hỏi) | Phiên bản 2.3.3 — Copyright © 2026 CorruptedP</title>
   <meta name="description" content="Ôn tập các Module YHN - By CrptedP" />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -25,13 +25,23 @@
         if (localStorage.getItem('hmu_ui_theme_v1') === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
+        var rawPref = localStorage.getItem('hmu_study_display_prefs_v1');
+        if (rawPref) {
+          var pref = JSON.parse(rawPref);
+          if (pref && pref.fontFamily) {
+            document.documentElement.setAttribute('data-font', pref.fontFamily);
+          }
+          if (pref && typeof pref.fontScale === 'number') {
+            document.documentElement.style.setProperty('--study-font-scale', (pref.fontScale / 100).toFixed(2));
+          }
+        }
       } catch (e) {}
     })();
   </script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=STIX+Two+Math&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body class="min-h-screen antialiased">
@@ -51,7 +61,7 @@
             <div class="text-sm font-extrabold text-slate-900 tracking-tight truncate">Ôn tập ĐHYHN</div>
             <div class="flex items-center gap-1.5 mt-0.5">
               <span class="text-[11px] text-slate-500 truncate">Đa Học Phần Y1–Y6</span>
-              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.3.2</span>
+              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.3.3</span>
             </div>
           </div>
         </div>
@@ -67,7 +77,7 @@
 
       <!-- Course Hub Quick Trigger -->
       <div class="px-3 pt-3 pb-2 shrink-0">
-        <button type="button" onclick="closeMobileNavDrawer(); openCourseHubModal()" class="sidebar-course-trigger w-full px-3 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-xs transition flex items-center justify-between gap-2" title="Mở Cổng chọn 18 Học phần (Phím M)">
+        <button type="button" onclick="closeMobileNavDrawer(); openCourseHubModal()" class="sidebar-course-trigger w-full px-3 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-xs transition flex items-center justify-between gap-2" title="Mở Cổng chọn 19 Học phần (Phím M)">
           <span class="flex items-center gap-2 min-w-0">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
             <span class="sidebar-label truncate">Chọn Học Phần (Y1–Y6)</span>
@@ -137,7 +147,7 @@
             <button type="button" onclick="triggerImportSessionFile()" class="col-span-1 py-1.5 px-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-[11px] font-semibold transition text-center" title="Nhập dữ liệu / phiên học từ file JSON">📥 Nhập</button>
             <button type="button" onclick="exportAllLearningData()" class="col-span-2 py-1.5 px-2 rounded-lg border border-emerald-200 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-[11px] font-semibold transition text-center" title="Xuất toàn bộ dữ liệu học phần hiện tại ra file JSON">📤 Xuất môn này</button>
           </div>
-          <button type="button" onclick="exportAllCoursesFullBackup()" class="w-full py-1.5 px-2 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition text-center" title="Sao lưu toàn bộ tiến độ 18 học phần vào 1 file JSON duy nhất">📦 Sao lưu All-in-One (18 môn)</button>
+          <button type="button" onclick="exportAllCoursesFullBackup()" class="w-full py-1.5 px-2 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition text-center" title="Sao lưu toàn bộ tiến độ 19 học phần vào 1 file JSON duy nhất">📦 Sao lưu All-in-One (19 môn)</button>
         </div>
 
         <!-- Profile quick button -->
@@ -187,6 +197,15 @@
 
           <!-- Right: Compact Utility Actions -->
           <div class="flex items-center gap-1.5 shrink-0">
+            <!-- Font Family Selector -->
+            <select id="appFontFamilySelect" class="app-font-family-select app-select hidden md:inline-block px-2 py-1 text-[11px] font-semibold max-w-[144px]" onchange="setAppFontFamily(this.value)" aria-label="Chọn phông chữ hiển thị" title="Chọn phông chữ đọc bài (IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math)">
+              <option value="default">✒️ Mặc định</option>
+              <option value="ibm_plex">IBM Plex Sans</option>
+              <option value="inter">Inter</option>
+              <option value="source_sans">Source Sans 3</option>
+              <option value="source_serif">Source Serif 4</option>
+              <option value="stix_math">STIX Two Math</option>
+            </select>
             <!-- Font Scale A- / A+ -->
             <div class="hidden md:inline-flex items-center rounded-lg border border-slate-200 bg-white overflow-hidden text-[11px] font-bold">
               <button type="button" onclick="adjustFontScale(-8)" class="px-2 py-1.5 hover:bg-slate-100 text-slate-700 transition" title="Giảm cỡ chữ">A-</button>
@@ -255,6 +274,7 @@
               <button type="button" onclick="closeTopBarYearCourses()" class="px-2 py-0.5 rounded-md text-[11px] font-semibold text-slate-500 hover:text-slate-800 hover:bg-slate-200 transition">✕ Thu gọn</button>
             </div>
             <div id="topBarCoursesListWrapper" class="flex flex-wrap items-center gap-1.5">
+              <button type="button" id="quickCourseBtn-s12_nguyen_tu_phan_tu_te_bao" data-course-year="Y1" onclick="switchActiveCourse('s12_nguyen_tu_phan_tu_te_bao')" class="hidden"><span>⚛️</span><span>S1.2 Nguyên tử, PT &amp; TB (669 câu)</span></button>
               <button type="button" id="quickCourseBtn-s22_ntmd" data-course-year="Y2" onclick="switchActiveCourse('s22_ntmd')" class="hidden"><span>🦠</span><span>S2.2 NT-MD (429 câu)</span></button>
               <button type="button" id="quickCourseBtn-s28_than_kinh_hanh_vi" data-course-year="Y3" onclick="switchActiveCourse('s28_than_kinh_hanh_vi')" class="hidden"><span>🧠</span><span>S2.8 Thần kinh - Hành vi (412 câu)</span></button>
               <button type="button" id="quickCourseBtn-s211_sinh_duc_sinh_san" data-course-year="Y3" onclick="switchActiveCourse('s211_sinh_duc_sinh_san')" class="hidden"><span>🤰</span><span>S2.11 Sinh dục - Sinh sản (288 câu)</span></button>
@@ -336,13 +356,21 @@
           <!-- Collapsible Extra Stats & Quick Save Bar on Small Mobile -->
           <div id="mobileExtraStatsBar" class="hidden sm:hidden mt-2.5 pt-2.5 border-t border-slate-100 space-y-2">
             <div class="flex flex-wrap items-center gap-2 text-[11px]">
+              <select class="app-font-family-select app-select px-2 py-1 text-[11px] font-semibold" onchange="setAppFontFamily(this.value)" aria-label="Chọn phông chữ hiển thị">
+                <option value="default">✒️ Mặc định</option>
+                <option value="ibm_plex">IBM Plex Sans</option>
+                <option value="inter">Inter</option>
+                <option value="source_sans">Source Sans 3</option>
+                <option value="source_serif">Source Serif 4</option>
+                <option value="stix_math">STIX Two Math</option>
+              </select>
               <button type="button" onclick="adjustFontScale(-8)" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-bold">A-</button>
               <button type="button" onclick="adjustFontScale(8)" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-bold">A+</button>
               <button type="button" onclick="toggleZenMode()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">🧘 Focus</button>
               <button type="button" onclick="openStemPenaltySettingsModal()" class="px-2 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-800 font-semibold">⚖️ Mức phạt</button>
               <button type="button" onclick="saveCurrentStudySession()" class="px-2.5 py-1 rounded-lg bg-teal-700 text-white font-semibold">💾 Lưu Session</button>
               <button type="button" onclick="triggerImportSessionFile()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">📥 Nhập</button>
-              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-2 py-1 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-semibold">📦 Backup 18 môn</button>
+              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-2 py-1 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-semibold">📦 Backup 19 môn</button>
             </div>
           </div>
         </div>
@@ -448,7 +476,7 @@
                 <select id="examPresetSelect" onchange="updateExamPresetSettings()" class="app-select w-full px-3 py-2.5 text-sm font-medium">
                   <option value="standard37">Đề chuẩn ĐHYHN: 37 câu ngẫu nhiên (30 phút)</option>
                   <option value="quick20">Đề phản xạ nhanh: 20 câu ngẫu nhiên (15 phút)</option>
-                  <option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y2/Y3/Y5)</option>
+                  <option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y1/Y2/Y3/Y5)</option>
                   <option value="part1">Trọn bộ Phần I: Chủ đề bệnh học</option>
                   <option value="part2">Trọn bộ Phần II: Đề chương trình cũ</option>
                   <option value="part3">Trọn bộ Phần III: Review Phân hiệu</option>
@@ -482,6 +510,7 @@
                 </div>
               </div>
               <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" onclick="selectCrossCourseQuickGroup('Y1')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Năm Y1 (1 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('Y3')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Toàn khối Y3 (2 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('Y5')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Toàn khối Y5 (15 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('s312')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Khối S3.12 Chuyên khoa lẻ (8 môn)</button>
@@ -696,14 +725,14 @@
              VIEW 4: ANALYTICS & SESSION SUMMARY
              ================================================================= -->
         <section id="view-analytics" class="view-panel hidden space-y-5">
-          <!-- Cross-Course 18-Module Analytics & Study Streak -->
+          <!-- Cross-Course 19-Module Analytics & Study Streak -->
           <div class="app-card p-4 sm:p-5 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2.5 border-b border-slate-100 pb-3">
               <div>
-                <h3 class="text-base font-extrabold text-slate-900">🌐 Bức tranh Tổng hợp Toàn khóa (18 Học phần Y2–Y5)</h3>
+                <h3 class="text-base font-extrabold text-slate-900">🌐 Bức tranh Tổng hợp Toàn khóa (19 Học phần Y1–Y5)</h3>
                 <p class="text-xs text-slate-500 mt-0.5">Theo dõi tiến độ xuyên suốt các năm học, chuỗi ngày học liên tục và số câu đến hạn SRS.</p>
               </div>
-              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition">📦 Sao lưu Toàn bộ 18 Môn (.json)</button>
+              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition">📦 Sao lưu Toàn bộ 19 Môn (.json)</button>
             </div>
             <div id="anaCrossCourseOverviewContainer" class="space-y-3.5"></div>
           </div>
@@ -1469,10 +1498,10 @@ const DEFAULT_SUBJECT_CONFIG = {
           <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
             <span class="font-bold text-slate-700">Copyright © 2026 CorruptedP</span>
             <span class="text-slate-300">•</span>
-            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.3.2</span>
+            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.3.3</span>
           </div>
           <div class="text-[11px] text-slate-400 text-center sm:text-right">
-            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 18 Học phần (3.327 câu hỏi)
+            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 19 Học phần (3.996 câu hỏi)
           </div>
         </div>
       </footer>
@@ -1852,7 +1881,7 @@ function doGet(e) {
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-teal-500/25 text-teal-200 border border-teal-400/30">Y1 – Y6</span>
-              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.3.2</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.3.3</span>
             </div>
             <h2 class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 truncate">Chọn học phần cần ôn luyện</h2>
           </div>
@@ -1863,7 +1892,7 @@ function doGet(e) {
       <!-- Single-Row Scrollable Year Tabs (Y1 - Y6 only) -->
       <div class="px-3.5 py-2.5 sm:px-5 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2 shrink-0">
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="courseHubYearTabs">
-          <button type="button" onclick="renderCourseHubCards('Y1')" data-year="Y1" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y1</button>
+          <button type="button" onclick="renderCourseHubCards('Y1')" data-year="Y1" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y1 (1)</button>
           <button type="button" onclick="renderCourseHubCards('Y2')" data-year="Y2" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y2 (1)</button>
           <button type="button" onclick="renderCourseHubCards('Y3')" data-year="Y3" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y3 (2)</button>
           <button type="button" onclick="renderCourseHubCards('Y4')" data-year="Y4" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y4</button>
@@ -1885,7 +1914,7 @@ function doGet(e) {
           <span>Hiện khi mở web</span>
         </label>
         <div class="flex items-center gap-2 ml-auto">
-          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.3.2 • © 2026 CorruptedP</span>
+          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.3.3 • © 2026 CorruptedP</span>
           <button type="button" onclick="openSubjectConfigModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-semibold text-xs">⚙️ Tùy chỉnh</button>
           <button type="button" onclick="closeCourseHubModal()" class="px-3.5 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs">Tiếp tục ôn →</button>
         </div>
@@ -1918,8 +1947,9 @@ function doGet(e) {
   <!-- Floating Exit Button for Focus / Zen Mode -->
   <button type="button" id="zenModeExitFloatingBtn" onclick="toggleZenMode(false)" class="hidden fixed bottom-5 left-5 z-40 px-3.5 py-2 rounded-full bg-slate-900/90 hover:bg-slate-900 text-white text-xs font-bold shadow-lg border border-white/15 transition">✕ Thoát Focus (Z)</button>
 
-  <!-- Course Data Registry & 18 Modules -->
+  <!-- Course Data Registry & 19 Modules -->
   <script src="data/courses-init.js"></script>
+  <script src="data/courses/s12_nguyen_tu_phan_tu_te_bao.js"></script>
   <script src="data/courses/s22_ntmd.js"></script>
   <script src="data/courses/s28_than_kinh_hanh_vi.js"></script>
   <script src="data/courses/s211_sinh_duc_sinh_san.js"></script>

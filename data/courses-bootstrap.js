@@ -16,6 +16,7 @@ try {
 } catch (e) {}
 
 const COURSE_SCRIPT_MANIFEST = {
+  s12_nguyen_tu_phan_tu_te_bao: 'data/courses/s12_nguyen_tu_phan_tu_te_bao.js',
   s22_ntmd: 'data/courses/s22_ntmd.js',
   s28_than_kinh_hanh_vi: 'data/courses/s28_than_kinh_hanh_vi.js',
   s211_sinh_duc_sinh_san: 'data/courses/s211_sinh_duc_sinh_san.js',

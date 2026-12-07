@@ -715,11 +715,21 @@ function populateTopicDropdowns() {
 const STUDY_DISPLAY_PREFS_KEY = 'hmu_study_display_prefs_v1';
 const STUDY_ACTIVITY_DATES_KEY = 'hmu_study_activity_dates_v1';
 
+const APP_FONT_OPTIONS = {
+  default: 'Plus Jakarta Sans (Mặc định)',
+  ibm_plex: 'IBM Plex Sans',
+  inter: 'Inter',
+  source_sans: 'Source Sans 3',
+  source_serif: 'Source Serif 4',
+  stix_math: 'STIX Two Math'
+};
+
 let studyDisplayPrefs = {
   autoShowExplanation: true, // Tự động mở khung đáp án/giải thích khi chọn phương án
   answerDisplayMode: 'full', // 'full' | 'brief' | 'answer_only'
   activeRecallMask: false,   // Ẩn tạm đáp án đã làm từ trước để tự luyện lại
   fontScale: 100,            // 85..124 (%)
+  fontFamily: 'default',     // 'default' | 'ibm_plex' | 'inter' | 'source_sans' | 'source_serif' | 'stix_math'
   zenMode: false             // Chế độ Đọc tập trung (Focus Mode)
 };
 
@@ -732,9 +742,11 @@ function initStudyDisplayPrefs() {
       if (['full', 'brief', 'answer_only'].includes(parsed.answerDisplayMode)) studyDisplayPrefs.answerDisplayMode = parsed.answerDisplayMode;
       if (typeof parsed.activeRecallMask === 'boolean') studyDisplayPrefs.activeRecallMask = parsed.activeRecallMask;
       if (typeof parsed.fontScale === 'number' && parsed.fontScale >= 85 && parsed.fontScale <= 125) studyDisplayPrefs.fontScale = parsed.fontScale;
+      if (parsed.fontFamily && APP_FONT_OPTIONS[parsed.fontFamily]) studyDisplayPrefs.fontFamily = parsed.fontFamily;
     }
   } catch (e) {}
   applyFontScaleUI();
+  applyFontFamilyUI();
   syncStudyDisplayPrefsUI();
 }
 
@@ -744,9 +756,27 @@ function saveStudyDisplayPrefs() {
       autoShowExplanation: studyDisplayPrefs.autoShowExplanation,
       answerDisplayMode: studyDisplayPrefs.answerDisplayMode,
       activeRecallMask: studyDisplayPrefs.activeRecallMask,
-      fontScale: studyDisplayPrefs.fontScale
+      fontScale: studyDisplayPrefs.fontScale,
+      fontFamily: studyDisplayPrefs.fontFamily
     }));
   } catch (e) {}
+}
+
+function applyFontFamilyUI() {
+  const key = APP_FONT_OPTIONS[studyDisplayPrefs.fontFamily] ? studyDisplayPrefs.fontFamily : 'default';
+  studyDisplayPrefs.fontFamily = key;
+  document.documentElement.setAttribute('data-font', key);
+  document.querySelectorAll('.app-font-family-select').forEach(sel => {
+    sel.value = key;
+  });
+}
+
+function setAppFontFamily(fontKey) {
+  if (!APP_FONT_OPTIONS[fontKey]) return;
+  studyDisplayPrefs.fontFamily = fontKey;
+  applyFontFamilyUI();
+  saveStudyDisplayPrefs();
+  showToast('✒️ Đã chuyển phông chữ: ' + APP_FONT_OPTIONS[fontKey]);
 }
 
 function applyFontScaleUI() {

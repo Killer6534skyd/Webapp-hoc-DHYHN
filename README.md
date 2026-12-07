@@ -1,6 +1,6 @@
 # Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)
 
-Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.3.2** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
+Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.3.3** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
 
 Dùng thử tại:
 - **Vercel:** https://tewnpuck.vercel.app/
@@ -17,11 +17,12 @@ webapp-hoc-dhyhn/
 │   └── workflows/
 │       └── deploy-pages.yml          # Tự động kiểm tra & xuất bản lên GitHub Pages
 ├── styles/
-│   └── main.css                      # CSS tùy chỉnh (ngoài Tailwind CDN)
+│   └── main.css                      # CSS tùy chỉnh & 6 cấu hình phông chữ (IBM Plex, Inter, Source Sans/Serif, STIX Two Math)
 ├── data/
 │   ├── courses-init.js               # Khởi tạo COURSE_BANKS_DATA
 │   ├── courses-bootstrap.js          # Nạp khóa học tự tạo từ localStorage & hydrate dữ liệu
-│   └── courses/                      # 18 file dữ liệu riêng biệt (Y2, Y3, Y5)
+│   └── courses/                      # 19 file dữ liệu riêng biệt (Y1, Y2, Y3, Y5)
+│       ├── s12_nguyen_tu_phan_tu_te_bao.js
 │       ├── s22_ntmd.js
 │       ├── s28_than_kinh_hanh_vi.js
 │       ├── s211_sinh_duc_sinh_san.js
@@ -29,11 +30,11 @@ webapp-hoc-dhyhn/
 │       ├── s37_s38_ung_thu.js
 │       └── ... (13 học phần khác)
 ├── js/
-│   ├── state.js                      # State toàn cục, SRS SM-2, định dạng văn bản y khoa, Focus/Font scale
+│   ├── state.js                      # State toàn cục, SRS SM-2, định dạng văn bản y khoa, Focus/Font selector & scale
 │   ├── study.js                      # Chế độ Ôn tập, 3 mức hiển thị đáp án, Active Recall, Quick Filter Chips
 │   ├── exam.js                       # Thi thử tính giờ, giữ nguyên cụm Case, Liên môn, gạch bỏ phương án nhiễu
 │   ├── flashcard.js                  # Chế độ Flashcard 3D tích hợp lịch ôn SRS
-│   ├── analytics.js                  # Dashboard 18 học phần, Study Streak, sao lưu All-in-One, phím tắt
+│   ├── analytics.js                  # Dashboard 19 học phần, Study Streak, sao lưu All-in-One, phím tắt
 │   ├── profiles-cloud.js             # Đa profile, đồng bộ Google/Microsoft & Apps Script
 │   ├── question-manager.js           # Quản lý câu hỏi, media, case thân chung, Errata Patch & chống trùng lặp
 │   ├── annotations.js                # Bôi đậm (highlight) & ghi chú (comment) trực tiếp trên văn bản
@@ -41,7 +42,7 @@ webapp-hoc-dhyhn/
 │   ├── course-hub.js                 # Quản lý danh sách học phần, đổi môn, tạo môn mới, prompt AI
 │   └── init.js                       # Khởi chạy ứng dụng khi tải trang (DOMContentLoaded)
 └── scripts/
-    ├── validate-project.js           # Kiểm tra cú pháp JS & tính toàn vẹn 18 học phần (3.327 câu)
+    ├── validate-project.js           # Kiểm tra cú pháp JS & tính toàn vẹn 19 học phần (3.996 câu)
     └── build-single-html.py          # Đóng gói lại thành 1 file HTML duy nhất trong dist/
 ```
 
@@ -54,7 +55,7 @@ webapp-hoc-dhyhn/
   ```
   Sau đó mở trình duyệt tại `http://localhost:8080`.
 
-- **Kiểm tra lỗi cú pháp & dữ liệu toàn bộ 18 học phần:**
+- **Kiểm tra lỗi cú pháp & dữ liệu toàn bộ 19 học phần:**
   ```bash
   npm run check
   ```

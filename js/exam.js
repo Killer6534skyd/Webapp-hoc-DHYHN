@@ -61,6 +61,7 @@ function selectCrossCourseQuickGroup(groupKey) {
     const yr = cb.getAttribute('data-year');
     if (groupKey === 'none') cb.checked = false;
     else if (groupKey === 'all') cb.checked = true;
+    else if (groupKey === 'Y1') cb.checked = (yr === 'Y1');
     else if (groupKey === 'Y3') cb.checked = (yr === 'Y3');
     else if (groupKey === 'Y5') cb.checked = (yr === 'Y5');
     else if (groupKey === 's312') cb.checked = cid.startsWith('s312_');

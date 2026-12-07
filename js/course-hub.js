@@ -121,7 +121,7 @@ function rebuildCourseSpecificDropdowns() {
     examPresetSel.innerHTML =
       '<option value="standard37">' + escapeHtml(stdLabel) + '</option>' +
       '<option value="quick20">Đề phản xạ nhanh: 20 câu ngẫu nhiên (15 phút)</option>' +
-      '<option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y2/Y3/Y5)</option>' +
+      '<option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y1/Y2/Y3/Y5)</option>' +
       partPresetsHtml +
       '<option value="topic">Thi theo Chuyên đề / Chủ đề tự chọn</option>' +
       '<option value="wrong_only">Đề ôn tập các câu từng làm sai / SRS / Đánh dấu ⭐</option>' +
@@ -179,7 +179,7 @@ function updateTopBarYearDrawerUI() {
       yBtn.className = 'year-pill-btn px-2.5 py-1 rounded-lg text-xs font-extrabold transition whitespace-nowrap bg-teal-700 text-white shadow-xs';
     } else if (isCourseYear) {
       yBtn.className = 'year-pill-btn px-2.5 py-1 rounded-lg text-xs font-extrabold transition whitespace-nowrap bg-teal-50 text-teal-800 border border-teal-300';
-    } else if (yr === 'Y2' || yr === 'Y3' || yr === 'Y5') {
+    } else if (yr === 'Y1' || yr === 'Y2' || yr === 'Y3' || yr === 'Y5') {
       yBtn.className = 'year-pill-btn px-2.5 py-1 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200';
     } else {
       yBtn.className = 'year-pill-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition whitespace-nowrap text-slate-500 hover:bg-slate-100 hover:text-slate-800';
@@ -407,7 +407,7 @@ function renderCourseHubCards(filterYear) {
     const yr = btn.getAttribute('data-year');
     if (yr === currentHubFilterYear) {
       btn.className = 'hub-year-tab px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-extrabold transition whitespace-nowrap bg-teal-700 text-white shadow-xs';
-    } else if (yr === 'Y2' || yr === 'Y3' || yr === 'Y5') {
+    } else if (yr === 'Y1' || yr === 'Y2' || yr === 'Y3' || yr === 'Y5') {
       btn.className = 'hub-year-tab px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition whitespace-nowrap bg-white hover:bg-teal-50 text-slate-800 border border-slate-200 hover:border-teal-300';
     } else {
       btn.className = 'hub-year-tab px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold transition whitespace-nowrap bg-white hover:bg-slate-100 text-slate-500 border border-slate-200';
@@ -425,8 +425,9 @@ function renderCourseHubCards(filterYear) {
       '<div class="col-span-full bg-white rounded-2xl border border-dashed border-slate-300 p-6 text-center space-y-2.5">' +
         '<div class="text-2xl">📂</div>' +
         '<h3 class="text-sm sm:text-base font-extrabold text-slate-900">Năm học ' + escapeHtml(currentHubFilterYear) + ' hiện chưa có học phần mặc định</h3>' +
-        '<p class="text-xs text-slate-500 max-w-md mx-auto">Các học phần có sẵn nằm ở <strong>Năm Y2 (1 môn)</strong>, <strong>Năm Y3 (2 môn)</strong> và <strong>Năm Y5 (15 môn)</strong>. Bạn có thể chuyển nhanh hoặc tạo học phần mới.</p>' +
+        '<p class="text-xs text-slate-500 max-w-md mx-auto">Các học phần có sẵn nằm ở <strong>Năm Y1 (1 môn)</strong>, <strong>Năm Y2 (1 môn)</strong>, <strong>Năm Y3 (2 môn)</strong> và <strong>Năm Y5 (15 môn)</strong>. Bạn có thể chuyển nhanh hoặc tạo học phần mới.</p>' +
         '<div class="flex flex-wrap items-center justify-center gap-2 pt-1">' +
+          '<button type="button" onclick="renderCourseHubCards(\'Y1\')" class="px-3.5 py-1.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold">Mở Năm Y1 (1 môn)</button>' +
           '<button type="button" onclick="renderCourseHubCards(\'Y2\')" class="px-3.5 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold">Mở Năm Y2 (1 môn)</button>' +
           '<button type="button" onclick="renderCourseHubCards(\'Y3\')" class="px-3.5 py-1.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-bold">Mở Năm Y3 (2 môn)</button>' +
           '<button type="button" onclick="renderCourseHubCards(\'Y5\')" class="px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold">Mở Năm Y5 (15 môn)</button>' +
@@ -439,9 +440,11 @@ function renderCourseHubCards(filterYear) {
   container.innerHTML = filtered.map(c => {
     const st = getCourseProgressSummary(c);
     const isCurrent = c.id === activeCourseId;
-    const yearBadgeClass = c.year === 'Y2'
-      ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-      : (c.year === 'Y5' ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-sky-50 text-sky-800 border-sky-200');
+    const yearBadgeClass = c.year === 'Y1'
+      ? 'bg-cyan-50 text-cyan-800 border-cyan-200'
+      : (c.year === 'Y2'
+        ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+        : (c.year === 'Y5' ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-sky-50 text-sky-800 border-sky-200'));
 
     return '<div class="rounded-2xl border ' + (isCurrent ? 'border-teal-600 bg-teal-50/40 ring-2 ring-teal-500/20' : 'border-slate-200 bg-white hover:border-teal-400 hover:shadow-sm') + ' p-3.5 sm:p-4 flex flex-col justify-between space-y-3 transition">' +
       '<div class="space-y-2.5">' +

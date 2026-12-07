@@ -25,6 +25,26 @@
   --sidebar-width: 252px;
   --sidebar-collapsed-width: 72px;
   --topbar-height: 58px;
+  --app-font-family: 'Plus Jakarta Sans', 'Inter', 'STIX Two Math', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+[data-font="default"] {
+  --app-font-family: 'Plus Jakarta Sans', 'Inter', 'STIX Two Math', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+[data-font="ibm_plex"] {
+  --app-font-family: 'IBM Plex Sans', 'STIX Two Math', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+[data-font="inter"] {
+  --app-font-family: 'Inter', 'STIX Two Math', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+[data-font="source_sans"] {
+  --app-font-family: 'Source Sans 3', 'STIX Two Math', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+[data-font="source_serif"] {
+  --app-font-family: 'Source Serif 4', 'STIX Two Math', Georgia, 'Times New Roman', serif;
+}
+[data-font="stix_math"] {
+  --app-font-family: 'STIX Two Math', 'Source Serif 4', Georgia, serif;
 }
 
 [data-theme="dark"] {
@@ -59,7 +79,7 @@ html {
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: var(--app-font-family);
   background-color: var(--app-bg);
   color: var(--app-text);
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";

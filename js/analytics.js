@@ -328,7 +328,7 @@ function openKeyboardShortcutsHelpModal() {
   const footerEl = document.getElementById('customDataModalFooter');
   if (!modal || !titleEl || !bodyEl || !footerEl) return;
 
-  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.3.2)';
+  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.3.3)';
   bodyEl.innerHTML = '<div class="space-y-4 text-xs">' +
     '<div class="p-3 rounded-xl bg-teal-50 border border-teal-200 text-teal-950">' +
       'Sử dụng phím tắt trên bàn phím máy tính giúp tăng tốc độ làm đề, lật Flashcard và tra cứu câu hỏi. Nhấn <kbd class="px-1.5 py-0.5 rounded bg-white border border-teal-300 font-mono font-bold">?</kbd> bất kỳ lúc nào để mở bảng này.' +
@@ -367,7 +367,7 @@ function openKeyboardShortcutsHelpModal() {
         '<div class="font-extrabold text-teal-900 text-sm">🌐 Điều hướng Toàn cục</div>' +
         '<ul class="space-y-1.5 text-slate-700">' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Alt + 1..7</kbd>: Chuyển nhanh giữa 7 Tab chức năng</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 18 Học phần (Y1–Y6)</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 19 Học phần (Y1–Y6)</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">L</kbd>: Mở/đóng Tra cứu Xét nghiệm &amp; Thang điểm Lâm sàng</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Z</kbd>: Bật/tắt Chế độ Đọc tập trung (Focus Mode)</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">?</kbd>: Bảng phím tắt • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Esc</kbd>: Đóng hộp thoại / Thoát Focus</li>' +
@@ -607,7 +607,7 @@ function exportAllCoursesFullBackup() {
 
   const payload = {
     format: 'HMU_ALL_COURSES_BACKUP_V1',
-    version: '2.3.2',
+    version: '2.3.3',
     exportedAt: new Date().toLocaleString('vi-VN'),
     activeCourseId: activeCourseId,
     courseCount: includedCourses,
@@ -616,7 +616,7 @@ function exportAllCoursesFullBackup() {
     studyActivityDates: activityDates,
     studyDisplayPrefs: displayPrefs
   };
-  const fname = buildUserExportFilename(userProgress.profile && userProgress.profile.name, 'toan-bo-18-mon');
+  const fname = buildUserExportFilename(userProgress.profile && userProgress.profile.name, 'toan-bo-19-mon');
   downloadJsonObject(payload, fname);
   showToast('📦 Đã xuất sao lưu Toàn bộ Hệ thống (' + includedCourses + ' học phần có dữ liệu)!');
 }
