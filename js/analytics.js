@@ -93,6 +93,7 @@ function renderAnalyticsDashboard() {
   )).join('');
 
   renderCrossCourseAnalyticsSummary();
+  if (typeof renderAnalyticsVisualCharts === 'function') renderAnalyticsVisualCharts();
 }
 
 function renderCrossCourseAnalyticsSummary() {
@@ -328,7 +329,7 @@ function openKeyboardShortcutsHelpModal() {
   const footerEl = document.getElementById('customDataModalFooter');
   if (!modal || !titleEl || !bodyEl || !footerEl) return;
 
-  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.3.3)';
+  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.4.0)';
   bodyEl.innerHTML = '<div class="space-y-4 text-xs">' +
     '<div class="p-3 rounded-xl bg-teal-50 border border-teal-200 text-teal-950">' +
       'Sử dụng phím tắt trên bàn phím máy tính giúp tăng tốc độ làm đề, lật Flashcard và tra cứu câu hỏi. Nhấn <kbd class="px-1.5 py-0.5 rounded bg-white border border-teal-300 font-mono font-bold">?</kbd> bất kỳ lúc nào để mở bảng này.' +
@@ -338,11 +339,9 @@ function openKeyboardShortcutsHelpModal() {
         '<div class="font-extrabold text-teal-900 text-sm">📚 Chế độ Ôn tập &amp; Giải đáp</div>' +
         '<ul class="space-y-1.5 text-slate-700">' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1–4</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">A–D</kbd>: Chọn đáp án cho câu đang xem</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Space</kbd>: Mở phương án A/B/C/D khi đang bật chế độ Ẩn phương án</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">J</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">K</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">→</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">←</kbd>: Chuyển câu tiếp / trước</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Bật/tắt gợi ý lâm sàng câu đang xem</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">E</kbd>: Bật/tắt đáp án &amp; giải thích câu đang xem</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">B</kbd>: Đánh dấu ⭐ lưu câu hỏi đang xem</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">/</kbd>: Nhảy nhanh vào ô tìm kiếm câu hỏi</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Gợi ý • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">E</kbd>: Giải thích • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">B</kbd>: Đánh dấu ⭐ • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">/</kbd>: Tìm trong môn</li>' +
         '</ul>' +
       '</div>' +
       '<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">' +
@@ -351,7 +350,7 @@ function openKeyboardShortcutsHelpModal() {
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">1–4</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">A–D</kbd>: Chọn phương án trả lời</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Chuột phải</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">✕</kbd>: Gạch bỏ phương án nhiễu</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">→</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Enter</kbd> và <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">←</kbd>: Câu tiếp theo / Câu trước</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">F</kbd>: Đặt cờ 🚩 xem lại • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Gợi ý • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">P</kbd>: Tạm dừng</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">F</kbd>: Đặt cờ 🚩 • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">H</kbd>: Gợi ý • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">P</kbd>: Tạm dừng</li>' +
         '</ul>' +
       '</div>' +
       '<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">' +
@@ -366,11 +365,10 @@ function openKeyboardShortcutsHelpModal() {
       '<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">' +
         '<div class="font-extrabold text-teal-900 text-sm">🌐 Điều hướng Toàn cục</div>' +
         '<ul class="space-y-1.5 text-slate-700">' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Ctrl + K</kbd>: Tìm kiếm xuyên toàn bộ 19 Học phần (3.996 câu)</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Alt + 1..7</kbd>: Chuyển nhanh giữa 7 Tab chức năng</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 19 Học phần (Y1–Y6)</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">L</kbd>: Mở/đóng Tra cứu Xét nghiệm &amp; Thang điểm Lâm sàng</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Z</kbd>: Bật/tắt Chế độ Đọc tập trung (Focus Mode)</li>' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">?</kbd>: Bảng phím tắt • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Esc</kbd>: Đóng hộp thoại / Thoát Focus</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 19 Học phần • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">L</kbd>: Tra cứu Lâm sàng</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Z</kbd>: Focus Mode • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">?</kbd>: Phím tắt • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Esc</kbd>: Đóng</li>' +
         '</ul>' +
       '</div>' +
     '</div>' +
@@ -381,7 +379,14 @@ function openKeyboardShortcutsHelpModal() {
 }
 
 document.addEventListener('keydown', function (e) {
+  if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+    e.preventDefault();
+    if (typeof openGlobalSearchModal === 'function') openGlobalSearchModal();
+    return;
+  }
+
   if (e.key === 'Escape') {
+    if (typeof closeGlobalSearchModal === 'function') closeGlobalSearchModal();
     if (typeof closeClinicalDrawer === 'function') closeClinicalDrawer();
     if (typeof closeCustomDataModal === 'function') closeCustomDataModal();
     if (typeof closeAppModal === 'function') closeAppModal();
@@ -450,7 +455,9 @@ document.addEventListener('keydown', function (e) {
       const q = examState.questions[examState.currentIndex];
       if (q && Array.isArray(q.options) && optMap[keyUpper] < q.options.length) {
         e.preventDefault();
-        selectExamOption(optMap[keyUpper]);
+        const dispOrder = typeof getExamDisplayOptionOrder === 'function' ? getExamDisplayOptionOrder(q) : q.options.map((_, i) => i);
+        const targetOrig = dispOrder[optMap[keyUpper]];
+        if (typeof targetOrig === 'number') selectExamOption(targetOrig);
       }
     } else if (e.code === 'ArrowRight' || e.code === 'Enter') {
       e.preventDefault();
@@ -496,10 +503,17 @@ document.addEventListener('keydown', function (e) {
     const active = getActiveStudyCardQuestion();
     if (!active || !active.q) return;
     const q = active.q;
-    const optMap = { '1': 0, '2': 1, '3': 2, '4': 3, 'A': 0, 'B': 1, 'C': 2, 'D': 3 };
+    if (e.code === 'Space' && studyDisplayPrefs && studyDisplayPrefs.stemFirstMode && !studyStemOptionsRevealed[q.id]) {
+      e.preventDefault();
+      if (typeof revealStudyStemOptions === 'function') revealStudyStemOptions(q.id);
+      return;
+    }
+    const optMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, 'A': 0, 'B': 1, 'C': 2, 'D': 3, 'E': 4 };
     if (optMap.hasOwnProperty(keyUpper) && Array.isArray(q.options) && optMap[keyUpper] < q.options.length) {
       e.preventDefault();
-      selectStudyAnswer(q.id, optMap[keyUpper]);
+      const dispOrder = typeof getStudyDisplayOptionOrder === 'function' ? getStudyDisplayOptionOrder(q) : q.options.map((_, i) => i);
+      const targetOrig = dispOrder[optMap[keyUpper]];
+      if (typeof targetOrig === 'number') selectStudyAnswer(q.id, targetOrig);
     } else if (keyUpper === 'H') {
       e.preventDefault();
       toggleStudyHint(q.id);
@@ -607,7 +621,7 @@ function exportAllCoursesFullBackup() {
 
   const payload = {
     format: 'HMU_ALL_COURSES_BACKUP_V1',
-    version: '2.3.3',
+    version: '2.4.0',
     exportedAt: new Date().toLocaleString('vi-VN'),
     activeCourseId: activeCourseId,
     courseCount: includedCourses,
@@ -852,6 +866,8 @@ function saveUserProfile() {
   const stIdVal = (document.getElementById('userStudentIdInput').value || '').trim() || 'K119 - Bác sĩ Đa khoa';
   const targetVal = parseFloat(document.getElementById('userTargetScoreInput').value) || 8.5;
   const dateVal = document.getElementById('userExamDateInput').value || '';
+  const dailyInp = document.getElementById('userDailyTargetInput');
+  const dailyOverride = dailyInp ? Math.max(0, parseInt(dailyInp.value, 10) || 0) : (userProgress.profile && userProgress.profile.dailyTargetOverride) || 0;
   const noteVal = (document.getElementById('userGoalNoteInput').value || '').trim();
 
   userProgress.profile = {
@@ -859,10 +875,12 @@ function saveUserProfile() {
     studentId: stIdVal,
     targetScore: Math.min(10, Math.max(1, targetVal)),
     examDate: dateVal,
+    dailyTargetOverride: dailyOverride,
     goalNote: noteVal
   };
   saveProgress();
   renderUserProfileAndAdvisor();
+  if (typeof updateDailyQuotaTelemetryUI === 'function') updateDailyQuotaTelemetryUI();
   showToast('Đã cập nhật hồ sơ người học!');
 }
 
@@ -872,6 +890,7 @@ function renderUserProfileAndAdvisor() {
     studentId: 'K119 - Bác sĩ Đa khoa',
     targetScore: 8.5,
     examDate: '2026-11-15',
+    dailyTargetOverride: 0,
     goalNote: ''
   };
 
@@ -879,12 +898,15 @@ function renderUserProfileAndAdvisor() {
   const idInp = document.getElementById('userStudentIdInput');
   const targetInp = document.getElementById('userTargetScoreInput');
   const dateInp = document.getElementById('userExamDateInput');
+  const dailyInp = document.getElementById('userDailyTargetInput');
   const noteInp = document.getElementById('userGoalNoteInput');
   if (nameInp) nameInp.value = prof.name || '';
   if (idInp) idInp.value = prof.studentId || '';
   if (targetInp) targetInp.value = prof.targetScore || 8.5;
   if (dateInp) dateInp.value = prof.examDate || '';
+  if (dailyInp) dailyInp.value = prof.dailyTargetOverride > 0 ? prof.dailyTargetOverride : '';
   if (noteInp) noteInp.value = prof.goalNote || '';
+  if (typeof renderErrorTagsProfileWidget === 'function') renderErrorTagsProfileWidget();
 
   const initials = (prof.name || 'BS').split(' ').filter(Boolean).slice(-2).map(w => w[0].toUpperCase()).join('') || 'BS';
   document.getElementById('userAvatarInitials').textContent = initials;

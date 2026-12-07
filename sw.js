@@ -1,4 +1,4 @@
-const CACHE_NAME = 'webapp-hoc-dhyhn-v2.3.3';
+const CACHE_NAME = 'webapp-hoc-dhyhn-v2.4.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -16,6 +16,7 @@ const CORE_ASSETS = [
   './js/question-manager.js',
   './js/annotations.js',
   './js/clinical-tools.js',
+  './js/pro-tools.js',
   './js/course-hub.js',
   './js/init.js'
 ];

@@ -24,12 +24,15 @@ let userProgress = {
   bookmarks: {},
   flashcards: {},
   srsMap: {},
+  errorTags: {},
+  pinnedHighYield: {},
   sessions: [],
   profile: {
     name: 'Sinh viên Y khoa ĐHYHN',
     studentId: 'K119 - Bác sĩ Đa khoa',
     targetScore: 8.5,
     examDate: '2026-11-15',
+    dailyTargetOverride: 0,
     goalNote: 'Nắm vững triệu chứng, cận lâm sàng và phác đồ Bộ Y tế cho 11 chủ đề Truyền nhiễm.'
   },
   customQuestions: [],
@@ -72,6 +75,9 @@ let showAllExplanations = false;
 let studyHintOpen = {};
 let studyExpOpen = {};
 let studyFullExpExpanded = {};
+let studyStemOptionsRevealed = {};
+let studyOptionOrderCache = {};
+let recentViewedQuestions = [];
 let activeRecallSessionAnswers = {};
 let globalSessionSeconds = 0;
 let globalTimerInterval = null;
@@ -80,9 +86,11 @@ let fcCurrentIndex = 0;
 let fcIsFlipped = false;
 let fcHintVisible = false;
 let fcBackFullExpanded = false;
+let fcClozeMode = false;
 let examState = {
   active: false, paused: false, submitted: false, title: '', questions: [],
   currentIndex: 0, userAnswers: {}, flagged: {}, hintsShown: {}, eliminated: {},
+  confidence: {}, questionTimeSec: {}, optionOrders: {}, shuffleOptions: false,
   allowHints: true, isCrossCourse: false,
   durationSec: 1800, remainingSec: 1800, elapsedSec: 0, timerId: null, reviewFilter: 'all'
 };
@@ -98,6 +106,8 @@ function loadProgress() {
       userProgress.bookmarks = parsed.bookmarks || {};
       userProgress.flashcards = parsed.flashcards || {};
       userProgress.srsMap = (parsed.srsMap && typeof parsed.srsMap === 'object') ? parsed.srsMap : {};
+      userProgress.errorTags = (parsed.errorTags && typeof parsed.errorTags === 'object') ? parsed.errorTags : {};
+      userProgress.pinnedHighYield = (parsed.pinnedHighYield && typeof parsed.pinnedHighYield === 'object') ? parsed.pinnedHighYield : {};
       userProgress.sessions = Array.isArray(parsed.sessions) ? parsed.sessions : [];
       if (parsed.profile && typeof parsed.profile === 'object') {
         userProgress.profile = Object.assign({}, userProgress.profile, parsed.profile);
@@ -724,12 +734,17 @@ const APP_FONT_OPTIONS = {
   stix_math: 'STIX Two Math'
 };
 
+const STUDY_DAILY_COUNTS_KEY = 'hmu_daily_answered_counts_v1';
+
 let studyDisplayPrefs = {
   autoShowExplanation: true, // Tự động mở khung đáp án/giải thích khi chọn phương án
   answerDisplayMode: 'full', // 'full' | 'brief' | 'answer_only'
   activeRecallMask: false,   // Ẩn tạm đáp án đã làm từ trước để tự luyện lại
   fontScale: 100,            // 85..124 (%)
   fontFamily: 'default',     // 'default' | 'ibm_plex' | 'inter' | 'source_sans' | 'source_serif' | 'stix_math'
+  density: 'comfortable',    // 'comfortable' | 'compact'
+  shuffleOptions: false,     // Trộn thứ tự phương án thông minh ở Ôn tập
+  stemFirstMode: false,      // Đọc đề ẩn tạm phương án A/B/C/D (Stem-First)
   zenMode: false             // Chế độ Đọc tập trung (Focus Mode)
 };
 
@@ -743,10 +758,14 @@ function initStudyDisplayPrefs() {
       if (typeof parsed.activeRecallMask === 'boolean') studyDisplayPrefs.activeRecallMask = parsed.activeRecallMask;
       if (typeof parsed.fontScale === 'number' && parsed.fontScale >= 85 && parsed.fontScale <= 125) studyDisplayPrefs.fontScale = parsed.fontScale;
       if (parsed.fontFamily && APP_FONT_OPTIONS[parsed.fontFamily]) studyDisplayPrefs.fontFamily = parsed.fontFamily;
+      if (['comfortable', 'compact'].includes(parsed.density)) studyDisplayPrefs.density = parsed.density;
+      if (typeof parsed.shuffleOptions === 'boolean') studyDisplayPrefs.shuffleOptions = parsed.shuffleOptions;
+      if (typeof parsed.stemFirstMode === 'boolean') studyDisplayPrefs.stemFirstMode = parsed.stemFirstMode;
     }
   } catch (e) {}
   applyFontScaleUI();
   applyFontFamilyUI();
+  applyDensityUI();
   syncStudyDisplayPrefsUI();
 }
 
@@ -757,9 +776,234 @@ function saveStudyDisplayPrefs() {
       answerDisplayMode: studyDisplayPrefs.answerDisplayMode,
       activeRecallMask: studyDisplayPrefs.activeRecallMask,
       fontScale: studyDisplayPrefs.fontScale,
-      fontFamily: studyDisplayPrefs.fontFamily
+      fontFamily: studyDisplayPrefs.fontFamily,
+      density: studyDisplayPrefs.density,
+      shuffleOptions: studyDisplayPrefs.shuffleOptions,
+      stemFirstMode: studyDisplayPrefs.stemFirstMode
     }));
   } catch (e) {}
+}
+
+function applyDensityUI() {
+  const mode = studyDisplayPrefs.density === 'compact' ? 'compact' : 'comfortable';
+  studyDisplayPrefs.density = mode;
+  document.documentElement.setAttribute('data-density', mode);
+  document.querySelectorAll('.density-toggle-btn').forEach(btn => {
+    btn.classList.toggle('bg-teal-700', mode === 'compact');
+    btn.classList.toggle('text-white', mode === 'compact');
+    btn.classList.toggle('border-teal-700', mode === 'compact');
+    const lbl = btn.querySelector('.density-toggle-label');
+    if (lbl) lbl.textContent = mode === 'compact' ? 'Gọn' : 'Thoáng';
+  });
+}
+
+function toggleDensityMode() {
+  studyDisplayPrefs.density = studyDisplayPrefs.density === 'compact' ? 'comfortable' : 'compact';
+  applyDensityUI();
+  saveStudyDisplayPrefs();
+  showToast(studyDisplayPrefs.density === 'compact'
+    ? '📐 Đã chuyển Mật độ Gọn nhẹ (Compact) — xem nhiều câu hỏi hơn cùng lúc'
+    : '📐 Đã chuyển Mật độ Thoáng rộng (Comfortable)');
+}
+
+function toggleStudyShuffleOptions() {
+  studyDisplayPrefs.shuffleOptions = !studyDisplayPrefs.shuffleOptions;
+  studyOptionOrderCache = {};
+  saveStudyDisplayPrefs();
+  syncStudyDisplayPrefsUI();
+  if (currentTab === 'study' && typeof applyStudyFilters === 'function') applyStudyFilters();
+  showToast(studyDisplayPrefs.shuffleOptions
+    ? '🔀 Đã BẬT Trộn thứ tự phương án thông minh (tự bỏ qua câu "Cả A và B...")'
+    : '📋 Đã TẮT Trộn phương án (hiển thị đúng thứ tự gốc)');
+}
+
+function toggleStemFirstMode() {
+  studyDisplayPrefs.stemFirstMode = !studyDisplayPrefs.stemFirstMode;
+  studyStemOptionsRevealed = {};
+  saveStudyDisplayPrefs();
+  syncStudyDisplayPrefsUI();
+  if (currentTab === 'study' && typeof applyStudyFilters === 'function') applyStudyFilters();
+  showToast(studyDisplayPrefs.stemFirstMode
+    ? '🧠 Đã BẬT Chế độ Đọc Đề Ẩn Phương án — tự suy luận rồi nhấn Space để mở A/B/C/D'
+    : '👁️ Đã TẮT Chế độ Ẩn Phương án');
+}
+
+// =========================================================================
+// v2.4.0 SMART OPTION SHUFFLING (MEDICALLY SAFE ORDER-DEPENDENT GUARD)
+// =========================================================================
+const ORDER_DEPENDENT_OPT_RE = /(cả\s+(a|b|c|d|hai|ba|bốn|2|3|4)|tất\s+cả\s+(các|những|đáp\s+án|ý|phương\s+án)|các\s+(ý|phương\s+án|đáp\s+án)\s+trên|đều\s+(đúng|sai)|không\s+(có\s+)?(ý|phương\s+án|đáp\s+án)\s+nào|chỉ\s+[a-d]\s*[,và]|^[a-e]\s*[,+&]\s*[a-e]\b|\ba\s+và\s+b\b|\bb\s+và\s+c\b|\ba\s+và\s+c\b|\[hiệu\s+đính|phương\s+án\s+[a-d]|câu\s+[a-d]\s+(đúng|sai))/i;
+
+function canShuffleQuestionOptions(q) {
+  if (!q || !Array.isArray(q.options) || q.options.length < 3 || q.options.length > 5) return false;
+  if (/\[Hiệu đính/i.test(String(q.exp || '') + ' ' + String(q.trap_note || ''))) return false;
+  for (let i = 0; i < q.options.length; i++) {
+    const raw = String(q.options[i] || '').replace(/^[A-E]\s*[.)]\s*/i, '').trim();
+    if (ORDER_DEPENDENT_OPT_RE.test(raw)) return false;
+  }
+  return true;
+}
+
+function buildOptionPermutation(q, deterministicSeed) {
+  const n = (q && Array.isArray(q.options)) ? q.options.length : 0;
+  const order = [];
+  for (let i = 0; i < n; i++) order.push(i);
+  if (!canShuffleQuestionOptions(q)) return order;
+  let s = 0;
+  if (typeof deterministicSeed === 'string' && deterministicSeed) {
+    for (let i = 0; i < deterministicSeed.length; i++) {
+      s = ((s * 31) + deterministicSeed.charCodeAt(i)) >>> 0;
+    }
+  } else {
+    s = Math.floor(Math.random() * 1e9) >>> 0;
+  }
+  const nextRand = function () {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    return s / 4294967296;
+  };
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1));
+    const tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+  return order;
+}
+
+function getStudyDisplayOptionOrder(q) {
+  if (!q || !Array.isArray(q.options)) return [];
+  if (!studyDisplayPrefs || !studyDisplayPrefs.shuffleOptions || !canShuffleQuestionOptions(q)) {
+    return q.options.map((_, i) => i);
+  }
+  if (!studyOptionOrderCache[q.id] || studyOptionOrderCache[q.id].length !== q.options.length) {
+    studyOptionOrderCache[q.id] = buildOptionPermutation(q);
+  }
+  return studyOptionOrderCache[q.id];
+}
+
+function relabelOptionPrefix(optText, displayIdx) {
+  const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+  const letter = letters[displayIdx] || String(displayIdx + 1);
+  const str = String(optText || '');
+  if (/^[A-F]\s*[.)]\s+/i.test(str)) {
+    return str.replace(/^[A-F]\s*([.)])\s+/i, letter + '$1 ');
+  }
+  return str;
+}
+
+// =========================================================================
+// v2.4.0 CALCULATION & LONG CASE DETECTORS, ERROR TAGS, PINBOARD, RECENT, QUOTA
+// =========================================================================
+const CALC_QUESTION_RE = /(\b\d+[.,]?\d*\s*(mg|g|kg|ml|l|mmol|mol|meq|mosm|kcal|kj|ui|iu|mmhg|cmh2o|%|ph|°c|k\b|nm|µm|μm|mol\/l|g\/l|mg\/dl|ng\/ml)\b|ΔH|ΔG|ΔS|pKa|pH\s*=|nồng\s+độ|tính\s+(giá\s+trị|tỷ\s+lệ|xác\s+suất|liều|độ|nhiệt|biến\s+thiên|pH|áp\s+suất)|hệ\s+số|nguy\s+cơ\s+tương\s+đối|\b(OR|RR|NNT|PPV|NPV)\s*=)/i;
+
+function isCalculationQuestion(q) {
+  if (!q) return false;
+  return CALC_QUESTION_RE.test(String(q.q || '') + ' ' + String(q.exp || '').slice(0, 260));
+}
+
+function isLongCaseQuestion(q) {
+  if (!q) return false;
+  return (q.stem_id && q.stem_total > 1) || String(q.q || '').length >= 260;
+}
+
+const ERROR_TYPE_META = {
+  misread: { icon: '👀', label: 'Đọc sót từ khóa', desc: 'Bỏ sót KHÔNG / NGOẠI TRỪ / NHẤT hoặc đọc vội đề', tone: 'amber' },
+  number: { icon: '🔢', label: 'Nhầm số liệu / liều', desc: 'Nhớ nhầm ngưỡng xét nghiệm, liều thuốc hoặc công thức', tone: 'sky' },
+  mechanism: { icon: '🧬', label: 'Hổng cơ chế / nền', desc: 'Chưa chắc cơ chế bệnh sinh, hóa sinh hoặc giải phẫu', tone: 'rose' },
+  distractor: { icon: '🤔', label: 'Phân vân 2 đáp án', desc: 'Loại được 2 ý nhưng chọn nhầm phương án bẫy gần đúng', tone: 'indigo' }
+};
+
+function setQuestionErrorTag(qId, tagKey) {
+  if (!userProgress.errorTags || typeof userProgress.errorTags !== 'object') userProgress.errorTags = {};
+  if (!tagKey || userProgress.errorTags[qId] === tagKey) {
+    delete userProgress.errorTags[qId];
+  } else if (ERROR_TYPE_META[tagKey]) {
+    userProgress.errorTags[qId] = tagKey;
+  }
+  saveProgress();
+  if (currentTab === 'study' && typeof rerenderSingleStudyCard === 'function') rerenderSingleStudyCard(qId);
+  if (currentTab === 'exam' && examState && examState.submitted && typeof filterExamReview === 'function') {
+    filterExamReview(examState.reviewFilter || 'all');
+  }
+  if (typeof renderErrorTagsProfileWidget === 'function') renderErrorTagsProfileWidget();
+}
+
+function toggleHighYieldPin(qId) {
+  if (!userProgress.pinnedHighYield || typeof userProgress.pinnedHighYield !== 'object') userProgress.pinnedHighYield = {};
+  if (userProgress.pinnedHighYield[qId]) {
+    delete userProgress.pinnedHighYield[qId];
+    showToast('Đã bỏ ghim khỏi Sổ tay Trước giờ thi');
+  } else {
+    userProgress.pinnedHighYield[qId] = true;
+    showToast('📌 Đã ghim vào Sổ tay Tóm tắt Trước giờ thi!');
+  }
+  saveProgress();
+  if (currentTab === 'study' && typeof rerenderSingleStudyCard === 'function') rerenderSingleStudyCard(qId);
+  if (typeof renderStudyQuickFilterChips === 'function') renderStudyQuickFilterChips();
+}
+
+function recordRecentViewedQuestion(qId) {
+  if (!qId) return;
+  const idx = recentViewedQuestions.indexOf(qId);
+  if (idx !== -1) recentViewedQuestions.splice(idx, 1);
+  recentViewedQuestions.unshift(qId);
+  if (recentViewedQuestions.length > 10) recentViewedQuestions.length = 10;
+  if (typeof renderRecentViewedStrip === 'function') renderRecentViewedStrip();
+}
+
+function recordDailyAnsweredProgress(delta) {
+  const inc = Number(delta) || 1;
+  try {
+    const today = getLocalDateKey();
+    const raw = localStorage.getItem(STUDY_DAILY_COUNTS_KEY);
+    const map = raw ? JSON.parse(raw) : {};
+    map[today] = (Number(map[today]) || 0) + inc;
+    const keys = Object.keys(map).sort();
+    if (keys.length > 90) {
+      keys.slice(0, keys.length - 90).forEach(k => { delete map[k]; });
+    }
+    localStorage.setItem(STUDY_DAILY_COUNTS_KEY, JSON.stringify(map));
+  } catch (e) {}
+  if (typeof updateDailyQuotaTelemetryUI === 'function') updateDailyQuotaTelemetryUI();
+}
+
+function getDailyQuotaInfo() {
+  const today = getLocalDateKey();
+  let doneToday = 0;
+  try {
+    const raw = localStorage.getItem(STUDY_DAILY_COUNTS_KEY);
+    const map = raw ? JSON.parse(raw) : {};
+    doneToday = Number(map[today]) || 0;
+  } catch (e) {}
+
+  let daysLeft = null;
+  const examDateStr = userProgress.profile && userProgress.profile.examDate;
+  if (examDateStr) {
+    const d = new Date(examDateStr + 'T00:00:00');
+    const now = new Date();
+    const todayZero = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    if (!isNaN(d.getTime())) {
+      daysLeft = Math.ceil((d.getTime() - todayZero.getTime()) / (1000 * 60 * 60 * 24));
+    }
+  }
+
+  let unanswered = 0;
+  let dueSrs = 0;
+  for (let i = 0; i < QUESTIONS_BANK.length; i++) {
+    const q = QUESTIONS_BANK[i];
+    if (!userProgress.answers.hasOwnProperty(q.id)) unanswered++;
+    if (isQuestionSrsDue(q.id, q)) dueSrs++;
+  }
+
+  const override = Number(userProgress.profile && userProgress.profile.dailyTargetOverride) || 0;
+  let targetToday = 30;
+  if (override > 0) {
+    targetToday = override;
+  } else if (daysLeft !== null && daysLeft > 0) {
+    targetToday = Math.max(15, Math.min(150, Math.ceil(unanswered / daysLeft) + Math.min(20, dueSrs)));
+  } else if (dueSrs > 0) {
+    targetToday = Math.max(20, Math.min(100, dueSrs + 15));
+  }
+
+  const pct = targetToday > 0 ? Math.min(100, Math.round((doneToday / targetToday) * 100)) : 100;
+  return { doneToday, targetToday, pct, daysLeft, unanswered, dueSrs };
 }
 
 function applyFontFamilyUI() {
@@ -869,6 +1113,28 @@ function syncStudyDisplayPrefsUI() {
     } else {
       recallBtn.className = 'px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition';
       recallBtn.textContent = '🧠 Active Recall';
+    }
+  }
+
+  const shufBtn = document.getElementById('btnToggleStudyShuffleOpts');
+  if (shufBtn) {
+    if (studyDisplayPrefs.shuffleOptions) {
+      shufBtn.className = 'px-2.5 py-1.5 rounded-lg border border-teal-700 bg-teal-700 text-white text-xs font-bold shadow-xs transition';
+      shufBtn.textContent = '🔀 Trộn A/B/C/D: BẬT';
+    } else {
+      shufBtn.className = 'px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition';
+      shufBtn.textContent = '🔀 Trộn A/B/C/D';
+    }
+  }
+
+  const stemBtn = document.getElementById('btnToggleStemFirst');
+  if (stemBtn) {
+    if (studyDisplayPrefs.stemFirstMode) {
+      stemBtn.className = 'px-2.5 py-1.5 rounded-lg border border-amber-600 bg-amber-600 text-white text-xs font-bold shadow-xs transition';
+      stemBtn.textContent = '🙈 Ẩn A/B/C/D: BẬT';
+    } else {
+      stemBtn.className = 'px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition';
+      stemBtn.textContent = '🙈 Ẩn A/B/C/D';
     }
   }
 }

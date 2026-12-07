@@ -2,6 +2,33 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.0] - 2026-12-07
+
+### 🚀 Bộ 21 Tính năng Y khoa Chuyên sâu & Ôn thi Thực chiến (`js/pro-tools.js`)
+1. **Tìm kiếm Toàn khóa Xuyên học phần (`Ctrl + K`):** Tra cứu tức thì xuyên toàn bộ **19 học phần / 3.996 câu hỏi** theo từ khóa, năm học (`Y1`–`Y5`), câu bẫy, Case thân chung hoặc câu tính toán và nhảy 1 chạm tới đúng câu.
+2. **Trộn thứ tự Phương án Thông minh (Option Shuffling):** Xáo trộn A/B/C/D ở cả Ôn tập & Thi thử để tránh học vẹt vị trí; tự động bảo vệ không trộn các câu phụ thuộc thứ tự (*"Cả A và B đều đúng"*, *"Tất cả các ý trên"*, *"[Hiệu đính ĐHYHN]"*...).
+3. **Ma trận Tự tin & Thời gian Phản xạ khi Thi thử:** Đánh dấu mức tự tin (`🟢 Chắc chắn / 🟡 Phân vân / 🔴 Đoán mò`) + đo giây từng câu; tổng kết ma trận 2×2 sau nộp bài và nút 1 chạm đẩy nhóm *"Sai nhưng Tự tin"* / *"Đúng nhưng Đoán mò"* vào hàng chờ SRS.
+4. **Ngăn Tra cứu Lâm sàng Nâng cấp — 7 Công thức Tính nhanh & Chế độ Che giá trị XN:** Bổ sung chế độ tự kiểm tra che khoảng tham chiếu trong bảng Hằng số Xét nghiệm và Tab **`🧮 Công thức`** gồm 7 bộ tính chuẩn y khoa: Cockcroft–Gault (`CrCl`), `eGFR` CKD-EPI 2021 (KDIGO), Anion Gap + hiệu chỉnh Albumin, Hiệu chỉnh $Na^+$ theo Glucose (Katz & Hillier), Áp lực thẩm thấu máu (`Posm` & Osmolar Gap), Henderson–Hasselbalch (`pH` hệ đệm) và Năng lượng tự do Gibbs ($\Delta G = \Delta H - T\Delta S$).
+5. **Lộ trình Đếm ngược Ngày thi & Chỉ tiêu Hàng ngày (Daily Quota):** Tự tính số câu cần hoàn thành mỗi ngày theo ngày thi dự kiến & số câu SRS đến hạn (hoặc tự đặt chỉ tiêu trong Hồ sơ), hiển thị trực quan trên dải Telemetry.
+6. **In / Xuất PDF Chuẩn A4 & Xuất Thẻ Anki (`.tsv`):** Hỗ trợ in/lưu PDF 2 chế độ (*Bản đề trắng kèm bảng đáp án trang cuối* & *Bản đầy đủ kèm giải thích*) cùng xuất tệp `.tsv` UTF-8 nhập thẳng vào Anki.
+7. **Nghe Ôn bài Tiếng Việt (Text-to-Speech):** Đọc câu hỏi, đáp án chuẩn & giải thích cốt lõi bằng Web Speech API (`vi-VN`), hỗ trợ nghe lẻ từng câu hoặc nghe liên tục cả danh sách kèm chỉnh tốc độ (`0.9x`–`1.45x`).
+8. **8 Bảng So sánh Đối chiếu Y khoa Kinh điển (`⚖️ So sánh`):** Tổng hợp 8 bảng đối chiếu hay thi nhất ĐHYHN từ Y1–Y5 (*Nhân sơ vs Nhân thực*, *Nguyên phân vs Giảm phân*, *Dấu $\Delta H/\Delta S/\Delta G$*, *5 lớp Ig*, *Ngoại vs Nội độc tố*, *Dịch não tủy VMN Mủ/Lao/Virus*, *4 Rối loạn Kiềm–Toan & công thức Winter*, *Huyết thanh học HBV & 4 loại Sốc*).
+9. **Flashcard 3D Chế độ Điền khuyết (Cloze):** Hỗ trợ cú pháp `{{...}}` và tự động che từ khóa/đáp án cốt lõi ở mặt trước để luyện Active Recall không phụ thuộc 4 phương án.
+10. **Biểu đồ Xu hướng Điểm số (SVG thuần) & Bản đồ Nhiệt Chuyên đề:** Vẽ tiến trình điểm 10 qua 15 phiên gần nhất kèm đường mục tiêu và lưới Heatmap màu theo từng chuyên đề (bấm trực tiếp để nhảy vào ôn).
+11. **Chế độ Thi Thích ứng Theo Điểm yếu (Adaptive Weakness Drill):** Thuật toán chấm trọng số ưu tiên câu từng sai, câu SRS đến hạn, câu đã gắn nhãn lỗi và chuyên đề yếu trong khi vẫn bảo toàn cụm Case thân chung.
+12. **Chia sẻ "Mã Đề Thi Nhóm" không cần Server (`#challenge=...`):** Mã hóa bộ đề & thời gian thi thành Link / Mã ngắn `HMU-...` để cả nhóm làm cùng 1 bộ câu hỏi theo đúng thứ tự.
+13. **Đồng hồ Pomodoro Y khoa (`25/5` & `50/10`):** Tích hợp ngay Sidebar kèm chuông báo Web Audio dịu nhẹ và bộ đếm số chu kỳ Pomodoro hoàn thành trong ngày.
+14. **Thanh "Câu vừa xem gần đây" & Bộ lọc Câu Tính toán / Case dài:** Thanh chip `#số_câu` vừa tương tác để chuyển qua lại tức thì + bộ lọc `🧮 Tính toán` và `📋 Case dài`.
+15. **Phân loại Nguyên nhân Sai (Error-Type Tagging — "Sổ tay Mắc bẫy"):** Gắn nhanh lý do sai (`👀 Đọc sót từ khóa`, `🔢 Nhầm số liệu/liều`, `🧬 Hổng cơ chế/nền`, `🤔 Phân vân 2 đáp án`) và phân tích tỷ lệ lỗi trong Tab Hồ sơ.
+16. **Chế độ "Đọc Đề Ẩn Phương án" (Stem-First Clinical Reasoning):** Tạm che A/B/C/D để tự suy luận lâm sàng trước, nhấn `Space` hoặc nút mở khi sẵn sàng chọn.
+17. **Sổ tay Tóm tắt 10 Phút Trước Giờ Thi (High-Yield Pinboard):** Ghim câu hỏi cốt lõi (`📌 Ghim`) gom chung cùng Highlight & Comment thành bản tóm tắt cô đọng, hỗ trợ Copy Markdown và In PDF.
+18. **Tự động Khôi phục Bài thi Đang làm dở (Exam Auto-Recovery):** Tự lưu nháp đề thi mỗi thao tác & mỗi 5 giây vào `localStorage`; khôi phục đúng câu, đáp án, gạch loại trừ, mức tự tin và thời gian còn lại nếu lỡ F5/tắt tab.
+19. **Che nhãn trực tiếp trên Hình ảnh (Image Occlusion Lite):** Vẽ các ô che hình chữ nhật trực tiếp trên ảnh X-quang/ECG/giải phẫu trong Quản lý Câu hỏi và bấm lật từng ô ngay khi Ôn tập / Flashcard.
+20. **Nút "Copy Prompt Hỏi AI Kèm Ngữ cảnh" (`🤖 Hỏi AI`) 1 chạm:** Đóng gói gọn gàng môn học, đề, phương án, đáp án chuẩn & giải thích hiện tại vào clipboard để hỏi sâu hơn trên ChatGPT/Gemini/Claude.
+21. **Tùy chỉnh Mật độ Giao diện (Compact vs Comfortable Mode):** Chuyển đổi tức thì giữa hiển thị *Thoáng rộng* và *Gọn nhẹ* (`📐`) để cày ngân hàng câu hỏi lớn nhanh hơn.
+
+---
+
 ## [v2.3.3] - 2026-12-07
 
 ### ✒️ Bổ sung Bộ 5 Phông Chữ Đọc Học thuật & Tùy chỉnh Phông trực tiếp

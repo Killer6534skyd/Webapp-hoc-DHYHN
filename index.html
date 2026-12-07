@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 19 Học Phần (3996 Câu Hỏi) | Phiên bản 2.3.3 — Copyright © 2026 CorruptedP</title>
+  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 19 Học Phần (3996 Câu Hỏi) | Phiên bản 2.4.0 — Copyright © 2026 CorruptedP</title>
   <meta name="description" content="Ôn tập các Module YHN - By CrptedP" />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -30,6 +30,9 @@
           var pref = JSON.parse(rawPref);
           if (pref && pref.fontFamily) {
             document.documentElement.setAttribute('data-font', pref.fontFamily);
+          }
+          if (pref && pref.density) {
+            document.documentElement.setAttribute('data-density', pref.density);
           }
           if (pref && typeof pref.fontScale === 'number') {
             document.documentElement.style.setProperty('--study-font-scale', (pref.fontScale / 100).toFixed(2));
@@ -61,7 +64,7 @@
             <div class="text-sm font-extrabold text-slate-900 tracking-tight truncate">Ôn tập ĐHYHN</div>
             <div class="flex items-center gap-1.5 mt-0.5">
               <span class="text-[11px] text-slate-500 truncate">Đa Học Phần Y1–Y6</span>
-              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.3.3</span>
+              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.4.0</span>
             </div>
           </div>
         </div>
@@ -120,17 +123,30 @@
           <span class="sidebar-label truncate">Hướng dẫn &amp; Prompt AI</span>
         </button>
 
-        <div class="sidebar-expanded-only px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">Công cụ Lâm sàng</div>
-        <button type="button" onclick="closeMobileNavDrawer(); openClinicalDrawer('labs')" class="sidebar-nav-item" title="Tra cứu Hằng số Xét nghiệm & Thang điểm Lâm sàng (Phím L)">
+        <div class="sidebar-expanded-only px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">Công cụ Y khoa Pro</div>
+        <button type="button" onclick="closeMobileNavDrawer(); openGlobalSearchModal()" class="sidebar-nav-item" title="Tìm kiếm xuyên 19 Học phần (Ctrl+K)">
+          <span class="text-base shrink-0 leading-none">🔍</span>
+          <span class="sidebar-label truncate">Tìm Toàn khóa</span>
+          <kbd class="sidebar-label ml-auto px-1.5 py-0.5 rounded bg-slate-100 text-[10px] font-mono text-slate-500">^K</kbd>
+        </button>
+        <button type="button" onclick="closeMobileNavDrawer(); openClinicalDrawer('labs')" class="sidebar-nav-item" title="Tra cứu Hằng số Xét nghiệm, Thang điểm, Công thức & So sánh (Phím L)">
           <span class="text-base shrink-0 leading-none">🩺</span>
           <span class="sidebar-label truncate">Tra cứu Lâm sàng</span>
           <kbd class="sidebar-label ml-auto px-1.5 py-0.5 rounded bg-slate-100 text-[10px] font-mono text-slate-500">L</kbd>
         </button>
+        <button type="button" onclick="closeMobileNavDrawer(); openHighYieldPinboardModal()" class="sidebar-nav-item" title="Sổ tay Tóm tắt 10 Phút Trước Giờ Thi">
+          <span class="text-base shrink-0 leading-none">📌</span>
+          <span class="sidebar-label truncate">Sổ tay Trước thi</span>
+        </button>
+        <button type="button" onclick="closeMobileNavDrawer(); openPrintExportModal()" class="sidebar-nav-item" title="In / Lưu PDF Đề thi & Xuất thẻ Anki (.tsv)">
+          <span class="text-base shrink-0 leading-none">🖨️</span>
+          <span class="sidebar-label truncate">In PDF &amp; Anki</span>
+        </button>
       </nav>
 
-      <!-- Sidebar Footer: Session, Import/Export, Profile, Theme, Shortcuts -->
+      <!-- Sidebar Footer: Session, Pomodoro, Import/Export, Profile, Theme, Shortcuts -->
       <div class="p-3 border-t border-slate-200 space-y-2.5 shrink-0">
-        <!-- Session timer & quick save -->
+        <!-- Session timer & Pomodoro & quick save -->
         <div class="sidebar-expanded-only rounded-xl bg-slate-50 border border-slate-200 p-2.5 space-y-2">
           <div class="flex items-center justify-between text-xs">
             <span class="text-slate-500 font-medium flex items-center gap-1.5">
@@ -139,7 +155,23 @@
             </span>
             <span id="sessionTimerDisplay" class="font-mono font-bold text-teal-800 bg-teal-50 px-2 py-0.5 rounded-md border border-teal-200 text-xs">00:00</span>
           </div>
-          <div class="grid grid-cols-3 gap-1.5">
+          <!-- Medical Pomodoro Widget (Feature 13) -->
+          <div class="pt-1.5 border-t border-slate-200/80 space-y-1.5">
+            <div class="flex items-center justify-between gap-1">
+              <span id="pomodoroPhaseBadge" class="text-[10px] font-bold text-rose-700">🍅 Tập trung</span>
+              <span id="pomodoroTimerText" class="font-mono font-extrabold text-xs text-slate-900">25:00</span>
+              <span id="pomodoroTodayCount" class="text-[10px] font-mono font-bold text-slate-500" title="Số phiên Pomodoro hoàn thành hôm nay">🍅 0</span>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" id="pomodoroToggleBtn" onclick="togglePomodoroRunning()" class="px-2 py-1 rounded-md bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-bold transition" title="Bắt đầu / Tạm dừng Pomodoro">▶️</button>
+              <button type="button" onclick="resetPomodoroTimer()" class="px-2 py-1 rounded-md border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-[11px] font-bold transition" title="Đặt lại đồng hồ Pomodoro">↺</button>
+              <select onchange="setPomodoroPreset(this.value)" class="app-select flex-1 px-1.5 py-0.5 text-[10px] font-bold" aria-label="Chọn chu kỳ Pomodoro">
+                <option value="25_5">25/5 phút</option>
+                <option value="50_10">50/10 phút</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-1.5 pt-1 border-t border-slate-200/80">
             <button type="button" onclick="saveCurrentStudySession()" class="col-span-3 py-1.5 px-2.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold transition flex items-center justify-center gap-1.5" title="Lưu kết quả ôn tập hiện tại vào Tổng kết Session">
               <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
               <span>Lưu Session</span>
@@ -197,8 +229,12 @@
 
           <!-- Right: Compact Utility Actions -->
           <div class="flex items-center gap-1.5 shrink-0">
+            <!-- Global Cross-Course Search Trigger (Ctrl+K) -->
+            <button type="button" onclick="openGlobalSearchModal()" class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-900 border border-slate-200 hover:border-teal-300 font-semibold transition text-xs flex items-center gap-1" title="Tìm kiếm xuyên toàn bộ 19 Học phần (Ctrl+K)">
+              <span>🔍</span><kbd class="hidden xl:inline px-1 py-0 rounded bg-white border border-slate-200 text-[10px] font-mono text-slate-500">^K</kbd>
+            </button>
             <!-- Font Family Selector -->
-            <select id="appFontFamilySelect" class="app-font-family-select app-select hidden md:inline-block px-2 py-1 text-[11px] font-semibold max-w-[144px]" onchange="setAppFontFamily(this.value)" aria-label="Chọn phông chữ hiển thị" title="Chọn phông chữ đọc bài (IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math)">
+            <select id="appFontFamilySelect" class="app-font-family-select app-select hidden md:inline-block px-2 py-1 text-[11px] font-semibold max-w-[132px]" onchange="setAppFontFamily(this.value)" aria-label="Chọn phông chữ hiển thị" title="Chọn phông chữ đọc bài (IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math)">
               <option value="default">✒️ Mặc định</option>
               <option value="ibm_plex">IBM Plex Sans</option>
               <option value="inter">Inter</option>
@@ -206,30 +242,34 @@
               <option value="source_serif">Source Serif 4</option>
               <option value="stix_math">STIX Two Math</option>
             </select>
+            <!-- Density Mode Toggle (Feature 21) -->
+            <button type="button" onclick="toggleDensityMode()" class="density-toggle-btn hidden xl:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold transition text-[11px]" title="Đổi mật độ hiển thị: Thoáng rộng / Gọn nhẹ">
+              <span>📐</span><span class="density-toggle-label">Thoáng</span>
+            </button>
             <!-- Font Scale A- / A+ -->
             <div class="hidden md:inline-flex items-center rounded-lg border border-slate-200 bg-white overflow-hidden text-[11px] font-bold">
-              <button type="button" onclick="adjustFontScale(-8)" class="px-2 py-1.5 hover:bg-slate-100 text-slate-700 transition" title="Giảm cỡ chữ">A-</button>
+              <button type="button" onclick="adjustFontScale(-8)" class="px-1.5 py-1.5 hover:bg-slate-100 text-slate-700 transition" title="Giảm cỡ chữ">A-</button>
               <button type="button" onclick="adjustFontScale(0)" class="font-scale-label px-1.5 py-1.5 text-[10px] font-mono text-slate-500 hover:bg-slate-100 border-x border-slate-200 transition" title="Đặt lại cỡ chữ 100%">100%</button>
-              <button type="button" onclick="adjustFontScale(8)" class="px-2 py-1.5 hover:bg-slate-100 text-slate-700 transition" title="Tăng cỡ chữ">A+</button>
+              <button type="button" onclick="adjustFontScale(8)" class="px-1.5 py-1.5 hover:bg-slate-100 text-slate-700 transition" title="Tăng cỡ chữ">A+</button>
             </div>
             <!-- Clinical Companion Trigger -->
-            <button type="button" onclick="openClinicalDrawer()" class="px-2.5 py-1.5 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold transition text-xs flex items-center gap-1" title="Tra cứu Hằng số Xét nghiệm & Thang điểm Lâm sàng (Phím L)">
+            <button type="button" onclick="openClinicalDrawer()" class="px-2.5 py-1.5 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold transition text-xs flex items-center gap-1" title="Tra cứu Hằng số Xét nghiệm, Thang điểm, Công thức & So sánh (Phím L)">
               <span>🩺</span><span class="hidden sm:inline">Lâm sàng</span>
             </button>
             <!-- Focus / Zen Mode Trigger -->
-            <button type="button" onclick="toggleZenMode()" class="zen-mode-toggle-btn hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold transition text-xs" title="Chế độ Đọc tập trung — Ẩn thanh bên & tiêu đề thừa (Phím Z)">
-              <span>🧘</span><span class="hidden xl:inline">Focus</span>
+            <button type="button" onclick="toggleZenMode()" class="zen-mode-toggle-btn hidden sm:inline-flex items-center gap-1 px-2 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold transition text-xs" title="Chế độ Đọc tập trung — Ẩn thanh bên & tiêu đề thừa (Phím Z)">
+              <span>🧘</span><span class="hidden 2xl:inline">Focus</span>
             </button>
             <button type="button" onclick="toggleAppTheme()" class="theme-toggle-btn lg:hidden w-8 h-8 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 flex items-center justify-center transition" title="Đổi giao diện Sáng / Tối">
               <span class="theme-toggle-icon text-sm">🌙</span>
             </button>
-            <button type="button" id="topHeaderGoogleSignInBtn" onclick="openCloudConnectModal('google')" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-semibold shadow-2xs transition text-xs flex items-center gap-1.5" title="Đăng nhập Liên kết Tài khoản Google / Đồng bộ Google Drive">
+            <button type="button" id="topHeaderGoogleSignInBtn" onclick="openCloudConnectModal('google')" class="px-2 py-1.5 rounded-lg bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-semibold shadow-2xs transition text-xs flex items-center gap-1.5" title="Đăng nhập Liên kết Tài khoản Google / Đồng bộ Google Drive">
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.7l3.1-3.1C17.3 1.8 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.7z"/><path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.8-.4-2.8s.2-2 .4-2.8L1.6 6.4C.6 8.4 0 10.6 0 12s.6 3.6 1.6 5.6l3.7-2.8z"/><path fill="#34A853" d="M12 23c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5l-3.7 2.8C3.5 19.9 7.4 23 12 23z"/></svg>
-              <span id="topHeaderGoogleSignInText" class="hidden xl:inline">Google</span>
+              <span id="topHeaderGoogleSignInText" class="hidden 2xl:inline">Google</span>
             </button>
-            <button type="button" onclick="syncActiveProfileWithCloud('manual')" class="w-8 h-8 sm:w-auto sm:px-2.5 sm:py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 font-semibold transition text-xs flex items-center justify-center gap-1" title="Đồng bộ dữ liệu ngay với Google / Microsoft Cloud">
+            <button type="button" onclick="syncActiveProfileWithCloud('manual')" class="w-8 h-8 sm:w-auto sm:px-2 sm:py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 font-semibold transition text-xs flex items-center justify-center gap-1" title="Đồng bộ dữ liệu ngay với Google / Microsoft Cloud">
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
-              <span class="hidden xl:inline">Đồng bộ</span>
+              <span class="hidden 2xl:inline">Đồng bộ</span>
             </button>
             <button type="button" onclick="openCourseHubModal()" class="lg:hidden px-2.5 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-2xs transition flex items-center gap-1" title="Chọn Học phần Y1–Y6">
               <span>🎓</span>
@@ -335,6 +375,8 @@
                 <span>💬</span>
                 <strong class="text-slate-800" id="statInlineComments">0</strong>
               </span>
+              <!-- Daily Quota & Countdown Pill (Feature 5) -->
+              <span id="telemetryDailyQuotaPill" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-teal-200 bg-teal-50/70 text-teal-900 text-[11px] font-bold">🎯 Hôm nay: 0/30</span>
             </div>
 
             <!-- Right: Stem Adjusted Score + Mobile Expand Toggle -->
@@ -364,9 +406,12 @@
                 <option value="source_serif">Source Serif 4</option>
                 <option value="stix_math">STIX Two Math</option>
               </select>
+              <button type="button" onclick="toggleDensityMode()" class="density-toggle-btn px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">📐 <span class="density-toggle-label">Thoáng</span></button>
               <button type="button" onclick="adjustFontScale(-8)" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-bold">A-</button>
               <button type="button" onclick="adjustFontScale(8)" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-bold">A+</button>
               <button type="button" onclick="toggleZenMode()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">🧘 Focus</button>
+              <button type="button" onclick="openHighYieldPinboardModal()" class="px-2 py-1 rounded-lg bg-teal-50 border border-teal-200 text-teal-800 font-semibold">📌 Sổ tay</button>
+              <button type="button" onclick="openPrintExportModal()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">🖨️ PDF/Anki</button>
               <button type="button" onclick="openStemPenaltySettingsModal()" class="px-2 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-800 font-semibold">⚖️ Mức phạt</button>
               <button type="button" onclick="saveCurrentStudySession()" class="px-2.5 py-1 rounded-lg bg-teal-700 text-white font-semibold">💾 Lưu Session</button>
               <button type="button" onclick="triggerImportSessionFile()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">📥 Nhập</button>
@@ -407,9 +452,16 @@
                   <option value="unanswered">Chưa trả lời</option>
                   <option value="correct">Đã trả lời Đúng</option>
                   <option value="wrong">Đã trả lời Sai (Cần ôn kỹ)</option>
+                  <option value="pinned">📌 Đã ghim Sổ tay Trước thi</option>
                   <option value="bookmarked">⭐ Câu đã đánh dấu sao</option>
                   <option value="stem">🔗 Câu hỏi thân chung (Case)</option>
                   <option value="trap">⚠️ Câu bẫy / Đính chính đề gốc</option>
+                  <option value="calc">🧮 Câu Tính toán / Công thức</option>
+                  <option value="long_case">📋 Case lâm sàng dài</option>
+                  <option value="err_misread">👀 Lỗi: Đọc sót từ khóa</option>
+                  <option value="err_number">🔢 Lỗi: Nhầm số liệu / liều</option>
+                  <option value="err_mechanism">🧬 Lỗi: Hổng cơ chế / nền</option>
+                  <option value="err_distractor">🤔 Lỗi: Phân vân 2 đáp án</option>
                   <option value="commented">💬 Có Comment / 🖍️ Bôi màu</option>
                   <option value="media">🖼️ Có Hình ảnh / Audio / Video</option>
                   <option value="custom">✏️ Tự thêm / Đã chỉnh sửa</option>
@@ -424,10 +476,10 @@
               </div>
             </div>
 
-            <!-- Quick 1-Tap Filter Chips (SRS, Wrong, Trap, Stem, Bookmark) -->
+            <!-- Quick 1-Tap Filter Chips (SRS, Wrong, Trap, Stem, Calc, Pinned, Bookmark) -->
             <div id="studyQuickFilterChips" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5"></div>
 
-            <!-- Answer Display & Active Recall Controls -->
+            <!-- Answer Display & Active Recall / Study Mode Controls -->
             <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
               <div class="flex flex-wrap items-center gap-2 text-xs text-slate-600">
                 <span>Hiển thị <strong id="studyFilteredCount" class="text-teal-800 font-extrabold">0</strong> câu</span>
@@ -444,13 +496,23 @@
               </div>
               <div class="flex flex-wrap items-center gap-1.5">
                 <button type="button" onclick="toggleActiveRecallMask()" id="btnToggleActiveRecall" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition" title="Tạm ẩn kết quả các câu đã làm để tự kiểm tra lại mà không xóa tiến độ cũ">🧠 Active Recall</button>
-                <button type="button" onclick="toggleShowAllExplanations()" id="btnToggleAllExp" class="px-3 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">👁️ Hiện tất cả đáp án &amp; giải thích</button>
+                <button type="button" onclick="toggleStemFirstMode()" id="btnToggleStemFirst" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition" title="Đọc đề ẩn tạm phương án A/B/C/D để tự suy luận lâm sàng trước (Space để mở)">🙈 Ẩn A/B/C/D</button>
+                <button type="button" onclick="toggleStudyShuffleOptions()" id="btnToggleStudyShuffleOpts" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition" title="Trộn thứ tự A/B/C/D thông minh (tự bỏ qua câu Cả A và B...)">🔀 Trộn A/B/C/D</button>
+                <button type="button" onclick="toggleTtsPlaylist()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-teal-50 text-slate-700 text-xs font-semibold transition" title="Nghe đọc lần lượt danh sách câu hỏi đang lọc (Tiếng Việt)">🔊 Nghe</button>
+                <button type="button" onclick="openHighYieldPinboardModal()" class="px-2.5 py-1.5 rounded-lg border border-teal-200 bg-teal-50/70 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition" title="Mở Sổ tay Tóm tắt 10 Phút Trước Giờ Thi">📌 Sổ tay</button>
+                <button type="button" onclick="openPrintExportModal()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition" title="In / Lưu PDF đề hoặc Xuất Anki (.tsv)">🖨️ PDF/Anki</button>
+                <button type="button" onclick="toggleShowAllExplanations()" id="btnToggleAllExp" class="px-2.5 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">👁️ Hiện tất cả đáp án &amp; giải thích</button>
                 <button type="button" onclick="openQuickAddQuestionFromStudy()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">➕ Thêm câu</button>
-                <button type="button" onclick="openStemPenaltySettingsModal()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition hidden sm:inline-flex">⚖️ Trừ điểm thân chung</button>
                 <button type="button" onclick="openResetStudyModal()" class="px-2.5 py-1.5 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold transition">🔄 Đặt lại</button>
               </div>
             </div>
           </div>
+
+          <!-- Vietnamese TTS Audio Player Bar (Feature 7) -->
+          <div id="studyTtsPlayerBar" class="hidden app-card px-3.5 py-2.5 bg-teal-50/90 border-teal-300 flex items-center justify-between gap-2 flex-wrap"></div>
+
+          <!-- Recently Viewed Questions Quick Jump Strip (Feature 14) -->
+          <div id="studyRecentViewedStrip" class="hidden flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 px-1"></div>
 
           <div id="studyQuestionsContainer" class="space-y-3.5"></div>
         </section>
@@ -460,13 +522,22 @@
              ================================================================= -->
         <section id="view-exam" class="view-panel hidden space-y-5">
           <div id="examSetupPanel" class="app-card p-5 sm:p-6 max-w-3xl mx-auto space-y-5">
-            <div class="flex items-start gap-3.5">
-              <div class="w-11 h-11 rounded-2xl bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center shrink-0">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3L2 6"/><path d="M22 6l-3-3"/><path d="M10 2h4"/></svg>
+            <!-- Exam Auto-Recovery Draft Banner (Feature 18) -->
+            <div id="examRecoveryDraftBanner" class="hidden p-3.5 rounded-xl bg-amber-50 border border-amber-300"></div>
+
+            <div class="flex items-start justify-between gap-3.5 flex-wrap">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-2xl bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3L2 6"/><path d="M22 6l-3-3"/><path d="M10 2h4"/></svg>
+                </div>
+                <div>
+                  <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Thiết lập Đề thi thử Tính giờ</h2>
+                  <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Mô phỏng áp lực phòng thi ĐHYHN: giữ nguyên cụm Case thân chung, Ma trận tự tin, Thi thích ứng điểm yếu, Tự khôi phục khi F5 &amp; Mã Đề Nhóm.</p>
+                </div>
               </div>
-              <div>
-                <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Thiết lập Đề thi thử Tính giờ</h2>
-                <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Mô phỏng áp lực phòng thi chuẩn ĐHYHN với đồng hồ đếm ngược, giữ nguyên cụm Case thân chung, gạch loại trừ phương án và ghép đề Liên môn.</p>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button type="button" onclick="openShareExamChallengeModal()" class="px-3 py-1.5 rounded-xl border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 text-xs font-bold transition" title="Tạo Mã Đề Thi Nhóm để làm cùng bạn học">🤝 Tạo Mã Đề</button>
+                <button type="button" onclick="openImportExamChallengeModal()" class="px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-bold transition" title="Dán Mã Đề / Link #challenge= từ bạn học">📥 Nhập Mã Đề</button>
               </div>
             </div>
 
@@ -476,6 +547,7 @@
                 <select id="examPresetSelect" onchange="updateExamPresetSettings()" class="app-select w-full px-3 py-2.5 text-sm font-medium">
                   <option value="standard37">Đề chuẩn ĐHYHN: 37 câu ngẫu nhiên (30 phút)</option>
                   <option value="quick20">Đề phản xạ nhanh: 20 câu ngẫu nhiên (15 phút)</option>
+                  <option value="adaptive_weakness">⚡ Đề Thích ứng Theo Điểm yếu (Ưu tiên câu sai &amp; SRS)</option>
                   <option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y1/Y2/Y3/Y5)</option>
                   <option value="part1">Trọn bộ Phần I: Chủ đề bệnh học</option>
                   <option value="part2">Trọn bộ Phần II: Đề chương trình cũ</option>
@@ -520,14 +592,18 @@
               <div id="examCrossCourseCheckboxList" class="space-y-2.5 max-h-60 overflow-y-auto pr-1"></div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-              <label class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50/70 text-xs sm:text-sm text-slate-700 cursor-pointer hover:border-teal-300 transition">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <label class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50/70 text-xs text-slate-700 cursor-pointer hover:border-teal-300 transition">
                 <input id="examShuffleToggle" type="checkbox" checked class="mt-0.5 rounded text-teal-700 focus:ring-teal-600 w-4 h-4 shrink-0" />
-                <span><strong>Trộn ngẫu nhiên câu hỏi</strong><span class="block text-[11px] text-slate-500 mt-0.5">Vẫn giữ các câu thân chung liền kề theo Case</span></span>
+                <span><strong>Trộn câu hỏi</strong><span class="block text-[11px] text-slate-500 mt-0.5">Giữ nguyên cụm Case thân chung</span></span>
               </label>
-              <label class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50/70 text-xs sm:text-sm text-slate-700 cursor-pointer hover:border-teal-300 transition">
+              <label class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50/70 text-xs text-slate-700 cursor-pointer hover:border-teal-300 transition">
+                <input id="examShuffleOptionsToggle" type="checkbox" class="mt-0.5 rounded text-teal-700 focus:ring-teal-600 w-4 h-4 shrink-0" />
+                <span><strong>🔀 Trộn A/B/C/D</strong><span class="block text-[11px] text-slate-500 mt-0.5">Tự bỏ qua câu "Cả A và B..."</span></span>
+              </label>
+              <label class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50/70 text-xs text-slate-700 cursor-pointer hover:border-teal-300 transition">
                 <input id="examAllowHintToggle" type="checkbox" checked class="mt-0.5 rounded text-teal-700 focus:ring-teal-600 w-4 h-4 shrink-0" />
-                <span><strong>Cho phép mở 💡 Gợi ý lâm sàng</strong><span class="block text-[11px] text-slate-500 mt-0.5">Hỗ trợ tra cứu gợi ý nhanh khi làm bài</span></span>
+                <span><strong>Mở 💡 Gợi ý</strong><span class="block text-[11px] text-slate-500 mt-0.5">Cho phép tra gợi ý lâm sàng</span></span>
               </label>
             </div>
 
@@ -654,7 +730,10 @@
                 </select>
               </div>
             </div>
-            <button type="button" onclick="shuffleFlashcards()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 transition shrink-0">🔀 Trộn thẻ (R)</button>
+            <div class="flex items-center gap-2 shrink-0 flex-wrap">
+              <button type="button" id="btnToggleFcCloze" onclick="toggleFlashcardClozeMode()" class="px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 transition shrink-0">🧩 Điền khuyết (Cloze)</button>
+              <button type="button" onclick="shuffleFlashcards()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 transition shrink-0">🔀 Trộn thẻ (R)</button>
+            </div>
           </div>
 
           <div class="max-w-3xl mx-auto space-y-4">
@@ -763,6 +842,9 @@
               </div>
             </div>
           </div>
+
+          <!-- Pure SVG Score Trend Line Chart & Topic Mastery Heatmap -->
+          <div id="anaVisualChartsContainer"></div>
 
           <div class="app-card p-4 sm:p-5 space-y-4">
             <div>
@@ -938,6 +1020,10 @@
                     <label for="userExamDateInput" class="block text-xs font-semibold text-slate-700 mb-1">Ngày thi dự kiến</label>
                     <input id="userExamDateInput" type="date" class="app-input w-full px-3 py-2 text-xs sm:text-sm" />
                   </div>
+                  <div class="sm:col-span-2">
+                    <label for="userDailyTargetInput" class="block text-xs font-semibold text-slate-700 mb-1">Chỉ tiêu câu/ngày (để trống = tự tính theo ngày thi)</label>
+                    <input id="userDailyTargetInput" type="number" min="1" max="500" placeholder="VD: 50 câu/ngày (hoặc để trống để hệ thống tự chia)" class="app-input w-full px-3 py-2 text-xs sm:text-sm font-mono" />
+                  </div>
                 </div>
                 <div>
                   <label for="userGoalNoteInput" class="block text-xs font-semibold text-slate-700 mb-1">Ghi chú mục tiêu ôn tập</label>
@@ -986,6 +1072,14 @@
                 </div>
               </div>
             </div>
+          </div>
+
+          <div class="app-card p-4 sm:p-5 space-y-3">
+            <div>
+              <h3 class="text-base font-extrabold text-slate-900">🏷️ Phân tích Nguyên nhân Sai (Sổ tay Mắc bẫy)</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Phân loại lỗi Đọc nhầm đề, Nhầm số liệu, Lỗ hổng cơ chế và Bị đáp án nhiễu — nhấn từng nhóm để luyện lại ngay.</p>
+            </div>
+            <div id="userErrorTagsSummaryContainer" class="space-y-3"></div>
           </div>
 
           <div class="app-card p-4 sm:p-5 space-y-4">
@@ -1498,7 +1592,7 @@ const DEFAULT_SUBJECT_CONFIG = {
           <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
             <span class="font-bold text-slate-700">Copyright © 2026 CorruptedP</span>
             <span class="text-slate-300">•</span>
-            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.3.3</span>
+            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.4.0</span>
           </div>
           <div class="text-[11px] text-slate-400 text-center sm:text-right">
             Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 19 Học phần (3.996 câu hỏi)
@@ -1881,7 +1975,7 @@ function doGet(e) {
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-teal-500/25 text-teal-200 border border-teal-400/30">Y1 – Y6</span>
-              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.3.3</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.4.0</span>
             </div>
             <h2 class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 truncate">Chọn học phần cần ôn luyện</h2>
           </div>
@@ -1914,7 +2008,7 @@ function doGet(e) {
           <span>Hiện khi mở web</span>
         </label>
         <div class="flex items-center gap-2 ml-auto">
-          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.3.3 • © 2026 CorruptedP</span>
+          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.4.0 • © 2026 CorruptedP</span>
           <button type="button" onclick="openSubjectConfigModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-semibold text-xs">⚙️ Tùy chỉnh</button>
           <button type="button" onclick="closeCourseHubModal()" class="px-3.5 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs">Tiếp tục ôn →</button>
         </div>
@@ -1923,29 +2017,74 @@ function doGet(e) {
   </div>
 
   <!-- =======================================================================
-       CLINICAL COMPANION RIGHT DRAWER (Lab Values & Clinical Scores — Key: L)
+       GLOBAL CROSS-COURSE SEARCH MODAL (Ctrl + K — 19 Courses / 3,996+ Qs)
+       ======================================================================= -->
+  <div id="globalSearchModal" onclick="if(event.target===this) closeGlobalSearchModal()" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] flex items-start justify-center p-3 sm:p-6 pt-8 sm:pt-14">
+    <div class="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 shadow-2xl max-w-3xl w-full max-h-[84vh] flex flex-col overflow-hidden">
+      <div class="p-3.5 sm:p-4 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="text-base">🔍</span>
+          <div class="min-w-0">
+            <h3 class="text-sm font-extrabold truncate">Tìm kiếm Xuyên 19 Học phần ĐHYHN</h3>
+            <p class="text-[11px] text-slate-300 truncate">Phím tắt Ctrl+K / ⌘K • Nhấn kết quả để chuyển thẳng sang học phần &amp; câu hỏi đó</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeGlobalSearchModal()" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold shrink-0">Esc ✕</button>
+      </div>
+      <div class="p-3 sm:p-3.5 bg-slate-50 border-b border-slate-200 space-y-2 shrink-0">
+        <input id="globalSearchInput" type="search" oninput="debouncedGlobalSearch()" placeholder="Gõ từ khóa bệnh học, thuốc, xét nghiệm, công thức (VD: Biotin, phản vệ, dịch não tủy, ΔG)..." class="app-input w-full px-3.5 py-2.5 text-sm font-medium" />
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <select id="globalSearchYearFilter" onchange="renderGlobalSearchResults()" class="app-select px-2.5 py-1.5 text-xs font-semibold">
+              <option value="all">Tất cả năm (Y1–Y5)</option>
+              <option value="Y1">Năm Y1</option>
+              <option value="Y2">Năm Y2</option>
+              <option value="Y3">Năm Y3</option>
+              <option value="Y5">Năm Y5</option>
+            </select>
+            <select id="globalSearchTypeFilter" onchange="renderGlobalSearchResults()" class="app-select px-2.5 py-1.5 text-xs font-semibold">
+              <option value="all">Tất cả loại câu</option>
+              <option value="trap">⚠️ Câu bẫy lâm sàng</option>
+              <option value="stem">🔗 Câu thân chung</option>
+              <option value="calc">🧮 Câu tính toán / công thức</option>
+            </select>
+          </div>
+          <span id="globalSearchMetaCount" class="text-[11px] font-bold text-slate-500"></span>
+        </div>
+      </div>
+      <div id="globalSearchResultsList" class="p-3 sm:p-4 overflow-y-auto flex-1 space-y-2 bg-slate-50/50"></div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       CLINICAL COMPANION RIGHT DRAWER (Labs, Scores, Calculators, Compare — L)
        ======================================================================= -->
   <div id="clinicalDrawerBackdrop" onclick="closeClinicalDrawer()" class="hidden fixed inset-0 z-50 bg-slate-950/35 backdrop-blur-[1px]"></div>
-  <aside id="clinicalCompanionDrawer" class="hidden clinical-drawer" aria-label="Tra cứu Hằng số Xét nghiệm & Thang điểm Lâm sàng">
+  <aside id="clinicalCompanionDrawer" class="hidden clinical-drawer" aria-label="Tra cứu Lâm sàng ĐHYHN">
     <div class="px-4 py-3 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
       <div class="min-w-0">
         <div class="text-sm font-extrabold flex items-center gap-1.5"><span>🩺</span><span>Tra cứu Lâm sàng ĐHYHN</span></div>
-        <div class="text-[11px] text-slate-300 truncate">Hằng số xét nghiệm &amp; Thang điểm chuẩn Bộ Y tế (Phím L)</div>
+        <div class="text-[11px] text-slate-300 truncate">Xét nghiệm, Thang điểm, Công thức &amp; Bảng so sánh (Phím L)</div>
       </div>
       <button type="button" onclick="closeClinicalDrawer()" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition shrink-0">✕ Đóng</button>
     </div>
     <div class="p-3 border-b border-slate-200 bg-slate-50 space-y-2.5 shrink-0">
-      <div class="flex items-center gap-2">
-        <button type="button" id="clinicalTabBtn-labs" onclick="switchClinicalDrawerTab('labs')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold bg-teal-700 text-white shadow-xs transition">🧪 Hằng số Xét nghiệm</button>
-        <button type="button" id="clinicalTabBtn-scores" onclick="switchClinicalDrawerTab('scores')" class="flex-1 py-2 px-3 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">📋 Thang điểm Lâm sàng</button>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
+        <button type="button" id="clinicalTabBtn-labs" onclick="switchClinicalDrawerTab('labs')" class="py-1.5 px-2 rounded-xl text-[11px] font-extrabold bg-teal-700 text-white shadow-xs transition text-center">🧪 Xét nghiệm</button>
+        <button type="button" id="clinicalTabBtn-scores" onclick="switchClinicalDrawerTab('scores')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">📋 Thang điểm</button>
+        <button type="button" id="clinicalTabBtn-calcs" onclick="switchClinicalDrawerTab('calcs')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">🧮 Công thức</button>
+        <button type="button" id="clinicalTabBtn-compare" onclick="switchClinicalDrawerTab('compare')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center">⚖️ So sánh</button>
       </div>
-      <input id="clinicalSearchInput" type="text" oninput="renderClinicalDrawerContent()" placeholder="Tìm nhanh: Hb, K+, pH, dịch não tủy, GCS, CURB-65, phản vệ..." class="app-input w-full px-3 py-2 text-xs" />
+      <input id="clinicalSearchInput" type="text" oninput="renderClinicalDrawerContent()" placeholder="Tìm nhanh: Hb, K+, eGFR, Anion Gap, ΔG, dịch não tủy, GCS, quá mẫn..." class="app-input w-full px-3 py-2 text-xs" />
     </div>
     <div id="clinicalDrawerBody" class="flex-1 overflow-y-auto p-3.5 space-y-3 bg-slate-50/50"></div>
   </aside>
 
   <!-- Floating Exit Button for Focus / Zen Mode -->
   <button type="button" id="zenModeExitFloatingBtn" onclick="toggleZenMode(false)" class="hidden fixed bottom-5 left-5 z-40 px-3.5 py-2 rounded-full bg-slate-900/90 hover:bg-slate-900 text-white text-xs font-bold shadow-lg border border-white/15 transition">✕ Thoát Focus (Z)</button>
+
+  <!-- Dedicated A4 Print / PDF Sheet Container (visible only in @media print) -->
+  <div id="printSheetContainer" aria-hidden="true"></div>
 
   <!-- Course Data Registry & 19 Modules -->
   <script src="data/courses-init.js"></script>
@@ -1980,6 +2119,7 @@ function doGet(e) {
   <script src="js/question-manager.js"></script>
   <script src="js/annotations.js"></script>
   <script src="js/clinical-tools.js"></script>
+  <script src="js/pro-tools.js"></script>
   <script src="js/course-hub.js"></script>
   <script src="js/init.js"></script>
 </body>

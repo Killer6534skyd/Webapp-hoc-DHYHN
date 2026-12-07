@@ -121,6 +121,7 @@ function rebuildCourseSpecificDropdowns() {
     examPresetSel.innerHTML =
       '<option value="standard37">' + escapeHtml(stdLabel) + '</option>' +
       '<option value="quick20">Đề phản xạ nhanh: 20 câu ngẫu nhiên (15 phút)</option>' +
+      '<option value="adaptive_weakness">⚡ Đề Thích ứng Theo Điểm yếu (Ưu tiên câu sai &amp; SRS)</option>' +
       '<option value="cross_course">🌐 Đề tổng hợp Liên môn (Nhiều học phần Y1/Y2/Y3/Y5)</option>' +
       partPresetsHtml +
       '<option value="topic">Thi theo Chuyên đề / Chủ đề tự chọn</option>' +
@@ -252,12 +253,15 @@ function resetUserProgressMemoryForCourseSwitch() {
     bookmarks: {},
     flashcards: {},
     srsMap: {},
+    errorTags: {},
+    pinnedHighYield: {},
     sessions: [],
     profile: {
       name: 'Sinh viên Y khoa ĐHYHN',
       studentId: (activeCourseObj ? activeCourseObj.year : 'Y5') + ' - Bác sĩ Đa khoa',
       targetScore: 8.5,
       examDate: '2026-12-15',
+      dailyTargetOverride: 0,
       goalNote: (activeCourseObj && activeCourseObj.goalNoteDefault) || ''
     },
     customQuestions: [],
@@ -289,6 +293,9 @@ function resetUserProgressMemoryForCourseSwitch() {
   studyHintOpen = {};
   studyExpOpen = {};
   studyFullExpExpanded = {};
+  studyStemOptionsRevealed = {};
+  studyOptionOrderCache = {};
+  recentViewedQuestions = [];
   activeRecallSessionAnswers = {};
 }
 
@@ -306,6 +313,7 @@ function switchActiveCourse(courseId, closeHubAfter) {
     examState.timerId = null;
     examState.active = false;
   }
+  if (typeof stopTtsPlayback === 'function') stopTtsPlayback();
   activeCourseId = courseId;
   activeCourseObj = COURSE_BANKS_DATA[courseId];
   selectedTopBarYear = null;
@@ -336,6 +344,9 @@ function switchActiveCourse(courseId, closeHubAfter) {
   updateTopStats();
   applyStudyFilters();
   applyFlashcardFilters();
+  if (typeof renderRecentViewedStrip === 'function') renderRecentViewedStrip();
+  if (typeof updateDailyQuotaTelemetryUI === 'function') updateDailyQuotaTelemetryUI();
+  if (typeof renderExamRecoveryBanner === 'function') renderExamRecoveryBanner();
   if (typeof updateExamPresetSettings === 'function') updateExamPresetSettings();
   if (typeof clinicalDrawerOpen !== 'undefined' && clinicalDrawerOpen && typeof renderClinicalDrawerContent === 'function') {
     renderClinicalDrawerContent();

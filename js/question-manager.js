@@ -248,12 +248,18 @@ function renderQmDraftMediaList() {
   container.innerHTML = qmDraftMedia.map((m, idx) => {
     const icon = m.type === 'audio' ? '🎵' : (m.type === 'video' ? '🎬' : '🖼️');
     const shortUrl = m.url.startsWith('data:') ? '[Tệp tải lên từ máy - Base64]' : m.url;
+    const occCnt = Array.isArray(m.occlusions) ? m.occlusions.length : 0;
+    const occBtn = m.type === 'image'
+      ? '<button type="button" onclick="openImageOcclusionEditor(' + idx + ')" class="px-2 py-1 rounded bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-[11px] font-bold shrink-0" title="Vẽ các ô che nhãn trực tiếp lên hình ảnh">🧩 Che nhãn' + (occCnt > 0 ? (' (' + occCnt + ')') : '') + '</button>'
+      : '';
     return '<div class="p-2.5 rounded-xl bg-white border border-indigo-200 flex items-center justify-between gap-2 text-xs">' +
       '<div class="min-w-0 flex-1">' +
         '<div class="font-bold text-indigo-950 truncate">' + icon + ' #' + (idx + 1) + ' (' + escapeHtml(m.platform.toUpperCase()) + '): ' + escapeHtml(m.caption || 'Không có chú thích') + '</div>' +
         '<div class="text-[10px] text-slate-500 truncate">' + escapeHtml(shortUrl) + '</div>' +
       '</div>' +
-      '<button type="button" onclick="removeMediaItemFromQuestionDraft(\'' + m.id + '\')" class="px-2 py-1 rounded bg-rose-50 hover:bg-rose-100 text-rose-700 text-[11px] font-bold shrink-0">✕ Xóa</button>' +
+      '<div class="flex items-center gap-1 shrink-0">' + occBtn +
+        '<button type="button" onclick="removeMediaItemFromQuestionDraft(\'' + m.id + '\')" class="px-2 py-1 rounded bg-rose-50 hover:bg-rose-100 text-rose-700 text-[11px] font-bold shrink-0">✕ Xóa</button>' +
+      '</div>' +
     '</div>';
   }).join('');
 }
@@ -1130,7 +1136,7 @@ function exportMedicalErrataPatch() {
 
   const payload = {
     format: 'HMU_MEDICAL_ERRATA_PATCH_V1',
-    version: '2.3.3',
+    version: '2.4.0',
     exportedAt: new Date().toLocaleString('vi-VN'),
     courseId: activeCourseId,
     courseName: (activeCourseObj && activeCourseObj.shortName) || activeCourseId,

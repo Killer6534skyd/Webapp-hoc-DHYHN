@@ -71,6 +71,8 @@ function getFilteredStudyQuestions() {
     const hasAns = userProgress.answers.hasOwnProperty(q.id);
     const isCorrect = hasAns && userProgress.answers[q.id] === q.correct_idx;
     const isBookmarked = !!userProgress.bookmarks[q.id];
+    const isPinned = !!(userProgress.pinnedHighYield && userProgress.pinnedHighYield[q.id]);
+    const errTag = (userProgress.errorTags && userProgress.errorTags[q.id]) || '';
     if (statusVal === 'unanswered' && hasAns) return false;
     if (statusVal === 'correct' && !isCorrect) return false;
     if (statusVal === 'wrong' && (!hasAns || isCorrect)) return false;
@@ -78,8 +80,12 @@ function getFilteredStudyQuestions() {
     const qComments = (userProgress.inlineComments && userProgress.inlineComments[q.id]) ? userProgress.inlineComments[q.id] : [];
     const qHighlights = (userProgress.inlineHighlights && userProgress.inlineHighlights[q.id]) ? userProgress.inlineHighlights[q.id] : [];
     if (statusVal === 'bookmarked' && !isBookmarked) return false;
+    if (statusVal === 'pinned' && !isPinned) return false;
     if (statusVal === 'stem' && !(q.stem_id && q.stem_total > 1)) return false;
     if (statusVal === 'trap' && !q.is_trap) return false;
+    if (statusVal === 'calc' && !isCalculationQuestion(q)) return false;
+    if (statusVal === 'long_case' && !isLongCaseQuestion(q)) return false;
+    if (statusVal.startsWith('err_') && errTag !== statusVal.slice(4)) return false;
     if (statusVal === 'commented' && qComments.length === 0 && qHighlights.length === 0) return false;
     if (statusVal === 'media' && (!Array.isArray(q.media) || q.media.length === 0)) return false;
     if (statusVal === 'custom' && !q.is_custom && !q.is_edited) return false;
@@ -103,7 +109,7 @@ function renderStudyQuickFilterChips() {
   const sel = document.getElementById('studyFilterStatus');
   const curStatus = sel ? sel.value : 'all';
 
-  let dueCount = 0, wrongCount = 0, trapCount = 0, stemCount = 0, bmCount = 0, unansCount = 0;
+  let dueCount = 0, wrongCount = 0, trapCount = 0, stemCount = 0, bmCount = 0, unansCount = 0, calcCount = 0, pinCount = 0, longCaseCount = 0;
   for (let i = 0; i < QUESTIONS_BANK.length; i++) {
     const q = QUESTIONS_BANK[i];
     const hasAns = userProgress.answers.hasOwnProperty(q.id);
@@ -112,7 +118,10 @@ function renderStudyQuickFilterChips() {
     if (q.is_trap) trapCount++;
     if (q.stem_id && q.stem_total > 1) stemCount++;
     if (userProgress.bookmarks[q.id]) bmCount++;
+    if (userProgress.pinnedHighYield && userProgress.pinnedHighYield[q.id]) pinCount++;
     if (isQuestionSrsDue(q.id, q)) dueCount++;
+    if (isCalculationQuestion(q)) calcCount++;
+    if (isLongCaseQuestion(q)) longCaseCount++;
   }
 
   const chips = [
@@ -121,6 +130,9 @@ function renderStudyQuickFilterChips() {
     { key: 'wrong', label: '✗ Câu sai (' + wrongCount + ')', tone: 'rose' },
     { key: 'trap', label: '⚠️ Chỉ câu bẫy (' + trapCount + ')', tone: 'amber' },
     { key: 'stem', label: '🔗 Chỉ chùm Case (' + stemCount + ')', tone: 'sky' },
+    { key: 'calc', label: '🧮 Tính toán (' + calcCount + ')', tone: 'cyan' },
+    { key: 'long_case', label: '📋 Case dài (' + longCaseCount + ')', tone: 'slate' },
+    { key: 'pinned', label: '📌 Đã ghim (' + pinCount + ')', tone: 'teal' },
     { key: 'bookmarked', label: '⭐ Đã lưu (' + bmCount + ')', tone: 'amber' },
     { key: 'unanswered', label: 'Chưa làm (' + unansCount + ')', tone: 'slate' }
   ];
@@ -134,10 +146,12 @@ function renderStudyQuickFilterChips() {
       cls += 'bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100';
     } else if (ch.key === 'trap' && trapCount > 0) {
       cls += 'bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100';
-    } else if (ch.key === 'stem' && stemCount > 0) {
+    } else if ((ch.key === 'stem' && stemCount > 0) || (ch.key === 'calc' && calcCount > 0)) {
       cls += 'bg-sky-50 text-sky-800 border-sky-200 hover:bg-sky-100';
     } else if (ch.key === 'wrong' && wrongCount > 0) {
       cls += 'bg-rose-50 text-rose-800 border-rose-200 hover:bg-rose-100';
+    } else if (ch.key === 'pinned' && pinCount > 0) {
+      cls += 'bg-teal-50 text-teal-800 border-teal-200 hover:bg-teal-100';
     } else {
       cls += 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100';
     }
@@ -387,9 +401,9 @@ function renderQuestionStemBanner(q, mode) {
   '</div>';
 }
 
-function renderQuestionMediaGallery(q) {
+function renderQuestionMediaGallery(q, revealOcclusions) {
   if (!q || !Array.isArray(q.media) || q.media.length === 0) return '';
-  const itemsHtml = q.media.map(m => {
+  const itemsHtml = q.media.map((m, mIdx) => {
     const captionHtml = m.caption ? '<div class="text-[11px] text-slate-600 font-medium px-2 py-1 bg-slate-100/80 border-t border-slate-200">' + escapeHtml(m.caption) + '</div>' : '';
     const platBadge = m.platform && m.platform !== 'local' && m.platform !== 'direct'
       ? '<span class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800 text-[10px] font-bold uppercase">' + escapeHtml(m.platform) + '</span>'
@@ -416,13 +430,29 @@ function renderQuestionMediaGallery(q) {
         '<div class="bg-white">' + captionHtml + '</div>' +
       '</div>';
     }
+    const occlusions = Array.isArray(m.occlusions) ? m.occlusions : [];
+    const stageId = 'occStage-' + escapeHtml(q.id) + '-' + mIdx + '-' + (revealOcclusions ? 'rev' : 'hid');
+    const masksHtml = occlusions.length > 0
+      ? occlusions.map((oc, oi) =>
+          '<button type="button" onclick="toggleImageOcclusionMask(this, event)" title="Nhấn để lật/che nhãn #' + (oi + 1) + '" style="left:' + oc.x + '%;top:' + oc.y + '%;width:' + oc.w + '%;height:' + oc.h + '%;" class="img-occlusion-mask' + (revealOcclusions ? ' is-revealed' : '') + '">' + escapeHtml(oc.label || ('#' + (oi + 1))) + '</button>'
+        ).join('')
+      : '';
+    const occControls = occlusions.length > 0
+      ? '<div class="flex items-center gap-1 shrink-0">' +
+          '<button type="button" onclick="toggleAllOcclusionsInStage(\'' + stageId + '\', true, event)" class="px-1.5 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] font-bold">👁️ Mở ô che</button>' +
+          '<button type="button" onclick="toggleAllOcclusionsInStage(\'' + stageId + '\', false, event)" class="px-1.5 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-900 text-[10px] font-bold">🙈 Che lại</button>' +
+        '</div>'
+      : '';
     return '<div class="rounded-xl border border-slate-200 overflow-hidden bg-white shadow-2xs flex flex-col justify-between">' +
       '<div class="relative bg-slate-100 flex items-center justify-center p-2 min-h-[160px]">' +
-        '<img src="' + escapeHtml(m.embedUrl || m.url) + '" alt="' + escapeHtml(m.caption || 'Hình ảnh câu hỏi') + '" class="max-h-72 w-auto object-contain rounded cursor-zoom-in mx-auto" onclick="event.stopPropagation(); openMediaLightboxModal(\'' + escapeHtml(m.embedUrl || m.url) + '\', \'' + escapeHtml(m.caption || '') + '\')" onerror="this.onerror=null; this.outerHTML=\'<div class=\\\'p-4 text-center text-xs text-slate-600\\\'><div class=\\\'font-bold text-slate-900 mb-1\\\'>🖼️ Hình ảnh từ ' + escapeHtml(m.platform || 'Hosting') + '</div><a href=\\\'' + escapeHtml(m.url) + '\\\' target=\\\'_blank\\\' rel=\\\'noopener noreferrer\\\' class=\\\'underline text-teal-700 font-semibold\\\'>Nhấn để mở xem hình ảnh trực tiếp ↗</a></div>\';" />' +
+        '<div id="' + stageId + '" class="img-occlusion-stage">' +
+          '<img src="' + escapeHtml(m.embedUrl || m.url) + '" alt="' + escapeHtml(m.caption || 'Hình ảnh câu hỏi') + '" class="max-h-72 w-auto object-contain rounded cursor-zoom-in mx-auto block" onclick="event.stopPropagation(); openMediaLightboxModal(\'' + escapeHtml(m.embedUrl || m.url) + '\', \'' + escapeHtml(m.caption || '') + '\')" onerror="this.onerror=null; this.outerHTML=\'<div class=\\\'p-4 text-center text-xs text-slate-600\\\'><div class=\\\'font-bold text-slate-900 mb-1\\\'>🖼️ Hình ảnh từ ' + escapeHtml(m.platform || 'Hosting') + '</div><a href=\\\'' + escapeHtml(m.url) + '\\\' target=\\\'_blank\\\' rel=\\\'noopener noreferrer\\\' class=\\\'underline text-teal-700 font-semibold\\\'>Nhấn để mở xem hình ảnh trực tiếp ↗</a></div>\';" />' +
+          masksHtml +
+        '</div>' +
       '</div>' +
-      '<div class="flex items-center justify-between gap-2 px-3 py-1.5 bg-slate-50 border-t border-slate-100 text-[11px] text-slate-600">' +
-        '<span class="truncate font-medium">' + escapeHtml(m.caption || 'Hình ảnh minh họa lâm sàng') + '</span>' +
-        '<div class="flex items-center gap-1.5 shrink-0">' + platBadge +
+      '<div class="flex items-center justify-between gap-2 px-3 py-1.5 bg-slate-50 border-t border-slate-100 text-[11px] text-slate-600 flex-wrap">' +
+        '<span class="truncate font-medium">' + escapeHtml(m.caption || 'Hình ảnh minh họa lâm sàng') + (occlusions.length > 0 ? (' (🧩 ' + occlusions.length + ' ô che)') : '') + '</span>' +
+        '<div class="flex items-center gap-1.5 shrink-0">' + occControls + platBadge +
           (m.url && !m.url.startsWith('data:') ? '<a href="' + escapeHtml(m.url) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="text-teal-700 hover:underline font-semibold">Link gốc ↗</a>' : '') +
         '</div>' +
       '</div>' +
@@ -504,6 +534,12 @@ function renderAnswerBoxContentHtml(q, mode, isExpandedFull, hasAnswered, allowR
   '</div>';
 }
 
+function revealStudyStemOptions(qId) {
+  studyStemOptionsRevealed[qId] = true;
+  recordRecentViewedQuestion(qId);
+  rerenderSingleStudyCard(qId);
+}
+
 function renderStudyQuestionCard(q) {
   const isRecallMasked = !!(studyDisplayPrefs && studyDisplayPrefs.activeRecallMask);
   const hadPreviousSavedAnswer = userProgress.answers.hasOwnProperty(q.id);
@@ -511,6 +547,7 @@ function renderStudyQuestionCard(q) {
   const userChoice = hasAnswered ? (isRecallMasked ? activeRecallSessionAnswers[q.id] : userProgress.answers[q.id]) : null;
   const isCorrect = hasAnswered && userChoice === q.correct_idx;
   const isBookmarked = !!userProgress.bookmarks[q.id];
+  const isPinned = !!(userProgress.pinnedHighYield && userProgress.pinnedHighYield[q.id]);
   const hintOpen = !!studyHintOpen[q.id];
   const expOpen = isStudyCardExpOpen(q.id, hasAnswered);
   const qComments = (userProgress.inlineComments && Array.isArray(userProgress.inlineComments[q.id])) ? userProgress.inlineComments[q.id] : [];
@@ -549,20 +586,39 @@ function renderStudyQuestionCard(q) {
     ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200">🖼️ ' + q.media.length + '</span>'
     : '';
 
-  const optionsHtml = q.options.map((optText, idx) => {
-    let btnClass = 'border-slate-200 bg-slate-50/60 hover:bg-teal-50/50 hover:border-teal-300 text-slate-800';
-    let iconHtml = '<span class="w-6 h-6 rounded-lg border border-slate-300 bg-white flex items-center justify-center text-xs font-bold font-mono text-slate-500 shrink-0">' + (idx + 1) + '</span>';
-    if (expOpen || hasAnswered) {
-      if (idx === q.correct_idx) {
-        btnClass = 'border-emerald-500 bg-emerald-50/90 text-emerald-950 font-semibold ring-1 ring-emerald-500/30';
-        iconHtml = '<span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-bold shrink-0">✓</span>';
-      } else if (hasAnswered && idx === userChoice && idx !== q.correct_idx) {
-        btnClass = 'border-rose-400 bg-rose-50 text-rose-900 line-through decoration-rose-400';
-        iconHtml = '<span class="w-6 h-6 rounded-lg bg-rose-600 text-white flex items-center justify-center text-xs font-bold shrink-0">✗</span>';
+  const displayOrder = getStudyDisplayOptionOrder(q);
+  const isShuffledCard = !!(studyDisplayPrefs && studyDisplayPrefs.shuffleOptions && canShuffleQuestionOptions(q));
+  const hideOptionsForStemFirst = !!(studyDisplayPrefs && studyDisplayPrefs.stemFirstMode && !hasAnswered && !expOpen && !studyStemOptionsRevealed[q.id]);
+
+  let optionsBlockHtml = '';
+  if (hideOptionsForStemFirst) {
+    optionsBlockHtml = '<div class="p-4 rounded-xl border-2 border-dashed border-amber-300 bg-amber-50/50 text-center space-y-2">' +
+      '<div class="text-xs font-bold text-amber-950">🧠 Chế độ Đọc Đề Ẩn Phương án — Hãy tự suy luận chẩn đoán / cơ chế trong đầu trước!</div>' +
+      '<button type="button" onclick="revealStudyStemOptions(\'' + q.id + '\')" class="px-4 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-xs transition">👁️ Hiện các phương án A/B/C/D (Space)</button>' +
+    '</div>';
+  } else {
+    const optionsHtml = displayOrder.map((origIdx, dispIdx) => {
+      const optRaw = q.options[origIdx];
+      const optLabelled = isShuffledCard ? relabelOptionPrefix(optRaw, dispIdx) : optRaw;
+      let btnClass = 'border-slate-200 bg-slate-50/60 hover:bg-teal-50/50 hover:border-teal-300 text-slate-800';
+      let iconHtml = '<span class="w-6 h-6 rounded-lg border border-slate-300 bg-white flex items-center justify-center text-xs font-bold font-mono text-slate-500 shrink-0">' + (dispIdx + 1) + '</span>';
+      if (expOpen || hasAnswered) {
+        if (origIdx === q.correct_idx) {
+          btnClass = 'border-emerald-500 bg-emerald-50/90 text-emerald-950 font-semibold ring-1 ring-emerald-500/30';
+          iconHtml = '<span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-bold shrink-0">✓</span>';
+        } else if (hasAnswered && origIdx === userChoice && origIdx !== q.correct_idx) {
+          btnClass = 'border-rose-400 bg-rose-50 text-rose-900 line-through decoration-rose-400';
+          iconHtml = '<span class="w-6 h-6 rounded-lg bg-rose-600 text-white flex items-center justify-center text-xs font-bold shrink-0">✗</span>';
+        }
       }
-    }
-    return '<button type="button" onclick="handleStudyOptionClick(event, \'' + q.id + '\', ' + idx + ')" class="w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] study-scalable-text annotatable-region ' + btnClass + '" data-q-id="' + q.id + '">' + iconHtml + '<span class="flex-1 leading-relaxed pt-0.5">' + renderFormattedMedicalText(optText, q.id, { inlineOnly: true }) + '</span></button>';
-  }).join('');
+      return '<button type="button" onclick="handleStudyOptionClick(event, \'' + q.id + '\', ' + origIdx + ')" class="study-option-btn w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] study-scalable-text annotatable-region ' + btnClass + '" data-q-id="' + q.id + '">' + iconHtml + '<span class="flex-1 leading-relaxed pt-0.5">' + renderFormattedMedicalText(optLabelled, q.id, { inlineOnly: true }) + '</span></button>';
+    }).join('');
+    optionsBlockHtml = '<div class="study-options-list space-y-2">' + optionsHtml + '</div>';
+  }
+
+  const errorTagRow = (hasAnswered && !isCorrect && typeof renderErrorTagPillsHtml === 'function')
+    ? renderErrorTagPillsHtml(q.id)
+    : '';
 
   const hintSection = hintOpen
     ? '<div class="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-xs sm:text-[13px] text-amber-950 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '"><div class="font-extrabold mb-1">💡 Gợi ý:</div>' + renderFormattedMedicalText(q.hint, q.id, { structured: true }) + '</div>'
@@ -574,7 +630,7 @@ function renderStudyQuestionCard(q) {
     : '';
 
   const stemBannerHtml = renderQuestionStemBanner(q, 'study');
-  const mediaGalleryHtml = renderQuestionMediaGallery(q);
+  const mediaGalleryHtml = renderQuestionMediaGallery(q, false);
 
   return '<article id="card-' + q.id + '" data-q-id="' + q.id + '" class="app-card app-card-hover ' + (isStem ? 'border-sky-300' : '') + ' p-4 sm:p-5 space-y-3.5">' +
     stemBannerHtml +
@@ -583,19 +639,24 @@ function renderStudyQuestionCard(q) {
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold font-mono bg-slate-900 text-white" title="Mã câu hỏi: #' + q.num + ' (' + escapeHtml(q.id) + ')">#' + q.num + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-teal-50 text-teal-800 border border-teal-200">' + escapeHtml(q.part) + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-600">' + escapeHtml(q.topic) + '</span>' +
+        (isShuffledCard ? '<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-teal-50 text-teal-700 border border-teal-200" title="Đã xáo trộn thứ tự phương án">🔀</span>' : '') +
         statusBadge + srsBadge + trapBadge + customBadge + highlightCountBadge + commentCountBadge + mediaBadge +
       '</div>' +
-      '<div class="flex items-center gap-1.5">' +
-        '<button type="button" onclick="openManualDocCommentComposer(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-xs font-semibold transition" title="Bôi đen chữ bất kỳ trên câu hỏi hoặc nhấn vào đây để ghi chú">🖍️ Ghi chú</button>' +
-        '<button type="button" onclick="toggleBookmark(\'' + q.id + '\')" class="px-2.5 py-1 rounded-lg border text-xs font-semibold transition ' + (isBookmarked ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-100') + '">' + (isBookmarked ? '⭐ Đã lưu' : '☆ Lưu') + '</button>' +
+      '<div class="flex items-center gap-1 flex-wrap">' +
+        '<button type="button" onclick="toggleHighYieldPin(\'' + q.id + '\')" class="px-2 py-1 rounded-lg border text-xs font-semibold transition ' + (isPinned ? 'bg-teal-700 border-teal-700 text-white' : 'bg-white border-slate-200 text-slate-600 hover:bg-teal-50') + '" title="Ghim vào Sổ tay Tóm tắt 10 Phút Trước Giờ Thi">' + (isPinned ? '📌 Đã ghim' : '📌 Ghim') + '</button>' +
+        '<button type="button" onclick="openManualDocCommentComposer(\'' + q.id + '\')" class="px-2 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-xs font-semibold transition" title="Bôi đen chữ bất kỳ trên câu hỏi hoặc nhấn vào đây để ghi chú">🖍️ Ghi chú</button>' +
+        '<button type="button" onclick="toggleBookmark(\'' + q.id + '\')" class="px-2 py-1 rounded-lg border text-xs font-semibold transition ' + (isBookmarked ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-100') + '">' + (isBookmarked ? '⭐ Đã lưu' : '☆ Lưu') + '</button>' +
       '</div>' +
     '</div>' +
     '<div class="text-[14.5px] sm:text-[15.5px] font-bold text-slate-900 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '">' + renderFormattedMedicalText(q.q, q.id, { inlineOnly: true }) + '</div>' +
     mediaGalleryHtml +
-    '<div class="space-y-2">' + optionsHtml + '</div>' +
-    '<div class="flex flex-wrap items-center gap-2 pt-0.5">' +
-      '<button type="button" onclick="toggleStudyHint(\'' + q.id + '\')" class="px-3 py-1.5 rounded-lg border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">' + (hintOpen ? 'Ẩn gợi ý' : '💡 Gợi ý') + '</button>' +
-      '<button type="button" onclick="toggleStudyExp(\'' + q.id + '\')" class="px-3 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">' + (expOpen ? '🙈 Ẩn đáp án &amp; giải thích' : '👁️ Đáp án &amp; Giải thích') + '</button>' +
+    optionsBlockHtml +
+    errorTagRow +
+    '<div class="flex flex-wrap items-center gap-1.5 pt-0.5">' +
+      '<button type="button" onclick="toggleStudyHint(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">' + (hintOpen ? 'Ẩn gợi ý' : '💡 Gợi ý') + '</button>' +
+      '<button type="button" onclick="toggleStudyExp(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-semibold transition">' + (expOpen ? '🙈 Ẩn đáp án &amp; giải thích' : '👁️ Đáp án &amp; Giải thích') + '</button>' +
+      '<button type="button" onclick="toggleTtsForQuestion(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition" title="Nghe đọc câu hỏi, đáp án & giải thích (Tiếng Việt)">🔊 Nghe</button>' +
+      '<button type="button" onclick="copyQuestionAiPrompt(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-xs font-semibold transition" title="Sao chép Prompt kèm đầy đủ ngữ cảnh câu hỏi để dán hỏi AI (ChatGPT/Gemini/Claude)">🤖 Hỏi AI</button>' +
       (hasAnswered && !expOpen ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-rose-50 hover:text-rose-700 text-slate-500 text-xs font-semibold transition">↺ Làm lại</button>' : '') +
     '</div>' +
     hintSection + expSection +
@@ -616,6 +677,8 @@ function selectStudyAnswer(qId, optionIdx) {
   }
   userProgress.answers[qId] = optionIdx;
   updateQuestionSrs(qId, isCorrect ? 'correct' : 'wrong');
+  recordDailyAnsweredProgress(1);
+  recordRecentViewedQuestion(qId);
   studyExpOpen[qId] = !!(studyDisplayPrefs && studyDisplayPrefs.autoShowExplanation);
   saveProgress();
   updateTopStats();
@@ -631,6 +694,7 @@ function clearSingleStudyAnswer(qId) {
   }
   studyExpOpen[qId] = false;
   delete studyFullExpExpanded[qId];
+  delete studyStemOptionsRevealed[qId];
   saveProgress();
   updateTopStats();
   renderStudyQuickFilterChips();
@@ -640,6 +704,7 @@ function clearSingleStudyAnswer(qId) {
 function toggleBookmark(qId) {
   if (userProgress.bookmarks[qId]) delete userProgress.bookmarks[qId];
   else userProgress.bookmarks[qId] = true;
+  recordRecentViewedQuestion(qId);
   saveProgress();
   updateTopStats();
   renderStudyQuickFilterChips();
@@ -648,6 +713,7 @@ function toggleBookmark(qId) {
 
 function toggleStudyHint(qId) {
   studyHintOpen[qId] = !studyHintOpen[qId];
+  recordRecentViewedQuestion(qId);
   rerenderSingleStudyCard(qId);
 }
 
@@ -656,6 +722,7 @@ function toggleStudyExp(qId) {
   const hasAnswered = isRecallMasked ? activeRecallSessionAnswers.hasOwnProperty(qId) : userProgress.answers.hasOwnProperty(qId);
   const currentlyOpen = isStudyCardExpOpen(qId, hasAnswered);
   studyExpOpen[qId] = !currentlyOpen;
+  recordRecentViewedQuestion(qId);
   rerenderSingleStudyCard(qId);
 }
 
