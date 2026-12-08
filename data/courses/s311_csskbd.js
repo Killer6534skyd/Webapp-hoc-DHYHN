@@ -75,7 +75,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Mục tiêu điều trị",
         "B. Yêu cầu của bệnh nhân",
         "C. Tiền sử bệnh nhân",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo Bài giảng Lec 1"
+        "D. Khả năng chi trả của cơ sở y tế"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -92,7 +92,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Thuận tiện, dễ dàng",
         "B. Người bệnh tự điều trị theo ý mình",
         "C. Theo dõi sát người bệnh 24/24 giờ",
-        "D. ĐÃ SỬA: Phục dựng câu hỏi hoàn chỉnh theo Lec 1"
+        "D. Thực hiện được các can thiệp xâm lấn phức tạp"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -109,7 +109,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Có thể khám nhiều lần trong ngày",
         "B. Theo dõi sát bệnh nhân",
         "C. Tiết kiệm thời gian, chi phí",
-        "D. ĐÃ SỬA: Bổ sung phương án D ("
+        "D. Can thiệp xử trí ngay mọi biến chứng cấp tính tại giường"
       ],
       "correct_idx": 2,
       "ans": "C",
@@ -298,7 +298,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Số lần dùng",
         "B. Cách dùng…",
         "C. Tăng số lượng biệt dược đơn chất",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ dựa theo nội dung slide Lec 22 (đối chiếu với câu 15"
+        "D. Yêu cầu bệnh nhân tự chia liều thuốc phức tạp"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -366,7 +366,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Đánh giá ít nhất 2 người trong GĐ",
         "B. Đánh giá 1 người trong GĐ",
         "C. Đánh giá cả GĐ",
-        "D. ĐÃ SỬA: Phục dựng phương án D ("
+        "D. Bác sĩ tự chấm điểm dựa trên quan sát khách quan mà không cần hỏi bệnh nhân"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -761,7 +761,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Xuất huyết tiêu hóa",
         "B. Thoái hóa khớp gối",
         "C. Tác dụng phụ của thuốc giảm đau",
-        "D. ĐÃ SỬA: Phục dựng phương án C ("
+        "D. Thiếu máu cấp"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -778,7 +778,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Viêm kết mạc",
         "B. Tăng huyết áp",
         "C. Đái tháo đường",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ 4 phương án theo tình huống mẫu trong bài giảng Lec 23 ĐHYHN:"
+        "D. Cả 3 bệnh trên"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -860,7 +860,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 47,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 29: Quản lý sức khỏe cá nhân & hộ gia đình",
-      "q": "Câu 47 (Câu 46 - ĐHYHN). Câu hỏi phục dựng: Nguyên tắc quản lý và chăm sóc sức khỏe cá nhân, hộ gia đình theo nguyên lý Y học gia đình bao gồm đặc điểm nào sau đây?",
+      "q": "Câu 47 (Câu 46 - ĐHYHN). Nguyên tắc quản lý và chăm sóc sức khỏe cá nhân, hộ gia đình theo nguyên lý Y học gia đình bao gồm đặc điểm nào sau đây?",
       "options": [
         "A. Chăm sóc toàn diện, liên tục, phối hợp và hướng tới dự phòng, lấy người bệnh và gia đình làm trung tâm",
         "B. Chỉ lập hồ sơ quản lý khi người dân mắc bệnh mạn tính nặng phải nhập viện",
@@ -950,7 +950,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Đau nóng rát vùng bụng trên",
         "B. Đau lan lên vai",
         "C. Đau quặn từng cơn vùng hố chậu phải",
-        "D. ĐÃ SỬA: Phục dựng phương án C ("
+        "D. Đau xuyên ra sau lưng, giảm khi nằm tư thế cò súng"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -1018,7 +1018,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Chửa ngoài tử cung vỡ",
         "B. Viêm ruột thừa",
         "C. U nang buồng trứng xoắn",
-        "D. ĐÃ SỬA: Phục dựng phương án C ("
+        "D. Viêm phần phụ cấp"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -1204,7 +1204,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Sở thích cá nhân của nhân viên y tế hộ tống",
         "B. Chỉ phụ thuộc vào khoảng cách địa lý mà không cần xét tình trạng bệnh",
-        "C. Tình trạng người bệnh (mức độ khẩn cấp",
+        "C. Tình trạng người bệnh (mức độ khẩn cấp), khoảng cách - thời gian di chuyển, địa hình và chi phí kinh tế",
         "D. Chỉ dựa vào yêu cầu của cơ sở y tế tuyến trên"
       ],
       "correct_idx": 2,
@@ -1445,7 +1445,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Thường gãi ngứa làm lan rộng tổn thương",
         "B. Thuốc không đủ tác dụng",
         "C. Do vi nấm luôn kháng hết các thuốc kháng nấm tại chỗ",
-        "D. ĐÃ SỬA: Phục dựng phương án C ("
+        "D. Do không kết hợp kháng sinh đường tĩnh mạch"
       ],
       "correct_idx": 0,
       "ans": "A",
@@ -1810,10 +1810,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Da liễu - Lec 6: Bệnh Phong",
       "q": "Câu 102 (Câu 93 - Ý 3/3 - K118 - PHTH). Thuốc điều trị",
       "options": [
-        "A. Rifampicin, DDS, lam",
-        "B. ….!",
-        "C. Cò mềm ngón tay 4, 5",
-        "D. Cất cần"
+        "A. Rifampicin, DDS, Lamprene",
+        "B. Rifampicin, DDS",
+        "C. Penicillin G",
+        "D. Doxycycline"
       ],
       "correct_idx": 0,
       "ans": "3. A (Tổng hợp Case Câu 93: 1. D | 2. A | 3. A)",
@@ -1849,8 +1849,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Ít lây nhiễm",
         "B. Sau săng giang mai 6 - 8 tuần",
-        "C. Tổn thương củ và gôm",
-        "D. HIỆU ĐÍNH: Bổ sung phương án C (C. Tổn thương cơ bản là củ và gôm giang mai"
+        "C. Tổn thương củ và gôm giang mai",
+        "D. Phản ứng huyết thanh thường âm tính"
       ],
       "correct_idx": 1,
       "ans": "B. Sau săng giang mai 6 - 8 tuần",
@@ -1935,7 +1935,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Chlamydia",
         "B. Nấm Candida",
         "C. Trùng roi Trichomonas vaginalis",
-        "D. HIỆU ĐÍNH: Bổ sung phương án C (C. Trùng roi âm đạo Trichomonas vaginalis"
+        "D. Herpes sinh dục"
       ],
       "correct_idx": 0,
       "ans": "A. Chlamydia",
@@ -1985,10 +1985,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục",
       "q": "Câu 112 (Câu 101 - Ý 3/3 - K117 - PHTH). Điều trị gì cho bệnh nhân:",
       "options": [
-        "A. Penicillin 2.4 triệu tế bào tiêm bắp sâu liều duy nhất",
+        "A. Benzathine penicillin G 2,4 triệu UI tiêm bắp sâu liều duy nhất",
         "B. Cefixim",
         "C. Doxycyclin",
-        "D. HIỆU ĐÍNH: Sửa ý 2 phương án D thành"
+        "D. Azithromycin"
       ],
       "correct_idx": 0,
       "ans": "3. A (Tổng hợp Case Câu 101: 1. A | 2. D | 3. A)",
@@ -2182,12 +2182,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 123,
       "part": "Phần III",
       "topic": "Tai Mũi Họng - Lec 9: Dị vật đường thở",
-      "q": "Câu 123 (Câu 106 - Ý 2/4 - K117 - đợt 1). (Đề khác:",
+      "q": "Câu 123 (Câu 106 - Ý 2/4 - K117 - đợt 1). Khi thăm khám trẻ nghi ngờ dị vật đường thở (đề biến thể), việc cần làm trước tiên là:",
       "options": [
         "A. Khám phổi",
         "B. Khám tim",
         "C. Soi thanh quản kiểm tra",
-        "D. Đè họng amidan)"
+        "D. Đè họng amidan"
       ],
       "correct_idx": 0,
       "ans": "2. A (Tổng hợp Case Câu 106: 1. A | 2. A | 3. D)",
@@ -2282,8 +2282,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Dị vật đường thở",
         "B. Dị vật thực quản",
-        "C. Viêm thanh quản cấp / D. Cơn hen phế quản cấp",
-        "D. Kê đơn thuốc giãn phế quản"
+        "C. Viêm thanh quản cấp",
+        "D. Cơn hen phế quản cấp"
       ],
       "correct_idx": 0,
       "ans": "1. A (Tổng hợp Case Câu 108: 1. A | 2. A | 3. C)",
@@ -2298,10 +2298,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Tai Mũi Họng - Lec 9: Dị vật đường thở",
       "q": "Câu 129 (Câu 108 - Ý 2/3 - K118 - đợt 1). Làm gì tiếp theo",
       "options": [
-        "A. Xquang ngực thẳng",
-        "B. Ctm",
-        "C. Viêm thanh quản cấp / D. Cơn hen phế quản cấp",
-        "D. Kê đơn thuốc giãn phế quản"
+        "A. X-quang ngực thẳng",
+        "B. Công thức máu",
+        "C. Cho thuốc kháng sinh về nhà",
+        "D. Chụp CT sọ não"
       ],
       "correct_idx": 0,
       "ans": "2. A (Tổng hợp Case Câu 108: 1. A | 2. A | 3. C)",
@@ -2337,7 +2337,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Lông xiêu, quặm mi",
         "B. Viêm kết mạc",
         "C. Lẹo mi",
-        "D. HIỆU ĐÍNH: Bổ sung phương án D (D. Đục thể thủy tinh"
+        "D. Đục thể thủy tinh"
       ],
       "correct_idx": 0,
       "ans": "A. Lông xiêu, quặm mi",
@@ -2487,10 +2487,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Mắt - Lec 13: Viêm kết mạc",
       "q": "Câu 140 (Câu 118 - K118 - đợt 1). Đặc điểm của viêm kết mạc do virus herpes",
       "options": [
-        "A. Có mụn nước theo rìa mi, ...",
+        "A. Có mụn nước mọc thành chùm theo rìa mi, thường ở 1 mắt",
         "B. Luôn bị cả 2 mắt cùng lúc với tiết tố mủ vàng xanh rầm rộ",
         "C. Nhú khổng lồ hình đa giác như lát đá tảng ở kết mạc sụn mi trên",
-        "D. HIỆU ĐÍNH: Phục dựng đầy đủ 4 phương án chuẩn theo bài giảng Viêm kết mạc ĐHYHN:"
+        "D. Tạo màng thật màu trắng xám bám chặt vào kết mạc sụn mi, bóc chảy máu"
       ],
       "correct_idx": 0,
       "ans": "A. Có mụn nước theo rìa mi (mọc thành chùm ở da mi/bờ mi, thường bị 1 mắt)",
@@ -2502,12 +2502,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 141,
       "part": "Phần III",
       "topic": "Mắt - Lec 13: Viêm kết mạc",
-      "q": "Câu 141 (Câu 119 - K117 - đợt 1). Tổn thương đặc hiệu cho viêm kết mạc mùa xuân?\nA. Nhú hình đa giác\nB. Sẹo\nC. Màng …)",
+      "q": "Câu 141 (Câu 119 - K117 - đợt 1). Tổn thương đặc hiệu cho viêm kết mạc mùa xuân là?",
       "options": [
         "A. Hột trên diện sụn",
         "B. Nhú hình đa giác",
         "C. Móng gà",
-        "D. Đục dịch kính (Đề khác:"
+        "D. Đục dịch kính"
       ],
       "correct_idx": 1,
       "ans": "B. Nhú hình đa giác (ở đề biến thể là A)",
@@ -2771,7 +2771,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Răng lung lay do dây chằng giãn rộng",
         "B. Đo tiêu xương ổ răng từ cổ răng đến mào răng",
         "C. Tổn thương các vùng răng đối xứng",
-        "D. HIỆU ĐÍNH: Chỉnh câu B rõ nghĩa hơn theo chuẩn thuật ngữ Nha chu:"
+        "D. Không có mất bám dính lâm sàng"
       ],
       "correct_idx": 1,
       "ans": "B. Đo tiêu xương ổ răng từ cổ răng (cổ giải phẫu CEJ) đến mào răng (mào xương ổ răng)",
@@ -2840,12 +2840,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 160,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 17: Viêm quanh răng",
-      "q": "Câu 160 (Câu 136 - Ý 3/6 - K117 - PHTH). (Đề khác:",
+      "q": "Câu 160 (Câu 136 - Ý 3/6 - K117 - PHTH). Phim cận lâm sàng phù hợp nhất để khảo sát răng 1.1, 2.1 và xương ổ răng là:",
       "options": [
-        "A. Gõ răng",
-        "B. Xquang",
-        "C. Chọc tủy)",
-        "D. Điều trị tủy"
+        "A. X-quang cận chóp",
+        "B. X-quang xuyên sọ",
+        "C. Chọc tủy răng",
+        "D. X-quang mặt thẳng"
       ],
       "correct_idx": 0,
       "ans": "3. A (X-quang cận chóp) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
@@ -2995,7 +2995,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Đỏ da, ngứa",
         "B. Lichen hóa",
         "C. Mụn nước",
-        "D. HIỆU ĐÍNH: Bổ sung phương án D (D. Chảy nước, trợt da cấp tính"
+        "D. Chảy nước, trợt da cấp tính"
       ],
       "correct_idx": 1,
       "ans": "B. Lichen hóa",
@@ -3198,8 +3198,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Tiêm adrenalin",
         "B. Thở oxy",
-        "C. Theo dõi BN",
-        "D. HIỆU ĐÍNH: Bổ sung phương án D (D. Tiêm tĩnh mạch Corticoid và Kháng histamin"
+        "C. Theo dõi bệnh nhân",
+        "D. Tiêm tĩnh mạch Corticoid và Kháng histamin"
       ],
       "correct_idx": 0,
       "ans": "A. Tiêm adrenalin",

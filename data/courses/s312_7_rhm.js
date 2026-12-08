@@ -889,12 +889,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 49,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 49 (Câu 48 - K117 - đợt 1). LDF (Đo lưu lượng mao mạch gì đó) dùng để đo",
+      "q": "Câu 49 (Câu 48 - K117 - đợt 1). Phương pháp LDF (Laser Doppler Flowmetry) dùng để đo:",
       "options": [
         "A. Mức độ viêm xương ổ răng",
         "B. Mức độ viêm tủy",
-        "C. Hồng cầu chảy trong lòng mạch",
-        "D. Độ dẫn truyền TK tủy răng hay gì đấy"
+        "C. Lưu lượng hồng cầu chảy trong lòng mạch tủy răng",
+        "D. Độ dẫn truyền thần kinh tủy răng"
       ],
       "correct_idx": 2,
       "ans": "C. Hồng cầu chảy trong lòng mạch",
@@ -1835,10 +1835,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 103 (Câu 96 - Ý 1/3 - K117 - PH). Triệu chứng quan trọng nhất để chẩn đoán?",
       "options": [
-        "A. Sờ thấy hạt cứng tại R6 dưới",
-        "B. Sờ thấy khối cứng ở R6 dưới",
+        "A. Sờ thấy hạt cứng tại vùng R6 dưới (dọc ống Wharton)",
+        "B. Sờ thấy khối cứng ở vùng R6 dưới",
         "C. Sờ thấy hạch dưới hàm",
-        "D. Phim X-quang cắn hàm dưới (Mandibular occlusal radiograph"
+        "D. Lợi vùng răng 6 dưới sưng đỏ đơn thuần"
       ],
       "correct_idx": 0,
       "ans": "1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton) (Tổng hợp Case Câu 96: 1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton); 2. D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm sàn miệng) [nếu chọn 2/4 thì chọn A và D; nếu chọn 1 phim X-quang đặc hiệu nhất cho sỏi ống Wharton thì chọn D. Cắn hàm dưới]; 3. B (Lấy sỏi tuyến) hoặc C (Dẫn lưu mủ tuyến trong đợt cấp, sau đó lấy sỏi ống tuyến))",
@@ -1875,10 +1875,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 105 (Câu 96 - Ý 3/3 - K117 - PH). Điều trị gì?",
       "options": [
-        "A. Cắt tuyến lấy sỏi",
-        "B. Lấy sỏi tuyến",
-        "C. Dẫn lưu mủ tuyến",
-        "D. Phim X-quang cắn hàm dưới (Mandibular occlusal radiograph"
+        "A. Cắt tuyến dưới hàm lấy sỏi",
+        "B. Rạch ống tuyến lấy sỏi",
+        "C. Dẫn lưu mủ tuyến trong đợt cấp",
+        "D. Theo dõi không can thiệp"
       ],
       "correct_idx": 1,
       "ans": "3. B (Lấy sỏi tuyến) hoặc C (Dẫn lưu mủ tuyến trong đợt cấp, sau đó lấy sỏi ống tuyến) (Tổng hợp Case Câu 96: 1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton); 2. D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm sàn miệng) [nếu chọn 2/4 thì chọn A và D; nếu chọn 1 phim X-quang đặc hiệu nhất cho sỏi ống Wharton thì chọn D. Cắn hàm dưới]; 3. B (Lấy sỏi tuyến) hoặc C (Dẫn lưu mủ tuyến trong đợt cấp, sau đó lấy sỏi ống tuyến))",
@@ -1949,10 +1949,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 109 (Câu 98 - Ý 1/3 - K117 - đợt 2). Triệu chứng quan trọng nhất để chẩn đoán",
       "options": [
-        "A. Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6",
-        "B. ….",
-        "C. Panorama",
-        "D. Sinh hóa máu"
+        "A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6",
+        "B. Sờ thấy hạch dưới hàm",
+        "C. Chụp phim Panorama",
+        "D. Xét nghiệm sinh hóa máu"
       ],
       "correct_idx": 0,
       "ans": "1. A (Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6) (Tổng hợp Case Câu 98: 1. A (Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6); 2. A và C (A. Siêu âm; C. Phim cắn hàm dưới); 3. A (Lấy sỏi) [hoặc C. Dẫn lưu mủ tuyến nếu hỏi xử trí cấp cứu ban đầu khi đang có mủ cấp])",

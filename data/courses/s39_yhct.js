@@ -80,7 +80,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Làm cho sự vật phát sinh, phát triển",
         "B. Làm cho sự vật biến hoá, phát sinh, phát triển",
         "C. Làm cho sự vật không phát sinh, phát triển được",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ phương án D theo cấu trúc đề thi trắc nghiệm YHCT ĐHYHN:"
+        "D. Làm cho sự vật duy trì trạng thái tĩnh tại tuyệt đối"
       ],
       "correct_idx": 1,
       "ans": "B. Làm cho sự vật biến hoá, phát sinh, phát triển",
@@ -336,7 +336,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Bát cương",
       "q": "Câu 17 (Câu 14 - Ý 3/3 - K117/K118). Hội chứng bệnh ở BN này là?",
       "options": [
-        "A. Can thận âm hư)",
+        "A. Can thận âm hư",
         "B. Can thận dương hư",
         "C. Tâm tỳ lưỡng hư",
         "D. Can hỏa thượng viêm"
@@ -407,7 +407,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Nguyên nhân gây bệnh",
       "q": "Câu 21 (Câu 17 - Ý 1/2 - K117/K118). Chẩn đoán bát cương",
       "options": [
-        "A. Biểu thực nhiệt)",
+        "A. Biểu thực nhiệt",
         "B. Biểu thực hàn",
         "C. Lý hư nhiệt",
         "D. Lý thực hàn"
@@ -533,10 +533,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Nguyên nhân gây bệnh",
       "q": "Câu 28 (Câu 20 - Ý 1/2 - K117/K118). Chẩn đoán ở bệnh nhân này? Can thận âm hư",
       "options": [
-        "A. Can thận âm hư)",
+        "A. Can thận âm hư",
         "B. Can thận dương hư",
         "C. Can hỏa thượng viêm",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ 4 phương án cho cả câu 1 ("
+        "D. Tâm tỳ lưỡng hư"
       ],
       "correct_idx": 0,
       "ans": "1. A (Can thận âm hư) (Tổng hợp Case Câu 20: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận))",
@@ -554,7 +554,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Ôn bổ can thận",
         "B. Tư bổ can thận",
         "C. Can hỏa thượng viêm",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ 4 phương án cho cả câu 1 ("
+        "D. Thanh can tả hỏa"
       ],
       "correct_idx": 1,
       "ans": "2. B (Tư bổ can thận) (Tổng hợp Case Câu 20: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận))",
@@ -590,7 +590,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Do huyết không đủ nuôi dưỡng",
         "B. Do huyết ứ trệ gây bế tắc",
         "C. Do khí uất trệ không lưu thông",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ phương án C và D cho câu 2 ("
+        "D. Do nhiệt tà nung nấu huyết dịch"
       ],
       "correct_idx": 0,
       "ans": "2. A (Do huyết không đủ nuôi dưỡng) (Tổng hợp Case Câu 21: 1. B (Huyết hư) | 2. A (Do huyết không đủ nuôi dưỡng))",
@@ -656,10 +656,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Bát pháp",
       "q": "Câu 35 (Câu 25 - Ý 1/2 - K117/K118). Bát cương",
       "options": [
-        "A. Biểu thực hàn)",
+        "A. Biểu thực hàn",
         "B. Biểu thực nhiệt",
         "C. Biểu hư hàn",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ phương án cho câu 1 ("
+        "D. Lý thực hàn"
       ],
       "correct_idx": 0,
       "ans": "1. A (Biểu thực hàn) (Tổng hợp Case Câu 25: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn))",
@@ -677,7 +677,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Phát tán phong hàn",
         "B. Tư bổ can thận",
         "C. Tân lương giải biểu",
-        "D. ĐÃ SỬA: Phục dựng đầy đủ phương án cho câu 1 ("
+        "D. Thanh nhiệt giải độc"
       ],
       "correct_idx": 0,
       "ans": "2. A (Phát tán phong hàn) (Tổng hợp Case Câu 25: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn))",
@@ -763,7 +763,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Ôn, cam",
         "B. Ôn, tân",
         "C. Lương, tân",
-        "D. ĐÃ SỬA: Phục dựng phương án D ("
+        "D. Hàn, khổ"
       ],
       "correct_idx": 2,
       "ans": "C. Lương, tân",
@@ -848,7 +848,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Trừ hàn, điều kinh, an thai",
         "B. Thanh nhiệt, lợi tiểu thông lâm",
         "C. Kiện tỳ bổ phế, thanh nhiệt",
-        "D. ĐÃ SỬA: Phục dựng phương án D ("
+        "D. Phát tán phong nhiệt, giải độc"
       ],
       "correct_idx": 0,
       "ans": "A. Trừ hàn, điều kinh, an thai",
@@ -916,7 +916,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Ngoài cùng nếp gấp khuỷu khi gấp khuỷu 90 độ",
         "B. Ngoài cùng nếp gấp khuỷu khi gấp khuỷu 45 độ",
         "C. Trong cùng nếp gấp khuỷu khi gấp khuỷu 90 độ",
-        "D. Trong cùng nếp gấp khuỷu khi gấp khuỷu 90 độ"
+        "D. Trong cùng nếp gấp khuỷu khi gấp khuỷu 45 độ"
       ],
       "correct_idx": 0,
       "ans": "A. Ngoài cùng nếp gấp khuỷu khi gấp khuỷu 90 độ",
@@ -962,12 +962,12 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "num": 53,
       "part": "Phần II",
       "topic": "Huyệt",
-      "q": "Câu 53 (Câu 42 - K117/K118). Vị trí huyệt khí suyễn?\nĐề gốc bị khuyết hoàn toàn 4 phương án A, B, C, D và khuyết đáp án ('Vị trí huyệt khí suyễn?'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án trắc nghiệm chuẩn theo giáo trình YHCT ĐHYHN:\n'Vị trí của huyệt Khí suyễn là:",
+      "q": "Câu 53 (Câu 42 - K117/K118). Vị trí của huyệt Khí suyễn là:",
       "options": [
         "A. Từ mỏm gai đốt sống lưng D7 đo ngang ra 2 thốn",
-        "B. Từ mỏm gai đốt sống cổ C7 (hoặc D1-D7) đo ngang ra 0,5 thốn",
+        "B. Từ mỏm gai đốt sống cổ C7 đo ngang ra 0,5 thốn",
         "C. Từ dưới mỏm gai đốt sống lưng D7 đo ngang ra 1,5 thốn",
-        "D. Từ dưới mỏm gai đốt sống lưng D3 đo ngang ra 1,5 thốn' ĐÁP ÁN THAY ĐỔI RA SAO: Bổ sung đáp án chuẩn là **A (Từ mỏm gai đốt sống lưng D7 đo ngang ra 2 thốn)**."
+        "D. Từ dưới mỏm gai đốt sống lưng D3 đo ngang ra 1,5 thốn"
       ],
       "correct_idx": 0,
       "ans": "A. Từ mỏm gai đốt sống lưng D7 đo ngang ra 2 thốn",
@@ -998,10 +998,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Huyệt",
       "q": "Câu 55 (Câu 44 - Ý 1/2 - K117/K118). Thực hiện tác động các huyệt ở chi trên là?",
       "options": [
-        "A. Túc tam lý, nội quan, ngoại quan, hợp cốc, bát tà",
-        "B. Nội quan, ngoại quan, thần môn, hợp cốc, bát tà",
-        "C. Dương trì, nội quan … hoy đại loại zay nha",
-        "D. ĐÃ SỬA: Phục dựng chuẩn xác văn phong lâm sàng và đầy đủ các phương án:"
+        "A. Túc tam lý, Nội quan, Ngoại quan, Hợp cốc, Bát tà",
+        "B. Nội quan, Ngoại quan, Thần môn, Hợp cốc, Bát tà",
+        "C. Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà",
+        "D. Khúc trì, Thiếu hải, Ủy trung, Hợp cốc, Bát tà"
       ],
       "correct_idx": 2,
       "ans": "1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) (Tổng hợp Case Câu 44: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng))",
@@ -1016,10 +1016,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Huyệt",
       "q": "Câu 56 (Câu 44 - Ý 2/2 - K117/K118). Thủ thuật châm?",
       "options": [
-        "A. Nghiêng",
-        "B. Thẳng",
-        "C. Xiên",
-        "D. ĐÃ SỬA: Phục dựng chuẩn xác văn phong lâm sàng và đầy đủ các phương án:"
+        "A. Châm ngang",
+        "B. Châm thẳng",
+        "C. Châm xiên",
+        "D. Châm luồn dưới da"
       ],
       "correct_idx": 1,
       "ans": "2. B (Châm thẳng) (Tổng hợp Case Câu 44: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng))",
@@ -1034,8 +1034,8 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Châm - cứu - giác hơi",
       "q": "Câu 57 (Câu 45 - Ý 1/2 - K117/K118). Châm các huyệt nào?",
       "options": [
-        "A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh)",
-        "B. Chỉ châm các huyệt ở bên lành (bên trái",
+        "A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh",
+        "B. Chỉ châm các huyệt ở bên lành (bên trái), không châm bên liệt",
         "C. Chỉ châm các huyệt vùng đầu mặt cổ, không châm các huyệt ở tứ chi",
         "D. Chỉ châm A thị huyệt tại vùng thắt lưng"
       ],
@@ -1105,9 +1105,9 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "q": "Câu 61 (Câu 48 - K117/K118). Bệnh chỉ châm mà không cứu ?",
       "options": [
         "A. Liệt 7 do cảm lạnh",
-        "B. Viêm gì đấy",
-        "C. … do cảm lạnh",
-        "D. … do cảm lạnh"
+        "B. Viêm khớp cấp (sưng, nóng, đỏ, đau)",
+        "C. Đau thắt lưng cấp do cảm lạnh",
+        "D. Đau vai gáy cấp do cảm lạnh"
       ],
       "correct_idx": 1,
       "ans": "B. Viêm khớp cấp (sưng, nóng, đỏ, đau)",
@@ -1175,7 +1175,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Thuốc bột",
         "B. Thuốc hoàn",
         "C. Rượu thuốc",
-        "D. Thuốc thang)"
+        "D. Thuốc thang"
       ],
       "correct_idx": 3,
       "ans": "1. D (Thuốc thang) (Tổng hợp Case Câu 52: 1. D (Thuốc thang) | 2. B (Phong trì, Phong môn, Hợp cốc))",
@@ -1244,10 +1244,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Liệt VII ngoại biên",
       "q": "Câu 69 (Câu 54 - Ý 1/4 - K117/K118). Chẩn đoán theo bát cương",
       "options": [
-        "A. Biểu thực hàn)",
+        "A. Biểu thực hàn",
         "B. Biểu thực nhiệt",
         "C. Lý thực hàn",
-        "D. ĐÃ SỬA: Phục dựng 4 phương án A, B, C, D cho câu 1 ("
+        "D. Lý hư hàn"
       ],
       "correct_idx": 0,
       "ans": "1. A (Biểu thực hàn) (Tổng hợp Case Câu 54: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang))",
@@ -1370,10 +1370,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Đau thắt lưng",
       "q": "Câu 76 (Câu 56 - Ý 1/2 - K117/K118). Thể bệnh theo bát cương",
       "options": [
-        "A. Biểu thực)",
+        "A. Biểu thực",
         "B. Biểu thực hàn",
         "C. Lý hư nhiệt",
-        "D. ĐÃ SỬA: Phục dựng 4 phương án cho câu 1 ("
+        "D. Lý hư hàn"
       ],
       "correct_idx": 0,
       "ans": "1. A (Biểu thực) (Tổng hợp Case Câu 56: 1. A (Biểu thực) | 2. B (Huyết ứ))",
@@ -1391,7 +1391,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Huyết hư",
         "B. Huyết ứ",
         "C. Phong nhiệt",
-        "D. ĐÃ SỬA: Phục dựng 4 phương án cho câu 1 ("
+        "D. Hàn thấp"
       ],
       "correct_idx": 1,
       "ans": "2. B (Huyết ứ) (Tổng hợp Case Câu 56: 1. A (Biểu thực) | 2. B (Huyết ứ))",
@@ -1406,10 +1406,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Đau TK tọa",
       "q": "Câu 78 (Câu 57 - Ý 1/2 - K117/K118). Châm các huyệt nào?",
       "options": [
-        "A. Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn",
-        "B. Mệnh môn, thận du, đại trường du, hoàn khiêu, ủy trung",
+        "A. Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ân môn, Ủy trung, Thừa sơn",
+        "B. Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ủy trung",
         "C. Thận du, Đại trường du, Lương khâu, Độc tỵ, Túc tam lý, Dương lăng tuyền",
-        "D. ĐÃ SỬA: Phục dựng phương án C và D cho câu 1:"
+        "D. Kiên ngung, Khúc trì, Ngoại quan, Hợp cốc"
       ],
       "correct_idx": 0,
       "ans": "1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) (Tổng hợp Case Câu 57: 1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) | 2. C (Vựng châm))",
@@ -1442,10 +1442,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Đau vai gáy",
       "q": "Câu 80 (Câu 58 - Ý 1/2 - K117/K118). Thủ thuật XBBH cho bệnh nhân:",
       "options": [
-        "A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ)",
+        "A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ",
         "B. Xoa, miết, phân, véo",
         "C. Chỉ dùng động tác Vê và Rung khớp cổ",
-        "D. ĐÃ SỬA: Phục dựng 4 phương án cho câu 1:"
+        "D. Chống chỉ định xoa bóp bấm huyệt"
       ],
       "correct_idx": 0,
       "ans": "1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) (Tổng hợp Case Câu 58: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả))",
@@ -1463,7 +1463,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Châm bổ",
         "B. Châm tả",
         "C. Châm bình bổ bình tả",
-        "D. ĐÃ SỬA: Phục dựng 4 phương án cho câu 1:"
+        "D. Chỉ cứu ngải, không châm"
       ],
       "correct_idx": 1,
       "ans": "2. B (Châm tả) (Tổng hợp Case Câu 58: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả))",
@@ -1495,7 +1495,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
       "topic": "Viêm quanh khớp vai",
       "q": "Câu 83 (Câu 60 - Ý 1/4 - K117/K118). Chẩn đoán bát cương",
       "options": [
-        "A. Biểu thực hàn)",
+        "A. Biểu thực hàn",
         "B. Biểu thực nhiệt",
         "C. Lý hư nhiệt",
         "D. Lý hư hàn"

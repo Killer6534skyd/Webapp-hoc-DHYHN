@@ -90,7 +90,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Khiếm khuyết",
         "B. Tàn tật",
         "C. Giảm chức năng",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Không phân loại vào nhóm nào"
       ],
       "correct_idx": 0,
       "ans": "A. Khiếm khuyết",
@@ -107,7 +107,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Paraffin",
         "B. Chườm nóng",
         "C. Chườm lạnh",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Chiếu đèn hồng ngoại"
       ],
       "correct_idx": 2,
       "ans": "C. Chườm lạnh",
@@ -210,10 +210,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
       "q": "Câu 10 (Câu 6 - ĐHYHN). 36. Dùng dụng cụ chỉnh hình khi nào?",
       "options": [
-        "A. Hạn chế co cứng, co rút",
-        "B. Thay thế....",
+        "A. Phòng ngừa và hạn chế co cứng, co rút, biến dạng khớp, bảo vệ khớp hoặc trợ giúp vận động",
+        "B. Thay thế một phần hoặc toàn bộ chi thể bị mất",
         "C. Thay thế hoàn toàn việc tập vận động trị liệu",
-        "D. ĐÃ SỬA GÌ: Khôi phục đầy đủ 4 phương án trắc nghiệm chuẩn theo bài"
+        "D. Điều trị triệt để nguyên nhân gây tổn thương thần kinh trung ương"
       ],
       "correct_idx": 0,
       "ans": "A. Hạn chế co cứng, co rút, phòng ngừa biến dạng khớp và bảo vệ khớp / trợ giúp vận động khi yếu liệt cơ",
@@ -382,12 +382,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 20,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 20 (Câu 14 - ĐHYHN). 20. Đau khớp vai trái, hạn chế vận động gấp, duỗi và xoay vai. Được chẩn đoán viêm quanh\nkhớp vai và có chỉ định điều trị phục hồi chức năng.\nTư vấn bài tập, trừ?\nA. Siêu âm\nB. Điện xung\nC. Hồng ngoại",
+      "q": "Câu 20 (Câu 14 - ĐHYHN). Đau khớp vai trái, hạn chế vận động gấp, duỗi và xoay vai, chẩn đoán viêm quanh khớp vai. Tư vấn bài tập tại nhà cho bệnh nhân, TRỪ?",
       "options": [
-        "A. Leo xà đơn",
-        "B. Ròng rọc",
-        "C. … 21. Phương pháp vật lý trị liệu gì cho viêm gì ấy hic (hay là case trên ta …) kiểu đại ý là để không dính?",
-        "D. Chườm nóng"
+        "A. Leo xà đơn (đu xà đơn)",
+        "B. Tập ròng rọc",
+        "C. Tập bò tường / thang tường",
+        "D. Tập con lắc Codman / bài tập vẩy tay"
       ],
       "correct_idx": 0,
       "ans": "Câu 20: A. Leo xà đơn (Đu xà đơn) | Câu 21: A. Siêu âm",
@@ -701,15 +701,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 38,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 38 (Câu 27 - Ý 1/4 - ĐHYHN). . Bệnh nhân nam, tiền sử thoái hóa cột sống, vào viện vì đau lưng 1 tuần, đau lan xuống\nmặt sau đùi, Lang(+), không rối loạn cơ tròn",
+      "q": "Câu 38 (Câu 27 - Ý 1/4 - ĐHYHN). Bệnh nhân nam, tiền sử thoái hóa cột sống, vào viện vì đau lưng 1 tuần, đau lan xuống mặt sau đùi, Lasègue (+), không rối loạn cơ tròn. Đau lưng thuộc kiểu nào?",
       "options": [
         "A. Đau theo rễ thần kinh",
-        "B. hay Valleix (C",
-        "C. độ giãn cột sống thắt lưng",
-        "D. Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)"
+        "B. Đau do sai tư thế",
+        "C. Đau kiểu viêm",
+        "D. Đau nội tạng quy chiếu"
       ],
       "correct_idx": 0,
-      "ans": "17.1: A. Đau theo rễ thần kinh (Tổng hợp Case Câu 27: 17.1: A. Đau theo rễ thần kinh | 17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH TỪ B+D SANG A+D] | 17.3: A. Siêu âm chậu hông)",
+      "ans": "17.1: A. Đau theo rễ thần kinh",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 17.1: A. Đau theo rễ thần kinh | 17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH.",
       "_e": 5,
       "is_trap": true,
@@ -726,10 +726,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Đau theo rễ thần kinh",
         "B. Đau do sai tư thế",
         "C. Đau kiểu viêm",
-        "D. độ giãn cột sống thắt lưng"
+        "D. Đau cơ học tại chỗ không lan"
       ],
       "correct_idx": 0,
-      "ans": "17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH TỪ B+D SANG A+D] (Tổng hợp Case Câu 27: 17.1: A. Đau theo rễ thần kinh | 17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH TỪ B+D SANG A+D] | 17.3: A. Siêu âm chậu hông)",
+      "ans": "17.1: A. Đau theo rễ thần kinh",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 17.1: A. Đau theo rễ thần kinh | 17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH.",
       "_e": 5,
       "is_trap": true,
@@ -798,13 +798,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 43,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 43 (Câu 29 - ĐHYHN). 16-17. CASE: BN nữ 85 tuổi, tiền sử loãng xương, xẹp đốt sống đã xi măng, BMI 21 kg/m2.\nĐau từ thắt lưng lan xuống mặt sau đùi. Khám thấy co cứng cơ cạnh cột sống, nghiệm pháp\nLasègue (+) 2 bên, Valleix (+), dấu hiệu giật dây chuông (+), không có rối loạn cơ tròn\n16. Chẩn đoán?\na. Tư vấn giảm cân\nb. …\nc. Paraffin",
+      "q": "Câu 43 (Câu 29 - ĐHYHN). BN nữ 85 tuổi, tiền sử loãng xương, xẹp đốt sống đã bơm xi măng, BMI 21 kg/m². Đau từ thắt lưng lan xuống mặt sau đùi, co cứng cơ cạnh sống, Lasègue (+) 2 bên, Valleix (+), giật dây chuông (+), không rối loạn cơ tròn. Chẩn đoán phù hợp nhất?",
       "options": [
         "A. Đau thần kinh tọa",
         "B. Đau thắt lưng cấp không rõ nguyên nhân",
-        "C. … 17. Tư vấn điều trị hiện tại cho bệnh nhân này?",
-        "D. Siêu âm hay kéo giãn á :((",
-        "E. Đeo nẹp cột sống Chọn 3 ý"
+        "C. Hội chứng đuôi ngựa",
+        "D. Viêm khớp cùng chậu đơn thuần"
       ],
       "correct_idx": 0,
       "ans": "Câu 16: A. Đau thần kinh tọa | Câu 17 (Chọn 3 ý): Paraffin (c), Siêu âm trị liệu / Điện xung (b/d), và Đeo nẹp cột sống (e) [Tuyệt đối KHÔNG chọn Giảm cân và KHÔNG chọn Kéo giãn cột sống].",
@@ -816,12 +815,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 44,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 44 (Câu 30 - ĐHYHN). 18-19. CASE: Bệnh nhân nam 1x tuổi, tiền sử khỏe mạnh, đang chơi bi-a thì thấy đau thắt lưng,\nhạn chế vận động cúi và nghiêng người, đau tăng khi vận động, giảm khi ngồi nghỉ. Thấy cột\nsống vẹo lệch sang phải, mất đường cong sinh lý, có co cứng cơ cạnh cột sống L4-5? Lasegue 90 độ 2 bên, nghiệm pháp ép và dãn cánh chậu (-)\n18. Chẩn đoán?\nA. Paraffin\nB. Kéo giãn CSTL\nC. Điện xung",
+      "q": "Câu 44 (Câu 30 - ĐHYHN). Bệnh nhân nam trẻ tuổi, tiền sử khỏe mạnh, đang chơi bi-a thì thấy đau thắt lưng cấp, vẹo cột sống sang phải, mất đường cong sinh lý, co cứng cơ cạnh cột sống L4–L5, Lasègue 90° hai bên, ép - giãn cánh chậu (-). Chẩn đoán phù hợp nhất?",
       "options": [
         "A. Đau thần kinh tọa",
-        "B. Đau thắt lưng do căng dãn dây chằng",
-        "C. … 19. Phương án điều trị cho BN?",
-        "D. Siêu âm"
+        "B. Đau thắt lưng do căng giãn dây chằng",
+        "C. Viêm cột sống dính khớp",
+        "D. Hội chứng đuôi ngựa"
       ],
       "correct_idx": 1,
       "ans": "Câu 18: B. Đau thắt lưng do căng giãn dây chằng (cơ học cấp tính) | Câu 19: C. Điện xung (trong giai đoạn đau cấp tính ngay sau chấn thương tư thế) hoặc A. Paraffin (nếu đề hỏi phương pháp nhiệt nông làm giãn cơ cạnh sống; xem thêm mục 33).",
@@ -833,12 +832,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 45,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 45 (Câu 31 - ĐHYHN). 24-27. CASE: Bệnh nhân … tuổi, đau thắt lưng lan xuống mông, mặt sau đùi và mặt trước ngoài\ncẳng chân lan xuống bàn chân bên trái, bệnh nhân không thể đi bằng gót, phải kiễng mũi chân\nlên, đau tăng khi vận động, giảm khi nghỉ ngơi. Khám thấy cột sống vẹo gì đấy, co cứng cơ cạnh CSTL L4-L5, hạn chế vận động cúi ngửa nghiêng xoay, nghiệm pháp Lasègue (+), Valleix (+),dấu hiệu giật dây chuông (+), không có rối loạn cơ tròn\n24. Định hướng bệnh nhân bị gì?\nA. XQ cột sống\nB. CT\nC. Siêu âm chậu hông\nD. Mật độ xương\n26. Chẩn đoán?\nA. Đau thần kinh tọa rễ L5\nB. Đau thần kinh tọa rễ S1\nC. Hội chứng đuôi ngựa\nD. …\n27. Nghiệm pháp để đánh giá độ giãn cột sống thắt lưng?\na) Lasegue\nb) Tay đất\nc) Valleix\nd) Schober\nA. a + c\nB. a + d\nC. b + c\nD. b + d",
+      "q": "Câu 45 (Câu 31 - ĐHYHN). Bệnh nhân đau thắt lưng lan xuống mông, mặt sau đùi và mặt trước ngoài cẳng chân trái, không đi được bằng gót phải kiễng mũi chân, Lasègue (+), Valleix (+), giật dây chuông (+), không rối loạn cơ tròn. Định hướng bệnh nhân bị gì?",
       "options": [
-        "A. Thoái hóa CSTL",
-        "B. Đau do thần kinh tọa",
+        "A. Thoái hóa cột sống thắt lưng đơn thuần",
+        "B. Đau dây thần kinh tọa",
         "C. Viêm cột sống dính khớp",
-        "D. … 25. Cận lâm sàng cần làm, trừ?"
+        "D. Hội chứng đuôi ngựa"
       ],
       "correct_idx": 1,
       "ans": "Câu 24: B. Đau do thần kinh tọa | Câu 25: C. Siêu âm chậu hông | Câu 26: A. Đau thần kinh tọa rễ L5 | Câu 27: D. b + d (Tay đất + Schober)",
@@ -867,15 +866,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 47,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 47 (Câu 33 - Ý 1/8 - K118 PH). : case 22 tuổi đang chơi bi-a thì bị đau lưng, cột sống vẹo trái, cơ cứng cơ\ncạnh sống bên trái lasegue 2 bên 90 độ",
+      "q": "Câu 47 (Câu 33 - Ý 1/8 - K118 PH). Nam 22 tuổi đang chơi bi-a bị đau lưng cấp, cột sống vẹo trái, co cứng cơ cạnh sống trái, Lasègue 2 bên 90°. Chẩn đoán phù hợp nhất là:",
       "options": [
-        "A. Parafin, B. Chườm lạnh, C. Siêu âm, D. Sóng ngắn cho co cứng cơ cạnh sống do căng giãn dây chằng, Parafin (A",
-        "B. Siêu âm hoặc C. Chườm nóng tùy khóa đề",
-        "C. dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A",
-        "D. 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức)"
+        "A. Đau thắt lưng do giãn dây chằng quá mức",
+        "B. Viêm cột sống dính khớp",
+        "C. Đau thần kinh tọa do thoát vị đĩa đệm",
+        "D. Chấn thương tủy sống"
       ],
-      "correct_idx": 3,
-      "ans": "Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức) (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 0,
+      "ans": "7.1: A. Đau thắt lưng do giãn dây chằng quá mức",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -889,11 +888,11 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Đau thắt lưng do giãn dây chằng quá mức",
         "B. Viêm cột sống dính khớp",
-        "C. Siêu âm) hoặc A (Parafin)",
-        "D. Không chọn cả 3 vì đều là CCĐ"
+        "C. Đau thần kinh tọa do chèn ép rễ",
+        "D. Hội chứng đuôi ngựa"
       ],
-      "correct_idx": 2,
-      "ans": "7.2 - C (Siêu âm) hoặc A (Parafin) (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 0,
+      "ans": "7.1: A. Đau thắt lưng do giãn dây chằng quá mức",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -910,8 +909,8 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "C. Siêu âm",
         "D. Sóng ngắn"
       ],
-      "correct_idx": 0,
-      "ans": "7.3 - A (Giảm đau thần kinh). (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 2,
+      "ans": "7.2: C. Siêu âm (hoặc A. Parafin)",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -923,13 +922,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh đau thắt lưng",
       "q": "Câu 50 (Câu 33 - Ý 4/8 - K118 PH). Trị liệu gì không dùng trong trường hợp này",
       "options": [
-        "A. Giảm đau thần kinh",
-        "B. Giảm đau, giãn cơ",
-        "C. dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A",
-        "D. 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại)"
+        "A. Thuốc giảm đau thần kinh (Pregabalin/Gabapentin)",
+        "B. Thuốc giảm đau cơ học, giãn cơ",
+        "C. Siêu âm trị liệu",
+        "D. Đắp Parafin"
       ],
-      "correct_idx": 3,
-      "ans": "Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại) (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 0,
+      "ans": "7.3 (TRỪ): A. Thuốc giảm đau thần kinh",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -939,15 +938,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 51,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 51 (Câu 33 - Ý 5/8 - K118 PH). : Case con bé 22 tuổi bị vẹo cột sống đã mổ nẹp cột sống, xong nó đột ngột bị\nđau thắt lưng khi làm nhân viên thu vé (cũng co cơ ý)",
+      "q": "Câu 51 (Câu 33 - Ý 5/8 - K118 PH). Bệnh nhân nữ 22 tuổi có tiền sử mổ nẹp vít cột sống (vẹo cột sống), đột ngột đau thắt lưng co cơ. Biện pháp vật lý trị liệu nào được áp dụng an toàn?",
       "options": [
-        "A. Làm nóng kim loại trong cột sống)",
-        "B. Siêu âm hoặc C. Chườm nóng tùy khóa đề",
-        "C. dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A",
-        "D. Không chọn cả 3 vì đều là CCĐ"
+        "A. Sóng ngắn",
+        "B. Siêu âm trị liệu",
+        "C. Kéo giãn cột sống bằng máy",
+        "D. Điện phân dẫn thuốc kim loại"
       ],
-      "correct_idx": 0,
-      "ans": "8.2 - A (Làm nóng kim loại trong cột sống) (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 1,
+      "ans": "8.1: B. Siêu âm trị liệu (hoặc chườm nóng nông; tuyệt đối chống chỉ định Sóng ngắn)",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -964,8 +963,8 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "C. Chườm nóng vì siêu âm và sóng ngắn là chống chỉ định",
         "D. Không cái nào đúng vì nhiệt nóng làm tăng co cơ"
       ],
-      "correct_idx": 0,
-      "ans": "8.3 (TRỪ) - Sóng ngắn. (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 1,
+      "ans": "8.1: B. Siêu âm (hoặc C. Chườm nóng nông; chống chỉ định A. Sóng ngắn)",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -977,13 +976,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh đau thắt lưng",
       "q": "Câu 53 (Câu 33 - Ý 7/8 - K118 PH). Vì sao ko dùng sóng ngắn",
       "options": [
-        "A. Làm nóng kim loại trong cột sống",
-        "B. Không tác dụng",
-        "C. dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A",
-        "D. (TRỪ) - Sóng ngắn."
+        "A. Làm nóng kim loại trong cột sống gây bỏng mô sâu",
+        "B. Không có tác dụng giảm đau",
+        "C. Gây giảm mật độ xương tức thì",
+        "D. Gây liệt cơ cạnh sống"
       ],
-      "correct_idx": 3,
-      "ans": "8.3 (TRỪ) - Sóng ngắn. (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "correct_idx": 0,
+      "ans": "8.2: A. Làm nóng kim loại trong cột sống gây bỏng mô sâu",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -993,15 +992,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 54,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 54 (Câu 33 - Ý 8/8 - K118 PH). Cũng hỏi cái nào trừ ư",
+      "q": "Câu 54 (Câu 33 - Ý 8/8 - K118 PH). Ở bệnh nhân đã mổ nẹp vít kim loại cột sống, biện pháp nào sau đây KHÔNG được dùng (chống chỉ định)?",
       "options": [
-        "A. Parafin, B. Chườm lạnh, C. Siêu âm, D. Sóng ngắn cho co cứng cơ cạnh sống do căng giãn dây chằng, Parafin (A",
-        "B. Siêu âm hoặc C. Chườm nóng tùy khóa đề",
-        "C. dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A",
-        "D. (TRỪ) - Sóng ngắn."
+        "A. Chườm nóng nông",
+        "B. Siêu âm trị liệu",
+        "C. Xoa bóp nhẹ nhàng giãn cơ",
+        "D. Sóng ngắn"
       ],
       "correct_idx": 3,
-      "ans": "8.3 (TRỪ) - Sóng ngắn. (Tổng hợp Case Câu 33: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đau thần kinh). | Câu 8: 8.1 - B (Siêu âm) hoặc C (Chườm nóng - vì sóng ngắn là chống chỉ định với nẹp vít kim loại); 8.2 - A (Làm nóng kim loại trong cột sống); 8.3 (TRỪ) - Sóng ngắn.)",
+      "ans": "8.3 (TRỪ): D. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
       "_e": 6,
       "stem_id": "case_s312_1_phcn_r36"
@@ -1011,15 +1010,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 55,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 55 (Câu 34 - Ý 1/3 - ĐHYHN). : BN 87 tuổi, tiền sử loãng xương,...BN đột nhiên xuất hiện đau cột sống\nthắt lưng, lan xuống vùng mông, bên trái đau lan xuống mông, mặt sau đùi, cẳng\nchân,.. (đau kiểu rễ tk tọa), lassege bên trái 60 độ",
+      "q": "Câu 55 (Câu 34 - Ý 1/3 - ĐHYHN). BN 87 tuổi, tiền sử loãng xương, đột nhiên đau cột sống thắt lưng lan xuống mông, mặt sau đùi và cẳng chân trái, Lasègue trái 60°. Chẩn đoán sơ bộ là:",
       "options": [
         "A. Đau dây thần kinh tọa",
-        "B. Không chọn cả 3 vì đều là CCĐ",
-        "C. Chườm nóng",
-        "D. Siêu âm vì sóng ngắn là CCĐ"
+        "B. Chấn thương tủy sống",
+        "C. Trật đốt sống",
+        "D. Viêm khớp cùng chậu đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "14.1: A. Đau dây thần kinh tọa (Tổng hợp Case Câu 34: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống)",
+      "ans": "14.1: A. Đau dây thần kinh tọa",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "_e": 7,
       "stem_id": "case_s312_1_phcn_r37"
@@ -1031,13 +1030,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh đau thắt lưng",
       "q": "Câu 56 (Câu 34 - Ý 2/3 - ĐHYHN). Chẩn đoán sơ bộ",
       "options": [
-        "A. Đau dây tk tọa",
+        "A. Đau dây thần kinh tọa",
         "B. Chấn thương tủy sống",
         "C. Trật đốt sống",
-        "D. (TRỪ): C. Kéo giãn cột sống"
+        "D. Viêm khớp háng"
       ],
-      "correct_idx": 3,
-      "ans": "14.2 (TRỪ): C. Kéo giãn cột sống (Tổng hợp Case Câu 34: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống)",
+      "correct_idx": 0,
+      "ans": "14.1: A. Đau dây thần kinh tọa",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "_e": 7,
       "stem_id": "case_s312_1_phcn_r37"
@@ -1139,13 +1138,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh đau thắt lưng",
       "q": "Câu 62 (Câu 36 - Ý 4/4 - RV đợt 2). CLS cần làm trừ:",
       "options": [
-        "A. (CLS cần làm, TRỪ): B. Siêu âm khớp thắt lưng chậu",
-        "B. SÂ khớp thắt lưng chậu",
-        "C. Xquang",
+        "A. Chụp MRI / CLVT cột sống thắt lưng",
+        "B. Siêu âm khớp thắt lưng chậu",
+        "C. X-quang cột sống thắt lưng",
         "D. Đo mật độ xương"
       ],
-      "correct_idx": 0,
-      "ans": "Câu 4 (CLS cần làm, TRỪ): B. Siêu âm khớp thắt lưng chậu (Tổng hợp Case Câu 36: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp lưng ngắn hạn trong giai đoạn đau 1 tuần; tránh kéo giãn nếu loãng xương nặng) | Câu 3: B. Tập thể dục xe đạp, đi bộ (kết hợp kiểm soát cân nặng vì BMI = 24) | Câu 4 (CLS cần làm, TRỪ): B. Siêu âm khớp thắt lưng chậu)",
+      "correct_idx": 1,
+      "ans": "Câu 4 (CLS cần làm, TRỪ): B. Siêu âm khớp thắt lưng chậu",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp l.",
       "_e": 8,
       "stem_id": "case_s312_1_phcn_r39"
@@ -1160,7 +1159,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Luyện nghe",
         "B. Chỉnh âm",
         "C. Luyện cơ lưỡi",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Phát triển ngôn ngữ / tăng vốn từ"
       ],
       "correct_idx": 2,
       "ans": "C. Luyện cơ lưỡi",
@@ -1177,7 +1176,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Tập vận động miệng lưỡi",
         "B. Tập nghe",
         "C. Phát triển ngôn ngữ",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Chỉnh âm và phát triển kỹ năng giao tiếp xã hội / học đường"
       ],
       "correct_idx": 0,
       "ans": "A. Tập vận động miệng lưỡi",
@@ -1386,7 +1385,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Chỉnh chế độ ăn",
         "B. Điều chỉnh tư thế",
         "C. Luyện giọng nói",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Tập các bài tập nuốt và vận động cơ môi, má, lưỡi, hàm"
       ],
       "correct_idx": 2,
       "ans": "C. Luyện giọng nói",
@@ -1543,7 +1542,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Can thiệp hành vi, vận động trị liệu, hoạt động trị liệu, âm ngữ trị liệu, luyện nghe",
         "B. Can thiệp hành vi, vận động trị liệu, hoạt động trị liệu, âm ngữ trị liệu",
         "C. Can thiệp hành vi, hoạt động trị liệu, âm ngữ trị liệu",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Chỉ dùng thuốc hướng thần và âm ngữ trị liệu"
       ],
       "correct_idx": 1,
       "ans": "B. Can thiệp hành vi, vận động trị liệu, hoạt động trị liệu, âm ngữ trị liệu",
@@ -1577,7 +1576,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Tổn thương thần kinh trung ương và ngoại biên",
         "B. Tổn thương thần kinh trung ương tiến triển",
         "C. Tổn thương thần kinh trung ương không tiến triển",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Tổn thương thần kinh ngoại biên không tiến triển"
       ],
       "correct_idx": 2,
       "ans": "C. Tổn thương thần kinh trung ương không tiến triển",
@@ -1730,7 +1729,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Sonde tiểu ngắt quãng",
         "B. Tập mạnh cơ sàn chậu",
         "C. Đặt sonde tiểu lưu cố định lâu dài",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án C ("
+        "D. Đóng bỉm suốt ngày đêm"
       ],
       "correct_idx": 1,
       "ans": "B. Tập mạnh cơ sàn chậu (kết hợp chương trình tập luyện bàng quang đi tiểu theo giờ; lưu ý nếu có thể tích nước tiểu tồn dư lớn gây NKTN tái diễn thì chỉ định A. Đặt sonde tiểu sạch ngắt quãng).",
@@ -1781,7 +1780,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Tính mềm dẻo của thần kinh",
         "B. Sự hợp tác của người bệnh",
         "C. Mức độ tổn thương",
-        "D. ĐÃ SỬA GÌ: Bổ sung phương án D ("
+        "D. Sự tái sinh hoàn toàn các nơron thần kinh đã bị hoại tử"
       ],
       "correct_idx": 0,
       "ans": "A. Tính mềm dẻo của thần kinh (Neuroplasticity)",
@@ -1861,15 +1860,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 104,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 104 (Câu 74 - Ý 1/3 - ĐHYHN). : Bệnh nhân nam, 27 tuổi, ngã cao 2m, liệT tủy hoàn toàn C5/ASIA A",
+      "q": "Câu 104 (Câu 74 - Ý 1/3 - ĐHYHN). Bệnh nhân nam 27 tuổi, ngã cao 2m, liệt tủy hoàn toàn C5 / ASIA A. Nội dung cần tư vấn ưu tiên cho người nhà là:",
       "options": [
-        "A. ĐÃ SỬA GÌ: Hiệu đính lại câu 20.2 trong `raw_answer` và `raw_note`! Trong `raw_note` người làm đề ghi",
-        "B. Hướng điều trị, tiên lượng",
-        "C. Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực",
-        "D. Mở rộng thể tích lồng ngực"
+        "A. Chấp nhận tàn tật, không cần tập luyện",
+        "B. Hướng điều trị phục hồi chức năng và tiên lượng",
+        "C. Hướng dẫn bệnh nhân tự đi lại sớm",
+        "D. Ngừng theo dõi hô hấp sau xuất viện"
       ],
       "correct_idx": 1,
-      "ans": "20.1: B. Hướng điều trị, tiên lượng (Tổng hợp Case Câu 74: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự đặt sonde tiểu' vì C5 ASIA A liệt hoàn toàn các cơ bàn tay C6-T1; lưu ý về mặt y khoa C5 ASIA A đã liệt toàn bộ cơ liên sườn T1-T12 nên RẤT CẦN tập mở rộng lồng ngực, trừ khi khóa đề gốc gán nhầm chỉ định này riêng cho C1-C4).)",
+      "ans": "20.1: B. Hướng điều trị phục hồi chức năng và tiên lượng",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự .",
       "_e": 11,
       "stem_id": "case_s312_1_phcn_r74"
@@ -1881,13 +1880,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
       "q": "Câu 105 (Câu 74 - Ý 2/3 - ĐHYHN). Cần tư vấn gì cho người nhà?",
       "options": [
-        "A. Chấp nhận sự thật",
+        "A. Chấp nhận sự thật, không can thiệp",
         "B. Hướng điều trị, tiên lượng",
-        "C. (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự đặt sonde tiểu' vì C5 ASIA A liệt hoàn toàn các cơ bàn tay C6-T1; lưu ý về mặt y khoa C5 ASIA A đã liệt toàn bộ cơ liên sườn T1-T12 nên RẤT CẦN tập mở rộng lồng ngực, trừ khi khóa đề gốc gán nhầm chỉ định này riêng cho C1-C4).",
-        "D. Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực"
+        "C. Hạn chế tối đa việc lăn trở bệnh nhân",
+        "D. Không cần chương trình quản lý bàng quang"
       ],
-      "correct_idx": 2,
-      "ans": "20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự đặt sonde tiểu' vì C5 ASIA A liệt hoàn toàn các cơ bàn tay C6-T1; lưu ý về mặt y khoa C5 ASIA A đã liệt toàn bộ cơ liên sườn T1-T12 nên RẤT CẦN tập mở rộng lồng ngực, trừ khi khóa đề gốc gán nhầm chỉ định này riêng cho C1-C4). (Tổng hợp Case Câu 74: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự đặt sonde tiểu' vì C5 ASIA A liệt hoàn toàn các cơ bàn tay C6-T1; lưu ý về mặt y khoa C5 ASIA A đã liệt toàn bộ cơ liên sườn T1-T12 nên RẤT CẦN tập mở rộng lồng ngực, trừ khi khóa đề gốc gán nhầm chỉ định này riêng cho C1-C4).)",
+      "correct_idx": 1,
+      "ans": "20.1: B. Hướng điều trị, tiên lượng",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự .",
       "_e": 11,
       "stem_id": "case_s312_1_phcn_r74"
@@ -1987,12 +1986,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 111,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 111 (Câu 78 - ĐHYHN). 9-12. CASE: BN liệt 2 chi dưới do tổn thương tủy sống D10 cách 2 tuần, sinh hoạt phụ thuộc\nhoàn toàn, lăn trở được, ngồi dậy được nếu đỡ, tiểu nhiều lần, mỗi lần một ít.\n9. Thương tật thứ cấp có nguy cơ ở bệnh nhân này là?\nA. Nhật ký nước tiểu, cơ thắt hậu môn, tổng phân tích nước tiểu\nB. Theo dõi số lượng nước tiểu, …, tổng phân tích nước tiểu\nC. Số lần són tiểu, tổng PTNT\nD. Nhật ký nước tiểu, tổng PTNT, đánh giá cơ chi trên\n12. Mục tiêu PHCN trong giai đoạn này?\nA. Độc lập tối đa trong sinh hoạt\nB. Dự phòng thương tật thứ cấp\nC. Tập mạnh chi trên\nD. Tập mạnh chi dưới\n13. Cần lưu ý gì khi chăm sóc bệnh nhân tổn thương tuỷ sống? (Ôi cái này mỗi đáp án cũng 4 ý\nmà 4 ý đều khác nhau nên cũng chịu luôn nha)\nA. Hạ thân nhiệt …\nB. Tăng thân nhiệt, tăng huyết áp\nC. Rối loạn cơ tròn, …, toàn vẹn da, rối loạn cương dương",
+      "q": "Câu 111 (Câu 78 - ĐHYHN). Bệnh nhân liệt 2 chi dưới do tổn thương tủy sống D10 cách 2 tuần, sinh hoạt phụ thuộc hoàn toàn, lăn trở được, ngồi dậy được nếu đỡ, tiểu nhiều lần mỗi lần một ít. Thương tật thứ cấp có nguy cơ ở bệnh nhân này (ngoại trừ rối loạn giao cảm phản xạ vốn chỉ gặp từ D6 trở lên) là?",
       "options": [
-        "A. Cốt hoá lạc chỗ",
-        "B. Co cứng",
+        "A. Cốt hóa lạc chỗ",
+        "B. Co cứng cơ",
         "C. Rối loạn giao cảm phản xạ",
-        "D. Huyết khối tĩnh mạch sâu 10. Chăm sóc cho bệnh nhân này cần lưu ý những gì? (Haizz đáp án dài lắm, mỗi cái 4 ý mà khác nhau 1-2 ý nên chịu :(((((, có chi mà kiểm soát tiểu tiện, tập thăng bằng ngồi, …) 11. Chương trình tiểu tiện cho bệnh nhân tổn thương tuỷ sống?"
+        "D. Huyết khối tĩnh mạch sâu"
       ],
       "correct_idx": 0,
       "ans": "Câu 9: A. Cốt hóa lạc chỗ (hoặc B. Co cứng cơ; loại trừ C vì rối loạn giao cảm phản xạ chỉ gặp khi tổn thương từ D6 trở lên) | Câu 10: Kiểm soát đại tiểu tiện (đặt sonde tiểu ngắt quãng), tập thăng bằng ngồi, tập mạnh cơ chi trên và dự phòng loét tỳ đè | Câu 11: A/B. Nhật ký đi tiểu (theo dõi số lượng nước tiểu tự tiểu và nước tiểu tồn dư), khám phản xạ cơ thắt hậu môn - hành hang, tổng phân tích nước tiểu | Câu 12: A. Độc lập tối đa trong sinh hoạt (hoặc B. Dự phòng thương tật thứ cấp kết hợp tập độc lập sinh hoạt trên xe lăn vì mức tủy D10 có tiên lượng độc lập hoàn toàn trên xe lăn) | Câu 13: C. Rối loạn cơ tròn, chăm sóc bảo vệ toàn vẹn da (phòng loét), tập vận động phòng co rút và tư vấn chức năng sinh dục (rối loạn cương dương).",
@@ -2074,15 +2073,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 116,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 116 (Câu 83 - Ý 1/3 - ĐHYHN). : BN liệt tủy Ngang D6, vài tháng, hiện đi lại bằng khung tập đi vào viện vì đau khớp gối sưng, đau",
+      "q": "Câu 116 (Câu 83 - Ý 1/3 - ĐHYHN). BN liệt tủy ngang D6 nhiều tháng, đi lại bằng khung tập đi, vào viện vì khớp gối sưng, đau cấp. Biện pháp vật lý trị liệu KHÔNG được dùng (TRỪ) là:",
       "options": [
-        "A. (TRỪ): B. Sóng ngắn",
-        "B. Cảm giác nông, vận động cơ thắt hậu môn, cảm giác sâu cơ tròn",
+        "A. Chườm lạnh",
+        "B. Sóng ngắn",
         "C. Nghỉ ngơi, giảm tải cho khớp gối",
-        "D. Băng ép nhẹ / kê cao chân"
+        "D. Băng ép nhẹ, kê cao chân"
       ],
-      "correct_idx": 0,
-      "ans": "21.1 (TRỪ): B. Sóng ngắn (Tổng hợp Case Câu 83: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang sưng đau cấp) hoặc A. Nẹp (nẹp bảo vệ khớp gối) [ĐÃ HIỆU ĐÍNH: Khóa truyền miệng ghi C. Gậy là bất hợp lý vì bệnh nhân liệt tủy D6 bình thường đã phải đi bằng khung tập đi, khi đang sưng đau khớp gối không thể chuyển sang đi bằng gậy vốn ít vững hơn khung tập đi].)",
+      "correct_idx": 1,
+      "ans": "21.1 (TRỪ): B. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang .",
       "_e": 13,
       "stem_id": "case_s312_1_phcn_r83"
@@ -2094,13 +2093,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
       "q": "Câu 117 (Câu 83 - Ý 2/3 - ĐHYHN). 1 biện pháp nào sau đây trị liệu cho BN, TRỪ",
       "options": [
-        "A. A Chườm lạnh",
-        "B. B Sóng ngắn",
+        "A. Chườm lạnh",
+        "B. Sóng ngắn",
         "C. Nghỉ ngơi, giảm tải cho khớp gối",
-        "D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang sưng đau cấp) hoặc A. Nẹp (nẹp bảo vệ khớp gối) [ĐÃ HIỆU ĐÍNH: Khóa truyền miệng ghi C. Gậy là bất hợp lý vì bệnh nhân liệt tủy D6 bình thường đã phải đi bằng khung tập đi, khi đang sưng đau khớp gối không thể chuyển sang đi bằng gậy vốn ít vững hơn khung tập đi]."
+        "D. Băng ép nhẹ, kê cao chân"
       ],
-      "correct_idx": 3,
-      "ans": "21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang sưng đau cấp) hoặc A. Nẹp (nẹp bảo vệ khớp gối) [ĐÃ HIỆU ĐÍNH: Khóa truyền miệng ghi C. Gậy là bất hợp lý vì bệnh nhân liệt tủy D6 bình thường đã phải đi bằng khung tập đi, khi đang sưng đau khớp gối không thể chuyển sang đi bằng gậy vốn ít vững hơn khung tập đi]. (Tổng hợp Case Câu 83: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang sưng đau cấp) hoặc A. Nẹp (nẹp bảo vệ khớp gối) [ĐÃ HIỆU ĐÍNH: Khóa truyền miệng ghi C. Gậy là bất hợp lý vì bệnh nhân liệt tủy D6 bình thường đã phải đi bằng khung tập đi, khi đang sưng đau khớp gối không thể chuyển sang đi bằng gậy vốn ít vững hơn khung tập đi].)",
+      "correct_idx": 1,
+      "ans": "21.1 (TRỪ): B. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang .",
       "_e": 13,
       "stem_id": "case_s312_1_phcn_r83"

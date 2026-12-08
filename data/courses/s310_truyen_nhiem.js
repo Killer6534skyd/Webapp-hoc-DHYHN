@@ -4343,7 +4343,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Lao màng não và CD4 210",
         "B. Loét miệng tái phát và CD4 260",
         "C. Hạch dai dẳng toàn thân và CD4",
-        "D. Zona (Herpes zoster"
+        "D. Zona (Herpes zoster) và CD4 400 tế bào/mm³"
       ],
       "correct_idx": 0,
       "ans": "A. Lao màng não và CD4 210 tế bào/mm³",
@@ -4383,7 +4383,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Thời gian điều trị ARV",
         "B. Triệu chứng lâm sàng và các bệnh nhiễm trùng cơ hội",
         "C. Số lượng tế bào lympho T-CD4 trong máu",
-        "D. Tỷ lệ phần trăm tế bào T-CD4 (ở trẻ em dưới 5 tuổi"
+        "D. Tỷ lệ phần trăm tế bào T-CD4 (ở trẻ em dưới 5 tuổi)"
       ],
       "correct_idx": 0,
       "ans": "A. Thời gian điều trị ARV",
@@ -4705,7 +4705,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. A và B",
         "B. B và D",
         "C. B và C",
-        "D. Cả A, B, C đều có thể xảy ra (trong đó HDV bắt buộc phải đi kèm HBV"
+        "D. Cả A, B, C đều có thể xảy ra (trong đó HDV bắt buộc phải đi kèm HBV)"
       ],
       "correct_idx": 1,
       "ans": "B. B và D (nếu hỏi cặp đồng nhiễm/bội nhiễm phụ thuộc bắt buộc về mặt sinh học); hoặc D. Tất cả các đáp án A, B, C đều có thể xảy ra (nếu phương án D là 'Cả 3 đáp án trên')",
@@ -4807,7 +4807,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Chọc dịch não tuỷ",
         "B. Cấy máu",
         "C. Mri não",
-        "D. …."
+        "D. Chụp X-quang sọ thẳng nghiêng"
       ],
       "correct_idx": 0,
       "ans": "A. Chọc dịch não tủy (nếu chỉ có hội chứng màng não đơn thuần, không có dấu hiệu tăng ALNS nặng/dấu TK khu trú); hoặc C. Chụp CLVT/MRI sọ não / B. Cấy máu trước (nếu có kèm dấu hiệu tăng ALNS nặng đe dọa tụt kẹt hoặc dấu TK khu trú)",
@@ -4888,8 +4888,8 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Whitmore",
         "B. Tụ cầu vàng",
-        "C. …..",
-        "D. Phế cầu khuẩn (Streptococcus pneumoniae"
+        "C. Liên cầu khuẩn nhóm A (Streptococcus pyogenes)",
+        "D. Phế cầu khuẩn (Streptococcus pneumoniae)"
       ],
       "correct_idx": 0,
       "ans": "A. Whitmore (Melioidosis do trực khuẩn Gram âm Burkholderia pseudomallei)",

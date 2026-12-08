@@ -85,8 +85,8 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. Suy giảm chức năng sinh hoạt",
         "B. Suy giảm trí nhớ",
-        "C. Rối loạn ngôn ngữ (vong ngôn",
-        "D. Phục dựng đầy đủ theo đề thi S3.8 ĐHYHN:"
+        "C. Rối loạn ngôn ngữ (vong ngôn)",
+        "D. Rối loạn hành vi và tâm thần (BPSD)"
       ],
       "correct_idx": 1,
       "ans": "B. Suy giảm trí nhớ",
@@ -137,7 +137,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Environmental disorders, Emotional disorders",
         "B. Emotional disorders, Eye/ear impairment",
         "C. Environmental disorders, Eye/ear impairment",
-        "D. Phục dựng đầy đủ:"
+        "D. Endocrine disorders, Environmental disorders"
       ],
       "correct_idx": 1,
       "ans": "B. Emotional disorders, Eye/ear impairment",
@@ -240,7 +240,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Sa sút trí tuệ",
         "B. Nhồi máu não",
         "C. Mê sảng",
-        "D. Phục dựng đầy đủ phương án câu 2:"
+        "D. Rối loạn hoang tưởng"
       ],
       "correct_idx": 0,
       "ans": "Câu 2: A. Sa sút trí tuệ (Tổng hợp Case Câu 10: Câu 1: A. Suy giảm nhận thức | Câu 2: A. Sa sút trí tuệ)",
@@ -574,7 +574,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Stress không chỉ mang ý nghĩa tiêu cực, còn là tích cực để chủ thể nhận thức mối đe dọa của nó",
         "B. Stress chỉ mang ý nghĩa tiêu cực",
         "C. Stress chỉ mang ý nghĩa tích cực",
-        "D. Phục dựng phương án D ("
+        "D. Stress không có ý nghĩa gì đối với sự thích nghi của cơ thể"
       ],
       "correct_idx": 0,
       "ans": "A. Stress không chỉ mang ý nghĩa tiêu cực, còn là tích cực để chủ thể nhận thức mối đe dọa của nó (và huy động năng lượng ứng phó)",
@@ -591,7 +591,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Stress là đáp ứng với các yếu tố bên ngoài",
         "B. Stress là đáp ứng với các yếu tố bên trong",
         "C. Stress là đáp ứng với các yếu tố bên trong và bên ngoài",
-        "D. Phục dựng phương án D ("
+        "D. Stress chỉ là đáp ứng sinh học thuần túy không phụ thuộc nhận thức"
       ],
       "correct_idx": 2,
       "ans": "C. Stress là đáp ứng với các yếu tố bên trong và bên ngoài",
@@ -608,7 +608,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Làm nặng thêm các triệu chứng cơ thể như tăng nhịp tim, tăng tiết hormon",
         "B. Là một phản ứng thích nghi của cơ thể nhưng cần né tránh trong đời sống",
         "C. Là phản ứng thích nghi giúp cá thể hoàn thiện và tiến bộ hơn",
-        "D. Phục dựng phương án D ("
+        "D. Không có ý nghĩa tích cực nào"
       ],
       "correct_idx": 2,
       "ans": "C. Là phản ứng thích nghi giúp cá thể hoàn thiện và tiến bộ hơn",
@@ -624,7 +624,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. Hành vi không kiểm soát",
         "B. Thường dễ cáu gắt, bực bội, lo lắng, căng thẳng",
-        "C. Giảm khả năng tập trung chú ý, hay quên và kèm theo các triệu chứng cơ thể (hồi hộp, đau đầu, mất ngủ",
+        "C. Giảm khả năng tập trung chú ý, hay quên và kèm theo các triệu chứng cơ thể (hồi hộp, đau đầu, mất ngủ)",
         "D. Cả ba đáp án trên đều đúng"
       ],
       "correct_idx": 3,
@@ -656,10 +656,10 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "topic": "RL stress",
       "q": "Câu 35 (Câu 31 - K117/K118). Stress cấp tính là gì:",
       "options": [
-        "A. đã xảy ra ở thời điểm gần, hoặc dự đoán xảy ra trong tương lai gần",
-        "B. Xảy ra trong sự kiện gần",
-        "C. sai vì: Chỉ nêu một vế ('xảy ra trong sự kiện gần') mà bỏ sót vế rất quan trọng là 'dự đoán xảy ra trong tương lai gần' (stress dự báo / anticipatory stress).",
-        "D. Đối chiếu nguyên văn định nghĩa **Stress cấp tính (Acute stress"
+        "A. Đã xảy ra ở thời điểm gần (quá khứ gần), hoặc dự đoán xảy ra trong tương lai gần",
+        "B. Chỉ xảy ra trong sự kiện gần",
+        "C. Kéo dài mạn tính nhiều năm liên tục không dứt",
+        "D. Chỉ xảy ra khi gặp sang chấn đe dọa tính mạng"
       ],
       "correct_idx": 0,
       "ans": "A. Đã xảy ra ở thời điểm gần (quá khứ gần), hoặc dự đoán xảy ra trong tương lai gần",
@@ -712,7 +712,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Tư duy phi tán",
         "B. Kéo dài 2 tuần",
         "C. Khó tập trung duy trì chú ý phân tán tư tưởng",
-        "D. Phục dựng phương án D ("
+        "D. Xuất hiện các hoang tưởng tự cao và ảo giác"
       ],
       "correct_idx": 2,
       "ans": "C. Khó tập trung duy trì chú ý, phân tán tư tưởng",
@@ -884,7 +884,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. RL cư xử",
         "B. RL bùng phát từng giai đoạn",
         "C. RL thách thức chống đối",
-        "D. Phục dựng phương án D ("
+        "D. Rối loạn nhân cách chống đối xã hội"
       ],
       "correct_idx": 1,
       "ans": "B. Rối loạn bùng phát từng giai đoạn (Intermittent Explosive Disorder - IED)",
@@ -1076,7 +1076,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. hoá dược",
         "B. Liệu pháp cá nhân và nhóm",
-        "C. Sốc điện (ECT",
+        "C. Sốc điện (ECT)",
         "D. Cách ly xã hội"
       ],
       "correct_idx": 1,
@@ -1128,7 +1128,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Để thỏa mãn bản thân",
         "B. Xác định được hậu quả gây chết.",
         "C. Hành vi vô tình gây tai nạn cho bản thân",
-        "D. Phục dựng đầy đủ:"
+        "D. Hành vi làm đẹp cơ thể (xăm mình, bấm khuyên)"
       ],
       "correct_idx": 1,
       "ans": "B. Xác định được hậu quả gây chết (Hành vi tự gây hại có chủ đích với mong muốn kết thúc cuộc sống và nhận thức được phương thức thực hiện có thể dẫn đến tử vong)",
@@ -1162,7 +1162,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Hành vi tự sát đã được thực hiện và kết quả là tử vong",
         "B. Hành vi tự sát được thực hiện dựa trên kế hoạch có sẵn và bất chấp kết quả thế nào",
         "C. Chỉ mới dừng lại ở suy nghĩ muốn chết trong đầu",
-        "D. Phục dựng đầy đủ phương án C ("
+        "D. Cắt nông ngoài da để giải tỏa căng thẳng"
       ],
       "correct_idx": 0,
       "ans": "A. Hành vi tự sát đã được thực hiện và kết quả là tử vong",
@@ -1213,7 +1213,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Tự sát là biểu hiện yếu đuối",
         "B. Tự sát là có thể ngăn ngừa",
         "C. Sự thay đổi của người bệnh là chủ yếu",
-        "D. sai vì: Coi tự sát là 'biểu hiện yếu đuối, ích kỷ' là một định kiến sai lầm (myth), làm tăng mặc cảm tội lỗi ở người bệnh và khiến họ càng thu mình không dám tìm kiếm sự giúp đỡ."
+        "D. Tuyệt đối không nên hỏi người bệnh về ý tưởng tự sát"
       ],
       "correct_idx": 1,
       "ans": "B. Tự sát là có thể ngăn ngừa [Hiệu đính từ đáp án C sang B theo chuẩn WHO và Giáo trình Tâm thần học ĐHYHN]",
@@ -1268,7 +1268,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Giao tiếp tự sát",
         "B. Phương thức tự sát",
         "C. Hành vi tự sát",
-        "D. Đối chiếu với Câu 25 của đề K120 (`docx_16_Tam_than_K120.json`: *"
+        "D. Tự sát hoàn thành"
       ],
       "correct_idx": 0,
       "ans": "A. Giao tiếp tự sát (Hoặc C. Hành vi tự sát / Hành vi chuẩn bị tự sát tùy theo phân loại trong slide bài giảng)",
@@ -1421,10 +1421,10 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "topic": "RL sử dụng chất",
       "q": "Câu 79 (Câu 68 - Ý 2/2 - K117/K118). CLS cần làm ngay:",
       "options": [
-        "A. CTM, Sinh hoá, SAOB, CT não",
-        "B. CTM, Sinh hoá, Đông máu, TPTNT",
-        "C. CTM, Sinh hoá",
-        "D. ** (hoặc nếu câu hỏi chỉ dùng tên nhóm lớn 4 ký tự F10.4 của ICD-10 thì gọi là **C. Trạng thái cai + Mê sảng**"
+        "A. Công thức máu, Sinh hóa, Siêu âm ổ bụng, CT sọ não",
+        "B. Công thức máu, Sinh hóa, Đông máu, Tổng phân tích nước tiểu",
+        "C. Công thức máu, Sinh hóa",
+        "D. Chỉ cần theo dõi lâm sàng, chưa cần làm cận lâm sàng"
       ],
       "correct_idx": 0,
       "ans": "Câu 2: A. CTM, Sinh hoá, SAOB, CT não (Vì bệnh nhân có rối loạn ý thức + cơn co giật trên nền xơ gan nên bắt buộc chụp CT sọ não loại trừ xuất huyết nội sọ/máu tụ dưới màng cứng) (Tổng hợp Case Câu 68: Câu 1: D. Trạng thái cai + Mê sảng + Biến chứng (co giật) [Mã ICD-10: F10.41; hoặc C. Trạng thái cai + Mê sảng nếu tính theo mã 4 ký tự F10.4] | Câu 2: A. CTM, Sinh hoá, SAOB, CT não (Vì bệnh nhân có rối loạn ý thức + cơn co giật trên nền xơ gan nên bắt buộc chụp CT sọ não loại trừ xuất huyết nội sọ/máu tụ dưới màng cứng))",
@@ -1476,7 +1476,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Nằm nhiều và nghỉ ngơi vào ban ngày",
         "B. Tập thể dục",
         "C. Đi ngủ và thức dậy vào một khung giờ cố định hàng ngày",
-        "D. Tránh sử dụng chất kích thích (cà phê, trà, rượu, thuốc lá"
+        "D. Tránh sử dụng chất kích thích (cà phê, trà, rượu, thuốc lá) và thiết bị điện tử trước khi ngủ"
       ],
       "correct_idx": 0,
       "ans": "A. Nằm nhiều và nghỉ ngơi vào ban ngày",
@@ -1543,8 +1543,8 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. Nhịp xoang chậm",
         "B. QRS giãn rộng",
-        "C. QT giãn",
-        "D. Cần phân tích cực kỳ rõ ràng về **Biến chứng tim mạch thường gặp nhất của Rối loạn ăn uống (đặc biệt là Chán ăn tâm thần"
+        "C. Khoảng QT kéo dài",
+        "D. Nhịp nhanh thất bền bỉ"
       ],
       "correct_idx": 0,
       "ans": "A. Nhịp xoang chậm (Biến chứng tim mạch thường gặp nhất trên lâm sàng; lưu ý C. Khoảng QT kéo dài là biến chứng nguy hiểm do hạ K+/Mg2+ gây xoắn đỉnh và đột tử)",
@@ -1561,7 +1561,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Theo dõi uống thuốc và tái khám",
         "B. Nghe và tôn trọng quyết định không điều trị của bệnh nhân",
         "C. Quan tâm và âm thầm giải quyết những stress của bệnh nhân",
-        "D. sai vì: Nếu chiều theo quyết định bỏ điều trị của bệnh nhân, bệnh sẽ mạn tính hóa và gây biến chứng rối loạn điện giải (hạ Kali máu), tổn thương thực quản - dạ dày và trầm cảm tự sát."
+        "D. Bắt ép bệnh nhân nhịn ăn hoàn toàn sau cơn ăn vô độ"
       ],
       "correct_idx": 0,
       "ans": "A. Theo dõi uống thuốc và tái khám",
@@ -1872,7 +1872,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Dậy sớm 2h buổi sáng",
         "B. Ban ngày buồn ngủ nhiều, có những cơn mất trương lực cơ đột ngột (cataplexy)",
         "C. Khó vào giấc ngủ ban đêm mặc dù có đủ cơ hội để ngủ",
-        "D. Phục dựng đầy đủ các phương án nhiễu cho câu hỏi về **Chứng ngủ rũ (Narcolepsy"
+        "D. Đi lại trong khi ngủ (mộng du) ở giai đoạn giấc ngủ NREM sâu (N3)"
       ],
       "correct_idx": 1,
       "ans": "B. Ban ngày buồn ngủ nhiều, có những cơn mất trương lực cơ đột ngột (cataplexy)",
@@ -2082,9 +2082,9 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "q": "Câu 117 (Câu 10 - YK1 - K120). Cơ chế tác dụng của thuốc nhóm SSRI:",
       "options": [
         "A. Ức chế tái hấp thu chọn lọc Serotonin tại khe synap",
-        "B. Ức chế đồng thời tái hấp thu cả Serotonin và Noradrenalin (SNRI",
-        "C. Ức chế men Monoamine Oxidase (IMAO",
-        "D. Phục dựng đầy đủ:"
+        "B. Ức chế đồng thời tái hấp thu cả Serotonin và Noradrenalin (SNRI)",
+        "C. Ức chế men Monoamine Oxidase (IMAO)",
+        "D. Đối kháng thụ thể Dopamine D2 ở hệ viền"
       ],
       "correct_idx": 0,
       "ans": "A. Ức chế tái hấp thu chọn lọc Serotonin tại khe synap",
@@ -2154,7 +2154,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. CBT kết hợp liệu pháp hành vi hạn chế xuất tinh sớm (Start-Stop / Squeeze technique)",
         "B. Liệu pháp phân tâm học đơn thuần",
         "C. Liệu pháp ánh sáng",
-        "D. . Phục dựng đầy đủ phương án câu 3:"
+        "D. Không có phương pháp tâm lý nào hiệu quả"
       ],
       "correct_idx": 0,
       "ans": "Câu 3: A. CBT kết hợp liệu pháp hành vi hạn chế xuất tinh sớm (Start-Stop / Squeeze technique) (Tổng hợp Case Câu 12: Câu 1: A. Xuất tinh sớm mắc phải (thứ phát) liên quan stress | Câu 2: D. SSRI (Dapoxetine / Paroxetine / Sertraline...) | Câu 3: A. CBT kết hợp liệu pháp hành vi hạn chế xuất tinh sớm (Start-Stop / Squeeze technique))",
@@ -2240,9 +2240,9 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "q": "Câu 126 (Câu 16 - YK1 - K120). Trẻ không tập trung học tập thì:",
       "options": [
         "A. Có thể do rối loạn tăng động giảm chú ý (ADHD) hoặc chậm phát triển trí tuệ, lo âu, trầm cảm",
-        "B. ….",
+        "B. Chắc chắn 100% trẻ mắc rối loạn tăng động giảm chú ý (ADHD)",
         "C. Chỉ do trẻ lười học, không phải bệnh lý tâm thần",
-        "D. Phục dựng đầy đủ:"
+        "D. Bắt buộc dùng ngay thuốc kích thích thần kinh trung ương (Methylphenidate)"
       ],
       "correct_idx": 0,
       "ans": "A. Có thể do rối loạn tăng động giảm chú ý (ADHD) hoặc chậm phát triển trí tuệ, lo âu, trầm cảm",
@@ -2292,7 +2292,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "q": "Câu 129 (Câu 18 - Ý 2/3 - YK1 - K120). Bệnh nhân mòn men răng do:",
       "options": [
         "A. Dịch vị acid dạ dày trào lên khi tự gây nôn nhiều lần",
-        "B. ….",
+        "B. Thiếu canxi do nhịn ăn hoàn toàn",
         "C. Tác dụng phụ của thuốc điều trị",
         "D. Do ăn quá nhiều đồ ngọt trong cơn ăn vô độ"
       ],
@@ -2330,7 +2330,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "A. Thèm ăn liên tục / mất kiểm soát ăn uống mà không sợ tăng cân",
         "B. Giảm >= 15% cân nặng so với chuẩn (hoặc BMI <= 17.5 theo ICD-10)",
         "C. Sợ tăng cân hoặc sợ trở nên béo một cách mãnh liệt dù đang thiếu cân",
-        "D. Phục dựng đầy đủ:"
+        "D. Rối loạn nhận thức về hình ảnh và trọng lượng cơ thể (luôn thấy mình béo), kèm rối loạn nội tiết (vô kinh)"
       ],
       "correct_idx": 0,
       "ans": "A. Thèm ăn liên tục / mất kiểm soát ăn uống mà không sợ tăng cân",
@@ -2346,7 +2346,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. Hạn chế năng lượng nạp vào dẫn đến cân nặng cơ thể thấp đáng kể so với tuổi, giới, quá trình phát triển và sức khỏe thể chất, kèm sợ tăng cân mãnh liệt và rối loạn nhận thức về hình ảnh cơ thể",
         "B. Bắt buộc phải có triệu chứng vô kinh ít nhất 3 chu kỳ liên tiếp mới được chẩn đoán",
-        "C. Trọng lượng cơ thể luôn ở mức bình thường hoặc thừa cân (BMI >= 20",
+        "C. Trọng lượng cơ thể luôn ở mức bình thường hoặc thừa cân (BMI >= 20)",
         "D. Không bao giờ có hành vi tự gây nôn hay dùng thuốc nhuận tràng"
       ],
       "correct_idx": 0,
@@ -2485,8 +2485,8 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "options": [
         "A. Tự làm hại bản thân không tự sát (Non-suicidal self-injury)",
         "B. Toan tự sát (Suicide attempt)",
-        "C. Tự sát hoàn thành (Completed suicide",
-        "D. Phục dựng đầy đủ:"
+        "C. Tự sát hoàn thành (Completed suicide)",
+        "D. Ý tưởng tự sát (Suicidal ideation)"
       ],
       "correct_idx": 1,
       "ans": "B. Toan tự sát (Suicide attempt)",

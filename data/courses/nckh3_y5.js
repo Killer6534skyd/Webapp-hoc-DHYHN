@@ -124,7 +124,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Đảm bảo an toàn sức khỏe cho người bệnh",
         "B. Tăng tính lan truyền cho NC",
         "C. Giảm chi phí và rút ngắn tối đa thời gian thử nghiệm thuốc",
-        "D. Phục dựng câu hỏi đầy đủ theo chuẩn bài giảng GCP Đại học Y Hà Nội:"
+        "D. Giúp nhà tài trợ bỏ qua bước xét duyệt của Hội đồng Đạo đức"
       ],
       "correct_idx": 0,
       "ans": "A. Đảm bảo an toàn sức khỏe cho người bệnh",
@@ -158,7 +158,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Tăng tính cạnh tranh",
         "B. Giảm thiểu mức đền bù",
         "C. Đảm bảo tuân thủ đạo đức nghiên cứu",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Rút ngắn thời gian thu tuyển bệnh nhân"
       ],
       "correct_idx": 2,
       "ans": "C. Đảm bảo tuân thủ đạo đức nghiên cứu",
@@ -175,7 +175,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Đưa ra những nguyên tắc, chuẩn mực đạo đức trong nghiên cứu",
         "B. Loại bỏ nghiên cứu lâm sàng",
         "C. Khuyến cáo nghiên cứu trên động vật thay vì người",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Quy định cách tính chỉ số trích dẫn của tạp chí quốc tế"
       ],
       "correct_idx": 0,
       "ans": "A. Đưa ra những nguyên tắc, chuẩn mực đạo đức trong nghiên cứu",
@@ -225,8 +225,8 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "options": [
         "A. Hành vi sao chép ý tưởng, ngôn ngữ, cách diễn đạt của người khác và xem đó là do mình tạo ra",
         "B. Sử dụng nội dung nghiên cứu của người khác mà có trích dẫn",
-        "C. Tổng hợp nội dung của người khác bằng ngôn ngữ của mình",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "C. Tổng hợp nội dung của người khác bằng ngôn ngữ của mình (kèm trích dẫn nguồn)",
+        "D. Thu thập số liệu thực tế từ bệnh nhân theo đúng đề cương nghiên cứu"
       ],
       "correct_idx": 0,
       "ans": "A. Hành vi sao chép ý tưởng, ngôn ngữ, cách diễn đạt của người khác và xem đó là do mình tạo ra",
@@ -260,7 +260,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Bịa số liệu thu thập cho thuận tiện mục đích",
         "B. Bịa thông tin từ tài liệu tham khảo",
         "C. Bịa đặt bất kỳ thông tin gì trong các phần như thu thập số liệu, tài liệu tham khảo",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Sử dụng lại phương pháp nghiên cứu đã được chuẩn hóa có trích dẫn nguồn"
       ],
       "correct_idx": 2,
       "ans": "C. Bịa đặt bất kỳ thông tin gì trong các phần như thu thập số liệu, tài liệu tham khảo",
@@ -328,7 +328,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "q": "Câu 17 (Câu 17 - K117 - PHTH - đợt 2). Hình thức nào sau đây thể hiện tính không liêm chính?",
       "options": [
         "A. Phóng đại kết quả",
-        "B. Báo cáo đầy đủ các biến cố bất lợi xảy ra trong thử nghiệm C. Công khai các xung đột lợi ích tài chính trong bài báo D. Trích dẫn nguyên văn kèm dấu ngoặc kép và ghi rõ nguồn tài liệu tham khảo",
+        "B. Báo cáo đầy đủ các biến cố bất lợi xảy ra trong thử nghiệm",
         "C. Công khai các xung đột lợi ích tài chính trong bài báo",
         "D. Trích dẫn nguyên văn kèm dấu ngoặc kép và ghi rõ nguồn"
       ],
@@ -432,7 +432,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Introduction (đặt vấn đề), methods (phương pháp), results (kết quả), discussion (bàn luận)",
         "B. Introduction (đặt vấn đề), methods (phương pháp), results (kết quả), analys (phân tích), discussion (bàn luận)",
         "C. Introduction (đặt vấn đề), methods (phương pháp), analys (phân tích), discussion (bàn luận)",
-        "D. Information (Thông tin"
+        "D. Information (Thông tin), Materials (Vật liệu), Report (Báo cáo), and Data (Dữ liệu)"
       ],
       "correct_idx": 0,
       "ans": "A. Introduction (đặt vấn đề), methods (phương pháp), results (kết quả), discussion (bàn luận)",
@@ -500,7 +500,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Bài báo nghiên cứu gốc",
         "B. Bài báo trường hợp bệnh",
         "C. Bài báo tổng quan",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Thư gửi ban biên tập (Letter to the Editor)"
       ],
       "correct_idx": 2,
       "ans": "C. Bài báo tổng quan",
@@ -670,7 +670,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Tính thực tiễn",
         "B. Theo yêu cầu nhà trường",
         "C. Không cần Đạo đức nghiên cứu",
-        "D. Phục dựng đầy đủ câu hỏi theo chuẩn bài giảng Bài 3 Đại học Y Hà Nội:"
+        "D. Chỉ cần sao chép lại các nghiên cứu trước đó"
       ],
       "correct_idx": 0,
       "ans": "A. Tính thực tiễn",
@@ -723,7 +723,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Là công trình nghiên cứu khoa học của sinh viên sắp tốt nghiệp, giúp rèn luyện phương pháp nghiên cứu khoa học và giải quyết một vấn đề có tính thực tiễn trong chuyên ngành",
         "B. Không cần tuân theo quy định về đạo đức nghiên cứu",
         "C. Không cần phần Tổng quan tài liệu và Tài liệu tham khảo",
-        "D. Dựa trên hệ thống câu hỏi trắc nghiệm Bài 3 (Công bố NCKH - mục Khóa luận tốt nghiệp"
+        "D. Mọi sinh viên từ năm thứ nhất đều bắt buộc phải bảo vệ khóa luận tốt nghiệp"
       ],
       "correct_idx": 0,
       "ans": "A. Là công trình nghiên cứu khoa học của sinh viên sắp tốt nghiệp, giúp rèn luyện phương pháp nghiên cứu khoa học và giải quyết một vấn đề có tính thực tiễn trong chuyên ngành",
@@ -772,9 +772,9 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "q": "Câu 43 (Câu 43 - K117 - PHTH - đợt 1). Trong PICOT , chữ I là viết tắt của:",
       "options": [
         "A. Intervention",
-        "B. Information (Thông tin",
-        "C. Investigation (Điều tra",
-        "D. Phục dựng đầy đủ 4 phương án A, B, C, D theo chuẩn câu hỏi trắc nghiệm Bài 4 Đại học Y Hà Nội:"
+        "B. Information (Thông tin)",
+        "C. Investigation (Điều tra)",
+        "D. Introduction (Giới thiệu)"
       ],
       "correct_idx": 0,
       "ans": "A. Intervention",
@@ -894,8 +894,8 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "options": [
         "A. population, communication, context",
         "B. population, concept, context",
-        "C. Patient (Bệnh nhân",
-        "D. Phục dựng đầy đủ 4 phương án A, B, C, D:"
+        "C. Patient (Bệnh nhân), Comparison (Đối chứng), Conclusion (Kết luận)",
+        "D. Problem (Vấn đề), Control (Kiểm soát), Care (Chăm sóc)"
       ],
       "correct_idx": 1,
       "ans": "B. population, concept, context",
@@ -960,10 +960,10 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "num": 54,
       "part": "Phần II",
       "topic": "Bài 4: Cấu trúc bài báo NCKH",
-      "q": "Câu 54 (Câu 54 - K117 - PHTH - đợt 2). Trong bài báo khoa học, Từ khóa (Keywords) được dùng để làm gì? A. Giúp các công cụ tìm kiếm, cơ sở dữ liệu lập chỉ mục (indexing) và giúp người đọc dễ dàng tra cứu, tìm kiếm được bài báo liên quan đến chủ đề nghiên cứu B. Thay thế cho phần Đặt vấn đề của bài báo C. Liệt kê danh sách các tác giả và cơ quan công tác D. Trình bày kết quả kiểm định thống kê của nghiên cứu",
+      "q": "Câu 54 (Câu 54 - K117 - PHTH - đợt 2). Trong bài báo khoa học, Từ khóa (Keywords) được dùng để làm gì?",
       "options": [
         "A. Giúp các công cụ tìm kiếm, cơ sở dữ liệu lập chỉ mục (indexing) và giúp người đọc dễ dàng tra cứu, tìm kiếm được bài báo liên quan đến chủ đề nghiên cứu",
-        "B. Thay thế cho phần Đặt vấn đề của bài báo C. Liệt kê danh sách các tác giả và cơ quan công tác D. Trình bày kết quả kiểm định thống kê của nghiên cứu",
+        "B. Thay thế cho phần Đặt vấn đề của bài báo",
         "C. Liệt kê danh sách các tác giả và cơ quan công tác",
         "D. Trình bày kết quả kiểm định thống kê của nghiên cứu"
       ],
@@ -1016,7 +1016,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Chia sẻ trách nhiệm cho các tuyên bố trong bài báo",
         "B. Để có nhiều tác giả",
         "C. Tăng số lượng bài báo",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Để làm cho phần tiêu đề bài báo dài hơn"
       ],
       "correct_idx": 0,
       "ans": "A. Chia sẻ trách nhiệm cho các tuyên bố trong bài báo",
@@ -1033,7 +1033,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Bao quát chủ đề nghiên cứu, thu hút độc giả",
         "B. Trình bày giải quyết nghiên cứu",
         "C. Xác định rõ từ khóa",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Thay thế cho phần Bàn luận của bài báo"
       ],
       "correct_idx": 0,
       "ans": "A. Bao quát chủ đề nghiên cứu, thu hút độc giả",
@@ -1137,7 +1137,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Phân tích và giải thích các kết quả thu được",
         "B. Lặp lại chi tiết kết quả nghiên cứu",
         "C. Mô tả quy trình chọn mẫu và công thức tính cỡ mẫu",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Liệt kê tiêu chuẩn lựa chọn và tiêu chuẩn loại trừ bệnh nhân"
       ],
       "correct_idx": 0,
       "ans": "A. Phân tích và giải thích các kết quả thu được",
@@ -1171,7 +1171,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Để rút ngắn bài báo",
         "B. Để trích được nhiều tài liệu",
         "C. Để tránh nhầm lẫn và duyệt qua tài liệu tham khảo",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Để tự động nâng chỉ số Impact Factor của tạp chí"
       ],
       "correct_idx": 2,
       "ans": "C. Để tránh nhầm lẫn và duyệt qua tài liệu tham khảo",
@@ -1187,10 +1187,10 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "topic": "Bài 4: Cấu trúc bài báo NCKH",
       "q": "Câu 67 (Câu 67 - K117 - PHTH - đợt 2). Đâu không phải một dạng của bài báo:",
       "options": [
-        "A. Quy trình nghiên cứu",
-        "B. Bàn luận",
-        "C. Bài báo nghiên cứu gốc (Original article",
-        "D. Hồ sơ bệnh án điều trị nội trú / Khóa luận tốt nghiệp (Nếu câu hỏi gốc đầy đủ 4 phương án có D là văn bản ngoài tạp chí; còn nếu đề gốc chỉ xét trong các phương án đã nhớ thì lưu ý: 'Quy trình/Phương pháp nghiên cứu - Study Protocol/Method article' là một dạng bài báo, trong khi 'Bàn luận - Discussion' là một phần trong cấu trúc IMRAD của bài báo chứ tên thể loại bài báo độc lập phải là 'Bài bình luận - Commentary')"
+        "A. Quy trình nghiên cứu (Study Protocol)",
+        "B. Bài bình luận / Quan điểm (Commentary)",
+        "C. Bài báo nghiên cứu gốc (Original Article)",
+        "D. Hồ sơ bệnh án điều trị nội trú / Khóa luận tốt nghiệp"
       ],
       "correct_idx": 3,
       "ans": "D. Hồ sơ bệnh án điều trị nội trú / Khóa luận tốt nghiệp (Nếu câu hỏi gốc đầy đủ 4 phương án có D là văn bản ngoài tạp chí; còn nếu đề gốc chỉ xét trong các phương án đã nhớ thì lưu ý: 'Quy trình/Phương pháp nghiên cứu - Study Protocol/Method article' là một dạng bài báo, trong khi 'Bàn luận - Discussion' là một phần trong cấu trúc IMRAD của bài báo chứ tên thể loại bài báo độc lập phải là 'Bài bình luận - Commentary')",
@@ -1328,7 +1328,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Sửa bài báo giúp nhà nghiên cứu",
         "B. Đảm bảo tính chính xác và hiệu quả của nghiên cứu",
         "C. Cấp kinh phí tài trợ cho nhóm nghiên cứu",
-        "D. Phục dựng đầy đủ câu hỏi và 4 phương án theo chuẩn bài giảng Bài 5 Đại học Y Hà Nội:"
+        "D. Quyết định mức nhuận bút cho tác giả"
       ],
       "correct_idx": 1,
       "ans": "B. Đảm bảo tính chính xác và hiệu quả của nghiên cứu",
@@ -1362,7 +1362,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Lưu giữ và có thể kiểm tra lại",
         "B. Chỉ lưu trữ một lần",
         "C. Chỉ một người lưu trữ",
-        "D. Phục dựng đầy đủ câu hỏi:"
+        "D. Chỉnh sửa lại số liệu gốc cho khớp hoàn toàn với giả thuyết ban đầu"
       ],
       "correct_idx": 0,
       "ans": "A. Lưu giữ và có thể kiểm tra lại",
@@ -1445,7 +1445,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "q": "Câu 82 (Câu 82 - K117 - đợt 1). Ưu điểm của tổng quan hệ thống",
       "options": [
         "A. Quy trình minh bạch, khách quan, giảm thiểu sai số hệ thống (bias), có tính lặp lại cao và cung cấp mức độ bằng chứng khoa học đáng tin cậy nhất cho thực hành y học dựa trên bằng chứng",
-        "B. Thực hiện rất nhanh chóng, không tốn thời gian và chỉ cần 1 người làm C. Không cần xây dựng chiến lược tìm kiếm hay tiêu chuẩn lựa chọn nghiên cứu D. Cho phép tác giả tự do chọn lọc những bài báo ủng hộ quan điểm cá nhân của mình",
+        "B. Thực hiện rất nhanh chóng, không tốn thời gian và chỉ cần 1 người làm",
         "C. Không cần xây dựng chiến lược tìm kiếm hay tiêu chuẩn lựa chọn nghiên cứu",
         "D. Cho phép tác giả tự do chọn lọc những bài báo ủng hộ quan điểm cá nhân"
       ],
@@ -1464,7 +1464,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Tính không đồng nhất",
         "B. Độ ảnh hưởng",
         "C. Sai lệch xuất bản",
-        "D. Phục dựng đầy đủ 4 phương án A, B, C, D:"
+        "D. Khoảng tin cậy (Confidence interval)"
       ],
       "correct_idx": 0,
       "ans": "A. Tính không đồng nhất",
@@ -1512,10 +1512,10 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "topic": "Bài 7: Phân tích gộp",
       "q": "Câu 86 (Câu 86 - K117 - PHTH - đợt 2). Effect random và effect fixed là gì trong phân tích gộp",
       "options": [
-        "A. Phân tích ảnh hưởng",
-        "B. Hai công cụ dùng để phát hiện đạo văn C. Hai biểu đồ dùng để đánh giá sai lệch xuất bản D. Hai tiêu chuẩn đạo đức trong thử nghiệm lâm sàng",
-        "C. Hai biểu đồ đánh giá sai lệch xuất bản",
-        "D. Theo chuẩn bài giảng Bài 7"
+        "A. Hai mô hình thống kê phân tích, ước lượng ảnh hưởng gộp",
+        "B. Hai công cụ dùng để phát hiện đạo văn",
+        "C. Hai biểu đồ dùng để đánh giá sai lệch xuất bản",
+        "D. Hai tiêu chuẩn đạo đức trong thử nghiệm lâm sàng"
       ],
       "correct_idx": 0,
       "ans": "A. Phân tích ảnh hưởng (Hai mô hình thống kê phân tích/ước lượng ảnh hưởng gộp trong Meta-analysis: Mô hình ảnh hưởng cố định và Mô hình ảnh hưởng ngẫu nhiên)",
@@ -1530,10 +1530,10 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "topic": "Bài 7: Phân tích gộp",
       "q": "Câu 87 (Câu 87 - K117 - PHTH - đợt 2). Effect size là gì",
       "options": [
-        "A. Mức độ ảnh hưởng",
-        "B. Tính không đồng nhất giữa các nghiên cứu C. Sai lệch xuất bản D. Cỡ mẫu của nghiên cứu",
+        "A. Độ lớn ảnh hưởng (Mức độ ảnh hưởng)",
+        "B. Tính không đồng nhất giữa các nghiên cứu",
         "C. Sai lệch xuất bản",
-        "D. Theo chuẩn bài giảng Bài 7 Đại học Y Hà Nội, **Effect size** được dịch là **Độ lớn ảnh hưởng** (hoặc **Mức độ ảnh hưởng / Kích thước hiệu ứng**"
+        "D. Cỡ mẫu của nghiên cứu"
       ],
       "correct_idx": 0,
       "ans": "A. Độ lớn ảnh hưởng / Mức độ ảnh hưởng",
@@ -1602,7 +1602,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. cỡ mẫu",
         "B. Số tác giả",
         "C. Độ dài tiêu đề của bài báo",
-        "D. Phục dựng đầy đủ câu hỏi và 4 phương án A, B, C, D theo chuẩn bài giảng Bài 7 Đại học Y Hà Nội:"
+        "D. Màu sắc của biểu đồ trong bài báo gốc"
       ],
       "correct_idx": 0,
       "ans": "A. cỡ mẫu",
@@ -1634,9 +1634,9 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "q": "Câu 93 (Câu 93 - K117 - đợt 2). Forest plot trong phân tích gộp dùng để?",
       "options": [
         "A. Biểu diễn phân bố của số liệu",
-        "B. Sự khác nhau của các nghiên cứu",
-        "C. Đánh giá sai lệch xuất bản D. Mô tả lưu đồ sàng lọc bài báo PRISMA",
-        "D. Mô tả quá trình tìm kiếm và sàng lọc bài báo"
+        "B. Biểu diễn độ lớn ảnh hưởng và sự khác nhau giữa các nghiên cứu",
+        "C. Đánh giá sai lệch xuất bản",
+        "D. Mô tả lưu đồ sàng lọc bài báo PRISMA"
       ],
       "correct_idx": 1,
       "ans": "B. Sự khác nhau của các nghiên cứu (và trình bày trực quan kết quả độ lớn ảnh hưởng kèm khoảng tin cậy 95% của từng nghiên cứu riêng lẻ cùng kết quả tổng hợp chung)",
@@ -1651,9 +1651,9 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "q": "Câu 94 (Câu 94 - K117 - đợt 2). Biểu đồ phễu trong phân tích gộp dùng để?",
       "options": [
         "A. Đánh giá sai lệch xuất bản",
-        "B. Trình bày lưu đồ sàng lọc bài báo theo PRISMA C. Tính toán chỉ số Impact Factor của tạp chí D. Kiểm tra tính phân phối chuẩn của tuổi bệnh nhân",
+        "B. Trình bày lưu đồ sàng lọc bài báo theo PRISMA",
         "C. Tính toán chỉ số Impact Factor của tạp chí",
-        "D. Phục dựng đầy đủ câu hỏi và 4 phương án A, B, C, D theo chuẩn bài giảng Bài 7 Đại học Y Hà Nội:"
+        "D. Kiểm tra tính phân phối chuẩn của tuổi bệnh nhân"
       ],
       "correct_idx": 0,
       "ans": "A. Đánh giá sai lệch xuất bản",
@@ -1687,8 +1687,8 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
       "options": [
         "A. Sai sót của nghiên cứu viên",
         "B. Các nghiên cứu được công bố chọn lọc",
-        "C. Các nghiên cứu có cỡ mẫu hoàn toàn bằng nhau D. Các nghiên cứu được xuất bản bằng cùng một ngôn ngữ",
-        "D. Phục dựng đầy đủ câu hỏi và 4 phương án A, B, C, D theo chuẩn bài giảng Bài 7 Đại học Y Hà Nội:"
+        "C. Các nghiên cứu có cỡ mẫu hoàn toàn bằng nhau",
+        "D. Các nghiên cứu được xuất bản bằng cùng một ngôn ngữ"
       ],
       "correct_idx": 1,
       "ans": "B. Các nghiên cứu được công bố chọn lọc",

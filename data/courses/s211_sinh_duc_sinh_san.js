@@ -474,8 +474,8 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "options": [
         "A. Nang trứng thứ phát",
         "B. Không có nang trứng thoái triển",
-        "C. Nang trứng tiến triển",
-        "D. …"
+        "C. Không có nang trứng nguyên thủy",
+        "D. Không có hoàng thể và thể trắng"
       ],
       "correct_idx": 0,
       "ans": "A. Nang trứng thứ phát",
@@ -510,7 +510,8 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "options": [
         "A. Đoạn trên của ống cận trung thận không sát nhập với nhau",
         "B. Đoạn dưới của ống cận trung thận không sát nhập với nhau",
-        "C. …"
+        "C. Không tiêu biến vách ngăn giữa hai ống cận trung thận",
+        "D. Bất sản hoàn toàn ống trung thận (ống Wolff)"
       ],
       "correct_idx": 0,
       "ans": "A. Đoạn trên của ống cận trung thận không sát nhập với nhau",
@@ -855,7 +856,8 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "options": [
         "A. Double test",
         "B. Triple test",
-        "C. …"
+        "C. Quadruple test",
+        "D. Chọc ối định lượng AFP"
       ],
       "correct_idx": 0,
       "ans": "A. Double test",
@@ -874,7 +876,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
         "A. Triple test",
         "B. Xét nghiệm dịch ối",
         "C. Sinh thiết gai rau",
-        "D. …"
+        "D. Siêu âm theo dõi định kỳ không cần xét nghiệm thêm"
       ],
       "correct_idx": 2,
       "ans": "C. Sinh thiết gai rau",
@@ -963,7 +965,9 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "q": "Câu 35 (Phần I). [Câu 35] Câu 35: Tiếp theo cần xác định gì?",
       "options": [
         "A. Xác định tính chất của chu kỳ kinh nguyệt",
-        "B. …"
+        "B. Chỉ định phẫu thuật nội soi ổ bụng ngay",
+        "C. Định lượng CA-125 và CEA máu",
+        "D. Chụp cộng hưởng từ tiểu khung ngay lập tức"
       ],
       "correct_idx": 0,
       "ans": "A. Xác định tính chất của chu kỳ kinh nguyệt",
@@ -1074,8 +1078,9 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "q": "Câu 41 (Phần I). [Câu 41] Câu 41: Hướng xử trí:",
       "options": [
         "A. Hồi sức, truyền máu để bệnh nhân ổn định rồi mới chỉ định phẫu thuật",
-        "B. Vừa hồi sức vừa truyền máu và chỉ định phẫu thuật bảo tồn vòi trứng P vì tiền sử cắt vòi trứng T",
-        "C. …"
+        "B. Vừa hồi sức vừa truyền máu và chỉ định phẫu thuật bảo tồn vòi trứng phải vì tiền sử cắt vòi trứng trái",
+        "C. Điều trị nội khoa bằng Methotrexate và theo dõi tại nhà",
+        "D. Theo dõi bảo tồn không can thiệp phẫu thuật"
       ],
       "correct_idx": 1,
       "ans": "B. Vừa hồi sức vừa truyền máu và chỉ định phẫu thuật bảo tồn vòi trứng P vì tiền sử cắt vòi trứng T",
@@ -1258,7 +1263,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
         "A. Tam bội",
         "B. Đơn bội",
         "C. Lưỡng bội",
-        "D. …"
+        "D. Tứ bội"
       ],
       "correct_idx": 2,
       "ans": "C. Lưỡng bội",
@@ -1762,13 +1767,13 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Di truyền & Sàng lọc trước sinh",
       "q": "Câu 78 (Phần II). [Câu 24] Câu 24: Chẩn đoán trước sinh là lấy",
       "options": [
-        "A. tế bào thai trong máu mẹ",
+        "A. Tế bào thai tự do trong máu mẹ",
         "B. Tế bào rau thai, gai rau, nhau thai",
         "C. Tế bào trong dịch ối, nước ối",
-        "D. ….."
+        "D. Cả B và C đều đúng"
       ],
       "correct_idx": 3,
-      "ans": "D. …..",
+      "ans": "D. Cả B và C đều đúng (Sinh thiết gai rau và Chọc dò dịch ối)",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo Giáo trình Di truyền Y học ĐHYHN, **chẩn đoán trước sinh** (khác với sàng lọc trước sinh) nhằm xác định chắc chắn tình trạng bất thường di truyền của thai nhi bằng cách lấy trực tiếp tế...",
       "exp": "Theo Giáo trình Di truyền Y học ĐHYHN, **chẩn đoán trước sinh** (khác với sàng lọc trước sinh) nhằm xác định chắc chắn tình trạng bất thường di truyền của thai nhi bằng cách lấy trực tiếp tế bào có nguồn gốc từ thai thông qua các thủ thuật xâm lấn:\n1. **Sinh thiết gai rau (CVS - Chorionic Villus Sampling)**: lấy tế bào gai rau/rau thai (phương án B), thực hiện ở quý I (tuần 11–14).\n2. **Chọc dò dịch ối (Amniocentesis)**: lấy tế bào thai bong trong nước ối (phương án C), thực hiện ở quý II (từ tuần 16 trở đi, thường 16–20 tuần).\n(Ngoài ra còn có chọc hút máu cuống rốn từ tuần 18–20 trở đi).\nDo đó, cả B và C đều là nguồn bệnh phẩm chuẩn của chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- A. Tế bào thai trong máu mẹ (hoặc ADN tự do của thai - cff-DNA trong máu mẹ): Sai vì đây là cơ sở của xét nghiệm **sàng lọc** không xâm lấn (NIPT), không dùng để chẩn đoán xác định do nguồn gốc ADN chủ yếu từ hợp bào nuôi bánh rau (có thể gặp hiện tượng khảm khu trú bánh rau gây dương tính giả). Đúng khi đề hỏi nguồn mẫu của xét nghiệm sàng lọc NIPT.\n- B. Tế bào rau thai, gai rau, nhau thai (nếu đứng riêng lẻ): Chỉ đúng khi đề giới hạn 'chẩn đoán trước sinh thực hiện ở 3 tháng đầu (tuần 11–14)'.\n- C. Tế bào trong dịch ối, nước ối (nếu đứng riêng lẻ): Chỉ đúng khi đề giới hạn 'chẩn đoán trước sinh phổ biến nhất thực hiện ở 3 tháng giữa (tuần 16–20)'.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết hoàn toàn phương án D ('D. …..'). Theo Di truyền Y học và Sản phụ khoa ĐHYHN, chẩn đoán trước sinh xâm lấn lấy mẫu từ CẢ tế bào gai rau (sinh thiết gai rau - CVS, tuần 11–14) VÀ tế bào trong dịch ối (chọc ối - amniocentesis, tuần 16–20). Vì vậy phương án D bị khuyết trong đề gốc chính là 'Cả B và C'. Đáp án chuẩn sau khi khôi phục là D (Cả B và C)."
     },
@@ -4529,7 +4534,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: RV ĐỘI MÁU",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 233 (Phần VI). [Câu 5] Câu 5 (Phục dựng đầy đủ 4 phương án chuẩn ĐHYHN — đề gốc thiếu C, D). Chức năng của testosterone, TRỪ:",
+      "q": "Câu 233 (Phần VI). [Câu 5] Chức năng của testosterone, TRỪ:",
       "options": [
         "A. Duy trì các đặc tính sinh dục nam thứ phát",
         "B. Kích thích tạo xương (tăng tổng hợp khung protein xương và lắng đọng calci)",
@@ -4673,7 +4678,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: RV ĐỘI MÁU",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 241 (Phần VI). [Câu 13] Câu 13 (Phục dựng đầy đủ 4 phương án chuẩn ĐHYHN — đề gốc thiếu phương án đúng). Nguyên nhân gây bệnh suy sinh dục thứ phát ở nam giới là:",
+      "q": "Câu 241 (Phần VI). [Câu 13] Nguyên nhân gây bệnh suy sinh dục thứ phát ở nam giới là:",
       "options": [
         "A. Điều trị xạ trị vùng chậu/tinh hoàn do ung thư",
         "B. Hội chứng Klinefelter (47,XXY)",
@@ -5512,7 +5517,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: RV ĐỘI MÁU",
       "topic": "Giải phẫu Sinh dục",
-      "q": "Câu 287 (Phần VI). [Câu 59] Câu 59 (Phục dựng đầy đủ 4 phương án chuẩn ĐHYHN — đề gốc thiếu phương án D đúng). Tác dụng của ESTROGEN lên tử cung là:",
+      "q": "Câu 287 (Phần VI). [Câu 59] Tác dụng của ESTROGEN lên tử cung là:",
       "options": [
         "A. Làm giảm cơn co bóp cơ tử cung",
         "B. Phát triển các tuyến niêm mạc tử cung dài, ngoằn ngoèo và tích lũy glycogen",
@@ -5530,7 +5535,7 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: RV ĐỘI MÁU",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 288 (Phần VI). [Câu 60] Câu 60 (Phục dựng đầy đủ 4 phương án chuẩn ĐHYHN từ ghi chú review). Sự thay đổi nồng độ các hormon sinh dục ở phụ nữ thời kỳ mãn kinh là:",
+      "q": "Câu 288 (Phần VI). [Câu 60] Sự thay đổi nồng độ các hormon sinh dục ở phụ nữ thời kỳ mãn kinh là:",
       "options": [
         "A. Estrogen giảm mạnh, Progesterone giảm mạnh, FSH và LH tăng cao",
         "B. Estrogen tăng cao, Progesterone tăng cao, FSH và LH giảm",

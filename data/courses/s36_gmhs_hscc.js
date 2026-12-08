@@ -132,7 +132,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Thấy hơi thở sau khi bóp",
         "B. RRPN 2 bên",
         "C. Lồng ngực BN nở ra",
-        "D. Phục dựng phương án D hợp lý theo cấu trúc đề ĐHYHN:"
+        "D. Nghe thấy tiếng khí vào dạ dày"
       ],
       "correct_idx": 2,
       "ans": "C. Lồng ngực bệnh nhân nở ra (di động phập phồng theo nhịp bóp bóng)",
@@ -394,7 +394,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. HATT > 140 HATTr > 100",
         "B. HATT > 150HA TTr>80",
         "C. Đau họng + sốt >38o C",
-        "D. Phục dựng phương án D hợp lý theo đề gốc ĐHYHN:"
+        "D. HATT < 140 mmHg, HATTr < 90 mmHg"
       ],
       "correct_idx": 2,
       "ans": "C. Đau họng + sốt > 38°C (Nhiễm khuẩn cấp tính đường hô hấp)",
@@ -479,7 +479,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Sellick",
         "B. Valsalva",
         "C. Heimlich",
-        "D. Phục dựng phương án D hợp lý:"
+        "D. Nghiệm pháp ấn góc hàm (Jaw thrust)"
       ],
       "correct_idx": 0,
       "ans": "A. Nghiệm pháp Sellick (Ấn sụn nhẫn - Cricoid pressure)",
@@ -496,7 +496,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Thuốc lá",
         "B. Rượu",
         "C. Thuốc điều trị suy tim",
-        "D. Phục dựng phương án D theo ngân hàng đề ĐHYHN:"
+        "D. Thuốc chống đông kháng Vitamin K"
       ],
       "correct_idx": 2,
       "ans": "C. Thuốc điều trị suy tim / bệnh tim mạch (đặc biệt là thuốc chẹn beta giao cảm, chẹn kênh canxi)",
@@ -1056,7 +1056,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. 10 lần.",
         "B. 100 lần",
         "C. 1000 lần",
-        "D. Phục dựng phương án D ("
+        "D. 500 lần"
       ],
       "correct_idx": 1,
       "ans": "B. 100 lần",
@@ -1436,7 +1436,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. KLS II đường giữa đòn",
         "B. KLS IV đường giữa đòn",
         "C. KLS II",
-        "D. Phục dựng phương án D ("
+        "D. KLS V đường nách sau"
       ],
       "correct_idx": 0,
       "ans": "A. Khoang liên sườn II đường giữa đòn (bên tổn thương, đi sát bờ trên xương sườn III)",
@@ -1470,7 +1470,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Toan ceton, toan CH",
         "B. Ngộ độc thuốc ngủ Barbiturat hoặc Morphin",
         "C. Tổn thương hành não thấp",
-        "D. Phục dựng đầy đủ câu hỏi 4 lựa chọn theo ngân hàng đề HSCC ĐHYHN (Lec 2: Suy hô hấp cấp & Lec 6: Rối loạn kiềm toan"
+        "D. Cơn hen phế quản cấp"
       ],
       "correct_idx": 0,
       "ans": "A. Toan ceton (đái tháo đường), toan chuyển hóa nặng (như suy thận cấp, ngộ độc Methanol/Salicylat, toan lactic)",
@@ -1574,7 +1574,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. NMCT",
         "B. Viêm cơ tim",
         "C. Tắc ĐMP",
-        "D. Phục dựng phương án D ("
+        "D. Suy tim cấp do hở van động mạch chủ cấp"
       ],
       "correct_idx": 2,
       "ans": "C. Tắc động mạch phổi cấp (Nhồi máu phổi / Thuyên tắc phổi diện rộng)",
@@ -1763,7 +1763,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Tiêu hóa",
         "B. Hô hấp",
         "C. Da",
-        "D. Phục dựng phương án D ("
+        "D. Đường tiêm truyền / Vết cắn"
       ],
       "correct_idx": 0,
       "ans": "A. Đường tiêu hóa",
@@ -1816,7 +1816,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Từ lúc tiếp xúc độc chất đến xuất hiện triệu chứng đầu tiên",
         "B. Từ lúc nhập viện đến khi xuất hiện triệu chứng đầu tiên",
         "C. Từ lúc tiếp xúc độc chất đến xuất hiện triệu chứng nhiều nhất",
-        "D. Phục dựng phương án D ("
+        "D. Từ lúc chất độc đạt nồng độ đỉnh trong máu đến khi thải trừ hết"
       ],
       "correct_idx": 0,
       "ans": "A. Từ lúc tiếp xúc độc chất đến khi xuất hiện triệu chứng đầu tiên",
@@ -1833,7 +1833,7 @@ COURSE_BANKS_DATA['s36_gmhs_hscc'] = {
         "A. Hỏi bệnh",
         "B. Khám lâm sàng",
         "C. Xét nghiệm",
-        "D. Phục dựng phương án D ("
+        "D. Chẩn đoán hình ảnh"
       ],
       "correct_idx": 0,
       "ans": "A. Hỏi bệnh (Khai thác bệnh sử và tiền sử tiếp xúc độc chất từ bệnh nhân, người nhà, người chứng kiến và tang vật tại hiện trường)",

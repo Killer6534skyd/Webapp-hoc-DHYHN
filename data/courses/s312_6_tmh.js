@@ -138,10 +138,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 1: Chảy máu mũi (chẩn đoán)",
       "q": "Câu 6 (Câu 6 - Ý 1/2 - K117 - YK đợt 1). Đặc điểm chảy máu mũi trong sốt xuất huyết, trừ:",
       "options": [
-        "A. Chảy 2 bên",
-        "B. Hay gặp khi giao mùa",
-        "C. Hay gặp ở trẻ em và thanh niên",
-        "D. Chảy máu 1 bên khu trú tự cầm)"
+        "A. Chảy máu 2 bên",
+        "B. Chảy máu rỉ rả nhiều điểm",
+        "C. Kèm theo sốt cao và xuất huyết dưới da",
+        "D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh"
       ],
       "correct_idx": 3,
       "ans": "1D (Chảy máu 1 bên khu trú tự cầm) (Tổng hợp Case Câu 6: 1D (Chảy máu 1 bên khu trú tự cầm), 2B (Giảm yếu tố đông máu))",
@@ -1436,12 +1436,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 79,
       "part": "Phần III",
       "topic": "Lec 5: Viêm xoang (cấp)",
-      "q": "Câu 79 (Câu 60 - Ý 3/5 - K117 - PH). Đề khác:",
+      "q": "Câu 79 (Câu 60 - Ý 3/5 - K117 - PH). Sau 4 ngày điều trị bệnh nhân chảy mũi mủ vàng xanh, sốt cao 40°C. Phác đồ điều trị hiện tại là:",
       "options": [
-        "A. Kháng sinh + rửa mũi)",
-        "B. Viêm mũi xoang cấp do virus + bội nhiễm",
-        "C. Viêm mũi dị ứng",
-        "D. Bướm"
+        "A. Kháng sinh + rửa mũi",
+        "B. Chỉ dùng kháng sinh đơn thuần",
+        "C. Chỉ dùng thuốc co mạch + rửa mũi",
+        "D. Chỉ dùng kháng histamin uống"
       ],
       "correct_idx": 0,
       "ans": "Ý 2: A (Kháng sinh + rửa mũi) (Tổng hợp Case Câu 60: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi))",
@@ -1882,12 +1882,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 104,
       "part": "Phần III",
       "topic": "Lec 7: K thanh quản (chẩn đoán)",
-      "q": "Câu 104 (Câu 76 - K117 - PH). Đặc điểm Ung thư thanh quản:\nĐề khác:\nA. Carcinoma\nB. Sarcoma",
+      "q": "Câu 104 (Câu 76 - K117 - PH). Thể mô bệnh học phổ biến nhất của Ung thư thanh quản là:",
       "options": [
-        "A. K biểu mô tế bào vảy",
-        "B. K biểu mô tế bào",
-        "C. Đề 1 (K biểu mô tế bào đáy / tế bào tuyến",
-        "D. Đề 2 (Sarcoma"
+        "A. Ung thư biểu mô tế bào vảy (Carcinoma tế bào vảy)",
+        "B. Ung thư biểu mô tế bào tuyến",
+        "C. Ung thư biểu mô tế bào đáy",
+        "D. Sarcoma"
       ],
       "correct_idx": 0,
       "ans": "Đề 1: A (K biểu mô tế bào vảy) | Đề 2: A (Carcinoma)",

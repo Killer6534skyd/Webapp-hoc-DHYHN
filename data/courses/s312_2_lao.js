@@ -1564,10 +1564,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
       "topic": "Lec 7: Điều trị",
       "q": "Câu 87 (Câu 59 - Ý 1/2 - K117 - PH). Phác đồ điều trị:",
       "options": [
-        "A. A1 B. A2 C. B1 D. B2",
+        "A. Phác đồ A1 (2RHZE/4RHE)",
         "B. Phác đồ A2 (2RHZE/4RH)",
-        "C. Gần nhà tiện đi lại",
-        "D. Kiểm soát được tuân thủ điều trị của BN"
+        "C. Phác đồ B1 (2RHZE/10RHE)",
+        "D. Phác đồ B2 (2RHZE/10RH)"
       ],
       "correct_idx": 1,
       "ans": "1. B. Phác đồ A2 (2RHZE/4RH) (Tổng hợp Case Câu 59: 1. B. Phác đồ A2 (2RHZE/4RH)\n2. C. 2,5 viên/ngày)",

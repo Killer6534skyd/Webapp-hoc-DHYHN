@@ -8,7 +8,7 @@
 // =========================================================================
 
 // -------------------------------------------------------------------------
-// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 19 Courses / 3,996+ Questions
+// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 19 Courses / 4,082+ Questions
 // -------------------------------------------------------------------------
 let globalSearchModalOpen = false;
 let globalSearchDebounceTimer = null;

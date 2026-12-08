@@ -2,6 +2,21 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.1] - 2026-12-08
+
+### 🛠️ Sửa lỗi Phương án Toàn diện trên 19 Học phần (252 Câu) & Ngăn Tái Diễn Vĩnh viễn
+- **Khắc phục triệt để lỗi hiển thị phương án Tâm thần Câu #11 (`q_11`, Phần I — Rối loạn nhận thức):** Phục hồi phương án D chuẩn xác thành **`D. Rối loạn hoang tưởng`** thay cho chuỗi lỗi `"D. Phục dựng đầy đủ phương án câu 2:"`.
+- **Tổng rà soát & hiệu đính 252 câu hỏi trên toàn bộ 19 học phần (`data/courses/*.js`):** Loại bỏ hoàn toàn các dòng rò rỉ ghi chú biên tập (`Phục dựng đầy đủ...`, `HIỆU ĐÍNH:`, `ĐÃ SỬA:`, `sai vì:`, bình luận chép đề), phương án bị gộp chung vào một dòng, ngoặc đơn cắt cụt và phương án trùng lặp nguyên văn — bảo toàn 100% ID `q_1..q_N` và dữ liệu `localStorage`.
+  - Chi tiết số câu được hiệu đính theo học phần: `s312_1_phcn.js` (32), `nckh3_y5.js` (28), `s38_tam_than.js` (27), `s311_csskbd.js` (26), `s39_yhct.js` (24), `s12_nguyen_tu_phan_tu_te_bao.js` (23), `s28_than_kinh_hanh_vi.js` (21), `s211_sinh_duc_sinh_san.js` (12), `s312_3_di_ung.js` (12), `s36_gmhs_hscc.js` (11), `s37_s38_ung_thu.js` (10), `s312_4_da_lieu.js` (6), `s310_truyen_nhiem.js` (5), `s312_7_rhm.js` (4), `s312_8_ptthtm.js` (4), `s312_6_tmh.js` (3), `s312_5_mat.js` (2), `s22_ntmd.js` (1), `s312_2_lao.js` (1).
+- **Cơ chế Kiểm định Tự động Vĩnh viễn (`scripts/validate-project.js`):** Bổ sung bộ kiểm tra tự động `OPT_META_LEAK_RE`, `STEM_META_LEAK_RE`, `OPT_MERGED_RE`, kiểm tra phương án rỗng, ngoặc đơn mất cân đối và phương án trùng lặp nguyên văn trên toàn bộ câu hỏi trắc nghiệm. `npm run check` sẽ chặn ngay mọi lỗi tương tự trước khi commit/build.
+
+### ⚛️ Bổ sung Bộ Câu hỏi Review Module S1.2 K124 — HMU English Club (+86 Câu hỏi)
+- **Tích hợp 86 câu hỏi mới (`q_670` → `q_755`)** vào **`Phần IX: REVIEW MODULE S1.2 K124 — HMU ENGLISH CLUB (86 CÂU)`** trong `data/courses/s12_nguyen_tu_phan_tu_te_bao.js` (chuyển phần tự biên soạn sang `Phần X`).
+- Hoàn thiện đầy đủ 4 phương án A/B/C/D chuẩn y khoa ĐHYHN cho toàn bộ 37 câu khuyết/rút gọn trong tài liệu review gốc, đồng thời gắn cờ `is_trap: true` + `trap_note` cho **8 câu bẫy / đính chính y khoa quan trọng** (amin bậc 1, cặp base Cytosine/Uracil vs Thymine, thí nghiệm Griffith `1-2-4-3`, tế bào gốc ung thư, Amylose & Cellulose, hội chứng Zellweger – VLCFA, cấu trúc màng tế bào, Acetyl-CoA vs acid béo).
+- Nâng quy mô **Module S1.2 từ 669 → 755 câu hỏi** và tổng ngân hàng toàn hệ thống từ **3.996 → 4.082 câu hỏi** xuyên suốt **19 học phần**.
+
+---
+
 ## [v2.4.0] - 2026-12-07
 
 ### 🚀 Bộ 21 Tính năng Y khoa Chuyên sâu & Ôn thi Thực chiến (`js/pro-tools.js`)

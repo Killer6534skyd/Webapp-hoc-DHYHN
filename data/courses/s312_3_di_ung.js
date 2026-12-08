@@ -121,7 +121,7 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "options": [
         "A. I",
         "B. II",
-        "C. II",
+        "C. III",
         "D. IV"
       ],
       "correct_idx": 0,
@@ -175,7 +175,7 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "A. Mày đay",
         "B. Phản vệ",
         "C. Dị ứng thuốc chậm",
-        "D. và 8.2 (A"
+        "D. Viêm da tiếp xúc"
       ],
       "correct_idx": 1,
       "ans": "1B (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
@@ -226,13 +226,13 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 1: Phản vệ",
       "q": "Câu 11 (Câu 7 - Ý 4/6 - K117 - YK đợt 1). Cơ chế phản vệ của thuốc cản quang chứa iod BN đã dùng là ?",
       "options": [
-        "A. Hoạt hóa TB mast giải phóng trực tiếp histamine.",
-        "B. Thông qua IgE.",
-        "C. Gây độc tế bào.",
-        "D. và 8.2 (A"
+        "A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin",
+        "B. Thông qua IgE",
+        "C. Gây độc tế bào",
+        "D. Phức hợp miễn dịch (typ III)"
       ],
-      "correct_idx": 1,
-      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A) (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "correct_idx": 0,
+      "ans": "A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin (cơ chế giả phản vệ chiếm > 85–90%)",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
       "_e": 1,
       "stem_id": "case_s312_3_di_ung_r10"
@@ -262,13 +262,13 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 1: Phản vệ",
       "q": "Câu 13 (Câu 7 - Ý 6/6 - K117 - YK đợt 1). Thuốc cản quang nào có khả năng cao nhất gây phản vệ",
       "options": [
-        "A. Ion hoá",
-        "B. Không ion hoá",
-        "C. tăng thẩm thấu",
-        "D. và 8.2 (A"
+        "A. Ion hóa, áp lực thẩm thấu cao",
+        "B. Không ion hóa, áp lực thẩm thấu thấp",
+        "C. Không ion hóa, đẳng trương",
+        "D. Thuốc cản quang từ gadolinium đẳng trương"
       ],
-      "correct_idx": 1,
-      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A) (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "correct_idx": 0,
+      "ans": "A. Ion hóa, áp lực thẩm thấu cao",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
       "_e": 1,
       "stem_id": "case_s312_3_di_ung_r10"
@@ -334,10 +334,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 1: Phản vệ",
       "q": "Câu 17 (Câu 9 - Ý 1/3 - K117 - YK đợt 1). Chẩn đoán cho người bệnh ?",
       "options": [
-        "A. Mày đay cấp.",
-        "B. Phản vệ nghi ngờ do thuốc.",
-        "C. . Test kích thích (Drug Provocation Test - Phương án D",
-        "D. Lấy máu xét nghiệm sau 6h từ khi có triệu chứng nghi ngờ phản vệ, có ý nghĩa chẩn đoán"
+        "A. Mày đay cấp",
+        "B. Phản vệ nghi ngờ do thuốc",
+        "C. Dị ứng thuốc chậm (DRESS)",
+        "D. Hồng ban đa dạng"
       ],
       "correct_idx": 1,
       "ans": "1B (Tổng hợp Case Câu 9: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng))",
@@ -565,9 +565,9 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "q": "Câu 30 (Câu 16 - K117 - YK đợt 2). Thang điểm SCORTEN dùng để đánh giá độ nặng và tiên lượng tử vong trong hội chứng SJS/TEN (Lyell) bao gồm 7 yếu tố độc lập (mỗi yếu tố 1 điểm), NGOẠI TRỪ yếu tố nào sau đây?",
       "options": [
         "A. Tuổi >= 40 tuổi và Nhịp tim >= 120 chu kỳ/phút",
-        "B. Diện tích da bong trợt thượng bì >= 10% diện tích cơ thể (BSA",
-        "C. Ure máu > 10 mmol/L, Glucose máu > 14 mmol/L và Bicarbonat (HCO3-",
-        "D. 7 tiêu chuẩn SCORTEN chuẩn: Tuổi >= 40; Có bệnh ác tính; Diện tích trợt da >= 10%; Nhịp tim >= 120 lần/phút; Ure máu > 10 mmol/L; Glucose máu > 14 mmol/L; HCO3- máu < 20 mmol/L)"
+        "B. Diện tích da bong trợt thượng bì >= 10% diện tích cơ thể (BSA) và Có bệnh lý ác tính kèm theo.",
+        "C. Ure máu > 10 mmol/L, Glucose máu > 14 mmol/L và Bicarbonat (HCO3-) máu < 20 mmol/L.",
+        "D. Bạch cầu máu > 15 G/L hoặc Tiểu cầu < 100 G/L."
       ],
       "correct_idx": 3,
       "ans": "D (7 tiêu chuẩn SCORTEN chuẩn: Tuổi >= 40; Có bệnh ác tính; Diện tích trợt da >= 10%; Nhịp tim >= 120 lần/phút; Ure máu > 10 mmol/L; Glucose máu > 14 mmol/L; HCO3- máu < 20 mmol/L)",
@@ -884,7 +884,7 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 3: Tổn thương da do thuốc (type chậm)",
       "q": "Câu 48 (Câu 24 - Ý 1/2 - K118 - PH). Xét nghiệm -> BCAT",
       "options": [
-        "A. Tăng bạch cầu ái toan)",
+        "A. Tăng bạch cầu ái toan (Eosinophilia)",
         "B. Tăng đơn thuần bạch cầu ái kiềm",
         "C. Giảm đơn độc hồng cầu lưới",
         "D. Tăng tiểu cầu tiên phát"
@@ -902,10 +902,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 3: Tổn thương da do thuốc (type chậm)",
       "q": "Câu 49 (Câu 24 - Ý 2/2 - K118 - PH). Tác nhân -> HHV-6",
       "options": [
-        "A. HHV-6)",
-        "B. Tăng đơn thuần bạch cầu ái kiềm",
-        "C. Giảm đơn độc hồng cầu lưới",
-        "D. Tăng tiểu cầu tiên phát"
+        "A. Tái hoạt hóa virus HHV-6",
+        "B. Virus cúm A (Influenza A)",
+        "C. Virus Rota",
+        "D. Virus dại (Rabies)"
       ],
       "correct_idx": 0,
       "ans": "24.2: A (HHV-6) (Tổng hợp Case Câu 24: 24.1: A (Tăng bạch cầu ái toan), 24.2: A (HHV-6))",
@@ -1224,8 +1224,8 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "options": [
         "A. Xanthine",
         "B. LABA",
-        "C. SABA (Salbutamol/Albuterol",
-        "D. SAMA (Ipratropium bromide"
+        "C. SABA (Salbutamol/Albuterol)",
+        "D. SAMA (Ipratropium bromide)"
       ],
       "correct_idx": 1,
       "ans": "B",
@@ -1705,10 +1705,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 6: Lupus",
       "q": "Câu 95 (Câu 56 - Ý 3/3 - K117 - PH). Thiếu máu do gì ? :",
       "options": [
-        "A. Corti → UCMD",
-        "B. Viêm mạn tính",
-        "C. Tất cả",
-        "D. Ban dạng đĩa (Lupus da mạn"
+        "A. Corticoid gây xuất huyết tiêu hóa / ức chế miễn dịch",
+        "B. Viêm mạn tính và tan máu tự miễn",
+        "C. Tất cả các nguyên nhân trên",
+        "D. Thiếu vitamin B12 đơn độc"
       ],
       "correct_idx": 2,
       "ans": "3C (Tổng hợp Case Câu 56: 1B, 2A, 3C)",
@@ -1743,10 +1743,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 6: Lupus",
       "q": "Câu 97 (Câu 57 - Ý 2/7 - K117 - YK đợt 1). Cần làm thêm XN gì là cần thiết cho BN: (chọn nhiều đáp án)",
       "options": [
-        "A. Hormon",
-        "B. Virus",
-        "C. Cơ địa",
-        "D. chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C)"
+        "A. Xét nghiệm hormon tuyến giáp",
+        "B. Xét nghiệm virus (viêm gan B, C, HIV)",
+        "C. Xét nghiệm tự miễn / cơ địa (ANA, anti-dsDNA, bổ thể)",
+        "D. Cả A, B, C (và bilan protein niệu 24h, albumin máu, chức năng thận)"
       ],
       "correct_idx": 3,
       "ans": "2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C) (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
@@ -3113,8 +3113,8 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "topic": "Lec 9: Viêm mạch",
       "q": "Câu 173 (Câu 84 - Ý 1/4 - K118 - PH). Chẩn đoán",
       "options": [
-        "A. Schonlein - henoch",
-        "B. Xuất huyết giảm tiểu cầu miễn dịch (ITP",
+        "A. Viêm mạch IgA (Schönlein-Henoch)",
+        "B. Xuất huyết giảm tiểu cầu miễn dịch (ITP)",
         "C. Bệnh Hemophilia",
         "D. Lupus ban đỏ hệ thống"
       ],

@@ -69,7 +69,7 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "q": "Câu 2 (Câu 2-3 - Ý 1/4 - K117). 5mg/ viên * 8 viên/ tuần trong 6 tháng, cải thiện kém. có biến dạng khớp bàn ngón, khớp cổ tay 2 bên. Cho hình ảnh\n(Đề khác có thêm tổn thương <30% diện tích da)",
       "options": [
         "A. Thường gặp ở khớp nhỏ nhỡ",
-        "B. Tiên lượng nặng tổn thương > 5 khớp (Đề khác: C. Tiên lượng nặng do có > 5 khớp tổn thương)",
+        "B. Tiên lượng nặng do tổn thương > 5 khớp",
         "C. Điều trị đúng tổn thương khớp sẽ về bình thường / khỏi hoàn toàn",
         "D. Tổn thương khớp sẽ không tiến triển"
       ],
@@ -105,12 +105,12 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "q": "Câu 4 (Câu 2-3 - Ý 3/4 - K117). Đề khác: Tiên lượng tổn thương khớp của bệnh nhân:",
       "options": [
         "A. Sử dụng đúng thuốc là khỏi hoàn toàn",
-        "B. Không cải thiện (không ngăn chặn được tiến triển",
-        "C. Tiên lượng nặng do có >5 khớp tổn thương",
+        "B. Không cải thiện (không ngăn chặn được tiến triển)",
+        "C. Tiên lượng nặng do có > 5 khớp tổn thương",
         "D. Tổn thương ở khớp nhỏ"
       ],
-      "correct_idx": 0,
-      "ans": "Câu 2: A. Dùng thuốc sinh học nếu có điều kiện (Tổng hợp Case Câu 2-3: Câu 1: B. Tiên lượng nặng tổn thương > 5 khớp (Đề khác: C. Tiên lượng nặng do có > 5 khớp tổn thương) | Câu 2: A. Dùng thuốc sinh học nếu có điều kiện)",
+      "correct_idx": 2,
+      "ans": "C. Tiên lượng nặng do có > 5 khớp tổn thương",
       "hint": "Gợi ý (VẢY NẾN): Đối chiếu chuẩn kiến thức VẢY NẾN ĐHYHN. Đáp án chuẩn: Câu 1: B. Tiên lượng nặng tổn thương > 5 khớp (Đề khác: C. Tiên lượng nặng do có > 5 khớp tổn thương) | Câu 2:.",
       "_e": 0,
       "stem_id": "case_s312_4_da_lieu_r5"
@@ -387,13 +387,13 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "topic": "VẢY NẾN",
       "q": "Câu 20 (Câu 11 - Ý 4/4 - K117 - PHTH). Đề khác: (K117 - đợt 3) Hướng điều trị tiếp theo cho bệnh nhân?",
       "options": [
-        "A. (Đề 2 - không có đáp án thuốc sinh học): B. Chiếu tia UV (Quang trị liệu)",
-        "B. Chiếu tia xạ",
+        "A. Methotrexate liều cũ đơn độc",
+        "B. Quang trị liệu (Chiếu tia UV)",
         "C. Acitretin",
         "D. Kết hợp thêm thuốc bôi"
       ],
-      "correct_idx": 0,
-      "ans": "1.3 (Đề 2 - không có đáp án thuốc sinh học): B. Chiếu tia UV (Quang trị liệu) (Tổng hợp Case Câu 11: 1.1: D | 1.2: B | 1.3 (Đề 1): D. Thuốc sinh học | 1.3 (Đề 2 - không có đáp án thuốc sinh học): B. Chiếu tia UV (Quang trị liệu))",
+      "correct_idx": 1,
+      "ans": "B. Quang trị liệu (Chiếu tia UV)",
       "hint": "Gợi ý (VẢY NẾN): Đối chiếu chuẩn kiến thức VẢY NẾN ĐHYHN. Đáp án chuẩn: 1.1: D | 1.2: B | 1.3 (Đề 1): D. Thuốc sinh học | 1.3 (Đề 2 - không có đáp án thuốc sinh học): B. Chiếu tia UV.",
       "_e": 3,
       "stem_id": "case_s312_4_da_lieu_r13"
@@ -1106,10 +1106,10 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "topic": "VIÊM DA TIẾP XÚC",
       "q": "Câu 61 (Câu 43-44 - Ý 1/3 - K117 - Đợt 2). Chẩn đoán?",
       "options": [
-        "A. VDTX kích ứng",
-        "B. VDTX dị ứng",
-        "C. Test áp xác định căn nguyên viêm da tiếp xúc dị ứng",
-        "D. …."
+        "A. Viêm da tiếp xúc kích ứng",
+        "B. Viêm da tiếp xúc dị ứng",
+        "C. Zona thần kinh",
+        "D. Nấm da thân"
       ],
       "correct_idx": 0,
       "ans": "2.1: A. Viêm da tiếp xúc kích ứng (Tổng hợp Case Câu 43-44: 2.1: A. Viêm da tiếp xúc kích ứng | 2.2: B. Tacrolimus (Tacilumas) | 2.3: A. Kháng histamin)",
@@ -1214,10 +1214,10 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "topic": "VIÊM DA TIẾP XÚC",
       "q": "Câu 67 (Câu 47 - Ý 2/4 - K117 - đợt ?). Hỏi gì để tiên lượng yếu tố nặng cho bệnh nhân này?",
       "options": [
-        "A. Dùng thuốc gì?",
+        "A. Đang dùng thuốc gì?",
         "B. Thuận tay nào?",
-        "C. Có hay tiếp xúc với xà phòng hóa chất không",
-        "D. …."
+        "C. Có hay tiếp xúc với xà phòng, hóa chất không?",
+        "D. Tiền sử dị ứng thực phẩm?"
       ],
       "correct_idx": 1,
       "ans": "Câu 2: B. Thuận tay nào (kết hợp C. Có hay tiếp xúc với xà phòng hóa chất không) (Tổng hợp Case Câu 47: Câu 1: C. Tìm nấm (hoặc A. Test áp với hóa chất, xà phòng nếu đã loại trừ nấm) | Câu 2: B. Thuận tay nào (kết hợp C. Có hay tiếp xúc với xà phòng hóa chất không) | Câu 3: D. Bàn chân | Câu 4: A. Corticoid bôi (phối hợp B. Dưỡng ẩm nếu là VDTX; hoặc C. Kháng nấm nếu soi nấm dương tính))",
@@ -1516,13 +1516,13 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "topic": "PEMPHIGUS",
       "q": "Câu 84 (Câu 54 - Ý 6/7 - K1117 HĐHTB). XN dùng để CĐXĐ:",
       "options": [
-        "A. MDHQ TT",
-        "B. tế bào học",
-        "C. CTM (Cận lâm sàng của bệnh nhân cần làm trừ: CT ngực)",
-        "D. Đề khác 2.3 (Thuốc điều trị, TRỪ): B. MTX"
+        "A. Miễn dịch huỳnh quang trực tiếp (MDHQ TT)",
+        "B. Tế bào học (Tzanck)",
+        "C. Công thức máu",
+        "D. Chụp CT ngực"
       ],
-      "correct_idx": 3,
-      "ans": "Đề khác 2.3 (Thuốc điều trị, TRỪ): B. MTX (Tổng hợp Case Câu 54: Câu 1: A. Pemphigus thông thường, dị ứng thuốc | Câu 2: A. Pemphigus thông thường | Câu 3: D. Tất cả (Azathioprine, MMF, Corticoid) | Câu 4: A. MDHQ trực tiếp với 5 kháng thể (kết hợp B. Mô bệnh học nhuộm HE; chọn 1 đáp án quyết định nhất là A) | Đề khác 2.2: A. MDHQ trực tiếp | Đề khác 2.3 (Thuốc điều trị, TRỪ): B. MTX)",
+      "correct_idx": 0,
+      "ans": "A. Miễn dịch huỳnh quang trực tiếp (MDHQ TT)",
       "hint": "Gợi ý (PEMPHIGUS): Đối chiếu chuẩn kiến thức PEMPHIGUS ĐHYHN. Đáp án chuẩn: Câu 1: A. Pemphigus thông thường, dị ứng thuốc | Câu 2: A. Pemphigus thông thường | Câu 3: D. Tất cả (Azathiop.",
       "_e": 11,
       "stem_id": "case_s312_4_da_lieu_r55"

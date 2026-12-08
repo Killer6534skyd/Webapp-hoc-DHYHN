@@ -510,10 +510,10 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Dự phòng, Sàng lọc & Chẩn đoán Ung thư",
       "q": "Câu 25 (S3.7 K118 Câu 23 & tr.6 Câu 19 & tr.24 Câu 5). Câu hỏi về các bệnh ung thư có xét nghiệm sàng lọc trên lâm sàng / cộng đồng (UT đại trực tràng, UT vú, UT cổ tử cung, UT tuyến tiền liệt):",
       "options": [
-        "A. Ung thư đại trực tràng (Xét nghiệm máu tiềm ẩn trong phân FOBT/FIT và nội soi đại trực tràng)",
-        "B. Ung thư tuyến tiền liệt (Xét nghiệm kháng nguyên đặc hiệu tuyến tiền liệt PSA trong máu kết hợp thăm trực tràng)",
-        "C. Ung thư vú (Chụp X-quang tuyến vú Mammography)",
-        "D. Lưu ý phân biệt theo câu chữ đề thi: Nếu đề hỏi 'Bệnh nào KHÔNG khuyến cáo sàng lọc diện rộng đại trà' thì chọn UT tuyến tiền liệt; nếu đề hỏi 'Ung thư nào có xét nghiệm dấu ấn sinh học trong máu dùng sàng lọc trên lâm sàng' thì chọn UT tuyến tiền liệt (PSA)"
+        "A. Ung thư đại trực tràng (FOBT/FIT và nội soi đại trực tràng)",
+        "B. Ung thư tuyến tiền liệt (xét nghiệm PSA máu kết hợp thăm trực tràng)",
+        "C. Ung thư vú (chụp X-quang tuyến vú Mammography)",
+        "D. Ung thư tụy (không có xét nghiệm sàng lọc cộng đồng)"
       ],
       "correct_idx": 1,
       "ans": "B. Ung thư tuyến tiền liệt (nếu hỏi test máu PSA sàng lọc hoặc hỏi bệnh KHÔNG sàng lọc đại trà diện rộng); lưu ý nếu hỏi sàng lọc diện rộng hiệu quả chuẩn Bộ Y tế là UT vú, UT cổ tử cung và UT đại trực tràng",
@@ -4453,7 +4453,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "A. Rút ngắn chu kỳ tế bào",
         "B. Đẩy từ giai đoạn G1 sang S",
         "C. Tế bào tăng sinh quá nhanh làm hoại tử u",
-        "D. Kéo dài pha M của chu kỳ tế bào. Lưu ý: Trong bài giảng Cơ chế sinh ung thư của Bộ môn Ung thư ĐHYHN, bản chất tăng sinh của tế bào ung thư KHÔNG PHẢI là rút ngắn thời gian chu kỳ phân bào (thậm chí chu kỳ phân bào của tế bào ung thư bằng hoặc dài hơn tế bào gốc lành tính của cùng mô đó"
+        "D. Kéo dài pha M của chu kỳ tế bào"
       ],
       "correct_idx": 1,
       "ans": "B. Đẩy từ giai đoạn G1 sang S (mất kiểm soát điểm kiểm soát G1/S làm tăng tỷ lệ tế bào bước vào chu kỳ phân chia)",
@@ -4529,7 +4529,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "A. Treosulfan",
         "B. Adriamycin",
         "C. Nitrogen mustard",
-        "D. Phục dựng phương án D theo đúng bài giảng Lec 2 (ĐHYHN - phần Thuốc điều trị ung thư có khả năng gây ung thư thứ phát do IARC công bố năm 1988"
+        "D. Paracetamol"
       ],
       "correct_idx": 0,
       "ans": "A. Treosulfan (hoặc D. Tất cả các đáp án trên nếu phương án D trong đề gốc là 'Tất cả các đáp án trên', vì theo Giáo trình Ung thư học ĐHYHN dẫn nguồn IARC 1988, cả Treosulfan, Nitrogen mustard và Adriamycin đều là các thuốc hóa trị ung thư có nguy cơ sinh ung thư thứ phát, đặc biệt là bệnh bạch cầu cấp dòng tủy).",
@@ -4564,7 +4564,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "options": [
         "A. ADN bị tổn thương do tác nhân ung thư",
         "B. Do genome của virus bơm vào",
-        "C. Đột biến các gen phát triển và biệt hóa tế bào bình thường (proto-oncogene",
+        "C. Đột biến các gen phát triển và biệt hóa tế bào bình thường (proto-oncogene)",
         "D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình (Vì 3 cơ chế tạo ra oncogen theo bài giảng ĐHYHN là: [1] ADN bị tổn thương do tác nhân sinh ung thư; [2] Do genome của virus bơm/tích hợp vào tế bào; [3] Biến đổi từ các gen phát triển tế bào bình thường - proto-oncogene)."
       ],
       "correct_idx": 3,
@@ -4765,7 +4765,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "A. 38,4/100.000",
         "B. 38,4%",
         "C. 38,4",
-        "D. Hiệu đính bổ sung phương án D ("
+        "D. 9,6/100.000"
       ],
       "correct_idx": 0,
       "ans": "A. 38,4/100.000",
@@ -4852,10 +4852,10 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 3: Dịch tễ học",
       "q": "Câu 252 (Câu 31 - K118 - đợt 3). Khái niệm dịch tễ học mô tả?",
       "options": [
-        "A. Mô tả bệnh trạng ung thư với sự phân bố tần số của chúng theo các góc độ con người, không gian và thời gian trong mối quan hệ tác động qua lại của cơ thể với các yếu tố nội sinh và ngoại sinh, từ đó gợi ý căn nguyên và hình thành giả thuyết nghiên cứu.",
-        "B. Nghiên cứu kiểm định giả thuyết về mối liên quan nhân quả giữa yếu tố nguy cơ và bệnh ung thư thông qua nghiên cứu bệnh - chứng và nghiên cứu thuần tập",
-        "C. Nghiên cứu can thiệp thử nghiệm lâm sàng nhằm đánh giá hiệu quả của các biện pháp dự phòng và sàng lọc ung thư trong cộng đồng",
-        "D. HIỆU ĐÍNH & PHỤC DỰNG đầy đủ 4 phương án theo đúng Giáo trình Ung thư học ĐHYHN (Bài 3: Dịch tễ học ung thư"
+        "A. Mô tả bệnh trạng ung thư với sự phân bố tần số theo con người, không gian và thời gian trong mối quan hệ với các yếu tố nội sinh và ngoại sinh nhằm hình thành giả thuyết",
+        "B. Nghiên cứu kiểm định giả thuyết về mối liên quan nhân quả thông qua nghiên cứu bệnh - chứng và nghiên cứu thuần tập",
+        "C. Nghiên cứu can thiệp thử nghiệm lâm sàng nhằm đánh giá hiệu quả của các biện pháp dự phòng và sàng lọc ung thư",
+        "D. Nghiên cứu cơ chế đột biến gen trên động vật thực nghiệm trong phòng thí nghiệm"
       ],
       "correct_idx": 0,
       "ans": "A. Mô tả bệnh trạng ung thư với sự phân bố tần số của chúng theo các góc độ con người, không gian và thời gian trong mối quan hệ tác động qua lại của cơ thể với các yếu tố nội sinh và ngoại sinh, từ đó gợi ý căn nguyên và hình thành giả thuyết nghiên cứu.",
@@ -4981,7 +4981,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "A. Lập kế hoạch xạ trị",
         "B. Theo dõi và xử trí kịp thời tác dụng không mong muốn của điều trị",
         "C. Bổ sung vào kế hoạch điều trị",
-        "D. Phối hợp nhiều phương pháp điều trị (điều trị đa mô thức"
+        "D. Phối hợp nhiều phương pháp điều trị (điều trị đa mô thức)"
       ],
       "correct_idx": 1,
       "ans": "B. Theo dõi và xử trí kịp thời tác dụng không mong muốn của điều trị (hoặc C. Bổ sung vào kế hoạch điều trị trong quá trình điều trị theo diễn biến thực tế của người bệnh)",
@@ -5682,9 +5682,9 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "q": "Câu 298 (Câu 77 - K118 - đợt 2). Thuốc chống nôn trong ung thư gan XHTH, thâm nhiễm FM…?",
       "options": [
         "A. Dexamethasone",
-        "B. onco..",
-        "C. Metoclopramide (Thuốc tăng nhu động dạ dày - ruột / kháng Dopamine D2",
-        "D. Diphenhydramine / Promethazine (Kháng Histamine H1"
+        "B. Ondansetron",
+        "C. Metoclopramide (kháng Dopamine D2)",
+        "D. Diphenhydramine / Promethazine (kháng Histamine H1)"
       ],
       "correct_idx": 0,
       "ans": "A. Dexamethasone",
@@ -5774,7 +5774,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "A. Cơn đau ngắn, chớp nhoáng",
         "B. Cơn đau thường xuyên",
         "C. Cơn đau kéo dài",
-        "D. Phục dựng phương án D ("
+        "D. Dùng thay thế hoàn toàn cho liều nền hàng ngày"
       ],
       "correct_idx": 0,
       "ans": "A. Cơn đau ngắn, chớp nhoáng (Đau đột xuất / Đau vọt - Breakthrough pain)",
@@ -6043,11 +6043,11 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 13: UT vú",
-      "q": "Câu 318 (Câu 96 - K118 - đợt 2). Case UT vú: Bn nữ, 45 tuổi, chẩn đoán Ung thư vú T2N0M0, đã PT cắt tuyến vú + vét hạch, thụ thể nội tiết (-), HER2/NEU (+++), 10/12 hạch (+), mô học độ 3. Được điều trị hoá chất.\nA.        Điều trị bổ trợ\nb. Đâu không phải tiên lượng xấu của BN này?\nA.        Tuổi > 45\nB.        Di căn hạch\nC.        Thụ thể nội tiết (-)\nD.        Độ mô học 3\nc. Sau điều trị xuất hiện hạch thượng đòn cùng bên. Điều trị gì tiếp theo?\nA.\tXạ trị đơn thuần + điều trị đích\nB.\tHoá xạ + điều trị đích\nC.\tHoá xạ + điều trị nội tiết\nD.\tNội tiết 5 năm",
+      "q": "Câu 318 (Câu 96 - K118 - đợt 2). Case UT vú: BN nữ 45 tuổi, chẩn đoán Ung thư vú T2N0M0, đã phẫu thuật cắt tuyến vú + vét hạch, thụ thể nội tiết (-), HER2/NEU (+++), 10/12 hạch (+), mô học độ 3. Sau mổ bệnh nhân được điều trị hóa chất. Đây là phương pháp điều trị gì?",
       "options": [
-        "A. Câu a: A. Điều trị bổ trợ\nCâu b: A. Tuổi ≥ 45 (vì trong ung thư vú, tuổi trẻ < 35 tuổi mới là yếu tố tiên lượng xấu)\nCâu c: B. Hóa xạ trị + điều trị đích (kháng HER2: Trastuzumab)",
-        "B. Điều trị bổ trợ trước",
-        "C. Điều trị triệt căn",
+        "A. Điều trị bổ trợ",
+        "B. Điều trị bổ trợ trước (tân bổ trợ)",
+        "C. Điều trị triệt căn đơn thuần",
         "D. Điều trị tạm thời"
       ],
       "correct_idx": 0,

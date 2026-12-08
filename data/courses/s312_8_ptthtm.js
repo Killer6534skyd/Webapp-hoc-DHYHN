@@ -260,10 +260,10 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
       "topic": "LEC 1+2 Lịch sử và phạm vi của PTTH",
       "q": "Câu 13 (Câu 11 - Ý 2/2 - K117 - Đợt 1). Phẫu thuật tạo hình tham gia vào quá trình :",
       "options": [
-        "A. Nối ngón tay",
+        "A. Nối ngón tay đứt rời (và khâu vết thương hàm mặt)",
         "B. Xử lý vết thương thành bụng",
-        "C. Nối tay",
-        "D. Đánh giá tổn thương thành bụng. Câu 11.2: Bác sĩ Phẫu thuật Tạo hình tham gia vào quá trình nào? A. Nối ngón tay đứt rời (và khâu vết thương hàm mặt"
+        "C. Kết hợp xương cẳng tay",
+        "D. Phẫu thuật sọ não"
       ],
       "correct_idx": 0,
       "ans": "11.2: A (Nối ngón tay) (Tổng hợp Case Câu 11: 11.1: A (Làm sạch và khâu vết thương hàm mặt); 11.2: A (Nối ngón tay))",
@@ -1307,7 +1307,7 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
         "A. Cắt lọc, làm sạch",
         "B. Đánh sạch",
         "C. Khâu đóng kín vết thương",
-        "D. Đặt hút áp lực âm (VAC"
+        "D. Đặt hút áp lực âm (VAC)"
       ],
       "correct_idx": 1,
       "ans": "B. Đánh sạch (Đánh rửa làm sạch kỹ bề mặt vết thương để loại bỏ hết bụi bẩn, dị vật)",
@@ -1461,15 +1461,15 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
       "num": 83,
       "part": "Phần III",
       "topic": "LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình",
-      "q": "Câu 83 (Câu 74 - Ý 3/5 - K117 - Đợt 1). (RV PHTH 1117 thì câu này hỏi là: Biến chứng có thể:",
+      "q": "Câu 83 (Câu 74 - Ý 3/5 - K117 - Đợt 1). Biến chứng có thể gặp nếu để tổn khuyết da đầu lộ xương sọ liền thương tự nhiên (thì hai) là:",
       "options": [
-        "A. NT vết thương",
+        "A. Nhiễm trùng vết thương / viêm xương sọ",
         "B. Hoại tử xương sọ",
-        "C. Chảy máu",
-        "D. Thời gia chăm sóc kéo dài -> Chọn cái này)"
+        "C. Thời gian chăm sóc kéo dài",
+        "D. Cả ba đáp án trên"
       ],
-      "correct_idx": 2,
-      "ans": "74.3: C (Hoại tử da ghép) (Tổng hợp Case Câu 74: 74.1: A (Vạt tại chỗ); 74.2: D (Cả ba đáp án trên: Nhiễm trùng/viêm xương, hoại tử xương sọ, thời gian chăm sóc kéo dài); 74.3: C (Hoại tử da ghép); 74.4: B (Nhiều sẹo))",
+      "correct_idx": 3,
+      "ans": "74.2: D. Cả ba đáp án trên (Nhiễm trùng/viêm xương, hoại tử xương sọ, thời gian chăm sóc kéo dài)",
       "hint": "Gợi ý (LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình): Đối chiếu chuẩn kiến thức LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình ĐHYHN. Đáp án chuẩn: 74.1: A (Vạt tại chỗ); 74.2: D (Cả ba đáp án trên: Nhiễm trùng/viêm xương, hoại tử xương sọ, thời gian chăm só.",
       "_e": 5,
       "stem_id": "case_s312_8_ptthtm_r77"
@@ -1639,7 +1639,7 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
         "A. Vạt tại chỗ",
         "B. Vạt tự do",
         "C. Ghép da",
-        "D. Khâu đóng trực tiếp (Primary closure"
+        "D. Khâu đóng trực tiếp (Primary closure)"
       ],
       "correct_idx": 1,
       "ans": "B. Vạt tự do (Vạt tự do vi phẫu - Free tissue transfer / Free flap)",

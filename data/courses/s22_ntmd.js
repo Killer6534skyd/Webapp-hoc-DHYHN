@@ -3980,9 +3980,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Sinh lý bệnh & Dị ứng",
       "q": "Câu 216 (Phần IV). [Câu 12.1] (Tình huống Mantoux 1/3) Anh A bị sốt nhẹ, ho kéo dài 1 tuần, đi khám và được tiêm trong da kháng nguyên PPD → 3 ngày sau đọc kết quả phản ứng Mantoux thấy sẩn đỏ cứng dương tính. Loại đáp ứng miễn dịch tạo nên phản ứng này là:",
       "options": [
-        "A. Miễn dịch thu được (nếu đề không tách riêng phương án Miễn dịch qua trung gian tế bào)",
-        "B. Miễn dịch qua trung gian tế bào (Đáp án chính xác nhất - quá mẫn muộn typ IV)",
-        "C. Miễn dịch tự nhiên (Đáp án khoanh xanh trong đề gốc bị SAI)",
+        "A. Miễn dịch thu được nói chung",
+        "B. Miễn dịch qua trung gian tế bào (quá mẫn muộn typ IV)",
+        "C. Miễn dịch tự nhiên",
         "D. Miễn dịch dịch thể"
       ],
       "correct_idx": 1,

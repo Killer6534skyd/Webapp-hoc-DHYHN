@@ -54,6 +54,10 @@ const courses = sandbox.COURSE_BANKS_DATA || {};
 const courseIds = Object.keys(courses);
 assert(courseIds.length >= 19, `Số lượng học phần không đủ (hiện có ${courseIds.length})`);
 
+const OPT_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đáp án gốc|đề gốc bị|phương án câu\s*\d+|bị khuyết|thiếu phương án|bổ sung phương án|hoy đại loại|viêm gì đấy|gì đấy|giữ nguyên đáp án|vẫn giữ nguyên|theo chuẩn bài giảng|dựa trên hệ thống|phương án [A-E]\s*\(|^\s*[A-E]\s*[.)]\s*$|^\s*[A-E]\s*[.)]\s*(?:\.\.\.|…)|(?:…|\.\.\.)\s*do\b|\*\*|^\s*[A-E]\s*[.)]\s*(?:sai vì:|đúng vì:|đối chiếu|lưu ý:|hiệu đính:|câu hỏi gốc|theo bài giảng|xem lại|chọn cái này)|:\)\)|:\(\(|haizz|1 cj đó|k có đáp án)/i;
+const OPT_MERGED_RE = /\s+[B-D]\.\s+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ]/;
+const STEM_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đề gốc bị|bị khuyết hoàn toàn|câu hỏi phục dựng)/i;
+
 let totalQuestions = 0;
 for (const cid of courseIds) {
   const c = sandbox.hydrateCourseData(courses[cid]);
@@ -65,8 +69,25 @@ for (const cid of courseIds) {
       typeof q.correct_idx === 'number' && q.correct_idx >= 0 && q.correct_idx < q.options.length,
       `Câu hỏi ${q.id} (${cid}) có correct_idx không hợp lệ: ${q.correct_idx}`
     );
+    const isEssay = q.options.length === 2 && /Câu hỏi tự luận/i.test(String(q.options[1] || ''));
+    if (!isEssay) {
+      assert(!STEM_META_LEAK_RE.test(q.q), `Câu hỏi ${q.id} (${cid}) chứa nội dung meta/phục dựng trong thân câu hỏi`);
+      const seenOpts = new Set();
+      q.options.forEach((opt, idx) => {
+        const s = String(opt || '').trim();
+        assert(s.length >= 2, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] rỗng`);
+        assert(!OPT_META_LEAK_RE.test(s), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị lỗi meta/placeholder: "${s.slice(0, 80)}"`);
+        assert(!OPT_MERGED_RE.test(s.replace(/^[A-E]\s*[.)]\s*/, '')), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính ghép nhiều đáp án: "${s.slice(0, 80)}"`);
+        const opens = (s.match(/\(/g) || []).length;
+        const closes = (s.match(/\)/g) || []).length;
+        assert(opens === closes, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị cắt cụt ngoặc đơn: "${s.slice(0, 80)}"`);
+        const norm = s.replace(/^[A-E]\s*[.)]\s*/i, '').trim();
+        assert(!seenOpts.has(norm), `Câu hỏi ${q.id} (${cid}) có phương án bị trùng lặp: "${norm.slice(0, 80)}"`);
+        seenOpts.add(norm);
+      });
+    }
   }
   totalQuestions += c.questions.length;
 }
 
-console.log(`✓ Đã xác thực ${courseIds.length} học phần với tổng cộng ${totalQuestions} câu hỏi.`);
+console.log(`✓ Đã xác thực toàn vẹn ${courseIds.length} học phần với tổng cộng ${totalQuestions} câu hỏi (0 phương án lỗi/phục dựng).`);

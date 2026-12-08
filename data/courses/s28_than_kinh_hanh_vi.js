@@ -540,7 +540,9 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 21 (Phần I). [Câu 21] Câu 21: Bệnh nhân có tổn thương màng đáy gần với vị trí?",
       "options": [
         "A. Cửa sổ bầu dục",
-        "B. …"
+        "B. Đỉnh ốc tai (lỗ xoắn ốc tai)",
+        "C. Cửa sổ tròn",
+        "D. Đoạn giữa ống bán khuyên"
       ],
       "correct_idx": 0,
       "ans": "A. Cửa sổ bầu dục",
@@ -645,7 +647,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Ống sống",
         "B. Rễ thần kinh",
         "C. Ống trung tâm",
-        "D. Tủy sống (k có đáp án này đâu nhg thêm cho đủ 4 :)))"
+        "D. Chóp tủy sống"
       ],
       "correct_idx": 1,
       "ans": "B. Rễ thần kinh",
@@ -698,7 +700,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Chức năng của khối u",
         "B. Chuyển hóa của khối u",
         "C. Tưới máu của não",
-        "D. 1 cj đó nx :))"
+        "D. Đường dẫn truyền bó sợi chất trắng"
       ],
       "correct_idx": 1,
       "ans": "B. Chuyển hóa của khối u",
@@ -1110,7 +1112,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Xét nghiệm sinh hóa máu",
         "B. Công thức bạch cầu",
-        "C. …"
+        "C. Chụp X-quang ngực thẳng",
+        "D. Đo điện cơ"
       ],
       "correct_idx": 1,
       "ans": "B. Công thức bạch cầu",
@@ -1146,7 +1149,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Thay đổi kháng sinh",
         "B. Điều trị đặc hiệu nguyên nhân",
-        "C. …"
+        "C. Chỉ điều trị hạ sốt và giảm đau",
+        "D. Theo dõi ngoại trú không cần dùng thuốc"
       ],
       "correct_idx": 1,
       "ans": "B. Điều trị đặc hiệu nguyên nhân",
@@ -1205,7 +1209,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Tủy sống",
         "B. Hành não",
-        "C. …"
+        "C. Cầu não",
+        "D. Vỏ não vận động"
       ],
       "correct_idx": 0,
       "ans": "A. Tủy sống",
@@ -1225,8 +1230,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. MRI",
         "B. CT",
-        "C. Xquang",
-        "D. …"
+        "C. X-quang",
+        "D. Siêu âm Doppler mạch cảnh"
       ],
       "correct_idx": 0,
       "ans": "A. MRI",
@@ -1613,10 +1618,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 80 (Phần II). [STT 9] 9. Bệnh nhân nữ vào viện với biểu hiện đau nửa đẩu (migrane). Bố có tiền\nsử đột quỵ tái phát\nnhiều lần, bà bị tâm thần phân liệt, sa sút trí tuệ (hay gì gì đó). Có tổn\nthương sợi trục lan tỏa +\nnhồi máu. Đáp án đúng TRỪ:",
       "options": [
-        "A. Có thể kết hôn",
-        "B. Không cần loại trừ tự miễn hệ thống",
+        "A. Có thể kết hôn (kèm tư vấn di truyền)",
+        "B. Không cần loại trừ bệnh lý tự miễn hệ thống",
         "C. Cần theo dõi bilan để loại trừ đột quỵ do tim",
-        "D. …"
+        "D. Xét nghiệm đột biến gen NOTCH3 trên NST 19p13 để chẩn đoán xác định"
       ],
       "correct_idx": 1,
       "ans": "B. Không cần loại trừ tự miễn hệ thống",
@@ -1880,9 +1885,9 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 95 (Phần II). [STT 24] 24. Điện thế receptor cao hơn ngưỡng kích thích gây tăng:",
       "options": [
         "A. Điện thế hoạt động receptor",
-        "B. Điện thế hoạt động neuron",
+        "B. Biên độ điện thế hoạt động neuron",
         "C. Tần số điện thế hoạt động",
-        "D. …"
+        "D. Thời gian trơ tuyệt đối của sợi trục"
       ],
       "correct_idx": 2,
       "ans": "C. Tần số điện thế hoạt động",
@@ -1931,14 +1936,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 98 (Phần II). [STT 27] 27. Bệnh nhân nam vào viện vì liệt nửa người phải 3 giờ sáng (giống",
+      "q": "Câu 98 (Phần II). [STT 27] Bệnh nhân nam vào viện vì liệt nửa người phải, nhân trung lệch phải, mắt trái nhắm không kín kèm liệt dây VI trái. Hội chứng định khu phù hợp nhất là:",
       "options": [
-        "A. review), nhân trung lệch phải nhưng mắt trái nhắm ko kín",
-        "B. 27.1",
-        "C. a.Hình ảnh Bn liệt VI trái"
+        "A. Hội chứng Weber (cuống não)",
+        "B. Hội chứng Millard-Gubler (cầu não thấp / rãnh hành - cầu trái)",
+        "C. Hội chứng Wallenberg (hành não bên)",
+        "D. Tổn thương bao trong bán cầu trái"
       ],
       "correct_idx": 1,
-      "ans": "B. 27.1",
+      "ans": "B. Hội chứng Millard-Gubler (tổn thương phần nền cầu não / rãnh hành - cầu trái)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân tích ca lâm sàng theo giáo trình Giải phẫu thần kinh và Thần kinh học ĐHYHN: - Bệnh nhân có tam chứng giao bên kinh điển của HỘI CHỨNG MILLARD - GUBLER (tổn thương phần nền cầu não bên...",
       "exp": "Phân tích ca lâm sàng theo giáo trình Giải phẫu thần kinh và Thần kinh học ĐHYHN:\n- Bệnh nhân có tam chứng giao bên kinh điển của HỘI CHỨNG MILLARD - GUBLER (tổn thương phần nền cầu não bên trái / vùng rãnh hành - cầu bên trái):\n  (1) Liệt nửa người bên PHẢI: do tổn thương bó vỏ - tủy (bó tháp) ở cầu não bên TRÁI (trước khi bó tháp bắt chéo ở hành não dưới).\n  (2) Liệt dây VII ngoại biên bên TRÁI: mắt trái nhắm không kín (dấu hiệu Charles Bell dương tính bên trái), mất nếp nhăn trán trái, miệng và nhân trung bị kéo lệch sang bên lành là bên PHẢI.\n  (3) Liệt dây VI bên TRÁI (27.1): tổn thương nhân hoặc sợi dây thần kinh vận nhãn ngoài (dây VI) đi ra ở rãnh hành - cầu bên trái làm liệt cơ thẳng ngoài mắt trái -> khi nhìn thẳng mắt trái bị lác trong, khi bảo liếc sang trái thì nhãn cầu trái không đưa ra ngoài được (trong khi mắt phải liếc trong bình thường).\n- Lưu ý thêm thời điểm khởi phát đột quỵ (nếu hỏi như câu gốc): là 3 giờ sáng (thời điểm cuối cùng bệnh nhân được chứng kiến còn bình thường - Last Known Well). Động mạch thường liên quan là nhánh xuyên cầu não của động mạch thân nền hoặc động mạch tiểu não trước dưới (AICA).\n\n• Phân tích các phương án khác:\n- B. Liệt dây III trái (phục dựng): Sai vì liệt dây III trái sẽ gây sụp mi mắt trái, giãn đồng tử trái, mắt trái lác NGOÀI và xuống dưới (mất vận động cơ thẳng trên, thẳng trong, thẳng dưới, chéo dưới), gặp trong hội chứng Weber (tổn thương cuống đại não/trung não trái kèm liệt nửa người phải).\n- C. Liệt dây IV trái (phục dựng): Sai vì liệt dây IV (ròng rọc) làm liệt cơ chéo trên, gây nhìn đôi khi nhìn xuống dưới và vào trong (khó đi xuống cầu thang), bệnh nhân thường nghiêng đầu về bên lành để bù trừ.\n- D. Liệt dây III phải (phục dựng): Sai cả về bên tổn thương (tổn thương cầu não trái không gây liệt dây sọ bên phải) lẫn biểu hiện vận nhãn.\n\n• Ghi chú hiệu đính:\nĐề gốc là câu thân chung ca lâm sàng đột quỵ thân não nhưng bị thiếu hình ảnh minh họa khám vận nhãn, thiếu các phương án b, c, d của tiểu câu 27.1 và thiếu các tiểu câu còn lại (so sánh với ISSR K119 câu 48 cùng ca bệnh: nam thuận tay phải, 23h ngủ, 3h sáng đi vệ sinh bình thường, 6h sáng liệt nửa người phải, nhân trung lệch phải, mắt trái nhắm không kín, mắt trái không liếc ngoài được). Đã phục dựng đủ 4 phương án cho tiểu câu 27.1: A. Liệt dây VI trái, B. Liệt dây III trái, C. Liệt dây IV trái, D. Liệt dây III phải; đồng thời phân tích đầy đủ định khu tổn thương (Hội chứng Millard-Gubler tại cầu não bên trái). Đáp án chuẩn cho 27.1 là A."
     },
@@ -2055,9 +2061,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 105 (Phần II). [STT 34] 34. Trí nhớ dài hạn cơ chế hình thành:",
       "options": [
-        "A. Do thay đổi cấu trúc, trức năng synapse + peptide nhớ",
-        "B. Do tăng thời gian dẫn truyền",
-        "C. …"
+        "A. Do thay đổi cấu trúc, chức năng synap và tổng hợp protein/peptide nhớ",
+        "B. Do tăng thời gian dẫn truyền điện thế hoạt động",
+        "C. Chỉ do hoạt động của vòng phản hồi điện sinh học tạm thời",
+        "D. Do giảm số lượng synap tại vỏ não"
       ],
       "correct_idx": 0,
       "ans": "A. Do thay đổi cấu trúc, trức năng synapse + peptide nhớ",
@@ -2370,10 +2377,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 123 (Phần II). [STT 52] 52. Cấu trúc dẫn truyền chủ yếu sợi trục từ hải mã đến thể vú",
       "options": [
-        "A. Vòm",
-        "B. Hồi dải",
+        "A. Vòm não (Fornix)",
+        "B. Hồi đai",
         "C. Dải xám",
-        "D. …"
+        "D. Thể chai"
       ],
       "correct_idx": 0,
       "ans": "A. Vòm",
@@ -2393,7 +2400,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Hải mã",
         "B. Đồi thị",
         "C. Hồi răng",
-        "D. …"
+        "D. Tiểu não"
       ],
       "correct_idx": 1,
       "ans": "B. Đồi thị",
@@ -2579,13 +2586,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 135 (Phần II). [STT 64] 64. Đường dẫn truyền thoi cơ lên tiểu não qua bó nào trên mặt cắt (bó tủy",
+      "q": "Câu 135 (Phần II). [STT 64] Đường dẫn truyền cảm giác sâu không ý thức từ thoi cơ lên tiểu não đi qua bó nào?",
       "options": [
-        "A. tiểu não trước và",
-        "B. sau thì chọn tủy tiểu não sau)"
+        "A. Bó tủy - tiểu não sau (Flechsig)",
+        "B. Bó tủy - tiểu não trước (Gowers)",
+        "C. Bó tủy - đồi thị trước",
+        "D. Bó tủy - đồi thị bên"
       ],
       "correct_idx": 0,
-      "ans": "A. tiểu não trước và",
+      "ans": "A. Bó tủy - tiểu não sau (Flechsig)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu và Sinh lý học ĐHYHN (bài Đường dẫn truyền cảm giác sâu không ý thức và chức năng tiểu não), cảm giác bản thể không ý thức từ THOI CƠ (muscle spindle - sợi Ia, II)...",
       "exp": "Theo giáo trình Giải phẫu và Sinh lý học ĐHYHN (bài Đường dẫn truyền cảm giác sâu không ý thức và chức năng tiểu não), cảm giác bản thể không ý thức từ THOI CƠ (muscle spindle - sợi Ia, II) và thể gân Golgi (sợi Ib) của từng cơ riêng lẻ ở thân mình và chi dưới đi vào sừng sau tủy sống, tạo synap tại nhân lưng Clarke (lá VII, từ C8 đến L2), sau đó sợi trục đi thẳng CÙNG BÊN ở phần ngoài sau thừng bên tạo thành BÓ TỦY - TIỂU NÃO SAU (bó Flechsig) và đi vào tiểu não qua cuống tiểu não dưới. Bó tủy - tiểu não sau mang thông tin trực tiếp, chi tiết và có độ trung thực cao nhất về chiều dài, tốc độ co giãn của từng thoi cơ và sức căng gân lên vỏ tiểu não để điều chỉnh trương lực cơ và phối hợp động tác tức thời.\n\n• Phân tích các phương án khác:\n- B. Bó tủy - tiểu não trước (Bó Gowers - phục dựng): Sai khi phải chọn bó dẫn truyền đặc trưng trực tiếp từ thoi cơ lên tiểu não. Mặc dù cũng dẫn truyền cảm giác sâu không ý thức (bắt chéo 2 lần: ở tủy sống và khi vào tiểu não qua cuống tiểu não trên), bó tủy - tiểu não trước chủ yếu mang thông tin tổng hợp (bản sao ly tâm / efference copy) về trạng thái hoạt động của mạng lưới nơron trung gian và các bó vận động đi xuống tại tủy sống hơn là tín hiệu thuần túy từ từng thoi cơ đơn lẻ.\n- C. Bó thon và bó chêm (phục dựng): Sai vì hai bó này dẫn truyền cảm giác sâu CÓ Ý THỨC và xúc giác tinh tế lên đồi thị và vỏ não đại não (không lên tiểu não).\n- D. Bó tủy - đồi thị bên (phục dựng): Sai vì dẫn truyền cảm giác đau - nhiệt lên đồi thị và vỏ não.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi câu hỏi và lời nhắc đáp án ('64. Đường dẫn truyền thoi cơ lên tiểu não qua bó nào trên mặt cắt (bó tủy tiểu não trước và sau thì chọn tủy tiểu não sau)'), thiếu hình ảnh mặt cắt và thiếu 4 phương án A, B, C, D. Đã phục dựng đủ 4 phương án chuẩn ĐHYHN (A. Bó tủy - tiểu não sau, B. Bó tủy - tiểu não trước, C. Bó thon và bó chêm, D. Bó tủy - đồi thị bên) và giải thích sâu lý do chọn Bó tủy - tiểu não sau thay vì Bó tủy - tiểu não trước."
     },
@@ -2884,15 +2893,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 152 (Phần III). [Mục 15] LƯU Ý HIỆU ĐÍNH CHUYÊN MÔN QUAN TRỌNG: Đề gốc của sinh viên ghi 'người bệnh có triệu chứng liệt dây 3 và dây 7' rồi suy luận tổn thương 'Cuống não'. Tuy nhiên, đối chiếu giải phẫu thần kinh chuẩn ĐHYHN và ca lâm sàng thực tế trong đề thi S2.8 (K117/K119 ISSR câu 48, Review SVTN trang 9-10): (1) Nhân và nguyên ủy hư dây III nằm ở TRUNG NÃO (cuống não), còn nhân và nguyên ủy hư dây VII nằm ở CẦU NÃO DƯỚI / RÃNH HÀNH-CẦU — không có một ổ tổn thương khu trú đơn độc nào ở cuống não lại gây liệt ngoại biên đồng thời cả dây III và dây VII; (2) Trong ca thi thực tế (hình khám vận nhãn mắt trái không liếc ra ngoài được + mắt trái nhắm không kín + liệt nửa người phải), bệnh nhân bị liệt dây VI TRÁI (không phải dây III!) kèm liệt dây VII ngoại biên trái và liệt nửa người phải — đây là HỘI CHỨNG MILLARD-GUBLER do tổn thương CẦU NÃO THẤP / RÃNH HÀNH-CẦU bên trái! Sinh viên K117 đã nhìn hình vận nhãn nhầm dây VI thành dây III.\nĐã phục dựng đề theo đúng giải phẫu ca thi thực tế và bổ sung phương án 4 ('Hành não'):\n\"Trong ca đột quỵ trên, bệnh nhân liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái — đề gốc ghi nhầm dây III) và liệt mặt ngoại biên trái (dây VII trái). Vị trí tổn thương định khu ở đâu?",
+      "q": "Câu 152 (Phần III). [Mục 15] Bệnh nhân liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái) và liệt mặt ngoại biên trái (dây VII trái). Vị trí tổn thương định khu ở đâu?",
       "options": [
-        "A. Cuống não (trung não).",
-        "B. Rãnh hành - cầu (cầu não thấp).",
-        "C. Rãnh cầu - cuống.",
-        "D. Hành não.\" Đáp án thay đổi: Bác bỏ đáp án 'Cuống não' của sinh viên -> chốt đáp án chuẩn B. Rãnh hành - cầu (cầu não thấp)."
+        "A. Cuống não (trung não)",
+        "B. Rãnh hành - cầu (cầu não thấp)",
+        "C. Rãnh cầu - cuống",
+        "D. Hành não"
       ],
       "correct_idx": 1,
-      "ans": "B. Rãnh hành - cầu (cầu não thấp).",
+      "ans": "B. Rãnh hành - cầu (cầu não thấp)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu thân não ĐHYHN, cả dây thần kinh VI (vận nhãn ngoài) và dây thần kinh VII (thần kinh mặt) đều có nhân nằm ở phần dưới CẦU NÃO và cùng có nguyên ủy hư thoát ra ở RÃNH HÀNH - CẦU...",
       "exp": "Theo giải phẫu thân não ĐHYHN, cả dây thần kinh VI (vận nhãn ngoài) và dây thần kinh VII (thần kinh mặt) đều có nhân nằm ở phần dưới CẦU NÃO và cùng có nguyên ủy hư thoát ra ở RÃNH HÀNH - CẦU (dây VI thoát ra ở phần trong rãnh hành-cầu ngay trên tháp hành, dây VII thoát ra ở phía ngoài dây VI). Tổn thương vùng bụng cầu não thấp / rãnh hành - cầu bên trái làm tổn thương đồng thời rễ dây VI trái, rễ dây VII trái và bó tháp (chưa bắt chéo) gây HỘI CHỨNG GIAO BÊN MILLARD-GUBLER: liệt dây VI và VII ngoại biên cùng bên trái + liệt nửa người đối bên phải.\n\n• Phân tích các phương án khác:\n- Phương án A (Cuống não / trung não) sai đối với liệt dây VI + VII ngoại biên: Cuống não là nơi thoát ra của dây III (hố gian cuống); tổn thương cuống não gây HỘI CHỨNG WEBER (liệt dây III cùng bên + liệt nửa người và liệt VII trung ương đối bên), KHÔNG gây liệt VII ngoại biên hay liệt VI. Sẽ đúng nếu bệnh nhân thực sự có sụp mi, giãn đồng tử, lác ngoài cùng bên (dây III) + liệt nửa người đối bên (nhưng khi đó không có liệt VII ngoại biên).\n- Phương án C (Rãnh cầu - cuống) sai: Là ranh giới giữa trung não và cầu não, không phải nguyên ủy hư của dây VI hay dây VII (dây IV thoát ra ở mặt sau dưới củ não sinh tư dưới).\n- Phương án D (Hành não) sai: Hành não chứa nhân và nguyên ủy hư của các dây IX, X, XI, XII; tổn thương hành não trước gây hội chứng Dejerine (liệt dây XII cùng bên + liệt nửa người đối bên), hành não bên gây hội chứng Wallenberg.\n\n• Ghi chú hiệu đính:\nLƯU Ý HIỆU ĐÍNH CHUYÊN MÔN QUAN TRỌNG: Đề gốc của sinh viên ghi 'người bệnh có triệu chứng liệt dây 3 và dây 7' rồi suy luận tổn thương 'Cuống não'. Tuy nhiên, đối chiếu giải phẫu thần kinh chuẩn ĐHYHN và ca lâm sàng thực tế trong đề thi S2.8 (K117/K119 ISSR câu 48, Review SVTN trang 9-10): (1) Nhân và nguyên ủy hư dây III nằm ở TRUNG NÃO (cuống não), còn nhân và nguyên ủy hư dây VII nằm ở CẦU NÃO DƯỚI / RÃNH HÀNH-CẦU — không có một ổ tổn thương khu trú đơn độc nào ở cuống não lại gây liệt ngoại biên đồng thời cả dây III và dây VII; (2) Trong ca thi thực tế (hình khám vận nhãn mắt trái không liếc ra ngoài được + mắt trái nhắm không kín + liệt nửa người phải), bệnh nhân bị liệt dây VI TRÁI (không phải dây III!) kèm liệt dây VII ngoại biên trái và liệt nửa người phải — đây là HỘI CHỨNG MILLARD-GUBLER do tổn thương CẦU NÃO THẤP / RÃNH HÀNH-CẦU bên trái! Sinh viên K117 đã nhìn hình vận nhãn nhầm dây VI thành dây III.\nĐã phục dựng đề theo đúng giải phẫu ca thi thực tế và bổ sung phương án 4 ('Hành não'):\n\"Trong ca đột quỵ trên, bệnh nhân liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái — đề gốc ghi nhầm dây III) và liệt mặt ngoại biên trái (dây VII trái). Vị trí tổn thương định khu ở đâu?\nA. Cuống não (trung não).\nB. Rãnh hành - cầu (cầu não thấp).\nC. Rãnh cầu - cuống.\nD. Hành não.\"\nĐáp án thay đổi: Bác bỏ đáp án 'Cuống não' của sinh viên -> chốt đáp án chuẩn B. Rãnh hành - cầu (cầu não thấp).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
     },
@@ -2902,15 +2911,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 153 (Phần III). [Mục 16] Vẫn case trên, động mạch não bị tổn thương là\n1. Động mạch thân nền\n2. Động mạch tiểu não trên\n3. Động mạch tiểu não sau dưới\n4. Động mạch tiểu não trước dưới",
+      "q": "Câu 153 (Phần III). [Mục 16] Trong ca bệnh liệt dây VI, VII ngoại biên trái kèm liệt nửa người phải, động mạch não bị tổn thương là:",
       "options": [
-        "A. Động mạch thân nền (các nhánh xuyên cầu não).",
-        "B. Động mạch tiểu não trên.",
-        "C. Động mạch tiểu não sau dưới.",
-        "D. Động mạch tiểu não trước dưới.\" Đáp án thay đổi: Bác bỏ đáp án B ('Động mạch tiểu não trên') của sinh viên -> chốt đáp án chuẩn A. Động mạch thân nền."
+        "A. Động mạch thân nền (các nhánh xuyên cầu não)",
+        "B. Động mạch tiểu não trên",
+        "C. Động mạch tiểu não sau dưới",
+        "D. Động mạch tiểu não trước dưới"
       ],
       "correct_idx": 0,
-      "ans": "A. Động mạch thân nền (các nhánh xuyên cầu não).",
+      "ans": "A. Động mạch thân nền (các nhánh xuyên cầu não)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu mạch máu não ĐHYHN, ĐỘNG MẠCH THÂN NỀN (basilar artery) chạy dọc rãnh nền ở mặt trước cầu não, tách ra các nhánh cạnh đường giữa (paramedian) và nhánh vòng ngắn cấp máu trực...",
       "exp": "Theo giải phẫu mạch máu não ĐHYHN, ĐỘNG MẠCH THÂN NỀN (basilar artery) chạy dọc rãnh nền ở mặt trước cầu não, tách ra các nhánh cạnh đường giữa (paramedian) và nhánh vòng ngắn cấp máu trực tiếp cho phần bụng CẦU NÃO và vùng RÃNH HÀNH - CẦU (nơi chứa bó vỏ-tủy và các sợi dây VI, dây VII đi qua). Do đó, tắc động mạch thân nền (hoặc các nhánh xuyên cầu não của nó) gây nhồi máu cầu não bụng thấp với hội chứng Millard-Gubler (liệt VI, VII ngoại biên cùng bên + liệt nửa người đối bên).\n\n• Phân tích các phương án khác:\n- Phương án B (Động mạch tiểu não trên - SCA) sai: Cấp máu cho mặt trên tiểu não, cuống tiểu não trên và phần lưng-bên cầu não trên; tắc SCA gây thất điều tiểu não cùng bên, mất cảm giác đau-nhiệt đối bên và hội chứng Horner — KHÔNG cấp máu cho vùng bụng cuống não (dây III) hay rãnh hành-cầu (dây VI, VII).\n- Phương án C (Động mạch tiểu não sau dưới - PICA) sai: Tách từ động mạch đốt sống, cấp máu cho mặt bên hành não và mặt dưới tiểu não; sẽ đúng trong hội chứng hành não bên (Wallenberg: mất cảm giác mặt cùng bên, thân đối bên, nuốt khó, khàn tiếng, chóng mặt).\n- Phương án D (Động mạch tiểu não trước dưới - AICA) sai cho hội chứng Millard-Gubler có liệt nửa người (bó tháp nằm ở bụng cầu não do nhánh cạnh đường giữa của ĐM thân nền cấp máu): AICA cấp máu cho phần bên cầu não dưới, góc cầu - tiểu não và tai trong; sẽ đúng trong hội chứng cầu não bên dưới (Marie-Foix/AICA: điếc tai cùng bên, chóng mặt, liệt mặt ngoại biên cùng bên, thất điều cùng bên, mất đau-nhiệt đối bên, KHÔNG có liệt nửa người rõ).\n\n• Ghi chú hiệu đính:\nĐề gốc đã đủ 4 phương án cho ca bệnh ở Mục 15, nhưng cần hiệu đính đáp án do ở Mục 15–17 sinh viên định khu nhầm sang cuống não và chọn 'Động mạch tiểu não trên'. Phục dựng nguyên vẹn câu hỏi tiếp nối ca bệnh Mục 15:\n\"Vẫn ở ca bệnh đột quỵ thân não trên (tổn thương vùng cầu não thấp / rãnh hành - cầu gây hội chứng Millard-Gubler), động mạch nào sau đây bị tổn thương?\nA. Động mạch thân nền (các nhánh xuyên cầu não).\nB. Động mạch tiểu não trên.\nC. Động mạch tiểu não sau dưới.\nD. Động mạch tiểu não trước dưới.\"\nĐáp án thay đổi: Bác bỏ đáp án B ('Động mạch tiểu não trên') của sinh viên -> chốt đáp án chuẩn A. Động mạch thân nền.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
     },
@@ -3136,15 +3145,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 166 (Phần III). [Mục 29] HIỆU ĐÍNH QUAN TRỌNG: Đề gốc ghi 'Hỏi về đốt sống cổ bảy, ý nào đúng', nhưng đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 52 ISSR K117), câu hỏi gốc hỏi về ĐỐT TỦY C7 (đoạn tủy cổ 7, không phải đốt sống cổ 7!). Đề gốc cũng thiếu phương án 2, 3, 4. Đã hiệu đính thuật ngữ và phục dựng đầy đủ 4 phương án chuẩn ĐHYHN:\n\"Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?",
+      "q": "Câu 166 (Phần III). [Mục 29] Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?",
       "options": [
-        "A. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám.",
-        "B. Có sừng bên chứa các nơron giao cảm tiền hạch.",
-        "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.",
-        "D. Không có bó chêm ở thừng trắng sau.\" Chốt đáp án C."
+        "A. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám",
+        "B. Có sừng bên chứa các nơron giao cảm tiền hạch",
+        "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ",
+        "D. Không có bó chêm ở thừng trắng sau"
       ],
       "correct_idx": 2,
-      "ans": "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.",
+      "ans": "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống): Đốt tủy C7 nằm trong vùng PHÌNH CỔ (C4–T1, nơi chất xám sừng trước rất phát triển để chi phối vận động chi trên). Trên hình thể ngoài và...",
       "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống): Đốt tủy C7 nằm trong vùng PHÌNH CỔ (C4–T1, nơi chất xám sừng trước rất phát triển để chi phối vận động chi trên). Trên hình thể ngoài và lát cắt ngang, đốt tủy C7 có đầy đủ KHE GIỮA TRƯỚC sâu và RÃNH BÊN TRƯỚC (nơi các sợi rễ trước vận động thoát ra), cùng cả bó thon và bó chêm ở thừng trắng sau.\n\n• Phân tích các phương án khác:\n- Phương án A sai ở cả hai chi tiết: Nhân dây thần kinh hoành nằm ở SỪNG TRƯỚC (không phải sừng sau) của các đốt tủy C3–C5 (chủ yếu C4), không phải ở C7.\n- Phương án B sai: Sừng bên (chứa nhân trung gian bên của hệ giao cảm) chỉ xuất hiện từ đốt tủy C8/T1 đến L2 (đoạn ngực - thắt lưng trên), KHÔNG có ở đốt tủy C7; sẽ đúng nếu đề hỏi về các đốt tủy ngực (T1–T12) hoặc L1–L2.\n- Phương án D sai: Bó chêm xuất hiện ở thừng sau từ đốt tủy T6 trở lên (dẫn truyền cảm giác sâu có ý thức chi trên), nên ở C7 bó chêm rất rõ; sẽ đúng nếu đề hỏi về các đốt tủy dưới T6 (như tủy thắt lưng L1–L5).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH QUAN TRỌNG: Đề gốc ghi 'Hỏi về đốt sống cổ bảy, ý nào đúng', nhưng đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 52 ISSR K117), câu hỏi gốc hỏi về ĐỐT TỦY C7 (đoạn tủy cổ 7, không phải đốt sống cổ 7!). Đề gốc cũng thiếu phương án 2, 3, 4. Đã hiệu đính thuật ngữ và phục dựng đầy đủ 4 phương án chuẩn ĐHYHN:\n\"Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?\nA. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám.\nB. Có sừng bên chứa các nơron giao cảm tiền hạch.\nC. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.\nD. Không có bó chêm ở thừng trắng sau.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
     },
@@ -3334,15 +3343,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 177 (Phần III). [Mục 40] LƯU Ý HIỆU ĐÍNH CHUYÊN MÔN RẤT QUAN TRỌNG: Đề gốc hỏi 'Kích thích phần trên chéo thị giác của vùng dưới đồi gây: 1. Tăng huyết áp, 2. Giảm nhịp tim, 3. Giãn mạch, 4. …'. Lưu ý hai điểm cốt lõi: (1) Phần TRƯỚC vùng dưới đồi (gồm vùng trước thị và vùng TRÊN CHÉO THỊ GIÁC) là trung tâm PHÓ GIAO CẢM -> kích thích gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp; ngược lại, phần SAU và BÊN vùng dưới đồi mới là trung tâm GIAO CẢM (tăng huyết áp, tăng nhịp tim, co mạch). Trong một số tài liệu review SVTN/ISSR K117 sinh viên đã khoanh nhầm 'Tăng huyết áp' là HOÀN TOÀN SAI! (2) Đề gốc liệt kê cả '2. Giảm nhịp tim' và '3. Giãn mạch' đều là tác dụng đúng của kích thích phần trước vùng dưới đồi, nên đã phục dựng phương án D là 'Cả B và C đều đúng' để đảm bảo tính chặt chẽ tuyệt đối:\n\"Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?",
+      "q": "Câu 177 (Phần III). [Mục 40] Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?",
       "options": [
-        "A. Tăng huyết áp và co mạch ngoại vi.",
-        "B. Giảm nhịp tim.",
-        "C. Giãn mạch ngoại vi.",
-        "D. Cả B và C đều đúng.\" Chốt đáp án D (bác bỏ hoàn toàn đáp án sai 'Tăng huyết áp' ở một số bản review sinh viên)."
+        "A. Tăng huyết áp và co mạch ngoại vi",
+        "B. Giảm nhịp tim",
+        "C. Giãn mạch ngoại vi",
+        "D. Cả B và C đều đúng"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả B và C đều đúng.\" Chốt đáp án D (bác bỏ hoàn toàn đáp án sai 'Tăng huyết áp' ở một số bản review sinh viên).",
+      "ans": "D. Cả B và C đều đúng",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ và vùng dưới đồi): Vùng dưới đồi là trung tâm cao cấp điều hòa hệ thần kinh tự chủ với sự phân khu rõ rệt: - Phần TRƯỚC...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ và vùng dưới đồi): Vùng dưới đồi là trung tâm cao cấp điều hòa hệ thần kinh tự chủ với sự phân khu rõ rệt:\n- Phần TRƯỚC (vùng trước thị và vùng trên chéo thị giác / supraoptic - anterior hypothalamus): là trung tâm PHÓ GIAO CẢM. Kích thích vùng này gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp, tăng nhu động tiêu hóa, co đồng tử và tản nhiệt.\n- Phần SAU và BÊN (posterior & lateral hypothalamus): là trung tâm GIAO CẢM. Kích thích vùng này gây tăng huyết áp, tăng nhịp tim, co mạch ngoại vi, giãn đồng tử và sinh nhiệt.\n\n• Phân tích các phương án khác:\n- Phương án A (Tăng huyết áp và co mạch ngoại vi) sai: Đây là đáp ứng GIAO CẢM; chỉ đúng khi kích thích phần SAU (hoặc phần bên) của vùng dưới đồi.\n- Phương án B (Giảm nhịp tim) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giãn mạch (C); sẽ là đáp án duy nhất nếu các phương án nhiễu khác đều là tác dụng giao cảm (tăng HA, co mạch, giãn đồng tử).\n- Phương án C (Giãn mạch ngoại vi) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giảm nhịp tim (B); sẽ là đáp án duy nhất nếu đề không kèm phương án B.\n\n• Ghi chú hiệu đính:\nLƯU Ý HIỆU ĐÍNH CHUYÊN MÔN RẤT QUAN TRỌNG: Đề gốc hỏi 'Kích thích phần trên chéo thị giác của vùng dưới đồi gây: 1. Tăng huyết áp, 2. Giảm nhịp tim, 3. Giãn mạch, 4. …'. Lưu ý hai điểm cốt lõi: (1) Phần TRƯỚC vùng dưới đồi (gồm vùng trước thị và vùng TRÊN CHÉO THỊ GIÁC) là trung tâm PHÓ GIAO CẢM -> kích thích gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp; ngược lại, phần SAU và BÊN vùng dưới đồi mới là trung tâm GIAO CẢM (tăng huyết áp, tăng nhịp tim, co mạch). Trong một số tài liệu review SVTN/ISSR K117 sinh viên đã khoanh nhầm 'Tăng huyết áp' là HOÀN TOÀN SAI! (2) Đề gốc liệt kê cả '2. Giảm nhịp tim' và '3. Giãn mạch' đều là tác dụng đúng của kích thích phần trước vùng dưới đồi, nên đã phục dựng phương án D là 'Cả B và C đều đúng' để đảm bảo tính chặt chẽ tuyệt đối:\n\"Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?\nA. Tăng huyết áp và co mạch ngoại vi.\nB. Giảm nhịp tim.\nC. Giãn mạch ngoại vi.\nD. Cả B và C đều đúng.\"\nChốt đáp án D (bác bỏ hoàn toàn đáp án sai 'Tăng huyết áp' ở một số bản review sinh viên).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
     },
@@ -5810,15 +5819,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 316 (Phần V). [Phần 2 - Mục 20] Cái gì đó liên quan đến chức năng dải tủy tiểu não trước/",
+      "q": "Câu 316 (Phần V). [Phần 2 - Mục 20] Bệnh nhân lác trong do tổn thương dây thần kinh VI (vận nhãn ngoài). Vị trí thoát ra ở thân não và động mạch cấp máu chính cho vùng tổn thương là:",
       "options": [
-        "A. sau ( 1 case BN bị lác do tổn thương dây TK VI -> hỏi",
-        "B. TK nào bị tổn thương, vị trị tổn thương của dây VI ->",
-        "C. rãnh hành cầu, tổn thương do động mạch não nuôi dưỡng",
-        "D. (tiểu não trên, trước dưới, sau dưới, thân nền)"
+        "A. Rãnh cầu - cuống; động mạch tiểu não trên",
+        "B. Hành não bên; động mạch tiểu não sau dưới (PICA)",
+        "C. Rãnh hành - cầu; động mạch thân nền (các nhánh xuyên cầu não)",
+        "D. Trung não; động mạch não sau"
       ],
       "correct_idx": 2,
-      "ans": "C. rãnh hành cầu, tổn thương do động mạch não nuôi dưỡng",
+      "ans": "C. Rãnh hành - cầu; động mạch thân nền (các nhánh xuyên cầu não)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): 1. Về dải tủy - tiểu não: - Dải tủy - tiểu não sau (Flechsig): Không bắt chéo, đi qua CUỐNG TIỂU NÃO DƯỚI, dẫn truyền cảm giác sâu không ý thức từ chi dưới và nửa dưới thân mình. - Dải tủy -...",
       "exp": "1. Về dải tủy - tiểu não:\n- Dải tủy - tiểu não sau (Flechsig): Không bắt chéo, đi qua CUỐNG TIỂU NÃO DƯỚI, dẫn truyền cảm giác sâu không ý thức từ chi dưới và nửa dưới thân mình.\n- Dải tủy - tiểu não trước (Gowers): Bắt chéo ở tủy sống, đi lên cầu não vào CUỐNG TIỂU NÃO TRÊN rồi bắt chéo lại lần hai.\n2. Về case liệt dây TK VI (vận nhãn ngoài):\n- Dây VI chi phối cơ thẳng ngoài -> tổn thương gây lác trong, nhìn đôi ngang tăng khi liếc ra ngoài bên bệnh.\n- Nhân dây VI nằm ở phần dưới cầu não; nguyên ủy hư (nơi thoát ra) nằm ở RÃNH HÀNH - CẦU (phía trong dây VII và VIII).\n- Vùng bụng - giữa cầu não dưới nơi dây VI đi qua được cấp máu trực tiếp bởi các nhánh cạnh đường giữa của ĐỘNG MẠCH THÂN NỀN (và vùng rãnh hành - cầu bên ngoài nhận thêm nhánh của ĐM tiểu não dưới trước - AICA).\n\n• Phân tích các phương án khác:\n- Động mạch tiểu não trên (SCA): Cấp máu phần trên cầu não, trung não và mặt trên tiểu não.\n- Động mạch tiểu não dưới sau (PICA): Cấp máu mặt sau bên hành não và mặt dưới tiểu não (hội chứng Wallenberg, không tổn thương dây VI).\n\n• Ghi chú hiệu đính:\nMục ghép 2 nội dung ôn tập: (1) Chức năng dải tủy - tiểu não trước/sau; (2) Case lâm sàng liệt dây TK VI. Xác nhận định khu rãnh hành - cầu của SVTN là ĐÚNG và giải thích rõ động mạch cấp máu cho vùng này.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -5908,14 +5917,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 322 (Phần V). [Phần 2 - Mục 26] Di truyền (vài câu), hỏi kiểu bệnh nào sau đây di truyền",
+      "q": "Câu 322 (Phần V). [Phần 2 - Mục 26] Bệnh lý nào sau đây là rối loạn phát triển thần kinh di truyền ĐƠN GEN (tuân theo quy luật Mendel)?",
       "options": [
-        "A. đơn gen ( 1 câu về rối loạn phổ tự kỷ ASD, 1 câu hội",
-        "B. chứng gây ra do bất thường số lượng NST, 1 câu rối loạn",
-        "C. PTTT do di truyền đơn gen)."
+        "A. Rối loạn phổ tự kỷ (ASD) đa nhân tố",
+        "B. Hội chứng Rett (gen MECP2) / Hội chứng X dễ gãy (Fragile X)",
+        "C. Hội chứng Down (Trisomy 21)",
+        "D. Hội chứng Klinefelter (47,XXY)"
       ],
       "correct_idx": 1,
-      "ans": "B. chứng gây ra do bất thường số lượng NST, 1 câu rối loạn",
+      "ans": "B. Hội chứng Rett (gen MECP2) / Hội chứng X dễ gãy (Fragile X)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Phân loại di truyền các rối loạn tâm thần - phát triển thần kinh theo giáo trình ĐHYHN: - Rối loạn đa nhân tố (đa gen + môi trường): Tâm thần phân liệt, Trầm cảm, Rối loạn lưỡng cực, phần lớn...",
       "exp": "Phân loại di truyền các rối loạn tâm thần - phát triển thần kinh theo giáo trình ĐHYHN:\n- Rối loạn đa nhân tố (đa gen + môi trường): Tâm thần phân liệt, Trầm cảm, Rối loạn lưỡng cực, phần lớn các trường hợp Rối loạn phổ tự kỷ (ASD).\n- Rối loạn đơn gen (tuân theo quy luật Mendel): Hội chứng Rett (trội liên kết X, gen MECP2 — chậm phát triển, mất kỹ năng tay, thoái triển sau 6–18 tháng ở trẻ gái), Hội chứng X dễ gãy / Fragile X (lặp bộ ba CGG gen FMR1 trên Xq27.3 — nguyên nhân di truyền đơn gen hàng đầu gây chậm phát triển trí tuệ và tự kỷ), Bệnh Huntington (trội NST thường).\n- Rối loạn nhiễm sắc thể: Gồm bất thường SỐ LƯỢNG (Down 47,+21; Jacobs 47,XYY; Klinefelter 47,XXY) và bất thường CẤU TRÚC (DiGeorge - mất đoạn 22q11.2; Prader-Willi/Angelman - mất đoạn 15q11-13).\n\n• Phân tích các phương án khác:\n- Cần đọc cực kỹ đề hỏi 'bất thường SỐ LƯỢNG NST' (chọn Down/Jacobs) hay 'bất thường CẤU TRÚC NST' (chọn DiGeorge 22q11.2) hay 'DI TRUYỀN ĐƠN GEN' (chọn Rett / Fragile X) để tránh nhầm lẫn.\n\n• Ghi chú hiệu đính:\nMục dạng tổng hợp 3 câu hỏi Di truyền các rối loạn tâm thần. Giải đáp chuẩn xác cả 3 nhóm câu hỏi theo bài giảng Di truyền Y học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -6154,9 +6164,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 336 (Phần V). [Phần 2 - Mục 38] Bệnh nào là do bất thường NST",
       "options": [
-        "A. Hội chứng Di George",
-        "B. Hội chứng Rett",
-        "C. …"
+        "A. Hội chứng DiGeorge (mất đoạn 22q11.2)",
+        "B. Hội chứng Rett (đơn gen MECP2)",
+        "C. Bệnh Phenylketon niệu (đơn gen PAH)",
+        "D. Bệnh Huntington (đơn gen HTT)"
       ],
       "correct_idx": 0,
       "ans": "A. Hội chứng Di George",
