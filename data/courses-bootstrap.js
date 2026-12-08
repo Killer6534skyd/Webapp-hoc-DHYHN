@@ -20,6 +20,7 @@ const COURSE_SCRIPT_MANIFEST = {
   s22_ntmd: 'data/courses/s22_ntmd.js',
   s28_than_kinh_hanh_vi: 'data/courses/s28_than_kinh_hanh_vi.js',
   s211_sinh_duc_sinh_san: 'data/courses/s211_sinh_duc_sinh_san.js',
+  tin_hoc_ung_dung_y3: 'data/courses/tin_hoc_ung_dung_y3.js',
   s310_truyen_nhiem: 'data/courses/s310_truyen_nhiem.js',
   s37_s38_ung_thu: 'data/courses/s37_s38_ung_thu.js',
   nckh3_y5: 'data/courses/nckh3_y5.js',

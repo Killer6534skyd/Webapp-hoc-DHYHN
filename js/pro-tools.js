@@ -1,5 +1,5 @@
 // =========================================================================
-// v2.4.0 PRO TOOLS MODULE
+// v2.4.2 PRO TOOLS MODULE
 // Features: Global Search (Ctrl+K), Print/PDF & Anki TSV, Vietnamese TTS,
 // SVG Score Trend & Topic Heatmap, Exam Challenge Code (#challenge=),
 // Pomodoro Timer, Recent Viewed Strip, Error-Type Tagging Widget,
@@ -8,7 +8,7 @@
 // =========================================================================
 
 // -------------------------------------------------------------------------
-// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 19 Courses / 4,082+ Questions
+// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 20 Courses / 4,165+ Questions
 // -------------------------------------------------------------------------
 let globalSearchModalOpen = false;
 let globalSearchDebounceTimer = null;

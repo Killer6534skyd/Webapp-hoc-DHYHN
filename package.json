@@ -1,7 +1,7 @@
 {
   "name": "webapp-hoc-dhyhn",
-  "version": "2.4.1",
-  "description": "Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 19 Học Phần (4.082 Câu Hỏi)",
+  "version": "2.4.2",
+  "description": "Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 20 Học Phần (4.165 Câu Hỏi)",
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 8080",

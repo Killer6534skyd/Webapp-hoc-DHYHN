@@ -37,7 +37,7 @@ for (const rel of jsFiles) {
 }
 console.log(`✓ Toàn bộ ${jsFiles.length} file JavaScript đều hợp lệ cú pháp.`);
 
-// 3. Kiểm tra dữ liệu 16 học phần và hàm hydrateCourseData
+// 3. Kiểm tra dữ liệu 20 học phần và hàm hydrateCourseData
 const sandbox = {
   localStorage: { getItem: () => null, setItem: () => {} },
   window: { addEventListener: () => {} },
@@ -52,7 +52,7 @@ for (const rel of dataScripts) {
 
 const courses = sandbox.COURSE_BANKS_DATA || {};
 const courseIds = Object.keys(courses);
-assert(courseIds.length >= 19, `Số lượng học phần không đủ (hiện có ${courseIds.length})`);
+assert(courseIds.length >= 20, `Số lượng học phần không đủ (hiện có ${courseIds.length})`);
 
 const OPT_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đáp án gốc|đề gốc bị|phương án câu\s*\d+|bị khuyết|thiếu phương án|bổ sung phương án|hoy đại loại|viêm gì đấy|gì đấy|giữ nguyên đáp án|vẫn giữ nguyên|theo chuẩn bài giảng|dựa trên hệ thống|phương án [A-E]\s*\(|^\s*[A-E]\s*[.)]\s*$|^\s*[A-E]\s*[.)]\s*(?:\.\.\.|…)|(?:…|\.\.\.)\s*do\b|\*\*|^\s*[A-E]\s*[.)]\s*(?:sai vì:|đúng vì:|đối chiếu|lưu ý:|hiệu đính:|câu hỏi gốc|theo bài giảng|xem lại|chọn cái này)|:\)\)|:\(\(|haizz|1 cj đó|k có đáp án)/i;
 const OPT_MERGED_RE = /\s+[B-D]\.\s+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ]/;

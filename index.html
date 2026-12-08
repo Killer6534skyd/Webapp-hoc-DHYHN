@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 19 Học Phần (4082 Câu Hỏi) | Phiên bản 2.4.1 — Copyright © 2026 CorruptedP</title>
+  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 20 Học Phần (4.165 Câu Hỏi) | Phiên bản 2.4.2 — Copyright © 2026 CorruptedP</title>
   <meta name="description" content="Ôn tập các Module YHN - By CrptedP" />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -64,7 +64,7 @@
             <div class="text-sm font-extrabold text-slate-900 tracking-tight truncate">Ôn tập ĐHYHN</div>
             <div class="flex items-center gap-1.5 mt-0.5">
               <span class="text-[11px] text-slate-500 truncate">Đa Học Phần Y1–Y6</span>
-              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.4.1</span>
+              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.4.2</span>
             </div>
           </div>
         </div>
@@ -80,7 +80,7 @@
 
       <!-- Course Hub Quick Trigger -->
       <div class="px-3 pt-3 pb-2 shrink-0">
-        <button type="button" onclick="closeMobileNavDrawer(); openCourseHubModal()" class="sidebar-course-trigger w-full px-3 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-xs transition flex items-center justify-between gap-2" title="Mở Cổng chọn 19 Học phần (Phím M)">
+        <button type="button" onclick="closeMobileNavDrawer(); openCourseHubModal()" class="sidebar-course-trigger w-full px-3 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-xs transition flex items-center justify-between gap-2" title="Mở Cổng chọn 20 Học phần (Phím M)">
           <span class="flex items-center gap-2 min-w-0">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
             <span class="sidebar-label truncate">Chọn Học Phần (Y1–Y6)</span>
@@ -124,7 +124,7 @@
         </button>
 
         <div class="sidebar-expanded-only px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">Công cụ Y khoa Pro</div>
-        <button type="button" onclick="closeMobileNavDrawer(); openGlobalSearchModal()" class="sidebar-nav-item" title="Tìm kiếm xuyên 19 Học phần (Ctrl+K)">
+        <button type="button" onclick="closeMobileNavDrawer(); openGlobalSearchModal()" class="sidebar-nav-item" title="Tìm kiếm xuyên 20 Học phần (Ctrl+K)">
           <span class="text-base shrink-0 leading-none">🔍</span>
           <span class="sidebar-label truncate">Tìm Toàn khóa</span>
           <kbd class="sidebar-label ml-auto px-1.5 py-0.5 rounded bg-slate-100 text-[10px] font-mono text-slate-500">^K</kbd>
@@ -179,7 +179,7 @@
             <button type="button" onclick="triggerImportSessionFile()" class="col-span-1 py-1.5 px-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-[11px] font-semibold transition text-center" title="Nhập dữ liệu / phiên học từ file JSON">📥 Nhập</button>
             <button type="button" onclick="exportAllLearningData()" class="col-span-2 py-1.5 px-2 rounded-lg border border-emerald-200 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-[11px] font-semibold transition text-center" title="Xuất toàn bộ dữ liệu học phần hiện tại ra file JSON">📤 Xuất môn này</button>
           </div>
-          <button type="button" onclick="exportAllCoursesFullBackup()" class="w-full py-1.5 px-2 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition text-center" title="Sao lưu toàn bộ tiến độ 19 học phần vào 1 file JSON duy nhất">📦 Sao lưu All-in-One (19 môn)</button>
+          <button type="button" onclick="exportAllCoursesFullBackup()" class="w-full py-1.5 px-2 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition text-center" title="Sao lưu toàn bộ tiến độ 20 học phần vào 1 file JSON duy nhất">📦 Sao lưu All-in-One (20 môn)</button>
         </div>
 
         <!-- Profile quick button -->
@@ -230,7 +230,7 @@
           <!-- Right: Compact Utility Actions -->
           <div class="flex items-center gap-1.5 shrink-0">
             <!-- Global Cross-Course Search Trigger (Ctrl+K) -->
-            <button type="button" onclick="openGlobalSearchModal()" class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-900 border border-slate-200 hover:border-teal-300 font-semibold transition text-xs flex items-center gap-1" title="Tìm kiếm xuyên toàn bộ 19 Học phần (Ctrl+K)">
+            <button type="button" onclick="openGlobalSearchModal()" class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-900 border border-slate-200 hover:border-teal-300 font-semibold transition text-xs flex items-center gap-1" title="Tìm kiếm xuyên toàn bộ 20 Học phần (Ctrl+K)">
               <span>🔍</span><kbd class="hidden xl:inline px-1 py-0 rounded bg-white border border-slate-200 text-[10px] font-mono text-slate-500">^K</kbd>
             </button>
             <!-- Font Family Selector -->
@@ -318,6 +318,7 @@
               <button type="button" id="quickCourseBtn-s22_ntmd" data-course-year="Y2" onclick="switchActiveCourse('s22_ntmd')" class="hidden"><span>🦠</span><span>S2.2 NT-MD (429 câu)</span></button>
               <button type="button" id="quickCourseBtn-s28_than_kinh_hanh_vi" data-course-year="Y3" onclick="switchActiveCourse('s28_than_kinh_hanh_vi')" class="hidden"><span>🧠</span><span>S2.8 Thần kinh - Hành vi (412 câu)</span></button>
               <button type="button" id="quickCourseBtn-s211_sinh_duc_sinh_san" data-course-year="Y3" onclick="switchActiveCourse('s211_sinh_duc_sinh_san')" class="hidden"><span>🤰</span><span>S2.11 Sinh dục - Sinh sản (288 câu)</span></button>
+              <button type="button" id="quickCourseBtn-tin_hoc_ung_dung_y3" data-course-year="Y3" onclick="switchActiveCourse('tin_hoc_ung_dung_y3')" class="hidden"><span>💻</span><span>Tin học ứng dụng (Stata) (83 câu)</span></button>
               <button type="button" id="quickCourseBtn-s310_truyen_nhiem" data-course-year="Y5" onclick="switchActiveCourse('s310_truyen_nhiem')" class="hidden"><span>🏥</span><span>S3.10 Truyền nhiễm (275 câu)</span></button>
               <button type="button" id="quickCourseBtn-s37_s38_ung_thu" data-course-year="Y5" onclick="switchActiveCourse('s37_s38_ung_thu')" class="hidden"><span>🎗️</span><span>S3.7 Ung thư (344 câu)</span></button>
               <button type="button" id="quickCourseBtn-nckh3_y5" data-course-year="Y5" onclick="switchActiveCourse('nckh3_y5')" class="hidden"><span>🔬</span><span>NCKH3 Y học (96 câu)</span></button>
@@ -415,7 +416,7 @@
               <button type="button" onclick="openStemPenaltySettingsModal()" class="px-2 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-800 font-semibold">⚖️ Mức phạt</button>
               <button type="button" onclick="saveCurrentStudySession()" class="px-2.5 py-1 rounded-lg bg-teal-700 text-white font-semibold">💾 Lưu Session</button>
               <button type="button" onclick="triggerImportSessionFile()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 font-semibold">📥 Nhập</button>
-              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-2 py-1 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-semibold">📦 Backup 19 môn</button>
+              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-2 py-1 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-semibold">📦 Backup 20 môn</button>
             </div>
           </div>
         </div>
@@ -583,7 +584,7 @@
               </div>
               <div class="flex flex-wrap items-center gap-1.5">
                 <button type="button" onclick="selectCrossCourseQuickGroup('Y1')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Năm Y1 (1 môn)</button>
-                <button type="button" onclick="selectCrossCourseQuickGroup('Y3')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Toàn khối Y3 (2 môn)</button>
+                <button type="button" onclick="selectCrossCourseQuickGroup('Y3')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Toàn khối Y3 (3 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('Y5')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Toàn khối Y5 (15 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('s312')" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 hover:bg-indigo-100 text-indigo-900 text-[11px] font-bold">Khối S3.12 Chuyên khoa lẻ (8 môn)</button>
                 <button type="button" onclick="selectCrossCourseQuickGroup('all')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-[11px] font-semibold">Chọn tất cả</button>
@@ -804,14 +805,14 @@
              VIEW 4: ANALYTICS & SESSION SUMMARY
              ================================================================= -->
         <section id="view-analytics" class="view-panel hidden space-y-5">
-          <!-- Cross-Course 19-Module Analytics & Study Streak -->
+          <!-- Cross-Course 20-Module Analytics & Study Streak -->
           <div class="app-card p-4 sm:p-5 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2.5 border-b border-slate-100 pb-3">
               <div>
-                <h3 class="text-base font-extrabold text-slate-900">🌐 Bức tranh Tổng hợp Toàn khóa (19 Học phần Y1–Y5)</h3>
+                <h3 class="text-base font-extrabold text-slate-900">🌐 Bức tranh Tổng hợp Toàn khóa (20 Học phần Y1–Y5)</h3>
                 <p class="text-xs text-slate-500 mt-0.5">Theo dõi tiến độ xuyên suốt các năm học, chuỗi ngày học liên tục và số câu đến hạn SRS.</p>
               </div>
-              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition">📦 Sao lưu Toàn bộ 19 Môn (.json)</button>
+              <button type="button" onclick="exportAllCoursesFullBackup()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition">📦 Sao lưu Toàn bộ 20 Môn (.json)</button>
             </div>
             <div id="anaCrossCourseOverviewContainer" class="space-y-3.5"></div>
           </div>
@@ -1592,10 +1593,10 @@ const DEFAULT_SUBJECT_CONFIG = {
           <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
             <span class="font-bold text-slate-700">Copyright © 2026 CorruptedP</span>
             <span class="text-slate-300">•</span>
-            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.4.1</span>
+            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.4.2</span>
           </div>
           <div class="text-[11px] text-slate-400 text-center sm:text-right">
-            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 19 Học phần (4.082 câu hỏi)
+            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 20 Học phần (4.165 câu hỏi)
           </div>
         </div>
       </footer>
@@ -1975,7 +1976,7 @@ function doGet(e) {
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-teal-500/25 text-teal-200 border border-teal-400/30">Y1 – Y6</span>
-              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.4.1</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.4.2</span>
             </div>
             <h2 class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 truncate">Chọn học phần cần ôn luyện</h2>
           </div>
@@ -1988,7 +1989,7 @@ function doGet(e) {
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="courseHubYearTabs">
           <button type="button" onclick="renderCourseHubCards('Y1')" data-year="Y1" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y1 (1)</button>
           <button type="button" onclick="renderCourseHubCards('Y2')" data-year="Y2" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y2 (1)</button>
-          <button type="button" onclick="renderCourseHubCards('Y3')" data-year="Y3" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y3 (2)</button>
+          <button type="button" onclick="renderCourseHubCards('Y3')" data-year="Y3" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y3 (3)</button>
           <button type="button" onclick="renderCourseHubCards('Y4')" data-year="Y4" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y4</button>
           <button type="button" onclick="renderCourseHubCards('Y5')" data-year="Y5" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y5 (15)</button>
           <button type="button" onclick="renderCourseHubCards('Y6')" data-year="Y6" class="hub-year-tab px-3 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap">Y6</button>
@@ -2008,7 +2009,7 @@ function doGet(e) {
           <span>Hiện khi mở web</span>
         </label>
         <div class="flex items-center gap-2 ml-auto">
-          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.4.1 • © 2026 CorruptedP</span>
+          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.4.2 • © 2026 CorruptedP</span>
           <button type="button" onclick="openSubjectConfigModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-semibold text-xs">⚙️ Tùy chỉnh</button>
           <button type="button" onclick="closeCourseHubModal()" class="px-3.5 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs">Tiếp tục ôn →</button>
         </div>
@@ -2017,7 +2018,7 @@ function doGet(e) {
   </div>
 
   <!-- =======================================================================
-       GLOBAL CROSS-COURSE SEARCH MODAL (Ctrl + K — 19 Courses / 4,082+ Qs)
+       GLOBAL CROSS-COURSE SEARCH MODAL (Ctrl + K — 20 Courses / 4,165+ Qs)
        ======================================================================= -->
   <div id="globalSearchModal" onclick="if(event.target===this) closeGlobalSearchModal()" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] flex items-start justify-center p-3 sm:p-6 pt-8 sm:pt-14">
     <div class="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 shadow-2xl max-w-3xl w-full max-h-[84vh] flex flex-col overflow-hidden">
@@ -2025,7 +2026,7 @@ function doGet(e) {
         <div class="flex items-center gap-2 min-w-0">
           <span class="text-base">🔍</span>
           <div class="min-w-0">
-            <h3 class="text-sm font-extrabold truncate">Tìm kiếm Xuyên 19 Học phần ĐHYHN</h3>
+            <h3 class="text-sm font-extrabold truncate">Tìm kiếm Xuyên 20 Học phần ĐHYHN</h3>
             <p class="text-[11px] text-slate-300 truncate">Phím tắt Ctrl+K / ⌘K • Nhấn kết quả để chuyển thẳng sang học phần &amp; câu hỏi đó</p>
           </div>
         </div>
@@ -2086,12 +2087,13 @@ function doGet(e) {
   <!-- Dedicated A4 Print / PDF Sheet Container (visible only in @media print) -->
   <div id="printSheetContainer" aria-hidden="true"></div>
 
-  <!-- Course Data Registry & 19 Modules -->
+  <!-- Course Data Registry & 20 Modules -->
   <script src="data/courses-init.js"></script>
   <script src="data/courses/s12_nguyen_tu_phan_tu_te_bao.js"></script>
   <script src="data/courses/s22_ntmd.js"></script>
   <script src="data/courses/s28_than_kinh_hanh_vi.js"></script>
   <script src="data/courses/s211_sinh_duc_sinh_san.js"></script>
+  <script src="data/courses/tin_hoc_ung_dung_y3.js"></script>
   <script src="data/courses/s310_truyen_nhiem.js"></script>
   <script src="data/courses/s37_s38_ung_thu.js"></script>
   <script src="data/courses/nckh3_y5.js"></script>

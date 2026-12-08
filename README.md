@@ -1,6 +1,6 @@
 # Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)
 
-Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.4.1** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
+Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.4.2** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
 
 Dùng thử tại:
 - **Vercel:** https://tewnpuck.vercel.app/
@@ -21,11 +21,12 @@ webapp-hoc-dhyhn/
 ├── data/
 │   ├── courses-init.js               # Khởi tạo COURSE_BANKS_DATA
 │   ├── courses-bootstrap.js          # Nạp khóa học tự tạo từ localStorage & hydrate dữ liệu
-│   └── courses/                      # 19 file dữ liệu riêng biệt (Y1, Y2, Y3, Y5)
+│   └── courses/                      # 20 file dữ liệu riêng biệt (Y1, Y2, Y3, Y5)
 │       ├── s12_nguyen_tu_phan_tu_te_bao.js
 │       ├── s22_ntmd.js
 │       ├── s28_than_kinh_hanh_vi.js
 │       ├── s211_sinh_duc_sinh_san.js
+│       ├── tin_hoc_ung_dung_y3.js
 │       ├── s310_truyen_nhiem.js
 │       ├── s37_s38_ung_thu.js
 │       └── ... (13 học phần khác)
@@ -34,7 +35,7 @@ webapp-hoc-dhyhn/
 │   ├── study.js                      # Ôn tập, Ẩn A/B/C/D (Stem-First), 3 chế độ đáp án, nhãn lỗi & TTS
 │   ├── exam.js                       # Thi thử thích ứng, Ma trận tự tin, giữ Case, gạch nhiễu & tự khôi phục
 │   ├── flashcard.js                  # Flashcard 3D tích hợp SRS & Chế độ Điền khuyết (Cloze)
-│   ├── analytics.js                  # Dashboard 19 học phần, Study Streak, sao lưu All-in-One, phím tắt
+│   ├── analytics.js                  # Dashboard 20 học phần, Study Streak, sao lưu All-in-One, phím tắt
 │   ├── profiles-cloud.js             # Đa profile, đồng bộ Google/Microsoft & Apps Script
 │   ├── question-manager.js           # Quản lý câu hỏi, media, Image Occlusion, Errata Patch & chống trùng lặp
 │   ├── annotations.js                # Bôi đậm (highlight) & ghi chú (comment) trực tiếp trên văn bản
@@ -43,7 +44,7 @@ webapp-hoc-dhyhn/
 │   ├── course-hub.js                 # Quản lý danh sách học phần, đổi môn, tạo môn mới, prompt AI
 │   └── init.js                       # Khởi chạy ứng dụng khi tải trang (DOMContentLoaded)
 └── scripts/
-    ├── validate-project.js           # Kiểm tra cú pháp JS & tính toàn vẹn 19 học phần (4.082 câu)
+    ├── validate-project.js           # Kiểm tra cú pháp JS & tính toàn vẹn 20 học phần (4.165 câu)
     └── build-single-html.py          # Đóng gói lại thành 1 file HTML duy nhất trong dist/
 ```
 
@@ -56,7 +57,7 @@ webapp-hoc-dhyhn/
   ```
   Sau đó mở trình duyệt tại `http://localhost:8080`.
 
-- **Kiểm tra lỗi cú pháp & dữ liệu toàn bộ 19 học phần:**
+- **Kiểm tra lỗi cú pháp & dữ liệu toàn bộ 20 học phần:**
   ```bash
   npm run check
   ```

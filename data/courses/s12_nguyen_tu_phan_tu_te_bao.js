@@ -10,7 +10,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
   "icon": "⚛️",
   "shortName": "Nguyên tử, Phân tử & Tế bào (S1.2)",
   "subjectName": "Hệ Thống Ôn Tập Module S1.2: Nguyên Tử, Phân Tử & Tế Bào (Năm Y1)",
-  "subtitle": "Hóa học Đại cương • Hóa sinh • Sinh học Tế bào & Di truyền Y học (8 Bộ Đề & Chuyên đề Chuẩn hóa ĐHYHN) (669 Câu & 2 Chùm Bài toán - Phiên bản 2.3.3)",
+  "subtitle": "Hóa học Đại cương • Hóa sinh • Sinh học Tế bào & Di truyền Y học (9 Bộ Đề & Chuyên đề Chuẩn hóa ĐHYHN) (755 Câu & 2 Chùm Bài toán - Phiên bản 2.4.2)",
   "storageNamespace": "hmu_s12_nguyen_tu_phan_tu_te_bao_v1",
   "defaultRefLabel": "Giáo trình Hóa học, Hóa sinh, Sinh học Tế bào & Di truyền Y học — Đại học Y Hà Nội (Module S1.2)",
   "defaultRefUrl": "",
@@ -28,7 +28,8 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
     "Phần VI",
     "Phần VII",
     "Phần VIII",
-    "Phần IX"
+    "Phần IX",
+    "Phần X"
   ],
   "partNames": {
     "Phần I": "Phần I: Thi thử CLB SV HTTC-NCKH (90 câu)",
@@ -39,7 +40,8 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
     "Phần VI": "Phần VI: Hóa học Đại cương ISSR (45 câu)",
     "Phần VII": "Phần VII: Ngân hàng Di truyền Y học YHP (272 câu)",
     "Phần VIII": "Phần VIII: Kiểm định 11 Chuyên đề Lecture (11 câu)",
-    "Phần IX": "Phần IX: Câu hỏi Tự biên soạn / Bổ sung"
+    "Phần IX": "Phần IX: Review S1.2 K124 - HMU English Club (86 câu)",
+    "Phần X": "Phần X: Câu hỏi Tự biên soạn / Bổ sung"
   },
   "partTitleMap": {
     "Phần I": "PHẦN I: ĐỀ THI THỬ MODULE S1.2 — CLB SV HTTC & NCKH",
@@ -1859,12 +1861,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "q": "Câu 94 (Thi thử HĐH Nghệ An • Câu 4). Định lượng adrenalin trong thuốc dựa vào\nphản ứng nào của phenol?",
       "options": [
         "A. Phản ứng oxy hóa",
-        "B. Phản ứng tạo phức với ion sắt III a",
+        "B. Phản ứng tạo phức với ion sắt III",
         "C. Phản ứng với acid nitric loãng",
         "D. Phản ứng thế với Br2"
       ],
       "correct_idx": 1,
-      "ans": "B. Phản ứng tạo phức với ion sắt III a",
+      "ans": "B. Phản ứng tạo phức với ion sắt III",
       "hint": "Gợi ý: Adrenalin (epinephrin) mang nhân catechol (vòng benzen có 2 nhóm -OH phenol ở vị trí ortho).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nAdrenalin (epinephrin) mang nhân catechol (vòng benzen có 2 nhóm -OH phenol ở vị trí ortho). Các nhóm -OH phenol phản ứng đặc trưng với ion Fe3+ (dung dịch FeCl3) tạo phức màu xanh lục đậm (khi thêm kiềm chuyển sang đỏ), phản ứng này có độ nhạy cao và được ứng dụng để định tính và định lượng (đo quang) adrenalin trong dược phẩm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (Phản ứng oxy hóa) làm adrenalin bị biến chất tạo adrenochrom màu đỏ/nâu, thường dùng để nhận biết thuốc hỏng chứ không ưu tiên định lượng chuẩn theo bài Phenol ĐHYHN. C (Phản ứng với HNO3 loãng) tạo hỗn hợp dẫn xuất nitro. D (Phản ứng thế với Br2) tạo kết tủa trắng tribromophenol dùng định tính/định lượng phenol đơn giản. Các phương án A, C, D đúng khi hỏi tính chất hóa học tương ứng của phenol.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXóa ký tự thừa 'a' trước phương án C do lỗi OCR.",
       "is_trap": false,

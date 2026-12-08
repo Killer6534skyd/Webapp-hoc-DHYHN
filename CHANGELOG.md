@@ -2,6 +2,18 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.2] - 2026-12-08
+
+### 💻 Bổ sung Học phần Mới Năm Y3: Tin học Ứng dụng — Thống kê Stata (+83 Câu hỏi)
+- **Tích hợp học phần mới Năm Y3: Tin học ứng dụng (Stata) (`data/courses/tin_hoc_ung_dung_y3.js`):**
+  - Đưa vào trọn bộ **83 câu hỏi** từ tổng hợp tài liệu ôn tập & giải chi tiết Tin học Ứng dụng (Stata) ĐHYHN, phân thành **5 Phần tài liệu** (*Phần I: Đề PDF & Rv-THUD.pdf — 12 câu*, *Phần II: Review Rv-THUD.docx — 14 câu*, *Phần III: Review K118 Đội Máu — 17 câu*, *Phần IV: Review K118 ISSR — 15 câu*, *Phần V: Review K119 ISSR — 25 câu*) và **5 Chuyên đề Stata** (*Toán tử, điều kiện `if`/`in` & quản lý biến*, *Thống kê mô tả & hình dạng phân bố*, *Bảng chéo 2×2 & kiểm định tỉ lệ*, *Kiểm định trung bình & phương sai*, *Tương quan & hồi quy tuyến tính*).
+  - Gắn kết cụm bảng câu hỏi thân chung **`case_thud_cochuong_phu`** (Câu 1–3 bảng chéo `cochuong × phu`, không làm lộ câu lệnh đáp án ở Câu 3), hoàn thiện 4 phương án A/B/C/D cho mọi câu khung đề/khuyết phương án và số hóa đầy đủ toàn bộ bảng kết quả Stata (`tab`, `tabstat`, `ttest`, `sdtest`, `prtest`, `regress`) trong thân câu hỏi.
+  - Gắn cờ `is_trap: true` + `trap_note` cho **22 câu bẫy & đính chính cú pháp/thống kê trọng yếu**: bắt buộc ngoặc kép `" "` cho biến `STRING1` (`gioi`), thiếu `==` trong Paired t-test (`r(198)`), bảng 2×2 có ô tần số lý thuyết `< 5` bắt buộc dùng Fisher's exact (`p = 0,031`), `sdtest` phải đọc cột **2 phía**, phân biệt `Std. Dev.` vs `Std. Err.` vs `Variance`, bẫy `prtest`/`bitest` luôn kiểm định tỉ lệ giá trị `1` (`0.65` vs `0.35`), mốc `Kurtosis = 3` trong Stata, đính chính lỗi đáp án đề gốc `vitriu == 4` (đại tràng xích ma) vs `vitriu == 5` (trực tràng), và đính chính công thức khoảng tin cậy 95% (`Mean ± t × SE`).
+- **Mở rộng quy mô toàn hệ thống:** Nâng khối Năm Y3 lên **3 học phần** (`Y3 (3)`), tổng toàn khóa lên **20 học phần** xuyên suốt Y1–Y5 với **4.165 câu hỏi**; đồng bộ trên Cổng chọn Học phần, thanh chuyển nhanh năm học, Bộ ghép Đề thi Liên môn, Dashboard Tổng hợp, Tìm kiếm Toàn khóa (`Ctrl + K`), Bộ kiểm định tự động (`scripts/validate-project.js`) và Service Worker (`sw.js`).
+- **Tinh chỉnh nhỏ Module S1.2:** Đồng bộ `partOrder`/`partNames` hiển thị đúng `Phần IX: Review S1.2 K124 - HMU English Club (86 câu)` và xóa 1 ký tự OCR thừa ở Câu 94.
+
+---
+
 ## [v2.4.1] - 2026-12-08
 
 ### 🛠️ Sửa lỗi Phương án Toàn diện trên 19 Học phần (252 Câu) & Ngăn Tái Diễn Vĩnh viễn
