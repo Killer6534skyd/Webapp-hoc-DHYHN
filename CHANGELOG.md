@@ -2,6 +2,20 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.4] - 2026-12-09
+
+### ⚛️ Mở rộng Module S1.2 (Năm Y1): +243 Câu Thi thử [EC] 2627, 2526 & Review K123 (`913 → 1.156 Câu`)
+- Bổ sung trọn bộ **243 câu hỏi mới (`q_914` → `q_1156`)** vào [s12_nguyen_tu_phan_tu_te_bao.js](data/courses/s12_nguyen_tu_phan_tu_te_bao.js) với 3 phần tài liệu mới (chuyển phần tự biên soạn sang `Phần XV`):
+  - **`Phần XII: Thi thử S1.2 [EC] 2627 (80 câu)`** (`q_914` → `q_993`): đính chính Hb chiếm ~34% trọng lượng hồng cầu, ATP thoái hóa hoàn toàn acid stearic, lai hóa `sp²` của N trong Pyrrole & Pyridine, dấu sinh nhiệt $\Delta H^\circ_{f,\text{H}_2\text{O}(l)} = -286\text{ kJ/mol}$.
+  - **`Phần XIII: Thi thử S1.2 [EC] 2526 (80 câu)`** (`q_994` → `q_1073`): đính chính chuyển đoạn Philadelphia `t(9;22)(q34;q11.2)`, nhân đôi DNA ở pha S, chuẩn hóa 2 câu 5 lựa chọn về định dạng 4 lựa chọn đồng nhất.
+  - **`Phần XIV: Review S1.2 Đợt 2 K123 GMSC (83 câu)`** (`q_1074` → `q_1156`): phục dựng hoàn chỉnh 83 câu (gồm câu 13a/b, 21a/b, 2 câu đánh số 58), các bài tính toán đã kiểm chứng (Glucose `3,08 g`, Anilin `pH = 4,58`, `NH₃ -19,3 kcal/mol`, `Ea = 70,8 kJ/mol`), hội chứng Zellweger (VLCFA tại peroxisome), Allopurinol ức chế Xanthine oxidase, phức chất `Fe²⁺` trong Hb.
+- Gắn cờ `is_trap: true` + `trap_note` cho **24 câu bẫy / đính chính đề gốc trọng yếu**.
+
+### 🌐 Đồng bộ Toàn hệ thống (**21 Học phần • 4.723 Câu hỏi**)
+- Cập nhật đồng bộ số lượng **Module S1.2 (1.156 câu)** và tổng toàn khóa **4.723 câu hỏi** trên thanh chuyển nhanh năm học, Tìm kiếm Toàn khóa (`Ctrl + K`), bảng phím tắt, `package.json`, `README.md` và Service Worker (`sw.js`).
+
+---
+
 ## [v2.4.3] - 2026-12-09
 
 ### 🍽️ Bổ sung Học phần Mới Năm Y3: Module S2.7 — Tiêu hóa & Dinh dưỡng (+81 Câu & 9 Case Lâm sàng)
