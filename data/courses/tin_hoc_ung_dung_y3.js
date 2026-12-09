@@ -1,6 +1,6 @@
 /**
  * Học phần: Tin học ứng dụng — Thống kê Stata (Y3)
- * Số câu hỏi: 83 (1 Chùm bảng Stata • 5 Phần tài liệu ĐHYHN)
+ * Số câu hỏi: 159 (1 Chùm bảng Stata • 7 Phần tài liệu ĐHYHN)
  */
 COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
   "id": "tin_hoc_ung_dung_y3",
@@ -10,7 +10,7 @@ COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
   "icon": "💻",
   "shortName": "Tin học ứng dụng (Stata)",
   "subjectName": "Hệ Thống Ôn Tập Tin Học Ứng Dụng — Thống Kê Stata (Năm Y3)",
-  "subtitle": "Cú pháp Stata • Thống kê Mô tả, Phân bố Chuẩn • Chi-square, Fisher's exact, prtest/bitest • t-test, sdtest & Hồi quy Tuyến tính (6 Bộ Tài liệu ĐHYHN — 83 Câu Chuẩn Hóa - Phiên bản 2.4.2)",
+  "subtitle": "Cú pháp Stata • Thống kê Mô tả, Phân bố Chuẩn • Chi-square, Fisher's exact, prtest/bitest • t-test, sdtest, ANOVA & Hồi quy Tuyến tính (8 Bộ Tài liệu & Thực hành ĐHYHN — 159 Câu Chuẩn Hóa - Phiên bản 2.4.2)",
   "storageNamespace": "hmu_tin_hoc_ung_dung_y3_v1",
   "defaultRefLabel": "Giáo trình Tin học Ứng dụng & Thống kê Y sinh (Stata) — Đại học Y Hà Nội",
   "defaultRefUrl": "",
@@ -25,7 +25,9 @@ COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
     "Phần III",
     "Phần IV",
     "Phần V",
-    "Phần VI"
+    "Phần VI",
+    "Phần VII",
+    "Phần VIII"
   ],
   "partNames": {
     "Phần I": "Phần I: Đề PDF & Rv-THUD.pdf (12 câu)",
@@ -33,7 +35,9 @@ COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
     "Phần III": "Phần III: Review K118 Đội Máu (17 câu)",
     "Phần IV": "Phần IV: Review K118 ISSR (15 câu)",
     "Phần V": "Phần V: Review K119 ISSR (25 câu)",
-    "Phần VI": "Phần VI: Câu hỏi Tự biên soạn / Bổ sung"
+    "Phần VI": "Phần VI: Review K119 & K118 SVTN (38 câu)",
+    "Phần VII": "Phần VII: Đề Giữa kỳ K120 & Thực hành K121 (38 câu)",
+    "Phần VIII": "Phần VIII: Câu hỏi Tự biên soạn / Bổ sung"
   },
   "partTitleMap": {
     "Phần I": "PHẦN I: ĐỀ TIN HỌC ỨNG DỤNG & RV-THUD (ĐỐI CHIẾU 2 BẢN PDF — 12 CÂU)",
@@ -41,7 +45,9 @@ COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
     "Phần III": "PHẦN III: REVIEW TIN HỌC ỨNG DỤNG K118 — ĐỘI MÁU (17 CÂU)",
     "Phần IV": "PHẦN IV: REVIEW TIN HỌC ỨNG DỤNG K118 — ISSR (15 CÂU)",
     "Phần V": "PHẦN V: REVIEW TIN HỌC ỨNG DỤNG K119 — ISSR (25 CÂU)",
-    "Phần VI": "PHẦN VI: CÂU HỎI TỰ BIÊN SOẠN & BỔ SUNG"
+    "Phần VI": "PHẦN VI: REVIEW TIN HỌC ỨNG DỤNG K119 & K118 — ĐỘI SVTN (38 CÂU)",
+    "Phần VII": "PHẦN VII: TUYỂN TẬP ĐỀ GIỮA KỲ K120 (MCQ) & THỰC HÀNH K121 UNGTHU.DTA (38 CÂU)",
+    "Phần VIII": "PHẦN VIII: CÂU HỎI TỰ BIÊN SOẠN & BỔ SUNG"
   },
   "topicsList": [
     "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
@@ -1640,6 +1646,1450 @@ COURSE_BANKS_DATA['tin_hoc_ung_dung_y3'] = {
       "ans": "A. ttest",
       "hint": "Gợi ý: Bảng kết quả thể hiện kiểm định trung bình 1 mẫu (One-sample t-test) so sánh trung bình huyết áp tâm trương (`hapttr`, Mean = 82.71) với hằng số lý thuyết 70 (`Ho: mean = 70`), sử dụng thống kê `t = 12.4314` với bậc…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBảng kết quả thể hiện kiểm định trung bình 1 mẫu (One-sample t-test) so sánh trung bình huyết áp tâm trương (`hapttr`, Mean = 82.71) với hằng số lý thuyết 70 (`Ho: mean = 70`), sử dụng thống kê `t = 12.4314` với bậc tự do `df = n - 1 = 159`. Lệnh chính xác đã dùng là `ttest hapttr == 70` (họ lệnh `ttest`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\n- B (`sdtest`): Sai vì `sdtest` kiểm định phương sai/độ lệch chuẩn (bảng sẽ hiển thị `Ho: sd = ...`, thống kê `c` hoặc `f`).\n- C (`sktest`): Sai vì `sktest` kiểm định phân bố chuẩn của biến định lượng (bảng hiển thị `Pr(Skewness)`, `Pr(Kurtosis)`, `adj chi2(2)`, `Prob>chi2`).\n- D (`prtest`): Sai vì `prtest` kiểm định tỷ lệ của biến nhị phân (bảng hiển thị `Ho: p = ...`, thống kê `z` và `Pr(Z < z)`).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKiểm định đáp án in đậm gốc (A. `ttest`): Chính xác hoàn toàn, khớp 100% với bảng One-sample t-test (`ttest hapttr == 70`). Đã tích hợp đầy đủ số liệu bảng vào `clean_question`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_84",
+      "num": 84,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 84 (RV-THUD-K119-SVTN • Câu 1). Toán tử (hàm) số học trong Stata là:",
+      "options": [
+        "A. <=",
+        "B. !=",
+        "C. sqrt",
+        "D. ~"
+      ],
+      "correct_idx": 2,
+      "ans": "C. sqrt",
+      "hint": "Gợi ý: Trong Stata, sqrt (viết đầy đủ là sqrt(x)) dùng để tính căn bậc hai của một giá trị số, thuộc nhóm phép toán/hàm số học, khác hẳn với các toán tử quan hệ và logic ở các phương án còn lại.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata, sqrt (viết đầy đủ là sqrt(x)) dùng để tính căn bậc hai của một giá trị số, thuộc nhóm phép toán/hàm số học, khác hẳn với các toán tử quan hệ và logic ở các phương án còn lại.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (<=) là toán tử quan hệ (nhỏ hơn hoặc bằng), đúng nếu đề hỏi toán tử so sánh/quan hệ. B (!=) là toán tử quan hệ (khác), đúng nếu đề hỏi toán tử so sánh khác. D (~) là toán tử logic phủ định (NOT), đúng nếu đề hỏi toán tử logic.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa thuật ngữ: trong Stata, sqrt() là hàm toán học/số học (căn bậc hai), còn các toán tử số học cơ bản gồm +, -, *, /, ^. Đáp án SVTN tô vàng C là đúng theo phân loại của giáo trình ĐHYHN.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_85",
+      "num": 85,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 85 (RV-THUD-K119-SVTN • Câu 2). Cho bảng có điểm 3 lần thi (dieml1, dieml2, dieml3) của các học sinh. Để tính điểm tổng kết (dtk) bằng điểm của lần thi cao nhất của từng học sinh, ta dùng lệnh nào sau đây?",
+      "options": [
+        "A. gen dtk = max(dieml1 dieml2 dieml3)",
+        "B. egen dtk = rowmax(dieml1 dieml2 dieml3)",
+        "C. egen dtk = rowmax(dieml1, dieml2, dieml3)",
+        "D. egen dtk = max dieml1 dieml2 dieml3"
+      ],
+      "correct_idx": 1,
+      "ans": "B. egen dtk = rowmax(dieml1 dieml2 dieml3)",
+      "hint": "Gợi ý: Lệnh egen kết hợp hàm rowmax(varlist) tìm giá trị lớn nhất theo từng hàng (từng học sinh) trên danh sách biến varlist.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh egen kết hợp hàm rowmax(varlist) tìm giá trị lớn nhất theo từng hàng (từng học sinh) trên danh sách biến varlist. Trong Stata, danh sách biến bên trong rowmax() được phân cách bằng dấu cách (không dùng dấu phẩy).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì hàm max() của lệnh gen yêu cầu các đối số phải cách nhau bằng dấu phẩy: gen dtk = max(dieml1, dieml2, dieml3) mới đúng. C sai vì hàm rowmax() của egen nhận danh sách biến cách nhau bằng dấu cách, đặt dấu phẩy sẽ báo lỗi cú pháp. D sai vì thiếu dấu ngoặc đơn và hàm max() của egen chỉ tìm giá trị lớn nhất theo cột của một biểu thức duy nhất, không tìm theo hàng nhiều biến.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng B hoàn toàn chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_86",
+      "num": 86,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 86 (RV-THUD-K119-SVTN • Câu 3). Đếm số bệnh nhân u loét (dangu: sui=1, loet=2, thamnhiem=3) ở vị trí đại tràng phải, đại tràng ngang, đại tràng xuống và đại tràng sigma (vitriu: dt phai=1, dt ngang=2, dt xuong=3, dt xichma=4, truc trang=5) không di căn (dican: co=1, khong=0) thì dùng lệnh nào?",
+      "options": [
+        "A. count if dangu == 2 & vitriu != 5 & dican == 0",
+        "B. count if dangu == 2 & vitriu <= 4 & dican = 0",
+        "C. count if dangu == 2 and vitriu ~= 5 and dican == 0",
+        "D. count dangu == 2 & vitriu != 5 & dican == 0"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if dangu == 2 & vitriu != 5 & dican == 0",
+      "hint": "Gợi ý: Cú pháp chuẩn của lệnh đếm có điều kiện trong Stata là count if <biểu thức logic>.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCú pháp chuẩn của lệnh đếm có điều kiện trong Stata là count if <biểu thức logic>. Phép so sánh bằng phải dùng dấu ==, phép so sánh khác dùng != (hoặc ~=), và toán tử kết hợp VÀ phải dùng ký hiệu &. Vì 4 vị trí yêu cầu là tất cả các mã trừ trực tràng (=5), điều kiện vitriu != 5 (khi không có giá trị khuyết) lọc chính xác 4 vị trí đại tràng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì dican = 0 dùng một dấu bằng (phép gán) thay vì hai dấu bằng (==); nếu sửa thành dican == 0 thì B cũng đúng. C sai vì Stata không dùng từ khóa and mà bắt buộc dùng ký hiệu &. D sai vì thiếu từ khóa if trước biểu thức điều kiện.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng A chính xác; giả định biến vitriu không có giá trị khuyết missing).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_87",
+      "num": 87,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 87 (RV-THUD-K119-SVTN • Câu 4). So sánh giá trị trung bình creatinin trước điều trị (ceatruoc) ở những bệnh nhân sử dụng loại thuốc A và C (loaithuoc: A=1, B=2, C=3). Biết mỗi bệnh nhân chỉ sử dụng một loại thuốc và phương sai 2 nhóm không như nhau. Câu lệnh nào dưới đây đúng, TRỪ:",
+      "options": [
+        "A. ttest ceatruoc if loaithuoc == 1 & loaithuoc == 3, by(loaithuoc) unequal",
+        "B. ttest ceatruoc if loaithuoc == 1 | loaithuoc == 3, by(loaithuoc) unequal",
+        "C. ttest ceatruoc if loaithuoc != 2, by(loaithuoc) unequal",
+        "D. ttest ceatruoc if inlist(loaithuoc, 1, 3), by(loaithuoc) unequal"
+      ],
+      "correct_idx": 0,
+      "ans": "A. ttest ceatruoc if loaithuoc == 1 & loaithuoc == 3, by(loaithuoc) unequal",
+      "hint": "Gợi ý: Vì mỗi bệnh nhân chỉ sử dụng một loại thuốc duy nhất, không thể có bản ghi nào đồng thời có loaithuoc == 1 VÀ (&) loaithuoc == 3.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVì mỗi bệnh nhân chỉ sử dụng một loại thuốc duy nhất, không thể có bản ghi nào đồng thời có loaithuoc == 1 VÀ (&) loaithuoc == 3. Điều kiện này trả về tập rỗng (0 quan sát) và Stata sẽ báo lỗi 'no observations'. Do đó A là câu lệnh SAI (đáp án của câu hỏi TRỪ). Đính chính: bản gốc SVTN tô vàng nhầm B, trong khi B là lệnh đúng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB đúng (không phải đáp án TRỪ) vì dùng toán tử HOẶC (|) để lấy cả bệnh nhân dùng thuốc A (1) lẫn thuốc C (3), đặt đúng tùy chọn by(loaithuoc) unequal sau dấu phẩy (SVTN đã tô nhầm B). C đúng vì với 3 nhóm thuốc (1, 2, 3) không có missing, loaithuoc != 2 tương đương lấy nhóm 1 và 3. D sau hiệu đính dùng hàm inlist(loaithuoc, 1, 3) hoàn toàn đúng trong Stata; lưu ý ở đề gốc D cũng sai do đặt if sau dấu phẩy và gõ thiếu chữ i trong tên biến (loathuoc).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLỖI ĐỀ GỐC VÀ TÔ MÀU NHẦM CỦA SVTN: (1) SVTN tô vàng NHẦM B (thực tế B hoàn toàn đúng cú pháp và logic Stata!). (2) Đề gốc có tới 2 phương án SAI là A (dùng & giữa loaithuoc==1 và loaithuoc==3 dẫn đến vô nghiệm, 0 quan sát) VÀ D gốc ('ttest ceatruoc, by (loaithuoc) if loathuoc != 2 unequal' — đặt sai vị trí điều kiện if ra sau dấu phẩy và gõ sai tên biến loathuoc). Hiệu đính phương án D thành 'ttest ceatruoc if inlist(loaithuoc, 1, 3), by(loaithuoc) unequal' (một cách viết hợp lệ khác trong Stata) để câu hỏi chỉ còn duy nhất 1 đáp án sai là A.",
+      "is_trap": true,
+      "trap_note": "LỖI ĐỀ GỐC VÀ TÔ MÀU NHẦM CỦA SVTN: (1) SVTN tô vàng NHẦM B (thực tế B hoàn toàn đúng cú pháp và logic Stata!). (2) Đề gốc có tới 2 phương án SAI là A (dùng & giữa loaithuoc==1 và loaithuoc==3 dẫn đến vô nghiệm, 0 quan sát) VÀ D gốc ('ttest ceatruoc, by (loait…"
+    },
+    {
+      "id": "q_88",
+      "num": 88,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 88 (RV-THUD-K119-SVTN • Câu 5). Đếm số bệnh nhân nam trên 60 tuổi và bệnh nhân nữ trên 55 tuổi, biết biến giới tính được khai báo là kiểu chuỗi (gioi / type: string / \"1\": Nam, \"0\": Nữ):",
+      "options": [
+        "A. count if (gioi == 1 & tuoi > 60) | (gioi == 0 & tuoi > 55)",
+        "B. count if (gioi == \"1\" & tuoi > 60) | (gioi == \"0\" & tuoi > 55)",
+        "C. count if (gioi == 1 & tuoi > 60) & (gioi == 0 & tuoi > 55)",
+        "D. count if (gioi == \"1\" & tuoi > 60) & (gioi == \"0\" & tuoi > 55)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. count if (gioi == \"1\" & tuoi > 60) | (gioi == \"0\" & tuoi > 55)",
+      "hint": "Gợi ý: Vì biến gioi thuộc kiểu chuỗi (string), mọi phép so sánh với giá trị của nó bắt buộc phải đặt trong dấu ngoặc kép: gioi == \"1\" và gioi == \"0\".",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVì biến gioi thuộc kiểu chuỗi (string), mọi phép so sánh với giá trị của nó bắt buộc phải đặt trong dấu ngoặc kép: gioi == \"1\" và gioi == \"0\". Đồng thời, để đếm gộp hai tập đối tượng rời nhau (nam > 60 tuổi và nữ > 55 tuổi), ta phải nối hai cụm điều kiện bằng toán tử HOẶC (|), vì một bệnh nhân chỉ có thể thỏa mãn một trong hai điều kiện.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì không đặt \"1\" và \"0\" trong dấu ngoặc kép khiến Stata báo lỗi 'type mismatch' (SVTN đã tô vàng nhầm A; A chỉ đúng nếu biến gioi là kiểu số numeric). C sai cả hai lỗi: thiếu dấu ngoặc kép cho biến chuỗi và dùng toán tử & giữa hai điều kiện xung khắc (trả về 0). D sai vì dùng toán tử & nối hai nhóm nam và nữ (không ai vừa là nam vừa là nữ nên kết quả luôn bằng 0).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI TÔ MÀU SVTN: SVTN tô vàng NHẦM A. Đề bài ghi rất rõ biến gioi có kiểu dữ liệu là string (type: string), nên giá trị chuỗi bắt buộc phải đặt trong dấu ngoặc kép (\"1\", \"0\"). Đáp án đúng duy nhất là B (đã chuẩn hóa dấu ngoặc kép ASCII trong lệnh).",
+      "is_trap": true,
+      "trap_note": "ĐÍNH CHÍNH LỖI TÔ MÀU SVTN: SVTN tô vàng NHẦM A. Đề bài ghi rất rõ biến gioi có kiểu dữ liệu là string (type: string), nên giá trị chuỗi bắt buộc phải đặt trong dấu ngoặc kép (\"1\", \"0\"). Đáp án đúng duy nhất là B (đã chuẩn hóa dấu ngoặc kép ASCII trong lệnh)."
+    },
+    {
+      "id": "q_89",
+      "num": 89,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 89 (RV-THUD-K119-SVTN • Câu 6). Để biết tỷ lệ điều trị đái tháo đường thường xuyên của bệnh nhân nam, ta dùng lệnh nào?",
+      "options": [
+        "A. tab gioi dtdtd, row",
+        "B. tab gioi dtdtd, col",
+        "C. tab dtdtd gioi, row",
+        "D. Không lệnh nào đúng"
+      ],
+      "correct_idx": 0,
+      "ans": "A. tab gioi dtdtd, row",
+      "hint": "Gợi ý: Cần tính tỷ lệ điều trị đái tháo đường thường xuyên TRONG SỐ bệnh nhân nam (mẫu số là tổng số bệnh nhân nam, tức tổng theo biến gioi).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCần tính tỷ lệ điều trị đái tháo đường thường xuyên TRONG SỐ bệnh nhân nam (mẫu số là tổng số bệnh nhân nam, tức tổng theo biến gioi). Trong lệnh tab var1 var2, var1 (gioi) nằm ở hàng và var2 (dtdtd) nằm ở cột. Do đó, tùy chọn row sẽ tính tỷ lệ phần trăm theo từng hàng (tổng hàng gioi = 100%), cho ra đúng tỷ lệ điều trị thường xuyên của nhóm nam.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì tùy chọn col tính tỷ lệ theo cột (mẫu số là tổng số người điều trị thường xuyên, cho ra tỷ lệ nam giới trong số người điều trị thường xuyên). C sai vì dtdtd nằm ở hàng nên tùy chọn row lại tính tỷ lệ nam/nữ trong từng nhóm điều trị (muốn đúng với thứ tự biến tab dtdtd gioi thì phải dùng tùy chọn col). D sai vì lệnh A hoàn toàn chính xác.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng A chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_90",
+      "num": 90,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 90 (RV-THUD-K119-SVTN • Câu 7). Cho bảng phân bố tần số tuổi (tab tuoi) có trích đoạn: tuổi 74 (Freq = 7, Percent = 4.38, Cum. = 70.63); tuổi 75 (Freq = 5, Percent = 3.13, Cum. = 73.75); tuổi 76 (Freq = 6, Percent = 3.75, Cum. = 77.50); ... đến tuổi 101 (Cum. = 100.00). Tỷ lệ phần trăm bệnh nhân có tuổi từ 75 trở xuống là:",
+      "options": [
+        "A. 3.13",
+        "B. 70.63",
+        "C. 73.75",
+        "D. 26.25"
+      ],
+      "correct_idx": 2,
+      "ans": "C. 73.75",
+      "hint": "Gợi ý: Trong bảng tần số tab của Stata, cột Cum.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bảng tần số tab của Stata, cột Cum. (Cumulative percent) biểu thị tỷ lệ phần trăm cộng dồn các quan sát có giá trị nhỏ hơn hoặc bằng giá trị ở dòng đó. Do đó, tỷ lệ bệnh nhân có tuổi từ 75 trở xuống (tuoi ≤ 75) chính là giá trị ở cột Cum. tại dòng tuổi 75, bằng 73.75%.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (3.13%) là tỷ lệ phần trăm riêng của bệnh nhân đúng bằng 75 tuổi (cột Percent tại dòng 75). B (70.63%) là tỷ lệ bệnh nhân có tuổi dưới 75 (từ 74 trở xuống, tức tuoi < 75). D (26.25% = 100% - 73.75%) là tỷ lệ bệnh nhân có tuổi trên 75 (tuoi > 75).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng C chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_91",
+      "num": 91,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 91 (RV-THUD-K119-SVTN • Câu 8). Cho bảng kết quả kiểm định thống kê: Variable hba1c (Obs = 160, Mean = 7.656375, Std. err. = 0.1912492, Std. dev. = 2.419132, 95% CI [7.278659, 8.034091]); H₀: mean = 6.4; t = 6.5693, df = 159; Ha: mean < 6.4 (Pr = 1.0000), Ha: mean != 6.4 (Pr = 0.0000), Ha: mean > 6.4 (Pr = 0.0000). Hỏi dùng lệnh nào ra bảng này?",
+      "options": [
+        "A. ttest",
+        "B. sdtest",
+        "C. sktest",
+        "D. oneway"
+      ],
+      "correct_idx": 0,
+      "ans": "A. ttest",
+      "hint": "Gợi ý: Bảng hiển thị kiểm định t một mẫu (One-sample t test) so sánh giá trị trung bình của biến định lượng hba1c với một hằng số lý thuyết (6.4), có thống kê t = 6.5693 và bậc tự do df = 159.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBảng hiển thị kiểm định t một mẫu (One-sample t test) so sánh giá trị trung bình của biến định lượng hba1c với một hằng số lý thuyết (6.4), có thống kê t = 6.5693 và bậc tự do df = 159. Trong Stata, lệnh thực hiện kiểm định này là ttest (cụ thể: ttest hba1c == 6.4).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB (sdtest) dùng để kiểm định so sánh phương sai/độ lệch chuẩn (ra thống kê chi2 hoặc F, tiêu đề Variance ratio test). C (sktest) dùng để kiểm định tính phân bố chuẩn dựa trên độ lệch (skewness) và độ nhọn (kurtosis). D (oneway) dùng cho phân tích phương sai một yếu tố (ANOVA) so sánh trung bình từ 3 nhóm trở lên (ra bảng SS, df, MS, F).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng A chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_92",
+      "num": 92,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 92 (RV-THUD-K119-SVTN • Câu 9). Cho bảng chéo giữa biến gioi (hàng: nam, nu) và biến phu (cột: co, khong) kèm tần số quan sát và tần số kỳ vọng: nam-co (O = 5; E = 7.2), nam-khong (O = 62; E = 59.8), Total nam = 67; nu-co (O = 6; E = 3.8), nu-khong (O = 30; E = 32.2), Total nu = 36; Total chung = 103. Hỏi dùng lệnh nào để tính tỷ lệ phù của nam và kiểm định mối liên quan (2 phía) giữa hai biến?",
+      "options": [
+        "A. tab gioi phu, col chi2",
+        "B. tab gioi phu, col exact",
+        "C. tab gioi phu, row chi2",
+        "D. tab gioi phu, row exact"
+      ],
+      "correct_idx": 3,
+      "ans": "D. tab gioi phu, row exact",
+      "hint": "Gợi ý: Có 2 yêu cầu: (1) Tính tỷ lệ phù của nam (mẫu số là tổng số nam ở biến hàng gioi) → phải dùng tùy chọn row.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCó 2 yêu cầu: (1) Tính tỷ lệ phù của nam (mẫu số là tổng số nam ở biến hàng gioi) → phải dùng tùy chọn row. (2) Kiểm định mối liên quan: trong bảng 2×2 này có 1 ô (nu-co) có tần số kỳ vọng E = 3.8 < 5 (tức 25% số ô có E < 5), không thỏa mãn điều kiện áp dụng kiểm định Khi bình phương (chi2) mà bắt buộc dùng kiểm định chính xác Fisher (exact). Do đó lệnh đúng là tab gioi phu, row exact.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cả hai ý: col tính tỷ lệ theo cột (tỷ lệ nam trong nhóm phù) và chi2 không dùng được khi có ô E < 5 trong bảng 2×2. B sai vì dùng col thay vì row (B chỉ đúng nếu hỏi tỷ lệ nam trong số người có phù). C sai vì dùng chi2 khi ô (nu, co) có tần số lý thuyết E = 3.8 < 5 (C chỉ đúng nếu tất cả các ô đều có E ≥ 5).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng D chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_93",
+      "num": 93,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 93 (RV-THUD-K119-SVTN • Câu 10). Cho bảng tabstat các biến cholesterol theo ngày điều trị: chld0 (Skewness = 0.6840314, Kurtosis = 5.855328); chld30 (Skewness = 0.4299061, Kurtosis = 3.87412); chld40 (Skewness = -0.1697317, Kurtosis = 2.211365); chld60 (Skewness = -0.4061919, Kurtosis = 2.544542). Nhận xét nào sau đây là đúng về hình dạng đồ thị phân bố?",
+      "options": [
+        "A. chld0 bẹt và lệch phải",
+        "B. chld30 nhọn và lệch phải",
+        "C. chld40 nhọn và lệch trái",
+        "D. chld60 nhọn và lệch trái"
+      ],
+      "correct_idx": 1,
+      "ans": "B. chld30 nhọn và lệch phải",
+      "hint": "Gợi ý: Quy tắc đọc trong Stata: Skewness > 0 là lệch phải (đuôi kéo dài về bên phải), Skewness < 0 là lệch trái; Kurtosis > 3 là phân bố nhọn hơn phân bố chuẩn (leptokurtic), Kurtosis < 3 là phân bố bẹt hơn phân bố chuẩn (…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuy tắc đọc trong Stata: Skewness > 0 là lệch phải (đuôi kéo dài về bên phải), Skewness < 0 là lệch trái; Kurtosis > 3 là phân bố nhọn hơn phân bố chuẩn (leptokurtic), Kurtosis < 3 là phân bố bẹt hơn phân bố chuẩn (platykurtic). Biến chld30 có Skewness = +0.4299061 > 0 (lệch phải) và Kurtosis = 3.87412 > 3 (nhọn), nên B hoàn toàn chính xác.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì chld0 có Kurtosis = 5.855 > 3 nên phải là NHỌN và lệch phải (không phải bẹt). C (sau hiệu đính) sai vì chld40 có Kurtosis = 2.211 < 3 nên là BẸT và lệch trái (lưu ý: ở đề gốc, C ghi 'chld40 bẹt và lệch trái' cũng là một đáp án đúng song song với B). D sai vì chld60 có Kurtosis = 2.545 < 3 nên phải là BẸT và lệch trái (không phải nhọn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLỖI ĐỀ GỐC CÓ 2 ĐÁP ÁN ĐÚNG: Trong đề gốc (và SVTN cũng tô vàng cả hai), phương án B ('Chld30 nhọn và lệch phải': Skew = +0.43 > 0, Kurt = 3.87 > 3) VÀ phương án C gốc ('Chld40 bẹt và lệch trái': Skew = -0.17 < 0, Kurt = 2.21 < 3) ĐỀU ĐÚNG. Hiệu đính phương án C thành 'chld40 nhọn và lệch trái' để câu hỏi chỉ còn duy nhất 1 đáp án đúng là B.",
+      "is_trap": true,
+      "trap_note": "LỖI ĐỀ GỐC CÓ 2 ĐÁP ÁN ĐÚNG: Trong đề gốc (và SVTN cũng tô vàng cả hai), phương án B ('Chld30 nhọn và lệch phải': Skew = +0.43 > 0, Kurt = 3.87 > 3) VÀ phương án C gốc ('Chld40 bẹt và lệch trái': Skew = -0.17 < 0, Kurt = 2.21 < 3) ĐỀU ĐÚNG. Hiệu đính phương án…"
+    },
+    {
+      "id": "q_94",
+      "num": 94,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 94 (RV-THUD-K119-SVTN • Câu 11). Để mô tả biến tuổi (tuoi) của giới nam, biết biến gioi là kiểu chuỗi (string, nam: \"1\", nữ: \"0\"), ta dùng lệnh nào?",
+      "options": [
+        "A. sum tuoi if gioi==\"1\"",
+        "B. sum tuoi if gioi==1",
+        "C. sum tuoi, gioi=1",
+        "D. sum tuoi, gioi==\"1\""
+      ],
+      "correct_idx": 0,
+      "ans": "A. sum tuoi if gioi==\"1\"",
+      "hint": "Gợi ý: Lệnh sum (summarize) dùng để mô tả các chỉ số cơ bản (N, Mean, SD, Min, Max) của biến định lượng tuoi.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh sum (summarize) dùng để mô tả các chỉ số cơ bản (N, Mean, SD, Min, Max) của biến định lượng tuoi. Để lọc riêng giới nam với biến gioi kiểu chuỗi (string), phải đặt điều kiện if gioi==\"1\" (dùng hai dấu bằng và có dấu ngoặc kép bao quanh giá trị chuỗi).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì thiếu dấu ngoặc kép quanh số 1, khi chạy với biến gioi kiểu string Stata sẽ báo lỗi 'type mismatch' (SVTN tô nhầm B; B chỉ đúng nếu biến gioi là kiểu số numeric). C và D đều sai cú pháp Stata vì đặt điều kiện lọc sau dấu phẩy (sau dấu phẩy là nơi khai báo tùy chọn options như detail) và thiếu từ khóa if.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI TÔ MÀU SVTN: SVTN tô vàng NHẦM B. Đề bài nêu rõ biến gioi có kiểu chuỗi (strings), nên giá trị \"1\" bắt buộc phải đặt trong dấu ngoặc kép. Đáp án đúng duy nhất là A.",
+      "is_trap": true,
+      "trap_note": "ĐÍNH CHÍNH LỖI TÔ MÀU SVTN: SVTN tô vàng NHẦM B. Đề bài nêu rõ biến gioi có kiểu chuỗi (strings), nên giá trị \"1\" bắt buộc phải đặt trong dấu ngoặc kép. Đáp án đúng duy nhất là A."
+    },
+    {
+      "id": "q_95",
+      "num": 95,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 95 (RV-THUD-K119-SVTN • Câu 12). Hiển thị họ tên (hoten), địa phương (diaphuong, kiểu string: \"ha noi\", \"phu tho\", \"hai phong\", ...) trong 100 bản ghi đầu tiên đối với những người có địa phương là Hà Nội, ta dùng lệnh nào?",
+      "options": [
+        "A. list hoten diaphuong if diaphuong==ha noi in 1/100",
+        "B. list hoten diaphuong if diaphuong==\"ha noi\" in 1/100",
+        "C. list hoten diaphuong if diaphuong=ha noi in f/100",
+        "D. list hoten diaphuong, diaphuong==ha noi in1/100"
+      ],
+      "correct_idx": 1,
+      "ans": "B. list hoten diaphuong if diaphuong==\"ha noi\" in 1/100",
+      "hint": "Gợi ý: Lệnh list dùng để liệt kê giá trị các biến hoten và diaphuong.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh list dùng để liệt kê giá trị các biến hoten và diaphuong. Vì diaphuong là biến chuỗi (string) và chứa khoảng trắng, giá trị \"ha noi\" bắt buộc phải nằm trong dấu ngoặc kép và so sánh bằng toán tử ==. Phạm vi 100 bản ghi đầu tiên được chỉ định bằng mệnh đề in 1/100 (hoặc in f/100).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì thiếu dấu ngoặc kép quanh chuỗi \"ha noi\". C sai vì dùng một dấu bằng (=) thay vì == và thiếu dấu ngoặc kép quanh chuỗi (dù in f/100 là hợp lệ). D sai nhiều lỗi: đặt điều kiện sau dấu phẩy, thiếu từ khóa if, thiếu dấu ngoặc kép và viết dính liền in1/100.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa dấu ngoặc kép ASCII trong phương án B (đáp án SVTN tô hồng B là chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_96",
+      "num": 96,
+      "part": "Phần VI",
+      "topic": "Tương quan & Hồi quy Tuyến tính (regress, R², hệ số & khoảng tin cậy)",
+      "q": "Câu 96 (RV-THUD-K119-SVTN • Câu 13). Cho bảng kết quả hồi quy tuyến tính (regress sgpt sgot): Number of obs = 160, F(1, 158) = 122.80, Prob > F = 0.0000, R-squared = 0.4373, Adj R-squared = 0.4338, Root MSE = 18.407. Hỏi đâu là hệ số xác định?",
+      "options": [
+        "A. 0.0000",
+        "B. 0.4373",
+        "C. 0.4338",
+        "D. 18.407"
+      ],
+      "correct_idx": 1,
+      "ans": "B. 0.4373",
+      "hint": "Gợi ý: Trong bảng kết quả lệnh regress của Stata, hệ số xác định (coefficient of determination, ký hiệu R²) tương ứng với dòng R-squared = 0.4373.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bảng kết quả lệnh regress của Stata, hệ số xác định (coefficient of determination, ký hiệu R²) tương ứng với dòng R-squared = 0.4373. Giá trị này cho biết 43.73% sự biến thiên của sgpt được giải thích bởi mô hình hồi quy tuyến tính theo sgot.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (0.0000) là giá trị p-value của kiểm định F toàn mô hình (Prob > F), đúng nếu đề hỏi mức ý nghĩa của mô hình hồi quy. C (0.4338) là hệ số xác định hiệu chỉnh (Adj R-squared), đúng nếu đề hỏi hệ số xác định đã hiệu chỉnh. D (18.407) là sai số chuẩn của phần dư (Root MSE).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng B chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_97",
+      "num": 97,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 97 (RV-THUD-K119-SVTN • Câu 14). Cho bảng chéo (tab cochuong phu, expect row col): tại ô cochuong = khong và phu = co có 4 dòng giá trị lần lượt là 3 (Freq), 7.6 (Expected), 4.23 (Row %), 27.27 (Col %); tổng hàng cochuong = khong là 71; tổng cột phu = co là 11; tổng chung là 103. Giá trị 4.23 có ý nghĩa gì?",
+      "options": [
+        "A. Tỷ lệ có phù trong số không có cổ chướng",
+        "B. Tỷ lệ không phù trong số không cổ chướng",
+        "C. Tỷ lệ không cổ chướng trong số không phù và có phù",
+        "D. Tỷ lệ không cổ chướng trong số có phù"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Tỷ lệ có phù trong số không có cổ chướng",
+      "hint": "Gợi ý: Trong bảng tab của Stata khi hiển thị đủ các tùy chọn, thứ tự cố định từng dòng trong mỗi ô là: (1) Tần số quan sát (frequency = 3), (2) Tần số kỳ vọng (expected = 7.6), (3) Phần trăm theo hàng (row percentage = 3 /…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bảng tab của Stata khi hiển thị đủ các tùy chọn, thứ tự cố định từng dòng trong mỗi ô là: (1) Tần số quan sát (frequency = 3), (2) Tần số kỳ vọng (expected = 7.6), (3) Phần trăm theo hàng (row percentage = 3 / 71 × 100% = 4.23%), (4) Phần trăm theo cột (column percentage = 3 / 11 × 100% = 27.27%). Do đó 4.23% là tỷ lệ bệnh nhân có phù trong tổng số bệnh nhân không có cổ chướng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì tỷ lệ không phù trong số không cổ chướng là 68 / 71 = 95.77%. C sai vì tỷ lệ không cổ chướng trong tổng số bệnh nhân nghiên cứu (không phù và có phù) là 71 / 103 = 68.93%. D sai vì tỷ lệ không cổ chướng trong số có phù là phần trăm theo cột, bằng 3 / 11 = 27.27%.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô hồng A chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_98",
+      "num": 98,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 98 (RV-THUD-K119-SVTN • Câu 15). Cho bảng Two-sample t test with equal variances: nhóm nữ (Obs = 37, Mean = 6.181081, Std. Err. = 0.63909, Std. Dev. = 3.887433); nhóm nam (Obs = 68, Mean = 5.929412, Std. Err. = 0.509674, Std. Dev. = 4.20288); diff = mean(nu) - mean(nam) = 0.2516693, t = 0.3008, df = 103; Ha: diff < 0 có Pr(T < t) = 0.6179; Ha: diff != 0 có Pr(|T| > |t|) = 0.7642; Ha: diff > 0 có Pr(T > t) = 0.3821. Giá trị trung bình ± độ lệch chuẩn của nữ và kết luận kiểm định 1 phía (với độ tin cậy 95%) là gì?",
+      "options": [
+        "A. 6.181081 ± 0.63909, như nhau với p = 0.6179",
+        "B. 6.181081 ± 0.63909, như nhau với p = 0.3821",
+        "C. 6.181081 ± 3.887433, khác nhau với p = 0.7642",
+        "D. 6.181081 ± 3.887433, là như nhau với p = 0.3821"
+      ],
+      "correct_idx": 3,
+      "ans": "D. 6.181081 ± 3.887433, là như nhau với p = 0.3821",
+      "hint": "Gợi ý: Thứ nhất, trung bình ± độ lệch chuẩn (Mean ± Std.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nThứ nhất, trung bình ± độ lệch chuẩn (Mean ± Std. Dev.) của nhóm nữ đọc trực tiếp từ cột Mean và Std. Dev. là 6.181081 ± 3.887433. Thứ hai, vì mean(nu) = 6.181081 > mean(nam) = 5.929412 nên diff = mean(nu) - mean(nam) = +0.2517 > 0; khi đọc kiểm định 1 phía ta chọn chiều phù hợp với hiệu mẫu quan sát là Ha: diff > 0 với p = Pr(T > t) = 0.3821. Do p = 0.3821 > 0.05, chưa đủ bằng chứng bác bỏ H₀ nên kết luận trung bình 2 nhóm là như nhau.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA và B sai vì lấy nhầm cột Std. Err. (sai số chuẩn = 0.63909) thay vì Std. Dev. (độ lệch chuẩn = 3.887433); riêng A còn chọn nhầm đuôi ngược Ha: diff < 0 (p = 0.6179). C sai vì dùng p = 0.7642 là kiểm định 2 phía và lại kết luận 'khác nhau' dù p > 0.05.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng D chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_99",
+      "num": 99,
+      "part": "Phần VI",
+      "topic": "Tương quan & Hồi quy Tuyến tính (regress, R², hệ số & khoảng tin cậy)",
+      "q": "Câu 99 (RV-THUD-K119-SVTN • Câu 16). Cho bảng kết quả regress haptt hapttr (mô hình y = β₀ + β₁ × x): Obs = 160, F(1, 158) = 139.68, Prob > F = 0.0000, R-squared = 0.4692, Adj R-squared = 0.4659, Root MSE = 19.118; hapttr (Coef. = 1.385918, Std. Err. = 0.1172673, t = 11.82, P>|t| = 0.000, 95% CI [1.154304, 1.617532]); _cons (Coef. = 30.56342, Std. Err. = 9.81579, t = 3.11, P>|t| = 0.002, 95% CI [11.17633, 49.9505]). Nhận định nào sau đây là đúng, TRỪ?",
+      "options": [
+        "A. Hệ số xác định là 0.4692",
+        "B. Với độ tin cậy 99% có thể kết luận huyết áp tâm thu và huyết áp tâm trương có tương quan nghịch biến",
+        "C. Phương trình tương quan là: haptt = hapttr × 1.385918 + 30.56342",
+        "D. Khoảng tin cậy 95% của hệ số β₀ là 11.17633 đến 49.9505"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Với độ tin cậy 99% có thể kết luận huyết áp tâm thu và huyết áp tâm trương có tương quan nghịch biến",
+      "hint": "Gợi ý: Hệ số góc β₁ của hapttr là +1.385918 > 0 (dương) với p = 0.000 < 0.01, chứng tỏ huyết áp tâm thu (haptt) và huyết áp tâm trương (hapttr) có mối tương quan tuyến tính ĐỒNG BIẾN (thuận chiều) có ý nghĩa thống kê với đ…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHệ số góc β₁ của hapttr là +1.385918 > 0 (dương) với p = 0.000 < 0.01, chứng tỏ huyết áp tâm thu (haptt) và huyết áp tâm trương (hapttr) có mối tương quan tuyến tính ĐỒNG BIẾN (thuận chiều) có ý nghĩa thống kê với độ tin cậy 99%, không phải nghịch biến. Do đó B là nhận định SAI (đáp án của câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA đúng vì R-squared = 0.4692. C đúng vì biến phụ thuộc là haptt, hệ số góc β₁ = 1.385918, hằng số chặn β₀ (_cons) = 30.56342. D đúng vì dòng _cons (β₀) có cột [95% Conf. Interval] là [11.17633, 49.9505]. B chỉ đúng nếu hệ số góc β₁ mang dấu âm (< 0).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng B chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_100",
+      "num": 100,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 100 (RV-THUD-K119-SVTN • Câu 17). So sánh trung bình glucose của 2 giới nam và nữ (gioi: 1=Nam, 0=Nữ) bằng Two-sample t test with equal variances thu được: nữ (Obs = 126, Mean = 8.673016, Std. Dev. = 5.184367); nam (Obs = 34, Mean = 7.473529, Std. Dev. = 4.972976); diff = mean(nu) - mean(nam) = 1.199486, 95% CI [-0.7628102, 3.161783]; t = 1.2073, df = 158; Ha: diff < 0 (Pr = 0.8854), Ha: diff != 0 (Pr = 0.2291), Ha: diff > 0 (Pr = 0.1146). Nhận định nào sau đây là đúng, TRỪ?",
+      "options": [
+        "A. Trung bình ± độ lệch chuẩn glucose của nhóm nam và nữ lần lượt là 7.473529 ± 4.972976 và 8.673016 ± 5.184367",
+        "B. Khoảng tin cậy 95% của hiệu trung bình glucose giữa nhóm nữ và nam là -0.7628102 đến 3.161783",
+        "C. Khoảng tin cậy 95% của hiệu trung bình glucose giữa nhóm nữ và nam có chứa 0 nên có thể kết luận trung bình glucose của 2 nhóm là không khác biệt",
+        "D. Với độ tin cậy 95% có thể kết luận sự khác biệt trung bình glucose 2 nhóm là có ý nghĩa thống kê, p = 0.2291"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Với độ tin cậy 95% có thể kết luận sự khác biệt trung bình glucose 2 nhóm là có ý nghĩa thống kê, p = 0.2291",
+      "hint": "Gợi ý: Kiểm định t hai mẫu (2 phía) cho giá trị p = Pr(|T| > |t|) = 0.2291 > 0.05.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKiểm định t hai mẫu (2 phía) cho giá trị p = Pr(|T| > |t|) = 0.2291 > 0.05. Vì p > α = 0.05, ta chưa đủ bằng chứng để bác bỏ giả thuyết H₀ (diff = 0), tức là sự khác biệt trung bình glucose giữa nam và nữ KHÔNG có ý nghĩa thống kê với độ tin cậy 95%. Do đó D sai (đáp án của câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA đúng với các số liệu Mean ± Std. Dev. của nhóm nam và nhóm nữ trên bảng (sau khi sửa lỗi gõ thiếu số 7 của đề review). B đúng vì hàng diff có [95% Conf. Interval] là [-0.7628102, 3.161783]. C đúng vì khoảng tin cậy 95% của hiệu trung bình chứa giá trị 0, hoàn toàn tương đương với p > 0.05 (không có sự khác biệt có ý nghĩa thống kê). D chỉ đúng nếu p < 0.05.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính lỗi đánh máy nhỏ ở phương án A gốc (gõ thiếu chữ số 7: '8.63016' → sửa chuẩn theo bảng thành '8.673016') và chuẩn hóa thuật ngữ 'Khoảng tin cậy 95%'. Đáp án SVTN tô vàng D là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_101",
+      "num": 101,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 101 (RV-THUD-K119-SVTN • Câu 18). Để xem trung bình cholesterol sau 40 ngày điều trị (chld40) có giảm so với sau 30 ngày điều trị (chld30) của nam giới (gioi / numeric / 1: Nam, 0: Nữ) trong 50 bản ghi đầu tiên, câu lệnh nào sau đây đúng theo chuẩn cú pháp giáo trình ĐHYHN?",
+      "options": [
+        "A. ttest chld30=chld40 if gioi=1 in 1/50",
+        "B. ttest chld30=chld40 if gioi==1 in f/50",
+        "C. ttest chld30=chld40 in 1/50 if gioi==1",
+        "D. ttest chld30=chld40 if gioi==\"1\" in f/50"
+      ],
+      "correct_idx": 1,
+      "ans": "B. ttest chld30=chld40 if gioi==1 in f/50",
+      "hint": "Gợi ý: Đây là bài toán so sánh trung bình ghép cặp (paired t-test) giữa hai thời điểm chld30 và chld40 trên cùng bệnh nhân nên dùng cú pháp ttest chld30 = chld40.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐây là bài toán so sánh trung bình ghép cặp (paired t-test) giữa hai thời điểm chld30 và chld40 trên cùng bệnh nhân nên dùng cú pháp ttest chld30 = chld40. Vì biến gioi có kiểu số (numeric), điều kiện lọc nam là if gioi==1 (không dùng ngoặc kép). Trong Stata, f là viết tắt của first (bản ghi thứ 1), nên in f/50 tương đương in 1/50. Thứ tự đặt if trước in tuân thủ đúng cú pháp chuẩn trong giáo trình ĐHYHN.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì dùng một dấu bằng (gioi=1) thay vì hai dấu bằng (==). C về mặt kỹ thuật Stata thực tế VẪN CHẠY ĐƯỢC và ra kết quả y hệt B vì Stata cho phép viết in trước if, nhưng theo quy ước chuẩn giáo trình ĐHYHN (if luôn đặt trước in) thì B là đáp án chuẩn được chọn. D sai vì biến gioi là kiểu số (numeric), đặt \"1\" trong dấu ngoặc kép sẽ gây lỗi 'type mismatch'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLƯU Ý CHUYÊN MÔN STATA: Trong thực tế phần mềm Stata, CẢ B ('if gioi==1 in f/50') VÀ C ('in 1/50 if gioi==1') ĐỀU HỢP LỆ và cho ra kết quả hoàn toàn giống nhau (Stata cho phép hoán đổi vị trí mệnh đề if và in, còn 'f' là từ khóa viết tắt của bản ghi đầu tiên số 1). Chọn B theo đúng quy ước chuẩn hóa trong giáo trình Tin học Ứng dụng ĐHYHN (cú pháp mẫu: command varlist [if] [in] [, options] đặt if trước in, trùng với đáp án SVTN tô vàng B).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_102",
+      "num": 102,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 102 (RV-THUD-K119-SVTN • Câu 19). So sánh tỷ lệ nam giới (gioi / numeric / 1: Nam, 0: Nữ) hút thuốc lá (hutthuoc / 1: có hút thuốc, 0: không hút thuốc) với giá trị 0.35 thì dùng lệnh nào dưới đây?",
+      "options": [
+        "A. prtest hutthuoc=.35 if gioi==1",
+        "B. prtest hutthuoc=.35 if gioi=1",
+        "C. prtest hutthuoc=.65 if gioi!=0",
+        "D. bitest hutthuoc=.35 if gioi==\"1\""
+      ],
+      "correct_idx": 0,
+      "ans": "A. prtest hutthuoc=.35 if gioi==1",
+      "hint": "Gợi ý: Lệnh prtest (proportion test) dùng để kiểm định so sánh một tỷ lệ mẫu (biến nhị phân 0/1) với một tỷ lệ lý thuyết (0.35, có thể viết gọn là .35) bằng xấp xỉ chuẩn Z.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh prtest (proportion test) dùng để kiểm định so sánh một tỷ lệ mẫu (biến nhị phân 0/1) với một tỷ lệ lý thuyết (0.35, có thể viết gọn là .35) bằng xấp xỉ chuẩn Z. Với biến gioi kiểu số (numeric), điều kiện lọc nam giới là if gioi==1.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì dùng một dấu bằng (gioi=1) trong mệnh đề if thay vì ==. C sai vì so sánh với 0.65 thay vì 0.35 (C chỉ đúng nếu đề hỏi so sánh tỷ lệ KHÔNG hút thuốc với 0.65 và biến mã hóa ngược lại). D sai vì biến gioi kiểu số nên đặt \"1\" trong ngoặc kép sẽ báo lỗi 'type mismatch' (ngoài ra bitest dùng cho kiểm định nhị thức chính xác khi cỡ mẫu nhỏ, cú pháp cũng cần gioi==1).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng A chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_103",
+      "num": 103,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 103 (RV-THUD-K119-SVTN • Câu 20). So sánh tỷ lệ béo phì (plbeophi / numeric / 1: tăng, 0: bình thường) với giá trị 0.35 bằng kiểm định 2 phía (One-sample test of proportion): Number of obs = 160, Mean = 0.38125, Std. Err. = 0.0383975, 95% CI [0.3059924, 0.4565076], z = 0.8287; Ha: p < 0.35 (Pr = 0.7964), Ha: p != 0.35 (Pr = 0.4073), Ha: p > 0.35 (Pr = 0.2036). Nhận định nào sau đây KHÔNG đúng?",
+      "options": [
+        "A. Tỷ lệ béo phì trong khảo sát là 38.13%",
+        "B. Tỷ lệ không béo phì trong khảo sát là 61.87%",
+        "C. Với độ tin cậy 95% có thể chấp nhận tỷ lệ béo phì là 35%, p = 0.4073",
+        "D. Với độ tin cậy 95% có thể chấp nhận tỷ lệ béo phì là 35%, p = 0.7064"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Với độ tin cậy 95% có thể chấp nhận tỷ lệ béo phì là 35%, p = 0.7064",
+      "hint": "Gợi ý: Với kiểm định 2 phía (Ha: p != 0.35), giá trị p-value trên bảng là Pr(|Z| > |z|) = 0.4073 (không phải 0.7064; con số 0.7064 hoàn toàn không tồn tại trên bảng).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVới kiểm định 2 phía (Ha: p != 0.35), giá trị p-value trên bảng là Pr(|Z| > |z|) = 0.4073 (không phải 0.7064; con số 0.7064 hoàn toàn không tồn tại trên bảng). Do đó D là nhận định KHÔNG đúng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA đúng vì Mean = 0.38125 = 38.125% ≈ 38.13%. B đúng vì tỷ lệ không béo phì là 100% - 38.13% = 61.87% (chính xác là 61.875%). C đúng vì kiểm định 2 phía cho p = 0.4073 > 0.05 nên chưa đủ bằng chứng bác bỏ H₀: p = 0.35, có thể chấp nhận tỷ lệ béo phì là 35% ở độ tin cậy 95%.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng D chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_104",
+      "num": 104,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 104 (RV-THUD-K119-SVTN • Câu 21). Kiểm định 2 phía mối liên quan giữa tình trạng điều trị đái tháo đường (dtdtd, hàng: 0=Ko thuong xuyen, 1=co thuong xuyen) và tình trạng hút thuốc lá (hutthuoc, cột: 0=ko hut, 1=co hut): Ko thuong xuyen & 0 [91; E=92.5; Row=80.53%; Col=69.47%]; Ko thuong xuyen & 1 [22; E=20.5; Row=19.47%; Col=75.86%]; co thuong xuyen & 0 [40; E=38.5; Row=85.11%; Col=30.53%]; co thuong xuyen & 1 [7; E=8.5; Row=14.89%; Col=24.14%]; Total = 160. Pearson chi2(1) = 0.4683, Pr = 0.494; Fisher's exact = 0.653; 1-sided Fisher's exact = 0.329. Nhận định nào dưới đây đúng?",
+      "options": [
+        "A. Tỷ lệ hút thuốc lá ở bệnh nhân điều trị đái tháo đường thường xuyên là 85.11%",
+        "B. Tỷ lệ bệnh nhân không điều trị đái tháo đường thường xuyên trong nhóm hút thuốc lá là 69.47%",
+        "C. Có thể kết luận tình trạng điều trị đái tháo đường và hút thuốc không liên quan với độ tin cậy 95%, p = 0.494",
+        "D. Có thể kết luận tình trạng điều trị đái tháo đường và hút thuốc không liên quan với độ tin cậy 95%, p = 0.653"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Có thể kết luận tình trạng điều trị đái tháo đường và hút thuốc không liên quan với độ tin cậy 95%, p = 0.494",
+      "hint": "Gợi ý: Cả 4 ô trong bảng 2×2 đều có tần số kỳ vọng E ≥ 5 (nhỏ nhất là E = 8.5 ≥ 5), do đó ta sử dụng kết quả kiểm định Khi bình phương (Pearson chi2) với p = 0.494.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCả 4 ô trong bảng 2×2 đều có tần số kỳ vọng E ≥ 5 (nhỏ nhất là E = 8.5 ≥ 5), do đó ta sử dụng kết quả kiểm định Khi bình phương (Pearson chi2) với p = 0.494. Vì p = 0.494 > 0.05, kết luận không có mối liên quan có ý nghĩa thống kê giữa hai biến ở độ tin cậy 95%.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì 85.11% là tỷ lệ KHÔNG hút thuốc (cột 0) ở nhóm điều trị thường xuyên; tỷ lệ CÓ hút thuốc (cột 1) ở nhóm này là 14.89%. B sai vì 69.47% là tỷ lệ không điều trị thường xuyên trong nhóm KHÔNG hút thuốc (cột 0); trong nhóm CÓ hút thuốc (cột 1), tỷ lệ này là 75.86%. D sai vì p = 0.653 là của kiểm định Fisher's exact, chỉ dùng khi có ít nhất 1 ô trong bảng 2×2 có tần số kỳ vọng E < 5.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng C chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_105",
+      "num": 105,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 105 (RV-THUD-K119-SVTN • Câu 22). Cho bảng tabstat của 4 biến huyết học: hb (mean = 8.408791, p50 = 9, sd = 3.028518, variance = 9.171922, N = 91); bc (mean = 16.18391, p50 = 13.2, sd = 10.48146, variance = 109.8609, N = 87); tc (mean = 143.9474, p50 = 135, sd = 93.28826, variance = 8702.7, N = 38); mc (mean = 5.628571, p50 = 4, sd = 3.796947, variance = 14.41681, N = 35). Nhận định nào dưới đây là đúng, TRỪ?",
+      "options": [
+        "A. Trung bình ± độ lệch chuẩn của hb là 8.408791 ± 3.028518",
+        "B. Phương sai của bc là 109.8609",
+        "C. Chỉ có 35 bệnh nhân trong khảo sát có thông tin về mc",
+        "D. Trung bình tc là 135"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Trung bình tc là 135",
+      "hint": "Gợi ý: Trên bảng, giá trị 135 của biến tc nằm ở dòng p50 — đây là TRUNG VỊ (median, phân vị thứ 50), không phải giá trị trung bình.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên bảng, giá trị 135 của biến tc nằm ở dòng p50 — đây là TRUNG VỊ (median, phân vị thứ 50), không phải giá trị trung bình. Giá trị trung bình (mean) của tc là 143.9474. Do đó D là nhận định SAI (đáp án của câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA đúng với dòng mean (8.408791) và sd (3.028518) của biến hb. B đúng với dòng variance (109.8609) của biến bc. C đúng với dòng N (số quan sát không khuyết = 35) của biến mc. D chỉ đúng nếu sửa từ 'Trung bình' thành 'Trung vị'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SVTN tô vàng D chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_106",
+      "num": 106,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 106 (RV-THUD-K119-SVTN • Câu 23). So sánh phương sai của chiều cao (chieucao) giữa 2 nhóm nam và nữ (gioi / numeric / 1: Nam, 0: Nữ) bằng kiểm định 1 phía (Variance ratio test / sdtest) thu được: nữ (Obs = 126, Mean = 152.381, Std. Dev. = 5.776999); nam (Obs = 34, Mean = 162.7941, Std. Dev. = 4.422939); ratio = sd(nu) / sd(nam), f = 1.7060, df = (125, 33); Ha: ratio < 1 có Pr(F < f) = 0.9615; Ha: ratio != 1 có 2*Pr(F > f) = 0.0771; Ha: ratio > 1 có Pr(F > f) = 0.0385. Nhận định nào dưới đây là đúng?",
+      "options": [
+        "A. Phương sai của 2 nhóm là như nhau với độ tin cậy 95%, p = 0.771",
+        "B. Phương sai của nhóm nam thực sự bé hơn nhóm nữ với độ tin cậy 95%, p = 0.0385",
+        "C. Không đủ kết luận so sánh phương sai của 2 nhóm",
+        "D. Phương sai của 2 nhóm là như nhau với độ tin cậy 95%, p = 0.9615"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Phương sai của nhóm nam thực sự bé hơn nhóm nữ với độ tin cậy 95%, p = 0.0385",
+      "hint": "Gợi ý: Ta có tỷ số ratio = sd(nu) / sd(nam) = 5.776999 / 4.422939 > 1 (tương ứng f = 1.7060 > 1).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTa có tỷ số ratio = sd(nu) / sd(nam) = 5.776999 / 4.422939 > 1 (tương ứng f = 1.7060 > 1). Do đề yêu cầu kiểm định 1 phía, ta phải chọn đối thuyết phù hợp với chiều quan sát thực tế là Ha: ratio > 1 (tức sd(nu) > sd(nam), hay phương sai nhóm nam bé hơn phương sai nhóm nữ). Giá trị p-value tương ứng là Pr(F > f) = 0.0385 < 0.05, đủ bằng chứng bác bỏ H₀ với độ tin cậy 95% và kết luận phương sai nhóm nam thực sự bé hơn nhóm nữ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cả hai điểm: p kiểm định 2 phía trên bảng là 0.0771 (không phải 0.771) và đề đang yêu cầu kiểm định 1 phía (nếu đề hỏi kiểm định 2 phía và ghi đúng p = 0.0771 > 0.05 thì mới kết luận phương sai 2 nhóm như nhau). C sai vì bảng cung cấp đầy đủ thông tin để kết luận. D sai (SVTN tô nhầm) vì p = 0.9615 ứng với đối thuyết ngược chiều mẫu là Ha: ratio < 1.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI TÔ MÀU NGHIÊM TRỌNG CỦA SVTN: SVTN tô vàng NHẦM D (p = 0.9615 là đuôi ngược Ha: ratio < 1). Thực tế sd(nu) = 5.777 > sd(nam) = 4.423 nên ratio > 1 (f = 1.7060 > 1), khi đọc kiểm định 1 phía PHẢI đọc ở đuôi Ha: ratio > 1 với Pr(F > f) = 0.0385 < 0.05. Đáp án đúng duy nhất là B!",
+      "is_trap": true,
+      "trap_note": "ĐÍNH CHÍNH LỖI TÔ MÀU NGHIÊM TRỌNG CỦA SVTN: SVTN tô vàng NHẦM D (p = 0.9615 là đuôi ngược Ha: ratio < 1). Thực tế sd(nu) = 5.777 > sd(nam) = 4.423 nên ratio > 1 (f = 1.7060 > 1), khi đọc kiểm định 1 phía PHẢI đọc ở đuôi Ha: ratio > 1 với Pr(F > f) = 0.0385 <…"
+    },
+    {
+      "id": "q_107",
+      "num": 107,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 107 (Rv-THUD-K118-SVTN • Câu 24). Mô tả biến định lượng ALT (alt) theo tiền sử uống rượu (tsur) dùng lệnh nào?",
+      "options": [
+        "A. tab tsur, sum(alt)",
+        "B. tab tsur sum(alt)",
+        "C. tab tsur, sum alt",
+        "D. tab alt, sum(tsur)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. tab tsur, sum(alt)",
+      "hint": "Gợi ý: Trong Stata, để mô tả (Mean, SD, Freq) một biến định lượng (alt) theo các phân nhóm của một biến phân loại (tsur), ta dùng lệnh tab <biến phân loại>, sum(<biến định lượng>).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata, để mô tả (Mean, SD, Freq) một biến định lượng (alt) theo các phân nhóm của một biến phân loại (tsur), ta dùng lệnh tab <biến phân loại>, sum(<biến định lượng>). Tùy chọn sum() phải đặt sau dấu phẩy và tên biến định lượng nằm trong ngoặc đơn.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì thiếu dấu phẩy ngăn cách giữa tên biến và tùy chọn sum(alt). C sai vì biến alt phải đặt trong cặp ngoặc đơn sum(alt). D sai vì đảo ngược vai trò hai biến: đặt biến định lượng alt làm biến phân loại hàng và biến phân loại tsur vào trong sum().\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SV khoanh A chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_108",
+      "num": 108,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 108 (Rv-THUD-K118-SVTN • Câu 25). Các toán tử sau trong Stata là toán tử logic, TRỪ:",
+      "options": [
+        "A. &",
+        "B. |",
+        "C. ~",
+        "D. ~="
+      ],
+      "correct_idx": 3,
+      "ans": "D. ~=",
+      "hint": "Gợi ý: Trong Stata, ~= (cũng như !=) là toán tử QUAN HỆ (so sánh khác nhau), không phải toán tử logic.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata, ~= (cũng như !=) là toán tử QUAN HỆ (so sánh khác nhau), không phải toán tử logic. Ba toán tử logic chuẩn của Stata là & (VÀ), | (HOẶC) và ~ hoặc ! (PHỦ ĐỊNH).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (&) là toán tử logic VÀ (AND). B (|) là toán tử logic HOẶC (OR). C (~) là toán tử logic PHỦ ĐỊNH (NOT). Cả A, B, C đều đúng là toán tử logic nên không phải đáp án của câu hỏi TRỪ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SV khoanh D chính xác).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_109",
+      "num": 109,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 109 (Rv-THUD-K118-SVTN • Câu 26). Cho các biến ldld0, ldld30, ldld40 (nồng độ LDL-cholesterol ở các ngày điều trị khác nhau). Sử dụng lệnh nào để tạo biến LNldl lưu giá trị lớn nhất trong các lần đo của mỗi bệnh nhân?",
+      "options": [
+        "A. egen LNldl = rowmax(ldld0 ldld30 ldld40)",
+        "B. gen LNldl = rowmax(ldld0 ldld30 ldld40)",
+        "C. egen LNldl = rowmed(ldld0 ldld30 ldld40)",
+        "D. egen LNldl = rowmin(ldld0 ldld30 ldld40)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. egen LNldl = rowmax(ldld0 ldld30 ldld40)",
+      "hint": "Gợi ý: Hàm rowmax() là hàm mở rộng thuộc nhóm lệnh egen (không dùng với gen), dùng để tìm giá trị lớn nhất theo từng hàng (từng bệnh nhân) trên danh sách biến cho trước.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHàm rowmax() là hàm mở rộng thuộc nhóm lệnh egen (không dùng với gen), dùng để tìm giá trị lớn nhất theo từng hàng (từng bệnh nhân) trên danh sách biến cho trước.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì lệnh gen không hỗ trợ hàm rowmax() (muốn dùng gen phải viết gen LNldl = max(ldld0, ldld30, ldld40)). C sai vì rowmed() (thực tế trong Stata là rowmedian()) dùng để tính trung vị theo hàng. D sai vì rowmin() dùng để tìm giá trị nhỏ nhất theo hàng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐiền rõ danh sách biến ldld0 ldld30 ldld40 thay cho dấu chấm lửng (...) trong bản review K118; đáp án SV khoanh A là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_110",
+      "num": 110,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 110 (Rv-THUD-K118-SVTN • Câu 27). Đếm số bệnh nhân u sùi (dangu: sui=1, loet=2, thamnhiem=3) ở vị trí trực tràng (vitriu: dt phai=1, dt ngang=2, dt xuong=3, dt xichma=4, truc trang=5) đã di căn (dican: co=1, khong=0), ta dùng lệnh nào?",
+      "options": [
+        "A. count if dangu == 1 & vitriu == 5 & dican != 0",
+        "B. count if dangu = 1 & vitriu = 5 & dican = 1",
+        "C. count if dangu == 1 and vitriu == 5 & dican == 1",
+        "D. count dangu == 1 & vitriu == 5 & dican == 1"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if dangu == 1 & vitriu == 5 & dican != 0",
+      "hint": "Gợi ý: Lệnh A đúng hoàn toàn cú pháp Stata: dùng từ khóa if, phép so sánh bằng ==, toán tử VÀ (&).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh A đúng hoàn toàn cú pháp Stata: dùng từ khóa if, phép so sánh bằng ==, toán tử VÀ (&). Với biến nhị phân dican (1=có, 0=không, không có missing), điều kiện dican != 0 tương đương với dican == 1 (đã di căn).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì dùng một dấu bằng (=) thay vì hai dấu bằng (==) trong điều kiện so sánh. C sai vì dùng từ khóa and thay vì ký hiệu &. D sai vì thiếu từ khóa if trước biểu thức điều kiện.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nKhông cần hiệu đính (đề gốc và đáp án SV khoanh A chính xác; giả định biến dican không có giá trị missing).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_111",
+      "num": 111,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 111 (Rv-THUD-K118-SVTN • Câu 28). So sánh giá trị trung bình creatinin trước (ceatruoc) và sau (ceasau) điều trị ở những bệnh nhân sử dụng loại thuốc B (loaithuoc: A=1, B=2, C=3). Biết mỗi bệnh nhân chỉ sử dụng một loại thuốc, ta dùng lệnh nào?",
+      "options": [
+        "A. ttest ceatruoc = ceasau if loaithuoc == 2",
+        "B. ttest ceatruoc = ceasau, loaithuoc == 2",
+        "C. ttest ceatruoc = ceasau, by(loaithuoc == 2)",
+        "D. ttest ceatruoc = ceasau if loaithuoc = 2"
+      ],
+      "correct_idx": 0,
+      "ans": "A. ttest ceatruoc = ceasau if loaithuoc == 2",
+      "hint": "Gợi ý: So sánh giá trị trước và sau điều trị trên cùng một nhóm bệnh nhân (nhóm thuốc B) là kiểm định t ghép cặp (paired t-test), cú pháp chuẩn là ttest var1 = var2 if <điều kiện>.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nSo sánh giá trị trước và sau điều trị trên cùng một nhóm bệnh nhân (nhóm thuốc B) là kiểm định t ghép cặp (paired t-test), cú pháp chuẩn là ttest var1 = var2 if <điều kiện>. Để giới hạn phân tích riêng trên nhóm thuốc B (mã hóa = 2), ta đặt mệnh đề if loaithuoc == 2 ngay trước dấu phẩy (nếu có tùy chọn).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì đặt điều kiện sau dấu phẩy và thiếu từ khóa if. C sai nghiêm trọng (SV khoanh nhầm C) vì tùy chọn by(groupvar) chỉ dùng cho kiểm định t hai mẫu độc lập (ttest var, by(groupvar)), không dùng cho kiểm định ghép cặp hai biến và không chấp nhận biểu thức logic bên trong by(). D sai vì dùng một dấu bằng (=) thay vì hai dấu bằng (==) trong điều kiện if.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI KHOANH NHẦM CỦA SV VÀ HIỆU ĐÍNH ĐỀ: (1) SV khoanh NHẦM C — đây là lệnh ttest ghép cặp (paired t-test), hoàn toàn KHÔNG dùng tùy chọn by(...) và càng không thể viết biểu thức so sánh trong by(). (2) Sửa lỗi gõ đánh máy ở A gốc ('ceetruoc' → 'ceatruoc'). (3) Bổ sung phương án D bị khuyết ('..') thành 'ttest ceatruoc = ceasau if loaithuoc = 2'. Đáp án đúng duy nhất là A.",
+      "is_trap": true,
+      "trap_note": "ĐÍNH CHÍNH LỖI KHOANH NHẦM CỦA SV VÀ HIỆU ĐÍNH ĐỀ: (1) SV khoanh NHẦM C — đây là lệnh ttest ghép cặp (paired t-test), hoàn toàn KHÔNG dùng tùy chọn by(...) và càng không thể viết biểu thức so sánh trong by(). (2) Sửa lỗi gõ đánh máy ở A gốc ('ceetruoc' → 'ceat…"
+    },
+    {
+      "id": "q_112",
+      "num": 112,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 112 (Rv-THUD-K118-SVTN • Câu 29). Dùng lệnh nào để tạo được bảng chéo có biến hàng là gioi tinh (nu, nam), biến cột là dieu tri dtd (Ko thuong, co thuong), trong đó mỗi ô hiển thị đủ 4 dòng theo thứ tự: tần số quan sát, tần số kỳ vọng, phần trăm hàng và phần trăm cột (ví dụ ô nu - Ko thuong: 87; 89.0; 69.05; 76.99)?",
+      "options": [
+        "A. tab gioi dtdtd, row col expect",
+        "B. tab dtdtd gioi, row col expect",
+        "C. tab gioi dtdtd, row col",
+        "D. tab gioi dtdtd, cell expect"
+      ],
+      "correct_idx": 0,
+      "ans": "A. tab gioi dtdtd, row col expect",
+      "hint": "Gợi ý: Trong lệnh tab var1 var2, biến viết trước (gioi) hiển thị ở hàng và biến viết sau (dtdtd) hiển thị ở cột.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong lệnh tab var1 var2, biến viết trước (gioi) hiển thị ở hàng và biến viết sau (dtdtd) hiển thị ở cột. Để hiển thị đồng thời tần số kỳ vọng (expected frequency = 89.0), phần trăm hàng (row = 87/126 = 69.05%) và phần trăm cột (col = 87/113 = 76.99%), ta cần khai báo đủ 3 tùy chọn row, col và expect (hoặc expected) sau dấu phẩy (thứ tự các tùy chọn có thể viết bất kỳ).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì đảo vị trí hai biến khiến dtdtd nằm ở hàng và gioi nằm ở cột. C sai vì thiếu tùy chọn expect nên bảng sẽ chỉ có 3 dòng mỗi ô (thiếu dòng tần số kỳ vọng 89.0). D sai vì tùy chọn cell tính phần trăm trên tổng chung (87/160 = 54.38%) thay vì phần trăm hàng và cột.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nBổ sung phương án D bị khuyết ('....') thành 'tab gioi dtdtd, cell expect'; đáp án SV khoanh A là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_113",
+      "num": 113,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 113 (Rv-THUD-K118-SVTN • Câu 30). Cho bảng chéo giữa giaidoan (hàng: giai doan a, b, c) và dangu (cột: sui, loet, tham nhiem) hiển thị đủ 4 dòng (Freq, Expected, Row %, Col %). Tại ô (giai doan b, loet) có các giá trị: 8; 9.3; 25.81; 33.33 (tổng hàng giai doan b = 31; tổng cột loet = 24; tổng chung = 80). Số 33.33 trong bảng có ý nghĩa gì?",
+      "options": [
+        "A. Tỷ lệ bệnh nhân giai đoạn b trong số các bệnh nhân u loét",
+        "B. Tỷ lệ u loét trong số các bệnh nhân giai đoạn b",
+        "C. Tỷ lệ bệnh nhân vừa ở giai đoạn b vừa có u loét trong tổng số bệnh nhân nghiên cứu",
+        "D. Tỷ lệ bệnh nhân u loét trong tổng số bệnh nhân nghiên cứu"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Tỷ lệ bệnh nhân giai đoạn b trong số các bệnh nhân u loét",
+      "hint": "Gợi ý: Trong mỗi ô 4 dòng của bảng tab Stata, dòng thứ 4 là phần trăm theo cột (Col %).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong mỗi ô 4 dòng của bảng tab Stata, dòng thứ 4 là phần trăm theo cột (Col %). Kiểm tra phép tính: 8 / 24 × 100% = 33.33% (với 24 là tổng cột u loét). Vì mẫu số là tổng số bệnh nhân u loét, 33.33% chính là tỷ lệ bệnh nhân ở giai đoạn b trong nhóm bệnh nhân u loét.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì tỷ lệ u loét trong số bệnh nhân giai đoạn b là phần trăm theo hàng (dòng 3): 8 / 31 × 100% = 25.81%. C sai vì tỷ lệ ô trên tổng chung (cell %) là 8 / 80 × 100% = 10.00%. D sai vì tỷ lệ u loét trong toàn nghiên cứu là 24 / 80 × 100% = 30.00%.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nDiễn đạt chuẩn xác lại các phương án và bổ sung phương án D bị khuyết trong bản review K118; đáp án SV khoanh A là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_114",
+      "num": 114,
+      "part": "Phần VI",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 114 (Rv-THUD-K118-SVTN • Câu 31). Đếm số bệnh nhân nam trên 60 tuổi và bệnh nhân nữ trên 55 tuổi (biết biến gioi kiểu số numeric: 1 = Nam, 0 = Nữ):",
+      "options": [
+        "A. count if (gioi == 1 & tuoi > 60) | (gioi == 0 & tuoi > 55)",
+        "B. count if (gioi == \"1\" & tuoi > 60) | (gioi == \"0\" & tuoi > 55)",
+        "C. count if (gioi == 1 & tuoi > 60) & (gioi == 0 & tuoi > 55)",
+        "D. count if (gioi == \"1\" & tuoi > 60) & (gioi == \"0\" & tuoi > 55)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if (gioi == 1 & tuoi > 60) | (gioi == 0 & tuoi > 55)",
+      "hint": "Gợi ý: Với biến gioi là kiểu số (numeric), các giá trị 1 và 0 viết trực tiếp không cần dấu ngoặc kép.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVới biến gioi là kiểu số (numeric), các giá trị 1 và 0 viết trực tiếp không cần dấu ngoặc kép. Để đếm gộp hai nhóm đối tượng rời nhau (nam > 60 tuổi và nữ > 55 tuổi), bắt buộc nối hai cụm điều kiện bằng toán tử HOẶC (|).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai khi gioi là kiểu số (báo lỗi type mismatch); tuy nhiên B sẽ là đáp án ĐÚNG nếu đề quy định biến gioi thuộc kiểu chuỗi (string). C và D đều sai vì dùng toán tử VÀ (&) nối hai nhóm giới tính xung khắc nhau, dẫn đến kết quả luôn bằng 0.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLƯU Ý ĐỀ GỐC K118: Bản review K118 không ghi rõ kiểu dữ liệu của biến gioi (numeric hay string). Hiệu đính ghi rõ '(gioi kiểu số numeric: 1 = Nam, 0 = Nữ)' để phương án A (SV khoanh A) là đáp án đúng duy nhất; nếu đề thi thật quy định gioi là kiểu string (như Câu 5 đề K119) thì đáp án đúng phải là B.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_115",
+      "num": 115,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 115 (Rv-THUD-K118-SVTN • Câu 32). Cho bảng chỉ số độ lệch (Skewness) và độ nhọn (Kurtosis) của các biến LDL-cholesterol (ldld0, ldld30, ldld40, ldld60). Theo quy ước chuẩn trong Stata, nhận xét nào sau đây về hình dạng đồ thị phân bố là ĐÚNG?",
+      "options": [
+        "A. Biến có Skewness > 0 và Kurtosis > 3 có đồ thị lệch phải và nhọn hơn phân bố chuẩn",
+        "B. Biến có Skewness > 0 và Kurtosis < 3 có đồ thị lệch trái và nhọn hơn phân bố chuẩn",
+        "C. Biến có Skewness < 0 và Kurtosis > 3 có đồ thị lệch phải và bẹt hơn phân bố chuẩn",
+        "D. Biến có Skewness < 0 và Kurtosis < 3 có đồ thị đối xứng và nhọn hơn phân bố chuẩn"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Biến có Skewness > 0 và Kurtosis > 3 có đồ thị lệch phải và nhọn hơn phân bố chuẩn",
+      "hint": "Gợi ý: Trong Stata, phân bố chuẩn lý tưởng có Skewness = 0 và Kurtosis = 3.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata, phân bố chuẩn lý tưởng có Skewness = 0 và Kurtosis = 3. Khi Skewness > 0, phân bố lệch phải (đuôi kéo dài về phía giá trị lớn); khi Skewness < 0, phân bố lệch trái. Khi Kurtosis > 3, đỉnh đồ thị nhọn hơn chuẩn (leptokurtic); khi Kurtosis < 3, đỉnh đồ thị bẹt hơn chuẩn (platykurtic).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai cả hai vế: Skewness > 0 là lệch phải (không phải lệch trái) và Kurtosis < 3 là bẹt hơn chuẩn (không phải nhọn). C sai cả hai vế: Skewness < 0 là lệch trái và Kurtosis > 3 là nhọn hơn chuẩn. D sai vì Skewness < 0 là lệch trái (chỉ đối xứng khi Skewness ≈ 0) và Kurtosis < 3 là bẹt hơn chuẩn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nBản review K118 chỉ ghi tóm tắt dạng bài ('Cho bảng có gt sk và kur của các biến ldld0, ldld30, ldld40 và ldld60, chọn đáp án đúng'). Đã chuẩn hóa thành câu hỏi trắc nghiệm hoàn chỉnh kiểm tra đúng quy tắc đọc Skewness và Kurtosis trong Stata.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_116",
+      "num": 116,
+      "part": "Phần VI",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 116 (Rv-THUD-K118-SVTN • Câu 33). Để biết tỷ lệ điều trị đái tháo đường thường xuyên của bệnh nhân nam, ta dùng lệnh nào?",
+      "options": [
+        "A. tab gioi dtdtd, row",
+        "B. tab gioi dtdtd, col",
+        "C. tab dtdtd gioi, row",
+        "D. tab gioi dtdtd, cell"
+      ],
+      "correct_idx": 0,
+      "ans": "A. tab gioi dtdtd, row",
+      "hint": "Gợi ý: Muốn tính tỷ lệ điều trị thường xuyên trong số bệnh nhân nam, mẫu số là tổng số bệnh nhân nam (theo biến gioi).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMuốn tính tỷ lệ điều trị thường xuyên trong số bệnh nhân nam, mẫu số là tổng số bệnh nhân nam (theo biến gioi). Khi đặt gioi làm biến hàng (viết trước) và dtdtd làm biến cột (viết sau), tùy chọn row sẽ tính phần trăm theo từng hàng (tổng hàng nam = 100%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì col tính tỷ lệ nam trong số người điều trị thường xuyên. C sai vì với thứ tự tab dtdtd gioi, biến gioi nằm ở cột nên muốn tính tỷ lệ trên nhóm nam phải dùng tùy chọn col, không phải row. D sai vì cell tính tỷ lệ trên tổng số bệnh nhân toàn mẫu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nBổ sung phương án D bị khuyết ('...') thành 'tab gioi dtdtd, cell'; đáp án SV khoanh A là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_117",
+      "num": 117,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 117 (Rv-THUD-K118-SVTN • Câu 34). Để so sánh giá trị trung bình của một biến định lượng phân bố chuẩn giữa 2 nhóm độc lập (có kèm điều kiện lọc), biết phương sai của 2 nhóm là khác biệt có ý nghĩa thống kê, ta dùng cấu trúc lệnh nào trong Stata?",
+      "options": [
+        "A. ttest var if ..., by(groupvar)",
+        "B. ttest var if ..., by(groupvar) unequal",
+        "C. ttest var1 = var2 if ..., unequal",
+        "D. sdtest var if ..., by(groupvar) unequal"
+      ],
+      "correct_idx": 1,
+      "ans": "B. ttest var if ..., by(groupvar) unequal",
+      "hint": "Gợi ý: Khi so sánh trung bình 2 mẫu độc lập có phân bố chuẩn nhưng phương sai 2 nhóm khác nhau (kiểm định sdtest có p < 0.05), ta phải dùng kiểm định t với tùy chọn unequal (xấp xỉ bậc tự do Satterthwaite): ttest var if <đ…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi so sánh trung bình 2 mẫu độc lập có phân bố chuẩn nhưng phương sai 2 nhóm khác nhau (kiểm định sdtest có p < 0.05), ta phải dùng kiểm định t với tùy chọn unequal (xấp xỉ bậc tự do Satterthwaite): ttest var if <điều kiện>, by(groupvar) unequal.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì không có tùy chọn unequal, Stata mặc định giả định phương sai 2 nhóm bằng nhau (A chỉ đúng khi kiểm định sdtest cho thấy phương sai 2 nhóm như nhau, p ≥ 0.05). C sai vì ttest var1 = var2 là cú pháp kiểm định t ghép cặp, không có tùy chọn unequal. D sai vì sdtest là lệnh kiểm định so sánh phương sai, không phải so sánh trung bình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính lỗi chính tả đề gốc ('thương sai' → 'phương sai') và hoàn thiện đầy đủ 4 phương án trắc nghiệm (bổ sung C, D bị khuyết); đáp án SV khoanh B là chính xác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_118",
+      "num": 118,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 118 (Rv-THUD-K118-SVTN • Câu 35). Cho 3 bảng kết quả so sánh ceasau theo gioi: (1) sdtest ceasau, by(gioi): nữ (Obs = 35, Mean = 2.103714, Std. Err. = 0.2477343, Std. Dev. = 1.465616), nam (Obs = 45, Mean = 2.732667, Std. Err. = 0.3861647, Std. Dev. = 2.590472), f = 0.3201, Ha: ratio != 1 có 2*Pr(F < f) = 0.0009; (2) Two-sample t test with equal variances: Pr(|T| > |t|) = 0.2028; (3) Two-sample t test with unequal variances: diff = -0.6289524, t = -1.3709, df = 71.9077, Pr(T < t) = 0.0873, Pr(|T| > |t|) = 0.1747, Pr(T > t) = 0.9127. Nhận định nào sau đây là ĐÚNG về bảng cần chọn, trung bình ± độ lệch chuẩn của nữ và kết luận kiểm định 2 phía (độ tin cậy 95%)?",
+      "options": [
+        "A. Chọn bảng (2), trung bình ± độ lệch chuẩn của nữ là 2.103714 ± 0.2477343, hai giới như nhau với p = 0.2028",
+        "B. Chọn bảng (3), trung bình ± độ lệch chuẩn của nữ là 2.103714 ± 1.465616, hai giới như nhau với p = 0.1747",
+        "C. Chọn bảng (3), trung bình ± độ lệch chuẩn của nữ là 2.103714 ± 1.465616, hai giới khác nhau với p = 0.0009",
+        "D. Chọn bảng (2), trung bình ± độ lệch chuẩn của nữ là 2.103714 ± 1.465616, hai giới như nhau với p = 0.0873"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Chọn bảng (3), trung bình ± độ lệch chuẩn của nữ là 2.103714 ± 1.465616, hai giới như nhau với p = 0.1747",
+      "hint": "Gợi ý: Bước 1: Đọc bảng (1) sdtest thấy p kiểm định 2 phía = 2*Pr(F < f) = 0.0009 < 0.05 → bác bỏ H₀, kết luận phương sai 2 nhóm KHÁC NHAU → bắt buộc chọn bảng (3) Two-sample t test with unequal variances.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBước 1: Đọc bảng (1) sdtest thấy p kiểm định 2 phía = 2*Pr(F < f) = 0.0009 < 0.05 → bác bỏ H₀, kết luận phương sai 2 nhóm KHÁC NHAU → bắt buộc chọn bảng (3) Two-sample t test with unequal variances. Bước 2: Trung bình ± độ lệch chuẩn (Mean ± Std. Dev.) của nữ là 2.103714 ± 1.465616. Bước 3: Kiểm định 2 phía ở bảng (3) có p = Pr(|T| > |t|) = 0.1747 > 0.05 → chưa có sự khác biệt có ý nghĩa thống kê giữa 2 giới ở độ tin cậy 95%.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì chọn nhầm bảng (2) equal variances và lấy nhầm Std. Err. (0.2477343) thay vì Std. Dev. (1.465616). C sai vì lấy nhầm p = 0.0009 của bảng sdtest (kiểm định phương sai) để kết luận cho trung bình. D sai vì chọn nhầm bảng (2) và lấy nhầm p = 0.0873 (kiểm định 1 phía ở bảng 3).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ghi chú dạng bài Câu 12 K118 thành câu hỏi trắc nghiệm 4 phương án hoàn chỉnh giữ nguyên toàn bộ số liệu thực tế từ 3 bảng Stata trong đề gốc.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_119",
+      "num": 119,
+      "part": "Phần VI",
+      "topic": "Tương quan & Hồi quy Tuyến tính (regress, R², hệ số & khoảng tin cậy)",
+      "q": "Câu 119 (Rv-THUD-K118-SVTN • Câu 36). Cho bảng kết quả regress cannang chieucao: Obs = 160, F(1, 158) = 39.59, Prob > F = 0.0000, R-squared = 0.2004, Adj R-squared = 0.1953, Root MSE = 9.1187; chieucao (Coef. = 0.65301, Std. Err. = 0.103778, t = 6.29, P>|t| = 0.000); _cons (Coef. = -47.72627, Std. Err. = 16.05962, t = -2.97, P>|t| = 0.003). Nhận xét nào sau đây đúng?",
+      "options": [
+        "A. Có mối tương quan tuyến tính giữa cannang và chieucao, phương trình thể hiện mối tương quan tuyến tính là cannang = -47.72627 + 0.65301 × chieucao",
+        "B. Không có mối tương quan giữa cannang và chieucao nên không có phương trình hồi quy tuyến tính",
+        "C. Có mối tương quan tuyến tính giữa cannang và chieucao, phương trình thể hiện mối tương quan tuyến tính là chieucao = -47.72627 + 0.65301 × cannang",
+        "D. Có mối tương quan tuyến tính giữa cannang và chieucao, phương trình thể hiện mối tương quan tuyến tính là cannang = 0.65301 - 47.72627 × chieucao"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Có mối tương quan tuyến tính giữa cannang và chieucao, phương trình thể hiện mối tương quan tuyến tính là cannang = -47.72627 + 0.65301 × chieucao",
+      "hint": "Gợi ý: Bảng hồi quy cho Prob > F = 0.0000 < 0.001 (và P>|t| của chieucao = 0.000), chứng tỏ có mối tương quan tuyến tính có ý nghĩa thống kê giữa cân nặng và chiều cao (dù mức độ tương quan yếu/trung bình với R² = 0.2004 →…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBảng hồi quy cho Prob > F = 0.0000 < 0.001 (và P>|t| của chieucao = 0.000), chứng tỏ có mối tương quan tuyến tính có ý nghĩa thống kê giữa cân nặng và chiều cao (dù mức độ tương quan yếu/trung bình với R² = 0.2004 → r = √0.2004 ≈ 0.448). Trong lệnh regress y x (regress cannang chieucao) và tiêu đề góc trên bên trái bảng hệ số (cannang), biến phụ thuộc y = cannang, biến độc lập x = chieucao, hệ số chặn _cons = -47.72627 và hệ số góc = 0.65301 → cannang = -47.72627 + 0.65301 × chieucao.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì Prob > F = 0.0000 < 0.05 (có mối tương quan tuyến tính có ý nghĩa thống kê). C sai (SV khoanh nhầm) vì đảo ngược hoàn toàn biến phụ thuộc y và biến độc lập x; C chỉ đúng nếu lệnh chạy là regress chieucao cannang với cùng các hệ số đó. D sai vì đổi chỗ hệ số chặn (_cons = -47.72627) và hệ số góc (0.65301).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI KHOANH NHẦM CỦA SV: SV khoanh NHẦM C (đảo ngược biến phụ thuộc y và biến độc lập x!). Trong lệnh 'regress cannang chieucao' và ô góc trên trái của bảng hệ số ghi 'cannang', biến phụ thuộc y là cannang và biến độc lập x là chieucao. Đáp án đúng duy nhất là A!",
+      "is_trap": true,
+      "trap_note": "ĐÍNH CHÍNH LỖI KHOANH NHẦM CỦA SV: SV khoanh NHẦM C (đảo ngược biến phụ thuộc y và biến độc lập x!). Trong lệnh 'regress cannang chieucao' và ô góc trên trái của bảng hệ số ghi 'cannang', biến phụ thuộc y là cannang và biến độc lập x là chieucao. Đáp án đúng d…"
+    },
+    {
+      "id": "q_120",
+      "num": 120,
+      "part": "Phần VI",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 120 (Rv-THUD-K118-SVTN • Câu 37). Cho bảng tần số tab ceasau (Total = 24): 0.23 (Cum 4.17%), 0.37 (8.33%), 0.41 (12.50%), 0.6 (16.67%), 0.7 (Freq = 1, Percent = 4.17%, Cum = 20.83%), 1.2 (25.00%), 1.5 (29.17%), 2.1 (33.33%), 2.12 (37.50%), 2.23 (41.67%), 2.5 (45.83%), 2.9 (50.00%), 3.02 (54.17%), 3.1 (58.33%), 3.62 (62.50%), 3.73 (70.83%), ..., 9.1 (100.00%). Chọn nhận định ĐÚNG:",
+      "options": [
+        "A. Tỷ lệ bệnh nhân có ceasau = 0.7 là 1%",
+        "B. Tỷ lệ bệnh nhân có ceasau trên 2 là 66.67%",
+        "C. Tỷ lệ bệnh nhân có ceasau dưới 3.5 là 58.33%",
+        "D. Tỷ lệ bệnh nhân có ceasau trên 2.6 là 50%"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Tỷ lệ bệnh nhân có ceasau dưới 3.5 là 58.33%",
+      "hint": "Gợi ý: Các giá trị ceasau nhỏ hơn 3.5 kéo dài từ 0.23 đến 3.1 (vì mức kế tiếp là 3.62 > 3.5).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCác giá trị ceasau nhỏ hơn 3.5 kéo dài từ 0.23 đến 3.1 (vì mức kế tiếp là 3.62 > 3.5). Đọc trực tiếp cột cộng dồn (Cum.) tại dòng 3.1 ta được chính xác 58.33% (14/24 bệnh nhân). Do đó C là nhận định đúng duy nhất trong 4 phương án.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì tại ceasau = 0.7 có Freq = 1 bệnh nhân, tương ứng Percent = 1/24 = 4.17% (không phải 1%; người ra đề/SV nhầm tần số Freq = 1 thành 1%). B sai vì các mức ceasau > 2 bắt đầu từ 2.1 trở lên (tức loại các mức ≤ 1.5 có Cum = 29.17%), nên tỷ lệ đúng là 100% - 29.17% = 70.83% (17/24 BN); con số 66.67% = 100% - 33.33% là tỷ lệ của ceasau > 2.1 (SV khoanh B nhưng không nhận ra A và D cũng sai). D sai vì các mức ceasau > 2.6 bắt đầu từ 2.9 trở lên (loại các mức ≤ 2.5 có Cum = 45.83%), nên tỷ lệ đúng là 100% - 45.83% = 54.17% (13/24 BN); con số 50% = 100% - 50.00% là tỷ lệ của ceasau > 2.9.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLỖI ĐỀ GỐC NGHIÊM TRỌNG (3/4 ĐÁP ÁN ĐỀU SAI): Đề gốc hỏi 'Chọn câu sai' và SV khoanh B, nhưng tính toán chính xác trên bảng (Total = 24) cho thấy CẢ A (4.17% ≠ 1%), B (100% - 29.17% = 70.83% ≠ 66.67%) VÀ D (100% - 45.83% = 54.17% ≠ 50%) ĐỀU SAI; duy nhất chỉ có C là ĐÚNG (58.33%)! Hiệu đính yêu cầu câu hỏi từ 'Chọn câu sai' thành 'Chọn nhận định ĐÚNG' để giữ nguyên vẹn cả 4 phương án gốc và chỉ có duy nhất 1 đáp án đúng là C (hoặc nếu giữ 'Chọn câu sai' với đáp án B thì phải sửa A thành 4.17% và D thành 54.17%).",
+      "is_trap": true,
+      "trap_note": "LỖI ĐỀ GỐC NGHIÊM TRỌNG (3/4 ĐÁP ÁN ĐỀU SAI): Đề gốc hỏi 'Chọn câu sai' và SV khoanh B, nhưng tính toán chính xác trên bảng (Total = 24) cho thấy CẢ A (4.17% ≠ 1%), B (100% - 29.17% = 70.83% ≠ 66.67%) VÀ D (100% - 45.83% = 54.17% ≠ 50%) ĐỀU SAI; duy nhất chỉ c…"
+    },
+    {
+      "id": "q_121",
+      "num": 121,
+      "part": "Phần VI",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 121 (Rv-THUD-K118-SVTN • Câu 38). Cho bảng Two-sample t test with equal variances so sánh chiều cao giữa nữ (Obs = 126, Mean = 152.381, Std. Dev. = 5.776999) và nam (Obs = 34, Mean = 162.7941, Std. Dev. = 4.422939); diff = mean(nu) - mean(nam) = -10.41317, t = -9.7583, df = 158; Ha: diff < 0 có Pr(T < t) = 0.0000; Ha: diff != 0 có Pr(|T| > |t|) = 0.0000; Ha: diff > 0 có Pr(T > t) = 1.0000. Với yêu cầu kiểm định 2 phía, chọn đáp án đúng nhất:",
+      "options": [
+        "A. Với độ tin cậy 99%, chiều cao của nam và nữ là như nhau, p = 0.0000",
+        "B. Với độ tin cậy 99%, chiều cao của nam thực sự cao hơn nữ, p = 0.0000",
+        "C. Với độ tin cậy 99%, chiều cao của nam và nữ khác nhau có ý nghĩa thống kê, p = 0.0000",
+        "D. Với độ tin cậy 99%, chiều cao của nữ thực sự cao hơn nam, p = 1.0000"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Với độ tin cậy 99%, chiều cao của nam và nữ khác nhau có ý nghĩa thống kê, p = 0.0000",
+      "hint": "Gợi ý: Đề bài yêu cầu đọc kết quả KIỂM ĐỊNH 2 PHÍA (Ha: diff != 0).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐề bài yêu cầu đọc kết quả KIỂM ĐỊNH 2 PHÍA (Ha: diff != 0). Bảng cho Pr(|T| > |t|) = 0.0000 < 0.01 (mức ý nghĩa α = 1%, độ tin cậy 99%), do đó bác bỏ H₀ và kết luận chiều cao trung bình của nam và nữ KHÁC NHAU có ý nghĩa thống kê với độ tin cậy 99%, p = 0.0000.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì p = 0.0000 < 0.01 phải bác bỏ giả thuyết 'như nhau'. B là kết luận của KIỂM ĐỊNH 1 PHÍA (Ha: diff < 0, tức mean(nu) < mean(nam) hay nam thực sự cao hơn nữ, Pr(T < t) = 0.0000); B chỉ là đáp án đúng nhất khi đề yêu cầu kiểm định 1 phía. D sai vì p = 1.0000 > 0.01 (đuôi ngược Ha: diff > 0), không thể kết luận nữ cao hơn nam.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nBản review K118 (ghi chú cuối trang 5) chỉ nêu ví dụ phương án A và B, khuyết C và D. Đã bổ sung đầy đủ phương án C (đáp án chuẩn cho kiểm định 2 phía) và phương án nhiễu D.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_122",
+      "num": 122,
+      "part": "Phần VII",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 122 (Giữa kỳ K120 - MCQ • Câu 1). Để tính tỷ lệ (%) của những người dưới 60 tuổi trong Stata, ta dùng lệnh nào sau đây?",
+      "options": [
+        "A. tab1",
+        "B. sum",
+        "C. egen",
+        "D. gen"
+      ],
+      "correct_idx": 0,
+      "ans": "A. tab1",
+      "hint": "Gợi ý: Lệnh tab1 (viết tắt của tabulate one-way) dùng để lập bảng phân bố tần số (Freq.), tỷ lệ phần trăm (Percent) và tỷ lệ phần trăm tích lũy (Cum.) cho từng biến định tính hoặc biến rời rạc.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh tab1 (viết tắt của tabulate one-way) dùng để lập bảng phân bố tần số (Freq.), tỷ lệ phần trăm (Percent) và tỷ lệ phần trăm tích lũy (Cum.) cho từng biến định tính hoặc biến rời rạc. Khi chạy tab1 tuoi (hoặc tạo biến nhị phân nhóm tuổi < 60 rồi chạy tab1), ta đọc trực tiếp tỷ lệ phần trăm những người dưới 60 tuổi từ cột Cum. (tại giá trị tuổi lớn nhất nhỏ hơn 60) hoặc cột Percent của nhóm < 60 tuổi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB (sum / summarize) sai vì chỉ tính các tham số mô tả biến định lượng (số quan sát, trung bình, độ lệch chuẩn, min, max), không xuất tỷ lệ phần trăm; đúng khi đề yêu cầu mô tả trung bình, độ lệch chuẩn của biến định lượng. C (egen) sai vì dùng để tạo biến mới bằng các hàm mở rộng theo hàng/cột (rowmax, rowmean, total...); đúng khi cần tạo biến tổng hợp như điểm cao nhất trong nhiều lần thi. D (gen / generate) sai vì dùng để tạo biến mới theo biểu thức toán học; đúng khi đề yêu cầu tạo biến mới (ví dụ gen nhomtuoi = tuoi < 60).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã sửa lỗi đánh chữ cái bị lệch trong PDF gốc (bản gốc in '. Tab1', rồi đánh nhầm Sum là A, Egen là B, gen là C) và chuẩn hóa tên lệnh Stata về chữ thường (tab1, sum, egen, gen).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_123",
+      "num": 123,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 123 (Giữa kỳ K120 - MCQ • Câu 2). Lệnh `list HOTEN GIOI if chl >= 7.5 | hba1c >= 6.5` trong Stata có ý nghĩa gì?",
+      "options": [
+        "A. Hiển thị họ tên những bệnh nhân có chl < 7.5 và hba1c < 6.5",
+        "B. Hiển thị họ tên những bệnh nhân có chl ≥ 7.5 và hba1c ≥ 6.5",
+        "C. Hiển thị họ tên, giới những bệnh nhân có chl ≥ 7.5 hoặc hba1c ≥ 6.5",
+        "D. Hiển thị họ tên, giới những bệnh nhân có chl < 7.5 hoặc hba1c < 6.5"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Hiển thị họ tên, giới những bệnh nhân có chl ≥ 7.5 hoặc hba1c ≥ 6.5",
+      "hint": "Gợi ý: Lệnh `list HOTEN GIOI` yêu cầu Stata liệt kê giá trị của hai biến là `HOTEN` (họ tên) và `GIOI` (giới tính).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `list HOTEN GIOI` yêu cầu Stata liệt kê giá trị của hai biến là `HOTEN` (họ tên) và `GIOI` (giới tính). Mệnh đề điều kiện `if chl >= 7.5 | hba1c >= 6.5` sử dụng toán tử so sánh `>=` (lớn hơn hoặc bằng) kết hợp với toán tử logic `|` (HOẶC - OR), do đó lọc ra các bệnh nhân thỏa mãn ít nhất một trong hai điều kiện: chl ≥ 7.5 hoặc hba1c ≥ 6.5.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cả 3 điểm: thiếu biến GIOI, ngược dấu so sánh (< thay vì ≥) và nhầm toán tử logic (và thay vì hoặc); đúng với lệnh `list HOTEN if chl < 7.5 & hba1c < 6.5`. B sai vì thiếu biến GIOI và nhầm toán tử `|` thành `&` (và); đúng với lệnh `list HOTEN if chl >= 7.5 & hba1c >= 6.5`. D sai vì đảo ngược dấu so sánh thành `<`; đúng với lệnh `list HOTEN GIOI if chl < 7.5 | hba1c < 6.5`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ký hiệu toán tử Stata `>=` trong câu lệnh và giữ nguyên nội dung câu hỏi gốc.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_124",
+      "num": 124,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 124 (Giữa kỳ K120 - MCQ • Câu 3). Để hiển thị tần số và tỷ lệ bệnh nhân nam, nữ của nhóm không phù và có phù, ta dùng lệnh nào sau đây?",
+      "options": [
+        "A. tab gioi phu, row",
+        "B. tab gioi phu, col",
+        "C. tab gioi phu, cell",
+        "D. tab phu gioi, col"
+      ],
+      "correct_idx": 1,
+      "ans": "B. tab gioi phu, col",
+      "hint": "Gợi ý: Cụm từ 'tỷ lệ bệnh nhân nam, nữ của nhóm không phù và có phù' xác định mẫu số (tổng 100%) nằm ở từng nhóm phù (`phu`: không phù = 100%, có phù = 100%).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCụm từ 'tỷ lệ bệnh nhân nam, nữ của nhóm không phù và có phù' xác định mẫu số (tổng 100%) nằm ở từng nhóm phù (`phu`: không phù = 100%, có phù = 100%). Trong câu lệnh `tab gioi phu`, biến thứ nhất (`gioi`) xếp theo hàng và biến thứ hai (`phu`) xếp theo cột. Để tính tỷ lệ % theo tổng từng cột `phu`, ta bắt buộc dùng tùy chọn `col` → `tab gioi phu, col`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (`tab gioi phu, row`) sai vì `row` tính % theo tổng hàng `gioi` (cho ra tỷ lệ có phù/không phù trong nhóm nam và trong nhóm nữ); đúng khi đề hỏi 'tỷ lệ phù của bệnh nhân nam, nữ'. C (`tab gioi phu, cell`) sai vì `cell` tính % trên tổng cỡ mẫu chung N; đúng khi đề hỏi tỷ lệ kết hợp trên toàn bộ mẫu nghiên cứu. D (`tab phu gioi, col`) sai vì khi đảo `gioi` ra cột mà dùng `col`, tổng 100% lại tính theo `gioi` (giống A); muốn đúng khi viết `tab phu gioi` thì phải dùng tùy chọn `row` (`tab phu gioi, row`).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa chữ thường cho lệnh `tab` trong Stata (bản PDF viết hoa chữ cái đầu `Tab`).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_125",
+      "num": 125,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 125 (Giữa kỳ K120 - Thực hành ungthu.dta • Câu 4). Phần 2 - Câu 1 (Thực hành `ungthu.dta`): Để tính số lượng những bệnh nhân nữ (`gioi`: 0 = Nữ, 1 = Nam), có `cea` âm tính (`cea`: 0 = âm tính, 1 = dương tính) và độ xâm lấn T3 hoặc T4 (`doxamlan`: 1 = T1, 2 = T2, 3 = T3, 4 = T4), câu lệnh Stata nào sau đây là chính xác nhất?",
+      "options": [
+        "A. count if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+        "B. count if gioi == 0 & cea == 0 & doxamlan == 3 | doxamlan == 4",
+        "C. count if gioi == 0 & cea == 0 & doxamlan == 3 & doxamlan == 4",
+        "D. count if gioi = 0 & cea = 0 & (doxamlan = 3 | doxamlan = 4)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+      "hint": "Gợi ý: Lệnh `count if` đếm số bản ghi thỏa mãn điều kiện.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `count if` đếm số bản ghi thỏa mãn điều kiện. Khi kết hợp phép VÀ (`&`) với phép HOẶC (`|`), bắt buộc phải đặt dấu ngoặc đơn `(doxamlan == 3 | doxamlan == 4)` vì trong Stata toán tử `&` có độ ưu tiên cao hơn `|`. Sau khi chạy lệnh trên `ungthu.dta`, Stata trả về trực tiếp một số nguyên duy nhất trên màn hình kết quả — điền đúng con số đó vào ô đáp án trên máy thi. (Có thể viết tương đương: `count if gioi == 0 & cea == 0 & inlist(doxamlan, 3, 4)`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai nghiêm trọng vì thiếu dấu ngoặc đơn: Stata sẽ hiểu là `(gioi == 0 & cea == 0 & doxamlan == 3) | (doxamlan == 4)`, dẫn đến đếm thừa toàn bộ bệnh nhân T4 kể cả nam và cea dương tính. C sai vì một bệnh nhân không thể đồng thời có độ xâm lấn vừa là T3 vừa là T4 nên kết quả luôn bằng 0. D sai cú pháp Stata vì toán tử so sánh bằng phải là hai dấu bằng (`==`), còn một dấu bằng (`=`) là phép gán.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi câu lệnh Stata chuẩn vì file nhị phân `ungthu.dta` không đính kèm trong PDF. Số liệu cụ thể cần chạy trực tiếp câu lệnh này trên file `ungthu.dta` (luôn kiểm tra lại mã hóa thực tế bằng `codebook gioi cea doxamlan` hoặc `tab doxamlan, nol`).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_126",
+      "num": 126,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 126 (Giữa kỳ K120 - Thực hành ungthu.dta • Câu 5). Phần 2 - Câu 2 (Thực hành `ungthu.dta`): Ở những bệnh nhân nữ (`gioi == 0`), để kiểm định bằng `bitest` xem tỷ lệ `cea` dương tính (`cea`: 1 = dương tính, 0 = âm tính) có bằng 60% hay không (kiểm định 1 phía), câu lệnh Stata nào sau đây là đúng?",
+      "options": [
+        "A. bitest cea = 0.6 if gioi == 0",
+        "B. bitest cea == 0.6 if gioi == 0",
+        "C. bitest cea == 60 if gioi == 0",
+        "D. prtest cea == 0.6 if gioi == 0"
+      ],
+      "correct_idx": 1,
+      "ans": "B. bitest cea == 0.6 if gioi == 0",
+      "hint": "Gợi ý: Cú pháp chuẩn của kiểm định nhị thức chính xác là `bitest tenbien == ty_le_ly_thuyet if dieu_kien`, trong đó tỷ lệ lý thuyết phải viết dưới dạng số thập phân từ 0 đến 1 (`0.6` thay vì `60`) và sử dụng hai dấu bằng `==`.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCú pháp chuẩn của kiểm định nhị thức chính xác là `bitest tenbien == ty_le_ly_thuyet if dieu_kien`, trong đó tỷ lệ lý thuyết phải viết dưới dạng số thập phân từ 0 đến 1 (`0.6` thay vì `60`) và sử dụng hai dấu bằng `==`. Cách đọc kết quả trên màn hình Stata để điền vào máy thi: (1) Số BN nữ có cea dương tính: đọc giá trị cột `Observed k` (trên tổng số nữ ở cột `N`); (2) Tỷ lệ phần trăm nữ có cea dương tính: lấy `(Observed k / N) × 100%` (hoặc kiểm tra nhanh bằng `tab cea if gioi == 0`); (3) Giá trị p-value kiểm định 1 phía: nếu tỷ lệ quan sát `k/N > 0.6` thì đọc dòng `Ha: p > 0.6` → `Pr(k >= ...)`, nếu `k/N < 0.6` thì đọc dòng `Ha: p < 0.6` → `Pr(k <= ...)`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cú pháp vì lệnh `bitest` yêu cầu hai dấu bằng `==` (khác với `prtest` chấp nhận một dấu `=` hoặc `==`). C sai vì tỷ lệ so sánh trong `bitest` phải nằm trong khoảng [0, 1] (`0.6`), nhập `60` sẽ báo lỗi `invalid syntax` hoặc `out of range`. D sai yêu cầu đề bài vì đề chỉ định rõ kiểm định bằng `bitest` (kiểm định nhị thức chính xác), không phải `prtest` (kiểm định Z xấp xỉ chuẩn cho tỷ lệ); D chỉ đúng khi đề yêu cầu dùng `prtest`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi câu lệnh Stata chuẩn. Số liệu cụ thể (số BN nữ có cea dương tính, tỷ lệ %, p-value 1 phía) cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_127",
+      "num": 127,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 127 (Giữa kỳ K120 - Thực hành ungthu.dta • Câu 6). Phần 2 - Câu 3 (Thực hành `ungthu.dta`): Nghiên cứu trên những bệnh nhân nữ (`gioi == 0`), để so sánh trung bình kích thước khối u (`kthuocu`) giữa 2 nhóm u dạng sùi (`dangu == 1`) và u dạng loét (`dangu == 2`) với kiểm định 1 phía, bộ câu lệnh Stata nào sau đây là chuẩn xác nhất?",
+      "options": [
+        "A. ttest kthuocu if gioi == 0, by(dangu)",
+        "B. sdtest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu) rồi chạy ttest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu) [thêm unequal nếu p của sdtest < 0.05]",
+        "C. ttest kthuocu if gioi == 0 & dangu == 1 & dangu == 2, by(dangu)",
+        "D. oneway kthuocu dangu if gioi == 0"
+      ],
+      "correct_idx": 1,
+      "ans": "B. sdtest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu) rồi chạy ttest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu) [thêm unequal nếu p của sdtest < 0.05]",
+      "hint": "Gợi ý: Vì biến `dangu` trong `ungthu.dta` có 3 nhóm (1 = sùi, 2 = loét, 3 = thâm nhiễm), ta PHẢI lọc đúng 2 nhóm `dangu == 1 | dangu == 2` (hoặc `dangu != 3`), đồng thời đặt trong ngoặc đơn khi kết hợp với `gioi == 0`.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVì biến `dangu` trong `ungthu.dta` có 3 nhóm (1 = sùi, 2 = loét, 3 = thâm nhiễm), ta PHẢI lọc đúng 2 nhóm `dangu == 1 | dangu == 2` (hoặc `dangu != 3`), đồng thời đặt trong ngoặc đơn khi kết hợp với `gioi == 0`. Quy trình chuẩn: Bước 1 chạy `sdtest` để kiểm định phương sai 2 nhóm (đọc `2*Pr(F < f)` hoặc `2*Pr(F > f)` ở cột `Ha: ratio != 1`). Bước 2 chạy `ttest` không có `unequal` nếu p của `sdtest` ≥ 0.05, hoặc thêm tùy chọn `unequal` nếu p của `sdtest` < 0.05. Cách đọc màn hình Stata để điền máy: (1) TB nhóm sùi và TB nhóm loét đọc ở cột `Mean` tương ứng từng dòng; (2) Số BN nữ có u dạng sùi đọc ở cột `Obs` dòng sùi; (3) Giá trị p-value 1 phía đọc ở `Ha: diff > 0` (`Pr(T > t)`) nếu `diff > 0`, hoặc `Ha: diff < 0` (`Pr(T < t)`) nếu `diff < 0`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì không lọc bỏ nhóm `dangu == 3` (thâm nhiễm), khiến `by(dangu)` có 3 nhóm và Stata báo lỗi `more than 2 groups found, only 2 allowed`. C sai logic điều kiện vì dùng `dangu == 1 & dangu == 2` (tập rỗng, 0 quan sát). D (`oneway`) dùng cho phân tích phương sai ANOVA so sánh từ 3 nhóm trở lên (sùi, loét, thâm nhiễm cùng lúc), không cho kiểm định t 1 phía giữa riêng 2 nhóm sùi và loét.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi quy trình lệnh Stata chuẩn. Số liệu cụ thể (trung bình nhóm sùi, trung bình nhóm loét, số BN u dạng sùi, p-value 1 phía) cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_128",
+      "num": 128,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 128 (Giữa kỳ K120 - Thực hành ungthu.dta • Câu 7). Phần 2 - Câu 4 (Thực hành `ungthu.dta`): Để cho biết số bệnh nhân nam giới (`gioi == 1`) trên 60 tuổi (`tuoi > 60`) có ung thư đại tràng xuống (`vitriu`: 1 = ĐT phải, 2 = ĐT ngang, 3 = ĐT xuống, 4 = ĐT sigma, 5 = trực tràng), ta dùng câu lệnh Stata nào?",
+      "options": [
+        "A. count if gioi == 1 & tuoi >= 60 & vitriu == 3",
+        "B. count if gioi == 1 & tuoi > 60 & vitriu == 3",
+        "C. count if gioi == 1 | tuoi > 60 | vitriu == 3",
+        "D. count if gioi == 1 & tuoi > 60 & vitriu == 4"
+      ],
+      "correct_idx": 1,
+      "ans": "B. count if gioi == 1 & tuoi > 60 & vitriu == 3",
+      "hint": "Gợi ý: Cả 3 điều kiện phải thỏa mãn đồng thời nên dùng toán tử VÀ (`&`): nam giới (`gioi == 1`), trên 60 tuổi (`tuoi > 60`, không bao gồm đúng 60 tuổi), và ung thư đại tràng xuống (`vitriu == 3`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCả 3 điều kiện phải thỏa mãn đồng thời nên dùng toán tử VÀ (`&`): nam giới (`gioi == 1`), trên 60 tuổi (`tuoi > 60`, không bao gồm đúng 60 tuổi), và ung thư đại tràng xuống (`vitriu == 3`). Chạy lệnh trên `ungthu.dta` (sau khi xác nhận mã hóa biến bằng `codebook gioi vitriu`), Stata in ra một con số nguyên duy nhất để điền vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì dùng `tuoi >= 60` (từ 60 tuổi trở lên, bao gồm cả người đúng 60 tuổi); chỉ đúng khi đề hỏi 'từ 60 tuổi trở lên'. C sai vì dùng toán tử HOẶC (`|`), sẽ đếm mọi bệnh nhân chỉ cần thỏa mãn 1 trong 3 điều kiện. D sai mã vị trí u vì `vitriu == 4` là đại tràng sigma (chỉ đúng khi đề hỏi ung thư đại tràng sigma).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi câu lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_129",
+      "num": 129,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 129 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 8). Đề 1 - Câu 1 (Thực hành `ungthu.dta`): Tính số lượng những bệnh nhân nữ (`gioi == 0`), có `cea` âm tính (`cea == 0`) và độ xâm lấn T3 hoặc T4 (`doxamlan == 3` hoặc `4`). Câu lệnh Stata nào sau đây trả về kết quả đúng?",
+      "options": [
+        "A. count if gioi == 0 & cea == 0 & doxamlan == 3 | doxamlan == 4",
+        "B. count if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+        "C. tab gioi cea if doxamlan == 3 & doxamlan == 4",
+        "D. sum if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. count if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+      "hint": "Gợi ý: Lệnh `count if` kèm dấu ngoặc đơn `(doxamlan == 3 | doxamlan == 4)` đảm bảo Stata lọc đúng giao của 3 tiêu chí: nữ (`gioi == 0`), cea âm tính (`cea == 0`), và độ xâm lấn thuộc T3 hoặc T4.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `count if` kèm dấu ngoặc đơn `(doxamlan == 3 | doxamlan == 4)` đảm bảo Stata lọc đúng giao của 3 tiêu chí: nữ (`gioi == 0`), cea âm tính (`cea == 0`), và độ xâm lấn thuộc T3 hoặc T4. Khi chạy trên `ungthu.dta`, đọc ngay con số nguyên xuất hiện dưới dòng lệnh để điền vào bài thi. (Ngoài ra có thể dùng `count if gioi == 0 & cea == 0 & doxamlan >= 3 & doxamlan != .` nếu `doxamlan` chỉ có 4 mức T1–T4).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai thứ tự ưu tiên toán tử do thiếu ngoặc đơn quanh `|`, dẫn đến đếm nhầm toàn bộ bệnh nhân T4. C sai vì `doxamlan == 3 & doxamlan == 4` luôn rỗng (no observations). D sai mục đích lệnh vì `sum` (summarize) không có tên biến sẽ tóm tắt toàn bộ các biến trong bộ dữ liệu thay vì chỉ đếm nhanh số bản ghi như `count`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCâu thực hành lặp lại dạng bài K120 Phần 2 Câu 1 trên `ungthu.dta`; đã chuyển hóa thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_130",
+      "num": 130,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 130 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 9). Đề 1 - Câu 2 (Thực hành `ungthu.dta`): Ở những bệnh nhân nữ (`gioi == 0`), kiểm định bằng `bitest` xem tỷ lệ `cea` dương tính có bằng 60% không (kiểm định 1 phía). Câu lệnh Stata nào đúng?",
+      "options": [
+        "A. bitest cea == 60% if gioi == 0",
+        "B. bitest cea == 0.6, by(gioi)",
+        "C. bitest cea == 0.6 if gioi == 0",
+        "D. tab cea if gioi == 0, chi2"
+      ],
+      "correct_idx": 2,
+      "ans": "C. bitest cea == 0.6 if gioi == 0",
+      "hint": "Gợi ý: Lệnh `bitest cea == 0.6 if gioi == 0` thực hiện kiểm định nhị thức chính xác một tỷ lệ trên phân nhóm nữ (`gioi == 0`) so với tỷ lệ giả thuyết 0.6 (60%).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `bitest cea == 0.6 if gioi == 0` thực hiện kiểm định nhị thức chính xác một tỷ lệ trên phân nhóm nữ (`gioi == 0`) so với tỷ lệ giả thuyết 0.6 (60%). Trên bảng kết quả Stata: đọc `Observed k` cho số BN nữ có `cea` dương tính, tính tỷ lệ `% = (Observed k / N) × 100%`, và chọn `p-value` 1 phía tương ứng với chiều chênh lệch giữa tỷ lệ quan sát và 0.6 (`Pr(k >= ...)` nếu tỷ lệ quan sát > 60%, hoặc `Pr(k <= ...)` nếu tỷ lệ quan sát < 60%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cú pháp vì Stata không hiểu ký tự `%` trong tham số số học của `bitest`; phải viết `0.6`. B sai cú pháp vì `bitest` không hỗ trợ tùy chọn `by()`; muốn lọc nhóm nữ phải dùng mệnh đề `if gioi == 0` (hoặc tiền tố `bysort gioi: bitest cea == 0.6`). D sai vì `tab cea if gioi == 0, chi2` báo lỗi do kiểm định Khi bình phương đòi hỏi bảng 2 chiều (2 biến định tính).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (số BN nữ cea dương tính, tỷ lệ %, p-value) thành câu hỏi câu lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_131",
+      "num": 131,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 131 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 10). Đề 1 - Câu 3 (Thực hành `ungthu.dta`): Nghiên cứu trên những bệnh nhân nữ (`gioi == 0`), so sánh trung bình kích thước u (`kthuocu`) giữa nhóm có u dạng loét (`dangu == 2`) và u dạng sùi (`dangu == 1`) với kiểm định 1 phía. Quy trình câu lệnh Stata nào sau đây là đúng?",
+      "options": [
+        "A. Chạy `sdtest kthuocu if gioi == 0 & dangu != 3, by(dangu)`, sau đó chạy `ttest kthuocu if gioi == 0 & dangu != 3, by(dangu)` (thêm `unequal` nếu p của `sdtest` < 0.05)",
+        "B. Chạy `ttest kthuocu == dangu if gioi == 0`",
+        "C. Chạy `ttest kthuocu if gioi == 0 & dangu != 3, by(dangu) paired`",
+        "D. Chạy `sdtest kthuocu if gioi == 0, by(dangu)` rồi `ttest kthuocu if gioi == 0, by(dangu)`"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Chạy `sdtest kthuocu if gioi == 0 & dangu != 3, by(dangu)`, sau đó chạy `ttest kthuocu if gioi == 0 & dangu != 3, by(dangu)` (thêm `unequal` nếu p của `sdtest` < 0.05)",
+      "hint": "Gợi ý: Vì biến `dangu` gồm 3 nhóm (1 = sùi, 2 = loét, 3 = thâm nhiễm), điều kiện `dangu != 3` (lưu ý thêm `& dangu != .` nếu có giá trị khuyết, hoặc an toàn nhất là `(dangu == 1 | dangu == 2)`) giúp giữ lại đúng 2 nhóm sùi…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVì biến `dangu` gồm 3 nhóm (1 = sùi, 2 = loét, 3 = thâm nhiễm), điều kiện `dangu != 3` (lưu ý thêm `& dangu != .` nếu có giá trị khuyết, hoặc an toàn nhất là `(dangu == 1 | dangu == 2)`) giúp giữ lại đúng 2 nhóm sùi và loét. Chạy `sdtest` trước để quyết định dùng `ttest` phương sai bằng nhau (không có `unequal` khi p ≥ 0.05) hay phương sai khác nhau (thêm `unequal` khi p < 0.05). Trên bảng `ttest`: đọc `Mean` từng nhóm, `Obs` của nhóm sùi, và `p-value` 1 phía (`Ha: diff < 0` nếu `diff < 0`, hoặc `Ha: diff > 0` nếu `diff > 0`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai bản chất vì `ttest bien1 == bien2` là t-test ghép cặp so sánh 2 biến định lượng đo trên cùng đối tượng (ví dụ `ceatruoc == ceasau`), không dùng để so sánh biến định lượng theo biến phân nhóm `dangu`. C sai vì 2 nhóm sùi và loét là 2 nhóm độc lập, không phải mẫu ghép cặp (`paired` không dùng chung với `by()`). D sai vì quên lọc bỏ nhóm 3 (`dangu == 3`), Stata sẽ báo lỗi có nhiều hơn 2 nhóm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (TB nhóm sùi, TB nhóm loét, số BN nhóm sùi, p-value 1 phía) thành câu hỏi quy trình lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_132",
+      "num": 132,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 132 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 11). Đề 1 - Câu 4 (Thực hành `ungthu.dta`): Cho biết số bệnh nhân nam giới (`gioi == 1`) trên 60 tuổi (`tuoi > 60`) có ung thư đại tràng xuống (`vitriu == 3`). Câu lệnh Stata nào đúng?",
+      "options": [
+        "A. count if gioi == 1 & tuoi > 60 & vitriu == 2",
+        "B. count if gioi == 1 & tuoi >= 60 & vitriu == 3",
+        "C. count if gioi == 1 & tuoi > 60 & vitriu == 3",
+        "D. list if gioi == 1 & tuoi > 60 & vitriu == 3"
+      ],
+      "correct_idx": 2,
+      "ans": "C. count if gioi == 1 & tuoi > 60 & vitriu == 3",
+      "hint": "Gợi ý: Trong bộ dữ liệu `ungthu.dta` ĐHYHN, `vitriu` được mã hóa theo chiều giải phẫu khung đại tràng: 1 = đại tràng phải, 2 = đại tràng ngang, 3 = đại tràng xuống, 4 = đại tràng sigma, 5 = trực tràng.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bộ dữ liệu `ungthu.dta` ĐHYHN, `vitriu` được mã hóa theo chiều giải phẫu khung đại tràng: 1 = đại tràng phải, 2 = đại tràng ngang, 3 = đại tràng xuống, 4 = đại tràng sigma, 5 = trực tràng. Kết hợp 3 điều kiện đồng thời bằng `&` với `tuoi > 60` (trên 60 tuổi) trong lệnh `count if` sẽ trả về trực tiếp số lượng bệnh nhân cần tìm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai mã vị trí vì `vitriu == 2` là đại tràng ngang (đúng nếu đề hỏi ung thư đại tràng ngang). B sai mốc tuổi vì `tuoi >= 60` tính cả bệnh nhân đúng 60 tuổi (đúng nếu đề hỏi từ 60 tuổi trở lên). D (`list if ...`) chỉ liệt kê chi tiết từng dòng dữ liệu chứ không xuất trực tiếp tổng số lượng (phải tự đếm thủ công, dễ nhầm khi dữ liệu lớn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_133",
+      "num": 133,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 133 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 12). Đề 1 - Câu 5 (Thực hành `ungthu.dta`, giả sử các biến định lượng tuân theo quy luật chuẩn): Nghiên cứu trên những bệnh nhân nam giới (`gioi == 1`), so sánh trung bình kích thước khối u (`kthuocu`) của 2 nhóm u dạng sùi (`dangu == 1`) và u dạng loét (`dangu == 2`) với kiểm định 1 phía. Quy trình lệnh Stata nào đúng?",
+      "options": [
+        "A. sdtest kthuocu if gioi == 1 & (dangu == 1 | dangu == 2), by(dangu) rồi ttest kthuocu if gioi == 1 & (dangu == 1 | dangu == 2), by(dangu) [thêm unequal nếu p của sdtest < 0.05]",
+        "B. sdtest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu) rồi ttest kthuocu if gioi == 0 & (dangu == 1 | dangu == 2), by(dangu)",
+        "C. ttest kthuocu if gioi == 1, by(dangu) unequal",
+        "D. ranksum kthuocu if gioi == 1 & (dangu == 1 | dangu == 2), by(dangu)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. sdtest kthuocu if gioi == 1 & (dangu == 1 | dangu == 2), by(dangu) rồi ttest kthuocu if gioi == 1 & (dangu == 1 | dangu == 2), by(dangu) [thêm unequal nếu p của sdtest < 0.05]",
+      "hint": "Gợi ý: Vì đề đã giả định biến định lượng tuân theo phân bố chuẩn, ta dùng kiểm định tham số t-test 2 mẫu độc lập sau khi kiểm tra sự đồng nhất phương sai bằng `sdtest` trên phân nhóm nam (`gioi == 1`) và chỉ giữ 2 nhóm sùi…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVì đề đã giả định biến định lượng tuân theo phân bố chuẩn, ta dùng kiểm định tham số t-test 2 mẫu độc lập sau khi kiểm tra sự đồng nhất phương sai bằng `sdtest` trên phân nhóm nam (`gioi == 1`) và chỉ giữ 2 nhóm sùi (`1`) hoặc loét (`2`). Cách đọc màn hình bảng `ttest` để điền vào máy thi: (1) TB khối u nhóm sùi và nhóm loét: cột `Mean` ở dòng `sui` và dòng `loet`; (2) Tổng số lượng bệnh nhân cả hai nhóm: cột `Obs` ở dòng `combined`; (3) p-value kiểm định 1 phía: chọn `Pr(T < t)` nếu `diff < 0` hoặc `Pr(T > t)` nếu `diff > 0`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai đối tượng nghiên cứu vì `gioi == 0` là nữ giới (chỉ đúng khi đề yêu cầu nghiên cứu trên bệnh nhân nữ). C sai vì quên lọc 2 nhóm `dangu` (báo lỗi có 3 nhóm) và tự ý ép `unequal` mà chưa kiểm tra `sdtest`. D (`ranksum`) là kiểm định phi tham số Mann-Whitney; chỉ dùng khi biến định lượng KHÔNG tuân theo phân bố chuẩn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (TB sùi, TB loét, tổng số BN 2 nhóm, p-value 1 phía) thành câu hỏi quy trình lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_134",
+      "num": 134,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 134 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 13). Đề 1 - Câu 6 (Thực hành `ungthu.dta`): Nghiên cứu trên những bệnh nhân có u dạng loét (`dangu == 2`), xét mối liên quan giữa hai biến `cea` (dương tính, âm tính) và `ttsong` (còn sống, đã chết) với kiểm định 2 phía (cần tìm: tỷ lệ cea âm tính của nhóm còn sống, tỷ lệ đã chết của nhóm cea âm tính, tỷ lệ cea dương tính mà đã chết, và p-value). Câu lệnh Stata nào xuất đầy đủ tất cả thông tin cần đọc chỉ trong 1 bảng?",
+      "options": [
+        "A. tab cea ttsong if dangu == 2, chi2",
+        "B. tab cea ttsong if dangu == 2, row col cell expect chi2 exact",
+        "C. tab cea ttsong, row col cell expect chi2 exact",
+        "D. ttest cea if dangu == 2, by(ttsong)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. tab cea ttsong if dangu == 2, row col cell expect chi2 exact",
+      "hint": "Gợi ý: Lệnh `tab cea ttsong if dangu == 2, row col cell expect chi2 exact` xuất đầy đủ trong 1 bảng chéo duy nhất trên phân nhóm u dạng loét (`dangu == 2`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `tab cea ttsong if dangu == 2, row col cell expect chi2 exact` xuất đầy đủ trong 1 bảng chéo duy nhất trên phân nhóm u dạng loét (`dangu == 2`). Cách đọc 4 chỉ số trên màn hình Stata (`cea` ở hàng, `ttsong` ở cột): (1) Tỷ lệ BN `cea` âm tính của nhóm còn sống → đọc dòng **% cột (`col`)** tại ô (`cea` âm tính, còn sống); (2) Tỷ lệ BN đã chết của nhóm `cea` âm tính → đọc dòng **% hàng (`row`)** tại ô (`cea` âm tính, đã chết); (3) Tỷ lệ BN `cea` dương tính mà đã chết → đọc dòng **% ô (`cell`)** tại ô (`cea` dương tính, đã chết) (tính trên tổng BN u dạng loét); (4) Giá trị p-value 2 phía: kiểm tra dòng tần số lý thuyết (`expect`) trong 4 ô — nếu tất cả 4 ô đều ≥ 5 thì đọc `Pearson chi2(1) Pr`, nếu có bất kỳ ô nào < 5 thì đọc `Fisher's exact` (2 phía).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA thiếu các tùy chọn `row`, `col`, `cell` (không tính ra các tỷ lệ % đề hỏi) và thiếu `expect`, `exact` (không kiểm tra được điều kiện chọn Fisher hay Chi-square). C quên lọc phân nhóm `if dangu == 2`, khiến kết quả tính trên toàn bộ bộ dữ liệu. D sai phương pháp thống kê vì `cea` và `ttsong` đều là biến định tính nhị phân, phải dùng kiểm định Khi bình phương/Fisher chứ không dùng `ttest`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền 4 đáp án thành câu hỏi câu lệnh Stata chuẩn và hướng dẫn đọc từng ô trên bảng chéo. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_135",
+      "num": 135,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 135 (Giữa kỳ K121 Đề 1 - Thực hành • Câu 14). Đề 1 - Câu 7 (Thực hành `ungthu.dta`): Để đếm số lượng bệnh nhân nam giới (`gioi == 1`) có u dạng loét (`dangu == 2`) và `cea` âm tính (`cea == 0`), ta dùng câu lệnh Stata nào?",
+      "options": [
+        "A. count if gioi == 1 & dangu == 2 & cea == 0",
+        "B. count if gioi == 1 & dangu == 1 & cea == 0",
+        "C. count if gioi == 1 & dangu == 2 & cea == 1",
+        "D. count if gioi == 1 | dangu == 2 | cea == 0"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if gioi == 1 & dangu == 2 & cea == 0",
+      "hint": "Gợi ý: Lệnh `count if gioi == 1 & dangu == 2 & cea == 0` lọc đồng thời 3 điều kiện bằng toán tử `&`: nam giới (`gioi == 1`), u dạng loét (`dangu == 2`) và cea âm tính (`cea == 0`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `count if gioi == 1 & dangu == 2 & cea == 0` lọc đồng thời 3 điều kiện bằng toán tử `&`: nam giới (`gioi == 1`), u dạng loét (`dangu == 2`) và cea âm tính (`cea == 0`). Chạy lệnh trên `ungthu.dta`, Stata trả về trực tiếp số nguyên cần điền vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì `dangu == 1` là u dạng sùi (đúng khi đề hỏi nam, u dạng sùi, cea âm tính). C sai vì `cea == 1` là cea dương tính (đúng khi đề hỏi nam, u dạng loét, cea dương tính). D sai toán tử logic vì dùng `|` (hoặc) thay vì `&` (và).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_136",
+      "num": 136,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 136 (Giữa kỳ K121 Đề 2 - MCQ • Câu 15). Đề 2 - Phần 1 - Câu 1: Đếm số bệnh nhân có tuổi thỏa mãn 30 < tuoi < 50 trong Stata dùng lệnh nào sau đây?",
+      "options": [
+        "A. count if 30 < tuoi < 50",
+        "B. count if tuoi > 30 & tuoi < 50",
+        "C. count if tuoi > 30 | tuoi < 50",
+        "D. count if tuoi > 30, tuoi < 50"
+      ],
+      "correct_idx": 1,
+      "ans": "B. count if tuoi > 30 & tuoi < 50",
+      "hint": "Gợi ý: Trong Stata không được viết gộp bất đẳng thức kép kiểu toán học (`30 < tuoi < 50`), mà phải tách thành hai biểu thức so sánh riêng biệt nối với nhau bằng toán tử logic VÀ (`&`): `count if tuoi > 30 & tuoi < 50`.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata không được viết gộp bất đẳng thức kép kiểu toán học (`30 < tuoi < 50`), mà phải tách thành hai biểu thức so sánh riêng biệt nối với nhau bằng toán tử logic VÀ (`&`): `count if tuoi > 30 & tuoi < 50`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai cú pháp/logic trong Stata: Stata đánh giá từ trái sang phải `(30 < tuoi)` ra giá trị 0 hoặc 1, sau đó so sánh `0 < 50` hoặc `1 < 50` nên luôn đúng (1) với mọi bản ghi! C sai vì dùng `|` (HOẶC), mọi giá trị tuổi đều lớn hơn 30 hoặc nhỏ hơn 50 nên đếm toàn bộ mẫu. D sai cú pháp vì dấu phẩy `,` trong Stata dùng để mở đầu danh sách tùy chọn (options), không dùng để nối điều kiện.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã sửa lỗi đánh toàn chữ cái A ở cả 4 phương án trong PDF gốc và chuẩn hóa lệnh `count` về chữ thường (bản gốc viết hoa `Count`).",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_137",
+      "num": 137,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 137 (Giữa kỳ K121 Đề 2 - MCQ • Câu 16). Đề 2 - Phần 1 - Câu 2: Ý nào sau đây ĐÚNG về phần mềm Stata?",
+      "options": [
+        "A. Không phân biệt chữ hoa và chữ thường",
+        "B. Không thể thực hiện lệnh nếu như không có danh sách biến",
+        "C. Các lệnh chuẩn trong Stata chỉ thực hiện được ở chữ thường",
+        "D. Mọi lệnh đều bắt buộc phải có mệnh đề điều kiện `if`"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Các lệnh chuẩn trong Stata chỉ thực hiện được ở chữ thường",
+      "hint": "Gợi ý: Stata là phần mềm phân biệt nghiêm ngặt chữ hoa và chữ thường (case-sensitive).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nStata là phần mềm phân biệt nghiêm ngặt chữ hoa và chữ thường (case-sensitive). Tất cả các câu lệnh chuẩn của Stata (`sum`, `tab`, `list`, `count`, `ttest`, `regress`...) đều bắt buộc phải gõ bằng chữ thường; nếu gõ `Tab` hay `Count` thì Stata sẽ báo lỗi `unrecognized command`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì Stata phân biệt rất chặt chữ hoa và chữ thường cho cả tên lệnh lẫn tên biến (`tuoi` khác hoàn toàn `TUOI`). B sai vì rất nhiều lệnh Stata như `summarize`, `describe`, `list`, `count`, `codebook` vẫn thực hiện bình thường khi không liệt kê danh sách biến (khi đó áp dụng cho toàn bộ biến hoặc toàn bộ bản ghi trong bộ dữ liệu). D sai vì mệnh đề `if` là tùy chọn (không bắt buộc), chỉ dùng khi muốn lọc một phân nhóm quan sát.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã sửa lỗi đánh toàn chữ cái A trong PDF gốc và hoàn thiện phương án D (bản gốc bị khuyết thành `A. ..`) bằng một phương án nhiễu hợp lý.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_138",
+      "num": 138,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 138 (Giữa kỳ K121 Đề 2 - MCQ • Câu 17). Đề 2 - Phần 1 - Câu 3: Đọc bảng kết quả kiểm định `. ttest tg, by(plbeophi)` (Two-sample t test with equal variances) so sánh trung bình `tg` của 2 nhóm bình thường (`b thuong`: Obs = 99, Mean = 1.807778, Std. Dev. = 1.200358) và béo phì (`tang`: Obs = 61, Mean = 2.391475, Std. Dev. = 1.731941), với `diff = mean(b thuong) - mean(tang) = -0.5836976`, `t = -2.5151`, `df = 158`; `Ha: diff < 0` có `Pr(T < t) = 0.0064`; `Ha: diff != 0` có `Pr(|T| > |t|) = 0.0129`; `Ha: diff > 0` có `Pr(T > t) = 0.9936`. Với kiểm định 1 phía, kết luận nào đúng?",
+      "options": [
+        "A. p = 0.0064, giá trị trung bình `tg` của nhóm béo phì (`tang`) lớn hơn nhóm bình thường (`b thuong`) với độ tin cậy 99%",
+        "B. p = 0.0129, giá trị trung bình `tg` của 2 nhóm có sự khác biệt với độ tin cậy 95%",
+        "C. p = 0.9936, không có sự khác biệt giữa 2 giá trị trung bình với độ tin cậy 95%",
+        "D. p = 0.232, không có sự khác biệt giữa 2 giá trị trung bình với độ tin cậy 95%"
+      ],
+      "correct_idx": 0,
+      "ans": "A. p = 0.0064, giá trị trung bình `tg` của nhóm béo phì (`tang`) lớn hơn nhóm bình thường (`b thuong`) với độ tin cậy 99%",
+      "hint": "Gợi ý: Ta có `diff = mean(b thuong) - mean(tang) = 1.807778 - 2.391475 = -0.5836976 < 0`, nghĩa là trung bình `tg` nhóm béo phì (`tang`) lớn hơn nhóm bình thường (`b thuong`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTa có `diff = mean(b thuong) - mean(tang) = 1.807778 - 2.391475 = -0.5836976 < 0`, nghĩa là trung bình `tg` nhóm béo phì (`tang`) lớn hơn nhóm bình thường (`b thuong`). Với yêu cầu kiểm định 1 phía, ta chọn giả thuyết đối khớp với chiều quan sát là `Ha: diff < 0`, có `Pr(T < t) = 0.0064`. Vì `p = 0.0064 < 0.01`, ta bác bỏ H0 ở mức ý nghĩa α = 1%, kết luận trung bình `tg` của nhóm béo phì (`tang`) thực sự lớn hơn nhóm bình thường (`b thuong`) với độ tin cậy 99%.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai yêu cầu đề vì `p = 0.0129` là giá trị của kiểm định 2 phía (`Ha: diff != 0`), không phải kiểm định 1 phía; B chỉ đúng nếu đề yêu cầu đọc kết quả kiểm định 2 phía. C sai vì chọn nhầm phía đối nghịch (`Ha: diff > 0`, `p = 0.9936`), vốn kiểm định chiều ngược lại (`b thuong > tang`). D sai vì `0.232` (`0.2320728`) là sai số chuẩn của hiệu số (`Std. Err.` của `diff`), hoàn toàn không phải p-value.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPHÁT HIỆN VÀ ĐÍNH CHÍNH LỖI CHÉP NHẦM NẶNG CỦA ĐỀ GỐC: Bảng Stata là `. ttest tg, by(plbeophi)` so sánh biến `tg` giữa 2 nhóm `b thuong` và `tang` (béo phì), nhưng thân đề gốc lại gõ nhầm thành 'so sánh trung bình cea trước', còn phương án A và B lại chép nhầm 2 nhóm thành 'nam' và 'nữ' (và đánh toàn chữ A). Đã đính chính chuẩn về biến `tg` và 2 nhóm `tang` vs `b thuong`.",
+      "is_trap": true,
+      "trap_note": "PHÁT HIỆN VÀ ĐÍNH CHÍNH LỖI CHÉP NHẦM NẶNG CỦA ĐỀ GỐC: Bảng Stata là `. ttest tg, by(plbeophi)` so sánh biến `tg` giữa 2 nhóm `b thuong` và `tang` (béo phì), nhưng thân đề gốc lại gõ nhầm thành 'so sánh trung bình cea trước', còn phương án A và B lại chép nhầm…"
+    },
+    {
+      "id": "q_139",
+      "num": 139,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 139 (Giữa kỳ K121 Đề 2 - MCQ • Câu 18). Đề 2 - Phần 1 - Câu 4: Cho bảng kết quả `tab gioi plbeophi, expect row col cell` (Total `b thuong` = 99 [61.88%], Total `tang` = 61 [Row% = 38.13, Col% = 100.00, Cell% = 38.13], Total chung = 160). Hỏi giá trị 38.13% có ý nghĩa là gì?",
+      "options": [
+        "A. Tỷ lệ béo phì của bệnh nhân (trong toàn bộ mẫu nghiên cứu)",
+        "B. Tỷ lệ béo phì của bệnh nhân nam",
+        "C. Tỷ lệ béo phì của bệnh nhân nữ",
+        "D. Tỷ lệ không béo phì của bệnh nhân"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Tỷ lệ béo phì của bệnh nhân (trong toàn bộ mẫu nghiên cứu)",
+      "hint": "Gợi ý: Giá trị `38.13%` nằm ở hàng `Total` và cột `tang` (béo phì), được tính bằng `61 / 160 × 100% = 38.125% ≈ 38.13%`.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nGiá trị `38.13%` nằm ở hàng `Total` và cột `tang` (béo phì), được tính bằng `61 / 160 × 100% = 38.125% ≈ 38.13%`. Đây là tỷ lệ phần trăm bệnh nhân bị béo phì tính trên toàn bộ 160 bệnh nhân trong mẫu nghiên cứu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì tỷ lệ béo phì của bệnh nhân nam nằm ở hàng `nam`, cột `tang`, dòng `% hàng` là `12 / 34 = 35.29%`. C sai vì tỷ lệ béo phì của bệnh nhân nữ nằm ở hàng `nu`, cột `tang`, dòng `% hàng` là `49 / 126 = 38.89%`. D sai vì tỷ lệ không béo phì của bệnh nhân nằm ở hàng `Total`, cột `b thuong`, là `99 / 160 = 61.88%`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã sửa lỗi đánh toàn chữ cái A cho cả 4 phương án trong PDF gốc.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_140",
+      "num": 140,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 140 (Giữa kỳ K121 Đề 2 - Thực hành • Câu 19). Đề 2 - Phần 2 - Câu 1 (Thực hành `ungthu.dta`): Để đếm số bệnh nhân nam (`gioi == 1`) có u dạng sùi (`dangu == 1`) và có vị trí u ở trực tràng (`vitriu == 5`), ta dùng câu lệnh Stata nào?",
+      "options": [
+        "A. count if gioi == 1 & dangu == 1 & vitriu == 5",
+        "B. count if gioi == 1 & dangu == 1 & vitriu == 4",
+        "C. count if gioi == 1 & dangu == 2 & vitriu == 5",
+        "D. count gioi == 1 & dangu == 1 & vitriu == 5"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if gioi == 1 & dangu == 1 & vitriu == 5",
+      "hint": "Gợi ý: Theo mã hóa chuẩn của `ungthu.dta` ĐHYHN: `gioi == 1` (nam), `dangu == 1` (u dạng sùi), và `vitriu == 5` (trực tràng).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo mã hóa chuẩn của `ungthu.dta` ĐHYHN: `gioi == 1` (nam), `dangu == 1` (u dạng sùi), và `vitriu == 5` (trực tràng). Nối 3 điều kiện đồng thời bằng toán tử `&` sau mệnh đề `count if`, chạy trên Stata và điền trực tiếp con số nguyên kết quả vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vị trí u vì `vitriu == 4` là đại tràng sigma (đúng nếu đề hỏi trực tiếp đại tràng sigma). C sai dạng u vì `dangu == 2` là u dạng loét (đúng nếu đề hỏi u dạng loét ở trực tràng). D sai cú pháp Stata vì thiếu từ khóa `if` trước biểu thức điều kiện.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_141",
+      "num": 141,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 141 (Giữa kỳ K121 Đề 2 - Thực hành • Câu 20). Đề 2 - Phần 2 - Câu 2 (Thực hành `ungthu.dta`): Nghiên cứu trên những bệnh nhân có u dạng sùi (`dangu == 1`), để kiểm định xem tỷ lệ bệnh nhân có di căn (`dican`: 1 = có, 0 = không) có bằng 40% hay không (cần tìm số BN, tỷ lệ % và p-value), câu lệnh Stata nào sau đây là chuẩn xác nhất?",
+      "options": [
+        "A. bitest dican == 0.4 if dangu == 1",
+        "B. bitest dican == 40 if dangu == 1",
+        "C. tab dican if dangu == 1, chi2",
+        "D. ttest dican == 0.4 if dangu == 1"
+      ],
+      "correct_idx": 0,
+      "ans": "A. bitest dican == 0.4 if dangu == 1",
+      "hint": "Gợi ý: Lệnh `bitest dican == 0.4 if dangu == 1` thực hiện kiểm định nhị thức chính xác so sánh tỷ lệ biến nhị phân `dican` (0/1) với giá trị lý thuyết 0.4 (40%) trên phân nhóm u dạng sùi (`dangu == 1`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `bitest dican == 0.4 if dangu == 1` thực hiện kiểm định nhị thức chính xác so sánh tỷ lệ biến nhị phân `dican` (0/1) với giá trị lý thuyết 0.4 (40%) trên phân nhóm u dạng sùi (`dangu == 1`). (Nếu đề yêu cầu kiểm định xấp xỉ chuẩn Z cho cỡ mẫu lớn thì dùng `prtest dican == 0.4 if dangu == 1`). Cách đọc màn hình Stata: (1) Tổng số BN u dạng sùi ở cột `N`, số BN có di căn ở cột `Observed k`; (2) Tỷ lệ % di căn = `(Observed k / N) × 100%` (hoặc chạy thêm `tab dican if dangu == 1`); (3) p-value: đọc `Assumed p = 0.4` dòng 2 phía (`Pr(|k - ...|)`) nếu đề hỏi 'có bằng 40% hay không' (2 phía), hoặc dòng 1 phía nếu đề chỉ định kiểm định 1 phía.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai cú pháp vì tỷ lệ lý thuyết phải viết dạng thập phân `0.4` thay vì `40`. C sai vì `tab` 1 biến không chạy được kiểm định `chi2` so sánh với tỷ lệ lý thuyết 40%. D sai phương pháp vì `ttest` dùng để so sánh trung bình biến định lượng, không dùng cho biến định tính nhị phân `dican`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (số BN, tỷ lệ %, p-value) thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_142",
+      "num": 142,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 142 (Giữa kỳ K121 Đề 2 - Thực hành • Câu 21). Đề 2 - Phần 2 - Câu 3 (Thực hành `ungthu.dta`): Nghiên cứu ở những bệnh nhân có u dạng sùi và u dạng loét (`dangu == 1` hoặc `dangu == 2`), để so sánh tỷ lệ bệnh nhân di căn (`dican`) của nam và nữ (`gioi`), câu lệnh Stata nào sau đây là đầy đủ và chính xác nhất?",
+      "options": [
+        "A. tab gioi dican if dangu == 1 & dangu == 2, row expect chi2 exact",
+        "B. tab gioi dican if dangu == 1 | dangu == 2, row expect chi2 exact",
+        "C. tab gioi dican if dangu == 1 | dangu == 2, col expect chi2 exact",
+        "D. ttest dican if dangu == 1 | dangu == 2, by(gioi)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. tab gioi dican if dangu == 1 | dangu == 2, row expect chi2 exact",
+      "hint": "Gợi ý: Để lọc cả hai nhóm u dạng sùi và u dạng loét, ta dùng toán tử HOẶC: `if dangu == 1 | dangu == 2` (tương đương `dangu != 3 & dangu != .`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐể lọc cả hai nhóm u dạng sùi và u dạng loét, ta dùng toán tử HOẶC: `if dangu == 1 | dangu == 2` (tương đương `dangu != 3 & dangu != .`). Để so sánh tỷ lệ di căn của nam và nữ, mẫu số 100% tính theo từng giới (`gioi` xếp ở hàng → dùng tùy chọn `row`). Tùy chọn `expect` hiển thị tần số lý thuyết trong 4 ô: nếu tất cả 4 ô có `expect ≥ 5` thì dùng `Pearson chi2(1) Pr`, nếu có ít nhất 1 ô `expect < 5` thì dùng `Fisher's exact`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai logic vì dùng `&` (`dangu == 1 & dangu == 2` tạo tập rỗng, 0 bản ghi). C dùng `col` sẽ tính tỷ lệ nam/nữ trong từng nhóm di căn (mẫu số theo `dican`) chứ không phải tỷ lệ di căn của nam và nữ; C chỉ đúng nếu đảo biến thành `tab dican gioi ..., col`. D sai vì `dican` là biến định tính nhị phân, dùng `tab ..., chi2 exact` thay vì `ttest`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành trên `ungthu.dta` thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_143",
+      "num": 143,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 143 (Giữa kỳ K121 Đề 3 - MCQ • Câu 22). Đề 3 - Câu 1: Lệnh `list HOTEN GIOI if chl >= 7.5 | hba1c >= 6.5` trong Stata có ý nghĩa gì?",
+      "options": [
+        "A. Hiển thị họ tên những bệnh nhân có chl < 7.5 và hba1c < 6.5",
+        "B. Hiển thị họ tên những bệnh nhân có chl ≥ 7.5 và hba1c ≥ 6.5",
+        "C. Hiển thị họ tên, giới những bệnh nhân có chl ≥ 7.5 hoặc hba1c ≥ 6.5",
+        "D. Hiển thị họ tên, giới những bệnh nhân có chl < 7.5 hoặc hba1c < 6.5"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Hiển thị họ tên, giới những bệnh nhân có chl ≥ 7.5 hoặc hba1c ≥ 6.5",
+      "hint": "Gợi ý: Lệnh `list HOTEN GIOI` hiển thị đồng thời 2 cột là họ tên (`HOTEN`) và giới (`GIOI`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `list HOTEN GIOI` hiển thị đồng thời 2 cột là họ tên (`HOTEN`) và giới (`GIOI`). Toán tử `|` mang nghĩa logic HOẶC (`OR`), kết hợp với `>=` (lớn hơn hoặc bằng), nên lọc các bệnh nhân có `chl ≥ 7.5` hoặc `hba1c ≥ 6.5`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì thiếu biến GIOI, ngược dấu so sánh và nhầm HOẶC thành VÀ. B sai vì thiếu biến GIOI và nhầm toán tử `|` thành `&` (VÀ); chỉ đúng với lệnh `list HOTEN if chl >= 7.5 & hba1c >= 6.5`. D sai vì đảo ngược dấu `>=` thành `<`; chỉ đúng với lệnh `list HOTEN GIOI if chl < 7.5 | hba1c < 6.5`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã sửa lỗi gõ nhầm `hbalc` thành `hba1c` ở thân đề và các phương án A, B, C trong PDF gốc; chuẩn hóa toán tử `>=`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_144",
+      "num": 144,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 144 (Giữa kỳ K121 Đề 3 - Thực hành • Câu 23). Đề 3 - Thực hành - Câu 1 (Thực hành `ungthu.dta`): Tính số lượng những bệnh nhân nam (`gioi == 1`), có `cea` âm tính (`cea == 0`) và độ xâm lấn T3 hoặc T4 (`doxamlan == 3` hoặc `4`). Câu lệnh Stata nào chính xác?",
+      "options": [
+        "A. count if gioi == 1 & cea == 0 & doxamlan == 3 | doxamlan == 4",
+        "B. count if gioi == 0 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+        "C. count if gioi == 1 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+        "D. count if gioi == 1 & cea == 1 & (doxamlan == 3 | doxamlan == 4)"
+      ],
+      "correct_idx": 2,
+      "ans": "C. count if gioi == 1 & cea == 0 & (doxamlan == 3 | doxamlan == 4)",
+      "hint": "Gợi ý: Lệnh `count if gioi == 1 & cea == 0 & (doxamlan == 3 | doxamlan == 4)` lọc đồng thời nam giới (`gioi == 1`), cea âm tính (`cea == 0`) và độ xâm lấn T3 hoặc T4 (đặt trong ngoặc đơn để tránh sai thứ tự ưu tiên giữa `&…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `count if gioi == 1 & cea == 0 & (doxamlan == 3 | doxamlan == 4)` lọc đồng thời nam giới (`gioi == 1`), cea âm tính (`cea == 0`) và độ xâm lấn T3 hoặc T4 (đặt trong ngoặc đơn để tránh sai thứ tự ưu tiên giữa `&` và `|`). Chạy lệnh trên `ungthu.dta` và nhập trực tiếp số nguyên kết quả vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai thứ tự ưu tiên toán tử do thiếu dấu ngoặc đơn quanh `|`, sẽ đếm thừa tất cả bệnh nhân T4 không phân biệt giới và cea. B sai giới tính vì `gioi == 0` là nữ giới (đúng cho đề K120/K121 Đề 1 Câu 1). D sai điều kiện `cea` vì `cea == 1` là dương tính (đúng nếu đề hỏi cea dương tính).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_145",
+      "num": 145,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 145 (Giữa kỳ K121 Đề 3 - Thực hành • Câu 24). Đề 3 - Thực hành - Câu 2 (Thực hành `ungthu.dta`): Ở những bệnh nhân nữ (`gioi == 0`), kiểm định bằng `bitest` xem tỷ lệ `cea` dương tính có bằng 60% không (kiểm định 1 phía), tìm số BN nữ có cea dương tính và giá trị p-value. Câu lệnh Stata nào đúng?",
+      "options": [
+        "A. bitest cea == 0.6 if gioi == 0",
+        "B. bitest cea == 0.6 if gioi == 1",
+        "C. bitest cea = 0.6 if gioi == 0",
+        "D. bitest gioi == 0.6 if cea == 1"
+      ],
+      "correct_idx": 0,
+      "ans": "A. bitest cea == 0.6 if gioi == 0",
+      "hint": "Gợi ý: Lệnh `bitest cea == 0.6 if gioi == 0` kiểm định tỷ lệ biến nhị phân `cea` (1 = dương tính) so với ngưỡng 0.6 (60%) trên nhóm bệnh nhân nữ (`gioi == 0`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `bitest cea == 0.6 if gioi == 0` kiểm định tỷ lệ biến nhị phân `cea` (1 = dương tính) so với ngưỡng 0.6 (60%) trên nhóm bệnh nhân nữ (`gioi == 0`). Khi chạy trên `ungthu.dta`, đọc số BN nữ có `cea` dương tính ở cột `Observed k`, và đọc p-value kiểm định 1 phía ở dòng `Pr(k >= ...)` nếu `k/N > 0.6` hoặc `Pr(k <= ...)` nếu `k/N < 0.6`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai phân nhóm vì `gioi == 1` là nam giới (chỉ đúng nếu đề hỏi ở bệnh nhân nam). C sai cú pháp của `bitest` vì dùng 1 dấu `=` thay vì `==`. D đảo ngược vai trò biến kiểm định và biến lọc (kiểm định tỷ lệ giới tính trong nhóm cea dương tính).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (số BN nữ có cea dương tính, p-value 1 phía) thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_146",
+      "num": 146,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 146 (Giữa kỳ K121 Đề 3 - Thực hành • Câu 25). Đề 3 - Thực hành - Câu 3 (Thực hành `ungthu.dta`): Cho biết số bệnh nhân nam giới (`gioi == 1`) trên 60 tuổi (`tuoi > 60`) có ung thư đại tràng xuống (`vitriu == 3`). Câu lệnh Stata nào đúng?",
+      "options": [
+        "A. count if gioi == 1 & tuoi > 60 & vitriu == 1",
+        "B. count if gioi == 1 & tuoi > 60 & vitriu == 5",
+        "C. count if gioi == 1 & tuoi < 60 & vitriu == 3",
+        "D. count if gioi == 1 & tuoi > 60 & vitriu == 3"
+      ],
+      "correct_idx": 3,
+      "ans": "D. count if gioi == 1 & tuoi > 60 & vitriu == 3",
+      "hint": "Gợi ý: Trong `ungthu.dta`, ung thư đại tràng xuống được mã hóa là `vitriu == 3`.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong `ungthu.dta`, ung thư đại tràng xuống được mã hóa là `vitriu == 3`. Dùng `count if gioi == 1 & tuoi > 60 & vitriu == 3` sẽ đếm chính xác số bệnh nhân nam giới trên 60 tuổi bị ung thư đại tràng xuống để điền vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì `vitriu == 1` là đại tràng phải. B sai vì `vitriu == 5` là trực tràng. C sai chiều tuổi vì `tuoi < 60` là dưới 60 tuổi (chỉ đúng khi đề hỏi bệnh nhân dưới 60 tuổi).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_147",
+      "num": 147,
+      "part": "Phần VII",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 147 (Giữa kỳ K121 Đề 4 - MCQ • Câu 26). Đề 4 - Phần 1 - Câu 1: Khi so sánh 2 giá trị trung bình của một biến định lượng phân bố chuẩn giữa 2 nhóm độc lập có phương sai như nhau, ta sử dụng lệnh kiểm định nào trong Stata?",
+      "options": [
+        "A. ttest có tùy chọn unequal",
+        "B. ttest không có tùy chọn unequal",
+        "C. ttest ghép cặp (ttest bien1 == bien2)",
+        "D. ranksum (kiểm định phi tham số Mann-Whitney)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. ttest không có tùy chọn unequal",
+      "hint": "Gợi ý: Trong Stata, lệnh `ttest bien_dinh_luong, by(bien_nhom)` mặc định giả định 2 nhóm độc lập có phương sai bằng nhau (Two-sample t test with equal variances).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Stata, lệnh `ttest bien_dinh_luong, by(bien_nhom)` mặc định giả định 2 nhóm độc lập có phương sai bằng nhau (Two-sample t test with equal variances). Do đó khi kết quả `sdtest` cho thấy phương sai 2 nhóm là như nhau (p ≥ 0.05), ta dùng `ttest` KHÔNG thêm tùy chọn `unequal`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (`ttest` có `unequal`) sai vì tùy chọn `unequal` (hiệu chỉnh Welch/Satterthwaite) chỉ dùng khi phương sai 2 nhóm KHÁC NHAU có ý nghĩa thống kê (p của `sdtest` < 0.05). C (`ttest` ghép cặp) sai vì chỉ dùng để so sánh 2 lần đo trước – sau trên cùng một nhóm đối tượng (ví dụ `ceatruoc` và `ceasau`). D (`ranksum`) sai vì dùng khi biến định lượng KHÔNG tuân theo phân bố chuẩn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã hoàn thiện phương án D (PDF gốc bị khuyết thành `D....`) bằng phương án nhiễu `ranksum` phù hợp với chương trình Tin học Ứng dụng ĐHYHN.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_148",
+      "num": 148,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 148 (Giữa kỳ K121 Đề 4 - MCQ • Câu 27). Đề 4 - Phần 1 - Câu 2: Cho bảng chéo 2 biến tạo từ lệnh `tab beophi gioi`, muốn hiển thị trực tiếp tỷ lệ béo phì của bệnh nhân nam và tỷ lệ béo phì của bệnh nhân nữ thì cần thêm tùy chọn nào?",
+      "options": [
+        "A. col (lệnh `tab beophi gioi, col`)",
+        "B. row (lệnh `tab beophi gioi, row`)",
+        "C. cell (lệnh `tab beophi gioi, cell`)",
+        "D. expect (lệnh `tab beophi gioi, expect`)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. col (lệnh `tab beophi gioi, col`)",
+      "hint": "Gợi ý: Trong lệnh `tab beophi gioi`, biến `beophi` xếp theo hàng và biến `gioi` xếp theo cột.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong lệnh `tab beophi gioi`, biến `beophi` xếp theo hàng và biến `gioi` xếp theo cột. Muốn biết tỷ lệ béo phì của nam (số nam béo phì / tổng số nam) và của nữ (số nữ béo phì / tổng số nữ), mẫu số 100% phải tính theo từng cột `gioi` → bắt buộc dùng tùy chọn `col`. Khi đọc bảng có sẵn nhiều dòng %, ta cũng đọc ở dòng `% cột` (`column percentage`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB (`row`) sai vì tính % theo hàng `beophi` (cho biết tỷ lệ nam/nữ trong nhóm béo phì và trong nhóm không béo phì); `row` chỉ đúng khi đảo biến thành `tab gioi beophi, row`. C (`cell`) sai vì tính % trên tổng cỡ mẫu chung N (tỷ lệ vừa là nam vừa béo phì trong toàn mẫu). D (`expect`) sai vì chỉ hiển thị tần số lý thuyết (expected frequency) để kiểm tra điều kiện chọn Chi-square hay Fisher, không hiển thị tỷ lệ %.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPDF gốc chỉ ghi tóm tắt ý đề ('Cho bảng tab beophi gioi 2 biến xong hỏi tỷ lệ beophi nam / nữ') và bị thiếu bảng số liệu lẫn 4 phương án; đã phục dựng thành câu hỏi MCQ chuẩn về tùy chọn `col` vs `row` trong lệnh `tab`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_149",
+      "num": 149,
+      "part": "Phần VII",
+      "topic": "Kiểm định Trung bình & Phương sai (ttest 1 mẫu, 2 mẫu, ghép cặp & sdtest)",
+      "q": "Câu 149 (Giữa kỳ K121 Đề 4 - MCQ • Câu 28). Đề 4 - Phần 1 - Câu 3: Khi đề bài cho 1 bảng `sdtest` và 1 bảng `ttest` để so sánh một biến định lượng chuẩn giữa 2 nhóm độc lập, nguyên tắc đọc và kết luận nào sau đây là ĐÚNG?",
+      "options": [
+        "A. Đọc bảng `sdtest` trước để kiểm tra phương sai (p ≥ 0.05 dùng `ttest` không `unequal`, p < 0.05 dùng `ttest` có `unequal`), sau đó đọc p-value của `ttest` để kết luận về sự khác biệt trung bình giữa 2 nhóm",
+        "B. Đọc p-value của `ttest` để kết luận 2 biến có mối tương quan tuyến tính có ý nghĩa thống kê hay không",
+        "C. Nếu p-value của `sdtest` < 0.05 thì kết luận ngay 2 nhóm có trung bình khác nhau có ý nghĩa thống kê mà không cần đọc bảng `ttest`",
+        "D. Luôn đọc bảng `ttest` không có `unequal` bất kể kết quả của bảng `sdtest` bằng bao nhiêu"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Đọc bảng `sdtest` trước để kiểm tra phương sai (p ≥ 0.05 dùng `ttest` không `unequal`, p < 0.05 dùng `ttest` có `unequal`), sau đó đọc p-value của `ttest` để kết luận về sự khác biệt trung bình giữa 2 nhóm",
+      "hint": "Gợi ý: Bộ đôi `sdtest` và `ttest` dùng để kiểm định **sự khác biệt trung bình** (không phải mối tương quan tuyến tính).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBộ đôi `sdtest` và `ttest` dùng để kiểm định **sự khác biệt trung bình** (không phải mối tương quan tuyến tính). Bước 1: xem `sdtest` ở cột `Ha: ratio != 1` (2 phía); nếu p ≥ 0.05 thì phương sai 2 nhóm như nhau → chọn bảng `Two-sample t test with equal variances`; nếu p < 0.05 thì phương sai 2 nhóm khác nhau → chọn bảng `Two-sample t test with unequal variances`. Bước 2: đọc đúng p-value (1 phía hay 2 phía tùy đề) trên bảng `ttest` đã chọn: nếu p < 0.05 (hoặc < 0.01) thì sự khác biệt trung bình có ý nghĩa thống kê ở độ tin cậy 95% (hoặc 99%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai thuật ngữ thống kê: kiểm định `ttest` đánh giá sự khác biệt trung bình giữa 2 nhóm, còn mối tương quan tuyến tính giữa 2 biến định lượng được đánh giá bằng `pwcorr` và `regress`. C sai vì `sdtest` chỉ so sánh phương sai (độ phân tán), không so sánh giá trị trung bình. D sai vì nếu phương sai khác nhau (p của `sdtest` < 0.05) mà vẫn dùng `ttest` equal variances sẽ làm sai lệch bậc tự do và p-value.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPDF gốc bị thiếu ảnh bảng `sdtest`/`ttest`, chỉ chép 2 phương án A/B và gõ nhầm thuật ngữ 'mối tương quan' thay vì 'sự khác biệt trung bình'. Đã phục dựng thành câu hỏi chuẩn hóa về quy trình đọc kết hợp `sdtest` và `ttest`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_150",
+      "num": 150,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 150 (Giữa kỳ K121 Đề 4 - MCQ • Câu 29). Đề 4 - Phần 1 - Câu 4: Xét câu lệnh `tab doxamlan dican, col chi2` và 4 nhận định sau:\n1. Tính được giá trị p\n2. Tính được kiểm định Fisher và Khi bình phương\n3. Tính được tỷ lệ % từng loại xâm lấn (trong mỗi nhóm di căn)\n4. Tính được tỷ lệ % từng loại di căn (trong mỗi loại xâm lấn)\nChọn phương án đúng:",
+      "options": [
+        "A. Chỉ có 1 đúng",
+        "B. Chỉ có 2 sai",
+        "C. Có 3 và 4 sai",
+        "D. Có 2 và 4 sai"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Có 2 và 4 sai",
+      "hint": "Gợi ý: Phân tích từng nhận định với lệnh `tab doxamlan dican, col chi2`: (1) ĐÚNG — tùy chọn `chi2` xuất giá trị `Pearson chi2` và `Pr` (chính là p-value của kiểm định Khi bình phương).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tích từng nhận định với lệnh `tab doxamlan dican, col chi2`: (1) ĐÚNG — tùy chọn `chi2` xuất giá trị `Pearson chi2` và `Pr` (chính là p-value của kiểm định Khi bình phương). (2) SAI — lệnh chỉ có `chi2`, KHÔNG có tùy chọn `exact` nên không tính được kiểm định Fisher. (3) ĐÚNG — `doxamlan` ở hàng, `dican` ở cột; tùy chọn `col` tính % theo tổng cột `dican`, tức là tỷ lệ % của từng loại xâm lấn trong mỗi nhóm di căn. (4) SAI — lệnh không có tùy chọn `row` nên không tính được tỷ lệ % từng loại di căn trong mỗi loại xâm lấn. Vậy có 2 và 4 sai → chọn D.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì cả 1 và 3 đều đúng. B sai vì ngoài ý 2 sai còn có ý 4 cũng sai (ý 4 chỉ đúng nếu lệnh có thêm tùy chọn `row`). C sai vì ý 3 là đúng nhờ tùy chọn `col`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã xóa ký tự thừa `f` ở cuối phương án D trong PDF gốc (`D có 2 và 4 sai f`) và chuẩn hóa chữ thường cho lệnh `tab`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_151",
+      "num": 151,
+      "part": "Phần VII",
+      "topic": "Thống kê Mô tả, Hình dạng Phân bố & Bảng Tần số (tab/tabstat/skewness/kurtosis)",
+      "q": "Câu 151 (Giữa kỳ K121 Đề 4 - MCQ • Câu 30). Đề 4 - Phần 1 - Câu 5: Sử dụng lệnh `tab tuoi` thu được bảng tần số tích lũy với cỡ mẫu N = 27 (trong đó tại `tuoi = 5` có `Cum. = 74.07%` và tại `tuoi = 6` có `Freq. = 1`, `Cum. = 77.78%`). Hỏi tỷ lệ bệnh nhân trên 6 tuổi (`tuoi > 6`) là bao nhiêu?",
+      "options": [
+        "A. 74.07%",
+        "B. 77.78%",
+        "C. 25.93%",
+        "D. 22.22%"
+      ],
+      "correct_idx": 3,
+      "ans": "D. 22.22%",
+      "hint": "Gợi ý: Trong bảng `tab tuoi` của Stata, cột `Cum.` biểu thị tỷ lệ phần trăm tích lũy của những bệnh nhân có tuổi **từ giá trị đó trở xuống (`≤`)**.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bảng `tab tuoi` của Stata, cột `Cum.` biểu thị tỷ lệ phần trăm tích lũy của những bệnh nhân có tuổi **từ giá trị đó trở xuống (`≤`)**. Phục dựng bảng chuẩn với N = 27: đến mốc `tuoi = 5` có 20 người (`Cum. = 20/27 = 74.07%`), tại `tuoi = 6` có 1 người (`Freq = 1`, `Percent = 3.70%`, `Cum. = 21/27 = 77.78%`), và trên 6 tuổi (`tuoi > 6`) còn lại 6 người. Do đó, tỷ lệ bệnh nhân **trên 6 tuổi (`tuoi > 6`)** = `100% - Cum.(tuoi = 6) = 100% - 77.78% = 22.22%`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (`74.07%` = 20/27) là tỷ lệ bệnh nhân **dưới 6 tuổi** (`tuoi < 6`, tức `tuoi ≤ 5`). B (`77.78%` = 21/27) là tỷ lệ bệnh nhân **từ 6 tuổi trở xuống** (`tuoi ≤ 6`). C (`25.93%` = 7/27 = `100% - 74.07%`) là tỷ lệ bệnh nhân **từ 6 tuổi trở lên** (`tuoi ≥ 6`, bẫy kinh điển khi học viên quên trừ cả nhóm đúng 6 tuổi; lưu ý C chỉ là đáp án đúng của câu hỏi `> 6` nếu trên ảnh thực tế `Cum.(tuoi = 6) = 74.07%`).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCẢNH BÁO THIẾU ẢNH: PDF gốc bị thiếu ảnh bảng `tab tuoi`. Tuy nhiên, 4 phương án tạo thành 2 cặp bù chính xác với tổng N = 27 (`20/27 = 74.07%` + `7/27 = 25.93% = 100%` và `21/27 = 77.78%` + `6/27 = 22.22% = 100%`, chênh đúng 1 bệnh nhân 6 tuổi). Đã phục dựng bảng minh họa chuẩn theo bẫy thi kinh điển `> 6` vs `≥ 6`; khi đi thi thật cần áp dụng đúng công thức `100% - Cum.(tuoi = 6)` trên bảng thực tế (nếu ảnh thực tế có `Cum.(6) = 77.78%` → chọn D `22.22%`; nếu ảnh có `Cum.(6) = 74.07%` → chọn C `25.93%`).",
+      "is_trap": true,
+      "trap_note": "CẢNH BÁO THIẾU ẢNH: PDF gốc bị thiếu ảnh bảng `tab tuoi`. Tuy nhiên, 4 phương án tạo thành 2 cặp bù chính xác với tổng N = 27 (`20/27 = 74.07%` + `7/27 = 25.93% = 100%` và `21/27 = 77.78%` + `6/27 = 22.22% = 100%`, chênh đúng 1 bệnh nhân 6 tuổi). Đã phục dựng…"
+    },
+    {
+      "id": "q_152",
+      "num": 152,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 152 (Giữa kỳ K121 Đề 4 - MCQ • Câu 31). Đề 4 - Phần 1 - Câu 6: Để mô tả giá trị trung bình và độ lệch chuẩn của một biến định lượng trong Stata, ta dùng lệnh gì?",
+      "options": [
+        "A. sum",
+        "B. tab",
+        "C. count",
+        "D. list"
+      ],
+      "correct_idx": 0,
+      "ans": "A. sum",
+      "hint": "Gợi ý: Lệnh `sum` (viết tắt của `summarize`) dùng để mô tả biến định lượng, xuất ra 5 tham số cơ bản gồm: số quan sát (`Obs`), giá trị trung bình (`Mean`), độ lệch chuẩn (`Std.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `sum` (viết tắt của `summarize`) dùng để mô tả biến định lượng, xuất ra 5 tham số cơ bản gồm: số quan sát (`Obs`), giá trị trung bình (`Mean`), độ lệch chuẩn (`Std. Dev.`), giá trị nhỏ nhất (`Min`) và giá trị lớn nhất (`Max`). Nếu thêm tùy chọn `, detail` (`sum tenbien, d`) sẽ xuất thêm trung vị, tứ phân vị, phương sai, độ lệch (Skewness) và độ nhọn (Kurtosis).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB (`tab`) sai vì dùng để lập bảng tần số và tỷ lệ % cho biến định tính (chỉ mô tả trung bình theo nhóm khi đi kèm tùy chọn `sum(bien_dinh_luong)`, ví dụ `tab gioi, sum(tuoi)`). C (`count`) sai vì chỉ đếm số bản ghi thỏa mãn điều kiện. D (`list`) sai vì chỉ liệt kê giá trị từng quan sát.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐã hoàn thiện phương án C và D (PDF gốc bị khuyết thành `C. ...`) bằng các lệnh Stata phổ biến khác.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_153",
+      "num": 153,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 153 (Giữa kỳ K121 Đề 4 - MCQ • Câu 32). Đề 4 - Phần 1 - Câu 7: Muốn sắp xếp dữ liệu theo biến `tuoi` tăng dần và biến `cea` giảm dần trong Stata, ta dùng lệnh nào sau đây?",
+      "options": [
+        "A. gsort - tuoi + cea",
+        "B. sort - tuoi cea",
+        "C. gsort + tuoi - cea",
+        "D. sort tuoi cea"
+      ],
+      "correct_idx": 2,
+      "ans": "C. gsort + tuoi - cea",
+      "hint": "Gợi ý: Lệnh `sort` thông thường trong Stata chỉ hỗ trợ sắp xếp tăng dần.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `sort` thông thường trong Stata chỉ hỗ trợ sắp xếp tăng dần. Khi cần sắp xếp giảm dần hoặc kết hợp cả tăng dần và giảm dần, ta bắt buộc dùng lệnh `gsort` với quy ước dấu `+` (hoặc không ghi dấu) là sắp xếp tăng dần và dấu `-` là sắp xếp giảm dần. Do đó, `tuoi` tăng dần và `cea` giảm dần viết là `gsort + tuoi - cea` (hoặc viết gọn `gsort tuoi -cea`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (`gsort - tuoi + cea`) sai vì đảo ngược chiều: sắp xếp `tuoi` giảm dần và `cea` tăng dần. B (`sort - tuoi cea`) sai cú pháp vì lệnh `sort` không hỗ trợ dấu `-` (sẽ báo lỗi `invalid syntax`). D (`sort tuoi cea`) sai vì sắp xếp cả hai biến `tuoi` và `cea` cùng theo chiều tăng dần.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nGiữ nguyên nội dung và 4 phương án chuẩn từ PDF gốc.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_154",
+      "num": 154,
+      "part": "Phần VII",
+      "topic": "Toán tử, Điều kiện if/in & Quản lý Biến (gen/egen/recode/replace/list/count)",
+      "q": "Câu 154 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 33). Đề 4 - Phần 2 - Câu 1 (Thực hành `ungthu.dta`): Để tìm số bệnh nhân nam (`gioi == 1`), có u dạng sùi (`dangu == 1`) ở vị trí đại tràng phải (`vitriu == 1`), ta dùng câu lệnh Stata nào?",
+      "options": [
+        "A. count if gioi == 1 & dangu == 1 & vitriu == 1",
+        "B. count if gioi == 1 & dangu == 2 & vitriu == 1",
+        "C. count if gioi == 1 & dangu == 1 & vitriu == 3",
+        "D. count if gioi == 0 & dangu == 1 & vitriu == 1"
+      ],
+      "correct_idx": 0,
+      "ans": "A. count if gioi == 1 & dangu == 1 & vitriu == 1",
+      "hint": "Gợi ý: Theo mã hóa chuẩn `ungthu.dta`: `gioi == 1` (nam), `dangu == 1` (u dạng sùi), `vitriu == 1` (đại tràng phải).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo mã hóa chuẩn `ungthu.dta`: `gioi == 1` (nam), `dangu == 1` (u dạng sùi), `vitriu == 1` (đại tràng phải). Nối đồng thời 3 điều kiện bằng `&` trong lệnh `count if`, chạy trực tiếp trên `ungthu.dta` để lấy con số nguyên điền vào máy thi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì `dangu == 2` là u dạng loét. C sai vì `vitriu == 3` là đại tràng xuống. D sai vì `gioi == 0` là nữ giới.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_155",
+      "num": 155,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 155 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 34). Đề 4 - Phần 2 - Câu 2 (Thực hành `ungthu.dta`): Nghiên cứu trên bệnh nhân nữ (`gioi == 0`), lập bảng `tab dangu dican` để tìm: số bệnh nhân nữ bị u dạng sùi, tỷ lệ BN nữ u dạng sùi và có di căn, và p-value của kiểm định mối liên quan. Câu lệnh Stata nào xuất đầy đủ thông tin cần đọc?",
+      "options": [
+        "A. tab dangu dican if gioi == 0, chi2",
+        "B. tab dangu dican if gioi == 0, row cell expect chi2 exact",
+        "C. tab dangu dican, row cell expect chi2 exact",
+        "D. tab dangu dican if gioi == 1, row cell expect chi2 exact"
+      ],
+      "correct_idx": 1,
+      "ans": "B. tab dangu dican if gioi == 0, row cell expect chi2 exact",
+      "hint": "Gợi ý: Lệnh `tab dangu dican if gioi == 0, row cell expect chi2 exact` xuất đầy đủ mọi thông số trên phân nhóm bệnh nhân nữ: (1) Số BN nữ bị u dạng sùi: đọc tần số ở cột `Total`, dòng `sui`; (2) Tỷ lệ BN nữ u dạng sùi và c…",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `tab dangu dican if gioi == 0, row cell expect chi2 exact` xuất đầy đủ mọi thông số trên phân nhóm bệnh nhân nữ: (1) Số BN nữ bị u dạng sùi: đọc tần số ở cột `Total`, dòng `sui`; (2) Tỷ lệ BN nữ u dạng sùi và có di căn: đọc dòng **% ô (`cell`)** tại ô (`sui`, `co`) nếu tính trên tổng số BN nữ (còn nếu đề hỏi tỷ lệ có di căn trong nhóm nữ u dạng sùi thì đọc dòng **% hàng (`row`)** tại ô đó); (3) Giá trị p-value: bảng `dangu × dican` có kích thước 3×2 (6 ô), kiểm tra số ô có tần số lý thuyết (`expect`) < 5 — nếu có > 20% số ô (tức ≥ 2 ô) có `expect < 5` hoặc có ô `expect < 1` thì đọc `Fisher's exact`, ngược lại đọc `Pearson chi2` `Pr`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA thiếu các tùy chọn `row`, `cell` (không có tỷ lệ %) và thiếu `expect`, `exact` (không kiểm tra được điều kiện chọn Fisher hay Chi-square). C quên lọc `if gioi == 0`, sẽ tính trên cả nam và nữ. D lọc sai giới tính (`gioi == 1` là nam giới).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền 3 đáp án thành câu hỏi lệnh Stata chuẩn và hướng dẫn đọc bảng. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_156",
+      "num": 156,
+      "part": "Phần VII",
+      "topic": "Tương quan & Hồi quy Tuyến tính (regress, R², hệ số & khoảng tin cậy)",
+      "q": "Câu 156 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 35). Đề 4 - Phần 2 - Câu 3 (Thực hành `ungthu.dta`): Với hai biến định lượng `ceatruoc` (trước điều trị) và `ceasau` (sau điều trị), để tìm hệ số tương quan Pearson (r) và viết phương trình hồi quy tuyến tính dự báo `ceasau` theo `ceatruoc` (`ceasau = B0 + B1 × ceatruoc`), bộ câu lệnh Stata nào đúng?",
+      "options": [
+        "A. pwcorr ceatruoc ceasau, sig và regress ceatruoc ceasau",
+        "B. pwcorr ceatruoc ceasau, sig và regress ceasau ceatruoc",
+        "C. ttest ceatruoc == ceasau",
+        "D. tab ceatruoc ceasau, chi2"
+      ],
+      "correct_idx": 1,
+      "ans": "B. pwcorr ceatruoc ceasau, sig và regress ceasau ceatruoc",
+      "hint": "Gợi ý: Trong cú pháp hồi quy tuyến tính `regress Y X`, biến phụ thuộc Y (kết cục sau điều trị: `ceasau`) PHẢI viết trước, biến độc lập X (trước điều trị: `ceatruoc`) viết sau.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong cú pháp hồi quy tuyến tính `regress Y X`, biến phụ thuộc Y (kết cục sau điều trị: `ceasau`) PHẢI viết trước, biến độc lập X (trước điều trị: `ceatruoc`) viết sau. Cách đọc kết quả trên màn hình Stata để điền vào máy thi: (1) Hệ số tương quan `r`: đọc từ bảng `pwcorr ceatruoc ceasau, sig` (ô giao giữa 2 biến, dòng trên là `r`, dòng dưới là `p-value`; lưu ý `r² = R-squared` trong bảng `regress`); (2) Hệ số góc `B1`: đọc cột `Coef.` ở dòng `ceatruoc`; (3) Hệ số chặn `B0`: đọc cột `Coef.` ở dòng `_cons`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai thứ tự biến trong `regress`: `regress ceatruoc ceasau` sẽ hồi quy ngược `ceatruoc` theo `ceasau` (cho ra B0, B1 khác hoàn toàn; chỉ đúng nếu đề yêu cầu coi `ceatruoc` là biến phụ thuộc Y). C (`ttest ceatruoc == ceasau`) là kiểm định t ghép cặp so sánh trung bình trước và sau điều trị, không viết phương trình hồi quy. D sai vì `tab ..., chi2` chỉ dùng cho 2 biến định tính.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số (hệ số tương quan r, hệ số B1, hệ số B0) thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_157",
+      "num": 157,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 157 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 36). Đề 4 - Phần 2 - Câu 4 (Thực hành `ungthu.dta`): Trong những bệnh nhân có vị trí u ở đại tràng sigma (`vitriu == 4`), để tính tỷ lệ % di căn (`dican`) ở nhóm có `cea` âm tính (`cea == 0`), câu lệnh Stata nào cho ra trực tiếp con số cần tìm?",
+      "options": [
+        "A. tab cea dican if vitriu == 4, col",
+        "B. tab cea dican if vitriu == 4, row",
+        "C. tab cea dican if vitriu == 3, row",
+        "D. tab cea dican if vitriu == 4, cell"
+      ],
+      "correct_idx": 1,
+      "ans": "B. tab cea dican if vitriu == 4, row",
+      "hint": "Gợi ý: Trong phân nhóm bệnh nhân u đại tràng sigma (`vitriu == 4`), yêu cầu tính 'tỷ lệ % di căn ở nhóm có cea âm tính' nghĩa là mẫu số (100%) là nhóm `cea` âm tính.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong phân nhóm bệnh nhân u đại tràng sigma (`vitriu == 4`), yêu cầu tính 'tỷ lệ % di căn ở nhóm có cea âm tính' nghĩa là mẫu số (100%) là nhóm `cea` âm tính. Khi viết `tab cea dican if vitriu == 4, row`, biến `cea` nằm ở hàng nên tùy chọn `row` tính % theo tổng từng hàng `cea` → đọc trực tiếp dòng `% hàng` tại ô (`cea` âm tính, `dican` có). (Cách tương đương cực gọn: chạy `tab dican if vitriu == 4 & cea == 0` rồi đọc cột `Percent` ở dòng `co`).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA dùng `col` sẽ tính tỷ lệ `cea` âm tính trong nhóm có di căn (mẫu số theo `dican`, ngược yêu cầu). C sai vị trí u vì `vitriu == 3` là đại tràng xuống. D dùng `cell` sẽ tính tỷ lệ bệnh nhân vừa có `cea` âm tính vừa có di căn trên tổng toàn bộ bệnh nhân u đại tràng sigma.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền số thành câu hỏi lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_158",
+      "num": 158,
+      "part": "Phần VII",
+      "topic": "Bảng Chéo 2×2 & Kiểm định Tỉ lệ (Chi-square, Fisher's exact, prtest, bitest)",
+      "q": "Câu 158 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 37). Đề 4 - Phần 2 - Câu 5 (Thực hành `ungthu.dta`): Thực hiện kiểm định `bitest` 1 phía so sánh tỷ lệ bệnh nhân di căn (`dican == 1`) có u dạng loét (`dangu == 2`) với 40% (tìm p-value, tỷ lệ %, số BN). Vì biến `dangu` có 3 giá trị (1 = sùi, 2 = loét, 3 = thâm nhiễm), bộ câu lệnh Stata nào sau đây là đúng?",
+      "options": [
+        "A. bitest dangu == 0.4 if dican == 1",
+        "B. gen uloet = (dangu == 2) if dangu != . rồi chạy bitest uloet == 0.4 if dican == 1",
+        "C. bitest dican == 0.4 if dangu == 2",
+        "D. bitest uloet == 40 if dican == 1"
+      ],
+      "correct_idx": 1,
+      "ans": "B. gen uloet = (dangu == 2) if dangu != . rồi chạy bitest uloet == 0.4 if dican == 1",
+      "hint": "Gợi ý: Lệnh `bitest` trong Stata BẮT BUỘC biến đầu vào phải là biến nhị phân chỉ nhận giá trị 0 hoặc 1.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLệnh `bitest` trong Stata BẮT BUỘC biến đầu vào phải là biến nhị phân chỉ nhận giá trị 0 hoặc 1. Do `dangu` có 3 mức (1, 2, 3), ta phải tạo biến chỉ thị `uloet` nhận giá trị `1` khi `dangu == 2` và `0` khi khác 2 (loại trừ giá trị khuyết bằng `if dangu != .`). Sau đó chạy `bitest uloet == 0.4 if dican == 1` để kiểm định trên nhóm bệnh nhân có di căn (`dican == 1`). Cách đọc màn hình Stata: (1) Số BN di căn có u dạng loét đọc ở cột `Observed k`; (2) Tỷ lệ % = `(Observed k / N) × 100%`; (3) p-value 1 phía đọc ở `Pr(k >= ...)` nếu `k/N > 0.4`, hoặc `Pr(k <= ...)` nếu `k/N < 0.4`.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì chạy trực tiếp `bitest` trên biến 3 giá trị `dangu`, Stata sẽ báo lỗi `variable must be 0/1`. C đảo ngược đối tượng: kiểm định tỷ lệ di căn trong nhóm u dạng loét (chỉ đúng nếu đề hỏi 'ở BN u dạng loét, tỷ lệ di căn có bằng 40% không'). D sai vì chưa tạo biến `uloet` và nhập `40` thay vì `0.4`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền 3 đáp án thành câu hỏi bộ lệnh Stata chuẩn (nhấn mạnh kỹ thuật tạo biến nhị phân 0/1 trước khi chạy `bitest`). Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
+      "is_trap": false,
+      "trap_note": ""
+    },
+    {
+      "id": "q_159",
+      "num": 159,
+      "part": "Phần VII",
+      "topic": "Tương quan & Hồi quy Tuyến tính (regress, R², hệ số & khoảng tin cậy)",
+      "q": "Câu 159 (Giữa kỳ K121 Đề 4 - Thực hành • Câu 38). Đề 4 - Phần 2 - Câu 6 (Thực hành `ungthu.dta`): Tìm mối tương quan tuyến tính giữa `ceatruoc` và `ceasau` ở những bệnh nhân có di căn (`dican == 1`) và u ở đại tràng xuống (`vitriu == 3`) theo mô hình `y = Beta0 + Beta1 × x` (với `y = ceasau`, `x = ceatruoc`, cần tìm r, Beta1, p, Beta0). Bộ câu lệnh Stata nào đúng?",
+      "options": [
+        "A. pwcorr ceatruoc ceasau if dican == 1 | vitriu == 3, sig và regress ceasau ceatruoc if dican == 1 | vitriu == 3",
+        "B. pwcorr ceatruoc ceasau if dican == 1 & vitriu == 3, sig và regress ceatruoc ceasau if dican == 1 & vitriu == 3",
+        "C. pwcorr ceatruoc ceasau if dican == 1 & vitriu == 3, sig và regress ceasau ceatruoc if dican == 1 & vitriu == 3",
+        "D. regress ceasau ceatruoc if dican == 1 & vitriu == 4"
+      ],
+      "correct_idx": 2,
+      "ans": "C. pwcorr ceatruoc ceasau if dican == 1 & vitriu == 3, sig và regress ceasau ceatruoc if dican == 1 & vitriu == 3",
+      "hint": "Gợi ý: Lọc đồng thời hai điều kiện bằng toán tử `&`: có di căn (`dican == 1`) và u ở đại tràng xuống (`vitriu == 3`).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nLọc đồng thời hai điều kiện bằng toán tử `&`: có di căn (`dican == 1`) và u ở đại tràng xuống (`vitriu == 3`). Chạy `pwcorr ceatruoc ceasau if dican == 1 & vitriu == 3, sig` để đọc hệ số tương quan Pearson `r` (và `p` kiểm định tương quan). Chạy `regress ceasau ceatruoc if dican == 1 & vitriu == 3` (biến phụ thuộc `ceasau` đứng trước, biến độc lập `ceatruoc` đứng sau) để đọc trên màn hình Stata: (1) `Beta1` tại cột `Coef.` dòng `ceatruoc`; (2) `Beta0` tại cột `Coef.` dòng `_cons`; (3) `p` tại dòng `Prob > F` (góc trên bên phải bảng, trùng với cột `P>|t|` của dòng `ceatruoc` và trùng với `p` của `pwcorr` trong hồi quy tuyến tính đơn biến).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai toán tử điều kiện vì dùng `|` (hoặc) thay vì `&` (và), dẫn đến phân tích sai tập bệnh nhân. B sai thứ tự biến trong lệnh `regress` (đảo `ceatruoc` thành biến phụ thuộc Y). D sai mã vị trí u (`vitriu == 4` là đại tràng sigma thay vì đại tràng xuống) và thiếu `pwcorr` để đọc nhanh `r` (dù có thể tính `r = ±√(R-squared)` lấy dấu theo `Beta1`).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuyển hóa câu thực hành điền 4 đáp án (hệ số tương quan r, Beta1, p, Beta0) thành câu hỏi bộ lệnh Stata chuẩn. Số liệu cụ thể cần chạy trực tiếp trên file `ungthu.dta`.",
       "is_trap": false,
       "trap_note": ""
     }

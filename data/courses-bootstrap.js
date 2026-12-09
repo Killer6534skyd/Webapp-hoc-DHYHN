@@ -18,6 +18,7 @@ try {
 const COURSE_SCRIPT_MANIFEST = {
   s12_nguyen_tu_phan_tu_te_bao: 'data/courses/s12_nguyen_tu_phan_tu_te_bao.js',
   s22_ntmd: 'data/courses/s22_ntmd.js',
+  s27_tieu_hoa_dinh_duong: 'data/courses/s27_tieu_hoa_dinh_duong.js',
   s28_than_kinh_hanh_vi: 'data/courses/s28_than_kinh_hanh_vi.js',
   s211_sinh_duc_sinh_san: 'data/courses/s211_sinh_duc_sinh_san.js',
   tin_hoc_ung_dung_y3: 'data/courses/tin_hoc_ung_dung_y3.js',

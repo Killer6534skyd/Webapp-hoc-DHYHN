@@ -2,6 +2,25 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.3] - 2026-12-09
+
+### 🍽️ Bổ sung Học phần Mới Năm Y3: Module S2.7 — Tiêu hóa & Dinh dưỡng (+81 Câu & 9 Case Lâm sàng)
+- **Tạo học phần mới `data/courses/s27_tieu_hoa_dinh_duong.js` (`year: "Y3"`):**
+  - Tích hợp trọn bộ **81 câu hỏi** từ tài liệu Review Module S2.7 K120 ĐMY, chia thành **Phần I (42 câu)** và **Phần II + Bổ sung trang 13–15 (39 câu)** theo **6 chuyên ngành**: *Giải phẫu & Mô học Tiêu hóa*, *Sinh lý, Hóa sinh & Sinh lý bệnh Tiêu hóa*, *Giải phẫu bệnh & CĐHA Tiêu hóa*, *Vi sinh & Ký sinh trùng Tiêu hóa*, *Dược lý & Lâm sàng Nội–Ngoại Tiêu hóa*, và *Dinh dưỡng & An toàn Thực phẩm*.
+  - Gắn kết **9 Case lâm sàng thân chung** (`case_s27_hp_screening`, `case_s27_cholera`, `case_s27_duodenum_pancreas`, `case_s27_child_14m_fat`, `case_s27_amoeba`, `case_s27_child_growth`, `case_s27_hbv_mother`, `case_s27_maternal_nutrition`, `case_s27_liver_trauma`) và gắn cờ **7 câu bẫy/đính chính** (WHR Nam ≥ 0,90 / Nữ ≥ 0,85, ngừng PPI 2 tuần trước test HP, Tĩnh mạch gan giữa...).
+
+### ⚛️ Mở rộng Module S1.2 (Năm Y1): +158 Câu Review K120 & K121 37HMU (`755 → 913 Câu`)
+- Bổ sung `q_756` → `q_913` vào [s12_nguyen_tu_phan_tu_te_bao.js](data/courses/s12_nguyen_tu_phan_tu_te_bao.js) với **`Phần X: Review S1.2 K121 37HMU (77 câu)`** và **`Phần XI: Review S1.2 K120 37HMU (81 câu)`** (chuyển phần tự biên soạn sang `Phần XII`).
+- Giữ nguyên đầy đủ các điểm đính chính chuyên môn (điện di, thể ceton Acetoacetat ≠ Oxaloacetat, con thoi Citrat ≠ Carnitin, KCl 0,075M, L-adrenalin quay trái, thuốc thử Tollens...).
+
+### 💻 Mở rộng Tin học Ứng dụng — Thống kê Stata (Năm Y3): +76 Câu (`83 → 159 Câu`)
+- Bổ sung `q_84` → `q_159` vào [tin_hoc_ung_dung_y3.js](data/courses/tin_hoc_ung_dung_y3.js) với **`Phần VI: Review K119 & K118 SVTN (38 câu)`** và **`Phần VII: Đề Giữa kỳ K120 & Thực hành K121 ungthu.dta (38 câu)`** (chuyển phần tự biên soạn sang `Phần VIII`).
+
+### 🌐 Đồng bộ Toàn hệ thống (**21 Học phần • 4.480 Câu hỏi**)
+- Cập nhật đồng bộ số lượng **Năm Y3 (4 môn)** và **21 học phần (4.480 câu)** trên Cổng chọn Học phần, thanh chuyển nhanh năm học, Bộ ghép Đề thi Liên môn, Dashboard Tổng hợp, Tìm kiếm Toàn khóa (`Ctrl + K`), bộ kiểm định tự động (`scripts/validate-project.js`) và Service Worker (`sw.js`).
+
+---
+
 ## [v2.4.2] - 2026-12-08
 
 ### 💻 Bổ sung Học phần Mới Năm Y3: Tin học Ứng dụng — Thống kê Stata (+83 Câu hỏi)
