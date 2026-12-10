@@ -2,6 +2,19 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.5] - 2026-12-10
+
+### 💻 Mở rộng Học phần Tin học Ứng dụng — Thống kê Stata (Năm Y3): +51 Câu Review ALC K120 & K121 (`159 → 210 Câu`)
+- Bổ sung trọn bộ **51 câu hỏi mới (`q_160` → `q_210`)** vào [tin_hoc_ung_dung_y3.js](data/courses/tin_hoc_ung_dung_y3.js) với 2 phần tài liệu mới (chuyển phần tự biên soạn sang `Phần X`):
+  - **`Phần VIII: Review ALC K120 & Slide ĐHYHN (30 câu)`** (`q_160` → `q_189`): gồm bộ review `ALC K120`, 7 bài thực hành trên bộ dữ liệu `.dta` chuẩn hóa (kiểm tra chính xác cú pháp câu lệnh + hướng dẫn từng bước đọc kết quả) và các câu minh họa Slide ĐHYHN kèm chùm bảng chéo thân chung **`case_thud_alc_rllipid`** (`C4–C5`).
+  - **`Phần IX: Review ALC K121 (21 câu)`** (`q_190` → `q_210`): đầy đủ 21 câu `ALC K121` chuẩn hóa cú pháp Stata (`tabstat ... semean`, lọc chuỗi `if gioi == "1"`, kiểm định phương sai đồng nhất `p = 0,0592 > 0,05` chọn bảng `equal variances`, tương quan Pearson).
+- Gắn cờ `is_trap: true` + `trap_note` cho **29 câu bẫy & đính chính đề gốc trọng yếu** (`pretest` vs `prtest`/`bitest`, `vitru` vs `vitriu`, nhầm `creatinin` thành `CEA`, sửa `0,005 → 0,0005`, sửa `=! → !=`, bẫy `sdtest` Trang 17 vs Trang 18).
+
+### 🌐 Đồng bộ Toàn hệ thống (**21 Học phần • 4.774 Câu hỏi**)
+- Cập nhật đồng bộ số lượng câu hỏi **Tin học ứng dụng (`210 câu`)** và tổng toàn khóa **4.774 câu hỏi** tại `index.html`, `package.json`, `README.md`, `js/analytics.js`, `js/pro-tools.js`, `js/question-manager.js` và Service Worker (`sw.js`).
+
+---
+
 ## [v2.4.4] - 2026-12-09
 
 ### ⚛️ Mở rộng Module S1.2 (Năm Y1): +243 Câu Thi thử [EC] 2627, 2526 & Review K123 (`913 → 1.156 Câu`)
