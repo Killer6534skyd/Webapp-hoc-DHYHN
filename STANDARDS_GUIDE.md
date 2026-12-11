@@ -2,7 +2,7 @@
 
 > **Tài liệu chuẩn mực duy nhất (Single Source of Truth)** dành cho **AI Agent, Lập trình viên, Ban biên soạn đề và Cộng tác viên** khi nạp câu hỏi mới, mở rộng học phần, bảo trì mã nguồn hoặc nâng cấp tính năng cho [Webapp-hoc-DHYHN](https://github.com/Killer6534skyd/Webapp-hoc-DHYHN).
 >
-> **Phiên bản tham chiếu:** `v2.5.1` (**21 Học phần • 4.902 Câu hỏi • 335 Chùm Case Lâm sàng**)
+> **Phiên bản tham chiếu:** `v2.5.2` (**21 Học phần • 4.915 Câu hỏi • 335 Chùm Case Lâm sàng**)
 
 ---
 

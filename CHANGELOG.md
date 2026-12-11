@@ -2,6 +2,21 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.2] - 2026-12-11
+
+### 💻 Mở rộng Học phần Tin học Ứng dụng — Thống kê Stata (Năm Y3): +13 Câu Review K120 Đội SVTN (`210 → 223 Câu`)
+- **Nạp mới Phần X (`#211`–`#223`):** `Phần X: Review K120 Đội SVTN (13 câu)` (chuyển phần trống tự biên soạn sang `Phần XI`), nâng tổng số câu toàn hệ thống lên **21 Học phần • 4.915 Câu hỏi • 335 Case**.
+- **Đính kèm đầy đủ 2 ảnh chụp màn hình Stata gốc (`image1.png`, `image2.png`):**
+  - `#219` (Câu 9): Bảng kết quả `tabstat chld0 chld30 chld40 chld60` (kèm bảng text chuẩn hóa).
+  - `#220` (Câu 10): Bảng kết quả `tab thuocla, sum(bc)` (kèm bảng text chuẩn hóa).
+- **Bảo toàn & chuẩn hóa các câu bẫy/đính chính đề gốc (`is_trap: true` + `trap_note`):** Vá thiếu `if` ở `#214`, đính chính đáp án PDF gốc từ **C → A** ở `#216` (`|` vs `&`), **A → D** ở `#219` (`p50` là Median, không phải Mode), **A → C** ở `#222` (xác suất điều kiện `if ggt > 0.5`), và hiệu đính lệnh `prtest hutthuocla, by(gioi)` ở `#223`.
+
+### 📘 Bộ Tiêu chuẩn & Cẩm nang Duy trì Toàn Hệ thống ([`STANDARDS_GUIDE.md`](STANDARDS_GUIDE.md))
+- Thiết lập tài liệu chuẩn mực duy nhất quy định nguyên tắc **không chế/bịa kiến thức y khoa**, quy chuẩn Schema JSON / Câu hỏi thân chung không rò rỉ, bản đồ 15 module JS, quy trình SOP và checklist kiểm định dành cho AI & người duy trì dự án.
+- Bổ sung kiểm tra tự động chống trùng `storageNamespace`, trùng `q.id`/`q.num`, tham chiếu `clusters` và đồng bộ nhãn số câu trên TopBar trong [`scripts/validate-project.js`](scripts/validate-project.js); nâng cấp [`importQuestionsArray`](js/question-manager.js) giữ nguyên `media` và `stem_id`.
+
+---
+
 ## [v2.5.1] - 2026-12-11
 
 ### 🧠 Mở rộng Học phần S3.8 Tâm thần học (Y5): +47 Câu Review Đợt 1 YK2 K120 (`221 → 268 Câu`, `33 → 38 Case`)
