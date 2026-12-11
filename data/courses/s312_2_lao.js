@@ -87,7 +87,7 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
       "options": [
         "A. Soi trực tiếp",
         "B. Soi huỳnh quang",
-        "C. Kỹ thuật nhuộm soi AFB nào cho phép đọc tiêu bản nhanh hơn và có độ nhạy cao hơn nhuộm Ziehl-Neelsen khoảng 10%?",
+        "C. Kỹ thuật nhuộm soi AFB nào cho phép đọc tiêu bản nhanh hơn và có độ nhạy cao hơn nhuộm Ziehl-Neelsen khoảng 10%",
         "D. Phức hợp sơ nhiễm do lao"
       ],
       "correct_idx": 0,
@@ -248,10 +248,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Nội soi khí quản"
       ],
       "correct_idx": 0,
-      "ans": "1. A (XN máu và nhóm máu) (Tổng hợp Case Câu 11: 1. A (XN máu và nhóm máu)\n2. a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu))",
+      "ans": "A. XN máu và nhóm máu",
       "hint": "Gợi ý (Lec 1: Lao phổi (mới)): Đối chiếu chuẩn kiến thức Lec 1: Lao phổi (mới) ĐHYHN. Đáp án chuẩn: 1. A (XN máu và nhóm máu)\n2. a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu).",
-      "_e": 0,
-      "stem_id": "case_s312_2_lao_r15"
+      "stem_id": "case_s312_2_lao_r15",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân vào viện vì ho ra máu lượng 30 - 40 ml/24h được phân loại là Ho ra máu mức độ NHẸ (< 50 ml/24h; mức độ trung bình là 50 - < 200 ml/24h; mức độ nặng là >= 200 ml/24h hoặc >= 100 ml/lần hoặc gây suy hô hấp/rối loạn huyết động).\n1. Về xét nghiệm cần làm ngay khi tiếp nhận (Câu 1 - A): Phải ưu tiên làm ngay công thức máu (đánh giá số lượng hồng cầu, Hemoglobin, Hematocrit để xem mức độ mất máu, số lượng tiểu cầu), đông máu cơ bản và định nhóm máu (phòng trường hợp ho ra máu tiến triển đột ngột thành ho máu nặng/sét đánh cần truyền máu cấp cứu ngay lập tức).\n2. Về xử trí điều trị ho ra máu nhẹ (Câu 2 - a, b, c):\n- Bất động (b): Cho bệnh nhân nằm nghỉ tuyệt đối/tương đối tại giường ở nơi yên tĩnh, thoáng mát, đầu cao hoặc nửa nằm nửa ngồi, tránh vận động mạnh, ăn lỏng nguội.\n- Thuốc an thần, giảm ho (a): Giúp bệnh nhân bớt lo lắng, kích thích và giảm phản xạ ho (vì ho mạnh làm tăng áp lực trong lồng ngực khiến cục máu đông bong ra gây chảy máu tái phát).\n- Thuốc cầm máu / co mạch (c): Sử dụng các thuốc tác động lên quá trình đông cầm máu và co mạch (như Tranexamic acid, Adrenoxyl/Carbazochrome, tinh chất hậu yên Pituitrin/Glanduitrin hoặc Sandostatin tùy mức độ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + Phương án B (Hóa sinh máu) và C (Nhuộm AFB): Là các xét nghiệm cần làm tiếp theo để đánh giá chức năng gan thận và tìm nguyên nhân lao phổi, nhưng không phải ưu tiên cấp cứu sống còn đầu tiên như công thức máu - đông máu - nhóm máu.\n  + Phương án D (Nội soi khí phế quản): Chỉ định khi ho ra máu nặng/kéo dài cần xác định vị trí chảy máu để cầm máu tại chỗ hoặc khi X-quang không rõ nguyên nhân, không làm đại trà ngay lập tức ở mọi ca ho máu nhẹ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc gồm 2 ý rõ ràng về xử trí bệnh nhân ho ra máu 30-40 ml (mức độ nhẹ). Hiệu đính các lỗi chính tả trong đề gốc ('Bắt động' -> 'Bất động', 'Cẩm máu' -> 'Cầm máu', 'Thờ oxy' -> 'Thở oxy', 'Năm nghiêng trái' -> 'Nằm nghiêng trái'). Giữ nguyên đáp án 1A và 2: a, b, c (ABC)."
     },
     {
       "id": "q_13",
@@ -267,10 +267,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "E. Năm nghiêng trái"
       ],
       "correct_idx": 0,
-      "ans": "2. a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu) (Tổng hợp Case Câu 11: 1. A (XN máu và nhóm máu)\n2. a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu))",
+      "ans": "a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu)",
       "hint": "Gợi ý (Lec 1: Lao phổi (mới)): Đối chiếu chuẩn kiến thức Lec 1: Lao phổi (mới) ĐHYHN. Đáp án chuẩn: 1. A (XN máu và nhóm máu)\n2. a, b, c (ABC: Thuốc an thần, Bất động, Cầm máu).",
-      "_e": 0,
-      "stem_id": "case_s312_2_lao_r15"
+      "stem_id": "case_s312_2_lao_r15",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân vào viện vì ho ra máu lượng 30 - 40 ml/24h được phân loại là Ho ra máu mức độ NHẸ (< 50 ml/24h; mức độ trung bình là 50 - < 200 ml/24h; mức độ nặng là >= 200 ml/24h hoặc >= 100 ml/lần hoặc gây suy hô hấp/rối loạn huyết động).\n1. Về xét nghiệm cần làm ngay khi tiếp nhận (Câu 1 - A): Phải ưu tiên làm ngay công thức máu (đánh giá số lượng hồng cầu, Hemoglobin, Hematocrit để xem mức độ mất máu, số lượng tiểu cầu), đông máu cơ bản và định nhóm máu (phòng trường hợp ho ra máu tiến triển đột ngột thành ho máu nặng/sét đánh cần truyền máu cấp cứu ngay lập tức).\n2. Về xử trí điều trị ho ra máu nhẹ (Câu 2 - a, b, c):\n- Bất động (b): Cho bệnh nhân nằm nghỉ tuyệt đối/tương đối tại giường ở nơi yên tĩnh, thoáng mát, đầu cao hoặc nửa nằm nửa ngồi, tránh vận động mạnh, ăn lỏng nguội.\n- Thuốc an thần, giảm ho (a): Giúp bệnh nhân bớt lo lắng, kích thích và giảm phản xạ ho (vì ho mạnh làm tăng áp lực trong lồng ngực khiến cục máu đông bong ra gây chảy máu tái phát).\n- Thuốc cầm máu / co mạch (c): Sử dụng các thuốc tác động lên quá trình đông cầm máu và co mạch (như Tranexamic acid, Adrenoxyl/Carbazochrome, tinh chất hậu yên Pituitrin/Glanduitrin hoặc Sandostatin tùy mức độ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + Phương án d (Thở oxy): Chưa bắt buộc ở ho ra máu nhẹ không có suy hô hấp; chỉ định bắt buộc khi ho ra máu trung bình - nặng hoặc khi SpO2 giảm < 90-92%.\n  + Phương án e (Nằm nghiêng trái): Sai vì nguyên tắc nằm nghiêng trong ho ra máu là phải nằm nghiêng về BÊN PHỔI TỔN THƯƠNG (bên đang chảy máu) để máu không tràn qua carina sang cây phế quản bên phổi lành gây ngập máu và suy hô hấp cấp. Đề bài chưa cho biết tổn thương ở phổi trái hay phổi phải nên không được mặc định cho nằm nghiêng trái.\n- B sai (Bắt động): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc an thần).\n- C sai (Cẩm máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc an thần).\n- D sai (Thờ oxу): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc an thần).\n- E sai (Năm nghiêng trái): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc an thần).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc gồm 2 ý rõ ràng về xử trí bệnh nhân ho ra máu 30-40 ml (mức độ nhẹ). Hiệu đính các lỗi chính tả trong đề gốc ('Bắt động' -> 'Bất động', 'Cẩm máu' -> 'Cầm máu', 'Thờ oxy' -> 'Thở oxy', 'Năm nghiêng trái' -> 'Nằm nghiêng trái'). Giữ nguyên đáp án 1A và 2: a, b, c (ABC)."
     },
     {
       "id": "q_14",
@@ -285,10 +285,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Phức hợp sơ nhiễm do lao"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Hệ thống dẫn lưu bị hở) (Tổng hợp Case Câu 12: 1. B (Hệ thống dẫn lưu bị hở)\n2. B (Kẹp dẫn lưu từng đoạn kiểm tra))",
+      "ans": "B. Hệ thống dẫn lưu bị hở",
       "hint": "Gợi ý (Lec 1: Lao phổi (mới)): Đối chiếu chuẩn kiến thức Lec 1: Lao phổi (mới) ĐHYHN. Đáp án chuẩn: 1. B (Hệ thống dẫn lưu bị hở)\n2. B (Kẹp dẫn lưu từng đoạn kiểm tra).",
-      "_e": 1,
-      "stem_id": "case_s312_2_lao_r16"
+      "stem_id": "case_s312_2_lao_r16",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích sinh lý bệnh và cơ chế máy hút dẫn lưu khoang màng phổi:\nCâu 1 (B - Hệ thống dẫn lưu bị hở): Ngày thứ nhất sau mở màng phổi dẫn lưu khí, bệnh nhân đột ngột khó thở tăng lên (chứng tỏ khí trong khoang màng phổi không được hút ra hoặc đang tích tụ lại làm phổi xẹp), NHƯNG máy hút áp lực vẫn hoạt động và bình dẫn lưu vẫn sủi bọt liên tục. Nếu sonde bị tắc hoàn toàn (A) ở phía trong bệnh nhân thì khí từ khoang màng phổi không ra được và bình dẫn lưu sẽ NGỪNG sủi bọt. Việc bình dẫn lưu vẫn sủi bọt liên tục trong khi bệnh nhân khó thở đột ngột gợi ý đầu tiên là Hệ thống dẫn lưu bị hở (tuột các khớp nối, nứt ống, hoặc sonde bị tụt một phần làm lỗ bên của sonde nằm mấp mé ngoài thành ngực/dưới da), khiến máy hút hút trực tiếp không khí từ bên ngoài phòng vào bình dẫn lưu chứ không hút được khí trong khoang màng phổi (đồng thời không khí bên ngoài có thể tràn ngược vào khoang màng phổi qua vết mở).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Tắc sonde dẫn lưu): Sai vì khi tắc sonde dẫn lưu (do cục máu đông, giả mạc fibrin hoặc gập ống), cột nước trong ống không dao động theo nhịp thở và bình dẫn lưu KHÔNG còn sủi bọt dù máy hút vẫn chạy.\n- Câu 1C (Tràn khí màng phổi tăng lên đơn thuần): Đây là hậu quả lâm sàng của việc dẫn lưu mất hiệu quả hoặc vỡ thêm kén khí, nhưng trước một bệnh nhân đang đặt dẫn lưu có máy hút, nguyên tắc đầu tiên của thầy thuốc là phải kiểm tra sự toàn vẹn của hệ thống dẫn lưu (tắc - lệch - hở) trước.\n- Câu 2A (Bơm thông tắc dẫn lưu): Sai vì chỉ thực hiện khi xác định sonde bị tắc do cục máu đông/dịch đặc và phải đảm bảo vô khuẩn tuyệt đối; nếu hệ thống đang hở mà bơm rửa sẽ đẩy khí/dịch nhiễm khuẩn vào khoang màng phổi.\n- Câu 2C (Tăng áp lực hút): Sai vì nếu hệ thống đang hở hoặc tụt lỗ sonde, tăng áp lực hút không giải quyết được nguyên nhân mà còn làm mất áp lực âm thực sự hoặc gây phù phổi tái giãn nở nếu phổi hút đột ngột.\n- A sai (Tắc sonde dẫn lưu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống dẫn lưu bị hở).\n- C sai (Tràn khí màng phổi tăng lên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống dẫn lưu bị hở).\n- D sai (Phức hợp sơ nhiễm do lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống dẫn lưu bị hở).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCase lâm sàng về theo dõi dẫn lưu màng phổi ở bệnh nhân tràn khí màng phổi (TKMP) thứ phát trên nền COPD. Câu hỏi gốc rõ ràng, logic lâm sàng chặt chẽ. Giữ nguyên đáp án 1B và 2B."
     },
     {
       "id": "q_15",
@@ -303,10 +303,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Phức hợp sơ nhiễm do lao"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Kẹp dẫn lưu từng đoạn kiểm tra) (Tổng hợp Case Câu 12: 1. B (Hệ thống dẫn lưu bị hở)\n2. B (Kẹp dẫn lưu từng đoạn kiểm tra))",
+      "ans": "B. Kẹp dẫn lưu từng đoạn kiểm tra",
       "hint": "Gợi ý (Lec 1: Lao phổi (mới)): Đối chiếu chuẩn kiến thức Lec 1: Lao phổi (mới) ĐHYHN. Đáp án chuẩn: 1. B (Hệ thống dẫn lưu bị hở)\n2. B (Kẹp dẫn lưu từng đoạn kiểm tra).",
-      "_e": 1,
-      "stem_id": "case_s312_2_lao_r16"
+      "stem_id": "case_s312_2_lao_r16",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích sinh lý bệnh và cơ chế máy hút dẫn lưu khoang màng phổi:\nCâu 2 (B - Kẹp dẫn lưu từng đoạn kiểm tra): Nghiệm pháp chuẩn để chẩn đoán vị trí hở khí là dùng kẹp không mấu (kẹp Kelly có bọc cao su) kẹp ống dẫn lưu theo từng đoạn, bắt đầu từ vị trí sát thành ngực bệnh nhân rồi dịch chuyển dần về phía bình dẫn lưu:\n- Nếu kẹp ngay sát thành ngực mà bình dẫn lưu VẪN sủi bọt -> Chắc chắn hệ thống ống nối/bình dẫn lưu phía dưới vị trí kẹp bị hở.\n- Nếu kẹp sát thành ngực mà bình dẫn lưu NGỪNG sủi bọt -> Hệ thống ống phía dưới kín, khí ra là từ phía bệnh nhân (do lỗ bên của sonde tụt ra ngoài thành ngực hoặc do dò phế quản - màng phổi lớn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Tắc sonde dẫn lưu): Sai vì khi tắc sonde dẫn lưu (do cục máu đông, giả mạc fibrin hoặc gập ống), cột nước trong ống không dao động theo nhịp thở và bình dẫn lưu KHÔNG còn sủi bọt dù máy hút vẫn chạy.\n- Câu 1C (Tràn khí màng phổi tăng lên đơn thuần): Đây là hậu quả lâm sàng của việc dẫn lưu mất hiệu quả hoặc vỡ thêm kén khí, nhưng trước một bệnh nhân đang đặt dẫn lưu có máy hút, nguyên tắc đầu tiên của thầy thuốc là phải kiểm tra sự toàn vẹn của hệ thống dẫn lưu (tắc - lệch - hở) trước.\n- Câu 2A (Bơm thông tắc dẫn lưu): Sai vì chỉ thực hiện khi xác định sonde bị tắc do cục máu đông/dịch đặc và phải đảm bảo vô khuẩn tuyệt đối; nếu hệ thống đang hở mà bơm rửa sẽ đẩy khí/dịch nhiễm khuẩn vào khoang màng phổi.\n- Câu 2C (Tăng áp lực hút): Sai vì nếu hệ thống đang hở hoặc tụt lỗ sonde, tăng áp lực hút không giải quyết được nguyên nhân mà còn làm mất áp lực âm thực sự hoặc gây phù phổi tái giãn nở nếu phổi hút đột ngột.\n- A sai (Bơm thông tắc dẫn lưu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Kẹp dẫn lưu từng đoạn kiểm tra).\n- C sai (Tăng áp lực hút): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Kẹp dẫn lưu từng đoạn kiểm tra).\n- D sai (Phức hợp sơ nhiễm do lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Kẹp dẫn lưu từng đoạn kiểm tra).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCase lâm sàng về theo dõi dẫn lưu màng phổi ở bệnh nhân tràn khí màng phổi (TKMP) thứ phát trên nền COPD. Câu hỏi gốc rõ ràng, logic lâm sàng chặt chẽ. Giữ nguyên đáp án 1B và 2B."
     },
     {
       "id": "q_16",
@@ -338,10 +338,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Thuốc lao, Corticoid, thuốc tiêu pro"
       ],
       "correct_idx": 0,
-      "ans": "1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi (Tổng hợp Case Câu 15: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chống lao, PHCN hô hấp, corticoid, chọc hút dịch, can thiệp ngoại khoa khi có biến chứng)\n3. A. 800 ml)",
+      "ans": "Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chố.",
-      "_e": 2,
-      "stem_id": "case_s312_2_lao_r18"
+      "stem_id": "case_s312_2_lao_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cận lâm sàng có ý nghĩa chẩn đoán xác định Lao màng phổi:\n- Chọc dò dịch màng phổi là xét nghiệm quan trọng nhất và bắt buộc: Dịch màu vàng chanh, là dịch tiết (Protein > 30 g/L, Rivalta (+), thỏa mãn tiêu chuẩn Light), tế bào tăng cao với Lympho chiếm ưu thế (> 50-80%), ADA (Adenosine Deaminase) > 40 U/L; tìm vi khuẩn lao qua Xpert MTB/RIF, nhuộm soi sau thuần nhất (Homo AFB), nuôi cấy MGIT.\n- Sinh thiết màng phổi mù (bằng kim Abrams/Castelain) hoặc qua nội soi màng phổi thấy tổn thương nang lao điển hình (tế bào khổng lồ Langhans, tế bào bán liên, hoại tử bã đậu và vành lympho bào).\n2. Điều trị Lao màng phổi đã có tràn dịch và dày dính (Ý 2 - Chọn B): Phải phối hợp toàn diện:\n- Điều trị nguyên nhân bằng thuốc chống lao theo nguyên tắc (phác đồ A1/A2: 2RHZE/4RHE hoặc 2RHZE/4RH).\n- Chọc tháo dịch màng phổi sớm và triệt để.\n- Tập phục hồi chức năng (PHCN) hô hấp sớm (tập thở cơ hoành, thổi bóng) để phổi nở tốt, chống dày dính.\n- Corticoid (trong giai đoạn viêm xuất tiết cấp tính nhiều dịch khi chưa chống chỉ định).\n- Can thiệp ngoại khoa (bóc vỏ màng phổi - decortication) khi điều trị nội khoa và PHCN tích cực mà vẫn để lại di chứng dày dính màng phổi nặng gây co kéo xẹp phổi hoặc ổ cặn màng phổi.\n3. Lượng dịch chọc tháo tối đa mỗi lần (Ý 3 - Chọn A: 800 ml): Theo Giáo trình Bệnh học Lao ĐHYHN và bài giảng của Bộ môn, mỗi lần chọc tháo dịch màng phổi không nên hút quá 800 ml (hoặc 800 - 1.000 ml ở người lớn thể trạng tốt) để tránh biến chứng phù phổi cấp do tái giãn nở phổi quá nhanh (re-expansion pulmonary edema) và phản xạ cường phế vị (shock màng phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 2a (Thuốc lao, Corticoid, thuốc tiêu protein): Sai vì thiếu 2 biện pháp quyết định nhất trong chống dày dính màng phổi là 'Chọc tháo dịch triệt để' và 'Tập phục hồi chức năng hô hấp (tập thở)', cũng như thiếu hướng xử trí ngoại khoa khi đã dày dính nặng tạo ổ cặn.\n- Ý 3B (1000 ml) và 3C (500 ml): 500 ml là quá ít đối với tràn dịch màng phổi mức độ trung bình - nhiều ở người lớn (thường là ngưỡng chọc tháo lần đầu hoặc ở trẻ em/người suy kiệt), còn trong bộ câu hỏi trắc nghiệm của Bộ môn Lao ĐHYHN (cô Hà), con số chuẩn được chọn là 800 ml/lần.\n- B sai (Chọc tháo dịch triệt để): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi).\n- C sai (Tập phục hồi chức năng hô hấp (tập thở)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi).\n- D sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc gồm 3 ý xoay quanh chẩn đoán và điều trị Lao màng phổi có tràn dịch và dày dính màng phổi. Hiệu đính rõ ràng câu chữ từng ý theo Giáo trình Bệnh học Lao ĐHYHN (2017) và bài giảng của cô Hà / thầy Trung. Đáp án giữ nguyên: 1. Chọc dịch màng phổi (+ sinh thiết màng phổi); 2. B; 3. A (800 ml)."
     },
     {
       "id": "q_18",
@@ -356,10 +356,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Tập phục hồi chức năng hô hấp (tập thở)"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Thuốc chống lao, PHCN hô hấp, corticoid, chọc hút dịch, can thiệp ngoại khoa khi có biến chứng) (Tổng hợp Case Câu 15: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chống lao, PHCN hô hấp, corticoid, chọc hút dịch, can thiệp ngoại khoa khi có biến chứng)\n3. A. 800 ml)",
+      "ans": "B. thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chố.",
-      "_e": 2,
-      "stem_id": "case_s312_2_lao_r18"
+      "stem_id": "case_s312_2_lao_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cận lâm sàng có ý nghĩa chẩn đoán xác định Lao màng phổi:\n- Chọc dò dịch màng phổi là xét nghiệm quan trọng nhất và bắt buộc: Dịch màu vàng chanh, là dịch tiết (Protein > 30 g/L, Rivalta (+), thỏa mãn tiêu chuẩn Light), tế bào tăng cao với Lympho chiếm ưu thế (> 50-80%), ADA (Adenosine Deaminase) > 40 U/L; tìm vi khuẩn lao qua Xpert MTB/RIF, nhuộm soi sau thuần nhất (Homo AFB), nuôi cấy MGIT.\n- Sinh thiết màng phổi mù (bằng kim Abrams/Castelain) hoặc qua nội soi màng phổi thấy tổn thương nang lao điển hình (tế bào khổng lồ Langhans, tế bào bán liên, hoại tử bã đậu và vành lympho bào).\n2. Điều trị Lao màng phổi đã có tràn dịch và dày dính (Ý 2 - Chọn B): Phải phối hợp toàn diện:\n- Điều trị nguyên nhân bằng thuốc chống lao theo nguyên tắc (phác đồ A1/A2: 2RHZE/4RHE hoặc 2RHZE/4RH).\n- Chọc tháo dịch màng phổi sớm và triệt để.\n- Tập phục hồi chức năng (PHCN) hô hấp sớm (tập thở cơ hoành, thổi bóng) để phổi nở tốt, chống dày dính.\n- Corticoid (trong giai đoạn viêm xuất tiết cấp tính nhiều dịch khi chưa chống chỉ định).\n- Can thiệp ngoại khoa (bóc vỏ màng phổi - decortication) khi điều trị nội khoa và PHCN tích cực mà vẫn để lại di chứng dày dính màng phổi nặng gây co kéo xẹp phổi hoặc ổ cặn màng phổi.\n3. Lượng dịch chọc tháo tối đa mỗi lần (Ý 3 - Chọn A: 800 ml): Theo Giáo trình Bệnh học Lao ĐHYHN và bài giảng của Bộ môn, mỗi lần chọc tháo dịch màng phổi không nên hút quá 800 ml (hoặc 800 - 1.000 ml ở người lớn thể trạng tốt) để tránh biến chứng phù phổi cấp do tái giãn nở phổi quá nhanh (re-expansion pulmonary edema) và phản xạ cường phế vị (shock màng phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 2a (Thuốc lao, Corticoid, thuốc tiêu protein): Sai vì thiếu 2 biện pháp quyết định nhất trong chống dày dính màng phổi là 'Chọc tháo dịch triệt để' và 'Tập phục hồi chức năng hô hấp (tập thở)', cũng như thiếu hướng xử trí ngoại khoa khi đã dày dính nặng tạo ổ cặn.\n- Ý 3B (1000 ml) và 3C (500 ml): 500 ml là quá ít đối với tràn dịch màng phổi mức độ trung bình - nhiều ở người lớn (thường là ngưỡng chọc tháo lần đầu hoặc ở trẻ em/người suy kiệt), còn trong bộ câu hỏi trắc nghiệm của Bộ môn Lao ĐHYHN (cô Hà), con số chuẩn được chọn là 800 ml/lần.\n- A sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa).\n- C sai (Chọc tháo dịch triệt để): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa).\n- D sai (Tập phục hồi chức năng hô hấp (tập thở)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc gồm 3 ý xoay quanh chẩn đoán và điều trị Lao màng phổi có tràn dịch và dày dính màng phổi. Hiệu đính rõ ràng câu chữ từng ý theo Giáo trình Bệnh học Lao ĐHYHN (2017) và bài giảng của cô Hà / thầy Trung. Đáp án giữ nguyên: 1. Chọc dịch màng phổi (+ sinh thiết màng phổi); 2. B; 3. A (800 ml)."
     },
     {
       "id": "q_19",
@@ -374,10 +374,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Thuốc lao, Corticoid, thuốc tiêu pro"
       ],
       "correct_idx": 0,
-      "ans": "3. A. 800 ml (Tổng hợp Case Câu 15: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chống lao, PHCN hô hấp, corticoid, chọc hút dịch, can thiệp ngoại khoa khi có biến chứng)\n3. A. 800 ml)",
+      "ans": "A. 800 ml",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Chọc hút dịch màng phổi xét nghiệm (sinh hóa, tế bào, vi sinh, ADA) và Sinh thiết màng phổi\n2. B (Thuốc chố.",
-      "_e": 2,
-      "stem_id": "case_s312_2_lao_r18"
+      "stem_id": "case_s312_2_lao_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cận lâm sàng có ý nghĩa chẩn đoán xác định Lao màng phổi:\n- Chọc dò dịch màng phổi là xét nghiệm quan trọng nhất và bắt buộc: Dịch màu vàng chanh, là dịch tiết (Protein > 30 g/L, Rivalta (+), thỏa mãn tiêu chuẩn Light), tế bào tăng cao với Lympho chiếm ưu thế (> 50-80%), ADA (Adenosine Deaminase) > 40 U/L; tìm vi khuẩn lao qua Xpert MTB/RIF, nhuộm soi sau thuần nhất (Homo AFB), nuôi cấy MGIT.\n- Sinh thiết màng phổi mù (bằng kim Abrams/Castelain) hoặc qua nội soi màng phổi thấy tổn thương nang lao điển hình (tế bào khổng lồ Langhans, tế bào bán liên, hoại tử bã đậu và vành lympho bào).\n2. Điều trị Lao màng phổi đã có tràn dịch và dày dính (Ý 2 - Chọn B): Phải phối hợp toàn diện:\n- Điều trị nguyên nhân bằng thuốc chống lao theo nguyên tắc (phác đồ A1/A2: 2RHZE/4RHE hoặc 2RHZE/4RH).\n- Chọc tháo dịch màng phổi sớm và triệt để.\n- Tập phục hồi chức năng (PHCN) hô hấp sớm (tập thở cơ hoành, thổi bóng) để phổi nở tốt, chống dày dính.\n- Corticoid (trong giai đoạn viêm xuất tiết cấp tính nhiều dịch khi chưa chống chỉ định).\n- Can thiệp ngoại khoa (bóc vỏ màng phổi - decortication) khi điều trị nội khoa và PHCN tích cực mà vẫn để lại di chứng dày dính màng phổi nặng gây co kéo xẹp phổi hoặc ổ cặn màng phổi.\n3. Lượng dịch chọc tháo tối đa mỗi lần (Ý 3 - Chọn A: 800 ml): Theo Giáo trình Bệnh học Lao ĐHYHN và bài giảng của Bộ môn, mỗi lần chọc tháo dịch màng phổi không nên hút quá 800 ml (hoặc 800 - 1.000 ml ở người lớn thể trạng tốt) để tránh biến chứng phù phổi cấp do tái giãn nở phổi quá nhanh (re-expansion pulmonary edema) và phản xạ cường phế vị (shock màng phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 2a (Thuốc lao, Corticoid, thuốc tiêu protein): Sai vì thiếu 2 biện pháp quyết định nhất trong chống dày dính màng phổi là 'Chọc tháo dịch triệt để' và 'Tập phục hồi chức năng hô hấp (tập thở)', cũng như thiếu hướng xử trí ngoại khoa khi đã dày dính nặng tạo ổ cặn.\n- Ý 3B (1000 ml) và 3C (500 ml): 500 ml là quá ít đối với tràn dịch màng phổi mức độ trung bình - nhiều ở người lớn (thường là ngưỡng chọc tháo lần đầu hoặc ở trẻ em/người suy kiệt), còn trong bộ câu hỏi trắc nghiệm của Bộ môn Lao ĐHYHN (cô Hà), con số chuẩn được chọn là 800 ml/lần.\n- B sai (Chọc tháo dịch triệt để): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 800ml B. 1000ml C. 500ml).\n- C sai (Tập phục hồi chức năng hô hấp (tập thở)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 800ml B. 1000ml C. 500ml).\n- D sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 800ml B. 1000ml C. 500ml).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc gồm 3 ý xoay quanh chẩn đoán và điều trị Lao màng phổi có tràn dịch và dày dính màng phổi. Hiệu đính rõ ràng câu chữ từng ý theo Giáo trình Bệnh học Lao ĐHYHN (2017) và bài giảng của cô Hà / thầy Trung. Đáp án giữ nguyên: 1. Chọc dịch màng phổi (+ sinh thiết màng phổi); 2. B; 3. A (800 ml)."
     },
     {
       "id": "q_20",
@@ -443,10 +443,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 800ml B. 1000ml C. 500ml"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Dấu hiệu bàn cờ đam) (Tổng hợp Case Câu 19: 1. A (Dấu hiệu bàn cờ đam)\n2. A (Siêu âm ổ bụng))",
+      "ans": "A. DH bàn cờ đam",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. A (Dấu hiệu bàn cờ đam)\n2. A (Siêu âm ổ bụng).",
-      "_e": 3,
-      "stem_id": "case_s312_2_lao_r22"
+      "stem_id": "case_s312_2_lao_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (A - Dấu hiệu bàn cờ đam): Trong lao màng bụng thể bã đậu hóa (giai đoạn tiếp theo của thể cổ trướng tự do), chất bã đậu và fibrin lắng đọng làm dính các quai ruột, mạc nối lớn và lá thành - lá tạng phúc mạc với nhau, tạo thành các khoang dịch khu trú xen kẽ với các quai ruột chứa hơi và các mảng bã đậu. Khi khám lâm sàng: nhìn bụng hơi chướng bầu dục; sờ thấy những vùng cứng (đám quánh) xen lẫn vùng mềm và vùng ấn đau; gõ bụng thấy vùng đục (chứa dịch/bã đậu) xen kẽ vùng trong (chứa hơi ruột) giống như các ô đen trắng trên bàn cờ đam -> gọi là 'Dấu hiệu bàn cờ đam' (Damier sign).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2B (X-quang ổ bụng không chuẩn bị): Sai vì X-quang bụng không chuẩn bị chỉ có giá trị phát hiện liềm hơi dưới hoành (thủng tạng rỗng) hoặc mức nước - hơi (tắc ruột) hoặc nốt vôi hóa hạch mạc treo, rất kém nhạy trong đánh giá dịch ổ bụng.\n- Câu 2C (CT ổ bụng): Sai vì không phải xét nghiệm đầu tay, chỉ làm sau siêu âm khi cần đánh giá sâu hơn.\n- Câu 2D (Chọc dịch): Sai nếu làm đầu tiên mà chưa siêu âm định vị trên một bệnh nhân có dấu hiệu bàn cờ đam (vì các quai ruột bị dính cố định vào thành bụng, chọc mù không qua siêu âm dẫn đường có nguy cơ cao chọc thủng ruột).\n- B sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. DH bàn cờ đam).\n- C sai (thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. DH bàn cờ đam).\n- D sai (800ml B. 1000ml C. 500ml): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. DH bàn cờ đam).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng rõ ràng, mô tả bệnh nhân nam 40 tuổi đang điều trị lao phổi AFB (+) tháng thứ 4 xuất hiện triệu chứng lao màng bụng. Giữ nguyên đáp án 1A và 2A."
     },
     {
       "id": "q_24",
@@ -461,10 +461,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Chọc dịch"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Siêu âm ổ bụng) (Tổng hợp Case Câu 19: 1. A (Dấu hiệu bàn cờ đam)\n2. A (Siêu âm ổ bụng))",
+      "ans": "A. Siêu âm ổ bụng",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. A (Dấu hiệu bàn cờ đam)\n2. A (Siêu âm ổ bụng).",
-      "_e": 3,
-      "stem_id": "case_s312_2_lao_r22"
+      "stem_id": "case_s312_2_lao_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (A - Siêu âm ổ bụng): Khi khám lâm sàng nghi ngờ tràn dịch ổ bụng và dấu hiệu bàn cờ đam, xét nghiệm cận lâm sàng cần chỉ định đầu tiên là Siêu âm ổ bụng để xác nhận sự hiện diện của dịch ổ bụng, đánh giá mức độ vách hóa, dày mạc nối và định vị khoang dịch an toàn trước khi chọc dò (vì trong thể bã đậu có dấu hiệu bàn cờ đam, các quai ruột dính sát vào thành bụng nên nếu chọc dò mù ngay rất dễ gây thủng ruột).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2B (X-quang ổ bụng không chuẩn bị): Sai vì X-quang bụng không chuẩn bị chỉ có giá trị phát hiện liềm hơi dưới hoành (thủng tạng rỗng) hoặc mức nước - hơi (tắc ruột) hoặc nốt vôi hóa hạch mạc treo, rất kém nhạy trong đánh giá dịch ổ bụng.\n- Câu 2C (CT ổ bụng): Sai vì không phải xét nghiệm đầu tay, chỉ làm sau siêu âm khi cần đánh giá sâu hơn.\n- Câu 2D (Chọc dịch): Sai nếu làm đầu tiên mà chưa siêu âm định vị trên một bệnh nhân có dấu hiệu bàn cờ đam (vì các quai ruột bị dính cố định vào thành bụng, chọc mù không qua siêu âm dẫn đường có nguy cơ cao chọc thủng ruột).\n- B sai (XQ ổ bụng KCB): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm ổ bụng).\n- C sai (CT ổ bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm ổ bụng).\n- D sai (Chọc dịch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm ổ bụng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng rõ ràng, mô tả bệnh nhân nam 40 tuổi đang điều trị lao phổi AFB (+) tháng thứ 4 xuất hiện triệu chứng lao màng bụng. Giữ nguyên đáp án 1A và 2A."
     },
     {
       "id": "q_25",
@@ -479,10 +479,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Chụp bụng không chuẩn bị"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Chọc dịch ổ bụng) (Tổng hợp Case Câu 20: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (Rivalta (+)))",
+      "ans": "C. Chọc dịch ổ bụng",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (.",
-      "_e": 4,
-      "stem_id": "case_s312_2_lao_r23"
+      "stem_id": "case_s312_2_lao_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (C - Chọc dịch ổ bụng): Để khẳng định chính xác nhất bệnh nhân có tràn dịch ổ bụng và xác định bản chất dịch (dịch tiết hay dịch thấm, màu sắc vàng chanh hay đục/máu, thành phần tế bào, sinh hóa, vi sinh), biện pháp có giá trị khẳng định trực tiếp là Chọc dò lấy dịch ổ bụng (dưới hướng dẫn của siêu âm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Siêu âm ổ bụng): Là phương tiện hình ảnh học đầu tay để phát hiện dịch và hướng dẫn chọc dò, nhưng xét nghiệm trực tiếp lấy được bệnh phẩm khẳng định dịch và nguyên nhân là Chọc dịch ổ bụng (C).\n- Câu 3A (Nhiều tế bào lympho): Có giá trị định hướng cao hơn Rivalta vì dịch tiết ưu thế lympho (> 70-80%) giúp thu hẹp chẩn đoán về nhóm viêm mạn tính (đứng đầu là lao màng bụng) và loại trừ viêm phúc mạc mủ cấp tính (ưu thế bạch cầu đa nhân trung tính).\n- Câu 3C (Nhuộm soi AFB (+)) và 3D (PCR / Xpert vi khuẩn lao (+)): Đều là các tiêu chuẩn vi sinh trực tiếp có giá trị chẩn đoán xác định căn nguyên lao trong dịch màng bụng.\n- A sai (Siêu âm ổ bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng).\n- B sai (Soi màng bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng).\n- D sai (Chụp bụng không chuẩn bị): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCase lâm sàng cùng bệnh cảnh với câu 19 nhưng mở rộng thành 3 câu hỏi chuyên sâu về quy trình chẩn đoán dịch màng bụng. Các đáp án 1C, 2: B-A-C-D, 3B hoàn toàn chuẩn xác theo bộ đề thi trắc nghiệm của Bộ môn Lao ĐHYHN."
     },
     {
       "id": "q_26",
@@ -497,10 +497,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Mổ mở ổ bụng"
       ],
       "correct_idx": 1,
-      "ans": "2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng) (Tổng hợp Case Câu 20: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (Rivalta (+)))",
+      "ans": "B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (.",
-      "_e": 4,
-      "stem_id": "case_s312_2_lao_r23"
+      "stem_id": "case_s312_2_lao_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B -> A -> C -> D): Thứ tự ưu tiên chỉ định các phương pháp cận lâm sàng trong chẩn đoán lao màng bụng tuân theo nguyên tắc từ không xâm lấn, đơn giản, rẻ tiền đến xâm lấn tối thiểu rồi xâm lấn rộng:\n- Bước 1: Siêu âm ổ bụng (B) - sàng lọc đầu tay, đánh giá dịch, vách hóa và hướng dẫn chọc dò.\n- Bước 2: Chụp cắt lớp vi tính - CT ổ bụng (A) - khi siêu âm chưa rõ hoặc cần đánh giá tổng thể màng bụng, mạc nối, hạch sâu.\n- Bước 3: Nội soi ổ bụng kết hợp sinh thiết màng bụng làm mô bệnh học (C) - khi xét nghiệm dịch chưa tìm thấy bằng chứng vi khuẩn lao.\n- Bước 4: Mổ mở ổ bụng thăm dò / điều trị biến chứng (D) - chỉ thực hiện cuối cùng khi nội soi thất bại do dính toàn bộ ổ bụng hoặc khi có biến chứng ngoại khoa (tắc ruột, thủng ruột).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Siêu âm ổ bụng): Là phương tiện hình ảnh học đầu tay để phát hiện dịch và hướng dẫn chọc dò, nhưng xét nghiệm trực tiếp lấy được bệnh phẩm khẳng định dịch và nguyên nhân là Chọc dịch ổ bụng (C).\n- Câu 3A (Nhiều tế bào lympho): Có giá trị định hướng cao hơn Rivalta vì dịch tiết ưu thế lympho (> 70-80%) giúp thu hẹp chẩn đoán về nhóm viêm mạn tính (đứng đầu là lao màng bụng) và loại trừ viêm phúc mạc mủ cấp tính (ưu thế bạch cầu đa nhân trung tính).\n- Câu 3C (Nhuộm soi AFB (+)) và 3D (PCR / Xpert vi khuẩn lao (+)): Đều là các tiêu chuẩn vi sinh trực tiếp có giá trị chẩn đoán xác định căn nguyên lao trong dịch màng bụng.\n- A sai (CT ổ bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Siêu âm ổ bụng).\n- D sai (Mổ mở ổ bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Siêu âm ổ bụng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCase lâm sàng cùng bệnh cảnh với câu 19 nhưng mở rộng thành 3 câu hỏi chuyên sâu về quy trình chẩn đoán dịch màng bụng. Các đáp án 1C, 2: B-A-C-D, 3B hoàn toàn chuẩn xác theo bộ đề thi trắc nghiệm của Bộ môn Lao ĐHYHN."
     },
     {
       "id": "q_27",
@@ -515,10 +515,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. PCR vi khuẩn lao (+)"
       ],
       "correct_idx": 1,
-      "ans": "3. B (Rivalta (+)) (Tổng hợp Case Câu 20: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (Rivalta (+)))",
+      "ans": "B (Rivalta (+))",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. C (Chọc dịch ổ bụng)\n2. B -> A -> C -> D (Siêu âm ổ bụng -> CT ổ bụng -> Soi ổ bụng -> Mổ mở ổ bụng)\n3. B (.",
-      "_e": 4,
-      "stem_id": "case_s312_2_lao_r23"
+      "stem_id": "case_s312_2_lao_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (B - Rivalta (+)): Trong các xét nghiệm dịch màng bụng nêu trên, phản ứng Rivalta (+) chỉ cho biết nồng độ protein trong dịch cao (> 30 g/L), tức là phân biệt được đây là 'dịch tiết' (Exudate) chứ không phải 'dịch thấm' (Transudate). Vì mọi nguyên nhân gây dịch tiết (viêm phúc mạc nhiễm khuẩn, ung thư màng bụng, viêm tụy, lao màng bụng) đều có Rivalta (+), nên nó ít có giá trị đặc hiệu để chẩn đoán xác định lao màng bụng nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Siêu âm ổ bụng): Là phương tiện hình ảnh học đầu tay để phát hiện dịch và hướng dẫn chọc dò, nhưng xét nghiệm trực tiếp lấy được bệnh phẩm khẳng định dịch và nguyên nhân là Chọc dịch ổ bụng (C).\n- Câu 3A (Nhiều tế bào lympho): Có giá trị định hướng cao hơn Rivalta vì dịch tiết ưu thế lympho (> 70-80%) giúp thu hẹp chẩn đoán về nhóm viêm mạn tính (đứng đầu là lao màng bụng) và loại trừ viêm phúc mạc mủ cấp tính (ưu thế bạch cầu đa nhân trung tính).\n- Câu 3C (Nhuộm soi AFB (+)) và 3D (PCR / Xpert vi khuẩn lao (+)): Đều là các tiêu chuẩn vi sinh trực tiếp có giá trị chẩn đoán xác định căn nguyên lao trong dịch màng bụng.\n- A sai (Nhiều tế bào lympho): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Rivalta (+)).\n- D sai (PCR vi khuẩn lao (+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Rivalta (+)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCase lâm sàng cùng bệnh cảnh với câu 19 nhưng mở rộng thành 3 câu hỏi chuyên sâu về quy trình chẩn đoán dịch màng bụng. Các đáp án 1C, 2: B-A-C-D, 3B hoàn toàn chuẩn xác theo bộ đề thi trắc nghiệm của Bộ môn Lao ĐHYHN."
     },
     {
       "id": "q_28",
@@ -533,10 +533,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Chụp bụng không chuẩn bị"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màng] (Tổng hợp Case Câu 23: 1. C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màng]\n2. D (Lao toàn thể / HIV))",
+      "ans": "C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màng]",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màn.",
-      "_e": 5,
-      "stem_id": "case_s312_2_lao_r24"
+      "stem_id": "case_s312_2_lao_r24",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1: Tương tự câu 20, để khẳng định chắc chắn sự hiện diện và bản chất dịch màng bụng nhằm chẩn đoán lao màng bụng ở bệnh nhân này, thủ thuật quyết định là Chọc dịch ổ bụng (C) làm xét nghiệm sinh hóa, tế bào, ADA và vi sinh (Xpert, nuôi cấy). (Lưu ý: Nếu đề thi hỏi 'Biện pháp nào được sử dụng để phát hiện tràn dịch đa màng?' thì chọn A. Siêu âm vì siêu âm khảo sát đồng thời cả khoang màng phổi, màng tim và màng bụng nhanh chóng, không xâm lấn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (Lao màng não - Lao màng bụng): Sai vì bỏ sót tình trạng nền tảng quan trọng nhất quyết định cơ chế bệnh sinh và điều trị phối hợp là nhiễm HIV.\n- Câu 2B (Lao màng não - Lao màng bụng / HIV): Chỉ liệt kê rời rạc hai vị trí mà chưa phản ánh đúng bản chất lao lan tỏa toàn thân (bệnh nhân còn có triệu chứng hô hấp đau tức ngực, ho khan gợi ý tổn thương phổi/màng phổi đi kèm).\n- Câu 2C (Lao đa màng / HIV): Sai vì màng não thuộc hệ thần kinh trung ương, không xếp chung vào nhóm 'Lao đa màng thanh mạc' (vốn chỉ gồm màng phổi, màng ngoài tim và màng bụng).\n- A sai (Siêu âm ổ bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng).\n- B sai (Soi màng bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng).\n- D sai (Chụp bụng không chuẩn bị): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chọc dịch ổ bụng)."
     },
     {
       "id": "q_29",
@@ -551,10 +551,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao toàn thể/ HIV"
       ],
       "correct_idx": 3,
-      "ans": "2. D (Lao toàn thể / HIV) (Tổng hợp Case Câu 23: 1. C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màng]\n2. D (Lao toàn thể / HIV))",
+      "ans": "D. Lao toàn thể/ HIV",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. C (Chọc dịch ổ bụng) [Lưu ý: Chọn A. Siêu âm nếu câu hỏi hỏi phương tiện thăm dò phát hiện tràn dịch đa màn.",
-      "_e": 5,
-      "stem_id": "case_s312_2_lao_r24"
+      "stem_id": "case_s312_2_lao_r24",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (D - Lao toàn thể / HIV): Bệnh nhân nhiễm HIV giai đoạn suy giảm miễn dịch nặng đã có Lao màng não (tổn thương hệ thần kinh trung ương do lan tràn đường máu), nay xuất hiện thêm triệu chứng tại phổi/màng phổi (đau tức ngực, ho khan) và Lao màng bụng. Sự tổn thương lao đồng thời ở nhiều cơ quan khác nhau không kế cận nhau (hệ thần kinh trung ương + các màng thanh mạc/tạng ổ bụng - lồng ngực) theo đường máu và bạch huyết trên cơ địa suy giảm miễn dịch HIV được chẩn đoán tổng quát là 'Lao toàn thể / HIV' (Disseminated / Generalized Tuberculosis in HIV).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (Lao màng não - Lao màng bụng): Sai vì bỏ sót tình trạng nền tảng quan trọng nhất quyết định cơ chế bệnh sinh và điều trị phối hợp là nhiễm HIV.\n- Câu 2B (Lao màng não - Lao màng bụng / HIV): Chỉ liệt kê rời rạc hai vị trí mà chưa phản ánh đúng bản chất lao lan tỏa toàn thân (bệnh nhân còn có triệu chứng hô hấp đau tức ngực, ho khan gợi ý tổn thương phổi/màng phổi đi kèm).\n- Câu 2C (Lao đa màng / HIV): Sai vì màng não thuộc hệ thần kinh trung ương, không xếp chung vào nhóm 'Lao đa màng thanh mạc' (vốn chỉ gồm màng phổi, màng ngoài tim và màng bụng).\n- A sai (Lao màng não - Lao màng bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao toàn thể/ HIV).\n- B sai (Lao màng não - Lao màng bụng/ HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao toàn thể/ HIV).\n- C sai (Lao đa màng/ HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao toàn thể/ HIV)."
     },
     {
       "id": "q_30",
@@ -569,10 +569,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 800ml B. 1000ml C. 500ml"
       ],
       "correct_idx": 0,
-      "ans": "1. Theo dõi Lao màng não / HIV (Tổng hợp Case Câu 21: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm\n3. d. Lao màng não / HIV (hoặc a. Lao nhiều cơ quan / HIV tùy theo đáp án khóa của từng đợt thi, trong đó key gốc của đề là d. Lao màng não / HIV))",
+      "ans": "Theo dõi Lao màng não / HIV",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & X.",
-      "_e": 6,
-      "stem_id": "case_s312_2_lao_r25"
+      "stem_id": "case_s312_2_lao_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Chẩn đoán sơ bộ phù hợp với bệnh nhân (Ý 1): Bệnh nhân nam trẻ tuổi có yếu tố nguy cơ cao là nhiễm HIV, diễn biến bán cấp với hội chứng nhiễm trùng nhiễm độc lao (sốt nhẹ về chiều, gầy sút cân) kết hợp hội chứng màng não và tổn thương thần kinh khu trú/tủy sống (đau đầu nhiều, buồn nôn, nôn, yếu 2 chi dưới). Chẩn đoán phù hợp nhất là Lao màng não (- tủy) / HIV.\n2. Thứ tự ưu tiên cận lâm sàng (Ý 2):\n- Trước một bệnh nhân HIV có dấu hiệu tăng áp lực nội sọ (đau đầu nhiều, nôn) và dấu hiệu thần kinh khu trú (yếu 2 chi dưới), cần ưu tiên chụp Cộng hưởng từ (MRI) hoặc Cắt lớp vi tính (CT) sọ não - cột sống trước để đánh giá tổn thương não - màng não, phù não, u lao, áp xe/khối choán chỗ (như Toxoplasma) và loại trừ nguy cơ tụt kẹt não.\n- Tiếp theo thực hiện Chọc dò dịch não tủy để xét nghiệm tế bào, sinh hóa, vi sinh (Xpert MTB/RIF, nuôi cấy MGIT, Homo AFB, mực tàu tìm Cryptococcus).\n- Đồng thời chụp X-quang ngực và xét nghiệm đờm (AFB/Xpert) để tìm ổ lao nguyên phát tại phổi.\n3. Chẩn đoán xác định (Ý 3): Khi tìm thấy trực khuẩn lao trong cả đờm và dịch não tủy, bệnh nhân có cả lao phổi và lao màng não trên nền HIV. Trong thực hành lâm sàng và đề thi Bộ môn Lao ĐHYHN, chẩn đoán xác định chính được chọn là 'Lao màng não / HIV' (d) vì Lao màng não là thể lao nặng nhất, đe dọa tính mạng trực tiếp và quyết định việc phải dùng phác đồ điều trị dài ngày dành cho lao hệ thần kinh trung ương (phác đồ B1: 2RHZE/10RHE kết hợp Corticoid đường tĩnh mạch), thay vì phác đồ 6 tháng của lao phổi thông thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án 3b (Lao phổi cấp tính / HIV): Sai vì bỏ sót tổn thương nghiêm trọng nhất đã có bằng chứng vi khuẩn học trong dịch não tủy là Lao màng não.\n- Phương án 3a (Lao nhiều cơ quan / HIV): Về mặt mô tả tổn thương giải phẫu thì bệnh nhân đúng là có lao ở >= 2 cơ quan (phổi và màng não), tuy nhiên theo phân loại bệnh án lâm sàng tại Bệnh viện Phổi Trung ương và ĐHYHN, bác sĩ phải ghi danh pháp của thể lao nặng nhất quyết định phác đồ điều trị (Lao màng não) làm chẩn đoán chính.\n- B sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Theo dõi Lao màng não / HIV).\n- C sai (thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Theo dõi Lao màng não / HIV).\n- D sai (800ml B. 1000ml C. 500ml): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Theo dõi Lao màng não / HIV).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về bệnh nhân nam 30 tuổi nhiễm HIV vào viện vì hội chứng màng não, liệt 2 chi dưới và hội chứng nhiễm độc lao. Hiệu đính rõ ràng cả 3 câu hỏi và giải thích sự thống nhất giữa chẩn đoán lâm sàng 'Lao màng não / HIV' (d) và 'Lao nhiều cơ quan / HIV' (a)."
     },
     {
       "id": "q_31",
@@ -582,12 +582,12 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
       "q": "Câu 31 (Câu 21 - Ý 2/3 - K117 - PH). CLS: thứ tự ưu tiên",
       "options": [
         "A. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm",
-        "B. Thuốc lao, Corticoid, thuốc tiêu pro",
-        "C. thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa",
-        "D. 800ml B. 1000ml C. 500ml"
+        "B. X-quang phổi -> XN đờm -> Chụp MRI sọ não",
+        "C. Chọc dò dịch não tủy ngay không cần chụp phim sọ não trước",
+        "D. Chỉ cần làm test Mantoux và công thức máu"
       ],
       "correct_idx": 0,
-      "ans": "2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm (Tổng hợp Case Câu 21: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm\n3. d. Lao màng não / HIV (hoặc a. Lao nhiều cơ quan / HIV tùy theo đáp án khóa của từng đợt thi, trong đó key gốc của đề là d. Lao màng não / HIV))",
+      "ans": "A. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & X.",
       "_e": 6,
       "stem_id": "case_s312_2_lao_r25"
@@ -605,10 +605,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao màng não/HIV"
       ],
       "correct_idx": 3,
-      "ans": "3. d. Lao màng não / HIV (hoặc a. Lao nhiều cơ quan / HIV tùy theo đáp án khóa của từng đợt thi, trong đó key gốc của đề là d. Lao màng não / HIV) (Tổng hợp Case Câu 21: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & XN đờm\n3. d. Lao màng não / HIV (hoặc a. Lao nhiều cơ quan / HIV tùy theo đáp án khóa của từng đợt thi, trong đó key gốc của đề là d. Lao màng não / HIV))",
+      "ans": "d. Lao màng não / HIV (hoặc a. Lao nhiều cơ quan / HIV tùy theo đáp án khóa của từng đợt thi, trong đó key gốc của đề là d. Lao màng não / HIV)",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. Theo dõi Lao màng não / HIV\n2. Chụp MRI sọ não (hoặc CT sọ não) -> Chọc dò dịch não tủy -> X-quang phổi & X.",
-      "_e": 6,
-      "stem_id": "case_s312_2_lao_r25"
+      "stem_id": "case_s312_2_lao_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Chẩn đoán sơ bộ phù hợp với bệnh nhân (Ý 1): Bệnh nhân nam trẻ tuổi có yếu tố nguy cơ cao là nhiễm HIV, diễn biến bán cấp với hội chứng nhiễm trùng nhiễm độc lao (sốt nhẹ về chiều, gầy sút cân) kết hợp hội chứng màng não và tổn thương thần kinh khu trú/tủy sống (đau đầu nhiều, buồn nôn, nôn, yếu 2 chi dưới). Chẩn đoán phù hợp nhất là Lao màng não (- tủy) / HIV.\n2. Thứ tự ưu tiên cận lâm sàng (Ý 2):\n- Trước một bệnh nhân HIV có dấu hiệu tăng áp lực nội sọ (đau đầu nhiều, nôn) và dấu hiệu thần kinh khu trú (yếu 2 chi dưới), cần ưu tiên chụp Cộng hưởng từ (MRI) hoặc Cắt lớp vi tính (CT) sọ não - cột sống trước để đánh giá tổn thương não - màng não, phù não, u lao, áp xe/khối choán chỗ (như Toxoplasma) và loại trừ nguy cơ tụt kẹt não.\n- Tiếp theo thực hiện Chọc dò dịch não tủy để xét nghiệm tế bào, sinh hóa, vi sinh (Xpert MTB/RIF, nuôi cấy MGIT, Homo AFB, mực tàu tìm Cryptococcus).\n- Đồng thời chụp X-quang ngực và xét nghiệm đờm (AFB/Xpert) để tìm ổ lao nguyên phát tại phổi.\n3. Chẩn đoán xác định (Ý 3): Khi tìm thấy trực khuẩn lao trong cả đờm và dịch não tủy, bệnh nhân có cả lao phổi và lao màng não trên nền HIV. Trong thực hành lâm sàng và đề thi Bộ môn Lao ĐHYHN, chẩn đoán xác định chính được chọn là 'Lao màng não / HIV' (d) vì Lao màng não là thể lao nặng nhất, đe dọa tính mạng trực tiếp và quyết định việc phải dùng phác đồ điều trị dài ngày dành cho lao hệ thần kinh trung ương (phác đồ B1: 2RHZE/10RHE kết hợp Corticoid đường tĩnh mạch), thay vì phác đồ 6 tháng của lao phổi thông thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án 3b (Lao phổi cấp tính / HIV): Sai vì bỏ sót tổn thương nghiêm trọng nhất đã có bằng chứng vi khuẩn học trong dịch não tủy là Lao màng não.\n- Phương án 3a (Lao nhiều cơ quan / HIV): Về mặt mô tả tổn thương giải phẫu thì bệnh nhân đúng là có lao ở >= 2 cơ quan (phổi và màng não), tuy nhiên theo phân loại bệnh án lâm sàng tại Bệnh viện Phổi Trung ương và ĐHYHN, bác sĩ phải ghi danh pháp của thể lao nặng nhất quyết định phác đồ điều trị (Lao màng não) làm chẩn đoán chính.\n- A sai (Lao nhiều cơ quan/ HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao màng não/HIV).\n- B sai (Lao phổi cấp tính/ HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao màng não/HIV).\n- C sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Lao màng não/HIV).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về bệnh nhân nam 30 tuổi nhiễm HIV vào viện vì hội chứng màng não, liệt 2 chi dưới và hội chứng nhiễm độc lao. Hiệu đính rõ ràng cả 3 câu hỏi và giải thích sự thống nhất giữa chẩn đoán lâm sàng 'Lao màng não / HIV' (d) và 'Lao nhiều cơ quan / HIV' (a)."
     },
     {
       "id": "q_33",
@@ -623,10 +623,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Nấm não"
       ],
       "correct_idx": 0,
-      "ans": "1. a. Tai biến mạch máu não (Tổng hợp Case Câu 22: 1. a. Tai biến mạch máu não\n2. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm))",
+      "ans": "a. Tai biến mạch máu não",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. a. Tai biến mạch máu não\n2. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ.",
-      "_e": 7,
-      "stem_id": "case_s312_2_lao_r26"
+      "stem_id": "case_s312_2_lao_r26",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (a - Tai biến mạch máu não): Khác với bệnh nhân ở câu 22 (30 tuổi, có sốt về chiều, gầy sút cân rõ rệt), bệnh nhân này đã 60 tuổi, có 2 yếu tố nguy cơ mạch máu hàng đầu là Tăng huyết áp và Đái tháo đường type 2, đang điều trị ARV ổn định, khởi phát với triệu chứng tăng áp lực nội sọ (đau đầu, nôn) và dấu hiệu thần kinh khu trú (yếu liệt chi) mà KHÔNG có hội chứng nhiễm trùng hay nhiễm độc lao (không sốt, không gầy sút cân). Do đó, chẩn đoán phù hợp nhất cần nghĩ đến đầu tiên trong cấp cứu là Tai biến mạch máu não (Đột quỵ não).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1b (Lao màng não), 1c (Viêm màng não mủ), 1d (Nấm não): Ít nghĩ đến đầu tiên hơn Tai biến mạch máu não vì bệnh nhân hoàn toàn không có sốt hay hội chứng nhiễm trùng/nhiễm độc lao, trong khi tuổi cao (60 tuổi) kèm THA + ĐTĐ type 2 là bệnh cảnh kinh điển của đột quỵ não. Các phương án b, c, d sẽ trở thành chẩn đoán hàng đầu nếu bệnh nhân có sốt kéo dài, hội chứng màng não rõ và CT/MRI sọ não đã loại trừ xuất huyết/nhồi máu não nguyên phát.\n- B sai (Lao màng não): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tai biến mạch máu não).\n- C sai (Viêm màng não mủ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tai biến mạch máu não).\n- D sai (Nấm não): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tai biến mạch máu não).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng đối chiếu rất hay với câu 22: Bệnh nhân nữ 60 tuổi, có tiền sử Tăng huyết áp (THA), Đái tháo đường (ĐTĐ) type 2 và HIV đang điều trị ARV, vào viện vì đau đầu, nôn, buồn nôn, yếu 2 chi dưới nhưng KHÔNG có sốt về chiều và KHÔNG gầy sút cân. Giữ nguyên đáp án 1a (Tai biến mạch máu não) và 2 (Dịch não tủy + MRI sọ não + Tìm bằng chứng lao cơ quan khác)."
     },
     {
       "id": "q_34",
@@ -641,10 +641,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 800ml B. 1000ml C. 500ml"
       ],
       "correct_idx": 0,
-      "ans": "2. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm) (Tổng hợp Case Câu 22: 1. a. Tai biến mạch máu não\n2. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm))",
+      "ans": "Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm)",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: 1. a. Tai biến mạch máu não\n2. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ.",
-      "_e": 7,
-      "stem_id": "case_s312_2_lao_r26"
+      "stem_id": "case_s312_2_lao_r26",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (Cận lâm sàng có giá trị chẩn đoán Lao màng não): Để chẩn đoán xác định hoặc loại trừ Lao màng não ở bệnh nhân này, cần phối hợp bộ 3 nhóm cận lâm sàng:\n- Xét nghiệm Dịch não tủy (quan trọng nhất): Dịch màu vàng chanh hoặc ánh vàng, áp lực tăng; sinh hóa có Protein tăng (0,5 - 3 g/L), Pandy (+), Glucose giảm (< 2,2 mmol/L hoặc < 50% đường máu cùng lúc), NaCl giảm (< 115 - 120 mmol/L); tế bào tăng (vài chục đến vài trăm TB/mm3) với Lympho chiếm ưu thế (> 50-70%); vi sinh (Xpert MTB/RIF, Xpert Ultra, nuôi cấy MGIT, nhuộm soi thuần nhất).\n- Chẩn đoán hình ảnh sọ não (ưu tiên MRI sọ não có tiêm thuốc đối quang từ): Phát hiện dày và ngấm thuốc màng mềm vùng nền sọ, giãn não thất (não úng thủy), u lao nội sọ (tuberculoma) hoặc nhồi máu não do viêm tắc mạch lao.\n- Tìm bằng chứng lao ở cơ quan khác: X-quang ngực, CT ngực, xét nghiệm AFB/Xpert đờm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1b (Lao màng não), 1c (Viêm màng não mủ), 1d (Nấm não): Ít nghĩ đến đầu tiên hơn Tai biến mạch máu não vì bệnh nhân hoàn toàn không có sốt hay hội chứng nhiễm trùng/nhiễm độc lao, trong khi tuổi cao (60 tuổi) kèm THA + ĐTĐ type 2 là bệnh cảnh kinh điển của đột quỵ não. Các phương án b, c, d sẽ trở thành chẩn đoán hàng đầu nếu bệnh nhân có sốt kéo dài, hội chứng màng não rõ và CT/MRI sọ não đã loại trừ xuất huyết/nhồi máu não nguyên phát.\n- B sai (Thuốc lao, Corticoid, thuốc tiêu pro): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm)).\n- C sai (thuốc lao, PHCN, corticoid, hút dịch, can thiệp ngoại khoa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm)).\n- D sai (800ml B. 1000ml C. 500ml): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xét nghiệm dịch não tủy (sinh hóa, tế bào, vi sinh Xpert/MGIT/AFB), Chụp MRI sọ não và Xét nghiệm tìm bằng chứng lao tại cơ quan khác (X-quang phổi, đờm)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng đối chiếu rất hay với câu 22: Bệnh nhân nữ 60 tuổi, có tiền sử Tăng huyết áp (THA), Đái tháo đường (ĐTĐ) type 2 và HIV đang điều trị ARV, vào viện vì đau đầu, nôn, buồn nôn, yếu 2 chi dưới nhưng KHÔNG có sốt về chiều và KHÔNG gầy sút cân. Giữ nguyên đáp án 1a (Tai biến mạch máu não) và 2 (Dịch não tủy + MRI sọ não + Tìm bằng chứng lao cơ quan khác)."
     },
     {
       "id": "q_35",
@@ -897,10 +897,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "1. D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên') (Tổng hợp Case Câu 38: 1. D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên')\n2. C. Giai đoạn III)",
+      "ans": "D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên')",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên')\n2. C. Giai đoạn III.",
-      "_e": 8,
-      "stem_id": "case_s312_2_lao_r41"
+      "stem_id": "case_s312_2_lao_r41",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (Cận lâm sàng chẩn đoán lao khớp gối):\n- Để chẩn đoán toàn diện một ca lao khớp gối (gồm chẩn đoán hình thái tổn thương xương - khe khớp, đánh giá dịch khớp - màng hoạt dịch và xác định căn nguyên vi sinh), cần phối hợp cả 3 phương pháp (D): X-quang khớp gối (thấy mất vôi đầu xương, hẹp khe khớp, ổ khuyết xương/tiêu hoại tử đầu dưới xương đùi và mâm chày), Siêu âm khớp gối (đánh giá tràn dịch, dày màng hoạt dịch, áp xe lạnh quanh khớp và hướng dẫn chọc dò) và Chọc hút dịch khớp gối (xét nghiệm sinh hóa, tế bào, Homo AFB, Xpert MTB/RIF, nuôi cấy MGIT để khẳng định căn nguyên vi khuẩn lao). Nếu câu hỏi chỉ hỏi 1 xét nghiệm duy nhất giúp 'chẩn đoán xác định căn nguyên' thì chọn B (Chọc dịch).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý đối chiếu với Giáo trình Bệnh học Lao ĐHYHN 2017 (chia làm 3 giai đoạn lâm sàng: I - Khởi phát, II - Toàn phát, III - Giai đoạn muộn/di chứng): Nếu đề thi hỏi theo sách 2017 (chỉ có 3 giai đoạn), thì hình ảnh phá hủy hai đầu xương và sụn khớp đang tiến triển thuộc Giai đoạn II (Toàn phát), còn Giai đoạn III là khi áp xe đã xẹp, xơ hóa dính khớp và biến dạng khớp.\n- A sai (Siêu âm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả 3).\n- B sai (Chọc dịch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả 3).\n- C sai (XQ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả 3)."
     },
     {
       "id": "q_50",
@@ -915,10 +915,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. GĐ IV"
       ],
       "correct_idx": 2,
-      "ans": "2. C. Giai đoạn III (Tổng hợp Case Câu 38: 1. D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên')\n2. C. Giai đoạn III)",
+      "ans": "C. Giai đoạn III",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. Cả 3 (hoặc B. Chọc dịch nếu câu hỏi nhấn mạnh 'chẩn đoán xác định căn nguyên')\n2. C. Giai đoạn III.",
-      "_e": 8,
-      "stem_id": "case_s312_2_lao_r41"
+      "stem_id": "case_s312_2_lao_r41",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (C - Giai đoạn III): Vì câu hỏi đưa ra 4 mức độ (GĐ I, II, III, IV), đề bài đang áp dụng bảng phân chia 4 giai đoạn tiến triển của Lao khớp lớn theo Giáo trình Bệnh học Lao ĐHYHN (1994):\n- Giai đoạn I: Tổn thương khu trú ở màng hoạt dịch hoặc đầu xương (chưa phá hủy vào mặt khớp), X-quang thấy mất vôi nhẹ đầu xương, khe khớp bình thường hoặc rộng ra do tràn dịch.\n- Giai đoạn II: Tổn thương bắt đầu lan vào sụn khớp, có 1-2 ổ khuyết xương nhỏ sát mặt khớp, khe khớp bắt đầu hẹp nhẹ.\n- Giai đoạn III (C): Tổn thương lan rộng toàn bộ khớp, tiêu và hoại tử phá hủy cả 2 đầu xương (đầu dưới xương đùi và đầu trên xương chày), khe khớp hẹp nhiều, NHƯNG trục khớp chưa bị biến dạng/trật khớp hay dính khớp.\n- Giai đoạn IV: Biến dạng khớp nặng, bán trật hoặc trật khớp bệnh lý, xơ hóa dính khớp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý đối chiếu với Giáo trình Bệnh học Lao ĐHYHN 2017 (chia làm 3 giai đoạn lâm sàng: I - Khởi phát, II - Toàn phát, III - Giai đoạn muộn/di chứng): Nếu đề thi hỏi theo sách 2017 (chỉ có 3 giai đoạn), thì hình ảnh phá hủy hai đầu xương và sụn khớp đang tiến triển thuộc Giai đoạn II (Toàn phát), còn Giai đoạn III là khi áp xe đã xẹp, xơ hóa dính khớp và biến dạng khớp.\n- A sai (GĐ I): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. GĐ III).\n- B sai (GĐ II): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. GĐ III).\n- D sai (GĐ IV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. GĐ III)."
     },
     {
       "id": "q_51",
@@ -933,10 +933,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. K cột sống"
       ],
       "correct_idx": 3,
-      "ans": "1. D. K cột sống (Tổng hợp Case Câu 39: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "D. K cột sống",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE).",
-      "_e": 9,
-      "stem_id": "case_s312_2_lao_r42"
+      "stem_id": "case_s312_2_lao_r42",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (D - K cột sống): Trong bài giảng Lao cột sống ĐHYHN, đặc điểm thực thể khám thấy 'lồi gai sau đốt sống L4, gù nhẹ (gù góc nhọn - Gibbus)' là hậu quả của việc vi khuẩn lao phá hủy đĩa đệm và phần trước thân đốt sống làm 2 đốt sống kế cận sập dính vào nhau ở phía trước, đẩy mỏm gai nhô hẳn ra phía sau. Trong Ung thư cột sống (K cột sống di căn hoặc nguyên phát), khối u thường phá hủy thân đốt sống và cuống sống nhưng ĐĨA ĐỆM ĐƯỢC BẢO TỒN, gây lún xẹp đốt sống đồng đều (đốt sống dẹt hình đĩa/bánh quy) chứ ít khi tạo mỏm gai lồi nhọn kiểu lao cột sống, hoặc đề bài dựa theo danh mục chẩn đoán phân biệt giai đoạn có lồi đốt sống trong slide bài giảng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (PET-CT), 2B (CT cột sống), 2D (Xạ hình xương): CT đánh giá tốt mảnh xương chết và vôi hóa áp xe nhưng kém MRI trong đánh giá đĩa đệm, tủy sống và phần mềm; xạ hình xương và PET-CT không đặc hiệu và đắt tiền.\n- Câu 3A (Giai đoạn I): Sai vì GĐ I cột sống chưa bị biến dạng (chưa có lồi gai sau hay gù).\n- Câu 3C (Giai đoạn III): Sai nếu tính theo phân loại GATA (GĐ III là khi đã có biến chứng liệt thần kinh / rối loạn cơ tròn hoặc gù nặng > 20-30 độ).\n- Câu 4A (A1: 2RHZE/4RHE): Sai vì A1 chỉ kéo dài 6 tháng, dùng cho lao phổi và các thể lao ngoài phổi thông thường (màng phổi, màng bụng, hạch, tiết niệu), không đủ thời gian tiệt căn vi khuẩn lao nằm sâu trong mô xương khớp.\n- Câu 4B (A2: 2RHZE/4RH) và 4D (B2: 2RHZE/10RH): Sai vì bệnh nhân 56 tuổi là người lớn (các phác đồ đuôi số 2 không có E ở giai đoạn duy trì chỉ dành cho trẻ em; ở người lớn mắc lao xương khớp phải dùng B1).\n- A sai (Lao cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. K cột sống).\n- B sai (Viêm khớp nhiễm khuẩn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. K cột sống).\n- C sai (Thoái hoá cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. K cột sống)."
     },
     {
       "id": "q_52",
@@ -951,10 +951,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Xạ hình cột sống"
       ],
       "correct_idx": 2,
-      "ans": "2. C. MRI cột sống (Tổng hợp Case Câu 39: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "C. MRI cột sống",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE).",
-      "_e": 9,
-      "stem_id": "case_s312_2_lao_r42"
+      "stem_id": "case_s312_2_lao_r42",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (C - MRI cột sống): Chụp cộng hưởng từ (MRI) cột sống là phương pháp chẩn đoán hình ảnh có giá trị cao nhất (độ nhạy ~96%, độ đặc hiệu ~93%) trong lao cột sống, giúp phát hiện sớm nhất tình trạng viêm thân đốt sống - đĩa đệm (spondylodiscitis), đánh giá chính xác ổ áp xe lạnh cạnh sống/trong ống sống và mức độ chèn ép tủy sống hay rễ thần kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (PET-CT), 2B (CT cột sống), 2D (Xạ hình xương): CT đánh giá tốt mảnh xương chết và vôi hóa áp xe nhưng kém MRI trong đánh giá đĩa đệm, tủy sống và phần mềm; xạ hình xương và PET-CT không đặc hiệu và đắt tiền.\n- Câu 3A (Giai đoạn I): Sai vì GĐ I cột sống chưa bị biến dạng (chưa có lồi gai sau hay gù).\n- Câu 3C (Giai đoạn III): Sai nếu tính theo phân loại GATA (GĐ III là khi đã có biến chứng liệt thần kinh / rối loạn cơ tròn hoặc gù nặng > 20-30 độ).\n- Câu 4A (A1: 2RHZE/4RHE): Sai vì A1 chỉ kéo dài 6 tháng, dùng cho lao phổi và các thể lao ngoài phổi thông thường (màng phổi, màng bụng, hạch, tiết niệu), không đủ thời gian tiệt căn vi khuẩn lao nằm sâu trong mô xương khớp.\n- Câu 4B (A2: 2RHZE/4RH) và 4D (B2: 2RHZE/10RH): Sai vì bệnh nhân 56 tuổi là người lớn (các phác đồ đuôi số 2 không có E ở giai đoạn duy trì chỉ dành cho trẻ em; ở người lớn mắc lao xương khớp phải dùng B1).\n- A sai (PET CT cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. MRI cột sống).\n- B sai (CT cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. MRI cột sống).\n- D sai (Xạ hình cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. MRI cột sống)."
     },
     {
       "id": "q_53",
@@ -969,10 +969,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. IV"
       ],
       "correct_idx": 1,
-      "ans": "3. B. Giai đoạn II (Tổng hợp Case Câu 39: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "B. Giai đoạn II",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE).",
-      "_e": 9,
-      "stem_id": "case_s312_2_lao_r42"
+      "stem_id": "case_s312_2_lao_r42",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (B - Giai đoạn II): Theo cả phân loại 3 giai đoạn lâm sàng trong Giáo trình Bệnh học Lao ĐHYHN 2017 (GĐ I: Khởi phát - mới đau tại chỗ, chưa biến dạng cột sống; GĐ II: Toàn phát - đã phá hủy xương đĩa đệm gây lồi đốt sống, gù, áp xe lạnh hoặc chèn ép; GĐ III: Giai đoạn di chứng/ổn định) và phân loại ngoại khoa GATA 2008 (Type II: đã có phá hủy cấu trúc đốt sống và biến dạng gù nhẹ nhưng chưa có biến chứng liệt thần kinh nặng), bệnh nhân có lồi thân L4, gù nhẹ, chưa yếu liệt và chưa rối loạn cơ tròn được xếp vào Giai đoạn II (B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (PET-CT), 2B (CT cột sống), 2D (Xạ hình xương): CT đánh giá tốt mảnh xương chết và vôi hóa áp xe nhưng kém MRI trong đánh giá đĩa đệm, tủy sống và phần mềm; xạ hình xương và PET-CT không đặc hiệu và đắt tiền.\n- Câu 3A (Giai đoạn I): Sai vì GĐ I cột sống chưa bị biến dạng (chưa có lồi gai sau hay gù).\n- Câu 3C (Giai đoạn III): Sai nếu tính theo phân loại GATA (GĐ III là khi đã có biến chứng liệt thần kinh / rối loạn cơ tròn hoặc gù nặng > 20-30 độ).\n- Câu 4A (A1: 2RHZE/4RHE): Sai vì A1 chỉ kéo dài 6 tháng, dùng cho lao phổi và các thể lao ngoài phổi thông thường (màng phổi, màng bụng, hạch, tiết niệu), không đủ thời gian tiệt căn vi khuẩn lao nằm sâu trong mô xương khớp.\n- Câu 4B (A2: 2RHZE/4RH) và 4D (B2: 2RHZE/10RH): Sai vì bệnh nhân 56 tuổi là người lớn (các phác đồ đuôi số 2 không có E ở giai đoạn duy trì chỉ dành cho trẻ em; ở người lớn mắc lao xương khớp phải dùng B1).\n- A sai (I): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Giai đoạn II).\n- C sai (III): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Giai đoạn II).\n- D sai (IV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Giai đoạn II)."
     },
     {
       "id": "q_54",
@@ -987,10 +987,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. B2"
       ],
       "correct_idx": 2,
-      "ans": "4. C. Phác đồ B1 (2RHZE/10RHE) (Tổng hợp Case Câu 39: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "C. Phác đồ B1 (2RHZE/10RHE)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. D. K cột sống\n2. C. MRI cột sống\n3. B. Giai đoạn II\n4. C. Phác đồ B1 (2RHZE/10RHE).",
-      "_e": 9,
-      "stem_id": "case_s312_2_lao_r42"
+      "stem_id": "case_s312_2_lao_r42",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 4 (C - Phác đồ B1): Theo Hướng dẫn của Bộ Y tế (QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT), bệnh nhân người lớn mắc Lao xương khớp / Lao cột sống mới được điều trị bằng phác đồ B1: 2RHZE/10RHE (2 tháng tấn công bằng 4 thuốc R, H, Z, E hàng ngày và 10 tháng duy trì bằng 3 thuốc R, H, E hàng ngày; tổng thời gian 12 tháng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (PET-CT), 2B (CT cột sống), 2D (Xạ hình xương): CT đánh giá tốt mảnh xương chết và vôi hóa áp xe nhưng kém MRI trong đánh giá đĩa đệm, tủy sống và phần mềm; xạ hình xương và PET-CT không đặc hiệu và đắt tiền.\n- Câu 3A (Giai đoạn I): Sai vì GĐ I cột sống chưa bị biến dạng (chưa có lồi gai sau hay gù).\n- Câu 3C (Giai đoạn III): Sai nếu tính theo phân loại GATA (GĐ III là khi đã có biến chứng liệt thần kinh / rối loạn cơ tròn hoặc gù nặng > 20-30 độ).\n- Câu 4A (A1: 2RHZE/4RHE): Sai vì A1 chỉ kéo dài 6 tháng, dùng cho lao phổi và các thể lao ngoài phổi thông thường (màng phổi, màng bụng, hạch, tiết niệu), không đủ thời gian tiệt căn vi khuẩn lao nằm sâu trong mô xương khớp.\n- Câu 4B (A2: 2RHZE/4RH) và 4D (B2: 2RHZE/10RH): Sai vì bệnh nhân 56 tuổi là người lớn (các phác đồ đuôi số 2 không có E ở giai đoạn duy trì chỉ dành cho trẻ em; ở người lớn mắc lao xương khớp phải dùng B1).\n- A sai (A1): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Phác đồ B1 (2RHZE/10RHE)).\n- B sai (A2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Phác đồ B1 (2RHZE/10RHE)).\n- D sai (B2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Phác đồ B1 (2RHZE/10RHE))."
     },
     {
       "id": "q_55",
@@ -1005,10 +1005,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. NGOẠI TRỪ"
       ],
       "correct_idx": 0,
-      "ans": "1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính) (Tổng hợp Case Câu 40: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ.",
-      "_e": 10,
-      "stem_id": "case_s312_2_lao_r43"
+      "stem_id": "case_s312_2_lao_r43",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (A - Viêm khớp/cột sống nhiễm khuẩn): Bệnh nhân diễn biến rất mạn tính, âm ỉ suốt 6 tháng với đau cột sống, gù lưng, tê bì lan 2 chi dưới mà hoàn toàn KHÔNG sốt, không có hội chứng nhiễm trùng cấp tính. Trong khi đó, Viêm đốt sống - đĩa đệm nhiễm khuẩn do vi khuẩn sinh mủ (thường gặp nhất là tụ cầu vàng Staphylococcus aureus) luôn khởi phát và diễn biến cấp tính rầm rộ với sốt cao, rét run, đau cột sống dữ dội liên tục, bạch cầu máu tăng cao. Ngược lại, Lao cột sống (ở người trung niên/cao tuổi có thể không sốt rõ mà chỉ đau âm ỉ kéo dài dẫn tới gù và chèn ép rễ thần kinh) và Thoái hóa cột sống (không sốt, không sút cân, đau mạn tính kèm chèn ép rễ gây tê bì) đều phù hợp với bệnh cảnh lâm sàng này.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Lao cột sống) và 1C (Thoái hóa cột sống): Đều có thể diễn biến âm ỉ 6 tháng không sốt và gây đau lưng kèm tê bì hai chi dưới, nên sai khi chọn câu 'NGOẠI TRỪ'.\n- Câu 2A (X-quang cột sống) và 2C (CLVT cột sống): Không đánh giá được trực tiếp tủy sống và các rễ thần kinh đang bị chèn ép tốt bằng MRI.\n- Lưu ý câu 3: Tuyệt đối không chọn A1, A2 hay B2 vì bệnh nhân là người lớn (50 tuổi) mắc lao xương khớp.\n- B sai (Lao cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm khớp nhiễm khuẩn).\n- C sai (Thoái hóa cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm khớp nhiễm khuẩn).\n- D sai (NGOẠI TRỪ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm khớp nhiễm khuẩn)."
     },
     {
       "id": "q_56",
@@ -1023,10 +1023,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. NGOẠI TRỪ"
       ],
       "correct_idx": 1,
-      "ans": "2. B. MRI cột sống (Tổng hợp Case Câu 40: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "B. MRI cột sống",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ.",
-      "_e": 10,
-      "stem_id": "case_s312_2_lao_r43"
+      "stem_id": "case_s312_2_lao_r43",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - MRI cột sống): Bệnh nhân đã có biến chứng biến dạng cột sống (gù lưng) và dấu hiệu chèn ép thần kinh (tê bì lan 2 chi dưới), do đó Cộng hưởng từ (MRI) cột sống là cận lâm sàng ưu tiên số 1 để đánh giá mức độ chèn ép tủy sống, đuôi ngựa, rễ thần kinh, tổn thương đĩa đệm và áp xe lạnh trong ống sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Lao cột sống) và 1C (Thoái hóa cột sống): Đều có thể diễn biến âm ỉ 6 tháng không sốt và gây đau lưng kèm tê bì hai chi dưới, nên sai khi chọn câu 'NGOẠI TRỪ'.\n- Câu 2A (X-quang cột sống) và 2C (CLVT cột sống): Không đánh giá được trực tiếp tủy sống và các rễ thần kinh đang bị chèn ép tốt bằng MRI.\n- Lưu ý câu 3: Tuyệt đối không chọn A1, A2 hay B2 vì bệnh nhân là người lớn (50 tuổi) mắc lao xương khớp.\n- A sai (Xquang cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. MRI cột sống).\n- C sai (CLVT cột sống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. MRI cột sống).\n- D sai (NGOẠI TRỪ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. MRI cột sống)."
     },
     {
       "id": "q_57",
@@ -1041,10 +1041,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao niệu quản"
       ],
       "correct_idx": 0,
-      "ans": "3. Phác đồ B1 (2RHZE/10RHE) (Tổng hợp Case Câu 40: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ B1 (2RHZE/10RHE))",
+      "ans": "Phác đồ B1 (2RHZE/10RHE)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. A. Viêm khớp nhiễm khuẩn (Viêm đốt sống đĩa đệm do vi khuẩn sinh mủ cấp tính)\n2. B. MRI cột sống\n3. Phác đồ.",
-      "_e": 10,
-      "stem_id": "case_s312_2_lao_r43"
+      "stem_id": "case_s312_2_lao_r43",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (Phác đồ B1 - 2RHZE/10RHE): Bệnh nhân nữ 50 tuổi (người lớn) được chẩn đoán Lao cột sống mới (chưa từng điều trị lao), chỉ định phác đồ B1 gồm 2 tháng tấn công dùng RHZE hàng ngày và 10 tháng duy trì dùng RHE hàng ngày.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Lao cột sống) và 1C (Thoái hóa cột sống): Đều có thể diễn biến âm ỉ 6 tháng không sốt và gây đau lưng kèm tê bì hai chi dưới, nên sai khi chọn câu 'NGOẠI TRỪ'.\n- Câu 2A (X-quang cột sống) và 2C (CLVT cột sống): Không đánh giá được trực tiếp tủy sống và các rễ thần kinh đang bị chèn ép tốt bằng MRI.\n- Lưu ý câu 3: Tuyệt đối không chọn A1, A2 hay B2 vì bệnh nhân là người lớn (50 tuổi) mắc lao xương khớp.\n- B sai (NGOẠI TRỪ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ B1 (2RHZE/10RHE)).\n- C sai (Lao bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ B1 (2RHZE/10RHE)).\n- D sai (Lao niệu quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ B1 (2RHZE/10RHE))."
     },
     {
       "id": "q_58",
@@ -1059,10 +1059,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao niệu quản"
       ],
       "correct_idx": 1,
-      "ans": "1. B. Lao tiết niệu (Tổng hợp Case Câu 41: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu)\n4. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "B. Lao tiết niệu",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nh.",
-      "_e": 11,
-      "stem_id": "case_s312_2_lao_r44"
+      "stem_id": "case_s312_2_lao_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (B - Lao tiết niệu): Bệnh nhân có yếu tố dịch tễ tiếp xúc nguồn lây rõ ràng (chồng mắc lao) và biểu hiện lâm sàng kinh điển của lao tiết niệu: hội chứng viêm bàng quang mạn tính (tiểu buốt, tiểu dắt) tái đi tái lại dai dẳng, điều trị bằng các kháng sinh thông thường không khỏi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Viêm đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao tiết niệu).\n- C sai (Lao bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao tiết niệu).\n- D sai (Lao niệu quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao tiết niệu)."
     },
     {
       "id": "q_59",
@@ -1077,10 +1077,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Thận ứ nước"
       ],
       "correct_idx": 3,
-      "ans": "2. D. Thận ứ nước (Tổng hợp Case Câu 41: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu)\n4. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "D. Thận ứ nước",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nh.",
-      "_e": 11,
-      "stem_id": "case_s312_2_lao_r44"
+      "stem_id": "case_s312_2_lao_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (D - Thận ứ nước): Theo Giáo trình Bệnh học Lao ĐHYHN, các bệnh lý cần chẩn đoán phân biệt với lao tiết niệu gồm: Nhiễm khuẩn tiết niệu/viêm bàng quang do vi khuẩn thông thường (C), Sỏi tiết niệu (A), Thận đa nang (B), Ung thư thận - bàng quang, Viêm hoại tử đài thận và Viêm cầu thận. Trong khi đó, 'Thận ứ nước' (D) chỉ là một hội chứng/hậu quả hình thái học do tắc nghẽn đường bài xuất (chính lao tiết niệu gây hẹp niệu quản cũng dẫn tới thận ứ nước), không phải là một bệnh nguyên phát độc lập để chẩn đoán phân biệt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Sỏi tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Thận ứ nước).\n- B sai (Thận đa nang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Thận ứ nước).\n- C sai (Nhiễm khuẩn tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Thận ứ nước)."
     },
     {
       "id": "q_60",
@@ -1095,10 +1095,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao bàng quang"
       ],
       "correct_idx": 1,
-      "ans": "3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu) (Tổng hợp Case Câu 41: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu)\n4. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nh.",
-      "_e": 11,
-      "stem_id": "case_s312_2_lao_r44"
+      "stem_id": "case_s312_2_lao_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (a, b, c): Cả 3 nhóm cận lâm sàng đều có giá trị cao trong chẩn đoán lao tiết niệu:\n- Soi bàng quang (a): Thấy niêm mạc xung huyết, các hạt lao màu vàng nhạt/trắng xám xung quanh lỗ niệu quản, ổ loét lao bờ nham nhở, lỗ niệu quản co kéo rộng ra và mất nhu động trông như 'lỗ đánh golf' (golf-hole ureteral orifice).\n- Chụp niệu đồ tĩnh mạch UIV / CT hệ tiết niệu (b): Thấy đài thận bị cắt cụt, nham nhở như mối gặm, hình ảnh hang lao ở nhu mô thận thông với đài thận, niệu quản chít hẹp nhiều đoạn xen kẽ chỗ giãn tạo hình 'chuỗi hạt', bàng quang nhỏ xơ teo.\n- Xét nghiệm vi sinh nước tiểu (c): Tìm thấy vi khuẩn lao trong nước tiểu (AFB, Xpert MTB/RIF, nuôi cấy MGIT/LJ) là tiêu chuẩn vàng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Soi bàng quang thấy hang lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Chụp niệu đồ thấy thận nham nhở, hang lao).\n- C sai (Tìm thấy VK trong nước tiểu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Chụp niệu đồ thấy thận nham nhở, hang lao).\n- D sai (Lao bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Chụp niệu đồ thấy thận nham nhở, hang lao)."
     },
     {
       "id": "q_61",
@@ -1113,10 +1113,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao niệu đạo"
       ],
       "correct_idx": 0,
-      "ans": "4. Phác đồ A1 (2RHZE/4RHE) (Tổng hợp Case Câu 41: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nham nhở, hang lao; Tìm thấy VK lao trong nước tiểu)\n4. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "Phác đồ A1 (2RHZE/4RHE)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. B. Lao tiết niệu\n2. D. Thận ứ nước\n3. a, b, c (Soi bàng quang thấy hang/loét lao; Chụp niệu đồ thấy thận nh.",
-      "_e": 11,
-      "stem_id": "case_s312_2_lao_r44"
+      "stem_id": "case_s312_2_lao_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 4 (Phác đồ A1 - 2RHZE/4RHE): Theo Hướng dẫn của Bộ Y tế (QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT), Lao tiết niệu - sinh dục là lao ngoài phổi không thuộc nhóm lao màng não và không thuộc nhóm lao xương khớp, nên ở người lớn (54 tuổi) được điều trị bằng phác đồ A1 kéo dài 6 tháng (2RHZE/4RHE).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Viêm đường tiết niệu thông thường): Sai vì viêm đường tiết niệu do tạp khuẩn thông thường sẽ đáp ứng nhanh với kháng sinh, không tái diễn trơ với kháng sinh trên bệnh nhân có tiền sử phơi nhiễm lao.\n- Nếu chọn B1 (2RHZE/10RHE) là sai vì B1 chỉ áp dụng cho Lao hệ thần kinh trung ương (màng não) và Lao xương khớp (kể cả cột sống).\n- B sai (Lao bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE)).\n- C sai (Lao niệu quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE)).\n- D sai (Lao niệu đạo): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE))."
     },
     {
       "id": "q_62",
@@ -1131,10 +1131,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao niệu quản"
       ],
       "correct_idx": 0,
-      "ans": "1. A. Lao tiết niệu (Tổng hợp Case Câu 42: 1. A. Lao tiết niệu\n2. B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiểu))",
+      "ans": "A. Lao tiết niệu",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. A. Lao tiết niệu\n2. B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiể.",
-      "_e": 12,
-      "stem_id": "case_s312_2_lao_r45"
+      "stem_id": "case_s312_2_lao_r45",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (A - Lao tiết niệu): Bệnh nhân nữ 36 tuổi có yếu tố dịch tễ tiếp xúc trực tiếp với nguồn lây mạnh trong gia đình (chồng mắc lao phổi AFB (+)) kết hợp triệu chứng rối loạn tiểu tiện (tiểu dắt) kéo dài suốt 1 năm và hoàn toàn không đáp ứng với kháng sinh thông thường. Đây là bệnh cảnh lâm sàng kinh điển của Lao tiết niệu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (Tiếp xúc AFB (+)): Chỉ là yếu tố dịch tễ định hướng nguy cơ lây nhiễm, hoàn toàn không phải là xét nghiệm chẩn đoán xác định bệnh.\n- Câu 2C (PCR có lao): Kỹ thuật PCR cổ điển trên bệnh phẩm nước tiểu dễ gặp hiện tượng chất ức chế phản ứng khuếch đại trong nước tiểu hoặc dương tính giả do ngoại nhiễm, nên trong Giáo trình Bệnh học Lao ĐHYHN, xét nghiệm tìm trực tiếp/nuôi cấy vi khuẩn lao trong nước tiểu (B) luôn được chọn là tiêu chuẩn chẩn đoán xác định chính thống.\n- C sai (Viêm bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao tiết niệu).\n- D sai (Lao niệu quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao tiết niệu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng tương tự câu 41 ở bệnh nhân nữ 36 tuổi. Ở câu 2, trong khi cả 'Xét nghiệm nước tiểu tìm thấy vi khuẩn lao (soi/nuôi cấy)' (B) và 'PCR nước tiểu' (C) đều tìm tác nhân, Giáo trình Bệnh học Lao ĐHYHN nhấn mạnh tiêu chuẩn vàng kinh điển là tìm thấy vi khuẩn lao trong nước tiểu (nhuộm soi AFB và đặc biệt là nuôi cấy nước tiểu). Giữ nguyên đáp án 1A và 2B."
     },
     {
       "id": "q_63",
@@ -1149,10 +1149,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Lao bàng quang"
       ],
       "correct_idx": 1,
-      "ans": "2. B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiểu) (Tổng hợp Case Câu 42: 1. A. Lao tiết niệu\n2. B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiểu))",
+      "ans": "B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiểu)",
       "hint": "Gợi ý (Lec 4: Lao ngoài phổi): Đối chiếu chuẩn kiến thức Lec 4: Lao ngoài phổi ĐHYHN. Đáp án chuẩn: 1. A. Lao tiết niệu\n2. B. Xét nghiệm nước tiểu có vi khuẩn lao (Nuôi cấy / nhuộm soi tìm VK lao trong nước tiể.",
-      "_e": 12,
-      "stem_id": "case_s312_2_lao_r45"
+      "stem_id": "case_s312_2_lao_r45",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - Xét nghiệm nước tiểu có vi khuẩn lao): Tiêu chuẩn vàng để chẩn đoán xác định Lao tiết niệu là tìm thấy trực khuẩn lao trong bệnh phẩm nước tiểu (lấy nước tiểu toàn bãi buổi sáng sớm 3 ngày liên tiếp hoặc nước tiểu 24 giờ để ly tâm lấy cặn làm xét nghiệm nhuộm soi tìm AFB và nuôi cấy trên môi trường MGIT/Lowenstein-Jensen).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (Tiếp xúc AFB (+)): Chỉ là yếu tố dịch tễ định hướng nguy cơ lây nhiễm, hoàn toàn không phải là xét nghiệm chẩn đoán xác định bệnh.\n- Câu 2C (PCR có lao): Kỹ thuật PCR cổ điển trên bệnh phẩm nước tiểu dễ gặp hiện tượng chất ức chế phản ứng khuếch đại trong nước tiểu hoặc dương tính giả do ngoại nhiễm, nên trong Giáo trình Bệnh học Lao ĐHYHN, xét nghiệm tìm trực tiếp/nuôi cấy vi khuẩn lao trong nước tiểu (B) luôn được chọn là tiêu chuẩn chẩn đoán xác định chính thống.\n- A sai (Tiếp xúc AFB (+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Xét nghiệm nước tiểu có lao).\n- C sai (PCR có lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Xét nghiệm nước tiểu có lao).\n- D sai (Lao bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Xét nghiệm nước tiểu có lao).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng tương tự câu 41 ở bệnh nhân nữ 36 tuổi. Ở câu 2, trong khi cả 'Xét nghiệm nước tiểu tìm thấy vi khuẩn lao (soi/nuôi cấy)' (B) và 'PCR nước tiểu' (C) đều tìm tác nhân, Giáo trình Bệnh học Lao ĐHYHN nhấn mạnh tiêu chuẩn vàng kinh điển là tìm thấy vi khuẩn lao trong nước tiểu (nhuộm soi AFB và đặc biệt là nuôi cấy nước tiểu). Giữ nguyên đáp án 1A và 2B."
     },
     {
       "id": "q_64",
@@ -1235,10 +1235,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Cả A,B,C"
       ],
       "correct_idx": 3,
-      "ans": "1. D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi) (Tổng hợp Case Câu 47: 1. D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi)\n2. B. 2 viên/ngày)",
+      "ans": "D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi)",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi)\n2. B. 2 viên/ngày.",
-      "_e": 13,
-      "stem_id": "case_s312_2_lao_r50"
+      "stem_id": "case_s312_2_lao_r50",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (D - Cả A, B, C): Để chẩn đoán xác định Tràn dịch màng phổi do lao ở trẻ em, cần phối hợp cả 3 phương pháp cận lâm sàng thường quy:\n- X-quang ngực thẳng/nghiêng (A): Phát hiện đám mờ đậm đồng nhất ở đáy phổi, mất góc sườn hoành, đường cong Damoiseau và đánh giá tổn thương nhu mô phổi/hạch rốn phổi đi kèm.\n- Siêu âm màng phổi (B): Xác định chính xác lượng dịch, vị trí dịch khu trú, vách hóa fibrin và định vị chỗ chọc dò.\n- Chọc hút dịch màng phổi (C): Lấy dịch xét nghiệm sinh hóa (dịch tiết, protein > 30 g/L, ADA > 40 U/L), tế bào (lympho chiếm ưu thế) và vi sinh (Xpert, Homo AFB, nuôi cấy MGIT).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (1 viên/ngày = 150 mg): Sai vì chỉ tương ứng liều 5 mg/kg/ngày cho trẻ 30 kg (dưới ngưỡng điều trị, gây nguy cơ kháng thuốc); 1 viên 150 mg chỉ đúng cho trẻ nặng khoảng 12 - 15 kg.\n- Câu 2C (3 viên/ngày = 450 mg): Trong bảng phân liều chuẩn của người lớn/trẻ lớn theo viên 150 mg, 3 viên (450 mg) dành cho dải cân nặng 40 - 54 kg (tuy nhiên nếu tính theo liều tối ưu mới 15 mg/kg của WHO cho trẻ em thì 30 kg x 15 mg = 450 mg tương đương 3 viên, nhưng trong đáp án ngân hàng câu hỏi ĐHYHN sử dụng hệ số 10 mg/kg nên chọn B là 2 viên/ngày).\n- Câu 2D (4 viên/ngày = 600 mg): Sai vì 600 mg là liều tối đa dành cho bệnh nhân nặng >= 55 kg.\n- A sai (X quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A,B,C).\n- C sai (Chọc hút dịch màng phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A,B,C).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về trẻ 10 tuổi, nặng 30 kg được chẩn đoán tràn dịch màng phổi (TDMP) do lao. Lưu ý hiệu đính và giải thích rõ cách tính liều Rifampicin ở câu 2: Theo Giáo trình Bệnh học Lao ĐHYHN (liều Rifampicin chuẩn 10 mg/kg/ngày hoặc theo bảng phân mức cân nặng 25 - 39 kg), trẻ 30 kg dùng 300 mg/ngày = 2 viên Rifampicin 150 mg (Đáp án B). Đồng thời bổ sung chú thích theo QĐ 1314/QĐ-BYT (liều Rifampicin trẻ em khuyến cáo 15 mg/kg/ngày, từ 10-20 mg/kg) để hoàn thiện kiến thức."
     },
     {
       "id": "q_69",
@@ -1253,10 +1253,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 4 viên /d"
       ],
       "correct_idx": 1,
-      "ans": "2. B. 2 viên/ngày (Tổng hợp Case Câu 47: 1. D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi)\n2. B. 2 viên/ngày)",
+      "ans": "B. 2 viên/ngày",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. D. Cả A, B, C (X-quang, Siêu âm màng phổi, Chọc hút dịch màng phổi)\n2. B. 2 viên/ngày.",
-      "_e": 13,
-      "stem_id": "case_s312_2_lao_r50"
+      "stem_id": "case_s312_2_lao_r50",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - 2 viên/ngày): Tính liều thuốc Rifampicin viên 150 mg cho bệnh nhi 10 tuổi, cân nặng 30 kg:\n- Theo Giáo trình Bệnh học Lao ĐHYHN: Liều Rifampicin (R) trung bình là 10 mg/kg/ngày (dao động 8 - 12 mg/kg/ngày; theo khuyến cáo mới của WHO/Bộ Y tế cho trẻ em là 10 - 20 mg/kg/ngày).\n- Tính theo công thức chuẩn của bộ đề ĐHYHN: 10 mg/kg/ngày x 30 kg = 300 mg/ngày.\n- Với viên Rifampicin hàm lượng 150 mg: Số viên cần dùng = 300 mg / 150 mg = 2 viên/ngày (cũng hoàn toàn khớp với bảng phân liều theo dải cân nặng 25 - 39 kg dùng 2 viên/ngày).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2A (1 viên/ngày = 150 mg): Sai vì chỉ tương ứng liều 5 mg/kg/ngày cho trẻ 30 kg (dưới ngưỡng điều trị, gây nguy cơ kháng thuốc); 1 viên 150 mg chỉ đúng cho trẻ nặng khoảng 12 - 15 kg.\n- Câu 2C (3 viên/ngày = 450 mg): Trong bảng phân liều chuẩn của người lớn/trẻ lớn theo viên 150 mg, 3 viên (450 mg) dành cho dải cân nặng 40 - 54 kg (tuy nhiên nếu tính theo liều tối ưu mới 15 mg/kg của WHO cho trẻ em thì 30 kg x 15 mg = 450 mg tương đương 3 viên, nhưng trong đáp án ngân hàng câu hỏi ĐHYHN sử dụng hệ số 10 mg/kg nên chọn B là 2 viên/ngày).\n- Câu 2D (4 viên/ngày = 600 mg): Sai vì 600 mg là liều tối đa dành cho bệnh nhân nặng >= 55 kg.\n- A sai (1 viên/d): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 viên/d).\n- C sai (3 viên/d): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 viên/d).\n- D sai (4 viên /d): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 viên/d).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về trẻ 10 tuổi, nặng 30 kg được chẩn đoán tràn dịch màng phổi (TDMP) do lao. Lưu ý hiệu đính và giải thích rõ cách tính liều Rifampicin ở câu 2: Theo Giáo trình Bệnh học Lao ĐHYHN (liều Rifampicin chuẩn 10 mg/kg/ngày hoặc theo bảng phân mức cân nặng 25 - 39 kg), trẻ 30 kg dùng 300 mg/ngày = 2 viên Rifampicin 150 mg (Đáp án B). Đồng thời bổ sung chú thích theo QĐ 1314/QĐ-BYT (liều Rifampicin trẻ em khuyến cáo 15 mg/kg/ngày, từ 10-20 mg/kg) để hoàn thiện kiến thức."
     },
     {
       "id": "q_70",
@@ -1288,10 +1288,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Hạ đường huyết"
       ],
       "correct_idx": 1,
-      "ans": "1. B. Viêm màng não mủ (Tổng hợp Case Câu 49: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy)",
+      "ans": "B. Viêm màng não mủ",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy.",
-      "_e": 14,
-      "stem_id": "case_s312_2_lao_r52"
+      "stem_id": "case_s312_2_lao_r52",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (B - Viêm màng não mủ): Tương tự câu 48, trẻ có nguồn lây lao trực tiếp từ mẹ (mẹ mắc lao phổi AFB (+)), sốt kéo dài kèm co giật và đã được điều trị bằng các phác đồ kháng sinh mạnh phối hợp đặc trị viêm màng não mủ tại Bệnh viện Nhi Trung ương nhưng không khỏi. Do đó, nguyên nhân co giật do Viêm màng não mủ (B) đã được loại trừ trên lâm sàng. Các nguyên nhân gây co giật cần nghĩ đến ở trẻ này bao gồm: Lao màng não (A - nguyên nhân chính gây phù não, u lao, viêm mạch não và hạ natri máu gây co giật), Động kinh (C - chẩn đoán phân biệt hoặc động kinh thứ phát), và Hạ đường huyết (D - biến chứng rối loạn chuyển hóa ở trẻ sốt cao kéo dài, ăn kém/nôn nhiều).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Lao màng não), 1C (Động kinh), 1D (Hạ đường huyết): Đều là các nguyên nhân có thể gây co giật trên bệnh nhi này, nên sai khi chọn câu 'TRỪ'.\n- Câu 2A (Vạch màng não (+)), 2B (Gáy cứng), 2D (Kernig (+)): Đều là triệu chứng thực thể của hội chứng màng não, nên sai khi chọn câu 'TRỪ'.\n- Câu 3B (Đường máu mao mạch): Chỉ là xét nghiệm cấp cứu tại giường để phát hiện/loại trừ hạ đường huyết gây co giật và dùng để đối chiếu với nồng độ đường trong dịch não tủy, không thể chẩn đoán xác định căn nguyên lao màng não.\n- A sai (Lao màng não): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm màng não mủ).\n- C sai (Động kinh): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm màng não mủ).\n- D sai (Hạ đường huyết): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm màng não mủ)."
     },
     {
       "id": "q_72",
@@ -1306,10 +1306,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Kernig"
       ],
       "correct_idx": 2,
-      "ans": "2. C. Gáy mềm (Tổng hợp Case Câu 49: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy)",
+      "ans": "C. Gáy mềm",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy.",
-      "_e": 14,
-      "stem_id": "case_s312_2_lao_r52"
+      "stem_id": "case_s312_2_lao_r52",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (C - Gáy mềm): Khi khám Hội chứng màng não dương tính, các triệu chứng thực thể bao gồm: Cứng gáy / Gáy cứng (+) (B), dấu hiệu Kernig (+) (D), dấu hiệu Brudzinski (+), và dấu hiệu Vạch màng não Trousseau (+) (A - do rối loạn vận mạch giao cảm). 'Gáy mềm' (C) là trạng thái bình thường khi KHÔNG có hội chứng màng não (hoặc chỉ gặp ở trẻ sơ sinh/nhũ nhi quá nhỏ khi cơ cổ chưa phát triển và thóp chưa đóng kín).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Lao màng não), 1C (Động kinh), 1D (Hạ đường huyết): Đều là các nguyên nhân có thể gây co giật trên bệnh nhi này, nên sai khi chọn câu 'TRỪ'.\n- Câu 2A (Vạch màng não (+)), 2B (Gáy cứng), 2D (Kernig (+)): Đều là triệu chứng thực thể của hội chứng màng não, nên sai khi chọn câu 'TRỪ'.\n- Câu 3B (Đường máu mao mạch): Chỉ là xét nghiệm cấp cứu tại giường để phát hiện/loại trừ hạ đường huyết gây co giật và dùng để đối chiếu với nồng độ đường trong dịch não tủy, không thể chẩn đoán xác định căn nguyên lao màng não.\n- A sai (Vạch màng não (+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Gáy mềm).\n- B sai (Gáy cứng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Gáy mềm).\n- D sai (Kernig): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Gáy mềm)."
     },
     {
       "id": "q_73",
@@ -1324,10 +1324,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Siêu âm màng phổi"
       ],
       "correct_idx": 0,
-      "ans": "3. A. Dịch não tủy (Tổng hợp Case Câu 49: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy)",
+      "ans": "A. Dịch não tủy",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Viêm màng não mủ\n2. C. Gáy mềm\n3. A. Dịch não tủy.",
-      "_e": 14,
-      "stem_id": "case_s312_2_lao_r52"
+      "stem_id": "case_s312_2_lao_r52",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (A - Dịch não tủy): Xét nghiệm quyết định và có giá trị nhất để chẩn đoán xác định Lao màng não cho trẻ là Chọc dò dịch não tủy (đánh giá áp lực, màu sắc vàng chanh, sinh hóa Pandy (+), protein tăng, đường và muối giảm, tế bào lympho tăng ưu thế, và làm Xpert MTB/RIF, nuôi cấy MGIT).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Lao màng não), 1C (Động kinh), 1D (Hạ đường huyết): Đều là các nguyên nhân có thể gây co giật trên bệnh nhi này, nên sai khi chọn câu 'TRỪ'.\n- Câu 2A (Vạch màng não (+)), 2B (Gáy cứng), 2D (Kernig (+)): Đều là triệu chứng thực thể của hội chứng màng não, nên sai khi chọn câu 'TRỪ'.\n- Câu 3B (Đường máu mao mạch): Chỉ là xét nghiệm cấp cứu tại giường để phát hiện/loại trừ hạ đường huyết gây co giật và dùng để đối chiếu với nồng độ đường trong dịch não tủy, không thể chẩn đoán xác định căn nguyên lao màng não.\n- B sai (Đường máu mao mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Dịch não tuỷ).\n- C sai (X quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Dịch não tuỷ).\n- D sai (Siêu âm màng phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Dịch não tuỷ)."
     },
     {
       "id": "q_74",
@@ -1342,10 +1342,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Che lấp phế chủ"
       ],
       "correct_idx": 1,
-      "ans": "1. B. Hình ảnh trực tiếp hạch to trung thất (Tổng hợp Case Câu 50: 1. B. Hình ảnh trực tiếp hạch to trung thất\n2. B. Lao sơ nhiễm)",
+      "ans": "B. Hình ảnh trực tiếp hạch to trung thất",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Hình ảnh trực tiếp hạch to trung thất\n2. B. Lao sơ nhiễm.",
-      "_e": 15,
-      "stem_id": "case_s312_2_lao_r53"
+      "stem_id": "case_s312_2_lao_r53",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (B - Hình ảnh trực tiếp hạch to trung thất): Trên phim X-quang ngực của trẻ, vùng rốn phổi và cạnh khí quản có khối mờ tròn/bầu dục bờ ngoài rõ nét lồi vào phế trường, che lấp cấu trúc rốn phổi bình thường. Đây là hình ảnh nhìn thấy trực tiếp bóng mờ của các hạch bạch huyết trung thất - rốn phổi bị viêm phì đại (khác với hình ảnh gián tiếp là xẹp phổi hoặc khí phế thũng khu trú do hạch chèn ép lòng phế quản).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Hình ảnh gián tiếp hạch to trung thất): Sai vì phim nhìn thấy trực tiếp khối mờ của hạch phì đại chứ không phải hình ảnh xẹp phổi/ứ khí thứ phát.\n- Câu 2A (Lao phổi): Sai vì 'Lao phổi' (thứ phát / hậu sơ nhiễm) đặc trưng bởi tổn thương nốt, đám mờ thâm nhiễm hoặc hang ở nhu mô phổi (thường gặp ở trẻ lớn > 10 tuổi hoặc người lớn), trong khi tổn thương hạch trung thất - rốn phổi đơn thuần hoặc phức hợp sơ nhiễm ở trẻ 4 tuổi được định danh chính xác là Lao sơ nhiễm.\n- Câu 2C (Lao màng phổi): Sai vì trẻ không có hội chứng tràn dịch màng phổi trên lâm sàng và X-quang.\n- A sai (Hình ảnh gián tiếp hạch to trung thất): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất).\n- C sai (Trung thất trên rộng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất).\n- D sai (Che lấp phế chủ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về trẻ 4 tuổi sốt nhẹ, nổi hạch cổ, có nguồn lây lao rõ rệt trong gia đình (bố đang điều trị lao phổi AFB (+)/HIV, mẹ đã hoàn thành điều trị lao phổi) và phim X-quang ngực có hình ảnh hạch to vùng rốn phổi/cạnh khí quản. Giữ nguyên đáp án 1B và 2B."
     },
     {
       "id": "q_75",
@@ -1360,10 +1360,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. X quang"
       ],
       "correct_idx": 1,
-      "ans": "2. B. Lao sơ nhiễm (Tổng hợp Case Câu 50: 1. B. Hình ảnh trực tiếp hạch to trung thất\n2. B. Lao sơ nhiễm)",
+      "ans": "B. Lao sơ nhiễm",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Hình ảnh trực tiếp hạch to trung thất\n2. B. Lao sơ nhiễm.",
-      "_e": 15,
-      "stem_id": "case_s312_2_lao_r53"
+      "stem_id": "case_s312_2_lao_r53",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - Lao sơ nhiễm): Trẻ nhỏ 4 tuổi (lứa tuổi điển hình của lao tiên phát dưới 5 tuổi), có tiền sử tiếp xúc mật thiết với nguồn lây lao phổi AFB (+) trong gia đình (cả bố và mẹ), lâm sàng mới khởi phát sốt nhẹ, nổi hạch ngoại vi (hạch cổ) và X-quang ngực có hình ảnh hạch to trung thất - rốn phổi mà chưa có tổn thương thâm nhiễm phá hủy tạo hang ở nhu mô phổi như người lớn. Tập hợp các dữ kiện này khẳng định chẩn đoán điển hình là Lao sơ nhiễm (Primary tuberculosis).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (Hình ảnh gián tiếp hạch to trung thất): Sai vì phim nhìn thấy trực tiếp khối mờ của hạch phì đại chứ không phải hình ảnh xẹp phổi/ứ khí thứ phát.\n- Câu 2A (Lao phổi): Sai vì 'Lao phổi' (thứ phát / hậu sơ nhiễm) đặc trưng bởi tổn thương nốt, đám mờ thâm nhiễm hoặc hang ở nhu mô phổi (thường gặp ở trẻ lớn > 10 tuổi hoặc người lớn), trong khi tổn thương hạch trung thất - rốn phổi đơn thuần hoặc phức hợp sơ nhiễm ở trẻ 4 tuổi được định danh chính xác là Lao sơ nhiễm.\n- Câu 2C (Lao màng phổi): Sai vì trẻ không có hội chứng tràn dịch màng phổi trên lâm sàng và X-quang.\n- A sai (Lao phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao sơ nhiễm).\n- C sai (Lao màng phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao sơ nhiễm).\n- D sai (X quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao sơ nhiễm).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về trẻ 4 tuổi sốt nhẹ, nổi hạch cổ, có nguồn lây lao rõ rệt trong gia đình (bố đang điều trị lao phổi AFB (+)/HIV, mẹ đã hoàn thành điều trị lao phổi) và phim X-quang ngực có hình ảnh hạch to vùng rốn phổi/cạnh khí quản. Giữ nguyên đáp án 1B và 2B."
     },
     {
       "id": "q_76",
@@ -1378,10 +1378,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Che lấp cửa sổ phế chủ"
       ],
       "correct_idx": 1,
-      "ans": "1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi) (Tổng hợp Case Câu 51: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH))",
+      "ans": "B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH).",
-      "_e": 16,
-      "stem_id": "case_s312_2_lao_r54"
+      "stem_id": "case_s312_2_lao_r54",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (B - Hình ảnh trực tiếp hạch to trung thất): Trên phim X-quang ngực và CT lồng ngực của bệnh nhi, thấy rõ khối hạch trung thất - rốn phổi trái kích thước 14 mm (và phức hợp sơ nhiễm bên phải / che lấp cửa sổ phế chủ bên trái). Đây là hình ảnh trực tiếp của hạch bạch huyết trong lồng ngực bị viêm phì đại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Hình ảnh gián tiếp hạch to trung thất): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất).\n- C sai (Trung thất trên rộng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất).\n- D sai (Che lấp cửa sổ phế chủ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hình ảnh trực tiếp hạch to trung thất)."
     },
     {
       "id": "q_77",
@@ -1396,10 +1396,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Che lấp cửa sổ phế chủ"
       ],
       "correct_idx": 0,
-      "ans": "2. A. Lao sơ nhiễm (Tổng hợp Case Câu 51: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH))",
+      "ans": "A. Lao sơ nhiễm",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH).",
-      "_e": 16,
-      "stem_id": "case_s312_2_lao_r54"
+      "stem_id": "case_s312_2_lao_r54",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (A - Lao sơ nhiễm): Chẩn đoán xác định Lao sơ nhiễm ở trẻ em (khi xét nghiệm vi sinh dịch dạ dày/phân âm tính) dựa trên 5 tiêu chuẩn trụ cột hoàn toàn hội tụ ở bệnh nhi này:\n- Dịch tễ (Nguồn lây): Có bố mắc lao phổi AFB (+) trong gia đình.\n- Lâm sàng: Hội chứng nhiễm trùng nhiễm độc lao mạn tính (> 2 tuần: sốt nhẹ về chiều 2 tháng, ra mồ hôi trộm, ăn kém, gầy sút 3 kg/2 tháng, suy dinh dưỡng nặng 9 kg) kèm triệu chứng chèn ép đường thở (ho khò khè kéo dài do hạch rốn phổi trái 14 mm đè ép làm hẹp phế quản gốc trái), điều trị kháng sinh phổ rộng (Cefixim + Klacid) không đáp ứng.\n- Miễn dịch lao dương tính: Xét nghiệm IGRA (Quantiferon-TB Gold) dương tính (+).\n- Hình ảnh học (X-quang / CT ngực): Hình ảnh phức hợp sơ nhiễm (nốt nhu mô + hạch trung thất rốn phổi to 14 mm chèn ép phế quản gốc trái).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- (Viêm phế quản phổi thông thường hoặc Viêm phổi do Mycoplasma): Đã bị loại trừ vì PCR đa mồi Mycoplasma âm tính và đã điều trị 2 đợt Cephalosporin thế hệ 3 (Cefixim) phối hợp Macrolid (Klacid - đặc trị vi khuẩn không điển hình) mà hoàn toàn không đỡ.\n- B sai (Lao …): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao sơ nhiễm).\n- C sai (X quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao sơ nhiễm).\n- D sai (Che lấp cửa sổ phế chủ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao sơ nhiễm)."
     },
     {
       "id": "q_78",
@@ -1414,10 +1414,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Che lấp cửa sổ phế chủ"
       ],
       "correct_idx": 0,
-      "ans": "3. Phác đồ A2 (2RHZE/4RH) (Tổng hợp Case Câu 51: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH))",
+      "ans": "Phác đồ A2 (2RHZE/4RH)",
       "hint": "Gợi ý (Lec 6: Lao TE (phổi, ngoài phổi)): Đối chiếu chuẩn kiến thức Lec 6: Lao TE (phổi, ngoài phổi) ĐHYHN. Đáp án chuẩn: 1. B. Hình ảnh trực tiếp hạch to trung thất (rốn phổi)\n2. A. Lao sơ nhiễm\n3. Phác đồ A2 (2RHZE/4RH).",
-      "_e": 16,
-      "stem_id": "case_s312_2_lao_r54"
+      "stem_id": "case_s312_2_lao_r54",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (Phác đồ A2 - 2RHZE/4RH): Theo Hướng dẫn của Bộ Y tế (QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT), bệnh nhi mắc Lao sơ nhiễm có biến chứng hạch trung thất to chèn ép gây hẹp phế quản và có tổn thương nốt nhu mô được điều trị bằng phác đồ dành cho lao trẻ em là A2: 2RHZE/4RH (2 tháng tấn công với R, H, Z, E và 4 tháng duy trì với R, H hàng ngày).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Không dùng phác đồ A1 (2RHZE/4RHE) của người lớn cho trẻ nhỏ 3 tuổi vì ở giai đoạn duy trì của trẻ em không dùng Ethambutol (khó theo dõi biến chứng viêm dây thần kinh thị giác ở trẻ 3 tuổi).\n- B sai (Lao phổi / Viêm phế quản phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A2 (2RHZE/4RH)).\n- C sai (X quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A2 (2RHZE/4RH)).\n- D sai (Che lấp cửa sổ phế chủ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A2 (2RHZE/4RH))."
     },
     {
       "id": "q_79",
@@ -1500,10 +1500,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Gần nhà tiện đi lại"
       ],
       "correct_idx": 0,
-      "ans": "1. Phác đồ B1 (2RHZE/10RHE) (Tổng hợp Case Câu 56: 1. Phác đồ B1 (2RHZE/10RHE)\n2. A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liều 20-25 mg/kg trong giai đoạn tấn công thì tương ứng B. 3 viên/ngày))",
+      "ans": "Phác đồ B1 (2RHZE/10RHE)",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. Phác đồ B1 (2RHZE/10RHE)\n2. A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liề.",
-      "_e": 17,
-      "stem_id": "case_s312_2_lao_r59"
+      "stem_id": "case_s312_2_lao_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (Phác đồ B1 - 2RHZE/10RHE): Bệnh nhân nam người lớn (55 kg) mắc Lao màng não mới, chức năng gan thận bình thường, bắt buộc phải điều trị bằng phác đồ B1 dành cho lao hệ thần kinh trung ương và xương khớp ở người lớn: 2 tháng tấn công dùng 4 thuốc R, H, Z, E hàng ngày và 10 tháng duy trì dùng 3 thuốc R, H, E hàng ngày (tổng thời gian 12 tháng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (3 viên = 1,2 g = 1.200 mg): Tương ứng với mức liều ~22 mg/kg/ngày; phương án B sẽ được chọn nếu đề bài áp dụng mức liều tấn công tối đa theo sách giáo trình cũ (25 mg/kg/ngày trong 2 tháng đầu: 25 x 55 = 1.375 mg ~ 1,2 g = 3 viên). Tuy nhiên theo đáp án khóa chuẩn của bộ đề thi hiện tại (dựa trên liều chuẩn 15 mg/kg), đáp án là A (2 viên).\n- Phương án C (4 viên = 1,6 g = 1.600 mg): Tương ứng gần 30 mg/kg/ngày cho bệnh nhân 55 kg, vượt quá liều khuyến cáo ở người lớn55 kg và làm tăng nguy cơ viêm dây thần kinh thị giác hậu nhãn cầu; liều 1.600 mg (4 viên) chỉ dùng cho bệnh nhân rất nặng cân (> 70 - 80 kg).\n- D sai (Gần nhà tiện đi lại): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ B1 (2RHZE/10RHE)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng về bệnh nhân nam 55 kg được chẩn đoán Lao màng não, chức năng gan thận bình thường. Giữ nguyên đáp án 1: Phác đồ B1 (2RHZE/10RHE) và 2: A (2 viên Ethambutol 0,4g/ngày - đồng thời phân tích rõ trường hợp tính theo liều 20 mg/kg ra 3 viên)."
     },
     {
       "id": "q_84",
@@ -1518,10 +1518,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 3 viên = 1,2 g = 1.200 mg"
       ],
       "correct_idx": 0,
-      "ans": "2. A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liều 20-25 mg/kg trong giai đoạn tấn công thì tương ứng B. 3 viên/ngày) (Tổng hợp Case Câu 56: 1. Phác đồ B1 (2RHZE/10RHE)\n2. A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liều 20-25 mg/kg trong giai đoạn tấn công thì tương ứng B. 3 viên/ngày))",
+      "ans": "A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liều 20-25 mg/kg trong giai đoạn tấn công thì tương ứng B. 3 viên/ngày)",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. Phác đồ B1 (2RHZE/10RHE)\n2. A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liề.",
-      "_e": 17,
-      "stem_id": "case_s312_2_lao_r59"
+      "stem_id": "case_s312_2_lao_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (A - 2 viên Ethambutol 0,4g mỗi ngày): Tính số viên Ethambutol hàm lượng 0,4 g (400 mg) cho bệnh nhân nặng 55 kg:\n- Theo Giáo trình Bệnh học Lao ĐHYHN và Hướng dẫn Quốc gia (QĐ 1314/QĐ-BYT): Liều Ethambutol (E) chuẩn ở người lớn là 15 mg/kg/ngày (dao động từ 15 - 20 mg/kg/ngày).\n- Với cân nặng 55 kg: 15 mg/kg/ngày x 55 kg = 825 mg/ngày ≈ 0,8 g/ngày.\n- Với viên Ethambutol 0,4 g (400 mg): Số viên cần dùng mỗi ngày = 0,8 g / 0,4 g = 2 viên/ngày (Đáp án A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (3 viên = 1,2 g = 1.200 mg): Tương ứng với mức liều ~22 mg/kg/ngày; phương án B sẽ được chọn nếu đề bài áp dụng mức liều tấn công tối đa theo sách giáo trình cũ (25 mg/kg/ngày trong 2 tháng đầu: 25 x 55 = 1.375 mg ~ 1,2 g = 3 viên). Tuy nhiên theo đáp án khóa chuẩn của bộ đề thi hiện tại (dựa trên liều chuẩn 15 mg/kg), đáp án là A (2 viên).\n- Phương án C (4 viên = 1,6 g = 1.600 mg): Tương ứng gần 30 mg/kg/ngày cho bệnh nhân 55 kg, vượt quá liều khuyến cáo ở người lớn55 kg và làm tăng nguy cơ viêm dây thần kinh thị giác hậu nhãn cầu; liều 1.600 mg (4 viên) chỉ dùng cho bệnh nhân rất nặng cân (> 70 - 80 kg).\n- D sai (3 viên = 1,2 g = 1.200 mg): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 2 viên/ngày (tính theo liều chuẩn SGK 15 mg/kg/ngày; lưu ý nếu tính theo liều 20-25 mg/kg trong giai đoạn tấn công thì tương ứng B. 3 viên/ngày)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng về bệnh nhân nam 55 kg được chẩn đoán Lao màng não, chức năng gan thận bình thường. Giữ nguyên đáp án 1: Phác đồ B1 (2RHZE/10RHE) và 2: A (2 viên Ethambutol 0,4g/ngày - đồng thời phân tích rõ trường hợp tính theo liều 20 mg/kg ra 3 viên)."
     },
     {
       "id": "q_85",
@@ -1570,10 +1570,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Phác đồ B2 (2RHZE/10RH)"
       ],
       "correct_idx": 1,
-      "ans": "1. B. Phác đồ A2 (2RHZE/4RH) (Tổng hợp Case Câu 59: 1. B. Phác đồ A2 (2RHZE/4RH)\n2. C. 2,5 viên/ngày)",
+      "ans": "B. Phác đồ A2 (2RHZE/4RH)",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. B. Phác đồ A2 (2RHZE/4RH)\n2. C. 2,5 viên/ngày.",
-      "_e": 18,
-      "stem_id": "case_s312_2_lao_r62"
+      "stem_id": "case_s312_2_lao_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (B - Phác đồ A2): Bệnh nhân là trẻ em (10 tuổi, nặng 30 kg), tiền sử khỏe mạnh (chưa từng điều trị lao), được chẩn đoán Lao phổi mới, chức năng gan thận bình thường. Theo Hướng dẫn của Bộ Y tế (QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT), phác đồ chuẩn cho lao phổi trẻ em là Phác đồ A2: 2RHZE/4RH (2 tháng tấn công dùng 4 thuốc R, H, Z, E hàng ngày và 4 tháng duy trì dùng 2 thuốc R, H hàng ngày).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (A1: 2RHZE/4RHE): Sai vì A1 là phác đồ dành cho người lớn (có thêm Ethambutol ở 4 tháng duy trì).\n- Câu 1C (B1) và 1D (B2): Sai vì B1 và B2 là các phác đồ kéo dài 12 tháng dành cho lao màng não và lao xương khớp.\n- Câu 2A (0,5 viên/ngày) và 2B (1 viên/ngày): Quá thấp so với cân nặng 30 kg (0,5 viên chỉ dùng cho trẻ ~6 kg; 1 viên chỉ dùng cho trẻ ~12 - 15 kg).\n- Câu 2D (3 viên/ngày = 450 mg R / 225 mg H / 1.200 mg Z): Là liều dành cho bệnh nhân có cân nặng từ 40 - 54 kg.\n- A sai (Phác đồ A1 (2RHZE/4RHE)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phác đồ A2 (2RHZE/4RH)).\n- C sai (Phác đồ B1 (2RHZE/10RHE)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phác đồ A2 (2RHZE/4RH)).\n- D sai (Phác đồ B2 (2RHZE/10RH)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phác đồ A2 (2RHZE/4RH)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về bệnh nhi nữ 10 tuổi, nặng 30 kg, chẩn đoán lao phổi mới, chức năng gan thận bình thường. Hiệu đính và giải thích chi tiết phần ghi chú (`raw_note`) ở câu 2: Trong `raw_note`, sinh viên chỉ tính theo liều người lớn (10/5/25 mg/kg) nên ra 2 viên, dẫn đến thắc mắc tại sao đáp án đúng của đề lại là C (2,5 viên/ngày). Cần chứng minh rõ: Ở trẻ em (10 tuổi, 30 kg), theo Hướng dẫn điều trị lao trẻ em, liều các thuốc chống lao tính theo mg/kg cao hơn người lớn (R: 10-20 mg/kg, H: 7-15 mg/kg, Z: 30-40 mg/kg). Với viên Tuberzid 625 mg (chứa R 150 mg / H 75 mg / Z 400 mg), dùng 2,5 viên/ngày sẽ cung cấp: Z = 2,5 x 400 = 1.000 mg (tức 33,3 mg/kg/ngày - nằm chuẩn xác trong khoảng 30-40 mg/kg của Z), R = 2,5 x 150 = 375 mg (12,5 mg/kg/ngày - chuẩn 10-20 mg/kg) và H = 2,5 x 75 = 187,5 mg (6,25 mg/kg/ngày). Do đó C (2,5 viên/ngày) là đáp án hoàn toàn chính xác về mặt dược lâm sàng! Đáp án giữ nguyên: 1B (A2) và 2C (2,5 viên/ngày)."
     },
     {
       "id": "q_88",
@@ -1588,10 +1588,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 3 viên/ ngày"
       ],
       "correct_idx": 2,
-      "ans": "2. C. 2,5 viên/ngày (Tổng hợp Case Câu 59: 1. B. Phác đồ A2 (2RHZE/4RH)\n2. C. 2,5 viên/ngày)",
+      "ans": "C. 2,5 viên/ngày",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. B. Phác đồ A2 (2RHZE/4RH)\n2. C. 2,5 viên/ngày.",
-      "_e": 18,
-      "stem_id": "case_s312_2_lao_r62"
+      "stem_id": "case_s312_2_lao_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (C - 2,5 viên/ngày): Tính số viên thuốc phối hợp cố định liều Tuberzid 625 mg trong giai đoạn tấn công cho trẻ 10 tuổi nặng 30 kg:\n- Thành phần 1 viên Tuberzid 625 mg gồm 3 thuốc: Rifampicin (R) 150 mg + Isoniazid (H) 75 mg + Pyrazinamid (Z) 400 mg (tổng khối lượng hoạt chất: 150 + 75 + 400 = 625 mg).\n- Theo Giáo trình Bệnh học Lao ĐHYHN và Hướng dẫn Quốc gia, khoảng liều lượng thuốc chống lao hàng ngày cho bệnh nhi (30 kg) là:\n  + Pyrazinamid (Z): 30 - 40 mg/kg/ngày (trung bình 35 mg/kg/ngày) -> Với trẻ 30 kg cần: 30 đến 35 mg/kg x 30 kg = 900 - 1.050 mg Z/ngày. Lấy 1.000 mg Z chia cho hàm lượng 400 mg Z trong mỗi viên Tuberzid: 1.000 / 400 = 2,5 viên/ngày.\n  + Kiểm tra lại liều R và H khi dùng 2,5 viên Tuberzid 625 mg/ngày:\n    * Rifampicin (R): 2,5 x 150 mg = 375 mg/ngày -> tương đương 375 / 30 = 12,5 mg/kg/ngày (hoàn toàn nằm trong khoảng liều chuẩn 10 - 20 mg/kg/ngày cho trẻ em và 8 - 12 mg/kg của SGK).\n    * Isoniazid (H): 2,5 x 75 mg = 187,5 mg/ngày -> tương đương 187,5 / 30 = 6,25 mg/kg/ngày (nằm chuẩn trong khoảng 5 - 10 mg/kg/ngày).\nDo đó, liều 2,5 viên Tuberzid 625 mg/ngày (C) là chính xác tuyệt đối.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A (A1: 2RHZE/4RHE): Sai vì A1 là phác đồ dành cho người lớn (có thêm Ethambutol ở 4 tháng duy trì).\n- Câu 1C (B1) và 1D (B2): Sai vì B1 và B2 là các phác đồ kéo dài 12 tháng dành cho lao màng não và lao xương khớp.\n- Câu 2A (0,5 viên/ngày) và 2B (1 viên/ngày): Quá thấp so với cân nặng 30 kg (0,5 viên chỉ dùng cho trẻ ~6 kg; 1 viên chỉ dùng cho trẻ ~12 - 15 kg).\n- Câu 2D (3 viên/ngày = 450 mg R / 225 mg H / 1.200 mg Z): Là liều dành cho bệnh nhân có cân nặng từ 40 - 54 kg.\n- A sai (0,5 viên/ ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2,5 viên/ ngày).\n- B sai (1 viên/ ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2,5 viên/ ngày).\n- D sai (3 viên/ ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2,5 viên/ ngày).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng về bệnh nhi nữ 10 tuổi, nặng 30 kg, chẩn đoán lao phổi mới, chức năng gan thận bình thường. Hiệu đính và giải thích chi tiết phần ghi chú (`raw_note`) ở câu 2: Trong `raw_note`, sinh viên chỉ tính theo liều người lớn (10/5/25 mg/kg) nên ra 2 viên, dẫn đến thắc mắc tại sao đáp án đúng của đề lại là C (2,5 viên/ngày). Cần chứng minh rõ: Ở trẻ em (10 tuổi, 30 kg), theo Hướng dẫn điều trị lao trẻ em, liều các thuốc chống lao tính theo mg/kg cao hơn người lớn (R: 10-20 mg/kg, H: 7-15 mg/kg, Z: 30-40 mg/kg). Với viên Tuberzid 625 mg (chứa R 150 mg / H 75 mg / Z 400 mg), dùng 2,5 viên/ngày sẽ cung cấp: Z = 2,5 x 400 = 1.000 mg (tức 33,3 mg/kg/ngày - nằm chuẩn xác trong khoảng 30-40 mg/kg của Z), R = 2,5 x 150 = 375 mg (12,5 mg/kg/ngày - chuẩn 10-20 mg/kg) và H = 2,5 x 75 = 187,5 mg (6,25 mg/kg/ngày). Do đó C (2,5 viên/ngày) là đáp án hoàn toàn chính xác về mặt dược lâm sàng! Đáp án giữ nguyên: 1B (A2) và 2C (2,5 viên/ngày)."
     },
     {
       "id": "q_89",
@@ -1606,10 +1606,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 2 SHRE/5(HRE)3"
       ],
       "correct_idx": 1,
-      "ans": "1. b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì dùng phác đồ A1: 2RHZE/4RHE) (Tổng hợp Case Câu 60: 1. b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì dùng phác đồ A1: 2RHZE/4RHE)\n2. c. 10 viên/ngày)",
+      "ans": "b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì dùng phác đồ A1: 2RHZE/4RHE)",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT.",
-      "_e": 19,
-      "stem_id": "case_s312_2_lao_r63"
+      "stem_id": "case_s312_2_lao_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (Phác đồ điều trị thuốc chống lao):\n- Xét trong 4 phương án a (`2SHRE/4RH`), b (`2HRZE/6HE`), c (`2HRZE/6(HRE)3`), d (`2SHRE/5(HRE)3`) của đề gốc:\n  + Phương án a và d bị loại ngay vì thứ nhất là thiếu Pyrazinamid (Z) trong giai đoạn tấn công (chỉ có S, H, R, E), thứ hai là ở bệnh nhân đồng nhiễm HIV có tiền sử nghiện chích ma túy, nguyên tắc là tránh dùng thuốc tiêm Streptomycin (S) để hạn chế nguy cơ lây truyền HIV/HBV/HCV qua tiêm truyền, thay vào đó dùng Ethambutol (E) đường uống.\n  + Phương án c bị loại vì ở bệnh nhân đồng nhiễm HIV, tuyệt đối KHÔNG dùng phác đồ cách quãng 3 lần/tuần ở giai đoạn duy trì `6(HRE)3` do nguy cơ thất bại và kháng thuốc Rifampicin rất cao, bắt buộc phải dùng thuốc HÀNG NGÀY trong suốt cả liệu trình.\n  + Do đó, trong 4 phương án đã cho, chỉ có `b. 2HRZE/6HE` (dùng 4 thuốc đường uống hàng ngày trong 2 tháng tấn công và dùng thuốc hàng ngày trong giai đoạn duy trì) là đúng theo phác đồ sách giáo trình cũ. (Lưu ý: Hiện nay theo QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT, phác đồ chuẩn cho bệnh nhân này là A1: `2RHZE/4RHE`).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1a (`2SHRE/4RH`) và 1d (`2SHRE/5(HRE)3`): Sai cấu trúc phác đồ vì thiếu Pyrazinamid (Z) trong giai đoạn tấn công và dùng thuốc tiêm S trên bệnh nhân HIV nghiện chích ma túy.\n- Câu 1c (`2HRZE/6(HRE)3`): Sai vì dùng thuốc cách quãng 3 lần/tuần ở giai đoạn duy trì trên bệnh nhân HIV.\n- Câu 2a (5 viên = 25 mg/ngày, tức 0,5 mg/kg): Chỉ đúng cho giai đoạn đã giảm liều từ tuần thứ 3 - 4 trở đi hoặc cho trẻ nhỏ 25 kg.\n- Câu 2b (7 viên = 35 mg/ngày): Tương ứng cho bệnh nhân nặng 35 kg.\n- Câu 2d (12 viên = 60 mg/ngày): Tương ứng cho bệnh nhân nặng 60 kg.\n- A sai (2 SHRE/4RH): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 HRZE/6HE).\n- C sai (2 HRZE/6(HRE)3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 HRZE/6HE).\n- D sai (2 SHRE/5(HRE)3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 2 HRZE/6HE)."
     },
     {
       "id": "q_90",
@@ -1624,10 +1624,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 12 viên"
       ],
       "correct_idx": 2,
-      "ans": "2. c. 10 viên/ngày (Tổng hợp Case Câu 60: 1. b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì dùng phác đồ A1: 2RHZE/4RHE)\n2. c. 10 viên/ngày)",
+      "ans": "c. 10 viên/ngày",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. b. 2HRZE/6HE (theo các lựa chọn của đề thi cũ; nếu cập nhật theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT.",
-      "_e": 19,
-      "stem_id": "case_s312_2_lao_r63"
+      "stem_id": "case_s312_2_lao_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (c - 10 viên Prednisolon 5 mg/ngày):\n- Lao màng ngoài tim là chỉ định bắt buộc phải phối hợp Corticoid ngay từ đầu cùng thuốc chống lao để giảm tỷ lệ tử vong, giảm tràn dịch ép tim và ngăn ngừa biến chứng dày dính màng ngoài tim co thắt.\n- Theo Giáo trình Bệnh học Lao ĐHYHN, liều Prednisolon khởi đầu trong những ngày đầu (tuần đầu) ở người lớn là 1 mg/kg/24h.\n- Với bệnh nhân nặng 50 kg: Tổng liều Prednisolon = 1 mg/kg x 50 kg = 50 mg/ngày.\n- Số viên Prednisolon loại 5 mg/viên cần dùng = 50 mg / 5 mg = 10 viên/ngày (c).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1a (`2SHRE/4RH`) và 1d (`2SHRE/5(HRE)3`): Sai cấu trúc phác đồ vì thiếu Pyrazinamid (Z) trong giai đoạn tấn công và dùng thuốc tiêm S trên bệnh nhân HIV nghiện chích ma túy.\n- Câu 1c (`2HRZE/6(HRE)3`): Sai vì dùng thuốc cách quãng 3 lần/tuần ở giai đoạn duy trì trên bệnh nhân HIV.\n- Câu 2a (5 viên = 25 mg/ngày, tức 0,5 mg/kg): Chỉ đúng cho giai đoạn đã giảm liều từ tuần thứ 3 - 4 trở đi hoặc cho trẻ nhỏ 25 kg.\n- Câu 2b (7 viên = 35 mg/ngày): Tương ứng cho bệnh nhân nặng 35 kg.\n- Câu 2d (12 viên = 60 mg/ngày): Tương ứng cho bệnh nhân nặng 60 kg.\n- A sai (5 viên / ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 10 viên / ngày).\n- B sai (7 viên / ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 10 viên / ngày).\n- D sai (12 viên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 10 viên / ngày)."
     },
     {
       "id": "q_91",
@@ -1642,12 +1642,12 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 2SRHZ/ 4RH"
       ],
       "correct_idx": 2,
-      "ans": "1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì đáp án chuẩn là A. 2RHZE/4RHE) (Tổng hợp Case Câu 61: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì đáp án chuẩn là A. 2RHZE/4RHE)\n2. C. Tập phục hồi chức năng hô hấp\n3. B. 800 ml)",
+      "ans": "C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì đáp án chuẩn là A. 2RHZE/4RHE)",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ.",
-      "_e": 20,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_2_lao_r64"
+      "stem_id": "case_s312_2_lao_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (Phác đồ điều trị lao ở phụ nữ có thai 24 tuần mắc lao màng phổi):\n- Nguyên tắc cốt lõi khi điều trị lao cho phụ nữ mang thai: Tuyệt đối KHÔNG sử dụng Streptomycin (S) và các thuốc tiêm nhóm Aminoglycosid vì thuốc qua hàng rào nhau thai gây độc thần kinh thính giác (dây sọ số VIII), dẫn tới điếc bẩm sinh không hồi phục cho thai nhi (loại ngay phương án D).\n- Theo đáp án khóa trong ngân hàng đề thi cũ của Bộ môn (`raw_answer: 1C`): Trước đây, đối với phụ nữ mang thai mắc lao màng phổi đơn thuần, một số phác đồ áp dụng công thức 3 thuốc không có E là `2RHZ/4RH` (C) để giảm thiểu tối đa phơi nhiễm thuốc cho thai nhi.\n- Theo Hướng dẫn Quốc gia hiện hành của Bộ Y tế (QĐ 1314/QĐ-BYT 2020 và QĐ 162/QĐ-BYT 2024): Do tỷ lệ kháng Isoniazid tiên phát tại Việt Nam cao, tất cả bệnh nhân người lớn mắc lao mới (kể cả phụ nữ có thai và cho con bú) đều được điều trị thống nhất bằng phác đồ A1: `2RHZE/4RHE` (A) kèm bổ sung Vitamin B6 (Pyridoxin 10-25 mg/ngày), vì cả 4 thuốc R, H, Z, E đều được WHO và Bộ Y tế khẳng định an toàn trong thai kỳ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1D (`2SRHZ/4RH`): Sai tuyệt đối ở phụ nữ có thai vì chứa Streptomycin (S) gây điếc bẩm sinh cho thai nhi.\n- Câu 1B (`2RHZE/4RH`): Đây là phác đồ A2 dành cho trẻ em.\n- Câu 2A, 2B, 2D: Corticoid toàn thân kéo dài trên phụ nữ có thai có thể làm tăng nguy cơ đái tháo đường thai kỳ, tăng huyết áp và ức chế thượng thận thai nhi nên không dùng thường quy chỉ để chống dính màng phổi.\n- Câu 3A (400 ml): Quá ít cho một lần tháo dịch ở người lớn tràn dịch nhiều; 3C (1000 ml) và 3D (1200 ml): Vượt quá ngưỡng an toàn 800 ml/lần theo quy định trong bài giảng của Bộ môn.\n- A sai (2RHZE/ 4RHE): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2RHZ/ 4RH).\n- B sai (2RHZE/ 4RH): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2RHZ/ 4RH).\n- D sai (2SRHZ/ 4RH): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 2RHZ/ 4RH)."
     },
     {
       "id": "q_92",
@@ -1662,12 +1662,12 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Cả 3 đáp án trên"
       ],
       "correct_idx": 2,
-      "ans": "2. C. Tập phục hồi chức năng hô hấp (Tổng hợp Case Câu 61: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì đáp án chuẩn là A. 2RHZE/4RHE)\n2. C. Tập phục hồi chức năng hô hấp\n3. B. 800 ml)",
+      "ans": "C. Tập phục hồi chức năng hô hấp",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ.",
-      "_e": 20,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_2_lao_r64"
+      "stem_id": "case_s312_2_lao_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (C - Tập phục hồi chức năng hô hấp): Ở phụ nữ đang mang thai 24 tuần bị tràn dịch và dày dính màng phổi, ngoài việc dùng thuốc chống lao và chọc tháo dịch, biện pháp an toàn, chủ động và quyết định nhất để giúp phổi giãn nở tốt, bóc tách màng phổi và hạn chế di chứng dày dính màng phổi là Tập phục hồi chức năng hô hấp (tập thở sâu, thở cơ hoành, thổi bóng). Việc dùng Corticoid toàn thân (B) bị hạn chế ở phụ nữ mang thai nếu không có chỉ định bắt buộc đe dọa tính mạng (như lao màng não, lao màng tim), còn 'thuốc tiêu viêm' thông thường (A) không giải quyết được dày dính fibrin màng phổi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1D (`2SRHZ/4RH`): Sai tuyệt đối ở phụ nữ có thai vì chứa Streptomycin (S) gây điếc bẩm sinh cho thai nhi.\n- Câu 1B (`2RHZE/4RH`): Đây là phác đồ A2 dành cho trẻ em.\n- Câu 2A, 2B, 2D: Corticoid toàn thân kéo dài trên phụ nữ có thai có thể làm tăng nguy cơ đái tháo đường thai kỳ, tăng huyết áp và ức chế thượng thận thai nhi nên không dùng thường quy chỉ để chống dính màng phổi.\n- Câu 3A (400 ml): Quá ít cho một lần tháo dịch ở người lớn tràn dịch nhiều; 3C (1000 ml) và 3D (1200 ml): Vượt quá ngưỡng an toàn 800 ml/lần theo quy định trong bài giảng của Bộ môn.\n- A sai (Dùng thuốc tiêu viêm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tập phục hồi chức năng hô hấp).\n- B sai (Dùng corticoid): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tập phục hồi chức năng hô hấp).\n- D sai (Cả 3 đáp án trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tập phục hồi chức năng hô hấp)."
     },
     {
       "id": "q_93",
@@ -1682,12 +1682,12 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Kiểm soát được tuân thủ điều trị của BN"
       ],
       "correct_idx": 1,
-      "ans": "3. B. 800 ml (Tổng hợp Case Câu 61: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ 162/QĐ-BYT thì đáp án chuẩn là A. 2RHZE/4RHE)\n2. C. Tập phục hồi chức năng hô hấp\n3. B. 800 ml)",
+      "ans": "B. 800 ml",
       "hint": "Gợi ý (Lec 7: Điều trị): Đối chiếu chuẩn kiến thức Lec 7: Điều trị ĐHYHN. Đáp án chuẩn: 1. C. 2RHZ/4RH (theo đáp án khóa của bộ đề cũ ĐHYHN; nếu theo Hướng dẫn Bộ Y tế hiện hành QĐ 1314/QĐ-BYT và QĐ.",
-      "_e": 20,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_2_lao_r64"
+      "stem_id": "case_s312_2_lao_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (B - 800 ml): Lượng dịch màng phổi chọc tháo tối đa mỗi lần theo chuẩn bài giảng Bộ môn Lao ĐHYHN là 800 ml để phòng ngừa biến chứng phù phổi cấp do tái giãn nở phổi đột ngột và phản xạ cường phế vị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1D (`2SRHZ/4RH`): Sai tuyệt đối ở phụ nữ có thai vì chứa Streptomycin (S) gây điếc bẩm sinh cho thai nhi.\n- Câu 1B (`2RHZE/4RH`): Đây là phác đồ A2 dành cho trẻ em.\n- Câu 2A, 2B, 2D: Corticoid toàn thân kéo dài trên phụ nữ có thai có thể làm tăng nguy cơ đái tháo đường thai kỳ, tăng huyết áp và ức chế thượng thận thai nhi nên không dùng thường quy chỉ để chống dính màng phổi.\n- Câu 3A (400 ml): Quá ít cho một lần tháo dịch ở người lớn tràn dịch nhiều; 3C (1000 ml) và 3D (1200 ml): Vượt quá ngưỡng an toàn 800 ml/lần theo quy định trong bài giảng của Bộ môn.\n- A sai (400 B. 800 C. 1000 D. 1200): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 800 ml).\n- C sai (Gần nhà tiện đi lại): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 800 ml).\n- D sai (Kiểm soát được tuân thủ điều trị của BN): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 800 ml)."
     },
     {
       "id": "q_94",
@@ -1787,10 +1787,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Tháng thứ 3"
       ],
       "correct_idx": 0,
-      "ans": "1. A. Ngay sau sinh (Tổng hợp Case Câu 67: 1. A. Ngay sau sinh\n2. B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ))",
+      "ans": "A. Ngay sau sinh",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. A. Ngay sau sinh\n2. B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ).",
-      "_e": 21,
-      "stem_id": "case_s312_2_lao_r70"
+      "stem_id": "case_s312_2_lao_r70",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (A - Ngay sau sinh): Người mẹ từng mắc lao phổi AFB (+) nhưng ĐÃ ĐIỀU TRỊ KHỎI cách đây 2 tháng (tức là hiện tại mẹ không còn bài xuất vi khuẩn lao ra ngoài và không còn là nguồn lây lao hoạt động cho con). Do đó, trẻ sơ sinh sinh ra khỏe mạnh không cần cách ly hay trì hoãn mà cần được tiêm phòng vaccine BCG tốt nhất là NGAY SAU SINH (A) theo đúng lịch tiêm chủng thường quy để sớm tạo miễn dịch bảo vệ trẻ. (Lưu ý phân biệt: Nếu lúc sinh con mà mẹ ĐANG mắc lao phổi AFB (+) mới điều trị chưa hết lây hoặc trẻ đang có triệu chứng nghi lao sơ sinh, thì phải sàng lọc lao cho trẻ, cho trẻ uống thuốc dự phòng lao tiềm ẩn Isoniazid trước rồi mới tiêm BCG sau).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B, 1C, 1D (Tháng thứ 1, 2, 3): Sai vì mẹ đã khỏi bệnh lao, không có lý do gì để trì hoãn tiêm BCG của trẻ sơ sinh.\n- Câu 2A (Tiêm phòng BCG cho mẹ): Sai tuyệt đối vì vaccine BCG chỉ có giá trị tạo miễn dịch cho trẻ nhỏ CHƯA từng nhiễm lao; người mẹ là người lớn và đã từng mắc bệnh lao thực sự nên tiêm BCG hoàn toàn không có tác dụng bảo vệ mà còn gây phản ứng hoại tử tại chỗ mạnh (hiện tượng Koch).\n- Câu 2C (Điều trị dự phòng bằng thuốc cho mẹ): Sai vì người mẹ vừa mới hoàn thành phác đồ điều trị tấn công và duy trì tiệt căn bệnh lao và được xác nhận khỏi bệnh cách đây 2 tháng, không có chỉ định uống tiếp thuốc điều trị lao tiềm ẩn (trừ các hướng dẫn đặc thù riêng cho người nhiễm HIV ở một số vùng dịch tễ rất cao).\n- B sai (Tháng thứ 1): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ngay sau sinh).\n- C sai (Tháng thứ 2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ngay sau sinh).\n- D sai (Tháng thứ 3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ngay sau sinh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng về người mẹ mắc lao phổi AFB (+) đã điều trị khỏi hoàn toàn được 2 tháng, nay sinh con mới sinh. Cả 2 câu hỏi và đáp án (1A: Ngay sau sinh; 2B: Nâng cao sức đề kháng) đều hoàn toàn chính xác."
     },
     {
       "id": "q_100",
@@ -1805,10 +1805,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. hiếu khí hoàn toàn"
       ],
       "correct_idx": 1,
-      "ans": "2. B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ) (Tổng hợp Case Câu 67: 1. A. Ngay sau sinh\n2. B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ))",
+      "ans": "B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. A. Ngay sau sinh\n2. B. Nâng cao sức đề kháng (chế độ dinh dưỡng, sinh hoạt hợp lý, khám sức khỏe định kỳ).",
-      "_e": 21,
-      "stem_id": "case_s312_2_lao_r70"
+      "stem_id": "case_s312_2_lao_r70",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - Nâng cao sức đề kháng): Đối với người mẹ đã từng mắc bệnh lao và đã điều trị khỏi hoàn toàn, để dự phòng tái phát bệnh lao trong giai đoạn hậu sản và nuôi con nhỏ (vốn là giai đoạn suy giảm sức đề kháng và thay đổi nội tiết), biện pháp đúng đắn là Nâng cao sức đề kháng chung của cơ thể (chế độ dinh dưỡng đầy đủ, nghỉ ngơi hợp lý, vệ sinh môi trường sống thông thoáng, tránh nguồn lây mới và theo dõi sức khỏe định kỳ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B, 1C, 1D (Tháng thứ 1, 2, 3): Sai vì mẹ đã khỏi bệnh lao, không có lý do gì để trì hoãn tiêm BCG của trẻ sơ sinh.\n- Câu 2A (Tiêm phòng BCG cho mẹ): Sai tuyệt đối vì vaccine BCG chỉ có giá trị tạo miễn dịch cho trẻ nhỏ CHƯA từng nhiễm lao; người mẹ là người lớn và đã từng mắc bệnh lao thực sự nên tiêm BCG hoàn toàn không có tác dụng bảo vệ mà còn gây phản ứng hoại tử tại chỗ mạnh (hiện tượng Koch).\n- Câu 2C (Điều trị dự phòng bằng thuốc cho mẹ): Sai vì người mẹ vừa mới hoàn thành phác đồ điều trị tấn công và duy trì tiệt căn bệnh lao và được xác nhận khỏi bệnh cách đây 2 tháng, không có chỉ định uống tiếp thuốc điều trị lao tiềm ẩn (trừ các hướng dẫn đặc thù riêng cho người nhiễm HIV ở một số vùng dịch tễ rất cao).\n- A sai (Tiêm phòng BCG): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nâng cao sức đề kháng).\n- C sai (Điều trị dự phòng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nâng cao sức đề kháng).\n- D sai (hiếu khí hoàn toàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nâng cao sức đề kháng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCase lâm sàng về người mẹ mắc lao phổi AFB (+) đã điều trị khỏi hoàn toàn được 2 tháng, nay sinh con mới sinh. Cả 2 câu hỏi và đáp án (1A: Ngay sau sinh; 2B: Nâng cao sức đề kháng) đều hoàn toàn chính xác."
     },
     {
       "id": "q_101",
@@ -1874,10 +1874,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. hiếu khí hoàn toàn"
       ],
       "correct_idx": 0,
-      "ans": "1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án) (Tổng hợp Case Câu 71: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a. Lao phổi hoạt động (Bệnh lao hoạt động)\n3. a. X-quang phổi)",
+      "ans": "a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a.",
-      "_e": 22,
-      "stem_id": "case_s312_2_lao_r74"
+      "stem_id": "case_s312_2_lao_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (Yếu tố nguy cơ chuyển từ nhiễm lao tiềm ẩn thành bệnh lao hoạt động):\n- Ở người bình thường có hệ miễn dịch khỏe mạnh, khi nhiễm vi khuẩn lao (lao tiềm ẩn), chỉ có khoảng 5 - 10% nguy cơ chuyển thành bệnh lao hoạt động trong suốt cuộc đời.\n- Nhiễm HIV (a) là yếu tố nguy cơ MẠNH NHẤT làm suy giảm tế bào T-CD4+ (thành phần cốt lõi tạo u hạt kìm hãm vi khuẩn lao), khiến nguy cơ chuyển từ nhiễm lao sang bệnh lao hoạt động tăng lên thành 5 - 10% MỖI NĂM (tức gấp 20 - 30 lần so với người không nhiễm HIV).\n- Đái tháo đường (b) cũng là một yếu tố nguy cơ quan trọng làm giảm chức năng thực bào của đại thực bào và miễn dịch tế bào, làm tăng nguy cơ mắc bệnh lao gấp khoảng 2 - 3 lần.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1c (Bệnh tim mạch / Tăng huyết áp): Không phải là yếu tố nguy cơ suy giảm miễn dịch làm chuyển từ nhiễm lao sang bệnh lao hoạt động.\n- Câu 2b (Kiểm soát THA), 2c (Viêm phổi), 2d (Kiểm soát ĐTĐ): Không phải là điều kiện bắt buộc để quyết định chống chỉ định điều trị dự phòng lao tiềm ẩn như việc loại trừ lao hoạt động.\n- Câu 3b (Soi đờm): Được chỉ định ngay sau hoặc song song khi sàng lọc lâm sàng/X-quang nghi lao (tuy nhiên ở người nhiễm HIV hiện nay khuyến cáo làm Xpert MTB/RIF thay vì chỉ soi đờm đơn thuần vì soi đờm ở người HIV có độ nhạy thấp).\n- Câu 3c (CLVT lồng ngực): Không phải là xét nghiệm sàng lọc đầu tay thường quy do chi phí cao và liều tia X lớn.\n- B sai (ĐTĐ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV).\n- C sai (Bệnh tim mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV).\n- D sai (hiếu khí hoàn toàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV)."
     },
     {
       "id": "q_105",
@@ -1892,10 +1892,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Kiểm soát ĐTĐ"
       ],
       "correct_idx": 0,
-      "ans": "2. a. Lao phổi hoạt động (Bệnh lao hoạt động) (Tổng hợp Case Câu 71: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a. Lao phổi hoạt động (Bệnh lao hoạt động)\n3. a. X-quang phổi)",
+      "ans": "a. Lao phổi hoạt động (Bệnh lao hoạt động)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a.",
-      "_e": 22,
-      "stem_id": "case_s312_2_lao_r74"
+      "stem_id": "case_s312_2_lao_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (a - Loại trừ lao phổi hoạt động / bệnh lao hoạt động): Nguyên tắc bắt buộc tối thượng trước khi bắt đầu bất kỳ phác đồ điều trị dự phòng lao tiềm ẩn nào (như 6H, 9H, 3HP, 3HR, 4R) là PHẢI SÀNG LỌC ĐỂ LOẠI TRỪ BỆNH LAO HOẠT ĐỘNG (dựa vào triệu chứng lâm sàng ho, sốt, sụt cân, ra mồ hôi đêm và chụp X-quang phổi). Nếu bệnh nhân đang mắc bệnh lao hoạt động (mật độ vi khuẩn lớn) mà chỉ dùng phác đồ dự phòng 1 hoặc 2 thuốc (như Isoniazid đơn độc) thì sẽ nhanh chóng gây chọn lọc chủng vi khuẩn lao KHÁNG THUỐC.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1c (Bệnh tim mạch / Tăng huyết áp): Không phải là yếu tố nguy cơ suy giảm miễn dịch làm chuyển từ nhiễm lao sang bệnh lao hoạt động.\n- Câu 2b (Kiểm soát THA), 2c (Viêm phổi), 2d (Kiểm soát ĐTĐ): Không phải là điều kiện bắt buộc để quyết định chống chỉ định điều trị dự phòng lao tiềm ẩn như việc loại trừ lao hoạt động.\n- Câu 3b (Soi đờm): Được chỉ định ngay sau hoặc song song khi sàng lọc lâm sàng/X-quang nghi lao (tuy nhiên ở người nhiễm HIV hiện nay khuyến cáo làm Xpert MTB/RIF thay vì chỉ soi đờm đơn thuần vì soi đờm ở người HIV có độ nhạy thấp).\n- Câu 3c (CLVT lồng ngực): Không phải là xét nghiệm sàng lọc đầu tay thường quy do chi phí cao và liều tia X lớn.\n- B sai (Kiếm soát THA): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao phổi hoạt động).\n- C sai (Viêm phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao phổi hoạt động).\n- D sai (Kiểm soát ĐTĐ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lao phổi hoạt động)."
     },
     {
       "id": "q_106",
@@ -1910,10 +1910,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. hiếu khí hoàn toàn"
       ],
       "correct_idx": 0,
-      "ans": "3. a. X-quang phổi (Tổng hợp Case Câu 71: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a. Lao phổi hoạt động (Bệnh lao hoạt động)\n3. a. X-quang phổi)",
+      "ans": "a. X-quang phổi",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. a. HIV (nếu chọn 1 yếu tố nguy cơ cao nhất; chọn cả a. HIV và b. ĐTĐ nếu là câu hỏi chọn nhiều đáp án)\n2. a.",
-      "_e": 22,
-      "stem_id": "case_s312_2_lao_r74"
+      "stem_id": "case_s312_2_lao_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (a - X-quang phổi): Khi bệnh nhân có triệu chứng nghi ngờ lao hoặc thuộc nhóm nguy cơ cao cần sàng lọc lao (HIV, ĐTĐ), cận lâm sàng đầu tiên cần chỉ định là Chụp X-quang ngực thẳng để tầm soát nhanh các tổn thương nhu mô phổi, màng phổi, trung thất (quy trình sàng lọc '2B': Bất thường lâm sàng + Bất thường X-quang phổi -> chỉ định tiếp Xpert đờm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1c (Bệnh tim mạch / Tăng huyết áp): Không phải là yếu tố nguy cơ suy giảm miễn dịch làm chuyển từ nhiễm lao sang bệnh lao hoạt động.\n- Câu 2b (Kiểm soát THA), 2c (Viêm phổi), 2d (Kiểm soát ĐTĐ): Không phải là điều kiện bắt buộc để quyết định chống chỉ định điều trị dự phòng lao tiềm ẩn như việc loại trừ lao hoạt động.\n- Câu 3b (Soi đờm): Được chỉ định ngay sau hoặc song song khi sàng lọc lâm sàng/X-quang nghi lao (tuy nhiên ở người nhiễm HIV hiện nay khuyến cáo làm Xpert MTB/RIF thay vì chỉ soi đờm đơn thuần vì soi đờm ở người HIV có độ nhạy thấp).\n- Câu 3c (CLVT lồng ngực): Không phải là xét nghiệm sàng lọc đầu tay thường quy do chi phí cao và liều tia X lớn.\n- B sai (Soi đờm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xquang phổi).\n- C sai (CLVT lồng ngực): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xquang phổi).\n- D sai (hiếu khí hoàn toàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xquang phổi)."
     },
     {
       "id": "q_107",
@@ -1928,10 +1928,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. THA"
       ],
       "correct_idx": 0,
-      "ans": "1. A. HIV (Tổng hợp Case Câu 72: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "A. HIV",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE).",
-      "_e": 23,
-      "stem_id": "case_s312_2_lao_r75"
+      "stem_id": "case_s312_2_lao_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 (A - HIV): Trong số các bệnh lý nền của bệnh nhân (HIV, suy tim độ 2, ĐTĐ type 2, THA), nhiễm HIV là yếu tố nguy cơ mắc bệnh lao CAO NHẤT (làm tăng nguy cơ phát triển bệnh lao hoạt động gấp 20 - 30 lần so với người bình thường, cao hơn nhiều so với mức tăng 2 - 3 lần của ĐTĐ type 2; còn suy tim và THA không phải là yếu tố nguy cơ trực tiếp của bệnh lao).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Suy tim độ 2) và 1D (THA): Không phải yếu tố nguy cơ gây suy giảm miễn dịch dẫn đến mắc bệnh lao.\n- Câu 1C (ĐTĐ type 2): Có làm tăng nguy cơ mắc lao (gấp 2-3 lần) nhưng thấp hơn rất nhiều so với HIV (gấp 20-30 lần), nên sai khi hỏi yếu tố nguy cơ 'cao nhất'.\n- Câu 2A (Lao phổi / HIV): Thiếu thông tin quan trọng về bằng chứng vi khuẩn học.\n- Câu 3B (A2): Dành cho trẻ em; 3C (B1) và 3D (B2): Dành cho lao màng não và lao xương khớp.\n- B sai (Suy tim độ 2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV).\n- C sai (ĐTĐ type 2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV).\n- D sai (THA): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HIV).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCase lâm sàng về bệnh nhân nam 55 tuổi, tiền sử HIV, nghiện hút ma túy, suy tim độ 2, ĐTĐ type 2, THA, vào viện vì ho kéo dài và gầy sút cân; xét nghiệm đờm có Xpert MTB (+) / không kháng Rifampicin và AFB (+). Lưu ý giải thích rõ câu 2: Cả 'Lao phổi AFB (+) / HIV' (B) và 'Lao phổi Xpert (+) / HIV' (C) đều phản ánh bằng chứng vi khuẩn học, trong đó đáp án khóa của bộ đề ĐHYHN chọn B ('Lao phổi AFB (+) / HIV' vì AFB (+) phản ánh trực tiếp mức độ bài xuất vi khuẩn số lượng lớn ra cộng đồng và dùng để theo dõi đáp ứng điều trị ở tháng thứ 2, 5, 6). Câu 1 chọn A (HIV) và câu 3 chọn A (Phác đồ A1)."
     },
     {
       "id": "q_108",
@@ -1946,10 +1946,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. cao nhất"
       ],
       "correct_idx": 1,
-      "ans": "2. B. Lao phổi AFB (+) / HIV (Tổng hợp Case Câu 72: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "B. Lao phổi AFB (+) / HIV",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE).",
-      "_e": 23,
-      "stem_id": "case_s312_2_lao_r75"
+      "stem_id": "case_s312_2_lao_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 (B - Lao phổi AFB (+) / HIV): Bệnh nhân có cả kết quả nhuộm soi đờm trực tiếp AFB (+) và Xpert MTB (+) nhạy cảm với Rifampicin. Theo quy ước chẩn đoán bệnh án lâm sàng tại Bộ môn Lao ĐHYHN, chẩn đoán xác định được ghi là 'Lao phổi AFB (+) / HIV' (B) vì nhãn 'AFB (+)' khẳng định bệnh nhân là nguồn lây chính và là chỉ số cơ sở để theo dõi âm hóa đờm bằng nhuộm soi định kỳ vào cuối tháng thứ 2, tháng thứ 5 và tháng thứ 6 (trong khi Xpert MTB/RIF không dùng để theo dõi đáp ứng điều trị hàng tháng vì xác DNA vi khuẩn lao chết vẫn có thể cho kết quả Xpert dương tính kéo dài).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Suy tim độ 2) và 1D (THA): Không phải yếu tố nguy cơ gây suy giảm miễn dịch dẫn đến mắc bệnh lao.\n- Câu 1C (ĐTĐ type 2): Có làm tăng nguy cơ mắc lao (gấp 2-3 lần) nhưng thấp hơn rất nhiều so với HIV (gấp 20-30 lần), nên sai khi hỏi yếu tố nguy cơ 'cao nhất'.\n- Câu 2A (Lao phổi / HIV): Thiếu thông tin quan trọng về bằng chứng vi khuẩn học.\n- Câu 3B (A2): Dành cho trẻ em; 3C (B1) và 3D (B2): Dành cho lao màng não và lao xương khớp.\n- A sai (Lao phổi/ HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao phổi AFB (+)/HIV).\n- C sai (Lao phổi Xpert (+)/HIV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao phổi AFB (+)/HIV).\n- D sai (cao nhất): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Lao phổi AFB (+)/HIV).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCase lâm sàng về bệnh nhân nam 55 tuổi, tiền sử HIV, nghiện hút ma túy, suy tim độ 2, ĐTĐ type 2, THA, vào viện vì ho kéo dài và gầy sút cân; xét nghiệm đờm có Xpert MTB (+) / không kháng Rifampicin và AFB (+). Lưu ý giải thích rõ câu 2: Cả 'Lao phổi AFB (+) / HIV' (B) và 'Lao phổi Xpert (+) / HIV' (C) đều phản ánh bằng chứng vi khuẩn học, trong đó đáp án khóa của bộ đề ĐHYHN chọn B ('Lao phổi AFB (+) / HIV' vì AFB (+) phản ánh trực tiếp mức độ bài xuất vi khuẩn số lượng lớn ra cộng đồng và dùng để theo dõi đáp ứng điều trị ở tháng thứ 2, 5, 6). Câu 1 chọn A (HIV) và câu 3 chọn A (Phác đồ A1)."
     },
     {
       "id": "q_109",
@@ -1964,10 +1964,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. B2"
       ],
       "correct_idx": 0,
-      "ans": "3. A. Phác đồ A1 (2RHZE/4RHE) (Tổng hợp Case Câu 72: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE))",
+      "ans": "A. Phác đồ A1 (2RHZE/4RHE)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. A. HIV\n2. B. Lao phổi AFB (+) / HIV\n3. A. Phác đồ A1 (2RHZE/4RHE).",
-      "_e": 23,
-      "stem_id": "case_s312_2_lao_r75"
+      "stem_id": "case_s312_2_lao_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 (A - Phác đồ A1: 2RHZE/4RHE): Bệnh nhân người lớn (55 tuổi) mắc lao phổi mới đồng nhiễm HIV, kết quả Xpert MTB/RIF xác nhận KHÔNG kháng Rifampicin, nên được chỉ định điều trị bằng phác đồ lao nhạy cảm dành cho người lớn là Phác đồ A1: 2RHZE/4RHE (2 tháng tấn công dùng R, H, Z, E hàng ngày và 4 tháng duy trì dùng R, H, E hàng ngày).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1B (Suy tim độ 2) và 1D (THA): Không phải yếu tố nguy cơ gây suy giảm miễn dịch dẫn đến mắc bệnh lao.\n- Câu 1C (ĐTĐ type 2): Có làm tăng nguy cơ mắc lao (gấp 2-3 lần) nhưng thấp hơn rất nhiều so với HIV (gấp 20-30 lần), nên sai khi hỏi yếu tố nguy cơ 'cao nhất'.\n- Câu 2A (Lao phổi / HIV): Thiếu thông tin quan trọng về bằng chứng vi khuẩn học.\n- Câu 3B (A2): Dành cho trẻ em; 3C (B1) và 3D (B2): Dành cho lao màng não và lao xương khớp.\n- B sai (A2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE)).\n- C sai (B1): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE)).\n- D sai (B2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phác đồ A1 (2RHZE/4RHE)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCase lâm sàng về bệnh nhân nam 55 tuổi, tiền sử HIV, nghiện hút ma túy, suy tim độ 2, ĐTĐ type 2, THA, vào viện vì ho kéo dài và gầy sút cân; xét nghiệm đờm có Xpert MTB (+) / không kháng Rifampicin và AFB (+). Lưu ý giải thích rõ câu 2: Cả 'Lao phổi AFB (+) / HIV' (B) và 'Lao phổi Xpert (+) / HIV' (C) đều phản ánh bằng chứng vi khuẩn học, trong đó đáp án khóa của bộ đề ĐHYHN chọn B ('Lao phổi AFB (+) / HIV' vì AFB (+) phản ánh trực tiếp mức độ bài xuất vi khuẩn số lượng lớn ra cộng đồng và dùng để theo dõi đáp ứng điều trị ở tháng thứ 2, 5, 6). Câu 1 chọn A (HIV) và câu 3 chọn A (Phác đồ A1)."
     },
     {
       "id": "q_110",
@@ -1982,10 +1982,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Cách ly 2 con với bố"
       ],
       "correct_idx": 2,
-      "ans": "1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng (Tổng hợp Case Câu 73: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)\n3. B. 6L (và D. 3HP))",
+      "ans": "C. Nếu chưa bị thì theo dõi không điều trị dự phòng",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạ.",
-      "_e": 24,
-      "stem_id": "case_s312_2_lao_r76"
+      "stem_id": "case_s312_2_lao_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao của Bộ Y tế:\nCâu 1 (C - 'Nếu chưa bị thì theo dõi không điều trị dự phòng' là SAI): Theo quy định bắt buộc của WHO và Bộ Y tế, trẻ em dưới 5 tuổi (ở đây cả 2 bé là 4 tuổi và 1 tuổi đều < 5 tuổi) sống cùng nhà và tiếp xúc trực tiếp với bệnh nhân lao phổi có bằng chứng vi khuẩn học (bố AFB (+)) là nhóm có nguy cơ rất cao tiến triển nhanh thành lao hoạt động và lao nặng (lao kê, lao màng não). Quy trình xử trí chuẩn gồm:\n- Bước 1: Cách ly tương đối nguồn lây (điều trị ngay cho bố, đeo khẩu trang, ngủ riêng) (D) và Khám sàng lọc bệnh lao hoạt động cho cả 2 con (A).\n- Bước 2: Nếu sàng lọc có bệnh lao hoạt động -> Điều trị bệnh lao. Nếu sàng lọc KHÔNG mắc bệnh lao hoạt động -> BẮT BUỘC phải điều trị dự phòng lao tiềm ẩn ngay lập tức cho trẻ < 5 tuổi (B) mà không cần chờ xét nghiệm Mantoux/IGRA. Do đó, phương án C ('theo dõi không điều trị dự phòng') là hoàn toàn SAI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A, 1B, 1D: Đều là các biện pháp dự phòng đúng đắn và bắt buộc cho 2 con nhỏ (< 5 tuổi) của bệnh nhân lao phổi AFB (+), nên sai khi chọn câu 'TRỪ'.\n- Câu 2A (6H), 2B (3HR), 2C (4R): Đều là các phác đồ chuẩn dùng cho trẻ tiếp xúc nguồn lây lao nhạy cảm thuốc.\n- Câu 3B (6L): Sai khi áp dụng cho bé 1 tuổi có bố mắc lao nhạy cảm thuốc; phác đồ 6L chỉ đúng khi nguồn lây được khẳng định là Lao đa kháng thuốc (MDR-TB) có kết quả kháng sinh đồ nhạy cảm với Fluoroquinolone và được hội chẩn chuyên khoa.\n- A sai (Sàng lọc lao cho 2 con): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nếu chưa bị thì theo dõi không điều trị dự phòng).\n- B sai (Nếu chưa bị thì điều trị dự phòng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nếu chưa bị thì theo dõi không điều trị dự phòng).\n- D sai (Cách ly 2 con với bố): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nếu chưa bị thì theo dõi không điều trị dự phòng)."
     },
     {
       "id": "q_111",
@@ -2000,10 +2000,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)"
       ],
       "correct_idx": 3,
-      "ans": "2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ) (Tổng hợp Case Câu 73: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)\n3. B. 6L (và D. 3HP))",
+      "ans": "D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạ.",
-      "_e": 24,
-      "stem_id": "case_s312_2_lao_r76"
+      "stem_id": "case_s312_2_lao_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao của Bộ Y tế:\nCâu 2 (Phác đồ dự phòng cho con thứ nhất - 4 tuổi, chọn câu TRỪ: D. 3HP theo key đề gốc) & Câu 3 (Phác đồ dự phòng cho con thứ hai - 1 tuổi, chọn câu TRỪ: B. 6L):\nTổng hợp các phác đồ điều trị lao tiềm ẩn hiện hành của Bộ Y tế:\n- Phác đồ 6H (hoặc 9H): Uống Isoniazid (H) hàng ngày trong 6 tháng (liều trẻ em 10 mg/kg/ngày, tối đa 300 mg). Dùng được cho MỌI lứa tuổi (cả bé 1 tuổi và 4 tuổi).\n- Phác đồ 3HR (hoặc 3RH): Uống Isoniazid + Rifampicin hàng ngày trong 3 tháng. Là phác đồ ưu tiên hàng đầu hiện nay cho trẻ em dưới 15 tuổi (dùng rất tốt cho cả bé 1 tuổi và 4 tuổi).\n- Phác đồ 4R: Uống Rifampicin hàng ngày trong 4 tháng. Dùng được cho trẻ em và người lớn.\n- Phác đồ 3HP (Isoniazid + Rifapentine uống 1 lần/tuần trong 12 tuần = 3 tháng): Theo khuyến cáo ban đầu và một số tài liệu giảng dạy tại thời điểm ra đề, 3HP chưa áp dụng rộng rãi cho trẻ nhỏ dưới 5 tuổi (hoặc theo QĐ 1314/QĐ-BYT, 3HP CHỐNG CHỈ ĐỊNH cho trẻ dưới 2 tuổi vì chưa có dữ liệu dược động học an toàn của Rifapentine ở trẻ < 2 tuổi). Do đó ở câu 2 (không có phương án 6L trong danh sách A. 6H, B. 3HR, C. 4R, D. 3HP), đáp án loại trừ duy nhất theo key đề thi là D (3HP).\n- Phác đồ 6L (Uống Levofloxacin hàng ngày trong 6 tháng - Phương án B ở câu 3): Là phác đồ chỉ dành riêng cho người tiếp xúc với nguồn lây LAO ĐA KHÁNG THUỐC (MDR-TB có nhạy cảm Fluoroquinolone), hoàn toàn KHÔNG dùng cho trẻ tiếp xúc với bố mắc lao phổi mới nhạy cảm thuốc; hơn nữa kháng sinh nhóm Quinolon (Levofloxacin) hạn chế dùng thường quy ở trẻ nhỏ (1 tuổi) do nguy cơ ảnh hưởng lên sụn tiếp hợp và gân xương.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1A, 1B, 1D: Đều là các biện pháp dự phòng đúng đắn và bắt buộc cho 2 con nhỏ (< 5 tuổi) của bệnh nhân lao phổi AFB (+), nên sai khi chọn câu 'TRỪ'.\n- Câu 2A (6H), 2B (3HR), 2C (4R): Đều là các phác đồ chuẩn dùng cho trẻ tiếp xúc nguồn lây lao nhạy cảm thuốc.\n- Câu 3B (6L): Sai khi áp dụng cho bé 1 tuổi có bố mắc lao nhạy cảm thuốc; phác đồ 6L chỉ đúng khi nguồn lây được khẳng định là Lao đa kháng thuốc (MDR-TB) có kết quả kháng sinh đồ nhạy cảm với Fluoroquinolone và được hội chẩn chuyên khoa.\n- A sai (6H B. 3HR C. 4R D. 3HP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)).\n- B sai (hiếu khí hoàn toàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)).\n- C sai (Sinh sản chậm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ))."
     },
     {
       "id": "q_112",
@@ -2018,10 +2018,10 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
         "D. Sinh sản chậm"
       ],
       "correct_idx": 1,
-      "ans": "3. B. 6L (và D. 3HP) (Tổng hợp Case Câu 73: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạn tuổi của Rifapentine; hoặc lưu ý theo Hướng dẫn Bộ Y tế QĐ 1314/QĐ-BYT thì 3HP chống chỉ định cho trẻ < 2 tuổi nên dùng được cho trẻ >= 2 tuổi, cần phân tích rõ từng phác đồ)\n3. B. 6L (và D. 3HP))",
+      "ans": "B. 6L (và D. 3HP)",
       "hint": "Gợi ý (Lec 8: Dự phòng): Đối chiếu chuẩn kiến thức Lec 8: Dự phòng ĐHYHN. Đáp án chuẩn: 1. C. Nếu chưa bị thì theo dõi không điều trị dự phòng\n2. D. 3HP (trung thực theo đáp án khóa bộ đề cũ giới hạ.",
-      "_e": 24,
-      "stem_id": "case_s312_2_lao_r76"
+      "stem_id": "case_s312_2_lao_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao của Bộ Y tế:\n- D. 3HP theo key đề gốc) & Câu 3 (Phác đồ dự phòng cho con thứ hai - 1 tuổi, chọn câu TRỪ: B. 6L):\nTổng hợp các phác đồ điều trị lao tiềm ẩn hiện hành của Bộ Y tế:\n- Phác đồ 6H (hoặc 9H): Uống Isoniazid (H) hàng ngày trong 6 tháng (liều trẻ em 10 mg/kg/ngày, tối đa 300 mg). Dùng được cho MỌI lứa tuổi (cả bé 1 tuổi và 4 tuổi).\n- Phác đồ 3HR (hoặc 3RH): Uống Isoniazid + Rifampicin hàng ngày trong 3 tháng. Là phác đồ ưu tiên hàng đầu hiện nay cho trẻ em dưới 15 tuổi (dùng rất tốt cho cả bé 1 tuổi và 4 tuổi).\n- Phác đồ 4R: Uống Rifampicin hàng ngày trong 4 tháng. Dùng được cho trẻ em và người lớn.\n- Phác đồ 3HP (Isoniazid + Rifapentine uống 1 lần/tuần trong 12 tuần = 3 tháng): Theo khuyến cáo ban đầu và một số tài liệu giảng dạy tại thời điểm ra đề, 3HP chưa áp dụng rộng rãi cho trẻ nhỏ dưới 5 tuổi (hoặc theo QĐ 1314/QĐ-BYT, 3HP CHỐNG CHỈ ĐỊNH cho trẻ dưới 2 tuổi vì chưa có dữ liệu dược động học an toàn của Rifapentine ở trẻ < 2 tuổi). Do đó ở câu 2 (không có phương án 6L trong danh sách A. 6H, B. 3HR, C. 4R, D. 3HP), đáp án loại trừ duy nhất theo key đề thi là D (3HP).\n- Phác đồ 6L (Uống Levofloxacin hàng ngày trong 6 tháng - Phương án B ở câu 3): Là phác đồ chỉ dành riêng cho người tiếp xúc với nguồn lây LAO ĐA KHÁNG THUỐC (MDR-TB có nhạy cảm Fluoroquinolone), hoàn toàn KHÔNG dùng cho trẻ tiếp xúc với bố mắc lao phổi mới nhạy cảm thuốc; hơn nữa kháng sinh nhóm Quinolon (Levofloxacin) hạn chế dùng thường quy ở trẻ nhỏ (1 tuổi) do nguy cơ ảnh hưởng lên sụn tiếp hợp và gân xương.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, 1B, 1D: Đều là các biện pháp dự phòng đúng đắn và bắt buộc cho 2 con nhỏ (< 5 tuổi) của bệnh nhân lao phổi AFB (+), nên sai khi chọn câu 'TRỪ'.\n- A (6H), 2B (3HR), 2C (4R): Đều là các phác đồ chuẩn dùng cho trẻ tiếp xúc nguồn lây lao nhạy cảm thuốc.\n- B (6L): Sai khi áp dụng cho bé 1 tuổi có bố mắc lao nhạy cảm thuốc; phác đồ 6L chỉ đúng khi nguồn lây được khẳng định là Lao đa kháng thuốc (MDR-TB) có kết quả kháng sinh đồ nhạy cảm với Fluoroquinolone và được hội chẩn chuyên khoa.\n- A sai (6H B. 6L C. 3HR D. 3HP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 6L (và D. 3HP)).\n- C sai (hiếu khí hoàn toàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 6L (và D. 3HP)).\n- D sai (Sinh sản chậm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 6L (và D. 3HP))."
     }
   ],
   "defaultRefLabel": "Giáo trình Bệnh học Lao - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị và Dự phòng Bệnh Lao Bộ Y tế (QĐ 162/QĐ-BYT 2024 & QĐ 1314/QĐ-BYT)",

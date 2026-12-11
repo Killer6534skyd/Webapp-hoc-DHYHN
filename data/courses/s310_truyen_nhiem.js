@@ -4728,12 +4728,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Ampicillin + Gentamicin"
       ],
       "correct_idx": 0,
-      "ans": "Câu 1: A (Ceftriaxone + Vancomycin) (Tổng hợp Case Câu 34: Câu 1: A (Ceftriaxone + Vancomycin) | Câu 2: B (3 ngày, tức sau 48–72 giờ điều trị))",
+      "ans": "A. Ceftriaxone + Vancomycin",
       "hint": "Gợi ý (Viêm màng não mủ): Đối chiếu chuẩn kiến thức Viêm màng não mủ ĐHYHN. Đáp án chuẩn: Câu 1: A (Ceftriaxone + Vancomycin) | Câu 2: B (3 ngày, tức sau 48–72 giờ điều trị).",
-      "_e": 0,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r37"
+      "stem_id": "case_s310_k117_118_r37",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Viêm màng não mủ theo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n1. **Biện luận căn nguyên vi sinh**:\n- Bệnh nhân có sốt cao, hội chứng màng não rõ, kèm theo 2 dấu hiệu lâm sàng cực kỳ đặc trưng gợi ý căn nguyên **Phế cầu khuẩn (Streptococcus pneumoniae)**:\n  + **Viêm phổi thùy dưới phổi phải** trên X-quang (đường vào hô hấp dưới điển hình của phế cầu).\n  + **Mụn phỏng nước quanh môi (Herpes labialis)** do sự tái hoạt của virus Herpes simplex (HSV-1) khi sốt cao nhiễm khuẩn phế cầu.\n2. **Giải thích Câu 1 — Lựa chọn kháng sinh (Đáp án A: Ceftriaxone + Vancomycin)**:\n- Hiện nay, tỷ lệ *Streptococcus pneumoniae* giảm nhạy cảm hoặc kháng Penicillin và kháng cả Cephalosporin thế hệ 3 (Ceftriaxone/Cefotaxime) do biến đổi protein gắn penicillin (PBPs) ngày càng gia tăng.\n- Vì vậy, phác đồ kháng sinh kinh nghiệm chuẩn quốc tế và Bộ Y tế/ĐHYHN cho Viêm màng não mủ ở người lớn nghi do Phế cầu là phải phối hợp: **Ceftriaxone (2g × 2 lần/ngày, tổng 4g/ngày) + Vancomycin (15–20 mg/kg mỗi 8–12 giờ)** (kèm theo Dexamethasone 0,15 mg/kg mỗi 6 giờ trong 4 ngày đầu để giảm viêm màng não và giảm di chứng điếc/thần kinh).\n3. **Giải thích Câu 2 — Thời điểm chọc lại dịch não tủy (Đáp án B: 3 ngày / 48–72 giờ)**:\n- Theo Giáo trình Truyền nhiễm ĐHYHN, chọc dịch não tủy kiểm tra lần 2 được thực hiện sau **48 – 72 giờ (2 – 3 ngày)** điều trị kháng sinh đặc hiệu nhằm đánh giá đáp ứng điều trị (số lượng tế bào giảm, chuyển ưu thế từ bạch cầu đa nhân sang lympho, protein giảm, glucose DNT tăng lên và nhuộm Gram/nuôi cấy âm tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ceftriaxone đơn độc): Sai trong giai đoạn ban đầu khi chưa có kháng sinh đồ vì nếu gặp chủng phế cầu kháng Cephalosporin thế hệ 3 sẽ thất bại điều trị. Chỉ đúng khi đã có kết quả kháng sinh đồ xác nhận phế cầu nhạy cảm hoàn toàn với Ceftriaxone (MIC ≤ 0,5 µg/mL) hoặc căn nguyên là Não mô cầu (*Neisseria meningitidis*) / *Haemophilus influenzae*.\n- C sai (Vanco..): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ceftriaxone + Vancomycin).\n- D sai (Ampicillin + Gentamicin): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ceftriaxone + Vancomycin)."
     },
     {
       "id": "q_251",
@@ -4749,12 +4749,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 7 ngày"
       ],
       "correct_idx": 1,
-      "ans": "Câu 2: B (3 ngày, tức sau 48–72 giờ điều trị) (Tổng hợp Case Câu 34: Câu 1: A (Ceftriaxone + Vancomycin) | Câu 2: B (3 ngày, tức sau 48–72 giờ điều trị))",
+      "ans": "B. 3 ngày",
       "hint": "Gợi ý (Viêm màng não mủ): Đối chiếu chuẩn kiến thức Viêm màng não mủ ĐHYHN. Đáp án chuẩn: Câu 1: A (Ceftriaxone + Vancomycin) | Câu 2: B (3 ngày, tức sau 48–72 giờ điều trị).",
-      "_e": 0,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r37"
+      "stem_id": "case_s310_k117_118_r37",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Viêm màng não mủ theo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n1. **Biện luận căn nguyên vi sinh**:\n- Bệnh nhân có sốt cao, hội chứng màng não rõ, kèm theo 2 dấu hiệu lâm sàng cực kỳ đặc trưng gợi ý căn nguyên **Phế cầu khuẩn (Streptococcus pneumoniae)**:\n  + **Viêm phổi thùy dưới phổi phải** trên X-quang (đường vào hô hấp dưới điển hình của phế cầu).\n  + **Mụn phỏng nước quanh môi (Herpes labialis)** do sự tái hoạt của virus Herpes simplex (HSV-1) khi sốt cao nhiễm khuẩn phế cầu.\n2. **Giải thích Câu 1 — Lựa chọn kháng sinh (Đáp án A: Ceftriaxone + Vancomycin)**:\n- Hiện nay, tỷ lệ *Streptococcus pneumoniae* giảm nhạy cảm hoặc kháng Penicillin và kháng cả Cephalosporin thế hệ 3 (Ceftriaxone/Cefotaxime) do biến đổi protein gắn penicillin (PBPs) ngày càng gia tăng.\n- Vì vậy, phác đồ kháng sinh kinh nghiệm chuẩn quốc tế và Bộ Y tế/ĐHYHN cho Viêm màng não mủ ở người lớn nghi do Phế cầu là phải phối hợp: **Ceftriaxone (2g × 2 lần/ngày, tổng 4g/ngày) + Vancomycin (15–20 mg/kg mỗi 8–12 giờ)** (kèm theo Dexamethasone 0,15 mg/kg mỗi 6 giờ trong 4 ngày đầu để giảm viêm màng não và giảm di chứng điếc/thần kinh).\n3. **Giải thích Câu 2 — Thời điểm chọc lại dịch não tủy (Đáp án B: 3 ngày / 48–72 giờ)**:\n- Theo Giáo trình Truyền nhiễm ĐHYHN, chọc dịch não tủy kiểm tra lần 2 được thực hiện sau **48 – 72 giờ (2 – 3 ngày)** điều trị kháng sinh đặc hiệu nhằm đánh giá đáp ứng điều trị (số lượng tế bào giảm, chuyển ưu thế từ bạch cầu đa nhân sang lympho, protein giảm, glucose DNT tăng lên và nhuộm Gram/nuôi cấy âm tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C (5 ngày) và D (7 ngày): Sai vì quá muộn để phát hiện thất bại điều trị hoặc kháng thuốc sớm.\n- A sai (2 ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 3 ngày)."
     },
     {
       "id": "q_252",
@@ -4830,12 +4830,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Đường tiết niệu"
       ],
       "correct_idx": 0,
-      "ans": "Câu 1: A (Tiêu hóa) (Tổng hợp Case Câu 38: Câu 1: A (Tiêu hóa) | Câu 2: B (Làm lại CTM, CRP, XQ phổi để đánh giá biến chứng và điều chỉnh điều trị))",
+      "ans": "A. Tiêu hoá",
       "hint": "Gợi ý (Nhiễm khuẩn huyết): Đối chiếu chuẩn kiến thức Nhiễm khuẩn huyết ĐHYHN. Đáp án chuẩn: Câu 1: A (Tiêu hóa) | Câu 2: B (Làm lại CTM, CRP, XQ phổi để đánh giá biến chứng và điều chỉnh điều trị).",
-      "_e": 1,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r41"
+      "stem_id": "case_s310_k117_118_r41",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Câu 1 — Xác định đường vào (Đáp án A: Tiêu hóa)**:\n- Bệnh nhân khởi phát cấp tính từ đầu với **sốt cao 3 ngày kèm đi ngoài phân lỏng nước 5–6 lần/ngày** -> Triệu chứng tiêu hóa là triệu chứng khởi đầu tiên phát, chỉ điểm ổ nhiễm khuẩn nguyên phát nằm ở **đường tiêu hóa** (vi khuẩn Gram âm họ đường ruột như *E. coli*, *Klebsiella pneumoniae*, *Salmonella* không thương hàn xuyên qua hàng rào niêm mạc ruột bị viêm vào máu gây nhiễm khuẩn huyết).\n- Các biểu hiện 'nghe phổi có ít rale ẩm đáy phổi, gan to 2cm, hoàng đản nhẹ' xuất hiện sau là biểu hiện tổn thương cơ quan thứ phát trong bệnh cảnh Nhiễm khuẩn huyết (tổn thương phổi thứ phát / sung huyết phổi và viêm gan nhiễm trùng - nhiễm độc thứ phát do nội độc tố LPS của vi khuẩn Gram âm làm ứ mật trong gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Hô hấp): Sai vì bệnh nhân khởi phát bằng sốt và tiêu chảy cấp 5–6 lần/ngày chứ không khởi phát bằng ho, khạc đờm mủ hay đau ngực; ít rale ẩm ở đáy phổi là tổn thương thứ phát. Đường vào hô hấp đúng khi khởi phát bằng triệu chứng viêm phổi/viêm phế quản cấp.\n- C sai (Đường mật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá)."
     },
     {
       "id": "q_256",
@@ -4851,12 +4851,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Đường tiết niệu"
       ],
       "correct_idx": 1,
-      "ans": "Câu 2: B (Làm lại CTM, CRP, XQ phổi để đánh giá biến chứng và điều chỉnh điều trị) (Tổng hợp Case Câu 38: Câu 1: A (Tiêu hóa) | Câu 2: B (Làm lại CTM, CRP, XQ phổi để đánh giá biến chứng và điều chỉnh điều trị))",
+      "ans": "B. Làm lại CTM, CRP, XQ phổi",
       "hint": "Gợi ý (Nhiễm khuẩn huyết): Đối chiếu chuẩn kiến thức Nhiễm khuẩn huyết ĐHYHN. Đáp án chuẩn: Câu 1: A (Tiêu hóa) | Câu 2: B (Làm lại CTM, CRP, XQ phổi để đánh giá biến chứng và điều chỉnh điều trị).",
-      "_e": 1,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r41"
+      "stem_id": "case_s310_k117_118_r41",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Câu 2 — Xử trí khi tiểu cầu giảm và xuất hiện khó thở (Đáp án B: Làm lại CTM, CRP, XQ phổi...)**:\n- Khi bệnh nhân đang điều trị Ceftriaxone 2g/ngày mà xuất hiện **tiểu cầu giảm** (dấu hiệu gợi ý rối loạn đông máu nội mạch rải rác - DIC hoặc tiến triển nặng của Sepsis theo thang điểm SOFA) và **khó thở** (gợi ý biến chứng viêm phổi thứ phát tiến triển hoặc Hội chứng suy hô hấp cấp tiến triển - ARDS / sốc nhiễm khuẩn):\n- Cần khẩn trương đánh giá lại toàn diện các chỉ số cận lâm sàng (**Công thức máu, marker viêm CRP/Procalcitonin, đông máu cơ bản, chức năng gan thận, khí máu động mạch và chụp X-quang ngực**) để xác định biến chứng suy tạng/DIC/viêm phổi nặng và nâng bậc kháng sinh phù hợp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chỉ tăng Ceftriaxone lên 4g): Sai vì chưa đánh giá lại tình trạng suy tạng/biến chứng phổi và nếu do trực khuẩn Gram âm sinh ESBL (rất hay gặp ở bệnh nhân ĐTĐ) thì tăng liều Ceftriaxone vẫn bị thủy phân, cần phải đánh giá lại để đổi sang nhóm Carbapenem (Meropenem/Imipenem).\n- C sai (Xét nghiệm AFB,.. xét điều trị lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi)."
     },
     {
       "id": "q_257",
@@ -4912,12 +4912,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Nhập viện và theo dõi"
       ],
       "correct_idx": 1,
-      "ans": "Câu 1: B (Nhập viện, uống Oresol, theo dõi) (Tổng hợp Case Câu 41: Câu 1: B (Nhập viện, uống Oresol, theo dõi) | Câu 2: D (60 mg/kg/24h theo nguyên văn phác đồ Bộ Y tế; lưu ý ở người lớn béo phì tổng liều tuyệt đối không vượt quá 4000 mg/24h))",
+      "ans": "B. Nhập viện, uống Oresol, theo dõi",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: B (Nhập viện, uống Oresol, theo dõi) | Câu 2: D (60 mg/kg/24h theo nguyên văn phác đồ Bộ Y tế; lưu ý ở .",
-      "_e": 2,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r44"
+      "stem_id": "case_s310_k117_118_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Giải thích Câu 1 — Chỉ định nhập viện và bù dịch (Đáp án B: Nhập viện, uống Oresol, theo dõi)**:\n- Bệnh nhân được chẩn đoán **Sốt xuất huyết Dengue không có dấu hiệu cảnh báo (ngày thứ 6)**, huyết động ổn định (M 110, HA 140/90 mmHg).\n- Thông thường, SXH Dengue không có DHCB được điều trị ngoại trú và bù dịch đường uống. TUY NHIÊN, bệnh nhân này có **nhiều yếu tố cơ địa nguy cơ cao**: Tuổi cao (60 tuổi), Béo phì độ III (nặng 94kg, cao 160cm, BMI = 36,7 – 40 kg/m²), có bệnh lý nền mạn tính là Đái tháo đường, kèm Hct 51% và Tiểu cầu 80 G/L.\n- Theo Hướng dẫn của Bộ Y tế: Người bệnh SXH Dengue không có DHCB nhưng thuộc nhóm cơ địa đặc biệt (phụ nữ có thai, trẻ nhũ nhi, **người béo phì**, **người cao tuổi ≥ 60 tuổi**, **người có bệnh mạn tính kèm theo như đái tháo đường**, bệnh tim, gan, thận...) cần được **nhập viện để theo dõi sát** và **bù dịch sớm bằng đường uống (Oresol, nước trái cây, nước cháo loãng)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhập viện, truyền dịch theo dõi): Sai vì bệnh nhân được chẩn đoán SXH Dengue KHÔNG có dấu hiệu cảnh báo, vẫn uống được và không nôn nhiều. Truyền dịch tĩnh mạch chỉ chỉ định khi có Dấu hiệu cảnh báo (không uống được, nôn nhiều, lừ đừ, đau gan, Hct tăng cao nhanh) hoặc Sốc SXH Dengue.\n- C sai (Kê thuốc về nhà, tái khám): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi).\n- D sai (Nhập viện và theo dõi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi)."
     },
     {
       "id": "q_260",
@@ -4933,12 +4933,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 60mg/kg/24h"
       ],
       "correct_idx": 3,
-      "ans": "Câu 2: D (60 mg/kg/24h theo nguyên văn phác đồ Bộ Y tế; lưu ý ở người lớn béo phì tổng liều tuyệt đối không vượt quá 4000 mg/24h) (Tổng hợp Case Câu 41: Câu 1: B (Nhập viện, uống Oresol, theo dõi) | Câu 2: D (60 mg/kg/24h theo nguyên văn phác đồ Bộ Y tế; lưu ý ở người lớn béo phì tổng liều tuyệt đối không vượt quá 4000 mg/24h))",
+      "ans": "D. 60mg/kg/24h",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: B (Nhập viện, uống Oresol, theo dõi) | Câu 2: D (60 mg/kg/24h theo nguyên văn phác đồ Bộ Y tế; lưu ý ở .",
-      "_e": 2,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r44"
+      "stem_id": "case_s310_k117_118_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Giải thích Câu 2 — Liều hạ sốt Paracetamol tối đa (Đáp án D: 60 mg/kg/24h)**:\n- Trong nguyên văn Hướng dẫn Chẩn đoán, Điều trị SXH Dengue của Bộ Y tế quy định rõ: Thuốc hạ sốt chỉ được dùng **Paracetamol đơn chất**, liều dùng từ **10 – 15 mg/kg cân nặng/lần**, cách nhau mỗi 4–6 giờ khi sốt ≥ 38,5°C, và **\"Tổng liều paracetamol không quá 60 mg/kg cân nặng/24 giờ\"**.\n- Lưu ý thực hành lâm sàng trên người lớn béo phì (94 kg): Mọi tính toán thuốc và dịch truyền ở bệnh nhân béo phì phải dựa trên **cân nặng hiệu chỉnh (Adjusted/Ideal Body Weight)** chứ không nhân trực tiếp với 94 kg, và tổng liều Paracetamol ở người lớn không bao giờ vượt quá 4 g/24 giờ (hoặc 3 g/24 giờ nếu có tổn thương gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (15 mg/kg/24h): Sai vì 10–15 mg/kg là liều cho **1 lần uống** (mỗi 4–6 giờ), không phải tổng liều tối đa trong 24 giờ.\n- B sai (30mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h).\n- C sai (45mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h)."
     },
     {
       "id": "q_261",
@@ -4954,14 +4954,14 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Sxh dengue nhẹ"
       ],
       "correct_idx": 2,
-      "ans": "Câu 1: C (SXH Dengue có sốc — thuộc phân độ B: SXH Dengue nặng) (Tổng hợp Case Câu 43: Câu 1: C (SXH Dengue có sốc — thuộc phân độ B: SXH Dengue nặng) | Câu 2: B (15–20 ml/kg/h))",
+      "ans": "C. Sxh dengue có sốc",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: C (SXH Dengue có sốc — thuộc phân độ B: SXH Dengue nặng) | Câu 2: B (15–20 ml/kg/h).",
-      "_e": 3,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s310_k117_118_r46"
+      "stem_id": "case_s310_k117_118_r46",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 1 — Chẩn đoán (C. SXH Dengue có sốc / B. SXH Dengue nặng)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6–7, vào viện có đầy đủ tiêu chuẩn của **Hội chứng Sốc SXH Dengue (Sốc còn bù / Sốc SXH Dengue)**:\n  + Mạch nhanh nhỏ: 100 lần/phút.\n  + Huyết áp tụt và kẹt: HA = 80/60 mmHg (Huyết áp tâm thu < 90 mmHg và hiệu압 ΔP = 80 - 60 = 20 mmHg ≤ 20 mmHg).\n  + Giảm tưới máu ngoại vi: Thân nhiệt hạ (36°C), da lạnh ẩm.\n- Đồng thời bệnh nhân có **Xuất huyết tiêu hóa cao** (đi ngoài phân đen bã cà phê 1 ngày trước). Theo bảng phân độ của Bộ Y tế, Sốc SXH Dengue và Xuất huyết nặng đều thuộc mức độ **SXH Dengue nặng (B)**; cụ thể thể lâm sàng quyết định phác đồ hồi sức dịch ngay lúc vào viện là **SXH Dengue có sốc (C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (SXH Dengue có dấu hiệu cảnh báo): Sai vì bệnh nhân đã rơi vào tình trạng Sốc (HA 80/60 mmHg, da lạnh ẩm) và xuất huyết tiêu hóa.\n- B sai (Sxh dengue nặng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sxh dengue có sốc).\n- D sai (Sxh dengue nhẹ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sxh dengue có sốc)."
     },
     {
       "id": "q_262",
@@ -4977,14 +4977,14 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 3ml/kg/h"
       ],
       "correct_idx": 1,
-      "ans": "Câu 2: B (15–20 ml/kg/h) (Tổng hợp Case Câu 43: Câu 1: C (SXH Dengue có sốc — thuộc phân độ B: SXH Dengue nặng) | Câu 2: B (15–20 ml/kg/h))",
+      "ans": "B. 15-20ml/kg/h",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: C (SXH Dengue có sốc — thuộc phân độ B: SXH Dengue nặng) | Câu 2: B (15–20 ml/kg/h).",
-      "_e": 3,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s310_k117_118_r46"
+      "stem_id": "case_s310_k117_118_r46",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 2 — Chỉ định tốc độ truyền dịch ban đầu (B. 15–20 ml/kg/giờ)**:\n- Đối với **Sốc SXH Dengue** (sốc còn bù, mạch nhanh nhỏ, HA tụt hoặc kẹt), phác đồ chống sốc ban đầu bắt buộc của Bộ Y tế là:\n  + Truyền ngay dung dịch tinh thể đẳng trương (**Ringer lactat** hoặc **NaCl 0,9%**) với tốc độ **15 – 20 ml/kg cân nặng/giờ** truyền trong **1 giờ đầu**.\n  + Sau 1 giờ đánh giá lại: Nếu cải thiện (mạch giảm, HA hết kẹt, chi ấm) thì giảm tốc độ xuống 10 ml/kg/h trong 1–2 giờ, rồi giảm dần 7,5 ml/kg/h -> 5 ml/kg/h -> 3 ml/kg/h.\n  + Đặc biệt, vì bệnh nhân có đi ngoài phân đen (xuất huyết tiêu hóa nặng), cần kiểm tra ngay Hct: nếu truyền dịch cao phân tử/tinh thể mà Hct giảm nhanh (ví dụ < 35%) mặc dù còn sốc thì phải chỉ định truyền máu (khối hồng cầu hoặc máu toàn phần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h): Đây là tốc độ giảm liều sau khi đã truyền 15–20 ml/kg/h trong 1 giờ đầu mà bệnh nhân cải thiện khỏi sốc, hoặc tốc độ truyền dung dịch cao phân tử (HES 200.000) khi không cải thiện sau giờ đầu.\n- C sai (6-7ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h).\n- D sai (3ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h)."
     },
     {
       "id": "q_263",
@@ -5000,12 +5000,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Sxh dengue nhẹ"
       ],
       "correct_idx": 0,
-      "ans": "Câu 1: A (SXH Dengue có dấu hiệu cảnh báo) (Tổng hợp Case Câu 44: Câu 1: A (SXH Dengue có dấu hiệu cảnh báo) | Câu 2: A (Ringer lactat 6–7 ml/kg/h))",
+      "ans": "A. Sxh dengue có dấu hiệu cảnh báo",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: A (SXH Dengue có dấu hiệu cảnh báo) | Câu 2: A (Ringer lactat 6–7 ml/kg/h).",
-      "_e": 4,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r47"
+      "stem_id": "case_s310_k117_118_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 1 — Chẩn đoán mức độ bệnh (Đáp án A: SXH Dengue có dấu hiệu cảnh báo)**:\n- Bệnh nhân sống trong vùng dịch tễ SXH Dengue, sốt ngày thứ 4 (bắt đầu bước vào giai đoạn nguy hiểm từ ngày thứ 3 đến ngày thứ 7).\n- Bệnh nhân có các **Dấu hiệu cảnh báo (DHCB)** điển hình:\n  + **Nôn nhiều** (≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ).\n  + **Đau tức vùng gan / hạ sườn phải** (do thoát huyết tương vào bao Glisson làm căng bao gan).\n  + **Hct tăng cao (49%)** kèm **Tiểu cầu giảm (100 G/L)**.\n- Bệnh nhân chưa có dấu hiệu sốc, không suy tạng và không xuất huyết nặng -> Chẩn đoán xác định là **SXH Dengue có dấu hiệu cảnh báo (A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (SXH Dengue nặng) và C (SXH Dengue có sốc): Sai vì bệnh nhân chưa có dấu hiệu sốc (mạch, huyết áp ổn định), không xuất huyết nặng và không suy tạng nặng.\n- D sai (Sxh dengue nhẹ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sxh dengue có dấu hiệu cảnh báo)."
     },
     {
       "id": "q_264",
@@ -5021,12 +5021,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Ringer lactat 10-15ml/kg/h"
       ],
       "correct_idx": 0,
-      "ans": "Câu 2: A (Ringer lactat 6–7 ml/kg/h) (Tổng hợp Case Câu 44: Câu 1: A (SXH Dengue có dấu hiệu cảnh báo) | Câu 2: A (Ringer lactat 6–7 ml/kg/h))",
+      "ans": "A. Ringer lactat 6-7ml/kg/h",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: A (SXH Dengue có dấu hiệu cảnh báo) | Câu 2: A (Ringer lactat 6–7 ml/kg/h).",
-      "_e": 4,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r47"
+      "stem_id": "case_s310_k117_118_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 2 — Chỉ định truyền dịch ban đầu (Đáp án A: Ringer lactat 6–7 ml/kg/giờ)**:\n- Theo phác đồ Bộ Y tế, bệnh nhân SXH Dengue có dấu hiệu cảnh báo kèm **nôn nhiều** (không uống được nước/Oresol) và **Hct tăng cao (49%)** có chỉ định truyền dịch tĩnh mạch ngay.\n- Dịch truyền lựa chọn ban đầu là dung dịch tinh thể đẳng trương (**Ringer lactat** hoặc **NaCl 0,9%**) với tốc độ khởi đầu chuẩn là **6 – 7 ml/kg cân nặng/giờ** trong **1 – 3 giờ**, sau đó nếu lâm sàng và Hct cải thiện thì giảm xuống 5 ml/kg/h trong 2–4 giờ, rồi 3 ml/kg/h trong 2–4 giờ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ringer lactat 5 ml/kg/h): Là tốc độ bước 2 sau khi đã truyền 6–7 ml/kg/h trong 1–3 giờ và bệnh nhân có đáp ứng tốt.\n- C sai (Dùng Oresol): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ringer lactat 6-7ml/kg/h).\n- D sai (Ringer lactat 10-15ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ringer lactat 6-7ml/kg/h)."
     },
     {
       "id": "q_265",
@@ -5062,12 +5062,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Dengue"
       ],
       "correct_idx": 0,
-      "ans": "Câu 1: A (SXH Dengue có DHCB) (Tổng hợp Case Câu 46: Câu 1: A (SXH Dengue có DHCB) | Câu 2: C (6–7 ml/kg/h))",
+      "ans": "A. SXH Dengue có DHCB",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: A (SXH Dengue có DHCB) | Câu 2: C (6–7 ml/kg/h).",
-      "_e": 5,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r49"
+      "stem_id": "case_s310_k117_118_r49",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Giải thích Câu 1 — Chẩn đoán (Đáp án A: SXH Dengue có dấu hiệu cảnh báo)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6, huyết động hiện tại CHƯA vào sốc (Mạch 90 lần/phút, Huyết áp 100/70 mmHg, hiệu áp ΔP = 30 mmHg > 20 mmHg).\n- Tuy nhiên, bệnh nhân có hàng loạt **Dấu hiệu cảnh báo (DHCB)** rất rõ rệt:\n  + Đau âm ỉ vùng gan.\n  + Tiểu ít.\n  + Men gan AST, ALT tăng (nhưng chưa ≥ 1000 U/L).\n  + Cô đặc máu với **Hct tăng cao (51%)** kèm theo **Tiểu cầu giảm nhanh và sâu (30 G/L)**.\n-> Vì vậy chẩn đoán chính xác là **SXH Dengue có dấu hiệu cảnh báo (A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Dengue nặng): Chỉ đúng khi có 1 trong 3 tiêu chuẩn: (1) Sốc SXH Dengue; (2) Xuất huyết nặng; (3) Suy tạng nặng (ví dụ AST hoặc ALT ≥ 1000 U/L, suy thận cấp, rối loạn ý thức/viêm não, viêm cơ tim).\n- C sai (Dengue có sốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. SXH Dengue có DHCB).\n- D sai (Dengue): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. SXH Dengue có DHCB)."
     },
     {
       "id": "q_267",
@@ -5083,12 +5083,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 3-4ml/kg/h"
       ],
       "correct_idx": 2,
-      "ans": "Câu 2: C (6–7 ml/kg/h) (Tổng hợp Case Câu 46: Câu 1: A (SXH Dengue có DHCB) | Câu 2: C (6–7 ml/kg/h))",
+      "ans": "C. 6-7ml/kg/h",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: Câu 1: A (SXH Dengue có DHCB) | Câu 2: C (6–7 ml/kg/h).",
-      "_e": 5,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r49"
+      "stem_id": "case_s310_k117_118_r49",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Giải thích Câu 2 — Tốc độ truyền dịch ban đầu (Đáp án C: 6–7 ml/kg/giờ)**:\n- Bệnh nhân SXH Dengue có DHCB (tiểu ít, đau vùng gan, Hct tăng cao 51%) được chỉ định truyền dịch tinh thể đẳng trương (Ringer lactat hoặc NaCl 0,9%) với tốc độ khởi đầu là **6 – 7 ml/kg cân nặng/giờ** trong 1–3 giờ đầu, sau đó đánh giá lại lâm sàng, lượng nước tiểu và Hct để giảm dần tốc độ (5 ml/kg/h -> 3 ml/kg/h).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h) và B (15–20 ml/kg/h): Sai vì đây là tốc độ truyền dịch chống sốc dành cho bệnh nhân đã có **Sốc SXH Dengue**.\n- D sai (3-4ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 6-7ml/kg/h)."
     },
     {
       "id": "q_268",
@@ -5164,12 +5164,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Thở oxy gọng"
       ],
       "correct_idx": 1,
-      "ans": "Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Corticoid) (Tổng hợp Case Câu 53: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Corticoid) | Câu 2: D. Mệt mỏi, đau cơ (hoặc A. Mất khứu giác, vị giác nếu hỏi triệu chứng đặc hiệu))",
+      "ans": "B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Corticoid)",
       "hint": "Gợi ý (Covid): Đối chiếu chuẩn kiến thức Covid ĐHYHN. Đáp án chuẩn: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Cortic.",
-      "_e": 6,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r56"
+      "stem_id": "case_s310_k117_118_r56",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Giải thích Câu 1 — Đánh giá phân độ và chỉ định điều trị**:\n- Bệnh nhân nữ 73 tuổi, mắc Đái tháo đường 7 năm (thuộc nhóm nguy cơ cao tiến triển nặng), khởi phát giai đoạn sớm với sốt, ho, đau họng, **SpO2 = 95%** (> 94%), nhịp thở 23 lần/phút.\n- **Về Corticoid (Phương án B)**: Theo QĐ 250/QĐ-BYT và thử nghiệm lâm sàng RECOVERY, Corticoid toàn thân (Dexamethasone 6 mg/ngày) CHỈ có lợi ích và được chỉ định khi bệnh nhân COVID-19 có suy hô hấp giảm oxy máu cần thở oxy (SpO2 ≤ 94%). Ở bệnh nhân giai đoạn đầu khởi phát virus đang nhân lên mạnh mà SpO2 vẫn đạt 95% (chưa suy hô hấp), đặc biệt trên nền **Đái tháo đường 7 năm**, việc dùng Corticoid sớm là **chống chỉ định / không chỉ định** vì làm ức chế miễn dịch tạo điều kiện cho virus bùng phát, gây mất kiểm soát đường huyết nặng (nguy cơ nhiễm toan ceton / tăng áp lực thẩm thấu) và làm xấu tiên lượng.\n- **Về Thở oxy gọng (Phương án D)**: Ngưỡng chỉ định thở oxy ở bệnh nhân COVID-19 thông thường (không mắc COPD) là khi **SpO2 ≤ 94%** (hoặc nhịp thở > 25 lần/phút / khó thở gắng sức). Hiện tại SpO2 của bệnh nhân là 95% nên cũng chưa cần thở oxy gọng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Molnupiravir): Là thuốc kháng virus đường uống (800 mg × 2 lần/ngày trong 5 ngày) ĐƯỢC CHỈ ĐỊNH chuẩn xác cho bệnh nhân này vì bệnh nhân ở giai đoạn sớm (≤ 5 ngày), mức độ nhẹ - trung bình (SpO2 > 94%) và có yếu tố nguy cơ cao (73 tuổi, ĐTĐ).\n- C sai (Thuốc chống đông máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid).\n- D sai (Thở oxy gọng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid)."
     },
     {
       "id": "q_272",
@@ -5185,12 +5185,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Mệt mỏi, đau cơ"
       ],
       "correct_idx": 3,
-      "ans": "Câu 2: D. Mệt mỏi, đau cơ (hoặc A. Mất khứu giác, vị giác nếu hỏi triệu chứng đặc hiệu) (Tổng hợp Case Câu 53: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Corticoid) | Câu 2: D. Mệt mỏi, đau cơ (hoặc A. Mất khứu giác, vị giác nếu hỏi triệu chứng đặc hiệu))",
+      "ans": "D. Mệt mỏi, đau cơ (hoặc A. Mất khứu giác, vị giác nếu hỏi triệu chứng đặc hiệu)",
       "hint": "Gợi ý (Covid): Đối chiếu chuẩn kiến thức Covid ĐHYHN. Đáp án chuẩn: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Cortic.",
-      "_e": 6,
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
-      "stem_id": "case_s310_k117_118_r56"
+      "stem_id": "case_s310_k117_118_r56",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Giải thích Câu 2 — Triệu chứng phổ biến sau sốt, ho (Đáp án D: Mệt mỏi, đau cơ)**:\n- Theo dữ liệu lâm sàng trong bài giảng COVID-19 của Bộ môn Truyền nhiễm ĐHYHN và WHO, tần suất các triệu chứng phổ biến nhất theo thứ tự là: Sốt (80–88%) -> Ho khan (60–70%) -> **Mệt mỏi, đau mỏi cơ (40–60%)** -> Đau họng, đau đầu -> Tiêu chảy. Do đó sau sốt và ho, triệu chứng phổ biến hay gặp nhất là **Mệt mỏi, đau cơ (D)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Mất khứu giác, vị giác): Đúng khi câu hỏi hỏi về triệu chứng **đặc hiệu / gợi ý điển hình** giúp phân biệt nhiễm SARS-CoV-2 (đặc biệt biến chủng Alpha/Delta) với các cảm lạnh thông thường.\n- B sai (Đau đầu, buồn nôn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ).\n- C sai (Đau họng, co giật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ)."
     },
     {
       "id": "q_273",

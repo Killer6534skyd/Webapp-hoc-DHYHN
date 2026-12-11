@@ -117,10 +117,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Tương khắc"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tương vũ) (Tổng hợp Case Câu 4: 1. B (Tương vũ) | 2. A (Vàng ngọt))",
+      "ans": "B. Tương vũ",
       "hint": "Gợi ý (Ngũ hành): Đối chiếu chuẩn kiến thức Ngũ hành ĐHYHN. Đáp án chuẩn: 1. B (Tương vũ) | 2. A (Vàng ngọt).",
-      "_e": 0,
-      "stem_id": "case_s39_yhct_r7"
+      "stem_id": "case_s39_yhct_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n**Giải thích câu 1 (B. Tương vũ)**:\n- Trong Ngũ hành bình thường, Thổ khắc Thủy (Tỳ thổ chế ước Thận thủy để giữ cân bằng vận hóa thủy thấp). Khi **Tỳ thổ quá suy yếu** (hư), không những không chế ước nổi Thận thủy mà còn bị **Thận thủy khắc ngược trở lại** (phản khắc), gây ứ đọng thủy thấp làm Tỳ vị càng suy kém, dẫn tới ăn uống kém, bụng đầy trướng, tiêu chảy, phù thũng. Hiện tượng hành bị khắc quay lại khắc hành vốn khắc nó trong điều kiện bệnh lý được gọi là **Ngũ hành tương vũ** (còn ứng với **Tặc tà** trong Ngũ tà).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n**Đối với câu 1**:\n- **A. Tương thừa (Sai)**: Là hiện tượng tạng đi khắc khắc tạng bị khắc **quá mức** (theo chiều thuận của tương khắc). Phương án A sẽ **đúng** khi Tỳ thổ quá thực khắc Thận thủy quá mạnh, hoặc điển hình trên lâm sàng là **Can mộc khắc Tỳ thổ quá mức** (Can khí phạm Vị, Can tỳ bất hòa gây đau dạ dày, ợ hơi, tiêu chảy khi căng thẳng).\n- **C. Tương sinh (Sai)**: Là quan hệ nuôi dưỡng, thúc đẩy nhau phát triển trong sinh lý (Mộc -> Hỏa -> Thổ -> Kim -> Thủy). Đúng khi nói về Hỏa sinh Thổ (Tâm/Thận dương ôn ấm Tỳ thổ) hoặc Thổ sinh Kim (Tỳ sinh Phế).\n- **D. Tương khắc (Sai)**: Là quan hệ chế ước lẫn nhau trong giới hạn **sinh lý bình thường** để duy trì cân bằng, chưa gây ra bệnh lý.\n\n**Đối với câu 2**:\n- **B. Trắng cay (Sai)**: Sắc trắng (Bạch), vị cay (Tân) thuộc hành **Kim**, quy vào kinh **Phế - Đại trường** (ví dụ: sao với nước gừng hoặc chọn vị thuốc sắc trắng vị cay để dẫn vào Phế).\n- **C. Đen mặn (Sai)**: Sắc đen (Hắc), vị mặn (Hàm) thuộc hành **Thủy**, quy vào kinh **Thận - Bàng quang** (ví dụ: sao muối hoặc sao đen để dẫn thuốc vào Thận).\n- **D. Đỏ đắng (Sai)**: Sắc đỏ (Xích), vị đắng (Khổ) thuộc hành **Hỏa**, quy vào kinh **Tâm - Tiểu trường**.\n- *(Bổ sung)* **Xanh chua (Thanh, Toan)**: Thuộc hành **Mộc**, quy vào kinh **Can - Đởm** (ví dụ: sao giấm để dẫn vào Can)."
     },
     {
       "id": "q_5",
@@ -135,10 +135,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Đỏ đắng"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Vàng ngọt) (Tổng hợp Case Câu 4: 1. B (Tương vũ) | 2. A (Vàng ngọt))",
+      "ans": "A. Vàng ngọt",
       "hint": "Gợi ý (Ngũ hành): Đối chiếu chuẩn kiến thức Ngũ hành ĐHYHN. Đáp án chuẩn: 1. B (Tương vũ) | 2. A (Vàng ngọt).",
-      "_e": 0,
-      "stem_id": "case_s39_yhct_r7"
+      "stem_id": "case_s39_yhct_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n**Giải thích câu 2 (A. Vàng ngọt)**:\n- Theo bảng quy loại Ngũ hành trong YHCT và nguyên tắc bào chế - quy kinh thuốc: Hành **Thổ** tương ứng với tạng **Tỳ**, phủ **Vị**, ngũ sắc là **màu vàng (Hoàng)**, ngũ vị là **vị ngọt (Cam)**.\n- Do bệnh lý gốc ở đây là Tỳ thổ suy yếu nên cần dùng các vị thuốc kiện Tỳ, bổ Thổ hoặc bào chế thuốc dẫn vào kinh Tỳ (sao vàng, chích mật ong, chích cam thảo) có đặc trưng là **sắc vàng, vị ngọt**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n**Đối với câu 1**:\n- **A. Tương thừa (Sai)**: Là hiện tượng tạng đi khắc khắc tạng bị khắc **quá mức** (theo chiều thuận của tương khắc). Phương án A sẽ **đúng** khi Tỳ thổ quá thực khắc Thận thủy quá mạnh, hoặc điển hình trên lâm sàng là **Can mộc khắc Tỳ thổ quá mức** (Can khí phạm Vị, Can tỳ bất hòa gây đau dạ dày, ợ hơi, tiêu chảy khi căng thẳng).\n- **C. Tương sinh (Sai)**: Là quan hệ nuôi dưỡng, thúc đẩy nhau phát triển trong sinh lý (Mộc -> Hỏa -> Thổ -> Kim -> Thủy). Đúng khi nói về Hỏa sinh Thổ (Tâm/Thận dương ôn ấm Tỳ thổ) hoặc Thổ sinh Kim (Tỳ sinh Phế).\n- **D. Tương khắc (Sai)**: Là quan hệ chế ước lẫn nhau trong giới hạn **sinh lý bình thường** để duy trì cân bằng, chưa gây ra bệnh lý.\n\n**Đối với câu 2**:\n- **B. Trắng cay (Sai)**: Sắc trắng (Bạch), vị cay (Tân) thuộc hành **Kim**, quy vào kinh **Phế - Đại trường** (ví dụ: sao với nước gừng hoặc chọn vị thuốc sắc trắng vị cay để dẫn vào Phế).\n- **C. Đen mặn (Sai)**: Sắc đen (Hắc), vị mặn (Hàm) thuộc hành **Thủy**, quy vào kinh **Thận - Bàng quang** (ví dụ: sao muối hoặc sao đen để dẫn thuốc vào Thận).\n- **D. Đỏ đắng (Sai)**: Sắc đỏ (Xích), vị đắng (Khổ) thuộc hành **Hỏa**, quy vào kinh **Tâm - Tiểu trường**.\n- *(Bổ sung)* **Xanh chua (Thanh, Toan)**: Thuộc hành **Mộc**, quy vào kinh **Can - Đởm** (ví dụ: sao giấm để dẫn vào Can)."
     },
     {
       "id": "q_6",
@@ -306,10 +306,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý thực nhiệt"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Lý hư nhiệt) (Tổng hợp Case Câu 14: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư))",
+      "ans": "B. Lý hư nhiệt",
       "hint": "Gợi ý (Bát cương): Đối chiếu chuẩn kiến thức Bát cương ĐHYHN. Đáp án chuẩn: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư).",
-      "_e": 1,
-      "stem_id": "case_s39_yhct_r17"
+      "stem_id": "case_s39_yhct_r17",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 56 tuổi theo Tứ chẩn và Biện chứng luận trị YHCT:\n1. **Chẩn đoán Bát cương là Lý hư nhiệt (1B)**:\n   - **Lý**: Bệnh lý nằm ở các tạng bên trong cơ thể (tạng Can và tạng Thận), diễn biến mạn tính.\n   - **Hư**: Bệnh nhân 56 tuổi (thiên quý suy), đau đầu âm ỉ, đau mỏi lưng gối thường xuyên, ngủ ít, mạch **tế** (nhỏ). Đây là chứng trạng do âm tinh, âm huyết suy giảm không nuôi dưỡng được tạng phủ.\n   - **Nhiệt (Hư nhiệt / Nội nhiệt)**: Do Âm hư không tiềm giữ được Dương, sinh nội nhiệt với các triệu chứng điển hình: người bứt rứt (ngũ tâm phiền nhiệt), **nóng nhức trong xương (cốt chưng)**, **ra mồ hôi trộm ban đêm (đạo hãn)**, **chất lưỡi đỏ, rêu lưỡi vàng khô**, mạch **sác** (nhanh). Kết hợp mạch **tế sác** là mạch đặc trưng của chứng **Âm hư nội nhiệt**.\n2. **Tạng bị tổn thương là Can và Thận (2A)** & **Hội chứng bệnh là Can thận âm hư (3A)**:\n   - **Triệu chứng của tạng Thận**: Thận chủ cốt tủy, lưng là phủ của Thận -> Thận âm hư gây **đau mỏi lưng gối hai bên, nóng nhức trong xương (cốt chưng)**.\n   - **Triệu chứng của tạng Can**: Can tàng huyết, mở khiếu ra mắt, kinh Can lên đỉnh đầu, Can chủ nộ -> Can âm hư (huyết hư, âm hư dương xung) gây **đau đầu âm ỉ, hoa mắt chóng mặt, người bứt rứt, dễ cáu gắt**.\n   - Theo Ngũ hành: Thận thủy sinh Can mộc ('Ất Quý đồng nguyên' / 'Can Thận đồng nguyên'). Khi Thận âm hư không nuôi dưỡng được Can âm (Thủy bất hàm Mộc) sẽ dẫn đến hội chứng **Can thận âm hư** (kèm hư hỏa nhiễu động Tâm thần gây mất ngủ, khó vào giấc, dễ tỉnh giấc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- (Bát cương)**:\n- **A. Biểu thực nhiệt (Sai)**: Gặp trong Cảm mạo phong nhiệt hoặc Viêm khớp cấp thể phong thấp nhiệt (sốt, sợ gió, rêu vàng mỏng, mạch phù sác).\n- **C. Lý hư hàn (Sai)**: Gặp trong Tỳ Thận dương hư (sợ lạnh, tay chân lạnh, lưng gối đau lạnh, tiểu đêm trong dài, lưỡi nhạt bệu, mạch trầm trì nhược).\n- **D. Lý thực nhiệt (Sai)**: Gặp trong Can hỏa thượng viêm hoặc Nhiệt kết dương minh (đau đầu dữ dội, mặt đỏ mắt đỏ, sốt cao, khát nhiều, lưỡi đỏ rêu vàng dày, mạch huyền sác có lực — không có cốt chưng, đạo hãn, mạch tế)."
     },
     {
       "id": "q_16",
@@ -324,10 +324,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Can tỳ"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Can thận) (Tổng hợp Case Câu 14: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư))",
+      "ans": "A. Can thận",
       "hint": "Gợi ý (Bát cương): Đối chiếu chuẩn kiến thức Bát cương ĐHYHN. Đáp án chuẩn: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư).",
-      "_e": 1,
-      "stem_id": "case_s39_yhct_r17"
+      "stem_id": "case_s39_yhct_r17",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 56 tuổi theo Tứ chẩn và Biện chứng luận trị YHCT:\n1. **Chẩn đoán Bát cương là Lý hư nhiệt (1B)**:\n   - **Lý**: Bệnh lý nằm ở các tạng bên trong cơ thể (tạng Can và tạng Thận), diễn biến mạn tính.\n   - **Hư**: Bệnh nhân 56 tuổi (thiên quý suy), đau đầu âm ỉ, đau mỏi lưng gối thường xuyên, ngủ ít, mạch **tế** (nhỏ). Đây là chứng trạng do âm tinh, âm huyết suy giảm không nuôi dưỡng được tạng phủ.\n   - **Nhiệt (Hư nhiệt / Nội nhiệt)**: Do Âm hư không tiềm giữ được Dương, sinh nội nhiệt với các triệu chứng điển hình: người bứt rứt (ngũ tâm phiền nhiệt), **nóng nhức trong xương (cốt chưng)**, **ra mồ hôi trộm ban đêm (đạo hãn)**, **chất lưỡi đỏ, rêu lưỡi vàng khô**, mạch **sác** (nhanh). Kết hợp mạch **tế sác** là mạch đặc trưng của chứng **Âm hư nội nhiệt**.\n2. **Tạng bị tổn thương là Can và Thận (2A)** & **Hội chứng bệnh là Can thận âm hư (3A)**:\n   - **Triệu chứng của tạng Thận**: Thận chủ cốt tủy, lưng là phủ của Thận -> Thận âm hư gây **đau mỏi lưng gối hai bên, nóng nhức trong xương (cốt chưng)**.\n   - **Triệu chứng của tạng Can**: Can tàng huyết, mở khiếu ra mắt, kinh Can lên đỉnh đầu, Can chủ nộ -> Can âm hư (huyết hư, âm hư dương xung) gây **đau đầu âm ỉ, hoa mắt chóng mặt, người bứt rứt, dễ cáu gắt**.\n   - Theo Ngũ hành: Thận thủy sinh Can mộc ('Ất Quý đồng nguyên' / 'Can Thận đồng nguyên'). Khi Thận âm hư không nuôi dưỡng được Can âm (Thủy bất hàm Mộc) sẽ dẫn đến hội chứng **Can thận âm hư** (kèm hư hỏa nhiễu động Tâm thần gây mất ngủ, khó vào giấc, dễ tỉnh giấc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- & Câu 3 (Tạng tổn thương & Hội chứng)**:\n- **B. Tâm can (Sai)**: Tâm can huyết hư có hồi hộp trống ngực, mất ngủ, hay quên, hoa mắt chóng mặt, sắc mặt nhợt, lưỡi nhạt, nhưng **không có** đau mỏi lưng gối và cốt chưng (nóng nhức trong xương) của tạng Thận.\n- **C. Tâm tỳ (Sai)**: Tâm tỳ lưỡng hư biểu hiện mất ngủ, hồi hộp, ăn kém, bụng đầy, đại tiện lỏng, sắc mặt vàng bệch, lưỡi nhạt rêu trắng, mạch tế nhược.\n- **D. Can tỳ (Sai)**: Can tỳ bất hòa (Can khí phạm Tỳ) biểu hiện đau tức ngực sườn, cáu gắt, bụng đầy sôi, đau bụng đi ngoài phân lỏng."
     },
     {
       "id": "q_17",
@@ -342,10 +342,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Can hỏa thượng viêm"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Can thận âm hư) (Tổng hợp Case Câu 14: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư))",
+      "ans": "A. Can thận âm hư",
       "hint": "Gợi ý (Bát cương): Đối chiếu chuẩn kiến thức Bát cương ĐHYHN. Đáp án chuẩn: 1. B (Lý hư nhiệt) | 2. A (Can thận) | 3. A (Can thận âm hư).",
-      "_e": 1,
-      "stem_id": "case_s39_yhct_r17"
+      "stem_id": "case_s39_yhct_r17",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 56 tuổi theo Tứ chẩn và Biện chứng luận trị YHCT:\n1. **Chẩn đoán Bát cương là Lý hư nhiệt (1B)**:\n   - **Lý**: Bệnh lý nằm ở các tạng bên trong cơ thể (tạng Can và tạng Thận), diễn biến mạn tính.\n   - **Hư**: Bệnh nhân 56 tuổi (thiên quý suy), đau đầu âm ỉ, đau mỏi lưng gối thường xuyên, ngủ ít, mạch **tế** (nhỏ). Đây là chứng trạng do âm tinh, âm huyết suy giảm không nuôi dưỡng được tạng phủ.\n   - **Nhiệt (Hư nhiệt / Nội nhiệt)**: Do Âm hư không tiềm giữ được Dương, sinh nội nhiệt với các triệu chứng điển hình: người bứt rứt (ngũ tâm phiền nhiệt), **nóng nhức trong xương (cốt chưng)**, **ra mồ hôi trộm ban đêm (đạo hãn)**, **chất lưỡi đỏ, rêu lưỡi vàng khô**, mạch **sác** (nhanh). Kết hợp mạch **tế sác** là mạch đặc trưng của chứng **Âm hư nội nhiệt**.\n2. **Tạng bị tổn thương là Can và Thận (2A)** & **Hội chứng bệnh là Can thận âm hư (3A)**:\n   - **Triệu chứng của tạng Thận**: Thận chủ cốt tủy, lưng là phủ của Thận -> Thận âm hư gây **đau mỏi lưng gối hai bên, nóng nhức trong xương (cốt chưng)**.\n   - **Triệu chứng của tạng Can**: Can tàng huyết, mở khiếu ra mắt, kinh Can lên đỉnh đầu, Can chủ nộ -> Can âm hư (huyết hư, âm hư dương xung) gây **đau đầu âm ỉ, hoa mắt chóng mặt, người bứt rứt, dễ cáu gắt**.\n   - Theo Ngũ hành: Thận thủy sinh Can mộc ('Ất Quý đồng nguyên' / 'Can Thận đồng nguyên'). Khi Thận âm hư không nuôi dưỡng được Can âm (Thủy bất hàm Mộc) sẽ dẫn đến hội chứng **Can thận âm hư** (kèm hư hỏa nhiễu động Tâm thần gây mất ngủ, khó vào giấc, dễ tỉnh giấc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Can thận dương hư): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Can thận âm hư).\n- C sai (Tâm tỳ lưỡng hư): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Can thận âm hư).\n- D sai (Can hỏa thượng viêm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Can thận âm hư)."
     },
     {
       "id": "q_18",
@@ -377,10 +377,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Biểu hư nhiệt"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Lý thực nhiệt) (Tổng hợp Case Câu 16: 1. B (Lý thực nhiệt) | 2. A (Can khí uất kết hóa hỏa))",
+      "ans": "B. Lý thực nhiệt",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. B (Lý thực nhiệt) | 2. A (Can khí uất kết hóa hỏa).",
-      "_e": 2,
-      "stem_id": "case_s39_yhct_r19"
+      "stem_id": "case_s39_yhct_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 45 tuổi theo Biện chứng luận trị YHCT:\n**Chẩn đoán Bát cương là Lý thực nhiệt (1B)**:\n   - **Lý**: Bệnh lý ở tạng phủ bên trong (tạng Can), biểu hiện qua rối loạn tình chí (dễ cáu giận), tức ngực, mất ngủ.\n   - **Thực**: Khởi phát với các triệu chứng rầm rộ do khí uất hóa hỏa bốc lên mạnh mẽ (đau đỉnh đầu, tức ngực, dễ cáu giận dữ dội), không có triệu chứng hư nhược (không có đạo hãn, cốt chưng hay mạch tế nhược).\n   - **Nhiệt**: Khát nước, chất lưỡi đỏ, **rêu lưỡi vàng, mạch sác**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- (Bát cương)**:\n- **A. Lý hư nhiệt (Sai)**: Sẽ **đúng** trong hội chứng **Can thận âm hư** (như ở Câu 14 và Câu 20: phải có đau mỏi lưng gối, ù tai, cốt chưng, đạo hãn, lòng bàn tay chân nóng, mạch tế sác).\n- **C. Biểu thực nhiệt & D. Biểu hư nhiệt (Sai)**: Bệnh nhân không có hội chứng ngoại cảm biểu chứng (không sốt sợ gió, không ngạt mũi, đau họng, mạch phù).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ đầy đủ 4 phương án A, B, C, D. Chỉ sửa lỗi chính tả ở phương án 2C ('Thân âm hư' -> 'Thận âm hư'). Đáp án chuẩn giữ nguyên: 1B (Lý thực nhiệt), 2A (Can khí uất kết hóa hỏa)."
     },
     {
       "id": "q_20",
@@ -395,10 +395,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thận dương hư"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Can khí uất kết hóa hỏa) (Tổng hợp Case Câu 16: 1. B (Lý thực nhiệt) | 2. A (Can khí uất kết hóa hỏa))",
+      "ans": "A. Can khí uất kết hóa hỏa",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. B (Lý thực nhiệt) | 2. A (Can khí uất kết hóa hỏa).",
-      "_e": 2,
-      "stem_id": "case_s39_yhct_r19"
+      "stem_id": "case_s39_yhct_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 45 tuổi theo Biện chứng luận trị YHCT:\n**Nguyên nhân / Cơ chế bệnh sinh là Can khí uất kết hóa hỏa (2A)**:\n   - Can chủ sơ tiết, điều đạt tình chí; đường kinh Quyết âm Can đi qua ngực sườn và lên hội ở **đỉnh đầu**. Khi tình chí uất ức lâu ngày làm **Can khí uất kết** (gây tức ngực, dễ cáu giận), khí uất lâu ngày **hóa hỏa (Can uất hóa hỏa / Can hỏa thượng viêm)**.\n   - Ngọn lửa Can hỏa bốc lên theo đường kinh Can gây **đau đỉnh đầu**, nhiễu động Tâm thần gây **khó ngủ, mất ngủ**, thiêu đốt tân dịch gây **khát nước**, biểu hiện ra **rêu lưỡi vàng, mạch huyền sác**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- (Nguyên nhân)**:\n- **B. Can khí xung thịnh / Can khí uất kết đơn thuần (Sai / Chưa đủ)**: Nếu chỉ có Can khí uất kết (chưa hóa hỏa) thì bệnh nhân chỉ có tức ngực, thở dài, dễ cáu giận, rêu lưỡi trắng mỏng, mạch huyền — **chưa có** triệu chứng nhiệt rõ rệt như **khát nước, rêu lưỡi vàng, mạch sác**.\n- **C. Thận âm hư (Sai)**: Thiếu các triệu chứng của Thận âm hư (đau lưng mỏi gối, ù tai, cốt chưng, đạo hãn).\n- **D. Thận dương hư (Sai)**: Thuộc Lý hư hàn (sợ lạnh, tay chân lạnh, lưng gối mỏi lạnh, tiểu đêm nhiều, lưỡi nhạt, mạch trầm nhược).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ đầy đủ 4 phương án A, B, C, D. Chỉ sửa lỗi chính tả ở phương án 2C ('Thân âm hư' -> 'Thận âm hư'). Đáp án chuẩn giữ nguyên: 1B (Lý thực nhiệt), 2A (Can khí uất kết hóa hỏa)."
     },
     {
       "id": "q_21",
@@ -413,10 +413,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý thực hàn"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Biểu thực nhiệt) (Tổng hợp Case Câu 17: 1. A (Biểu thực nhiệt) | 2. B (Thấp))",
+      "ans": "A. Biểu thực nhiệt",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực nhiệt) | 2. B (Thấp).",
-      "_e": 3,
-      "stem_id": "case_s39_yhct_r20"
+      "stem_id": "case_s39_yhct_r20",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 43 tuổi (tương ứng bệnh cảnh Viêm khớp dạng thấp theo YHHĐ, thuộc chứng **Tý** trong YHCT):\n**Câu 1 - Chẩn đoán Bát cương là Biểu thực nhiệt**:\n   - **Biểu**: Bệnh khu trú ở hệ thống cân cơ, kinh lạc, các khớp nhỡ và nhỏ hai bàn tay (vị trí nông theo Bát cương).\n   - **Thực**: Bệnh ở giai đoạn tà khí thịnh gây bế tắc kinh lạc ('Bất thông tắc thống'), có cứng khớp buổi sáng kéo dài > 1 giờ, rêu lưỡi **dày**, mạch có lực.\n   - **Nhiệt**: Thể hiện rõ qua triệu chứng thiệt chẩn và mạch chẩn khách quan: **rêu lưỡi vàng, mạch sác** (dù tại khớp chưa biểu hiện sưng nóng rầm rộ ra ngoài da nhưng tà khí bên trong kinh lạc đã hóa nhiệt — Thấp nhiệt uẩn kết).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **A. Hàn (Sai)**: Hàn tà gây đau nhức dữ dội như dùi đâm, co rút gân cơ, gặp lạnh đau tăng, chườm nóng giảm, **rêu lưỡi phải trắng mỏng và mạch phù khẩn / huyền khẩn** (như ở Câu 18), không thể có rêu lưỡi dày vàng và mạch sác.\n- **C. Phong (Sai)**: Phong tà ('Thiện hành nhi sác biến') đặc trưng bởi **đau có tính chất di chuyển** qua nhiều khớp, thay đổi nhanh chóng (Phong tý / Hành tý), rêu lưỡi mỏng.\n- **D. Hỏa (Sai)**: Nếu Hỏa / Nhiệt tà là nguyên nhân chính đơn thuần (Nhiệt tý cấp tính) thì tại chỗ các khớp phải **sưng to, nóng đỏ dữ dội, chạm vào nóng bỏng, sốt cao, khát nước**, trong khi đề bài nhấn mạnh **'không sưng nóng'** mà nổi bật là **'cứng khớp buổi sáng > 1h'** và **'rêu lưỡi dày'** — dấu hiệu đặc hiệu của **Thấp tà**.\n- B sai (Biểu thực hàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực nhiệt)."
     },
     {
       "id": "q_22",
@@ -431,10 +431,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Hỏa"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Thấp) (Tổng hợp Case Câu 17: 1. A (Biểu thực nhiệt) | 2. B (Thấp))",
+      "ans": "B. Thấp",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực nhiệt) | 2. B (Thấp).",
-      "_e": 3,
-      "stem_id": "case_s39_yhct_r20"
+      "stem_id": "case_s39_yhct_r20",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 43 tuổi (tương ứng bệnh cảnh Viêm khớp dạng thấp theo YHHĐ, thuộc chứng **Tý** trong YHCT):\n**Câu 2 - Nguyên nhân gây bệnh chính là Thấp tà (B. Thấp)**:\n   - Trong chứng Tý (Phong - Hàn - Thấp - Nhiệt tý), mỗi thứ tà khí có đặc trưng triệu chứng riêng:\n     + **Phong tà (Hành tý)**: Đau di chuyển từ khớp này sang khớp khác.\n     + **Hàn tà (Thống tý)**: Đau dữ dội tại một chỗ, gặp lạnh đau tăng, chườm ấm giảm đau, rêu lưỡi trắng.\n     + **Thấp tà (Trước tý)**: Tính chất của Thấp là **nặng nề, cố định, dính nhớp**. Do đó Thấp tà khu trú tại khớp gây **đau cố định tại các khớp, tê bì, nặng mỏi và đặc biệt là hiện tượng cứng khớp buổi sáng kéo dài (> 1 giờ)** kèm **rêu lưỡi dày (nhị)**. Vì vậy, tác nhân chính tạo nên bệnh cảnh cứng khớp cố định và rêu lưỡi dày ở bệnh nhân này là **Thấp tà** (kết hợp Nhiệt hóa thành Thấp nhiệt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **A. Hàn (Sai)**: Hàn tà gây đau nhức dữ dội như dùi đâm, co rút gân cơ, gặp lạnh đau tăng, chườm nóng giảm, **rêu lưỡi phải trắng mỏng và mạch phù khẩn / huyền khẩn** (như ở Câu 18), không thể có rêu lưỡi dày vàng và mạch sác.\n- **C. Phong (Sai)**: Phong tà ('Thiện hành nhi sác biến') đặc trưng bởi **đau có tính chất di chuyển** qua nhiều khớp, thay đổi nhanh chóng (Phong tý / Hành tý), rêu lưỡi mỏng.\n- **D. Hỏa (Sai)**: Nếu Hỏa / Nhiệt tà là nguyên nhân chính đơn thuần (Nhiệt tý cấp tính) thì tại chỗ các khớp phải **sưng to, nóng đỏ dữ dội, chạm vào nóng bỏng, sốt cao, khát nước**, trong khi đề bài nhấn mạnh **'không sưng nóng'** mà nổi bật là **'cứng khớp buổi sáng > 1h'** và **'rêu lưỡi dày'** — dấu hiệu đặc hiệu của **Thấp tà**."
     },
     {
       "id": "q_23",
@@ -449,10 +449,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý thực hàn"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Biểu thực hàn) (Tổng hợp Case Câu 18: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí))",
+      "ans": "C. Biểu thực hàn",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí).",
-      "_e": 4,
-      "stem_id": "case_s39_yhct_r21"
+      "stem_id": "case_s39_yhct_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n**Câu 1 - Chẩn đoán Bát cương là Biểu thực hàn (1C)**:\n   - **Biểu**: Bệnh ở hệ thống cơ xương khớp, kinh lạc ngoại vi, kèm **mạch phù** (mạch đặc trưng của Biểu chứng).\n   - **Thực**: Khớp đang đợt cấp **sưng đau, cứng khớp trên 1 giờ mỗi sáng** (tà khí phong hàn thấp đang thịnh gây bế tắc kinh lạc tại khớp).\n   - **Hàn**: Thể hiện qua **rêu lưỡi trắng mỏng**, khớp sưng đau nhưng không nóng đỏ (do Hàn thấp ngưng trệ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Biểu thực nhiệt (Sai)**: Phải có khớp sưng **nóng đỏ**, rêu lưỡi **vàng**, mạch **phù sác** hoặc **hoạt sác**.\n- **B. Lý hư nhiệt (Sai)**: Phải là bệnh mạn tính ở tạng phủ (như Can thận âm hư) có cốt chưng, đạo hãn, lưỡi đỏ ít rêu, mạch tế sác.\n- **D. Lý thực hàn (Sai)**: Bệnh ở tạng phủ bên trong (như Hàn tà trực trúng Trường Vị gây đau bụng cấp, nôn, tiêu chảy, mạch trầm khẩn)."
     },
     {
       "id": "q_24",
@@ -467,10 +467,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Trừ tà khí"
       ],
       "correct_idx": 3,
-      "ans": "2. D (a+d: Cấp trị tiêu + Trừ tà khí) (Tổng hợp Case Câu 18: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí))",
+      "ans": "D. Trừ tà khí",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí).",
-      "_e": 4,
-      "stem_id": "case_s39_yhct_r21"
+      "stem_id": "case_s39_yhct_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n**Câu 2 - Nguyên tắc điều trị là Cấp trị tiêu + Trừ tà khí (a + d)**:\n   - Theo nguyên tắc điều trị trong YHCT ('Cấp tắc trị kỳ tiêu, hoãn tắc trị kỳ bản' và 'Thực tắc tả chi, hư tắc bổ chi'):\n   - Bệnh nhân đang trong giai đoạn **cấp tính** (sưng đau khớp, mạch phù) -> phải áp dụng **a. Cấp trị tiêu** (giải quyết ngay triệu chứng sưng đau cấp ở ngọn).\n   - Bệnh thuộc **Thực chứng** (Biểu thực hàn do phong hàn thấp tà xâm nhập khi chính khí chưa suy kiệt) -> phải áp dụng **d. Trừ tà khí** (Khu phong, tán hàn, trừ thấp, thông kinh hoạt lạc) chứ chưa dùng thuốc bổ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **b. Hoãn trị bản & c. Bổ chính khí (Sai trong đợt cấp Biểu thực hàn)**: Hai nguyên tắc này (**b + c**) chỉ **đúng** khi bệnh đã chuyển sang giai đoạn **mạn tính, ổn định** hoặc thuộc **Lý hư chứng** (ví dụ: Viêm khớp mạn tính lâu ngày gây Can Thận hư hoặc di chứng liệt nửa người sau TBMMN như ở Câu 55). Nếu dùng thuốc Bổ chính khí ngay khi ngoại tà đang thực ở biểu sẽ phạm sai lầm 'Đóng cửa giữ giặc' (lưu tà lại trong cơ thể).\n- A sai (Cấp trị tiêu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Trừ tà khí).\n- B sai (Hoãn trị bản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Trừ tà khí).\n- C sai (Bổ chính khí): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Trừ tà khí)."
     },
     {
       "id": "q_25",
@@ -485,10 +485,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. a+b"
       ],
       "correct_idx": 3,
-      "ans": "2. D (a+d: Cấp trị tiêu + Trừ tà khí) (Tổng hợp Case Câu 18: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí))",
+      "ans": "D. a+b",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. C (Biểu thực hàn) | 2. D (a+d: Cấp trị tiêu + Trừ tà khí).",
-      "_e": 4,
-      "stem_id": "case_s39_yhct_r21"
+      "stem_id": "case_s39_yhct_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\nĐáp án chuẩn của câu hỏi này là **D. a+b**.\n- - **Biểu**: Bệnh ở hệ thống cơ xương khớp, kinh lạc ngoại vi, kèm **mạch phù** (mạch đặc trưng của Biểu chứng).\n   - **Thực**: Khớp đang đợt cấp **sưng đau, cứng khớp trên 1 giờ mỗi sáng** (tà khí phong hàn thấp đang thịnh gây bế tắc kinh lạc tại khớp).\n   - **Hàn**: Thể hiện qua **rêu lưỡi trắng mỏng**, khớp sưng đau nhưng không nóng đỏ (do Hàn thấp ngưng trệ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (a+c): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. a+b).\n- B sai (c+d): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. a+b).\n- C sai (b+d): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. a+b)."
     },
     {
       "id": "q_26",
@@ -503,10 +503,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Trúng phong tạng phủ"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Cảm mạo phong hàn) (Tổng hợp Case Câu 19: 1. A (Cảm mạo phong hàn) | 2. B (Ngoại nhân))",
+      "ans": "A. Cảm mạo phong hàn",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Cảm mạo phong hàn) | 2. B (Ngoại nhân).",
-      "_e": 5,
-      "stem_id": "case_s39_yhct_r22"
+      "stem_id": "case_s39_yhct_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 41 tuổi:\n**Câu 1 - Chẩn đoán bệnh danh là Cảm mạo phong hàn (1A)**:\n   - Hội chứng **Biểu chứng cảm mạo** khởi phát đột ngột: sốt nhẹ (37,5°C), đau đầu, người đau ê ẩm, ngạt mũi, hắt hơi, mạch phù.\n   - Đặc trưng của **Phong hàn** xâm phạm phần Vệ biểu: Do **Hàn tà có tính co rút, đóng kín tấu lý** nên bệnh nhân **gai rét, sợ lạnh nhiều hơn sốt, KHÔNG ra mồ hôi (vô hãn)**, nước mũi **trong loãng**, không khát, **rêu lưỡi trắng mỏng**, mạch phù (phù khẩn). Đây là bệnh cảnh kinh điển của **Cảm mạo phong hàn**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **B. Cảm mạo phong nhiệt (Sai)**: Sẽ **đúng** khi bệnh nhân **sốt cao nhiều hơn sợ lạnh, có ra mồ hôi, đau đầu, đau rát họng, ho đờm vàng đặc, chảy nước mũi vàng đục, khát nước, chất lưỡi đỏ, rêu lưỡi vàng mỏng, mạch phù sác**.\n- **C. Trúng phong kinh lạc (Sai)**: Sẽ **đúng** khi bệnh nhân đột ngột bị **liệt nửa người (bán thân bất toại) hoặc liệt mặt (khẩu nhãn oa tà)**, tê bì nửa người nhưng **tỉnh táo hoàn toàn** (không hôn mê).\n- **D. Trúng phong tạng phủ (Sai)**: Sẽ **đúng** khi bệnh nhân đột ngột **hôn mê, bất tỉnh nhân sự**, liệt nửa người (chia làm chứng Bế và chứng Thoát).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ cả 2 câu hỏi và các phương án A, B, C, D. Không cần sửa đổi. Đáp án chuẩn giữ nguyên: 1A (Cảm mạo phong hàn), 2B (Ngoại nhân)."
     },
     {
       "id": "q_27",
@@ -521,10 +521,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Ngoại nhân) (Tổng hợp Case Câu 19: 1. A (Cảm mạo phong hàn) | 2. B (Ngoại nhân))",
+      "ans": "B. Ngoại nhân",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Cảm mạo phong hàn) | 2. B (Ngoại nhân).",
-      "_e": 5,
-      "stem_id": "case_s39_yhct_r22"
+      "stem_id": "case_s39_yhct_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 41 tuổi:\n**Câu 2 - Nguyên nhân gây bệnh là Ngoại nhân (2B)**:\n   - Theo phân loại nguyên nhân gây bệnh trong YHCT, **Ngoại nhân (Lục dâm)** gồm 6 thứ tà khí từ môi trường bên ngoài: **Phong, Hàn, Thử, Thấp, Táo, Hỏa (Nhiệt)**.\n   - Cảm mạo phong hàn là do **Phong tà kết hợp với Hàn tà** từ bên ngoài xâm nhập qua đường bì mao và mũi miệng vào cơ thể khi chính khí (vệ khí) suy giảm tạm thời, nên thuộc nhóm **Ngoại nhân**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Nội nhân (Sai)**: Gồm **Thất tình** (Hỷ, Nộ, Ưu, Tư, Bi, Khủng, Kinh - 7 thứ tình chí căng thẳng quá mức làm tổn thương trực tiếp các tạng bên trong).\n- **C. Bất nội ngoại nhân (Sai)**: Gồm ăn uống thất thường (ẩm thực), lao động quá sức (lao lực), phòng dục quá độ, chấn thương, trùng thú cắn, đàm ẩm, huyết ứ.\n- D sai (Cả ba đáp án trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Ngoại nhân).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ cả 2 câu hỏi và các phương án A, B, C, D. Không cần sửa đổi. Đáp án chuẩn giữ nguyên: 1A (Cảm mạo phong hàn), 2B (Ngoại nhân)."
     },
     {
       "id": "q_28",
@@ -539,10 +539,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Tâm tỳ lưỡng hư"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Can thận âm hư) (Tổng hợp Case Câu 20: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận))",
+      "ans": "A. Can thận âm hư",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận).",
-      "_e": 6,
-      "stem_id": "case_s39_yhct_r23"
+      "stem_id": "case_s39_yhct_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 67 tuổi:\n**Chẩn đoán là Can thận âm hư (1A)**:\n   - Bệnh nhân cao tuổi (67 tuổi), thiên quý đã cạn, âm tinh của Can và Thận suy giảm tự nhiên theo tuổi tác.\n   - Triệu chứng tại **Can**: Kinh Can lên đỉnh đầu -> Can âm/Can huyết hư (kèm dương xung) gây **đau đầu vùng đỉnh**.\n   - Triệu chứng tại **Thận**: Thận khai khiếu ra tai, chủ cốt tủy -> Thận âm hư không nuôi dưỡng được tai và xương khớp gây **ù tai, đau mỏi xương khớp**.\n   - Triệu chứng **Âm hư sinh nội nhiệt**: **Đạo hãn** (ra mồ hôi trộm khi ngủ do âm hư hỏa vượng bức tân dịch ra ngoài), **rêu lưỡi vàng** (kèm chất lưỡi đỏ ít tân). Tổng hợp lại là hội chứng **Can thận âm hư**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **A. Ôn bổ can thận (Sai)**: 'Ôn bổ' là dùng các thuốc có tính ấm nóng để bổ dương khí. Phương án A sẽ **đúng** khi bệnh nhân mắc hội chứng **Can thận dương hư / Thận dương hư** (đau lưng mỏi gối kèm cảm giác lạnh ở lưng và đầu gối, sợ lạnh, tay chân lạnh, tiểu đêm nhiều lần nước tiểu trong dài, tự hãn, lưỡi nhạt bệu rêu trắng, mạch trầm trì nhược). Nếu dùng thuốc Ôn bổ cho bệnh nhân Âm hư nội nhiệt sẽ làm hỏa càng bốc mạnh, thiêu đốt phần âm ('Lấy lửa đổ thêm dầu').\n- **C. Bình can tiềm dương (Đúng một phần ngọn nhưng chưa phải pháp gốc ưu tiên khi đề đối lập Ôn bổ vs Tư bổ)**: Thường kết hợp thành 'Tư âm tiềm dương' khi Can dương thượng亢 mạnh (chóng mặt dữ dội, tăng huyết áp kịch phát).\n- **D. Thanh can tả hỏa (Sai)**: Dùng cho chứng **Can hỏa thượng viêm** (Lý thực nhiệt - như ở Câu 16), không dùng đơn độc cho người già 67 tuổi mắc chứng Hư nhiệt (Can thận âm hư).\n- B sai (Can thận dương hư): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Can thận âm hư)."
     },
     {
       "id": "q_29",
@@ -557,10 +557,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thanh can tả hỏa"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Tư bổ can thận) (Tổng hợp Case Câu 20: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận))",
+      "ans": "B. Tư bổ can thận",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. A (Can thận âm hư) | 2. B (Tư bổ can thận).",
-      "_e": 6,
-      "stem_id": "case_s39_yhct_r23"
+      "stem_id": "case_s39_yhct_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 67 tuổi:\n**Pháp điều trị là Tư bổ can thận (2B)**:\n   - Trong Bổ pháp của YHCT: Bổ phần Dương dùng từ **'Ôn bổ' / 'Trợ dương'**; còn bổ phần Âm (tinh, huyết, tân dịch) dùng thuật ngữ **'Tư bổ' / 'Tư âm' / 'Dưỡng âm'**.\n   - Vì bệnh nhân bị **Can thận âm hư**, pháp điều trị chuẩn xác là **Tư bổ can thận** (Tư dưỡng Can Thận âm, bài thuốc cổ phương điển hình là **Lục vị địa hoàng hoàn** hoặc **Kỷ cúc địa hoàng hoàn**).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **A. Ôn bổ can thận (Sai)**: 'Ôn bổ' là dùng các thuốc có tính ấm nóng để bổ dương khí. Phương án A sẽ **đúng** khi bệnh nhân mắc hội chứng **Can thận dương hư / Thận dương hư** (đau lưng mỏi gối kèm cảm giác lạnh ở lưng và đầu gối, sợ lạnh, tay chân lạnh, tiểu đêm nhiều lần nước tiểu trong dài, tự hãn, lưỡi nhạt bệu rêu trắng, mạch trầm trì nhược). Nếu dùng thuốc Ôn bổ cho bệnh nhân Âm hư nội nhiệt sẽ làm hỏa càng bốc mạnh, thiêu đốt phần âm ('Lấy lửa đổ thêm dầu').\n- **C. Bình can tiềm dương (Đúng một phần ngọn nhưng chưa phải pháp gốc ưu tiên khi đề đối lập Ôn bổ vs Tư bổ)**: Thường kết hợp thành 'Tư âm tiềm dương' khi Can dương thượng亢 mạnh (chóng mặt dữ dội, tăng huyết áp kịch phát).\n- **D. Thanh can tả hỏa (Sai)**: Dùng cho chứng **Can hỏa thượng viêm** (Lý thực nhiệt - như ở Câu 16), không dùng đơn độc cho người già 67 tuổi mắc chứng Hư nhiệt (Can thận âm hư)."
     },
     {
       "id": "q_30",
@@ -575,10 +575,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Huyết nhiệt"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Huyết hư) (Tổng hợp Case Câu 21: 1. B (Huyết hư) | 2. A (Do huyết không đủ nuôi dưỡng))",
+      "ans": "B. Huyết hư",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. B (Huyết hư) | 2. A (Do huyết không đủ nuôi dưỡng).",
-      "_e": 7,
-      "stem_id": "case_s39_yhct_r24"
+      "stem_id": "case_s39_yhct_r24",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 31 tuổi:\n**Chẩn đoán là Huyết hư (1B)**:\n   - Các triệu chứng lâm sàng phản ánh tình trạng thiếu hụt huyết dịch toàn thân: **sắc mặt xanh xao (hoặc trắng nhợt/vàng héo), niêm mạc nhợt, chất lưỡi nhạt màu**, phụ nữ có **kinh nguyệt lượng ít**, kèm **đau đầu âm ỉ, hoa mắt chóng mặt, mạch yếu (tế nhược)**. Đây là hội chứng **Huyết hư** điển hình (tương ứng hội chứng thiếu máu trong YHHĐ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- & Câu 2**:\n- **Khí trệ (1A) / Do khí uất trệ không lưu thông (2C) (Sai)**: Khí trệ đặc trưng bởi cảm giác **đau tức, đầy trướng, vị trí đau không cố định (xuyên đau)**, tăng giảm theo cảm xúc, hay thở dài, mạch huyền.\n- **Huyết ứ (1C) / Do huyết ứ trệ gây bế tắc (2B) (Sai)**: Huyết ứ ('Bất thông tắc thống') đặc trưng bởi **đau cố định một chỗ, đau nhói như dùi đâm**, đau tăng về đêm, cự án, sắc mặt sạm đen, môi tím, **chất lưỡi tím hoặc có điểm ứ huyết**, kinh nguyệt tím đen có nhiều máu cục, mạch sáp.\n- **Huyết nhiệt (1D) / Do nhiệt tà nung nấu huyết dịch (2D) (Sai)**: Huyết nhiệt (như ở Câu 6) đặc trưng bởi **kinh nguyệt trước kỳ, số lượng nhiều, máu đỏ sẫm**, môi đỏ, chất lưỡi đỏ, rêu vàng, mạch sác.\n- A sai (Khí trệ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Huyết hư).\n- C sai (Huyết ứ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Huyết hư).\n- D sai (Huyết nhiệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Huyết hư).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ, trong đó câu 2 bị khuyết phương án C và D. ĐÃ SỬA: Phục dựng đầy đủ phương án C và D cho câu 2 ('C. Do khí uất trệ không lưu thông; D. Do nhiệt tà nung nấu huyết dịch'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. B (Huyết hư), 2. A (Do huyết không đủ nuôi dưỡng)."
     },
     {
       "id": "q_31",
@@ -593,10 +593,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Do nhiệt tà nung nấu huyết dịch"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Do huyết không đủ nuôi dưỡng) (Tổng hợp Case Câu 21: 1. B (Huyết hư) | 2. A (Do huyết không đủ nuôi dưỡng))",
+      "ans": "A. Do huyết không đủ nuôi dưỡng",
       "hint": "Gợi ý (Nguyên nhân gây bệnh): Đối chiếu chuẩn kiến thức Nguyên nhân gây bệnh ĐHYHN. Đáp án chuẩn: 1. B (Huyết hư) | 2. A (Do huyết không đủ nuôi dưỡng).",
-      "_e": 7,
-      "stem_id": "case_s39_yhct_r24"
+      "stem_id": "case_s39_yhct_r24",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 31 tuổi:\n**Giải thích cơ chế bệnh sinh là Do huyết không đủ nuôi dưỡng (2A)**:\n   - Chức năng sinh lý cốt lõi của Huyết trong YHCT là **nuôi dưỡng và làm nhuần (nhu dưỡng)** toàn bộ các tạng phủ, kinh lạc, tổ chức, cân cơ, da lông và hoạt động thần chí ('Huyết chủ nhu chi').\n   - Khi **Huyết hư**, lượng huyết không đủ đi lên vùng đầu mặt và mắt gây **sắc mặt xanh xao, niêm mạc nhợt, lưỡi nhạt, đau đầu (bất vinh tắc thống), hoa mắt chóng mặt**; huyết không đủ rót vào mạch Xung - Nhâm và bào cung làm **kinh nguyệt ít**; huyết không làm đầy lòng mạch nên **mạch yếu (mạch tế nhược)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Do huyết ứ trệ gây bế tắc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Do huyết không đủ nuôi dưỡng).\n- C sai (Do khí uất trệ không lưu thông): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Do huyết không đủ nuôi dưỡng).\n- D sai (Do nhiệt tà nung nấu huyết dịch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Do huyết không đủ nuôi dưỡng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ, trong đó câu 2 bị khuyết phương án C và D. ĐÃ SỬA: Phục dựng đầy đủ phương án C và D cho câu 2 ('C. Do khí uất trệ không lưu thông; D. Do nhiệt tà nung nấu huyết dịch'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. B (Huyết hư), 2. A (Do huyết không đủ nuôi dưỡng)."
     },
     {
       "id": "q_32",
@@ -662,10 +662,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý thực hàn"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Biểu thực hàn) (Tổng hợp Case Câu 25: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn))",
+      "ans": "A. Biểu thực hàn",
       "hint": "Gợi ý (Bát pháp): Đối chiếu chuẩn kiến thức Bát pháp ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn).",
-      "_e": 8,
-      "stem_id": "case_s39_yhct_r28"
+      "stem_id": "case_s39_yhct_r28",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n**Câu 1 - Bát cương của Cảm mạo phong hàn là Biểu thực hàn (1A)**:\n   - **Biểu**: Phong hàn tà mới xâm nhập vào phần nông (da lông, vệ biểu) gây sốt nhẹ, sợ lạnh, đau đầu, ngạt mũi, mạch phù.\n   - **Thực**: Chính khí còn khỏe, hàn tà làm bế tắc tấu lý nên **không có mồ hôi (vô hãn)**, đau mỏi mình mẩy, mạch phù khẩn có lực.\n   - **Hàn**: Sợ lạnh nhiều, thích ấm, không khát, chảy nước mũi trong, **rêu lưỡi trắng mỏng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **B. Tư bổ can thận (Sai)**: Thuộc **Bổ pháp**, dùng cho chứng **Can thận âm hư** (Lý hư nhiệt - mạn tính). Tuyệt đối không dùng thuốc bổ khi đang có ngoại tà thực ở biểu.\n- **C. Tân lương giải biểu / Phát tán phong nhiệt (Sai)**: Dùng các vị thuốc vị cay, tính mát (Bạc hà, Cúc hoa, Tang diệp, Cát căn, Kim ngân hoa) để điều trị chứng **Cảm mạo phong nhiệt (Biểu thực nhiệt)**.\n- **D. Thanh nhiệt giải độc (Sai)**: Thuộc **Thanh pháp**, dùng khi nhiệt độc đã vào Lý hoặc gây mụn nhọt, viêm nhiễm nặng."
     },
     {
       "id": "q_36",
@@ -680,10 +680,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thanh nhiệt giải độc"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Phát tán phong hàn) (Tổng hợp Case Câu 25: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn))",
+      "ans": "A. Phát tán phong hàn",
       "hint": "Gợi ý (Bát pháp): Đối chiếu chuẩn kiến thức Bát pháp ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (Phát tán phong hàn).",
-      "_e": 8,
-      "stem_id": "case_s39_yhct_r28"
+      "stem_id": "case_s39_yhct_r28",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n**Câu 2 - Pháp điều trị Cảm mạo phong hàn là Phát tán phong hàn (2A)**:\n   - Theo nguyên tắc 'Bệnh ở biểu thì cho ra mồ hôi' (**Hãn pháp**) và 'Hàn thì ôn chi', đối với Cảm mạo phong hàn (Biểu thực hàn) phải dùng pháp **Phát tán phong hàn** (còn gọi là **Tân ôn giải biểu**), sử dụng các vị thuốc vị cay, tính ấm (Kinh giới, Tía tô, Hành hoa, Gừng tươi, Quế chi, Ma hoàng...) để phát hãn giải biểu, đưa phong hàn tà ra ngoài theo đường mồ hôi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **B. Tư bổ can thận (Sai)**: Thuộc **Bổ pháp**, dùng cho chứng **Can thận âm hư** (Lý hư nhiệt - mạn tính). Tuyệt đối không dùng thuốc bổ khi đang có ngoại tà thực ở biểu.\n- **C. Tân lương giải biểu / Phát tán phong nhiệt (Sai)**: Dùng các vị thuốc vị cay, tính mát (Bạc hà, Cúc hoa, Tang diệp, Cát căn, Kim ngân hoa) để điều trị chứng **Cảm mạo phong nhiệt (Biểu thực nhiệt)**.\n- **D. Thanh nhiệt giải độc (Sai)**: Thuộc **Thanh pháp**, dùng khi nhiệt độc đã vào Lý hoặc gây mụn nhọt, viêm nhiễm nặng."
     },
     {
       "id": "q_37",
@@ -1004,10 +1004,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Khúc trì, Thiếu hải, Ủy trung, Hợp cốc, Bát tà"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) (Tổng hợp Case Câu 44: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng))",
+      "ans": "C. Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà",
       "hint": "Gợi ý (Huyệt): Đối chiếu chuẩn kiến thức Huyệt ĐHYHN. Đáp án chuẩn: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng).",
-      "_e": 9,
-      "stem_id": "case_s39_yhct_r47"
+      "stem_id": "case_s39_yhct_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng đau khớp cổ tay - bàn ngón tay (ngón 1, 2, 3, 4):\n**Câu 1 - Lựa chọn công thức huyệt tại chỗ ở chi trên (1C)**:\n   - Vùng đau khu trú ở cổ tay, bàn tay, ngón cái (ngón 1 - đường đi của kinh Phế và Đại trường) và các ngón 2, 3, 4 (đường đi của kinh Đại trường, Tâm bào, Tam tiêu).\n   - Do đó, tổ hợp huyệt tại chỗ và lân cận chuẩn xác ở cổ tay - bàn tay là: **Dương trì** (giữa nếp gấp cổ tay phía mu tay - kinh Tam tiêu), **Thái uyên** (trên lằn chỉ cổ tay phía ngoài/phía xương quay, thẳng ngón cái xuống - kinh Phế), **Nội quan** (mặt trước cẳng tay, trên lằn cổ tay 2 thốn - kinh Tâm bào), **Ngoại quan** (mặt sau cẳng tay, trên Dương trì 2 thốn - kinh Tam tiêu), **Hợp cốc** (giữa xương bàn ngón 1 và 2 - kinh Đại trường), và **Bát tà** (kẽ các đốt bàn - ngón tay phía mu tay).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A (Sai)**: Vì có huyệt **Túc tam lý** là huyệt nằm ở **chi dưới** (dưới Độc tỵ 3 thốn, cách mào chày 1 khoát ngón tay ra ngoài), không phải huyệt tại chỗ ở chi trên.\n- **B (Sai)**: Vì có huyệt **Thần môn (HT-7)** nằm ở đầu **trong** (phía xương trụ) của lằn chỉ cổ tay, chi phối vùng ngón út (ngón 5 - kinh Tâm), trong khi bệnh nhân đau ở phía ngoài cổ tay và ngón cái (ngón 1) kết hợp ngón 2, 3, 4 nên phải chọn **Thái uyên (LU-9)** ở đầu ngoài lằn cổ tay thay cho Thần môn.\n- **D (Sai)**: Vì có huyệt **Ủy trung (BL-40)** nằm ở chính giữa nếp gấp khoeo chân (**chi dưới**)."
     },
     {
       "id": "q_56",
@@ -1022,10 +1022,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Châm luồn dưới da"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Châm thẳng) (Tổng hợp Case Câu 44: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng))",
+      "ans": "B. Châm thẳng",
       "hint": "Gợi ý (Huyệt): Đối chiếu chuẩn kiến thức Huyệt ĐHYHN. Đáp án chuẩn: 1. C (Dương trì, Thái uyên, Nội quan, Ngoại quan, Hợp cốc, Bát tà) | 2. B (Châm thẳng).",
-      "_e": 9,
-      "stem_id": "case_s39_yhct_r47"
+      "stem_id": "case_s39_yhct_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng đau khớp cổ tay - bàn ngón tay (ngón 1, 2, 3, 4):\n**Câu 2 - Kỹ thuật (góc) châm kim ở chi trên là Châm thẳng (2B)**:\n   - Theo nguyên tắc kỹ thuật châm cứu của Bộ môn YHCT ĐHYHN: Các huyệt ở **chi trên và chi dưới** (nơi có khối cơ dày hoặc khe khớp/gian cốt rõ như Hợp cốc, Nội quan, Ngoại quan, Dương trì, Thái uyên) có góc châm chuẩn chủ đạo là **Châm thẳng (góc 90 độ so với mặt da)** (riêng huyệt Bát tà ở kẽ ngón tay châm xiên hoặc châm thẳng hướng vào lòng bàn tay).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Châm ngang (Sai)**: Áp dụng cho các huyệt ở vùng **đầu, mặt, ngực** (nơi cơ rất mỏng, sát xương sọ hoặc xương ức/sườn).\n- **C. Châm xiên (Sai khi hỏi góc châm chủ đạo của toàn bộ huyệt chi trên)**: Chỉ áp dụng chủ đạo cho vùng **lưng trên** (tránh phổi) hoặc một số ít huyệt đặc biệt như Bát tà, Liệt khuyết.\n- D sai (Châm luồn dưới da): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Châm thẳng)."
     },
     {
       "id": "q_57",
@@ -1040,10 +1040,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Chỉ châm A thị huyệt tại vùng thắt lưng"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh) (Tổng hợp Case Câu 45: 1. A (Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh) | 2. B (1+2+3: Châm thẳng + Châm xiên + Châm ngang))",
+      "ans": "A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh",
       "hint": "Gợi ý (Châm - cứu - giác hơi): Đối chiếu chuẩn kiến thức Châm - cứu - giác hơi ĐHYHN. Đáp án chuẩn: 1. A (Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh) | 2..",
-      "_e": 10,
-      "stem_id": "case_s39_yhct_r48"
+      "stem_id": "case_s39_yhct_r48",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 27 tuổi liệt nửa người phải (Bán thân bất toại / Di chứng TBMMN):\n**Câu 1 - Phác đồ chọn huyệt châm cứu (1A)**:\n   - **Huyệt tại chỗ (bên liệt - bên phải)** nhằm thông kinh hoạt lạc, phục hồi vận động và cảm giác:\n     + *Vùng mặt* (nếu kèm liệt mặt trung ương): Địa thương, Giáp xa, Nghinh hương, Nhân trung, Thừa tương.\n     + *Chi trên*: Kiên ngung, Kiên tỉnh, Khúc trì, Thủ tam lý, Ngoại quan, Dương trì, Hợp cốc, Bát tà.\n     + *Chi dưới*: Hoàn khiêu, Phong thị, Lương khâu, Huyết hải, Độc tỵ, Túc tam lý, Dương lăng tuyền, Giải khê, Thái xung, Bát phong.\n   - **Huyệt toàn thân theo thể bệnh**:\n     + Thể *Can thận âm hư*: Can du, Thận du, Thái xung, Thái khê, Tam âm giao.\n     + Thể *Phong đàm*: Phong long, Túc tam lý, Hợp cốc, Phong trì.\n     + Thể *Khí hư huyết ứ* (gặp nhiều ở người trẻ 27 tuổi sau nhồi máu/dị dạng mạch hoặc chấn thương): Túc tam lý, Khí hải (bổ khí), Huyết hải, Cách du (hoạt huyết khứ ứ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Chỉ châm các huyệt ở bên lành (bên trái), không châm bên liệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh).\n- C sai (Chỉ châm các huyệt vùng đầu mặt cổ, không châm các huyệt ở tứ chi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh).\n- D sai (Chỉ châm A thị huyệt tại vùng thắt lưng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh)."
     },
     {
       "id": "q_58",
@@ -1058,10 +1058,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. 1+3"
       ],
       "correct_idx": 1,
-      "ans": "2. B (1+2+3: Châm thẳng + Châm xiên + Châm ngang) (Tổng hợp Case Câu 45: 1. A (Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh) | 2. B (1+2+3: Châm thẳng + Châm xiên + Châm ngang))",
+      "ans": "B. 1+2+3",
       "hint": "Gợi ý (Châm - cứu - giác hơi): Đối chiếu chuẩn kiến thức Châm - cứu - giác hơi ĐHYHN. Đáp án chuẩn: 1. A (Châm các huyệt tại chỗ vùng mặt, chi trên, chi dưới bên liệt kết hợp huyệt toàn thân theo thể bệnh) | 2..",
-      "_e": 10,
-      "stem_id": "case_s39_yhct_r48"
+      "stem_id": "case_s39_yhct_r48",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 27 tuổi liệt nửa người phải (Bán thân bất toại / Di chứng TBMMN):\n**Câu 2 - Tư thế (góc) châm kim trên bệnh nhân này là cả 3 góc: Châm thẳng + Châm xiên + Châm ngang (2B: 1+2+3)**:\n   - Vì phác đồ điều trị liệt nửa người phối hợp nhiều vùng giải phẫu khác nhau trên cơ thể nên phải sử dụng **cả 3 góc độ châm kim**:\n     + **(1) Châm thẳng**: Dùng cho phần lớn các huyệt ở **chi trên và chi dưới** (Khúc trì, Hợp cốc, Túc tam lý, Dương lăng tuyền, Hoàn khiêu...) và vùng thắt lưng (Thận du).\n     + **(2) Châm xiên**: Dùng cho các huyệt ở **vùng lưng trên** (Can du, Cách du - tránh phổi), huyệt Phong trì, hoặc huyệt ở kẽ ngón tay/chân (Bát tà, Bát phong).\n     + **(3) Châm ngang (luồn kim dưới da)**: Dùng cho các huyệt ở **vùng đầu mặt** (Địa thương xuyên Giáp xa, Dương bạch...).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. 1+2 (Thiếu châm ngang - Sai)**: Bỏ sót kỹ thuật **châm ngang** tại các huyệt vùng mặt (như Địa thương xuyên Giáp xa) trong điều trị liệt nửa người có liệt mặt đi kèm.\n- **C. 2+3 (Thiếu châm thẳng - Sai)**: Bỏ sót kỹ thuật **châm thẳng** là kỹ thuật chủ đạo nhất cho các huyệt ở tay và chân.\n- **D. 1+3 (Thiếu châm xiên - Sai)**: Bỏ sót kỹ thuật **châm xiên** ở vùng lưng (Can du, Cách du), cổ gáy (Phong trì) và kẽ ngón (Bát tà, Bát phong)."
     },
     {
       "id": "q_59",
@@ -1178,10 +1178,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thuốc thang"
       ],
       "correct_idx": 3,
-      "ans": "1. D (Thuốc thang) (Tổng hợp Case Câu 52: 1. D (Thuốc thang) | 2. B (Phong trì, Phong môn, Hợp cốc))",
+      "ans": "D. Thuốc thang",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. D (Thuốc thang) | 2. B (Phong trì, Phong môn, Hợp cốc).",
-      "_e": 11,
-      "stem_id": "case_s39_yhct_r55"
+      "stem_id": "case_s39_yhct_r55",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân liệt dây thần kinh VII ngoại biên bên phải (Charles Bell dương tính) thể Phong hàn:\n**Câu 1 - Dạng thuốc phù hợp là Thuốc thang (1D)**:\n   - Liệt dây VII ngoại biên thể phong hàn là bệnh lý **cấp tính** (Biểu thực hàn). Theo nguyên tắc lựa chọn dạng bào chế Đông dược (tương tự Câu 54), bệnh cấp tính cần dùng **Thuốc thang (thuốc sắc)** vì dạng lỏng hấp thu nhanh, phát huy tác dụng khu phong tán hàn mạnh và dễ dàng gia giảm vị thuốc theo diễn biến bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Thuốc bột (Thuốc tán) & B. Thuốc hoàn (Sai)**: Hấp thu chậm hơn thuốc thang, thường dùng cho bệnh mạn tính hoặc giai đoạn di chứng ổn định.\n- **C. Rượu thuốc (Sai)**: Dùng để xoa bóp ngoài da tại các vùng cơ xương khớp bị chấn thương huyết ứ hoặc đau mỏi (như vai gáy, thắt lưng), không dùng xoa rượu thuốc lên vùng mắt - mặt của bệnh nhân liệt VII đang hở mi mắt (Charles Bell +)."
     },
     {
       "id": "q_66",
@@ -1196,10 +1196,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thuốc thang"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Phong trì, Phong môn, Hợp cốc) (Tổng hợp Case Câu 52: 1. D (Thuốc thang) | 2. B (Phong trì, Phong môn, Hợp cốc))",
+      "ans": "B. Phong trì, phong môn, hợp cốc",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. D (Thuốc thang) | 2. B (Phong trì, Phong môn, Hợp cốc).",
-      "_e": 11,
-      "stem_id": "case_s39_yhct_r55"
+      "stem_id": "case_s39_yhct_r55",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân liệt dây thần kinh VII ngoại biên bên phải (Charles Bell dương tính) thể Phong hàn:\n**Câu 2 - Tổ hợp các huyệt toàn thân có tác dụng khu phong tán hàn là Phong trì, Phong môn, Hợp cốc (2B)**:\n   - Trong phác đồ châm cứu điều trị Liệt dây VII ngoại biên của Bộ môn YHCT ĐHYHN, các huyệt được chia thành 2 nhóm:\n     + **Nhóm huyệt tại chỗ vùng mặt**: Dương bạch, Ngư yêu, Toản trúc, Tình minh, Thái dương, Nghinh hương, Địa thương, Giáp xa, Nhân trung, Thừa tương, Ế phong.\n     + **Nhóm huyệt toàn thân theo thể bệnh**:\n       * Thể **Phong hàn** (cần Khu phong tán hàn): Châm/cứu bộ 3 huyệt kinh điển **Phong trì, Phong môn, Hợp cốc** (Hợp cốc là huyệt Nguyên kinh Đại trường đi lên mặt - 'Diện khẩu Hợp cốc thu'; Phong trì và Phong môn là hai huyệt đặc hiệu khu phong giải biểu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Phong trì, Phong môn, Hợp cốc, Ế phong (Sai khi hỏi bộ huyệt toàn thân khu phong)**: Vì **Ế phong** là huyệt tại chỗ vùng sau tai, trong giáo trình ĐHYHN thường nhấn mạnh thêm vào khi bệnh nhân có đau sau tai hoặc thể phong nhiệt; còn tổ hợp chuẩn 3 huyệt khu phong toàn thân là **Phong trì, Phong môn, Hợp cốc**.\n- **C. Đại chùy, Khúc trì, Hợp cốc (Sai với thể Phong hàn)**: Đây là bộ huyệt toàn thân có tác dụng **Thanh nhiệt**, sẽ **đúng** trong **Liệt dây VII ngoại biên thể Phong nhiệt**.\n- **D. Huyết hải, Cách du (Sai với thể Phong hàn)**: Đây là bộ huyệt toàn thân có tác dụng **Hoạt huyết khứ ứ**, sẽ **đúng** trong **Liệt dây VII ngoại biên thể Huyết ứ** (sau chấn thương, phẫu thuật)."
     },
     {
       "id": "q_67",
@@ -1214,10 +1214,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Giác hơi"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Cứu ngải, châm cứu) (Tổng hợp Case Câu 53: 1. C (Cứu ngải, châm cứu) | 2. B (Xoa miết phân véo day ấn bấm))",
+      "ans": "C. Cứu ngải, châm cứu",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. C (Cứu ngải, châm cứu) | 2. B (Xoa miết phân véo day ấn bấm).",
-      "_e": 12,
-      "stem_id": "case_s39_yhct_r56"
+      "stem_id": "case_s39_yhct_r56",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ bị liệt dây VII ngoại biên bên phải sau khi ngủ dậy (điển hình của **thể Phong hàn** do nhiễm lạnh ban đêm):\n**Câu 1 - Phương pháp Châm cứu phù hợp là Cứu ngải, châm cứu (1C)**:\n   - Bệnh nhân bị liệt VII ngoại biên thể **Phong hàn (Biểu thực hàn)**. Theo nguyên tắc điều trị không dùng thuốc trong giáo trình YHCT ĐHYHN, đối với thể Phong hàn phải kết hợp **Châm (châm tả / ôn châm)** với **Cứu ngải** để ôn thông kinh mạch, khu phong tán hàn.\n   - Tuyệt đối **không dùng Giác hơi** trên vùng mặt vì cơ mặt mỏng, diện tích hẹp, nhiều hốc xương không bằng phẳng và gây bầm tím mất thẩm mỹ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A, B, D (Sai vì đều có Giác hơi)**: Giác hơi chỉ dùng cho vùng lưng, vai gáy, thắt lưng, đùi (nơi cơ dày và phẳng), không dùng cho liệt dây VII ngoại biên ở mặt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và 4 phương án A, B, C, D. Chỉ chuẩn hóa câu chữ ở câu 1 từ 'Thủ thuật XBBH dùng cho BN này' thành 'Phương pháp điều trị không dùng thuốc (châm - cứu - giác hơi) phù hợp cho bệnh nhân này là:' vì các phương án A, B, C, D của câu 1 đang hỏi về Châm cứu, Cứu ngải và Giác hơi. Đáp án chuẩn giữ nguyên: 1C (Cứu ngải, châm cứu), 2B (Xoa miết phân véo day ấn bấm)."
     },
     {
       "id": "q_68",
@@ -1232,10 +1232,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Xoa miết phân véo day ấn vờn"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Xoa miết phân véo day ấn bấm) (Tổng hợp Case Câu 53: 1. C (Cứu ngải, châm cứu) | 2. B (Xoa miết phân véo day ấn bấm))",
+      "ans": "B. Xoa miết phân véo day ấn bấm",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. C (Cứu ngải, châm cứu) | 2. B (Xoa miết phân véo day ấn bấm).",
-      "_e": 12,
-      "stem_id": "case_s39_yhct_r56"
+      "stem_id": "case_s39_yhct_r56",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ bị liệt dây VII ngoại biên bên phải sau khi ngủ dậy (điển hình của **thể Phong hàn** do nhiễm lạnh ban đêm):\n**Câu 2 - Các thủ thuật Xoa bóp bấm huyệt áp dụng trên vùng mặt cho bệnh nhân này là Xoa, miết, phân, véo, day, ấn, bấm (2B)**:\n   - Theo quy trình **Xoa bóp bấm huyệt điều trị Liệt dây VII ngoại biên** của Bộ môn YHCT ĐHYHN, các thủ thuật được phép thực hiện trên vùng mặt gồm:\n     + Tác động lên **da vùng mặt**: **Xoa, Miết, Phân, Véo** (véo cung lông mày, véo má).\n     + Tác động lên **cơ vùng mặt**: **Day** (day vòng xoáy ốc từ cằm, quanh miệng, má lên thái dương).\n     + Tác động lên **huyệt vùng mặt và cổ gáy**: **Day, Ấn, Bấm** các huyệt (Toản trúc, Dương bạch, Tình minh, Nghinh hương, Địa thương, Giáp xa, Phong trì, Hợp cốc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Xoa miết phân hợp day ấn bấm (Sai)**: Trong phác đồ chuẩn của Bộ môn YHCT ĐHYHN cho liệt mặt ngoại biên, nhóm động tác trên da mặt chuẩn là **Xoa - Miết - Phân - Véo** (có **Véo** cung mày để phục hồi cơ vòng mi và nâng mày; ít dùng Hợp đơn thuần thay cho Véo).\n- **C. Xoa miết phân day ấn bấm lăn (Sai)**: Có động tác **Lăn** — Lăn là thủ thuật tác động mạnh bằng khớp bàn ngón tay lên các khối cơ dày (như lưng, vai gáy, mông, đùi), **không thực hiện Lăn trên vùng cơ mặt mỏng**.\n- **D. Xoa miết phân véo day ấn vờn (Sai)**: Có động tác **Vờn** — Vờn là dùng hai bàn tay hơi cong bao lấy khối cơ của chi (tay hoặc chân) đẩy ngược chiều nhau làm cơ lắc lư quanh xương, **chỉ thực hiện được ở tứ chi (chi trên, chi dưới)**, không thể thực hiện Vờn ở vùng mặt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và 4 phương án A, B, C, D. Chỉ chuẩn hóa câu chữ ở câu 1 từ 'Thủ thuật XBBH dùng cho BN này' thành 'Phương pháp điều trị không dùng thuốc (châm - cứu - giác hơi) phù hợp cho bệnh nhân này là:' vì các phương án A, B, C, D của câu 1 đang hỏi về Châm cứu, Cứu ngải và Giác hơi. Đáp án chuẩn giữ nguyên: 1C (Cứu ngải, châm cứu), 2B (Xoa miết phân véo day ấn bấm)."
     },
     {
       "id": "q_69",
@@ -1250,10 +1250,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý hư hàn"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Biểu thực hàn) (Tổng hợp Case Câu 54: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang))",
+      "ans": "A. Biểu thực hàn",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang).",
-      "_e": 13,
-      "stem_id": "case_s39_yhct_r57"
+      "stem_id": "case_s39_yhct_r57",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 40 tuổi bị liệt dây VII ngoại biên thể phong hàn mới khởi phát 2 ngày:\n**Câu 1 - Chẩn đoán Bát cương là Biểu thực hàn (1A)**:\n   - **Biểu**: Phong hàn tà xâm phạm vào hệ thống **kinh lạc** vùng đầu mặt (kinh Dương minh và Thiếu dương), chưa vào tạng phủ.\n   - **Thực**: Bệnh mới mắc **2 ngày (cấp tính)**, tà khí đang thịnh làm bế tắc kinh mạch vùng mặt, chính khí của bệnh nhân 40 tuổi còn tốt.\n   - **Hàn**: Nguyên nhân do **Phong hàn** (sợ gió lạnh, rêu lưỡi trắng mỏng, mạch phù khẩn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Biểu thực nhiệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực hàn).\n- C sai (Lý thực hàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực hàn).\n- D sai (Lý hư hàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực hàn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 3 câu hỏi nhỏ, trong đó câu 1 là câu hỏi mở chưa có phương án A, B, C, D. ĐÃ SỬA: Phục dựng 4 phương án A, B, C, D cho câu 1 ('A. Biểu thực hàn; B. Biểu thực nhiệt; C. Lý thực hàn; D. Lý hư hàn'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Biểu thực hàn), 2. A (a+d: Thăng phù + Cấp trị tiêu), 3. B (Thuốc thang)."
     },
     {
       "id": "q_70",
@@ -1268,10 +1268,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Cấp trị tiêu"
       ],
       "correct_idx": 0,
-      "ans": "2. A (a+d: Thăng phù + Cấp trị tiêu) (Tổng hợp Case Câu 54: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang))",
+      "ans": "A. Thăng phù",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang).",
-      "_e": 13,
-      "stem_id": "case_s39_yhct_r57"
+      "stem_id": "case_s39_yhct_r57",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 40 tuổi bị liệt dây VII ngoại biên thể phong hàn mới khởi phát 2 ngày:\n**Câu 2 - Nguyên tắc dùng thuốc là Thăng phù + Cấp trị tiêu (2A: a+d)**:\n   - Vì bệnh ở **Biểu** và ở vùng **đầu mặt (phía trên)**, lại do **Hàn tà** -> Phải chọn thuốc có khuynh hướng **a) Thăng phù** (vị cay ấm thuộc Dương, đi lên vùng đầu mặt và phát tán ra ngoài biểu để khu phong tán hàn).\n   - Vì bệnh mới khởi phát **2 ngày (cấp tính)** -> Phải áp dụng nguyên tắc **d) Cấp trị tiêu** (giải quyết ngay ngọn bệnh là phong hàn tà đang gây liệt mặt cấp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **b) Giáng trầm (Sai)**: Thuốc Giáng trầm hướng đi xuống dưới và vào trong lý (thuộc Âm, tính hàn lương), chỉ **đúng** cho các bệnh **Lý nhiệt** hoặc bệnh có khí nghịch lên như **Can dương thượng亢, Phế khí nghịch, Vị khí nghịch**.\n- **c) Hoãn trị bản (Sai)**: Chỉ **đúng** cho các bệnh **mạn tính, giai đoạn di chứng hoặc Hư chứng** (như di chứng liệt nửa người 7 tháng ở Câu 55).\n- B sai (Giáng trầm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thăng phù).\n- C sai (Hoãn trị bản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thăng phù).\n- D sai (Cấp trị tiêu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thăng phù).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 3 câu hỏi nhỏ, trong đó câu 1 là câu hỏi mở chưa có phương án A, B, C, D. ĐÃ SỬA: Phục dựng 4 phương án A, B, C, D cho câu 1 ('A. Biểu thực hàn; B. Biểu thực nhiệt; C. Lý thực hàn; D. Lý hư hàn'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Biểu thực hàn), 2. A (a+d: Thăng phù + Cấp trị tiêu), 3. B (Thuốc thang)."
     },
     {
       "id": "q_71",
@@ -1286,10 +1286,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. b+d"
       ],
       "correct_idx": 1,
-      "ans": "3. B (Thuốc thang) (Tổng hợp Case Câu 54: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang))",
+      "ans": "B. a+c",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang).",
-      "_e": 13,
-      "stem_id": "case_s39_yhct_r57"
+      "stem_id": "case_s39_yhct_r57",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 40 tuổi bị liệt dây VII ngoại biên thể phong hàn mới khởi phát 2 ngày:\n**Câu 3 - Dạng điều chế thuốc phù hợp là Thuốc thang (3B)**:\n   - Trong giai đoạn cấp tính (2 ngày), **Thuốc thang (thuốc sắc)** là dạng điều chế tối ưu nhất vì hấp thu nhanh, nồng độ hoạt chất cao, tác dụng nhanh mạnh và dễ gia giảm theo triệu chứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Thuốc hoàn (Sai)**: Tác dụng chậm, dùng cho bệnh mạn tính cần bồi bổ lâu dài.\n- **C. Cốm thuốc (Sai)**: Thường ưu tiên cho trẻ em hoặc các chế phẩm kiện tỳ tiêu thực thông thường.\n- **D. Rượu thuốc (Sai)**: Dùng cho bệnh lý đau cơ xương khớp mạn tính hoặc xoa bóp ngoài da tại vùng cơ dày (vai gáy, lưng), không dùng cho liệt mặt cấp tính.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 3 câu hỏi nhỏ, trong đó câu 1 là câu hỏi mở chưa có phương án A, B, C, D. ĐÃ SỬA: Phục dựng 4 phương án A, B, C, D cho câu 1 ('A. Biểu thực hàn; B. Biểu thực nhiệt; C. Lý thực hàn; D. Lý hư hàn'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Biểu thực hàn), 2. A (a+d: Thăng phù + Cấp trị tiêu), 3. B (Thuốc thang)."
     },
     {
       "id": "q_72",
@@ -1304,10 +1304,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Rượu thuốc"
       ],
       "correct_idx": 1,
-      "ans": "3. B (Thuốc thang) (Tổng hợp Case Câu 54: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang))",
+      "ans": "B. Thuốc thang",
       "hint": "Gợi ý (Liệt VII ngoại biên): Đối chiếu chuẩn kiến thức Liệt VII ngoại biên ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+d: Thăng phù + Cấp trị tiêu) | 3. B (Thuốc thang).",
-      "_e": 13,
-      "stem_id": "case_s39_yhct_r57"
+      "stem_id": "case_s39_yhct_r57",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 40 tuổi bị liệt dây VII ngoại biên thể phong hàn mới khởi phát 2 ngày:\n- - Trong giai đoạn cấp tính (2 ngày), **Thuốc thang (thuốc sắc)** là dạng điều chế tối ưu nhất vì hấp thu nhanh, nồng độ hoạt chất cao, tác dụng nhanh mạnh và dễ gia giảm theo triệu chứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Thuốc hoàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc thang).\n- C sai (Cốm thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc thang).\n- D sai (Rượu thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc thang).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 3 câu hỏi nhỏ, trong đó câu 1 là câu hỏi mở chưa có phương án A, B, C, D. ĐÃ SỬA: Phục dựng 4 phương án A, B, C, D cho câu 1 ('A. Biểu thực hàn; B. Biểu thực nhiệt; C. Lý thực hàn; D. Lý hư hàn'). ĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Biểu thực hàn), 2. A (a+d: Thăng phù + Cấp trị tiêu), 3. B (Thuốc thang)."
     },
     {
       "id": "q_73",
@@ -1322,10 +1322,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Tả tà khí"
       ],
       "correct_idx": 1,
-      "ans": "1. B (a+c: Hoãn trị bản + Bổ chính khí) (Tổng hợp Case Câu 55: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn))",
+      "ans": "B. Cấp trị tiêu",
       "hint": "Gợi ý (Liệt nửa người sau TBMMN): Đối chiếu chuẩn kiến thức Liệt nửa người sau TBMMN ĐHYHN. Đáp án chuẩn: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn).",
-      "_e": 14,
-      "stem_id": "case_s39_yhct_r58"
+      "stem_id": "case_s39_yhct_r58",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 67 tuổi, di chứng liệt nửa người trái sau tai biến mạch máu não đã 7 tháng:\n**Câu 1 - Nguyên tắc dùng thuốc là Hoãn trị bản + Bổ chính khí (1B: a+c)**:\n   - Về thời gian và giai đoạn bệnh: Bệnh đã kéo dài **7 tháng**, thuộc giai đoạn **di chứng mạn tính** -> Theo nguyên tắc 'Cấp tắc trị kỳ tiêu, hoãn tắc trị kỳ bản', giai đoạn mạn tính ổn định phải áp dụng **a) Hoãn trị bản** (điều trị từ từ vào gốc bệnh).\n   - Về Bát cương và trạng thái chính - tà: Bệnh nhân 67 tuổi (người cao tuổi), liệt nửa người mạn tính thuộc **Lý hư chứng** (thường là *Khí hư huyết ứ* hoặc *Can thận âm hư*), chính khí đã suy yếu -> Phải áp dụng nguyên tắc **c) Bổ chính khí** (Bổ khí hoạt huyết thông lạc như bài *Bổ dương hoàn ngũ thang*, hoặc Tư bổ Can Thận như bài *Lục vị địa hoàng hoàn*).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **b) Cấp trị tiêu & d) Tả tà khí (Sai)**: Tổ hợp **b + d (Phương án D)** chỉ **đúng** trong giai đoạn **cấp tính, Thực chứng** (ví dụ: Trúng phong giai đoạn cấp tính chứng Bế có đàm nhiệt, can phong nội động, hoặc Liệt VII ngoại biên cấp tính 2 ngày như ở Câu 54).\n- A sai (Hoãn trị bản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Cấp trị tiêu).\n- C sai (Bổ chính khí): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Cấp trị tiêu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và các phương án A, B, C, D. Không cần sửa đổi. Đáp án chuẩn giữ nguyên: 1B (a+c: Hoãn trị bản + Bổ chính khí), 2B (Thuốc hoàn)."
     },
     {
       "id": "q_74",
@@ -1340,10 +1340,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. b+d"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Thuốc hoàn) (Tổng hợp Case Câu 55: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn))",
+      "ans": "B. a+c",
       "hint": "Gợi ý (Liệt nửa người sau TBMMN): Đối chiếu chuẩn kiến thức Liệt nửa người sau TBMMN ĐHYHN. Đáp án chuẩn: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn).",
-      "_e": 14,
-      "stem_id": "case_s39_yhct_r58"
+      "stem_id": "case_s39_yhct_r58",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 67 tuổi, di chứng liệt nửa người trái sau tai biến mạch máu não đã 7 tháng:\n**Câu 2 - Dạng điều chế thuốc phù hợp là Thuốc hoàn (2B)**:\n   - Vì bệnh nhân ở giai đoạn **di chứng mạn tính (7 tháng)** cần uống thuốc bồi bổ chính khí trong thời gian dài, không còn rối loạn nuốt cấp tính, nên dạng **Thuốc hoàn (viên hoàn)** là phù hợp nhất vì giải phóng thuốc từ từ, tác dụng bền vững, tiện sử dụng dài ngày và dễ bảo quản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Thuốc thang (Sai trong ưu tiên điều trị duy trì di chứng mạn tính 7 tháng)**: Thuốc thang ưu tiên cho giai đoạn **cấp tính** hoặc khi bệnh tình biến đổi nhanh cần gia giảm liên tục từng ngày.\n- **C. Trà thuốc (Sai)**: Tác dụng nhẹ, thường dùng cho các chứng cảm mạo nhẹ, thanh nhiệt giải thử hoặc dưỡng sinh.\n- **D. Thuốc tán / Thuốc bột (Sai)**: Thường dùng cho bệnh đường tiêu hóa hoặc dùng ngoài rắc vết thương.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và các phương án A, B, C, D. Không cần sửa đổi. Đáp án chuẩn giữ nguyên: 1B (a+c: Hoãn trị bản + Bổ chính khí), 2B (Thuốc hoàn)."
     },
     {
       "id": "q_75",
@@ -1358,10 +1358,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thuốc tán"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Thuốc hoàn) (Tổng hợp Case Câu 55: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn))",
+      "ans": "B. Thuốc hoàn",
       "hint": "Gợi ý (Liệt nửa người sau TBMMN): Đối chiếu chuẩn kiến thức Liệt nửa người sau TBMMN ĐHYHN. Đáp án chuẩn: 1. B (a+c: Hoãn trị bản + Bổ chính khí) | 2. B (Thuốc hoàn).",
-      "_e": 14,
-      "stem_id": "case_s39_yhct_r58"
+      "stem_id": "case_s39_yhct_r58",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 67 tuổi, di chứng liệt nửa người trái sau tai biến mạch máu não đã 7 tháng:\n- - Vì bệnh nhân ở giai đoạn **di chứng mạn tính (7 tháng)** cần uống thuốc bồi bổ chính khí trong thời gian dài, không còn rối loạn nuốt cấp tính, nên dạng **Thuốc hoàn (viên hoàn)** là phù hợp nhất vì giải phóng thuốc từ từ, tác dụng bền vững, tiện sử dụng dài ngày và dễ bảo quản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Thuốc thang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc hoàn).\n- C sai (Trà thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc hoàn).\n- D sai (Thuốc tán): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc hoàn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và các phương án A, B, C, D. Không cần sửa đổi. Đáp án chuẩn giữ nguyên: 1B (a+c: Hoãn trị bản + Bổ chính khí), 2B (Thuốc hoàn)."
     },
     {
       "id": "q_76",
@@ -1376,10 +1376,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý hư hàn"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Biểu thực) (Tổng hợp Case Câu 56: 1. A (Biểu thực) | 2. B (Huyết ứ))",
+      "ans": "A. Biểu thực",
       "hint": "Gợi ý (Đau thắt lưng): Đối chiếu chuẩn kiến thức Đau thắt lưng ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực) | 2. B (Huyết ứ).",
-      "_e": 15,
-      "stem_id": "case_s39_yhct_r59"
+      "stem_id": "case_s39_yhct_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 30 tuổi bị đau thắt lưng cấp (Yêu thống) sau bê vác vật nặng:\n**Câu 1 - Thể bệnh theo Bát cương là Biểu thực (1A)**:\n   - Theo giáo trình YHCT ĐHYHN (Bài **Đau thắt lưng - Yêu thống**), 4 thể lâm sàng của đau thắt lưng được quy nạp Bát cương chuẩn như sau:\n     + Thể *Hàn thấp*: **Biểu thực hàn**.\n     + Thể *Thấp nhiệt*: **Biểu thực nhiệt**.\n     + Thể *Huyết ứ* (do chấn thương, bê vác nặng sai tư thế): Bệnh khu trú ở hệ cân cơ, kinh lạc vùng thắt lưng (**Biểu**), khởi phát cấp tính, đau dữ dội cố định một chỗ, cự án do huyết ứ bế tắc kinh mạch (**Thực**), và không mang tính chất hàn hay nhiệt rõ rệt -> Chẩn đoán Bát cương chỉ gồm 2 cương lĩnh là **Biểu thực**.\n     + Thể *Thận hư*: **Lý hư** (Lý hư nhiệt nếu Thận âm hư; Lý hư hàn nếu Thận dương hư).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Biểu thực hàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực).\n- C sai (Lý hư nhiệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực).\n- D sai (Lý hư hàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực)."
     },
     {
       "id": "q_77",
@@ -1394,10 +1394,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Hàn thấp"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Huyết ứ) (Tổng hợp Case Câu 56: 1. A (Biểu thực) | 2. B (Huyết ứ))",
+      "ans": "B. Huyết ứ",
       "hint": "Gợi ý (Đau thắt lưng): Đối chiếu chuẩn kiến thức Đau thắt lưng ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực) | 2. B (Huyết ứ).",
-      "_e": 15,
-      "stem_id": "case_s39_yhct_r59"
+      "stem_id": "case_s39_yhct_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 30 tuổi bị đau thắt lưng cấp (Yêu thống) sau bê vác vật nặng:\n**Câu 2 - Nguyên nhân gây bệnh là Huyết ứ (2B)**:\n   - Hoàn cảnh khởi phát: Đột ngột sau **bê vác vật nặng** (sang chấn cơ học thuộc nhóm Bất nội ngoại nhân) làm tổn thương mạch lạc vùng thắt lưng, huyết tràn ra ngoài mạch hoặc ứ đọng lại gây bế tắc kinh mạch ('Bất thông tắc thống').\n   - Triệu chứng đặc hiệu xác nhận **Huyết ứ**: **Chất lưỡi có điểm ứ huyết**, **mạch sáp** (mạch đi sần sật, khó khăn do huyết ứ cản trở dòng chảy).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Huyết hư (Sai)**: Huyết hư là hư chứng mạn tính (da xanh, niêm mạc nhợt, lưỡi nhạt, mạch tế nhược, đau âm ỉ thiện án), không khởi phát cấp sau bê vác nặng và không có điểm ứ huyết trên lưỡi.\n- **C. Phong nhiệt / Thấp nhiệt (Sai)**: Sẽ **đúng** khi bệnh nhân đau lưng kèm vùng thắt lưng nóng đỏ, sốt, tiểu vàng đỏ, rêu lưỡi vàng dày, mạch hoạt sác.\n- **D. Hàn thấp (Sai)**: Sẽ **đúng** khi bệnh nhân đau lưng cấp sau khi bị nhiễm mưa lạnh, nằm nơi ẩm thấp, đau tăng khi gặp lạnh, chườm ấm đỡ đau, rêu lưỡi trắng nhớt, mạch phù khẩn hoặc trầm trì."
     },
     {
       "id": "q_78",
@@ -1412,10 +1412,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Kiên ngung, Khúc trì, Ngoại quan, Hợp cốc"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) (Tổng hợp Case Câu 57: 1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) | 2. C (Vựng châm))",
+      "ans": "A. Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ân môn, Ủy trung, Thừa sơn",
       "hint": "Gợi ý (Đau TK tọa): Đối chiếu chuẩn kiến thức Đau TK tọa ĐHYHN. Đáp án chuẩn: 1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) | 2. C (Vựng châm).",
-      "_e": 16,
-      "stem_id": "case_s39_yhct_r60"
+      "stem_id": "case_s39_yhct_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 51 tuổi bị đau thần kinh tọa phải (Tọa cốt phong):\n**Câu 1 - Phác đồ châm các huyệt tại chỗ là A (Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ân môn, Ủy trung, Thừa sơn)**:\n   - Triệu chứng đau từ thắt lưng lan xuống **mặt sau mông, mặt sau đùi, mặt sau cẳng chân phải** là hướng lan điển hình của đau dây thần kinh tọa theo **rễ S1**, tương ứng với đường đi của kinh **Túc Thái dương Bàng quang** trong YHCT.\n   - Do đó, các huyệt tại chỗ phải được chọn trải dọc đầy đủ từ vùng thắt lưng xuống mông, mặt sau đùi và mặt sau cẳng chân theo kinh Bàng quang và mạch Đốc:\n     + Vùng thắt lưng: **Mệnh môn** (giữa L2–L3), **Thận du** (dưới L2 đo ngang 1,5 thốn), **Đại trường du** (dưới L4 đo ngang 1,5 thốn).\n     + Vùng mông: **Hoàn khiêu**.\n     + Mặt sau đùi: **Ân môn** (chính giữa mặt sau đùi).\n     + Vùng khoeo chân: **Ủy trung** (chính giữa nếp gấp khoeo).\n     + Mặt sau cẳng chân: **Thừa sơn** (giữa bụng cơ dép / đỉnh chữ V của hai cơ sinh đôi cẳng chân).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **B. Mệnh môn, thận du, đại trường du, hoàn khiêu, ủy trung (Sai / Chưa đầy đủ)**: Phương án B thiếu mất huyệt **Ân môn** (ở mặt sau đùi) và **Thừa sơn** (ở mặt sau cẳng chân), trong khi đề bài mô tả rõ bệnh nhân đau lan xuống cả **đùi và cẳng chân phải**.\n- **C (Sai đối với hướng lan mặt sau S1)**: Tổ hợp *Lương khâu, Độc tỵ, Túc tam lý, Dương lăng tuyền* nằm ở mặt trước - ngoài đùi và cẳng chân (kinh Vị và kinh Đởm), chỉ phù hợp khi đau mặt trước đùi (dây TK đùi) hoặc mặt bên đùi - cẳng chân (rễ L5 - kinh Thiếu dương Đởm).\n- **D (Sai)**: Là các huyệt ở chi trên.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ, trong đó câu 1 bị khuyết phương án C, D. ĐÃ SỬA: Phục dựng phương án C và D cho câu 1:\n'C. Thận du, Đại trường du, Lương khâu, Độc tỵ, Túc tam lý, Dương lăng tuyền\nD. Kiên ngung, Khúc trì, Ngoại quan, Hợp cốc'\nĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ân môn, Ủy trung, Thừa sơn), 2. C (Vựng châm)."
     },
     {
       "id": "q_79",
@@ -1430,10 +1430,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Châm vào tạng phủ"
       ],
       "correct_idx": 2,
-      "ans": "2. C (Vựng châm) (Tổng hợp Case Câu 57: 1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) | 2. C (Vựng châm))",
+      "ans": "C. Vựng châm",
       "hint": "Gợi ý (Đau TK tọa): Đối chiếu chuẩn kiến thức Đau TK tọa ĐHYHN. Đáp án chuẩn: 1. A (Mệnh môn, thận du, đại trường du, hoàn khiêu, ân môn, ủy trung, thừa sơn) | 2. C (Vựng châm).",
-      "_e": 16,
-      "stem_id": "case_s39_yhct_r60"
+      "stem_id": "case_s39_yhct_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam 51 tuổi bị đau thần kinh tọa phải (Tọa cốt phong):\n**Câu 2 - Tai biến gặp phải là Vựng châm (2C)**:\n   - Trong quá trình châm kim, bệnh nhân xuất hiện **vã mồ hôi, tay chân lạnh** (kèm hoa mắt chóng mặt, sắc mặt tái nhợt, mạch nhanh nhỏ). Đây là triệu chứng lâm sàng kinh điển của tai biến **Vựng châm (say kim)** do phản xạ thần kinh thực vật (cường phế vị) khi bệnh nhân đau, sợ hãi, đói hoặc châm kích thích mạnh.\n   - *Xử trí vựng châm*: Rút toàn bộ kim ra ngay lập tức, cho bệnh nhân nằm đầu thấp, nới rộng quần áo, ủ ấm, lau mồ hôi, cho uống nước đường ấm hoặc trà gừng ấm; nếu ngất thì bấm hoặc châm huyệt **Nhân trung, Bách hội, Thập tuyên, Nội quan, Túc tam lý**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Châm vào thần kinh (Sai)**: Biểu hiện là cảm giác đau buốt chói như điện giật lan dọc theo đường đi của dây thần kinh ngay lúc mũi kim chạm phải.\n- **B. Nhiễm trùng (Sai)**: Xảy ra muộn sau nhiều giờ đến vài ngày với biểu hiện sưng, nóng, đỏ, đau, mưng mủ tại vị trí châm.\n- **D. Châm vào tạng phủ (Sai)**: Ở vùng thắt lưng - mông - chân không có khoang màng phổi; nếu châm quá sâu vào thận sẽ gây đau tức vùng hông lưng và đái máu chứ không phải bệnh cảnh vã mồ hôi, tay chân lạnh tức thì của vựng châm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc gồm 2 câu hỏi nhỏ, trong đó câu 1 bị khuyết phương án C, D. ĐÃ SỬA: Phục dựng phương án C và D cho câu 1:\n'C. Thận du, Đại trường du, Lương khâu, Độc tỵ, Túc tam lý, Dương lăng tuyền\nD. Kiên ngung, Khúc trì, Ngoại quan, Hợp cốc'\nĐÁP ÁN THAY ĐỔI RA SAO: Đáp án chuẩn giữ nguyên: 1. A (Mệnh môn, Thận du, Đại trường du, Hoàn khiêu, Ân môn, Ủy trung, Thừa sơn), 2. C (Vựng châm)."
     },
     {
       "id": "q_80",
@@ -1448,10 +1448,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Chống chỉ định xoa bóp bấm huyệt"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) (Tổng hợp Case Câu 58: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả))",
+      "ans": "A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ",
       "hint": "Gợi ý (Đau vai gáy): Đối chiếu chuẩn kiến thức Đau vai gáy ĐHYHN. Đáp án chuẩn: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả).",
-      "_e": 17,
-      "stem_id": "case_s39_yhct_r61"
+      "stem_id": "case_s39_yhct_r61",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 45 tuổi bị đau vai gáy do ngồi làm việc sai tư thế kéo dài (thuộc thể **Huyết ứ / Biểu thực**):\n**Câu 1 - Phác đồ Xoa bóp bấm huyệt vùng vai gáy (1A)**:\n   - Theo quy trình kỹ thuật XBBH điều trị **Đau vai gáy** của Bộ môn YHCT ĐHYHN, trình tự các thủ thuật được áp dụng theo 4 lớp giải phẫu:\n     + Tác động lên **Da**: **Xoa, Xát, Miết, Phát** (và Véo) vùng cổ gáy - bả vai.\n     + Tác động lên **Cơ** (cơ thang, cơ ức đòn chũm, cơ nâng vai): **Day, Lăn, Bóp, Đấm, Chặt** để làm mềm cơ co cứng.\n     + Tác động lên **Huyệt**: **Day, Ấn, Bấm** các huyệt Phong trì, Phong môn, Đại chùy, Kiên tỉnh, Kiên trung du, Kiên ngoại du, Thiên tông, Lạc chẩm và **A thị huyệt**.\n     + Tác động lên **Khớp**: **Vận động cột sống cổ** (cúi, ngửa, nghiêng trái - phải, quay cổ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Xoa, miết, phân, véo): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ).\n- C sai (Chỉ dùng động tác Vê và Rung khớp cổ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ).\n- D sai (Chống chỉ định xoa bóp bấm huyệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ)."
     },
     {
       "id": "q_81",
@@ -1466,10 +1466,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Chỉ cứu ngải, không châm"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Châm tả) (Tổng hợp Case Câu 58: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả))",
+      "ans": "B. Châm tả",
       "hint": "Gợi ý (Đau vai gáy): Đối chiếu chuẩn kiến thức Đau vai gáy ĐHYHN. Đáp án chuẩn: 1. A (Xoa, xát, miết, phát; Day, lăn, bóp, đấm, chặt; Day, ấn, bấm huyệt; Vận động cổ) | 2. B (Châm tả).",
-      "_e": 17,
-      "stem_id": "case_s39_yhct_r61"
+      "stem_id": "case_s39_yhct_r61",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 45 tuổi bị đau vai gáy do ngồi làm việc sai tư thế kéo dài (thuộc thể **Huyết ứ / Biểu thực**):\n**Câu 2 - Thủ thuật châm cứu là Châm tả (2B)**:\n   - Đau vai gáy do ngồi làm việc sai tư thế gây co cứng cơ, khí trệ huyết ứ tại kinh lạc vùng vai gáy thuộc chứng **Biểu thực (Thực chứng)**.\n   - Theo nguyên tắc Bổ - Tả trong châm cứu: **'Hư thì Bổ, Thực thì Tả'**, bệnh nhân mắc Thực chứng nên phải áp dụng kỹ thuật **Châm tả** (châm nhanh, vê kim mạnh, biên độ lớn, rút kim từ từ, không bịt lỗ kim hoặc kích thích điện châm tần số cao) để thông kinh hoạt lạc, hành khí hoạt huyết, giảm đau giải cơ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Châm bổ (Sai)**: Chỉ **đúng** khi bệnh nhân mắc **Hư chứng** mạn tính (ví dụ: Đau mỏi vai gáy hoặc đau thắt lưng mạn tính âm ỉ ở người cao tuổi do **Can thận hư**, hoặc liệt cơ mềm giai đoạn di chứng).\n- **C. Châm bình bổ bình tả (Sai)**: Chỉ dùng khi trạng thái Hư - Thực không rõ rệt hoặc bệnh nhân có cả hư lẫn thực mức độ nhẹ.\n- **D. Chỉ cứu ngải, không châm (Sai)**: Thể huyết ứ do sai tư thế chủ yếu dùng Châm tả kết hợp XBBH hoặc Giác hơi để hoạt huyết thông lạc."
     },
     {
       "id": "q_82",
@@ -1501,10 +1501,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Lý hư hàn"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Biểu thực hàn) (Tổng hợp Case Câu 60: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang))",
+      "ans": "A. Biểu thực hàn",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang).",
-      "_e": 18,
-      "stem_id": "case_s39_yhct_r63"
+      "stem_id": "case_s39_yhct_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 28 tuổi bị **Viêm quanh khớp vai thể đơn thuần** mới khởi phát **1 ngày nay**:\n**Câu 1 - Chẩn đoán Bát cương là Biểu thực hàn (1A)**:\n   - Theo giáo trình YHCT ĐHYHN (Bài **Viêm quanh khớp vai - Kiên tý**), 3 thể lâm sàng của YHHĐ tương ứng với 3 bệnh danh và Bát cương YHCT như sau:\n     + *Viêm quanh khớp vai thể đơn thuần* -> Tương ứng chứng **Kiên thống** (đau là chính, do phong hàn thấp xâm nhập kinh lạc vùng vai): Bát cương là **Biểu thực hàn**.\n     + *Viêm quanh khớp vai thể đông cứng (nghẽn tắc)* -> Tương ứng chứng **Kiên ngưng** (hàn thấp hoặc huyết ứ ngưng kết làm hạn chế vận động khớp vai): Bát cương là **Biểu thực hàn / Biểu thực**.\n     + *Viêm quanh khớp vai thể giả liệt (hội chứng vai - tay mạn tính, teo cơ)* -> Tương ứng chứng **Hậu kiên phong** (khí huyết hư, can thận hư): Bát cương là **Lý hư**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án **Lý hư (C, D)** chỉ **đúng** trong thể **Hậu kiên phong** (bệnh kéo dài lâu ngày ở người già, cơ vùng vai teo nhẽo, nâng tay không lên, mệt mỏi, lưỡi nhạt hoặc đỏ ít rêu).\n- B sai (Biểu thực nhiệt): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Biểu thực hàn)."
     },
     {
       "id": "q_84",
@@ -1519,10 +1519,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Bổ chính khí"
       ],
       "correct_idx": 0,
-      "ans": "2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) (Tổng hợp Case Câu 60: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang))",
+      "ans": "A. Cấp trị tiêu",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang).",
-      "_e": 18,
-      "stem_id": "case_s39_yhct_r63"
+      "stem_id": "case_s39_yhct_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 28 tuổi bị **Viêm quanh khớp vai thể đơn thuần** mới khởi phát **1 ngày nay**:\n**Câu 2 - Nguyên tắc dùng thuốc là Cấp trị tiêu + Cân bằng âm dương (2A: a+c)**:\n   - Bệnh mới khởi phát **1 ngày nay (cấp tính)** ở bệnh nhân trẻ 28 tuổi tiền sử khỏe mạnh (chính khí không hư) -> Áp dụng **a) Cấp trị tiêu** (khu phong, tán hàn, trừ thấp, thông kinh hoạt lạc để cắt cơn đau cấp ở ngọn) và nguyên tắc tổng quát **c) Cân bằng âm dương** (dùng thuốc ôn dương tán hàn để khử âm hàn dư thừa); tuyệt đối chưa dùng *b) Hoãn trị bản* hay *d) Bổ chính khí*.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án có **b) Hoãn trị bản** hoặc **d) Bổ chính khí** (B, C, D) đều **sai** vì bệnh nhân 28 tuổi khỏe mạnh, mới bị bệnh 1 ngày (Thực chứng cấp tính), chính khí không hư."
     },
     {
       "id": "q_85",
@@ -1537,10 +1537,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. b+d"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Thuốc thang) (Tổng hợp Case Câu 60: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang))",
+      "ans": "A. a+c.",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang).",
-      "_e": 18,
-      "stem_id": "case_s39_yhct_r63"
+      "stem_id": "case_s39_yhct_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 28 tuổi bị **Viêm quanh khớp vai thể đơn thuần** mới khởi phát **1 ngày nay**:\n**Câu 3 - Dạng điều chế thuốc phù hợp là Thuốc thang (3A)**:\n   - Bệnh cấp tính (1 ngày) cần tác dụng nhanh, mạnh -> Chọn **Thuốc thang**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- **Thuốc hoàn (B)** dùng cho thể Hậu kiên phong mạn tính; **Rượu thuốc (D)** chỉ dùng hỗ trợ xoa bóp ngoài da chứ không phải dạng thuốc uống điều trị toàn diện ban đầu khi đối chiếu trong cấu trúc câu hỏi 3 ý này.\n- C sai (b+c.): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. a+c.)."
     },
     {
       "id": "q_86",
@@ -1555,10 +1555,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Rượu thuốc"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Thuốc thang) (Tổng hợp Case Câu 60: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang))",
+      "ans": "A. Thuốc thang",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. A (Biểu thực hàn) | 2. A (a+c: Cấp trị tiêu + Cân bằng âm dương) | 3. A (Thuốc thang).",
-      "_e": 18,
-      "stem_id": "case_s39_yhct_r63"
+      "stem_id": "case_s39_yhct_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nữ 28 tuổi bị **Viêm quanh khớp vai thể đơn thuần** mới khởi phát **1 ngày nay**:\n- - Bệnh cấp tính (1 ngày) cần tác dụng nhanh, mạnh -> Chọn **Thuốc thang**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Thuốc hoàn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc thang).\n- C sai (Thuốc tán): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc thang).\n- D sai (Rượu thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Thuốc thang)."
     },
     {
       "id": "q_87",
@@ -1573,10 +1573,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Biểu hư"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Biểu thực) (Tổng hợp Case Câu 61: 1. B (Biểu thực) | 2. A (Rượu thuốc - dùng ngoài tại chỗ theo key đề thi; hoặc C. Thuốc thang nếu xét thuốc uống trong))",
+      "ans": "B. Biểu thực",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. B (Biểu thực) | 2. A (Rượu thuốc - dùng ngoài tại chỗ theo key đề thi; hoặc C. Thuốc thang nếu xét thuốc uố.",
-      "_e": 19,
-      "stem_id": "case_s39_yhct_r64"
+      "stem_id": "case_s39_yhct_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam bị đau và hạn chế vận động vai gáy sau va đập 2 ngày nay:\n**Câu 1 - Chẩn đoán Bát cương là Biểu thực (1B)**:\n   - **Biểu**: Tổn thương khu trú tại phần mềm, cân cơ, kinh lạc vùng vai gáy sau chấn thương va đập, chưa ảnh hưởng vào tạng phủ bên trong.\n   - **Thực**: Bệnh mới khởi phát **2 ngày (cấp tính)**, cơ vùng vai gáy co cứng, **ấn đau chói (đau cự án)**, chất lưỡi có **điểm ứ huyết, mạch sáp** (biểu hiện của **Huyết ứ** gây bế tắc kinh mạch - 'Bất thông tắc thống'). Không có biểu hiện hàn hay nhiệt rõ rệt nên Bát cương chuẩn là **Biểu thực** (tương tự Câu 56).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **A. Lý thực (Sai)**: Bệnh chưa phạm vào tạng phủ bên trong.\n- **C. Lý hư & D. Biểu hư (Sai)**: Bệnh mới 2 ngày sau va đập, ấn đau chói (cự án), có điểm ứ huyết là Thực chứng điển hình, không phải Hư chứng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và 4 phương án A, B, C, D. Lưu ý ở câu 2 ('Dùng thuốc: A. Rượu thuốc; B. Thuốc hoàn; C. Thuốc thang; D. Thuốc cốm'), đáp án gốc trong đề thi K117/K118 chọn A (Rượu thuốc - dùng xoa bóp tại chỗ cho chấn thương phần mềm vùng vai gáy không có vết thương hở). Cần giải thích rõ cả vai trò của **A. Rượu thuốc** (theo key đề thi cho điều trị tại chỗ chấn thương va đập) và **C. Thuốc thang** (nếu xét thuốc uống trong giai đoạn cấp 2 ngày). Đáp án chuẩn giữ nguyên: 1B (Biểu thực), 2A (Rượu thuốc)."
     },
     {
       "id": "q_88",
@@ -1591,10 +1591,10 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "D. Thuốc cốm"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Rượu thuốc - dùng ngoài tại chỗ theo key đề thi; hoặc C. Thuốc thang nếu xét thuốc uống trong) (Tổng hợp Case Câu 61: 1. B (Biểu thực) | 2. A (Rượu thuốc - dùng ngoài tại chỗ theo key đề thi; hoặc C. Thuốc thang nếu xét thuốc uống trong))",
+      "ans": "A. Rượu thuốc",
       "hint": "Gợi ý (Viêm quanh khớp vai): Đối chiếu chuẩn kiến thức Viêm quanh khớp vai ĐHYHN. Đáp án chuẩn: 1. B (Biểu thực) | 2. A (Rượu thuốc - dùng ngoài tại chỗ theo key đề thi; hoặc C. Thuốc thang nếu xét thuốc uố.",
-      "_e": 19,
-      "stem_id": "case_s39_yhct_r64"
+      "stem_id": "case_s39_yhct_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bệnh nhân nam bị đau và hạn chế vận động vai gáy sau va đập 2 ngày nay:\n**Câu 2 - Lựa chọn dạng thuốc là Rượu thuốc (2A)**:\n   - Theo bài **Các dạng bào chế thuốc YHCT** trong giáo trình ĐHYHN, **Rượu thuốc (Dược tửu)** dùng ngoài được chiết xuất bằng dung môi cồn/rượu có tính cay ấm, dẫn thuốc đi nhanh, có tác dụng nổi bật là **hoạt huyết, tán ứ, tiêu thũng, chỉ thống (giảm đau), thư cân hoạt lạc**.\n   - Đối với đau cơ xương khớp cấp tính do **chấn thương va đập gây tụ máu / huyết ứ dưới da (không có vết thương hở)** như ca bệnh này, việc sử dụng **Rượu thuốc xoa bóp tại chỗ** là chỉ định điển hình trong bài giảng Dạng thuốc của Bộ môn YHCT ĐHYHN. *(Lưu ý thêm: Nếu dùng thuốc đường uống trong cho đợt cấp 2 ngày thì dùng **C. Thuốc thang** hành khí hoạt huyết)*.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- - **B. Thuốc hoàn (Sai)**: Dùng cho bệnh mạn tính, hư chứng cần bồi bổ lâu dài.\n- **D. Thuốc cốm (Sai)**: Thường dùng cho trẻ em hoặc các chứng bệnh mạn tính nhẹ.\n- C sai (Thuốc thang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Rượu thuốc).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nĐề gốc đầy đủ 2 câu hỏi và 4 phương án A, B, C, D. Lưu ý ở câu 2 ('Dùng thuốc: A. Rượu thuốc; B. Thuốc hoàn; C. Thuốc thang; D. Thuốc cốm'), đáp án gốc trong đề thi K117/K118 chọn A (Rượu thuốc - dùng xoa bóp tại chỗ cho chấn thương phần mềm vùng vai gáy không có vết thương hở). Cần giải thích rõ cả vai trò của **A. Rượu thuốc** (theo key đề thi cho điều trị tại chỗ chấn thương va đập) và **C. Thuốc thang** (nếu xét thuốc uống trong giai đoạn cấp 2 ngày). Đáp án chuẩn giữ nguyên: 1B (Biểu thực), 2A (Rượu thuốc)."
     },
     {
       "id": "q_89",
@@ -1640,7 +1640,7 @@ COURSE_BANKS_DATA['s39_yhct'] = {
         "A. Quản lí khí toàn thân",
         "B. Quản lí sự phân bố của khí",
         "C. Thu nạp khí",
-        "D. Đẩy huyết??"
+        "D. Đẩy huyết?"
       ],
       "correct_idx": 0,
       "ans": "A. Quản lý khí toàn thân",

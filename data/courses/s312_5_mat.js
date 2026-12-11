@@ -106,10 +106,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Viêm nội nhãn"
       ],
       "correct_idx": 1,
-      "ans": "Câu 1: B (Viêm kết mạc do lậu cầu) (Tổng hợp Case Câu 4: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét giác mạc hoại tử); Câu 4: B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục).)",
+      "ans": "B. Viêm kết mạc do lậu cầu",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét gi.",
-      "_e": 0,
-      "stem_id": "case_s312_5_mat_r7"
+      "stem_id": "case_s312_5_mat_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 - Chẩn đoán xác định (Đáp án B - Viêm kết mạc do lậu cầu):\n- Dịch tễ và thời gian ủ bệnh ở trẻ sơ sinh (Ophthalmia neonatorum) là chìa khóa vàng để phân loại nguyên nhân:\n  + Trong 24 giờ đầu sau sinh: Viêm kết mạc hóa chất (do nhỏ bạc nitrat AgNO3 phòng bệnh Crédè).\n  + Từ ngày thứ 2 đến ngày thứ 5 sau sinh (điển hình 3 ngày sau sinh như bệnh nhi này): Viêm kết mạc tối cấp do Lậu cầu (Neisseria gonorrhoeae) lây từ đường sinh dục mẹ khi đẻ thường.\n  + Từ ngày thứ 5 đến ngày thứ 14 sau sinh: Viêm kết mạc do Chlamydia trachomatis.\n- Lâm sàng điển hình của viêm kết mạc lậu cầu sơ sinh: Khởi phát tối cấp ở cả 2 mắt sau sinh 2 - 4 ngày; hai mi sưng nề căng mọng đến mức khó mở mắt, kết mạc cương tụ và phù nề mạnh (chemosis), tiết tố MỦ ĐẶC màu vàng xanh tái lập cực nhanh (vừa lau sạch vài phút sau mủ lại trào ra qua khe mi - 'mắt chảy mủ').\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A (Viêm kết mạc do tụ cầu): Khởi phát muộn hơn, triệu chứng nhẹ hơn nhiều, tiết tố nhầy mủ vừa phải, không sưng phồng mi tối cấp và không chảy mủ ồ ạt sau sinh 3 ngày.\n  + C (Do virus): Thường gặp ở trẻ lớn và người lớn (Adenovirus, HSV), tiết tố trong như nước (thanh dịch), có hột kết mạc và sưng hạch trước tai, hiếm khi gây mủ đặc ồ ạt ở trẻ 5 ngày tuổi.\n  + D (Viêm nội nhãn): Trong đề bài đã nêu rõ 'giác mạc bình thường, các thành phần khác của mắt bình thường' nên chưa có viêm nội nhãn."
     },
     {
       "id": "q_5",
@@ -124,10 +124,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Tế bào học"
       ],
       "correct_idx": 2,
-      "ans": "Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc) (Tổng hợp Case Câu 4: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét giác mạc hoại tử); Câu 4: B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục).)",
+      "ans": "C. Soi nhuộm và nuôi cấy chất tiết kết mạc",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét gi.",
-      "_e": 0,
-      "stem_id": "case_s312_5_mat_r7"
+      "stem_id": "case_s312_5_mat_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 - Cận lâm sàng chẩn đoán (Đáp án C - Soi nhuộm và nuôi cấy chất tiết kết mạc):\n- Lấy bệnh phẩm là CHẤT TIẾT (mủ) KẾT MẠC để:\n  + Soi tươi nhuộm Gram (hoặc xanh Methylen): Thấy hình ảnh điển hình của song cầu khuẩn Gram âm (Gram -) hình hạt cà phê xếp từng đôi mặt lõm quay vào nhau, nằm TRONG và ngoài tế bào bạch cầu đa nhân trung tính thoái hóa (cho phép chẩn đoán nhanh ngay tại chỗ để điều trị cấp cứu).\n  + Nuôi cấy và làm kháng sinh đồ trên môi trường chuyên biệt (Thayer-Martin hoặc thạch máu Chocolate có CO2) để khẳng định chẩn đoán và xác định tính nhạy cảm kháng sinh.\n- Tuyệt đối KHÔNG chọn A hoặc B (nạo giác mạc / nạo kết giác mạc) vì giác mạc của trẻ hiện tại đang bình thường; thao tác nạo giác mạc sẽ làm trầy xước lớp biểu mô giác mạc, tạo điều kiện cho lậu cầu xâm nhập gây thủng giác mạc tức thì!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A, B (Nạo giác mạc / nạo kết giác mạc): Sai và chống chỉ định khi giác mạc đang lành lặn. Chỉ nạo bờ và đáy ổ loét giác mạc khi bệnh nhân ĐÃ CÓ ổ loét giác mạc thực sự.\n  + D (Tế bào học): Chỉ cho biết thành phần tế bào viêm (bạch cầu đa nhân trung tính trong nhiễm khuẩn, bạch cầu ái toan trong dị ứng, tế bào khổng lồ đa nhân/thể vùi Halberstaedter-Prowazek trong Chlamydia/Herpes), không định danh và làm kháng sinh đồ được như soi nhuộm Gram + nuôi cấy."
     },
     {
       "id": "q_6",
@@ -142,10 +142,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Viêm mống mắt thể mi"
       ],
       "correct_idx": 1,
-      "ans": "Câu 3: B (Viêm loét giác mạc hoại tử) (Tổng hợp Case Câu 4: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét giác mạc hoại tử); Câu 4: B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục).)",
+      "ans": "B. Viêm loét giác mạc hoại tử",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét gi.",
-      "_e": 0,
-      "stem_id": "case_s312_5_mat_r7"
+      "stem_id": "case_s312_5_mat_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 3 - Biến chứng nguy hiểm nhất (Đáp án B - Viêm loét giác mạc hoại tử):\n- Đặc tính sinh học cực kỳ nguy hiểm của Neisseria gonorrhoeae (cùng với Corynebacterium diphtheriae, Listeria và Shigella) là vi khuẩn có khả năng XUYÊN QUA LỚP BIỂU MÔ GIÁC MẠC NGUYÊN VẸN (không cần có xước giác mạc trước đó) nhờ các enzyme protease tiêu hủy mô.\n- Nếu không điều trị kịp thời và đúng phác đồ, chỉ trong vòng 24 - 48 giờ vi khuẩn sẽ gây viêm loét giác mạc hoại tử lan rộng, thủng giác mạc, phòi mống mắt và viêm mủ nội nhãn dẫn đến mù lòa vĩnh viễn ở trẻ sơ sinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A, C, D (Áp xe mi, viêm củng mạc, viêm mống mắt thể mi): Không phải là biến chứng trực tiếp đặc trưng và gây mù nhanh nhất của viêm kết mạc lậu cầu (biến chứng đáng sợ nhất của lậu cầu tại mắt là loét giác mạc hoại tử gây thủng giác mạc)."
     },
     {
       "id": "q_7",
@@ -160,10 +160,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Kháng sinh + corticoid"
       ],
       "correct_idx": 1,
-      "ans": "Câu 4: B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục). (Tổng hợp Case Câu 4: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét giác mạc hoại tử); Câu 4: B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục).)",
+      "ans": "B (Tiêm kháng sinh toàn thân và tra kháng sinh tại chỗ kết hợp rửa mắt liên tục).",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: B (Viêm kết mạc do lậu cầu); Câu 2: C (Soi nhuộm và nuôi cấy chất tiết kết mạc); Câu 3: B (Viêm loét gi.",
-      "_e": 0,
-      "stem_id": "case_s312_5_mat_r7"
+      "stem_id": "case_s312_5_mat_r7",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 4 - Phương pháp điều trị tối ưu (Đáp án B - Tiêm kháng sinh và tra tại chỗ):\n- Viêm kết mạc do lậu cầu ở trẻ sơ sinh là một cấp cứu nhãn khoa. Thuốc tra tại chỗ đơn thuần không đủ diệt vi khuẩn ở tổ chức sâu và không ngăn ngừa được nhiễm khuẩn hệ thống (nhiễm khuẩn huyết, viêm màng não, viêm khớp do lậu cầu).\n- Phác đồ chuẩn (Bộ Y tế & Bộ môn Mắt ĐHYHN):\n  + Toàn thân (Bắt buộc đường TIÊM): Ceftriaxone 25 - 50 mg/kg/ngày tiêm bắp (IM) hoặc tiêm tĩnh mạch (IV) liều duy nhất (tối đa không quá 125 mg), hoặc Cefotaxime 100 mg/kg IM/IV liều duy nhất (ưu tiên Cefotaxime nếu trẻ sơ sinh có tăng bilirubin máu hoặc đang dùng dịch truyền chứa calci); kéo dài 7 ngày nếu có tổn thương giác mạc hoặc lan tỏa.\n  + Tại chỗ: Rửa mắt liên tục bằng dung dịch nước muối sinh lý NaCl 0,9% mỗi 30 - 60 phút để loại bỏ mủ và độc tố protease của lậu cầu (biện pháp hộ lý quan trọng bậc nhất để bảo vệ giác mạc) + tra kháng sinh nhạy cảm tại chỗ (Ofloxacin / Tobramycin / Erythromycin).\n  + Đồng thời khám và điều trị bệnh lậu (kèm Chlamydia) cho cả bố và mẹ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A (Uống KS + tra tại chỗ): Trẻ sơ sinh 5 ngày tuổi không dùng kháng sinh uống trị lậu cầu (Ceftriaxone/Cefotaxime phải dùng đường tiêm mới đạt nồng độ diệt khuẩn tức thì).\n  + C (Truyền rửa mắt bằng KS đặc hiệu đơn thuần): Thiếu kháng sinh đường tiêm toàn thân.\n  + D (Kháng sinh + Corticoid): CHỐNG CHỈ ĐỊNH tuyệt đối dùng Corticoid trong viêm kết mạc mủ tối cấp do lậu cầu vì Corticoid làm ức chế miễn dịch tại chỗ, thúc đẩy loét thủng giác mạc nhanh chóng."
     },
     {
       "id": "q_8",
@@ -196,10 +196,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Khối u vùng mi mắt"
       ],
       "correct_idx": 2,
-      "ans": "Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp) (Tổng hợp Case Câu 6: Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp); Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh toàn thân + Chích dẫn lưu mủ túi lệ khi áp-xe hóa + Phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp; lưu ý trong giai đoạn cấp tính chỉ thực hiện A và B).)",
+      "ans": "C. Viêm mủ túi lệ",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp); Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh.",
-      "_e": 1,
-      "stem_id": "case_s312_5_mat_r9"
+      "stem_id": "case_s312_5_mat_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 1 - Chẩn đoán Viêm mủ túi lệ cấp (Acute Dacryocystitis - Đáp án C):\n- Giải phẫu định khu vùng góc trong mắt: Túi lệ (Lacrimal sac) nằm trong hố túi lệ ở góc trong mắt, ngay PHÍA DƯỚI dây chằng mi trong (Medial canthal tendon). Đây là mốc giải phẫu quyết định để chẩn đoán: một khối sưng nóng đỏ đau nằm ở góc trong mắt, dưới mức dây chằng mi trong là đặc trưng của VIÊM TÚI LỆ CẤP.\n- Bệnh sinh và diễn biến lâm sàng: Bệnh nhân thường có tiền sử tắc ống lệ - mũi mạn tính trước đó (như bệnh nhân này cách đây 4 tháng đã có triệu chứng chảy nước mắt sống kéo dài). Nước mắt ứ đọng trong túi lệ tạo môi trường cho vi khuẩn (Tụ cầu vàng, Liên cầu, Phế cầu...) nhân lên gây viêm mủ túi lệ mạn tính, trên nền đó bùng phát đợt viêm túi lệ cấp (hoặc áp-xe túi lệ): vùng góc trong mắt dưới dây chằng mi trong sưng tấy đỏ rực, căng phồng, đau nhức dữ dội lan lên trán và nửa đầu, kèm theo sốt cao 39°C, sưng hạch trước tai/dưới hàm. Nếu không điều trị, ổ mủ có thể tự vỡ ra ngoài da tạo lỗ rò túi lệ kéo dài.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A. Chắp (Chalazion - Sai): Chắp là viêm u hạt mạn tính vô khuẩn của tuyến sụn mi Meibomius, nằm trong chiều dày sụn mi (xa bờ tự do hơn lẹo), khối tròn chắc, không sưng nóng đỏ rực, không đau nhức dữ dội và không sốt 39°C, vị trí nằm ở mi trên hoặc mi dưới chứ không nằm ở hố túi lệ góc trong mắt.\n  + B. Lẹo (Hordeolum - Sai): Lẹo là viêm mủ cấp tính ở chân lông mi (lẹo ngoài - tuyến Zeis/Moll) hoặc tuyến Meibomius (lẹo trong), khu trú ở bờ mi mắt có điểm mủ vàng ở chân lông mi, không nằm ở vùng túi lệ dưới dây chằng mi trong và hiếm khi gây sốt cao 39°C kèm chảy nước mắt 4 tháng trước đó.\n  + D. Khối u vùng mi mắt (Sai): U mi mắt (ung thư biểu mô tế bào đáy, tế bào vảy, u tuyến bã) tiến triển âm ỉ nhiều tháng/năm, loét lâu lành hoặc sùi cứng, không biểu hiện hội chứng nhiễm trùng cấp tính sốt 39°C và sưng tấy đỏ căng mọng điển hình như áp-xe túi lệ."
     },
     {
       "id": "q_10",
@@ -210,14 +210,14 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
       "options": [
         "A. Kháng sinh toàn thân",
         "B. Dẫn lưu mủ túi lệ",
-        "C. Tiếp khẩu???",
+        "C. Tiếp khẩu??",
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh toàn thân + Chích dẫn lưu mủ túi lệ khi áp-xe hóa + Phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp; lưu ý trong giai đoạn cấp tính chỉ thực hiện A và B). (Tổng hợp Case Câu 6: Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp); Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh toàn thân + Chích dẫn lưu mủ túi lệ khi áp-xe hóa + Phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp; lưu ý trong giai đoạn cấp tính chỉ thực hiện A và B).)",
+      "ans": "D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh toàn thân + Chích dẫn lưu mủ túi lệ khi áp-xe hóa + Phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp; lưu ý trong giai đoạn cấp tính chỉ thực hiện A và B).",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp); Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh.",
-      "_e": 1,
-      "stem_id": "case_s312_5_mat_r9"
+      "stem_id": "case_s312_5_mat_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 - Phác đồ xử trí chuẩn Bộ môn Mắt ĐHYHN (Đáp án D - phối hợp theo giai đoạn):\n- Giai đoạn đang viêm cấp tính (sốt 39°C, sưng nóng đỏ đau):\n  + Nội khoa (Phương án A): Dùng kháng sinh toàn thân phổ rộng liều cao (đường uống hoặc đường tiêm tĩnh mạch tùy mức độ nặng, hướng tới cầu khuẩn Gram dương như Cephalosporin thế hệ 1-3 hoặc Amoxicillin-Clavulanate), kết hợp kháng sinh tra mắt tại chỗ, thuốc giảm đau - hạ sốt - chống viêm.\n  + Ngoại khoa cấp cứu tại chỗ (Phương án B): Khi khối viêm đã hóa mủ rõ (mềm, bập bềnh ở trung tâm), tiến hành chích rạch da vùng túi lệ để dẫn lưu mủ ra ngoài, giảm áp lực và tránh vỡ tự nhiên gây sẹo xấu/rò túi lệ.\n  + Chống chỉ định trong giai đoạn cấp: TUYỆT ĐỐI KHÔNG bơm rửa hay thông lệ đạo trong giai đoạn viêm cấp vì niêm mạc đang phù nề mủn nát, bơm thông sẽ làm thủng lệ đạo (tạo đường giả) và đẩy vi khuẩn lan rộng vào mô mềm hốc mắt gây viêm tổ chức hốc mắt hoặc huyết khối xoang hang!\n- Giai đoạn sau khi đã hết viêm cấp (tối thiểu 2 - 4 tuần sau khi hết sưng nóng đỏ đau):\n  + Ngoại khoa triệt căn (Phương án C): Để giải quyết tận gốc nguyên nhân tắc ống lệ - mũi và ngăn ngừa tái phát các đợt viêm cấp, chỉ định phẫu thuật Nối thông túi lệ - mũi (Tiếp khẩu túi lệ - mũi / Dacryocystorhinostomy - DCR) nhằm tạo đường dẫn lưu nước mắt trực tiếp từ túi lệ sang ngách mũi giữa qua cửa sổ xương lệ. (Ở người quá già yếu hoặc túi lệ xơ teo nhỏ không thể tiếp khẩu thì chỉ định phẫu thuật cắt bỏ túi lệ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + Nếu chỉ dùng đơn độc A (kháng sinh) hoặc B (dẫn lưu mủ) mà không xử lý tắc ống lệ - mũi bằng C (phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp) thì bệnh chắc chắn sẽ tái phát nhiều đợt viêm mủ túi lệ cấp."
     },
     {
       "id": "q_11",
@@ -372,10 +372,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Xuất huyết gai thị"
       ],
       "correct_idx": 1,
-      "ans": "Câu 1: B (Lõm gai thị) (Tổng hợp Case Câu 24: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám thị trường, soi góc tiền phòng).)",
+      "ans": "B. Lõm gai thị (chắc là cái này)",
       "hint": "Gợi ý (LEC 4: Nhãn áp + Bệnh lý glocom): Đối chiếu chuẩn kiến thức LEC 4: Nhãn áp + Bệnh lý glocom ĐHYHN. Đáp án chuẩn: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám th.",
-      "_e": 2,
-      "stem_id": "case_s312_5_mat_r18"
+      "stem_id": "case_s312_5_mat_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Phân tích lâm sàng tình huống Glôcôm góc mở nguyên phát (Primary Open-Angle Glaucoma - POAG):\n- Bệnh cảnh lâm sàng rất điển hình của Glôcôm góc mở nguyên phát: Bệnh nhân lớn tuổi (65 tuổi), bệnh tiến triển âm thầm, mạn tính, nhìn mờ từ từ tăng dần (do tổn thương dần các sợi trục thần kinh thị giác), hầu như không đau nhức dữ dội mà chỉ đôi khi có cảm giác căng tức nhẹ thoáng qua ở mắt hoặc cung lông mày khi nhãn áp dao động cao.\nCâu 1 - Hình ảnh soi đáy mắt (Đáp án B - Lõm gai thị / Glaucomatous optic disc cupping):\n- Bình thường đĩa thị (gai thị) màu hồng hào, ranh giới rõ, ở trung tâm có một lõm sinh lý nhỏ với tỷ lệ đường kính lõm đĩa / đường kính đĩa thị (tỷ lệ C/D - Cup/Disc ratio) ≤ 0,3 và cân xứng giữa 2 mắt.\n- Trong bệnh Glôcôm, nhãn áp tăng kéo dài (hoặc thiếu máu đầu thị thần kinh) chèn ép làm chết dần các tế bào hạch võng mạc và sợi trục thần kinh thị giác đi qua lá sàng củng mạc, tạo nên hình ảnh LÕM GAI THỊ (Lõm đĩa thị Glôcôm) với các đặc điểm kinh điển:\n  + Lõm đĩa thị mở rộng và đào sâu (tỷ lệ C/D > 0,4 - 0,6, đặc biệt mở rộng theo chiều dọc do viền thần kinh ở cực trên và cực dưới bị tổn thương sớm nhất theo quy luật ISNT).\n  + Bó mạch máu trung tâm võng mạc bị đẩy dạt về phía mũi.\n  + Các mạch máu khi bò từ đáy lõm sâu lên bờ đĩa thị bị gập góc đột ngột tại bờ đĩa tạo nên dấu hiệu 'gập góc hình lưỡi lê' (Bayoneting sign).\n  + Quầng teo hắc - võng mạc quanh gai thị và xuất huyết hình dằm (Drance hemorrhage) ở bờ đĩa thị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A. Teo gai thị (Optic atrophy): Đĩa thị bạc trắng hoàn toàn như tờ giấy hoặc màu xám tro, bờ rõ hoặc mờ nhưng KHÔNG có hố lõm đào sâu và không có hình ảnh mạch máu gập góc lưỡi lê ở bờ lõm (trừ giai đoạn cuối của Glôcôm vừa lõm toàn bộ C/D = 1,0 vừa bạc màu gọi là teo lõm gai thị Glôcôm).\n  + C. Phù gai thị (Papilledema): Đĩa thị vồng cao lên trên bình diện võng mạc, bờ đĩa thị mờ nhoè, tĩnh mạch giãn to cương tụ kèm xuất huyết quanh gai; gặp trong tăng áp lực nội sọ, bệnh võng mạc tăng huyết áp giai đoạn IV hoặc viêm thị thần kinh.\n  + D. Xuất huyết gai thị: Chỉ là một dấu hiệu đơn lẻ, không phải tổn thương cấu trúc đặc trưng nhất của câu hỏi."
     },
     {
       "id": "q_20",
@@ -390,10 +390,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Thoái hóa hoàng điểm tuổi già"
       ],
       "correct_idx": 0,
-      "ans": "Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát) (Tổng hợp Case Câu 24: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám thị trường, soi góc tiền phòng).)",
+      "ans": "A. Glocom (cái này)",
       "hint": "Gợi ý (LEC 4: Nhãn áp + Bệnh lý glocom): Đối chiếu chuẩn kiến thức LEC 4: Nhãn áp + Bệnh lý glocom ĐHYHN. Đáp án chuẩn: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám th.",
-      "_e": 2,
-      "stem_id": "case_s312_5_mat_r18"
+      "stem_id": "case_s312_5_mat_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Phân tích lâm sàng tình huống Glôcôm góc mở nguyên phát (Primary Open-Angle Glaucoma - POAG):\n- Bệnh cảnh lâm sàng rất điển hình của Glôcôm góc mở nguyên phát: Bệnh nhân lớn tuổi (65 tuổi), bệnh tiến triển âm thầm, mạn tính, nhìn mờ từ từ tăng dần (do tổn thương dần các sợi trục thần kinh thị giác), hầu như không đau nhức dữ dội mà chỉ đôi khi có cảm giác căng tức nhẹ thoáng qua ở mắt hoặc cung lông mày khi nhãn áp dao động cao.\nCâu 2 - Bệnh lý tương ứng (Đáp án A - Glôcôm):\n- Lõm gai thị rộng, sâu kèm đẩy lệch mạch máu về phía mũi là tổn thương thực thể đặc hiệu của bệnh lý đầu thị thần kinh do Glôcôm (Glaucomatous optic neuropathy).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + B. Đục thể thủy tinh: Tổn thương nằm ở thể thủy tinh (bán phần trước) làm mờ môi trường trong suốt, đáy mắt bình thường.\n  + C. Bệnh đái tháo đường: Soi đáy mắt thấy vi phình mạch, xuất huyết chấm/vết, xuất tiết cứng, xuất tiết bông và tân mạch võng mạc, không gây lõm đĩa thị đặc hiệu kiểu Glôcôm.\n- D sai (Thoái hóa hoàng điểm tuổi già): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Glocom (cái này))."
     },
     {
       "id": "q_21",
@@ -408,10 +408,10 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
         "D. Đo nhãn áp, khám thị trường, soi góc tiền phòng"
       ],
       "correct_idx": 3,
-      "ans": "Câu 3: D (Đo nhãn áp, khám thị trường, soi góc tiền phòng). (Tổng hợp Case Câu 24: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám thị trường, soi góc tiền phòng).)",
+      "ans": "D (Đo nhãn áp, khám thị trường, soi góc tiền phòng).",
       "hint": "Gợi ý (LEC 4: Nhãn áp + Bệnh lý glocom): Đối chiếu chuẩn kiến thức LEC 4: Nhãn áp + Bệnh lý glocom ĐHYHN. Đáp án chuẩn: Câu 1: B (Lõm gai thị); Câu 2: A (Glôcôm - cụ thể là Glôcôm góc mở nguyên phát); Câu 3: D (Đo nhãn áp, khám th.",
-      "_e": 2,
-      "stem_id": "case_s312_5_mat_r18"
+      "stem_id": "case_s312_5_mat_r18",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Phân tích lâm sàng tình huống Glôcôm góc mở nguyên phát (Primary Open-Angle Glaucoma - POAG):\n- Bệnh cảnh lâm sàng rất điển hình của Glôcôm góc mở nguyên phát: Bệnh nhân lớn tuổi (65 tuổi), bệnh tiến triển âm thầm, mạn tính, nhìn mờ từ từ tăng dần (do tổn thương dần các sợi trục thần kinh thị giác), hầu như không đau nhức dữ dội mà chỉ đôi khi có cảm giác căng tức nhẹ thoáng qua ở mắt hoặc cung lông mày khi nhãn áp dao động cao.\nCâu 3 - Các thăm khám cần thiết (Đáp án D - Đo nhãn áp, khám thị trường, soi góc tiền phòng):\n- Để chẩn đoán xác định, phân loại hình thái và theo dõi bệnh Glôcôm, bắt buộc phải thực hiện đồng bộ bộ 3 thăm khám chuyên khoa (Tam chứng chẩn đoán Glôcôm cùng với soi đáy mắt):\n  + Đo nhãn áp (Tonometry): Phát hiện tình trạng tăng nhãn áp và biên độ dao động nhãn áp trong ngày.\n  + Khám thị trường (Perimetry): Đánh giá tổn thương chức năng thị giác tương ứng với mức độ lõm gai thị (các tổn thương thị trường đặc trưng của Glôcôm gồm: điểm mù Mariotte mở rộng, ám điểm hình cung Bjerrum, bậc thang phía mũi Rönne, thu hẹp thị trường chu biên phía mũi và giai đoạn cuối chỉ còn thị trường hình ống trung tâm).\n  + Soi góc tiền phòng (Gonioscopy): Dùng kính tiếp xúc có gương (như kính Goldmann) đặt lên giác mạc để quan sát trực tiếp cấu trúc góc tiền phòng (đường Schwalbe, vùng bè, cựa củng mạc, dải thể mi), giúp phân biệt chính xác Glôcôm góc mở (góc tiền phòng mở rộng thấy rõ các cấu trúc) hay Glôcôm góc đóng (chân mống mắt áp sát che lấp vùng bè).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + A, B, C (Đo nhãn áp đơn thuần, khám thị trường đơn thuần, hoặc thử kính): Đều không đầy đủ để chẩn đoán xác định và phân loại cơ chế góc tiền phòng của bệnh Glôcôm."
     },
     {
       "id": "q_22",
@@ -771,7 +771,7 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
       "topic": "Lec 7: Chấn thương",
       "q": "Câu 42 (Câu 36 - Test Uyên). Đây là bệnh lý gì?\n[Hình ảnh lâm sàng câu STT 63 (dòng 64-65): Đám máu đỏ tươi phẳng nằm dưới kết mạc nhãn cầu che lấp củng mạc trắng, giới hạn rõ, không ảnh hưởng giác mạc - Xuất huyết dưới kết mạc]",
       "options": [
-        "A. Glôcôm b. Xuất huyết kết mạc ???",
+        "A. Glôcôm b. Xuất huyết kết mạc ??",
         "B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc - Subconjunctival hemorrhage)",
         "C. Viêm củng mạc d. Đỏ mắt",
         "D. Glôcôm",

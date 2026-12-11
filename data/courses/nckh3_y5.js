@@ -1050,7 +1050,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Dài quá 20 từ để không bị rút gọn",
         "B. Càng nhiều từ khoá để dễ tìm kiếm",
         "C. Ngắn gọn nhưng chứa nội dung liên quan cần tìm",
-        "D. Tiêu đề chung chung?"
+        "D. Tiêu đề chung chung"
       ],
       "correct_idx": 2,
       "ans": "C. Ngắn gọn nhưng chứa nội dung liên quan cần tìm",
@@ -1671,7 +1671,7 @@ COURSE_BANKS_DATA['nckh3_y5'] = {
         "A. Ảnh hưởng của biên tập viên",
         "B. Sự không chắc chắn của kết quả nghiên cứu",
         "C. Khả năng ... công bố nghiên cứu",
-        "D. Sự ảnh hưởng của chọn bài báo...???"
+        "D. Sự ảnh hưởng của chọn bài báo...??"
       ],
       "correct_idx": 2,
       "ans": "C. Khả năng công bố (xuất bản) một nghiên cứu phụ thuộc vào tính chất và chiều hướng của kết quả nghiên cứu (các nghiên cứu có kết quả dương tính/có ý nghĩa thống kê dễ được xuất bản hơn các nghiên cứu có kết quả âm tính)",

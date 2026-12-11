@@ -2,6 +2,25 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.1] - 2026-12-11
+
+### 🧠 Mở rộng Học phần S3.8 Tâm thần học (Y5): +47 Câu Review Đợt 1 YK2 K120 (`221 → 268 Câu`, `33 → 38 Case`)
+- **Nạp mới Phần VII** (`#222`–`#268`, nâng toàn bộ kho câu hỏi lên **21 Học phần • 4.902 Câu • 335 Case Lâm sàng**):
+  - Nguồn **Tâm thần học Đợt 1 YK2 K120** (HMU English Club, LEC 1–LEC 11): Rối loạn nhận thức & Tâm thần người cao tuổi, Rối loạn giấc ngủ, Stress, Rối loạn cảm xúc, Rối loạn tình dục, Tâm thần trẻ em, Nghiện chất, Rối loạn ăn uống, Loạn thần, Rối loạn hành vi.
+  - Tạo **5 chùm Case lâm sàng** mới (`case_s38_tam_than_d1_01` đến `case_s38_tam_than_d1_05`) kèm đầy đủ giải thích đáp án đúng và phân tích lý do sai của cả 3 phương án nhiễu theo Giáo trình ĐHYHN & ICD-10 / DSM-5.
+
+### 🛡️ Sửa Triệt Để Lỗi Rò Rỉ Đáp Án & Giải Thích Gộp Trên Câu Hỏi Thân Chung ( Toàn Hệ Thống )
+- **Xử lý dứt điểm lỗi hiển thị ở `#107`, `#110` và 46 câu thân chung thuộc 19 Case của [`data/courses/s38_tam_than.js`](data/courses/s38_tam_than.js):** Tách riêng từng đáp án (`ans`), từng phần giải thích chuyên môn (`exp`), sửa các phương án dính/nhiễu chéo (`#99`, `#109`, `#111`, `#113`, `#114`, `#133`) và bổ sung phân tích đầy đủ từng phương án sai cho mỗi tiểu câu.
+- **Quét & làm sạch toàn bộ 16 học phần có Case thân chung khác:** Gỡ bỏ hoàn toàn **639 câu** từng chứa chuỗi `(Tổng hợp Case ...)` hoặc danh sách đáp án gộp bằng dấu `|` trong `ans`, tách gọn **515 câu** bị đổ giải thích nhiều tiểu câu, và làm sạch **38 phương án** bị dính nội dung câu hỏi kế tiếp ở `s311_csskbd`, `s312_1_phcn`, `s312_2_lao`, `s312_4_da_lieu`, `s312_8_ptthtm`.
+- **Chặn tái diễn tự động ở cả 2 lớp:**
+  - Bộ kiểm định [`scripts/validate-project.js`](scripts/validate-project.js) chặn cứng rò rỉ đáp án Case, giải thích gộp tiểu câu, phương án dính câu hỏi kế tiếp và kiểm tra đầy đủ phân tích phương án sai trên câu thân chung Tâm thần.
+  - Bộ lọc runtime [`sanitizeSingleQuestionAnswer`](data/courses-bootstrap.js) bảo vệ dữ liệu khi nạp học phần và khi nhập JSON thủ công trong [`js/question-manager.js`](js/question-manager.js).
+
+### 🎨 Giao diện Giới thiệu & Tài liệu Dự án Mới
+- Viết lại hoàn chỉnh [`README.md`](README.md) và tab **Giới thiệu & Hướng dẫn** (`#view-guide` trong [`index.html`](index.html)) với banner vector [`assets/banner-v250.svg`](assets/banner-v250.svg), thẻ đối tượng người học, lộ trình 4 bước tương tác và bộ sưu tập chạm đổi nhanh 8 hình nền Mây Trời.
+
+---
+
 ## [v2.5.0] - 2026-12-11
 
 ### 🎨 Kho Giao diện Đa sắc (10 Theme) & 8 Hình nền Mây Trời Mộng Mơ ([`js/theme-studio.js`](js/theme-studio.js))

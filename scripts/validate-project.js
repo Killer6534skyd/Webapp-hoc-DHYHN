@@ -56,7 +56,11 @@ assert(courseIds.length >= 21, `Số lượng học phần không đủ (hiện 
 
 const OPT_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đáp án gốc|đề gốc bị|phương án câu\s*\d+|bị khuyết|thiếu phương án|bổ sung phương án|hoy đại loại|viêm gì đấy|gì đấy|giữ nguyên đáp án|vẫn giữ nguyên|theo chuẩn bài giảng|dựa trên hệ thống|phương án [A-E]\s*\(|^\s*[A-E]\s*[.)]\s*$|^\s*[A-E]\s*[.)]\s*(?:\.\.\.|…)|(?:…|\.\.\.)\s*do\b|\*\*|^\s*[A-E]\s*[.)]\s*(?:sai vì:|đúng vì:|đối chiếu|lưu ý:|hiệu đính:|câu hỏi gốc|theo bài giảng|xem lại|chọn cái này)|:\)\)|:\(\(|haizz|1 cj đó|k có đáp án)/i;
 const OPT_MERGED_RE = /\s+[B-D]\.\s+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ]/;
+const OPT_GLUED_NEXT_Q_RE = /\s+(?:Câu\s*\d+\s*[:.]|\d{1,2}\.\s+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ])/;
 const STEM_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đề gốc bị|bị khuyết hoàn toàn|câu hỏi phục dựng)/i;
+const ANS_CASE_LEAK_RE = /Tổng hợp Case/i;
+const ANS_MULTI_CAU_RE = /Câu\s*\d+\s*:/gi;
+const EXP_MULTI_SUB_RE = /(?:^|\n)\s*(?:[-•*+]\s*)?(?:\d+\.\s*)?\*{0,2}Câu\s*\d+\b/gi;
 
 let totalQuestions = 0;
 for (const cid of courseIds) {
@@ -69,6 +73,20 @@ for (const cid of courseIds) {
       typeof q.correct_idx === 'number' && q.correct_idx >= 0 && q.correct_idx < q.options.length,
       `Câu hỏi ${q.id} (${cid}) có correct_idx không hợp lệ: ${q.correct_idx}`
     );
+
+    // Chặn rò rỉ đáp án toàn bộ Case trong q.ans (VD: "(Tổng hợp Case ...)" hoặc "Câu 1: ... | Câu 2: ...")
+    const ansStr = String(q.ans || '');
+    assert(!ANS_CASE_LEAK_RE.test(ansStr), `Câu hỏi ${q.id} (${cid}) có q.ans rò rỉ đáp án cả Case ("Tổng hợp Case"): "${ansStr.slice(0, 100)}"`);
+    assert((ansStr.match(ANS_MULTI_CAU_RE) || []).length < 2, `Câu hỏi ${q.id} (${cid}) có q.ans chứa nhiều đáp án Câu khác nhau: "${ansStr.slice(0, 100)}"`);
+    assert(!(ansStr.includes(' | ') && /(?:Câu\s*\d+|Ý\s*\d+)/i.test(ansStr)), `Câu hỏi ${q.id} (${cid}) có q.ans ghép đáp án nhiều ý bằng dấu |: "${ansStr.slice(0, 100)}"`);
+
+    // Chặn giải thích dồn nhiều câu con trong 1 câu hỏi thân chung (stem_id)
+    if (q.stem_id) {
+      const expStr = String(q.exp || '');
+      const multiSubHits = expStr.match(EXP_MULTI_SUB_RE) || [];
+      assert(multiSubHits.length < 2, `Câu hỏi thân chung ${q.id} (${cid}) đang đổ giải thích của nhiều câu con (${multiSubHits.length} mục Câu X) vào cùng 1 câu`);
+    }
+
     const isEssay = q.options.length === 2 && /Câu hỏi tự luận/i.test(String(q.options[1] || ''));
     if (!isEssay) {
       assert(!STEM_META_LEAK_RE.test(q.q), `Câu hỏi ${q.id} (${cid}) chứa nội dung meta/phục dựng trong thân câu hỏi`);
@@ -77,7 +95,9 @@ for (const cid of courseIds) {
         const s = String(opt || '').trim();
         assert(s.length >= 2, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] rỗng`);
         assert(!OPT_META_LEAK_RE.test(s), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị lỗi meta/placeholder: "${s.slice(0, 80)}"`);
-        assert(!OPT_MERGED_RE.test(s.replace(/^[A-E]\s*[.)]\s*/, '')), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính ghép nhiều đáp án: "${s.slice(0, 80)}"`);
+        const optBody = s.replace(/^[A-E]\s*[.)]\s*/, '');
+        assert(!OPT_MERGED_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính ghép nhiều đáp án: "${s.slice(0, 80)}"`);
+        assert(!OPT_GLUED_NEXT_Q_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính nội dung câu hỏi kế tiếp: "${s.slice(0, 80)}"`);
         const opens = (s.match(/\(/g) || []).length;
         const closes = (s.match(/\)/g) || []).length;
         assert(opens === closes, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị cắt cụt ngoặc đơn: "${s.slice(0, 80)}"`);
@@ -85,9 +105,23 @@ for (const cid of courseIds) {
         assert(!seenOpts.has(norm), `Câu hỏi ${q.id} (${cid}) có phương án bị trùng lặp: "${norm.slice(0, 80)}"`);
         seenOpts.add(norm);
       });
+
+      // Đảm bảo các câu hỏi thân chung của học phần Tâm thần (và các bộ chuẩn hóa mới) đều giải thích rõ từng phương án sai
+      if (cid === 's38_tam_than' && q.stem_id && q.options.length >= 3) {
+        const expStr = String(q.exp || '');
+        const wrongIdx = expStr.search(/PHƯƠNG ÁN KHÁC SAI|PHÂN TÍCH.*SAI|PHƯƠNG ÁN SAI|các phương án sai|loại trừ/i);
+        assert(wrongIdx >= 0, `Câu hỏi thân chung ${q.id} (${cid}) thiếu mục phân tích tại sao các phương án khác sai`);
+        const wrongSlice = expStr.slice(wrongIdx);
+        for (let idx = 0; idx < q.options.length; idx++) {
+          if (idx === q.correct_idx) continue;
+          const letter = String.fromCharCode(65 + idx);
+          const hasLetter = new RegExp('(?:^|[\\s\\-•+(*,])' + letter + '(?:\\s*[:(\\.\\-,]|\\s+sai|\\s+và|\\s+là|\\s*\\))', 'm').test(wrongSlice);
+          assert(hasLetter, `Câu hỏi thân chung ${q.id} (${cid}) chưa giải thích tại sao phương án ${letter} sai`);
+        }
+      }
     }
   }
   totalQuestions += c.questions.length;
 }
 
-console.log(`✓ Đã xác thực toàn vẹn ${courseIds.length} học phần với tổng cộng ${totalQuestions} câu hỏi (0 phương án lỗi/phục dựng).`);
+console.log(`✓ Đã xác thực toàn vẹn ${courseIds.length} học phần với tổng cộng ${totalQuestions} câu hỏi (0 rò rỉ đáp án Case, 0 giải thích gộp câu, 0 phương án lỗi).`);

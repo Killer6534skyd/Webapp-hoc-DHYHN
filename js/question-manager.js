@@ -1136,7 +1136,7 @@ function exportMedicalErrataPatch() {
 
   const payload = {
     format: 'HMU_MEDICAL_ERRATA_PATCH_V1',
-    version: '2.5.0',
+    version: '2.5.1',
     exportedAt: new Date().toLocaleString('vi-VN'),
     courseId: activeCourseId,
     courseName: (activeCourseObj && activeCourseObj.shortName) || activeCourseId,
@@ -1320,6 +1320,9 @@ function importQuestionsArray(arr, options) {
       existingNorms.push({ num: 'Mới', id: 'new_' + idx, q: item.q, norm: normalizeQuestionForDedup(item.q) });
     }
     const cIdx = (typeof item.correct_idx === 'number' && item.correct_idx >= 0 && item.correct_idx < item.options.length) ? item.correct_idx : 0;
+    const cleanImportedAns = typeof sanitizeSingleQuestionAnswer === 'function'
+      ? sanitizeSingleQuestionAnswer(item.ans || item.options[cIdx] || '', item.options, cIdx)
+      : (item.ans || item.options[cIdx] || '');
     userProgress.customQuestions.push({
       id: 'q_custom_' + Date.now() + '_' + idx,
       part: item.part || defaultPart,
@@ -1328,9 +1331,9 @@ function importQuestionsArray(arr, options) {
       q: item.q,
       options: item.options,
       correct_idx: cIdx,
-      ans: item.ans || item.options[cIdx] || '',
+      ans: cleanImportedAns,
       hint: item.hint || 'Gợi ý: Đối chiếu Giáo trình Đại học Y Hà Nội & Hướng dẫn Bộ Y tế.',
-      exp: item.exp || ('Đáp án chuẩn: ' + (item.ans || item.options[cIdx])),
+      exp: item.exp || ('Đáp án chuẩn: ' + cleanImportedAns),
       ref_label: item.ref_label || ((activeCourseObj && activeCourseObj.defaultRefLabel) || 'Giáo trình Đại học Y Hà Nội & Bộ Y tế'),
       ref_url: item.ref_url || '',
       is_trap: !!item.is_trap,

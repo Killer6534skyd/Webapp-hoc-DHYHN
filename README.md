@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v250.svg" alt="Banner Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN v2.5.0" width="100%" />
+<img src="assets/banner-v250.svg" alt="Banner Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN v2.5.1" width="100%" />
 
 <br/><br/>
 
@@ -9,10 +9,10 @@
 **Học Y khoa thông minh hơn, nhớ lâu hơn và thư giãn hơn mỗi ngày — mở chạy ngay trên trình duyệt, không cần cài đặt.**
 
 <p>
-  <a href="https://github.com/Killer6534skyd/Webapp-hoc-DHYHN/releases/tag/v2.5.0"><img src="https://img.shields.io/badge/Phiên_bản-v2.5.0_PRO-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="v2.5.0 PRO" /></a>
+  <a href="https://github.com/Killer6534skyd/Webapp-hoc-DHYHN/releases/tag/v2.5.1"><img src="https://img.shields.io/badge/Phiên_bản-v2.5.1_PRO-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="v2.5.1 PRO" /></a>
   <img src="https://img.shields.io/badge/Học_phần-21_Môn_(Y1–Y6)-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="21 Học phần" />
-  <img src="https://img.shields.io/badge/Ngân_hàng-4.855_Câu_hỏi-0284c7?style=for-the-badge" alt="4.855 Câu hỏi" />
-  <img src="https://img.shields.io/badge/Lâm_sàng-330_Chùm_Case-6366f1?style=for-the-badge" alt="330 Case" />
+  <img src="https://img.shields.io/badge/Ngân_hàng-4.902_Câu_hỏi-0284c7?style=for-the-badge" alt="4.902 Câu hỏi" />
+  <img src="https://img.shields.io/badge/Lâm_sàng-335_Chùm_Case-6366f1?style=for-the-badge" alt="335 Case" />
   <img src="https://img.shields.io/badge/Giao_diện-10_Theme_%2B_8_Nền_Mây-ec4899?style=for-the-badge" alt="10 Theme" />
   <img src="https://img.shields.io/badge/Offline_PWA-Chạy_Không_Cần_Mạng-f59e0b?style=for-the-badge" alt="Offline PWA" />
 </p>
@@ -36,7 +36,7 @@ Dù bạn là tân sinh viên Y1 mới làm quen sinh học phân tử, sinh vi�
 | Đối tượng | Bạn nhận được gì ngay khi mở App? |
 | :--- | :--- |
 | 🧬 **Sinh viên Y1 – Y3 (Y học Cơ sở)** | Luyện **2.576+ câu** *S1.2 Nguyên tử – Tế bào, S2.2 Nhiễm trùng – Miễn dịch, Tiêu hóa – Dinh dưỡng, Thần kinh – Hành vi, Sinh dục – Sinh sản* và *Tin học Stata*, kèm giải thích cơ chế & cảnh báo bẫy đề. |
-| 🩺 **Sinh viên Y4 – Y6 & Ôn thi** | Thực chiến **15 chuyên khoa Lâm sàng** (*Ung thư, Truyền nhiễm, Tâm thần, Da liễu, Lao, Dị ứng, TMH, Mắt, RHM, PHCN, GMHS, YHCT...*) với **272 chùm Case bệnh án** chia đôi màn hình + ngăn tra xét nghiệm & liều thuốc. |
+| 🩺 **Sinh viên Y4 – Y6 & Ôn thi** | Thực chiến **15 chuyên khoa Lâm sàng** (*Ung thư, Truyền nhiễm, Tâm thần, Da liễu, Lao, Dị ứng, TMH, Mắt, RHM, PHCN, GMHS, YHCT...*) với **277 chùm Case bệnh án** chia đôi màn hình + ngăn tra xét nghiệm & liều thuốc. |
 | 🦉 **Cú đêm & Nhóm Học cùng nhau** | Đổi **10 bảng màu dịu mắt & 8 nền Mây Trời**, bật tiếng mưa/Pomodoro tập trung, thi đấu **Chế độ Sinh tồn** và chia sẻ gói câu hỏi cho bạn cùng bàn chỉ bằng **mã QR**. |
 | 🧑‍🏫 **Ban cán sự lớp, CLB & Giảng viên** | Nhập đề mới từ **JSON / Prompt AI chuẩn hóa** trong 30 giây, gắn ảnh X-quang / ECG / audio tim phổi trực tiếp và đồng bộ lên Google Drive cho cả nhóm dùng chung. |
 
@@ -65,7 +65,7 @@ Dù bạn là tân sinh viên Y1 mới làm quen sinh học phân tử, sinh vi�
 
 ## 🎨 Bộ Sưu Tập 10 Giao Diện & 8 Hình Nền Mây Trời Mộng Mơ
 
-Không chỉ có **Sáng / Tối**, phiên bản **v2.5.0** mang đến **10 bảng màu chuẩn thẩm mỹ** (*Sáng ĐHYHN, Tối Slate, Giấy Ấm Sepia chống ánh sáng xanh, Xanh Matcha, Lá Sage, Thạch Anh Hồng, Mây Tím Pastel, Cực Quang Biển Sâu, Hoàng Hôn Tím Đậm, Đêm Sao Mộng Mơ*) phối cùng **8 hình nền Mây Trời dịu mắt** (có thanh chỉnh độ mờ nền), **5 font chữ Y khoa chuyên biệt** (*IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math*) và **Chế độ 1 Tay (Thumb Mode)** tối ưu cho màn hình điện thoại:
+Không chỉ có **Sáng / Tối**, phiên bản **v2.5.1** mang đến **10 bảng màu chuẩn thẩm mỹ** (*Sáng ĐHYHN, Tối Slate, Giấy Ấm Sepia chống ánh sáng xanh, Xanh Matcha, Lá Sage, Thạch Anh Hồng, Mây Tím Pastel, Cực Quang Biển Sâu, Hoàng Hôn Tím Đậm, Đêm Sao Mộng Mơ*) phối cùng **8 hình nền Mây Trời dịu mắt** (có thanh chỉnh độ mờ nền), **5 font chữ Y khoa chuyên biệt** (*IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math*) và **Chế độ 1 Tay (Thumb Mode)** tối ưu cho màn hình điện thoại:
 
 | ☁️ Mây Trời Xanh | 💜 Mây Tím Pastel | 🍑 Bình Minh Ấm | 🌅 Hoàng Hôn Hồng |
 | :---: | :---: | :---: | :---: |
@@ -79,7 +79,7 @@ Không chỉ có **Sáng / Tối**, phiên bản **v2.5.0** mang đến **10 b�
 
 ---
 
-## 📚 Kho Học Phần Đồ Sộ (21 Môn • 4.855 Câu • 330 Case)
+## 📚 Kho Học Phần Đồ Sộ (21 Môn • 4.902 Câu • 335 Case)
 
 Tất cả câu hỏi đều được hiệu đính bám sát **Giáo trình Đại học Y Hà Nội & Phác đồ Bộ Y tế**, gắn nhãn phát hiện **câu bẫy (`is_trap`)** và liên kết chùm bệnh án lâm sàng:
 
@@ -88,8 +88,8 @@ Tất cả câu hỏi đều được hiệu đính bám sát **Giáo trình Đ�
 | 🧬 **Năm Y1** | 1 môn | **1.156 câu** | 2 case | `S1.2` Nguyên tử, Phân tử & Tế bào |
 | 🛡️ **Năm Y2** | 1 môn | **429 câu** | 5 case | `S2.2` Nhiễm trùng – Miễn dịch |
 | 🧠 **Năm Y3** | 4 môn | **991 câu** | 51 case | `S2.7` Tiêu hóa - Dinh dưỡng, `S2.8` Thần kinh - Hành vi, `S2.11` Sinh dục - Sinh sản, Tin học ứng dụng (Stata) |
-| 🏥 **Năm Y5** | 15 môn | **2.279 câu** | 272 case | Ung thư, Truyền nhiễm, Tâm thần, Da liễu, Lao, Dị ứng, TMH, Mắt, RHM, PHCN, GMHS, CSSKBD, YHCT, PTTHTM, NCKH3 |
-| **Tổng cộng** | **21 môn** | **4.855 câu** | **330 chùm Case** | **100% có đáp án chuẩn hóa & giải thích chi tiết** |
+| 🏥 **Năm Y5** | 15 môn | **2.326 câu** | 277 case | Ung thư, Truyền nhiễm, Tâm thần, Da liễu, Lao, Dị ứng, TMH, Mắt, RHM, PHCN, GMHS, CSSKBD, YHCT, PTTHTM, NCKH3 |
+| **Tổng cộng** | **21 môn** | **4.902 câu** | **335 chùm Case** | **100% có đáp án chuẩn hóa & giải thích chi tiết** |
 
 <details>
 <summary><b>📋 Xem danh sách chi tiết toàn bộ 21 học phần (nhấn để mở)</b></summary>
@@ -104,7 +104,7 @@ Tất cả câu hỏi đều được hiệu đính bám sát **Giáo trình Đ�
 | 6 | Y3 | Tin học Ứng dụng (Stata) | 210 | 2 |
 | 7 | Y5 | `S3.7 & S3.8` – Ung thư | 344 | 31 |
 | 8 | Y5 | `S3.10` – Truyền nhiễm | 275 | 24 |
-| 9 | Y5 | `S3.8` – Tâm thần | 221 | 33 |
+| 9 | Y5 | `S3.8` – Tâm thần | 268 | 38 |
 | 10 | Y5 | `S3.11` – Chăm sóc sức khỏe ban đầu | 197 | 14 |
 | 11 | Y5 | `S3.12-3` – Dị ứng - Miễn dịch lâm sàng | 176 | 36 |
 | 12 | Y5 | `S3.12-4` – Da liễu | 151 | 23 |
@@ -152,7 +152,7 @@ Dự án tổ chức theo kiến trúc module thuần **HTML / CSS / Vanilla JS*
 # 1. Cài đặt & chạy server phát triển tại http://localhost:3000
 npm start
 
-# 2. Kiểm tra cú pháp JS & toàn vẹn dữ liệu 21 học phần (4.855 câu)
+# 2. Kiểm tra cú pháp JS & toàn vẹn dữ liệu 21 học phần (4.902 câu)
 npm run check
 
 # 3. Đóng gói thành 1 file HTML độc lập chạy hoàn toàn offline (dist/webapp-single.html)
@@ -168,7 +168,7 @@ Webapp-hoc-DHYHN/
 ├── manifest.json / sw.js        # Cấu hình cài đặt PWA & cache chạy Offline
 ├── styles/main.css              # 10 Theme màu, nền Mây Trời & tối ưu in/mobile
 ├── assets/
-│   ├── banner-v250.svg          # Banner Vector giới thiệu hệ thống v2.5.0
+│   ├── banner-v250.svg          # Banner Vector giới thiệu hệ thống v2.5.1
 │   └── themes/                  # 8 hình nền bầu trời mộng mơ độ phân giải tối ưu
 ├── data/
 │   ├── courses-init.js          # Khởi tạo kho học phần & hàm hydrate dữ liệu
@@ -187,5 +187,5 @@ Webapp-hoc-DHYHN/
 
 <div align="center">
   <b>🩺 Chúc bạn ôn tập thật hiệu quả, bứt phá điểm A+ mọi kỳ thi Y khoa!</b><br/>
-  <sub>Phiên bản v2.5.0 • Xây dựng với ❤️ dành cho cộng đồng sinh viên Y khoa ĐHYHN</sub>
+  <sub>Phiên bản v2.5.1 • Xây dựng với ❤️ dành cho cộng đồng sinh viên Y khoa ĐHYHN</sub>
 </div>

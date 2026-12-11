@@ -2318,8 +2318,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 0,
       "ans": "A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
-      "_e": 1,
-      "stem_id": "case_s22_p2_mantoux"
+      "stem_id": "case_s22_p2_mantoux",
+      "exp": "• Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Miễn dịch dịch thể): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)).\n- C sai (Miễn dịch tự nhiên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)).\n- D sai (Miễn dịch thụ động): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV))."
     },
     {
       "id": "q_125",
@@ -2337,8 +2337,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 0,
       "ans": "A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
-      "_e": 1,
-      "stem_id": "case_s22_p2_mantoux"
+      "stem_id": "case_s22_p2_mantoux",
+      "exp": "• Câu 49: Sau 48–72 giờ tiêm PPD, tế bào lympho Th1 (T_DTH) nhận diện kháng nguyên lao trên MHC lớp II của APC, tiết IFN-γ và các lymphokin thu hút Đại thực bào đến tập trung dày đặc tại nơi tiêm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Đại thực bào (ĐTB) + Tế bào lympho Tc (T-CD8)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)).\n- C sai (Bạch cầu đa nhân trung tính + Tế bào lympho Th): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)).\n- D sai (Bạch cầu đa nhân trung tính + Tế bào lympho Tc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH))."
     },
     {
       "id": "q_126",
@@ -2356,8 +2356,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
-      "_e": 1,
-      "stem_id": "case_s22_p2_mantoux"
+      "stem_id": "case_s22_p2_mantoux",
+      "exp": "• Câu 50: Kết quả dương tính sau 72 giờ chứng tỏ cơ thể đã có sẵn trí nhớ miễn dịch tế bào chống lại kháng nguyên lao (do đã từng tiêm vắc-xin BCG hoặc đã từng nhiễm lao).\n\n• Ghi chú hiệu đính:\nĐã khôi phục nguyên văn 3 câu hỏi 48, 49, 50 từ bộ đề gốc (khớp với Câu 42-44 của File 3 và Câu 16-18 của File 1). Đáp án giữ nguyên chuẩn xác.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Chắc chắn đang bị bệnh lao phổi tiến triển): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)).\n- C sai (Hoàn toàn không có nguy cơ mắc lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)).\n- D sai (Bị suy giảm miễn dịch bẩm sinh): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG))."
     },
     {
       "id": "q_127",

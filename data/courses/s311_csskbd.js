@@ -739,15 +739,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 40,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 23: Mô hình bệnh tật",
-      "q": "Câu 40 (Câu 40 - K117 - PHTH). Bệnh nhân đái tháo đường 10 năm, đợt này vào viện vì đột ngột xuất hiện yếu ½ nửa người phải, được chẩn đoán đột quỵ não. Tiền sử bị lao cách đây 10 năm.\n13. Bệnh chính lần này là?\nA. Đái tháo đường\nB. Lao\nC. Cả 2\nD. Đột quỵ não",
+      "q": "Câu 40 (Câu 40 - K117 - PHTH). Bệnh nhân đái tháo đường 10 năm, đợt này vào viện vì đột ngột xuất hiện yếu ½ nửa người phải, được chẩn đoán đột quỵ não. Tiền sử bị lao cách đây 10 năm. Bệnh chính lần này là?",
       "options": [
         "A. Đột quỵ não",
         "B. Đái tháo đường",
         "C. Lao",
-        "D. A và B 14. Bệnh kèm theo là?"
+        "D. Cả đái tháo đường và lao"
       ],
       "correct_idx": 0,
-      "ans": "13: A | 14: A (AA)",
+      "ans": "A. Đột quỵ não",
       "hint": "Gợi ý (Y học gia đình - Lec 23: Mô hình bệnh tật): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 23: Mô hình bệnh tật ĐHYHN. Đáp án chuẩn: 13: A | 14: A (AA).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nVận dụng quy tắc xác định Bệnh chính và Bệnh kèm theo trong bài giảng 'Mô hình bệnh tật' (Lec 23 - ĐHYHN):\n1. Đối với Câu 13 (Bệnh chính lần này): Bệnh nhân vào viện vì triệu chứng thần kinh khu trú cấp tính (yếu 1/2 người phải đột ngột), chẩn đoán xác định cuối đợt và là bệnh lý cấp cứu tiêu tốn nhiều nguồn lực y tế nhất trong đợt nhập viện này là 'Đột quỵ não' -> Chọn A.\n2. Đối với Câu 14 (Bệnh kèm theo): Bệnh nhân có 2 bệnh lý trong hồ sơ là Đái tháo đường 10 năm và Tiền sử Lao cách đây 10 năm.\n- 'Đái tháo đường' là bệnh mạn tính đang tồn tại cùng với Đột quỵ não tại thời điểm nhập viện, trực tiếp ảnh hưởng đến tiên lượng và bắt buộc bác sĩ phải kiểm soát đường huyết tích cực (dùng insulin/thuốc hạ đường huyết, theo dõi đường máu mao mạch) trong suốt quá trình điều trị đột quỵ -> Đái tháo đường chính là 'Bệnh kèm theo' (Chọn A).\n- 'Lao cách đây 10 năm' là bệnh trong tiền sử đã điều trị khỏi, hiện tại không hoạt động và không làm thay đổi phác đồ điều trị đột quỵ não đợt này -> Không được tính là bệnh kèm theo.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 13:\n- B (Đái tháo đường) sai: ĐTĐ là bệnh nền/bệnh kèm theo chứ không phải lý do trực tiếp và tiêu tốn nguồn lực chính của đợt cấp cứu đột quỵ này; B chỉ là bệnh chính nếu bệnh nhân vào viện vì biến chứng cấp của chính ĐTĐ (như nhiễm toan ceton ĐTĐ, hôn mê tăng áp lực thẩm thấu) hoặc đi khám ngoại trú định kỳ để chỉnh liều thuốc ĐTĐ.\n- C (Lao) sai: Lao là tiền sử cách đây 10 năm.\n- D (A và B) sai: Theo quy tắc ICD-10, chỉ chọn 1 Bệnh chính duy nhất cho mỗi đợt điều trị.\n* Ở câu 14:\n- B (Lao) và C (Cả 2) sai: Vì lao đã mắc cách đây 10 năm không ảnh hưởng đến điều trị đợt này (chỉ đúng nếu bệnh nhân đang mắc Lao phổi tiến triển đang dùng thuốc kháng lao song song với điều trị đột quỵ).\n- D (Đột quỵ não) sai: Đột quỵ não là Bệnh chính, không phải Bệnh kèm theo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nMục này là một chùm 2 câu hỏi lâm sàng (câu 13 và câu 14 trong đề gốc K117) cùng dựa trên một tình huống bệnh nhân ĐTĐ 10 năm, tiền sử lao 10 năm, vào viện vì đột quỵ não. ĐÃ SỬA: Giữ nguyên cấu trúc 2 câu hỏi 13 và 14 và trình bày rõ đáp án tương ứng cho từng câu: Câu 13 = A (Đột quỵ não), Câu 14 = A (Đái tháo đường) -> `final_answer`: '13A, 14A' (tương ứng `AA` trong đề gốc). ĐÁP ÁN: VẪN GIỮ NGUYÊN là AA (13: A, 14: A)."
     },
@@ -798,7 +798,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Suy hô hấp"
       ],
       "correct_idx": 0,
-      "ans": "1: A (Tổng hợp Case Câu 43: 1: A | 2: A (AA))",
+      "ans": "A. Bị người yêu cũ ép uống thuốc (Đề khác ghi là Bị tấn công bằng thuốc trừ sâu)",
       "hint": "Gợi ý (Y học gia đình - Lec 24: Mô hình tử vong): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 24: Mô hình tử vong ĐHYHN. Đáp án chuẩn: 1: A | 2: A (AA).",
       "_e": 0,
       "stem_id": "case_s311_csskbd_r46"
@@ -816,7 +816,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bị tấn công bằng thuốc trừ sâu"
       ],
       "correct_idx": 0,
-      "ans": "2: A (AA) (Tổng hợp Case Câu 43: 1: A | 2: A (AA))",
+      "ans": "A. Hôn mê",
       "hint": "Gợi ý (Y học gia đình - Lec 24: Mô hình tử vong): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 24: Mô hình tử vong ĐHYHN. Đáp án chuẩn: 1: A | 2: A (AA).",
       "_e": 0,
       "stem_id": "case_s311_csskbd_r46"
@@ -1533,10 +1533,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thuỷ đậu"
       ],
       "correct_idx": 0,
-      "ans": "1: A (Tổng hợp Case Câu 85: 1: A | 2: A | 3: B (AAB))",
+      "ans": "A. Chốc",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
-      "_e": 1,
-      "stem_id": "case_s311_csskbd_r88"
+      "stem_id": "case_s311_csskbd_r88",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 1 (Chẩn đoán sơ bộ - Chọn A: Chốc): Bệnh nhân nhi 8 tuổi, tổn thương ở vùng da hở (mặt, tay, cổ), khởi phát cấp tính 2 ngày từ các dát đỏ nhanh chóng thành bọng nước nông, nhăn nheo, kích thước ~1cm, rất dễ vỡ để lại vết trợt nông đóng vảy tiết (màu vàng mật ong), xung quanh có quầng đỏ viêm và trẻ không sốt. Đây là bệnh cảnh kinh điển của Bệnh Chốc (Impetigo - thể chốc bọng nước do tụ cầu vàng tiết độc tố Exfoliative toxin gây tách lớp hạt thượng bì).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
     },
     {
       "id": "q_87",
@@ -1551,10 +1551,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bullous Pemphigoid"
       ],
       "correct_idx": 0,
-      "ans": "2: A (Tổng hợp Case Câu 85: 1: A | 2: A | 3: B (AAB))",
+      "ans": "A. Ghẻ",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
-      "_e": 1,
-      "stem_id": "case_s311_csskbd_r88"
+      "stem_id": "case_s311_csskbd_r88",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 2 (Chẩn đoán phân biệt, TRỪ - Chọn A: Ghẻ): Thương tổn cơ bản của bé Nam là các BỌNG NƯỚC (kích thước ~1cm, tức > 5mm) ở vùng mặt, cổ, tay. Do đó cần chẩn đoán phân biệt với các bệnh lý có mụn nước/bọng nước như Thủy đậu, Herpes/Zona, hoặc các bệnh da bọng nước tự miễn (Pemphigus thông thường, Pemphigoid bọng nước). Ngược lại, bệnh Ghẻ đặc trưng bởi các mụn nước nhỏ (1-2 mm) và đường hầm ghẻ ở kẽ ngón tay, nếp lằn chỉ cổ tay, quanh rốn, sinh dục, tuyệt đối KHÔNG gây bọng nước 1cm ở vùng mặt - cổ ở trẻ 8 tuổi -> Không cần chẩn đoán phân biệt với Ghẻ (Chọn A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
     },
     {
       "id": "q_88",
@@ -1569,10 +1569,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Các phương án trên đều không hợp lý"
       ],
       "correct_idx": 1,
-      "ans": "3: B (AAB) (Tổng hợp Case Câu 85: 1: A | 2: A | 3: B (AAB))",
+      "ans": "B. Đắp các dung dịch làm bong vảy tiết, tắm rửa sạch sẽ, bôi kháng sinh tại chỗ, kháng sinh toàn thân trong trường hợp cần thiết",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
-      "_e": 1,
-      "stem_id": "case_s311_csskbd_r88"
+      "stem_id": "case_s311_csskbd_r88",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 3 (Điều trị phù hợp - Chọn B): Nguyên tắc điều trị bệnh Chốc theo giáo trình ĐHYHN là: Vệ sinh tắm rửa sạch sẽ hàng ngày -> Đắp dung dịch sát khuẩn nhẹ (như nước muối sinh lý NaCl 0,9%, thuốc tím pha loãng 1/10.000 hoặc dung dịch Jarish) để làm mềm và bong vảy tiết một cách nhẹ nhàng -> Bôi mỡ/kem kháng sinh tại chỗ (Acid fusidic, Mupirocin) lên tổn thương -> Phối hợp kháng sinh toàn thân trong trường hợp tổn thương lan rộng, nhiều vị trí, có triệu chứng toàn thân hoặc nguy cơ biến chứng (Chọn B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
     },
     {
       "id": "q_89",
@@ -1587,7 +1587,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm da tiếp xúc"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tổng hợp Case Câu 86: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h vào ban đêm))",
+      "ans": "B. Ghẻ",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
       "_e": 2,
       "stem_id": "case_s311_csskbd_r89"
@@ -1605,7 +1605,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm da tiếp xúc"
       ],
       "correct_idx": 0,
-      "ans": "2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) (Tổng hợp Case Câu 86: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h vào ban đêm))",
+      "ans": "A. Chàm da",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
       "_e": 2,
       "stem_id": "case_s311_csskbd_r89"
@@ -1623,7 +1623,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bôi vùng bị tổn thương, sau 4-6h tắm rửa thay quần áo"
       ],
       "correct_idx": 0,
-      "ans": "3. A (hoặc B: lưu thuốc 8-12h/8-14h vào ban đêm) (Tổng hợp Case Câu 86: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h vào ban đêm))",
+      "ans": "A. Bởi toàn thân vào buổi đêm, sau 8-10h tắm rửa thay quần áo",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
       "_e": 2,
       "stem_id": "case_s311_csskbd_r89"
@@ -1726,7 +1726,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Nấm da / Lang ben"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tổng hợp Case Câu 92: 1. B | 2. C | 3. A)",
+      "ans": "B. Phong thể ít vi khuẩn",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
       "_e": 3,
       "stem_id": "case_s311_csskbd_r95"
@@ -1744,7 +1744,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Nấm da / Lang ben"
       ],
       "correct_idx": 2,
-      "ans": "2. C (Tổng hợp Case Câu 92: 1. B | 2. C | 3. A)",
+      "ans": "C. Rifampicin 1 tháng 1 lần, DDS hàng ngày",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
       "_e": 3,
       "stem_id": "case_s311_csskbd_r95"
@@ -1762,7 +1762,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Điều trị 12 tháng, theo dõi 5 năm"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Tổng hợp Case Câu 92: 1. B | 2. C | 3. A)",
+      "ans": "A. Điều trị 6 tháng, theo dõi 3 năm",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
       "_e": 3,
       "stem_id": "case_s311_csskbd_r95"
@@ -1780,7 +1780,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thể MB"
       ],
       "correct_idx": 3,
-      "ans": "1. D (Tổng hợp Case Câu 93: 1. D | 2. A | 3. A)",
+      "ans": "D. Thể MB",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
       "_e": 4,
       "stem_id": "case_s311_csskbd_r96"
@@ -1798,7 +1798,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cất cần"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 93: 1. D | 2. A | 3. A)",
+      "ans": "A. Rạch da",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
       "_e": 4,
       "stem_id": "case_s311_csskbd_r96"
@@ -1816,7 +1816,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Doxycycline"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Tổng hợp Case Câu 93: 1. D | 2. A | 3. A)",
+      "ans": "A. Rifampicin, DDS, Lamprene",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
       "_e": 4,
       "stem_id": "case_s311_csskbd_r96"
@@ -1834,7 +1834,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Có thuốc điều trị đặc hiệu"
       ],
       "correct_idx": 1,
-      "ans": "B (Theo key recall K118: Thời gian ủ bệnh dài) | Lưu ý hiệu đính: Nếu câu A trong đề thật là 'Vi khuẩn có sức đề kháng mạnh ở ngoại cảnh' thì A mới là câu SAI về mặt vi sinh học",
+      "ans": "B. Thời gian ủ bệnh dài",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: B (Theo key recall K118: Thời gian ủ bệnh dài) | Lưu ý hiệu đính: Nếu câu A trong đề thật là 'Vi khuẩn có sức .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Da liễu Đại học Y Hà Nội, bệnh Phong là một bệnh nhiễm trùng mạn tính có tỷ lệ lây nhiễm rất thấp (khó lây, lây ít và tiến triển chậm) do các đặc điểm dịch tễ - vi sinh học đặc thù:\n1. Về miễn dịch học: Trên 90–95% người bình thường có khả năng miễn dịch tự nhiên qua trung gian tế bào bảo vệ cơ thể không mắc bệnh dù có tiếp xúc với M. leprae.\n2. Về nguồn lây: Chỉ có bệnh nhân phong thể nhiều vi khuẩn (MB - đặc biệt là thể u LL, BL) chưa được điều trị mới thải nhiều trực khuẩn qua dịch tiết mũi họng và tổn thương da loét để lây cho người khác; bệnh nhân thể PB hầu như không phải là nguồn lây.\n3. Về tác động của điều trị đặc hiệu: Đa hóa trị liệu (MDT) có Rifampicin diệt tới 99,9% trực khuẩn sống chỉ sau 1 liều đầu tiên (sau vài ngày điều trị bệnh nhân đã hết khả năng lây).\n4. Về vi sinh học và chu kỳ nhân lên: M. leprae có chu kỳ phân chia cực kỳ dài (12–13 ngày mới phân đôi 1 lần, trong khi E. coli là 20 phút và M. tuberculosis là 20 giờ), dẫn đến thời gian ủ bệnh rất dài (trung bình 2–5 năm). Đồng thời, trực khuẩn phong có sức đề kháng RẤT YẾU khi ra ngoài cơ thể (chết nhanh dưới ánh nắng mặt trời, nhiệt độ và thuốc sát khuẩn thông thường).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phân tích phương án A ('Có đề kháng mạnh nhưng có thuốc điều trị đặc hiệu'): Nếu chủ ngữ là 'Cơ thể người tiếp xúc' thì đúng (cơ thể người có sức đề kháng tự nhiên mạnh và bệnh có thuốc đặc hiệu); nhưng nếu chủ ngữ là 'Trực khuẩn phong có sức đề kháng mạnh ở ngoại cảnh' thì đây là phát biểu SAI hoàn toàn (chỉ đúng với trực khuẩn lao M. tuberculosis hoặc vi khuẩn sinh nha bào).\n- Phân tích phương án B ('Thời gian ủ bệnh dài'): Bản thân thời gian ủ bệnh dài giải thích tại sao bệnh khởi phát muộn sau nhiều năm tiếp xúc, chứ không phải là yếu tố triệt tiêu nguồn lây.\n- Phân tích phương án C ('Chỉ có thể MB mới lây lan') và D ('Có thuốc điều trị đặc hiệu'): Đều là các mệnh đề ĐÚNG giải thích vì sao nguồn lây bệnh phong trong cộng đồng bị thu hẹp và nhanh chóng bị cắt đứt khi dùng Rifampicin.",
       "is_trap": true,
@@ -1955,7 +1955,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Phong"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Tổng hợp Case Câu 101: 1. A | 2. D | 3. A)",
+      "ans": "A. Giang mai",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
       "_e": 5,
       "stem_id": "case_s311_csskbd_r104"
@@ -1973,7 +1973,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Nhuộm"
       ],
       "correct_idx": 3,
-      "ans": "2. D (Tổng hợp Case Câu 101: 1. A | 2. D | 3. A)",
+      "ans": "D. Nhuộm",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
       "_e": 5,
       "stem_id": "case_s311_csskbd_r104"
@@ -1991,7 +1991,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Azithromycin"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Tổng hợp Case Câu 101: 1. A | 2. D | 3. A)",
+      "ans": "A. Benzathine penicillin G 2,4 triệu UI tiêm bắp sâu liều duy nhất",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
       "_e": 5,
       "stem_id": "case_s311_csskbd_r104"
@@ -2009,7 +2009,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tổng phân tích nước tiểu"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tổng hợp Case Câu 102: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị Lậu kèm Chlamydia))",
+      "ans": "B. Nhuộm gram dịch niệu đạo",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
       "_e": 6,
       "stem_id": "case_s311_csskbd_r105"
@@ -2027,7 +2027,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Trùng roi"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 102: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị Lậu kèm Chlamydia))",
+      "ans": "A. Lậu",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
       "_e": 6,
       "stem_id": "case_s311_csskbd_r105"
@@ -2045,7 +2045,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tetracycline + Ceftriaxone"
       ],
       "correct_idx": 1,
-      "ans": "3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị Lậu kèm Chlamydia) (Tổng hợp Case Câu 102: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị Lậu kèm Chlamydia))",
+      "ans": "B. Cefixime + Azithromycin",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
       "_e": 6,
       "stem_id": "case_s311_csskbd_r105"
@@ -2080,7 +2080,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Theo dõi tại trạm y tế xã 1 đêm, ngày sau nếu không đỡ thì chuyển lên"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tổng hợp Case Câu 104: 1. B | 2. A)",
+      "ans": "B. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. B | 2. A.",
       "_e": 7,
       "stem_id": "case_s311_csskbd_r107"
@@ -2098,7 +2098,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đến ngay cơ sở y tế, không chữa mẹo"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 104: 1. B | 2. A)",
+      "ans": "A. Không ăn cá",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. B | 2. A.",
       "_e": 7,
       "stem_id": "case_s311_csskbd_r107"
@@ -2116,7 +2116,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Vị trí đau"
       ],
       "correct_idx": 3,
-      "ans": "1. D (Tổng hợp Case Câu 105: 1. D | 2. B | 3. A)",
+      "ans": "D. Vị trí đau",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
       "_e": 8,
       "stem_id": "case_s311_csskbd_r108"
@@ -2134,7 +2134,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Áp xe thành sau họng"
       ],
       "correct_idx": 1,
-      "ans": "2. B (Tổng hợp Case Câu 105: 1. D | 2. B | 3. A)",
+      "ans": "B. Dị vật thực quản cổ",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
       "_e": 8,
       "stem_id": "case_s311_csskbd_r108"
@@ -2152,7 +2152,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Theo dõi ở tuyến xã"
       ],
       "correct_idx": 0,
-      "ans": "3. A (Tổng hợp Case Câu 105: 1. D | 2. B | 3. A)",
+      "ans": "A. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
       "_e": 8,
       "stem_id": "case_s311_csskbd_r108"
@@ -2170,7 +2170,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xét nghiệm công thức máu"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Tổng hợp Case Câu 106: 1. A | 2. A | 3. D)",
+      "ans": "A. Nghe phổi",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
       "_e": 9,
       "is_trap": true,
@@ -2190,7 +2190,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đè họng amidan"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 106: 1. A | 2. A | 3. D)",
+      "ans": "A. Khám phổi",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
       "_e": 9,
       "is_trap": true,
@@ -2210,7 +2210,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thở rít thì thở ra"
       ],
       "correct_idx": 3,
-      "ans": "3. D (Tổng hợp Case Câu 106: 1. A | 2. A | 3. D)",
+      "ans": "D. Thở rít thì thở ra",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
       "_e": 9,
       "is_trap": true,
@@ -2230,7 +2230,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "3. D (Tổng hợp Case Câu 106: 1. A | 2. A | 3. D)",
+      "ans": "D. Cả ba đáp án trên",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
       "_e": 9,
       "is_trap": true,
@@ -2250,7 +2250,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Nghe tiếng rít khi thở ra"
       ],
       "correct_idx": 1,
-      "ans": "1. B (Tổng hợp Case Câu 107: 1. B | 2. D)",
+      "ans": "B. Rì rào phế nang tăng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. B | 2. D.",
       "_e": 10,
       "stem_id": "case_s311_csskbd_r110"
@@ -2268,7 +2268,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. 1 trong 3 hình ảnh trên"
       ],
       "correct_idx": 3,
-      "ans": "2. D (Tổng hợp Case Câu 107: 1. B | 2. D)",
+      "ans": "D. 1 trong 3 hình ảnh trên",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. B | 2. D.",
       "_e": 10,
       "stem_id": "case_s311_csskbd_r110"
@@ -2286,7 +2286,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cơn hen phế quản cấp"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Tổng hợp Case Câu 108: 1. A | 2. A | 3. C)",
+      "ans": "A. Dị vật đường thở",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
       "_e": 11,
       "stem_id": "case_s311_csskbd_r111"
@@ -2304,7 +2304,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Chụp CT sọ não"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 108: 1. A | 2. A | 3. C)",
+      "ans": "A. X-quang ngực thẳng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
       "_e": 11,
       "stem_id": "case_s311_csskbd_r111"
@@ -2322,7 +2322,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Kê đơn thuốc giãn phế quản"
       ],
       "correct_idx": 2,
-      "ans": "3. C (Tổng hợp Case Câu 108: 1. A | 2. A | 3. C)",
+      "ans": "C. Nhập viện soi phế quản",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
       "_e": 11,
       "stem_id": "case_s311_csskbd_r111"
@@ -2808,7 +2808,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Sâu răng 1.1, 2.1 (Có đề ghi là viêm lợi)"
       ],
       "correct_idx": 0,
-      "ans": "1. A (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "A. Viêm lợi mạn tính răng 1.1, 2.1",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2828,7 +2828,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xét nghiệm nước tiểu"
       ],
       "correct_idx": 2,
-      "ans": "2. C (X-quang) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "C. Xquang",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2848,7 +2848,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. X-quang mặt thẳng"
       ],
       "correct_idx": 0,
-      "ans": "3. A (X-quang cận chóp) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "A. X-quang cận chóp",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2868,7 +2868,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xquang mặt thẳng"
       ],
       "correct_idx": 0,
-      "ans": "4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "A. Xquang cận chóp",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2888,7 +2888,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Phẫu thuật lật mảng lợi điều trị túi"
       ],
       "correct_idx": 0,
-      "ans": "4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "A. Lấy cao răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2908,7 +2908,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. b+c"
       ],
       "correct_idx": 0,
-      "ans": "4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng) (Tổng hợp Case Câu 136: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng))",
+      "ans": "A. a+c",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
       "_e": 12,
       "is_trap": true,
@@ -2943,8 +2943,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Giãn DC nha chu",
         "B. Đo KT vùng giáp cement đến mào đỉnh xương ổ răng",
-        "C. Thay đổi hình dáng ???",
-        "D. Xuất hiện mào đỉnh ?"
+        "C. Thay đổi hình dáng ??",
+        "D. Xuất hiện mào đỉnh"
       ],
       "correct_idx": 3,
       "ans": "D. Xuất hiện mào đỉnh xương ổ răng (Lưu ý: Nếu câu D trong đề gốc là một dấu hiệu đúng như 'Tiêu xương vùng chẽ chân răng' thì đáp án NGOẠI TRỪ khi hỏi riêng về xương ổ răng là A - Giãn dây chằng nha chu)",
@@ -2961,7 +2961,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Xảy ở các răng đối xứng 2 cung hàm",
         "B. Tăng nhạy cảm do hở lợi và mòn ximent",
         "C. Tổn thương ổ răng là từ cổ gp -> mào đỉnh",
-        "D. Hẹp lợi ???"
+        "D. Hẹp lợi ??"
       ],
       "correct_idx": 2,
       "ans": "C. Tổn thương tiêu xương ổ răng được đo từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (Hoặc B. Tăng nhạy cảm răng do tụt lợi và mòn xê măng nếu câu C trong đề gốc ghi sai mốc giải phẫu)",
@@ -3306,7 +3306,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. SpO2 91-95% (Đề khác: nhịp thở 22l/p)"
       ],
       "correct_idx": 2,
-      "ans": "1. C (Tổng hợp Case Câu 159: 1. C | 2. A)",
+      "ans": "C. Mạch đảo > 25 mmHg",
       "hint": "Gợi ý (Dị ứng - Lec 12: Cơn hen phế quản): Đối chiếu chuẩn kiến thức Dị ứng - Lec 12: Cơn hen phế quản ĐHYHN. Đáp án chuẩn: 1. C | 2. A.",
       "_e": 13,
       "stem_id": "case_s311_csskbd_r162"
@@ -3324,7 +3324,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Ngừng hoàn toàn thuốc điều trị duy trì ngay lập tức"
       ],
       "correct_idx": 0,
-      "ans": "2. A (Tổng hợp Case Câu 159: 1. C | 2. A)",
+      "ans": "A. Duy trì và xem xét hạ bậc",
       "hint": "Gợi ý (Dị ứng - Lec 12: Cơn hen phế quản): Đối chiếu chuẩn kiến thức Dị ứng - Lec 12: Cơn hen phế quản ĐHYHN. Đáp án chuẩn: 1. C | 2. A.",
       "_e": 13,
       "stem_id": "case_s311_csskbd_r162"

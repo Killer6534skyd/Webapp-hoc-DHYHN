@@ -1,4 +1,4 @@
-const CACHE_NAME = 'webapp-hoc-dhyhn-v2.5.0';
+const CACHE_NAME = 'webapp-hoc-dhyhn-v2.5.1';
 const CORE_ASSETS = [
   './',
   './index.html',

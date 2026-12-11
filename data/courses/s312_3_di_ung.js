@@ -142,10 +142,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. IV"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 6: 1A, 2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp'))",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp').",
-      "_e": 0,
-      "stem_id": "case_s312_3_di_ung_r9"
+      "stem_id": "case_s312_3_di_ung_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích Câu 6.1 (Đáp án A - Phản vệ độ I):\n- Theo Thông tư 51/2017/TT-BYT của Bộ Y tế và Giáo trình ĐHYHN, phân độ phản vệ gồm 4 mức độ:\n  + Độ I (Nhẹ): Chỉ có các triệu chứng ở da, tổ chức dưới da và niêm mạc như mày đay, ngứa, phù mạch.\n  + Độ II (Nặng): Có từ >= 2 cơ quan biểu hiện trở lên (Da/niêm mạc kèm theo Hô hấp mức độ vừa, hoặc Tiêu hóa, hoặc Tim mạch như nhịp tim nhanh, HA tăng/giảm nhẹ).\n  + Độ III (Nguy kịch): Biểu hiện ở đường thở (thở rít thanh quản, phù thanh quản), hô hấp nặng (khó thở nhanh, tím tái, SpO2 < 90%), tuần hoàn (sốc, tụt huyết áp, mạch nhanh nhỏ) hoặc rối loạn ý thức.\n  + Độ IV: Ngừng tuần hoàn, ngừng hô hấp.\n- Bệnh nhân này sau tiêm thuốc cản quang chỉ xuất hiện ban đỏ và ngứa trên da, không khó thở, không đau bụng, dấu hiệu sinh tồn hoàn toàn ổn định -> Chẩn đoán xác định: Phản vệ độ I.\n2. Giải thích Câu 6.2 (Đáp án B - Thuốc cản quang không ion hóa / áp lực thẩm thấu thấp):\n- Thuốc cản quang chứa iod cổ điển thuộc nhóm ion hóa, áp lực thẩm thấu cao (High-osmolar contrast media - HOCM, khoảng 1400–1800 mOsm/kg H2O, gấp 5–6 lần huyết tương, ví dụ Diatrizoate/Urografin) có tỷ lệ gây phản ứng phản vệ/giả phản vệ rất cao (5–12%).\n- Thuốc cản quang thế hệ mới thuộc nhóm KHÔNG ION HÓA (non-ionic) có áp lực thẩm thấu thấp (LOCM, như Iohexol, Iopamidol, Iopromide: 600–850 mOsm/kg) hoặc đồng thẩm thấu (IOCM, như Iodixanol: 290 mOsm/kg) ít làm biến đổi màng tế bào mast và ít hoạt hóa bổ thể hơn hẳn, giúp giảm tỷ lệ phản ứng tức thì xuống dưới 0,7–1,5%.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Độ II) đúng khi có thêm khó thở, khò khè nhẹ, đau bụng quặn, nôn hoặc nhịp tim nhanh; C (Độ III) đúng khi có tụt huyết áp (HATT < 90 mmHg), SpO2 < 90%, thở rít thanh quản hoặc lơ mơ; D (Độ IV) đúng khi ngừng tuần hoàn - hô hấp."
     },
     {
       "id": "q_7",
@@ -160,10 +160,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. A+B"
       ],
       "correct_idx": 1,
-      "ans": "2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp') (Tổng hợp Case Câu 6: 1A, 2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp'))",
+      "ans": "2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp')",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2B (hoặc 2D nếu phương án A ghi rõ là 'Thuốc cản quang áp lực thẩm thấu thấp').",
-      "_e": 0,
-      "stem_id": "case_s312_3_di_ung_r9"
+      "stem_id": "case_s312_3_di_ung_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích Câu 6.1 (Đáp án A - Phản vệ độ I):\n- Theo Thông tư 51/2017/TT-BYT của Bộ Y tế và Giáo trình ĐHYHN, phân độ phản vệ gồm 4 mức độ:\n  + Độ I (Nhẹ): Chỉ có các triệu chứng ở da, tổ chức dưới da và niêm mạc như mày đay, ngứa, phù mạch.\n  + Độ II (Nặng): Có từ >= 2 cơ quan biểu hiện trở lên (Da/niêm mạc kèm theo Hô hấp mức độ vừa, hoặc Tiêu hóa, hoặc Tim mạch như nhịp tim nhanh, HA tăng/giảm nhẹ).\n  + Độ III (Nguy kịch): Biểu hiện ở đường thở (thở rít thanh quản, phù thanh quản), hô hấp nặng (khó thở nhanh, tím tái, SpO2 < 90%), tuần hoàn (sốc, tụt huyết áp, mạch nhanh nhỏ) hoặc rối loạn ý thức.\n  + Độ IV: Ngừng tuần hoàn, ngừng hô hấp.\n- Bệnh nhân này sau tiêm thuốc cản quang chỉ xuất hiện ban đỏ và ngứa trên da, không khó thở, không đau bụng, dấu hiệu sinh tồn hoàn toàn ổn định -> Chẩn đoán xác định: Phản vệ độ I.\n2. Giải thích Câu 6.2 (Đáp án B - Thuốc cản quang không ion hóa / áp lực thẩm thấu thấp):\n- Thuốc cản quang chứa iod cổ điển thuộc nhóm ion hóa, áp lực thẩm thấu cao (High-osmolar contrast media - HOCM, khoảng 1400–1800 mOsm/kg H2O, gấp 5–6 lần huyết tương, ví dụ Diatrizoate/Urografin) có tỷ lệ gây phản ứng phản vệ/giả phản vệ rất cao (5–12%).\n- Thuốc cản quang thế hệ mới thuộc nhóm KHÔNG ION HÓA (non-ionic) có áp lực thẩm thấu thấp (LOCM, như Iohexol, Iopamidol, Iopromide: 600–850 mOsm/kg) hoặc đồng thẩm thấu (IOCM, như Iodixanol: 290 mOsm/kg) ít làm biến đổi màng tế bào mast và ít hoạt hóa bổ thể hơn hẳn, giúp giảm tỷ lệ phản ứng tức thì xuống dưới 0,7–1,5%.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: C (Thuốc cản quang ion hóa) là nhóm có nguy cơ gây phản vệ/giả phản vệ CAO NHẤT. A (nếu ghi là áp lực thẩm thấu cao) cũng là nhóm nguy cơ cao nhất; chỉ khi A ghi rõ 'áp lực thẩm thấu thấp' thì cả A và B đều đúng (chọn D)."
     },
     {
       "id": "q_8",
@@ -178,10 +178,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Viêm da tiếp xúc"
       ],
       "correct_idx": 1,
-      "ans": "1B (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "ans": "1B",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 7.1 - Chẩn đoán Phản vệ (Độ III) (Đáp án B):\n- Bệnh nhân khởi phát cấp tính (20 phút sau tiêm thuốc cản quang) với tổn thương đa cơ quan: Da (mày đay) + Tuần hoàn (tụt huyết áp 80/50 mmHg, mạch nhanh 100 chu kỳ/phút) + Hô hấp (suy hô hấp giảm oxy máu nặng SpO2 89% < 90%). Đây là bệnh cảnh điển hình của Phản vệ độ III theo Thông tư 51/2017/TT-BYT.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A (Mày đay đơn thuần) sai vì bệnh nhân đã có tụt huyết áp (80/50 mmHg) và suy hô hấp (SpO2 89%); C (Dị ứng thuốc chậm) sai vì khởi phát chỉ sau 20 phút (type nhanh).\n- D sai (Viêm da tiếp xúc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phản vệ)."
     },
     {
       "id": "q_9",
@@ -196,10 +196,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Không rõ cơ chế"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 7.2 - Cơ chế phản vệ/giả phản vệ của thuốc cản quang chứa iod (Đáp án A):\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phản ứng quá mẫn tức thì với thuốc cản quang chứa iod (Iodinated Contrast Media - ICM) chủ yếu xảy ra theo cơ chế GIẢ PHẢN VỆ (Anaphylactoid / Non-IgE-mediated anaphylaxis, chiếm khoảng 90%):\n  + Tác động trực tiếp của phân tử thuốc cản quang (do tính ưu trương/áp lực thẩm thấu cao và cấu trúc hóa học ion hóa) lên màng tế bào mast và basophil (hoặc thông qua thụ thể MRGPRX2), làm mất ổn định màng và gây degranulation giải phóng trực tiếp Histamin, Tryptase mà KHÔNG cần có kháng thể IgE đặc hiệu (do đó có thể xảy ra ngay ở lần đầu tiên tiêm thuốc cản quang).\n  + Ngoài ra còn có sự hoạt hóa hệ thống bổ thể theo con đường tắt (alternative pathway) tạo các phản vệ tố C3a, C5a và hoạt hóa hệ thống tiếp xúc kinin - kallikrein tạo Bradykinin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (Trung gian IgE) sai khi hỏi cơ chế phổ biến nhất của thuốc cản quang nói chung, nhưng B sẽ ĐÚNG với các dị nguyên phân tử hoàn chỉnh hoặc hapten cổ điển như kháng sinh nhóm Beta-lactam (Penicillin, Ceftriaxone), nọc ong, dị ứng thức ăn (lạc, hải sản), hoặc một tỷ lệ nhỏ phản vệ thực sự với thuốc cản quang không ion hóa có test da (+); C (Gây độc tế bào - Týp II) đúng trong thiếu máu tan máu tự miễn do thuốc (Methyldopa, Penicillin liều cao).\n- D sai (Không rõ cơ chế): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Giải phóng trực tiếp Histamin)."
     },
     {
       "id": "q_10",
@@ -214,10 +214,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả Đề khác: anh chị chọn A D A"
       ],
       "correct_idx": 1,
-      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A) (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A)",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 7.3 / 8.1 / 8.2 - Phân loại nguy cơ theo bản chất hóa lý:\n- Nhóm nguy cơ CAO NHẤT: Thuốc cản quang dạng monome ION HÓA, ÁP LỰC THẨM THẤU CAO (HOCM, ví dụ Diatrizoate/Visotrat/Urografin).\n- Nhóm ÍT nguy cơ nhất (an toàn hơn): Thuốc cản quang KHÔNG ION HÓA, ÁP LỰC THẨM THẤU THẤP (LOCM) hoặc đồng thẩm thấu (IOCM).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Thuốc cản quang không ion hóa và áp lực thẩm thấu thấp là đáp án ĐÚNG cho câu hỏi 'Thuốc cản quang nào ÍT gây phản vệ nhất'.\n- A sai (Thuốc cản quang áp lực thẩm thấu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang ion hóa).\n- C sai (Thuốc cản quang không ion hóa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang ion hóa).\n- D sai (Tất cả Đề khác: anh chị chọn A D A): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang ion hóa)."
     },
     {
       "id": "q_11",
@@ -234,8 +234,8 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "correct_idx": 0,
       "ans": "A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin (cơ chế giả phản vệ chiếm > 85–90%)",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phản ứng quá mẫn tức thì với thuốc cản quang chứa iod (Iodinated Contrast Media - ICM) chủ yếu xảy ra theo cơ chế GIẢ PHẢN VỆ (Anaphylactoid / Non-IgE-mediated anaphylaxis, chiếm khoảng 90%):\n  + Tác động trực tiếp của phân tử thuốc cản quang (do tính ưu trương/áp lực thẩm thấu cao và cấu trúc hóa học ion hóa) lên màng tế bào mast và basophil (hoặc thông qua thụ thể MRGPRX2), làm mất ổn định màng và gây degranulation giải phóng trực tiếp Histamin, Tryptase mà KHÔNG cần có kháng thể IgE đặc hiệu (do đó có thể xảy ra ngay ở lần đầu tiên tiêm thuốc cản quang).\n  + Ngoài ra còn có sự hoạt hóa hệ thống bổ thể theo con đường tắt (alternative pathway) tạo các phản vệ tố C3a, C5a và hoạt hóa hệ thống tiếp xúc kinin - kallikrein tạo Bradykinin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Thông qua IgE): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin).\n- C sai (Gây độc tế bào): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin).\n- D sai (Phức hợp miễn dịch (typ III)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hoạt hóa tế bào mast giải phóng trực tiếp histamin)."
     },
     {
       "id": "q_12",
@@ -250,10 +250,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả B và C."
       ],
       "correct_idx": 1,
-      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A) (Tổng hợp Case Câu 7: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A))",
+      "ans": "3B (Biến thể 8.1: D; Biến thể 8.2: A)",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phản ứng quá mẫn tức thì với thuốc cản quang chứa iod (Iodinated Contrast Media - ICM) chủ yếu xảy ra theo cơ chế GIẢ PHẢN VỆ (Anaphylactoid / Non-IgE-mediated anaphylaxis, chiếm khoảng 90%):\n  + Tác động trực tiếp của phân tử thuốc cản quang (do tính ưu trương/áp lực thẩm thấu cao và cấu trúc hóa học ion hóa) lên màng tế bào mast và basophil (hoặc thông qua thụ thể MRGPRX2), làm mất ổn định màng và gây degranulation giải phóng trực tiếp Histamin, Tryptase mà KHÔNG cần có kháng thể IgE đặc hiệu (do đó có thể xảy ra ngay ở lần đầu tiên tiêm thuốc cản quang).\n  + Ngoài ra còn có sự hoạt hóa hệ thống bổ thể theo con đường tắt (alternative pathway) tạo các phản vệ tố C3a, C5a và hoạt hóa hệ thống tiếp xúc kinin - kallikrein tạo Bradykinin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (ion hóa.): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Không ion hóa.).\n- C sai (Áp lực thẩm thấu thấp.): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Không ion hóa.).\n- D sai (Cả B và C.): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Không ion hóa.)."
     },
     {
       "id": "q_13",
@@ -270,8 +270,8 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
       "correct_idx": 0,
       "ans": "A. Ion hóa, áp lực thẩm thấu cao",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2A, 3B (Biến thể 8.1: D; Biến thể 8.2: A).",
-      "_e": 1,
-      "stem_id": "case_s312_3_di_ung_r10"
+      "stem_id": "case_s312_3_di_ung_r10",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phản ứng quá mẫn tức thì với thuốc cản quang chứa iod (Iodinated Contrast Media - ICM) chủ yếu xảy ra theo cơ chế GIẢ PHẢN VỆ (Anaphylactoid / Non-IgE-mediated anaphylaxis, chiếm khoảng 90%):\n  + Tác động trực tiếp của phân tử thuốc cản quang (do tính ưu trương/áp lực thẩm thấu cao và cấu trúc hóa học ion hóa) lên màng tế bào mast và basophil (hoặc thông qua thụ thể MRGPRX2), làm mất ổn định màng và gây degranulation giải phóng trực tiếp Histamin, Tryptase mà KHÔNG cần có kháng thể IgE đặc hiệu (do đó có thể xảy ra ngay ở lần đầu tiên tiêm thuốc cản quang).\n  + Ngoài ra còn có sự hoạt hóa hệ thống bổ thể theo con đường tắt (alternative pathway) tạo các phản vệ tố C3a, C5a và hoạt hóa hệ thống tiếp xúc kinin - kallikrein tạo Bradykinin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Không ion hóa, áp lực thẩm thấu thấp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ion hóa, áp lực thẩm thấu cao).\n- C sai (Không ion hóa, đẳng trương): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ion hóa, áp lực thẩm thấu cao).\n- D sai (Thuốc cản quang từ gadolinium đẳng trương): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ion hóa, áp lực thẩm thấu cao)."
     },
     {
       "id": "q_14",
@@ -286,10 +286,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Có ý nghĩa để áp dụng vào tryptase có khả năng liên quan đến phản vệ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 8: 1A, 2B)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2B.",
-      "_e": 2,
-      "stem_id": "case_s312_3_di_ung_r11"
+      "stem_id": "case_s312_3_di_ung_r11",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 14.1 (Đáp án A - Phản vệ độ I):\n- Sau tiêm thuốc cản quang 20 phút (chụp mạch vành), bệnh nhân chỉ có triệu chứng khu trú tại da và niêm mạc (nổi ban đỏ, sẩn phù mày đay), hoàn toàn không có triệu chứng hô hấp (không khó thở, không khò khè, không thở rít), không có triệu chứng tiêu hóa (không đau bụng, không nôn) và huyết động ổn định (mạch 90 lần/phút, HA 120/80 mmHg).\n- Theo Thông tư 51/2017/TT-BYT: Tổn thương chỉ khu trú ở da, tổ chức dưới da và niêm mạc được phân loại là Phản vệ độ I.\n- Xử trí Phản vệ độ I: Ngừng ngay tiếp xúc thuốc cản quang, sử dụng kháng histamin H1 (Diphenhydramin 10–50mg hoặc Methylprednisolon uống/tiêm tùy mức độ lan rộng) và theo dõi sát tối thiểu 24 giờ đề phòng chuyển độ II–III.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Độ II), C (Độ III), D (Độ IV) đều sai vì bệnh nhân chưa có tổn thương cơ quan thứ hai (hô hấp, tiêu hóa, tim mạch). Nếu bệnh nhân thực sự có 'thở rít thanh quản' thì sẽ phải phân loại là Phản vệ độ III (nguy kịch đường thở)."
     },
     {
       "id": "q_15",
@@ -304,10 +304,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Độ 4"
       ],
       "correct_idx": 1,
-      "ans": "2B (Tổng hợp Case Câu 8: 1A, 2B)",
+      "ans": "2B",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2B.",
-      "_e": 2,
-      "stem_id": "case_s312_3_di_ung_r11"
+      "stem_id": "case_s312_3_di_ung_r11",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 14.2 (Đáp án B - Thuốc cản quang không ion hóa):\n- Ở đề này, phương án A ghi rõ 'Thuốc cản quang áp lực thẩm thấu cao' (HOCM) là yếu tố làm TĂNG nguy cơ giải phóng histamin trực tiếp từ tế bào mast.\n- Do đó, chỉ có phương án B ('Thuốc cản quang không ion hóa' - non-ionic contrast media) là loại thuốc cản quang ít gây phản vệ/giả phản vệ trên lâm sàng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Áp lực thẩm thấu cao) và C (Ion hóa) đều sai vì đây là hai đặc tính làm tăng mạnh tỷ lệ hoạt hóa trực tiếp tế bào mast và hệ thống bổ thể (tỷ lệ phản ứng 5–12% so với 1–2% ở nhóm không ion hóa, áp lực thẩm thấu thấp). Phương án D sai vì chứa A."
     },
     {
       "id": "q_16",
@@ -322,10 +322,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A và B"
       ],
       "correct_idx": 1,
-      "ans": "2B (Tổng hợp Case Câu 8: 1A, 2B)",
+      "ans": "2B",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2B.",
-      "_e": 2,
-      "stem_id": "case_s312_3_di_ung_r11"
+      "stem_id": "case_s312_3_di_ung_r11",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Ở đề này, phương án A ghi rõ 'Thuốc cản quang áp lực thẩm thấu cao' (HOCM) là yếu tố làm TĂNG nguy cơ giải phóng histamin trực tiếp từ tế bào mast.\n- Do đó, chỉ có phương án B ('Thuốc cản quang không ion hóa' - non-ionic contrast media) là loại thuốc cản quang ít gây phản vệ/giả phản vệ trên lâm sàng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Thuốc cản quang áp lực thẩm thấu cao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang không ion hóa).\n- C sai (Thuốc cản quang ion hóa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang không ion hóa).\n- D sai (Cả A và B): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thuốc cản quang không ion hóa)."
     },
     {
       "id": "q_17",
@@ -340,10 +340,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hồng ban đa dạng"
       ],
       "correct_idx": 1,
-      "ans": "1B (Tổng hợp Case Câu 9: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng))",
+      "ans": "1B",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng).",
-      "_e": 3,
-      "stem_id": "case_s312_3_di_ung_r12"
+      "stem_id": "case_s312_3_di_ung_r12",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2.1 (Đáp án B - Phản vệ nghi ngờ do thuốc):\n- Sau tiêm Ceftriaxone 10 phút, bệnh nhân xuất hiện đồng thời triệu chứng ở 4 hệ cơ quan: Da (mày đay, đỏ da, ngứa) + Hô hấp (khó thở) + Tiêu hóa (đau bụng) + Tim mạch (huyết áp tụt 80/50 mmHg). Chẩn đoán xác định: Phản vệ độ III nghi do Ceftriaxone.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Mày đay cấp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phản vệ nghi ngờ do thuốc).\n- C sai (Dị ứng thuốc chậm (DRESS)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phản vệ nghi ngờ do thuốc).\n- D sai (Hồng ban đa dạng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Phản vệ nghi ngờ do thuốc)."
     },
     {
       "id": "q_18",
@@ -358,10 +358,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Test lẩy da"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 9: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng))",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng).",
-      "_e": 3,
-      "stem_id": "case_s312_3_di_ung_r12"
+      "stem_id": "case_s312_3_di_ung_r12",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2.1 (Đáp án B - Phản vệ nghi ngờ do thuốc):\n- Sau tiêm Ceftriaxone 10 phút, bệnh nhân xuất hiện đồng thời triệu chứng ở 4 hệ cơ quan: Da (mày đay, đỏ da, ngứa) + Hô hấp (khó thở) + Tiêu hóa (đau bụng) + Tim mạch (huyết áp tụt 80/50 mmHg). Chẩn đoán xác định: Phản vệ độ III nghi do Ceftriaxone.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A (Mày đay cấp) sai vì mày đay chỉ là một triệu chứng bề nổi trên da của bệnh cảnh phản vệ đa cơ quan có sốc tụt huyết áp.\n- B sai (Tryptase máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tryptase máu và histamin máu).\n- D sai (Test lẩy da): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tryptase máu và histamin máu)."
     },
     {
       "id": "q_19",
@@ -376,10 +376,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Kích thích."
       ],
       "correct_idx": 2,
-      "ans": "3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng) (Tổng hợp Case Câu 9: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng))",
+      "ans": "3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng)",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1B, 2C, 3C (hoặc 3D nếu hỏi tiêu chuẩn vàng chẩn đoán xác định nguyên nhân dị ứng thuốc theo slide bài giảng).",
-      "_e": 3,
-      "stem_id": "case_s312_3_di_ung_r12"
+      "stem_id": "case_s312_3_di_ung_r12",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2.3 (Đáp án C / D - Đánh giá nguyên nhân sau 4–6 tuần):\n- Tại sao phải đợi 4–6 tuần sau phản vệ? Vì ngay sau phản vệ, tế bào mast và basophil đã giải phóng cạn kiệt hạt dự trữ (giai đoạn trơ miễn dịch - refractory period / anergy) và bệnh nhân đang dùng thuốc kháng histamin/corticoid, nếu làm test da ngay sẽ bị ÂM TÍNH GIẢ.\n- Sau 4–6 tuần: Thực hiện Test lẩy da (Prick test) với Ceftriaxone pha loãng; nếu âm tính thì làm tiếp Test nội bì (Intradermal test) (Phương án C). Về mặt lý thuyết trong slide bài giảng ĐHYHN, Test kích thích (Drug Provocation Test - Phương án D) được xếp là 'tiêu chuẩn vàng' có độ nhạy và độ đặc hiệu cao nhất để khẳng định nguyên nhân dị ứng thuốc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Lẩy da): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nội bì và lẩy da.).\n- B sai (Áp da): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nội bì và lẩy da.).\n- D sai (Kích thích.): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Nội bì và lẩy da.)."
     },
     {
       "id": "q_20",
@@ -394,10 +394,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. IV"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 10: 1A, 2C, 3A)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3A.",
-      "_e": 4,
-      "stem_id": "case_s312_3_di_ung_r13"
+      "stem_id": "case_s312_3_di_ung_r13",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 10.1 (Đáp án A - Týp I) và Câu 10.3 (Đáp án A - IgE):\n- Bệnh nhân dùng Ceftriaxone (kháng sinh nhóm Cephalosporin thế hệ 3), chỉ sau 2 phút đã xuất hiện khó thở nặng (nói câu ngắn), rối loạn thần kinh trung ương và cơ tròn do giảm tưới máu não (kích thích, đái không tự chủ) và tụt huyết áp sâu (85/55 mmHg).\n- Đây là Phản vệ độ III khởi phát tối cấp theo cơ chế quá mẫn týp I của Gell và Coombs, trung gian qua kháng thể IgE đặc hiệu gắn trên thụ thể FcεRI của tế bào mast và basophil.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1 & 10.3: Týp II (qua IgG/IgM) gây tan máu/giảm tiểu cầu do thuốc; Týp III (qua phức hợp miễn dịch IgG/IgM) gây bệnh huyết thanh/viêm mạch; Týp IV (qua tế bào T) gây dị ứng da muộn; IgA liên quan đến bệnh viêm mạch IgA (Schönlein-Henoch) hoặc bệnh thận IgA (Berger).\n- B sai (II): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. I).\n- C sai (III): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. I).\n- D sai (IV): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. I)."
     },
     {
       "id": "q_21",
@@ -412,10 +412,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tryptase"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 10: 1A, 2C, 3A)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3A.",
-      "_e": 4,
-      "stem_id": "case_s312_3_di_ung_r13"
+      "stem_id": "case_s312_3_di_ung_r13",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 10.2 (Đáp án C - IL-13):\n- Các triệu chứng xảy ra ngay ở phút thứ 2 là do các chất trung gian hóa học của tế bào mast (Preformed mediators như Histamin, Tryptase và Lipid mediators như Leukotriene) gây co thắt cơ trơn phế quản, giãn mạch, tăng tính thấm thành mạch và thoát huyết tương cấp tính.\n- Trong khi đó, IL-13 (cùng với IL-4) là cytokine do tế bào lympho Th2 (và tế bào ILC2) tiết ra, có vai trò chính trong giai đoạn mẫn cảm (kích thích lympho B chuyển lớp tạo IgE) và giai đoạn viêm mạn tính/tái cấu trúc đường thở (tăng sinh tế bào đài tiết nhầy), chứ không phải là chất trung gian gây sốc giãn mạch và co thắt phế quản tối cấp ở phút thứ 2.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Histamin), B (Leukotriene C4, D4, E4), D (Tryptase) đều là các chất trung gian của tế bào mast trực tiếp tham gia tạo nên bệnh cảnh lâm sàng phản vệ cấp tính (Histamin và Leukotriene gây co cơ trơn phế quản, giãn mạch, tăng tính thấm thành mạch; Tryptase hoạt hóa hệ thống kallikrein-kinin tạo bradykinin, phân cắt fibrinogen và kích hoạt PAR-2 trên nội mô mạch máu làm nặng thêm thoát dịch và tụt huyết áp)."
     },
     {
       "id": "q_22",
@@ -430,10 +430,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. IgG"
       ],
       "correct_idx": 0,
-      "ans": "3A (Tổng hợp Case Câu 10: 1A, 2C, 3A)",
+      "ans": "3A",
       "hint": "Gợi ý (Lec 1: Phản vệ): Đối chiếu chuẩn kiến thức Lec 1: Phản vệ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3A.",
-      "_e": 4,
-      "stem_id": "case_s312_3_di_ung_r13"
+      "stem_id": "case_s312_3_di_ung_r13",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Các triệu chứng xảy ra ngay ở phút thứ 2 là do các chất trung gian hóa học của tế bào mast (Preformed mediators như Histamin, Tryptase và Lipid mediators như Leukotriene) gây co thắt cơ trơn phế quản, giãn mạch, tăng tính thấm thành mạch và thoát huyết tương cấp tính.\n- Trong khi đó, IL-13 (cùng với IL-4) là cytokine do tế bào lympho Th2 (và tế bào ILC2) tiết ra, có vai trò chính trong giai đoạn mẫn cảm (kích thích lympho B chuyển lớp tạo IgE) và giai đoạn viêm mạn tính/tái cấu trúc đường thở (tăng sinh tế bào đài tiết nhầy), chứ không phải là chất trung gian gây sốc giãn mạch và co thắt phế quản tối cấp ở phút thứ 2.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (IgM): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. IgE).\n- C sai (IgA): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. IgE).\n- D sai (IgG): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. IgE)."
     },
     {
       "id": "q_23",
@@ -448,10 +448,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hồng ban đa dạng"
       ],
       "correct_idx": 1,
-      "ans": "11.1: B (Tổng hợp Case Câu 11: 11.1: B, 11.2: B, 11.3: B)",
+      "ans": "B. Mày đay mạn tính tự phát",
       "hint": "Gợi ý (Lec 2: Mày đay, phù mạch): Đối chiếu chuẩn kiến thức Lec 2: Mày đay, phù mạch ĐHYHN. Đáp án chuẩn: 11.1: B, 11.2: B, 11.3: B.",
-      "_e": 5,
-      "stem_id": "case_s312_3_di_ung_r14"
+      "stem_id": "case_s312_3_di_ung_r14",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cơ chế bệnh sinh và phân loại Mày đay - Phù mạch (Giáo trình ĐHYHN 2022):\n- Tổn thương cơ bản của mày đay là SẨN PHÙ (wheal): phù nề khu trú lớp trung bì nông làm da gồ cao, ranh giới rõ, có quầng đỏ xung quanh (erythema/flare do phản xạ sợi trục thần kinh gây giãn mạch), rất ngứa, và có đặc điểm điển hình là thoái lui nhanh trong vòng 30 phút đến < 24 giờ KHÔNG để lại vết thâm hay sẹo.\n- Phân loại theo thời gian tiến triển (Mốc 6 tuần):\n  + Mày đay cấp tính: Kéo dài < 6 tuần (thường liên quan thức ăn, thuốc, nhiễm virus cấp).\n  + Mày đay mạn tính: Xuất hiện hằng ngày hoặc hầu hết các ngày trong tuần kéo dài >= 6 tuần (như bệnh nhân này bị 8 tuần -> Câu 11.1 chọn B). Trong mày đay mạn tính tự phát (CSU), khoảng 40–50% có cơ chế tự miễn (tự kháng thể IgG kháng FcεRIα hoặc kháng IgE, hay tự kháng thể IgE kháng TPO).\n- Thang điểm đánh giá hoạt tính bệnh mày đay: UAS7 (Urticaria Activity Score trong 7 ngày, tối đa 42 điểm, dựa trên số lượng sẩn phù 0–3 điểm và mức độ ngứa 0–3 điểm mỗi ngày).\n2. Phác đồ điều trị Mày đay mạn tính 4 bậc (EAACI/GA2LEN/WAO & ĐHYHN):\n- Bậc 1 (First-line): Kháng histamin H1 thế hệ 2 (sgAH1: Cetirizin, Levocetirizin, Loratadin, Desloratadin, Fexofenadin, Bilastin) liều chuẩn 1 lần/ngày (Câu 11.2 chọn B) vì ít qua hàng rào máu não, không gây buồn ngủ, không có tác dụng kháng cholinergic và thời gian tác dụng kéo dài.\n- Bậc 2: Nếu sau 2–4 tuần không kiểm soát được -> Tăng liều Kháng histamin H1 thế hệ 2 lên gấp 2 đến 4 lần liều chuẩn (chỉ tăng liều của 1 loại thuốc, không phối hợp nhiều loại kháng H1 cùng lúc).\n- Bậc 3: Nếu sau 2–4 tuần vẫn không đáp ứng -> Phối hợp thêm Omalizumab (kháng thể đơn dòng kháng IgE, liều 300mg tiêm dưới da mỗi 4 tuần).\n- Bậc 4: Nếu không đáp ứng sau 6 tháng -> Phối hợp Cyclosporin A (3–5 mg/kg/ngày) thay cho Omalizumab. Glucocorticoid uống (Prednisolon 20–50 mg/ngày) chỉ dùng ngắn ngày (tối đa <= 10 ngày) trong đợt cấp nặng.\n3. Phân biệt Phù mạch qua trung gian Histamin và Phù mạch qua trung gian Bradykinin (Câu 11.3 chọn B):\n- Phù mạch (Angioedema) là tình trạng sưng nề lớp trung bì sâu và hạ bì (môi, mi mắt, lưỡi, thanh quản, niêm mạc ruột).\n- Phù mạch di truyền (Hereditary Angioedema - HAE) do đột biến gen SERPING1 gây thiếu hụt số lượng (týp I - 85%) hoặc giảm chức năng (týp II - 15%) chất ức chế C1 esterase (C1-INH). Khi thiếu C1-INH: (1) Hệ thống bổ thể cổ điển bị hoạt hóa liên tục làm tiêu thụ C4 (C4 huyết thanh giảm thấp là xét nghiệm sàng lọc đặc hiệu); (2) Hệ thống tiếp xúc Kallikrein - Kinin không bị ức chế -> Kallikrein phân cắt HMWK tạo quá mức BRADYKININ gắn vào thụ thể B2 trên nội mô gây giãn mạch và thoát dịch mạnh. Thể này KHÔNG có sẩn phù, KHÔNG ngứa và hoàn toàn KHÔNG đáp ứng với kháng histamin, corticoid hay adrenalin (phải điều trị bằng C1-INH cô đặc, Icatibant - đối kháng thụ thể B2 của bradykinin, Ecallantide hoặc huyết tương tươi đông lạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A (Mày đay cấp) chỉ đúng khi thời gian bệnh < 6 tuần; C (Viêm mạch mày đay - Urticarial vasculitis) chỉ đúng khi từng sẩn phù tồn tại cố định tại một vị trí > 24 giờ, có cảm giác đau/bỏng rát nhiều hơn ngứa, khi lặn để lại vết xuất huyết hoặc tăng sắc tố (dát thâm) và sinh thiết có viêm mạch hủy bạch cầu; D (Hồng ban đa dạng) đúng khi có tổn thương hình bia bắn (target lesions) cố định kéo dài nhiều ngày.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nĐÃ SỬA: Mục 11 trong file gốc bị bỏ trống nội dung (`raw_question: ''`, `raw_answer: ''`), chỉ có chủ đề `Lec 2: Mày đay, phù mạch`. Phục dựng hoàn chỉnh câu hỏi tình huống lâm sàng tổng hợp chuẩn Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN cho Bài 2 (Mày đay - Phù mạch):\nTình huống lâm sàng phục dựng (Bài 2 - Mày đay, phù mạch):\n'Bệnh nhân nữ 28 tuổi đến khám vì nổi các sẩn phù màu hồng nhạt, có quầng đỏ xung quanh, ngứa nhiều ở thân mình và tứ chi. Mỗi sẩn phù tồn tại khoảng 4–8 giờ rồi tự lặn hoàn toàn không để lại dấu vết trên da, nhưng các sẩn mới tiếp tục nổi lên hằng ngày kéo dài suốt 8 tuần nay. Khám không có khó thở, huyết áp 110/70 mmHg.\n11.1. Chẩn đoán xác định phù hợp nhất ở bệnh nhân này là:\nA. Mày đay cấp tính\nB. Mày đay mạn tính tự phát\nC. Viêm mạch mày đay (Urticarial vasculitis)\nD. Hồng ban đa dạng\n11.2. Thuốc lựa chọn đầu tay (bậc 1) trong phác đồ điều trị cho bệnh nhân này theo hướng dẫn EAACI/GA2LEN/EDF/WAO và ĐHYHN là:\nA. Kháng histamin H1 thế hệ 1 liều chuẩn\nB. Kháng histamin H1 thế hệ 2 liều chuẩn\nC. Glucocorticoid đường uống kéo dài\nD. Omalizumab (Kháng thể đơn dòng kháng IgE)\n11.3. Nếu bệnh nhân có kèm sưng nề môi, mi mắt tái diễn, không ngứa, không có sẩn phù, tiền sử gia đình có bố bị tương tự và xét nghiệm C4 huyết thanh giảm thấp, cơ chế chất trung gian hóa học chính gây phù mạch ở thể bệnh di truyền này là:\nA. Histamin\nB. Bradykinin (do thiếu hụt hoặc giảm chức năng C1-INH)\nC. Leukotriene C4\nD. Serotonin'\nĐÁP ÁN THAY ĐỔI: Bổ sung đáp án chuẩn 11.1: B, 11.2: B, 11.3: B."
     },
     {
       "id": "q_24",
@@ -466,10 +466,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Omalizumab (Kháng thể đơn dòng kháng IgE)"
       ],
       "correct_idx": 1,
-      "ans": "11.2: B (Tổng hợp Case Câu 11: 11.1: B, 11.2: B, 11.3: B)",
+      "ans": "B. Kháng histamin H1 thế hệ 2 liều chuẩn",
       "hint": "Gợi ý (Lec 2: Mày đay, phù mạch): Đối chiếu chuẩn kiến thức Lec 2: Mày đay, phù mạch ĐHYHN. Đáp án chuẩn: 11.1: B, 11.2: B, 11.3: B.",
-      "_e": 5,
-      "stem_id": "case_s312_3_di_ung_r14"
+      "stem_id": "case_s312_3_di_ung_r14",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cơ chế bệnh sinh và phân loại Mày đay - Phù mạch (Giáo trình ĐHYHN 2022):\n- Tổn thương cơ bản của mày đay là SẨN PHÙ (wheal): phù nề khu trú lớp trung bì nông làm da gồ cao, ranh giới rõ, có quầng đỏ xung quanh (erythema/flare do phản xạ sợi trục thần kinh gây giãn mạch), rất ngứa, và có đặc điểm điển hình là thoái lui nhanh trong vòng 30 phút đến < 24 giờ KHÔNG để lại vết thâm hay sẹo.\n- Phân loại theo thời gian tiến triển (Mốc 6 tuần):\n  + Mày đay cấp tính: Kéo dài < 6 tuần (thường liên quan thức ăn, thuốc, nhiễm virus cấp).\n  + Mày đay mạn tính: Xuất hiện hằng ngày hoặc hầu hết các ngày trong tuần kéo dài >= 6 tuần (như bệnh nhân này bị 8 tuần -> Câu 11.1 chọn B). Trong mày đay mạn tính tự phát (CSU), khoảng 40–50% có cơ chế tự miễn (tự kháng thể IgG kháng FcεRIα hoặc kháng IgE, hay tự kháng thể IgE kháng TPO).\n- Thang điểm đánh giá hoạt tính bệnh mày đay: UAS7 (Urticaria Activity Score trong 7 ngày, tối đa 42 điểm, dựa trên số lượng sẩn phù 0–3 điểm và mức độ ngứa 0–3 điểm mỗi ngày).\n2. Phác đồ điều trị Mày đay mạn tính 4 bậc (EAACI/GA2LEN/WAO & ĐHYHN):\n- Bậc 1 (First-line): Kháng histamin H1 thế hệ 2 (sgAH1: Cetirizin, Levocetirizin, Loratadin, Desloratadin, Fexofenadin, Bilastin) liều chuẩn 1 lần/ngày (Câu 11.2 chọn B) vì ít qua hàng rào máu não, không gây buồn ngủ, không có tác dụng kháng cholinergic và thời gian tác dụng kéo dài.\n- Bậc 2: Nếu sau 2–4 tuần không kiểm soát được -> Tăng liều Kháng histamin H1 thế hệ 2 lên gấp 2 đến 4 lần liều chuẩn (chỉ tăng liều của 1 loại thuốc, không phối hợp nhiều loại kháng H1 cùng lúc).\n- Bậc 3: Nếu sau 2–4 tuần vẫn không đáp ứng -> Phối hợp thêm Omalizumab (kháng thể đơn dòng kháng IgE, liều 300mg tiêm dưới da mỗi 4 tuần).\n- Bậc 4: Nếu không đáp ứng sau 6 tháng -> Phối hợp Cyclosporin A (3–5 mg/kg/ngày) thay cho Omalizumab. Glucocorticoid uống (Prednisolon 20–50 mg/ngày) chỉ dùng ngắn ngày (tối đa <= 10 ngày) trong đợt cấp nặng.\n3. Phân biệt Phù mạch qua trung gian Histamin và Phù mạch qua trung gian Bradykinin (Câu 11.3 chọn B):\n- Phù mạch (Angioedema) là tình trạng sưng nề lớp trung bì sâu và hạ bì (môi, mi mắt, lưỡi, thanh quản, niêm mạc ruột).\n- Phù mạch di truyền (Hereditary Angioedema - HAE) do đột biến gen SERPING1 gây thiếu hụt số lượng (týp I - 85%) hoặc giảm chức năng (týp II - 15%) chất ức chế C1 esterase (C1-INH). Khi thiếu C1-INH: (1) Hệ thống bổ thể cổ điển bị hoạt hóa liên tục làm tiêu thụ C4 (C4 huyết thanh giảm thấp là xét nghiệm sàng lọc đặc hiệu); (2) Hệ thống tiếp xúc Kallikrein - Kinin không bị ức chế -> Kallikrein phân cắt HMWK tạo quá mức BRADYKININ gắn vào thụ thể B2 trên nội mô gây giãn mạch và thoát dịch mạnh. Thể này KHÔNG có sẩn phù, KHÔNG ngứa và hoàn toàn KHÔNG đáp ứng với kháng histamin, corticoid hay adrenalin (phải điều trị bằng C1-INH cô đặc, Icatibant - đối kháng thụ thể B2 của bradykinin, Ecallantide hoặc huyết tương tươi đông lạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Kháng H1 thế hệ 1 như Chlorpheniramin, Promethazin, Hydroxyzin) sai vì gây buồn ngủ, giảm tập trung và kháng cholinergic nên không còn được khuyến cáo đầu tay; C (Glucocorticoid uống kéo dài) chống chỉ định dùng duy trì do nhiều tác dụng phụ, chỉ dùng ngắn ngày (<= 10 ngày) trong đợt bùng phát cấp; D (Omalizumab) chỉ đúng khi ở Bậc 3 (sau khi đã tăng liều kháng H1 thế hệ 2 lên 4 lần mà không đáp ứng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nĐÃ SỬA: Mục 11 trong file gốc bị bỏ trống nội dung (`raw_question: ''`, `raw_answer: ''`), chỉ có chủ đề `Lec 2: Mày đay, phù mạch`. Phục dựng hoàn chỉnh câu hỏi tình huống lâm sàng tổng hợp chuẩn Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN cho Bài 2 (Mày đay - Phù mạch):\nTình huống lâm sàng phục dựng (Bài 2 - Mày đay, phù mạch):\n'Bệnh nhân nữ 28 tuổi đến khám vì nổi các sẩn phù màu hồng nhạt, có quầng đỏ xung quanh, ngứa nhiều ở thân mình và tứ chi. Mỗi sẩn phù tồn tại khoảng 4–8 giờ rồi tự lặn hoàn toàn không để lại dấu vết trên da, nhưng các sẩn mới tiếp tục nổi lên hằng ngày kéo dài suốt 8 tuần nay. Khám không có khó thở, huyết áp 110/70 mmHg.\n11.1. Chẩn đoán xác định phù hợp nhất ở bệnh nhân này là:\nA. Mày đay cấp tính\nB. Mày đay mạn tính tự phát\nC. Viêm mạch mày đay (Urticarial vasculitis)\nD. Hồng ban đa dạng\n11.2. Thuốc lựa chọn đầu tay (bậc 1) trong phác đồ điều trị cho bệnh nhân này theo hướng dẫn EAACI/GA2LEN/EDF/WAO và ĐHYHN là:\nA. Kháng histamin H1 thế hệ 1 liều chuẩn\nB. Kháng histamin H1 thế hệ 2 liều chuẩn\nC. Glucocorticoid đường uống kéo dài\nD. Omalizumab (Kháng thể đơn dòng kháng IgE)\n11.3. Nếu bệnh nhân có kèm sưng nề môi, mi mắt tái diễn, không ngứa, không có sẩn phù, tiền sử gia đình có bố bị tương tự và xét nghiệm C4 huyết thanh giảm thấp, cơ chế chất trung gian hóa học chính gây phù mạch ở thể bệnh di truyền này là:\nA. Histamin\nB. Bradykinin (do thiếu hụt hoặc giảm chức năng C1-INH)\nC. Leukotriene C4\nD. Serotonin'\nĐÁP ÁN THAY ĐỔI: Bổ sung đáp án chuẩn 11.1: B, 11.2: B, 11.3: B."
     },
     {
       "id": "q_25",
@@ -484,10 +484,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Serotonin'"
       ],
       "correct_idx": 1,
-      "ans": "11.3: B (Tổng hợp Case Câu 11: 11.1: B, 11.2: B, 11.3: B)",
+      "ans": "B. Bradykinin (do thiếu hụt hoặc giảm chức năng C1-INH)",
       "hint": "Gợi ý (Lec 2: Mày đay, phù mạch): Đối chiếu chuẩn kiến thức Lec 2: Mày đay, phù mạch ĐHYHN. Đáp án chuẩn: 11.1: B, 11.2: B, 11.3: B.",
-      "_e": 5,
-      "stem_id": "case_s312_3_di_ung_r14"
+      "stem_id": "case_s312_3_di_ung_r14",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Cơ chế bệnh sinh và phân loại Mày đay - Phù mạch (Giáo trình ĐHYHN 2022):\n- Tổn thương cơ bản của mày đay là SẨN PHÙ (wheal): phù nề khu trú lớp trung bì nông làm da gồ cao, ranh giới rõ, có quầng đỏ xung quanh (erythema/flare do phản xạ sợi trục thần kinh gây giãn mạch), rất ngứa, và có đặc điểm điển hình là thoái lui nhanh trong vòng 30 phút đến < 24 giờ KHÔNG để lại vết thâm hay sẹo.\n- Phân loại theo thời gian tiến triển (Mốc 6 tuần):\n  + Mày đay cấp tính: Kéo dài < 6 tuần (thường liên quan thức ăn, thuốc, nhiễm virus cấp).\n  + Mày đay mạn tính: Xuất hiện hằng ngày hoặc hầu hết các ngày trong tuần kéo dài >= 6 tuần (như bệnh nhân này bị 8 tuần -> Câu 11.1 chọn B). Trong mày đay mạn tính tự phát (CSU), khoảng 40–50% có cơ chế tự miễn (tự kháng thể IgG kháng FcεRIα hoặc kháng IgE, hay tự kháng thể IgE kháng TPO).\n- Thang điểm đánh giá hoạt tính bệnh mày đay: UAS7 (Urticaria Activity Score trong 7 ngày, tối đa 42 điểm, dựa trên số lượng sẩn phù 0–3 điểm và mức độ ngứa 0–3 điểm mỗi ngày).\n2. Phác đồ điều trị Mày đay mạn tính 4 bậc (EAACI/GA2LEN/WAO & ĐHYHN):\n- Bậc 1 (First-line): Kháng histamin H1 thế hệ 2 (sgAH1: Cetirizin, Levocetirizin, Loratadin, Desloratadin, Fexofenadin, Bilastin) liều chuẩn 1 lần/ngày (Câu 11.2 chọn B) vì ít qua hàng rào máu não, không gây buồn ngủ, không có tác dụng kháng cholinergic và thời gian tác dụng kéo dài.\n- Bậc 2: Nếu sau 2–4 tuần không kiểm soát được -> Tăng liều Kháng histamin H1 thế hệ 2 lên gấp 2 đến 4 lần liều chuẩn (chỉ tăng liều của 1 loại thuốc, không phối hợp nhiều loại kháng H1 cùng lúc).\n- Bậc 3: Nếu sau 2–4 tuần vẫn không đáp ứng -> Phối hợp thêm Omalizumab (kháng thể đơn dòng kháng IgE, liều 300mg tiêm dưới da mỗi 4 tuần).\n- Bậc 4: Nếu không đáp ứng sau 6 tháng -> Phối hợp Cyclosporin A (3–5 mg/kg/ngày) thay cho Omalizumab. Glucocorticoid uống (Prednisolon 20–50 mg/ngày) chỉ dùng ngắn ngày (tối đa <= 10 ngày) trong đợt cấp nặng.\n3. Phân biệt Phù mạch qua trung gian Histamin và Phù mạch qua trung gian Bradykinin (Câu 11.3 chọn B):\n- Phù mạch (Angioedema) là tình trạng sưng nề lớp trung bì sâu và hạ bì (môi, mi mắt, lưỡi, thanh quản, niêm mạc ruột).\n- Phù mạch di truyền (Hereditary Angioedema - HAE) do đột biến gen SERPING1 gây thiếu hụt số lượng (týp I - 85%) hoặc giảm chức năng (týp II - 15%) chất ức chế C1 esterase (C1-INH). Khi thiếu C1-INH: (1) Hệ thống bổ thể cổ điển bị hoạt hóa liên tục làm tiêu thụ C4 (C4 huyết thanh giảm thấp là xét nghiệm sàng lọc đặc hiệu); (2) Hệ thống tiếp xúc Kallikrein - Kinin không bị ức chế -> Kallikrein phân cắt HMWK tạo quá mức BRADYKININ gắn vào thụ thể B2 trên nội mô gây giãn mạch và thoát dịch mạnh. Thể này KHÔNG có sẩn phù, KHÔNG ngứa và hoàn toàn KHÔNG đáp ứng với kháng histamin, corticoid hay adrenalin (phải điều trị bằng C1-INH cô đặc, Icatibant - đối kháng thụ thể B2 của bradykinin, Ecallantide hoặc huyết tương tươi đông lạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Histamin) và C (Leukotriene) chỉ đúng trong phù mạch dị ứng hoặc phù mạch đi kèm mày đay mạn tính tự phát (có đáp ứng với kháng histamin/corticoid/adrenalin và C4 bình thường).\n- D sai (Serotonin'): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Bradykinin (do thiếu hụt hoặc giảm chức năng C1-INH)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nĐÃ SỬA: Mục 11 trong file gốc bị bỏ trống nội dung (`raw_question: ''`, `raw_answer: ''`), chỉ có chủ đề `Lec 2: Mày đay, phù mạch`. Phục dựng hoàn chỉnh câu hỏi tình huống lâm sàng tổng hợp chuẩn Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN cho Bài 2 (Mày đay - Phù mạch):\nTình huống lâm sàng phục dựng (Bài 2 - Mày đay, phù mạch):\n'Bệnh nhân nữ 28 tuổi đến khám vì nổi các sẩn phù màu hồng nhạt, có quầng đỏ xung quanh, ngứa nhiều ở thân mình và tứ chi. Mỗi sẩn phù tồn tại khoảng 4–8 giờ rồi tự lặn hoàn toàn không để lại dấu vết trên da, nhưng các sẩn mới tiếp tục nổi lên hằng ngày kéo dài suốt 8 tuần nay. Khám không có khó thở, huyết áp 110/70 mmHg.\n11.1. Chẩn đoán xác định phù hợp nhất ở bệnh nhân này là:\nA. Mày đay cấp tính\nB. Mày đay mạn tính tự phát\nC. Viêm mạch mày đay (Urticarial vasculitis)\nD. Hồng ban đa dạng\n11.2. Thuốc lựa chọn đầu tay (bậc 1) trong phác đồ điều trị cho bệnh nhân này theo hướng dẫn EAACI/GA2LEN/EDF/WAO và ĐHYHN là:\nA. Kháng histamin H1 thế hệ 1 liều chuẩn\nB. Kháng histamin H1 thế hệ 2 liều chuẩn\nC. Glucocorticoid đường uống kéo dài\nD. Omalizumab (Kháng thể đơn dòng kháng IgE)\n11.3. Nếu bệnh nhân có kèm sưng nề môi, mi mắt tái diễn, không ngứa, không có sẩn phù, tiền sử gia đình có bố bị tương tự và xét nghiệm C4 huyết thanh giảm thấp, cơ chế chất trung gian hóa học chính gây phù mạch ở thể bệnh di truyền này là:\nA. Histamin\nB. Bradykinin (do thiếu hụt hoặc giảm chức năng C1-INH)\nC. Leukotriene C4\nD. Serotonin'\nĐÁP ÁN THAY ĐỔI: Bổ sung đáp án chuẩn 11.1: B, 11.2: B, 11.3: B."
     },
     {
       "id": "q_26",
@@ -587,10 +587,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Thượng bì và trung bì"
       ],
       "correct_idx": 1,
-      "ans": "1B (Tổng hợp Case Câu 17: 1B, 2A)",
+      "ans": "1B",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1B, 2A.",
-      "_e": 6,
-      "stem_id": "case_s312_3_di_ung_r20"
+      "stem_id": "case_s312_3_di_ung_r20",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.1 (Đáp án B - Thượng bì):\n- Cơ chế cốt lõi của SJS/TEN là sự chết theo chương trình (apoptosis) lan rộng của các tế bào sừng (keratinocytes) ở toàn bộ bề dày LỚP THƯỢNG BÌ do tế bào lympho T CD8+ đặc hiệu thuốc giải phóng Granulysin, Perforin/Granzyme B và tương tác Fas - FasL (CD95 - CD95L).\n- Sự hoại tử thượng bì làm lớp thượng bì bong tách khỏi lớp trung bì tạo thành bọng nước nhẽo trong/dưới thượng bì, dấu hiệu Nikolsky (+).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A (Hạ bì) đúng trong viêm mô mỡ dưới da (Hồng ban nút, Lupus viêm mô mỡ sâu); C (Trung bì) đúng trong mày đay (phù trung bì nông) hoặc viêm mạch hủy bạch cầu (trung bì nông và sâu).\n- D sai (Thượng bì và trung bì): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thượng bì)."
     },
     {
       "id": "q_32",
@@ -605,10 +605,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cấp thẻ cho BN"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 17: 1B, 2A)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1B, 2A.",
-      "_e": 6,
-      "stem_id": "case_s312_3_di_ung_r20"
+      "stem_id": "case_s312_3_di_ung_r20",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.2 (Đáp án A - Corticoid):\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, nguyên tắc điều trị SJS/TEN bao gồm:\n  + Bước 1: Ngừng ngay lập tức mọi thuốc nghi ngờ gây dị ứng.\n  + Bước 2 (Thuốc điều trị cơ bản đầu tay): Glucocorticoid toàn thân dùng sớm ngay khi bệnh đang tiến triển để ức chế hoạt hóa T CD8+ và ngăn chặn lan rộng hoại tử thượng bì: Methylprednisolon hoặc Prednisolon liều 1–2 mg/kg/24h đường tĩnh mạch; trường hợp nặng/tiến triển nhanh có thể dùng liều xung (bolus/pulse therapy) Methylprednisolon 250–1000 mg/ngày truyền tĩnh mạch trong 3 ngày liên tiếp rồi giảm về liều 1–2 mg/kg/ngày.\n  + Bước 3: Chăm sóc tích cực như bệnh nhân bỏng (bù dịch và điện giải theo công thức Parkland/diện tích da trợt, dinh dưỡng giàu đạm, chăm sóc mắt - miệng - sinh dục chống dính, phòng chống bội nhiễm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (IVIG - Globulin miễn dịch truyền tĩnh mạch, liều 2 g/kg chia 3–5 ngày, chứa kháng thể kháng Fas ngăn chặn FasL gắn vào Fas) và C (Cyclosporin A liều 3–5 mg/kg/ngày, ức chế calcineurin và T CD8+) là các liệu pháp thay thế hoặc phối hợp hàng thứ hai (second-line) khi bệnh nhân KHÔNG đáp ứng với Glucocorticoid liều cao hoặc có chống chỉ định tuyệt đối với Corticoid.\n- D sai (Cấp thẻ cho BN): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Corticoid)."
     },
     {
       "id": "q_33",
@@ -623,10 +623,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giữa màng đáy của thượng bì"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 18: 1A, 2D, 3C, 4A, 5A)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C, 4A, 5A.",
-      "_e": 7,
-      "stem_id": "case_s312_3_di_ung_r21"
+      "stem_id": "case_s312_3_di_ung_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 18.1 (Đáp án A - Thượng bì): Trong SJS, bọng nước hình thành do hoại tử apoptosis tế bào sừng lớp thượng bì (Nikolsky dương tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Trung bì) đúng với mày đay; C (Hạ bì) đúng với phù mạch hoặc hồng ban nút; D sai vì Pemphigoid bọng nước mới là bọng nước dưới thượng bì do tự kháng thể kháng hemidesmosome (BP180/BP230) của màng đáy."
     },
     {
       "id": "q_34",
@@ -641,10 +641,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Test chuyển dạng lympho bào"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 18: 1A, 2D, 3C, 4A, 5A)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C, 4A, 5A.",
-      "_e": 7,
-      "stem_id": "case_s312_3_di_ung_r21"
+      "stem_id": "case_s312_3_di_ung_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 18.2 (Đáp án D - Test chuyển dạng lympho bào / Lymphocyte Transformation Test - LTT):\n- Bệnh nhân đang trong giai đoạn cấp của hội chứng SJS (tổn thương da niêm mạc nặng) và đồng thời đang bị viêm phổi cần dùng kháng sinh. Mọi test in vivo trực tiếp trên cơ thể bệnh nhân (Test lẩy da, Test áp da, và đặc biệt là Test kích thích) đều CHỐNG CHỈ ĐỊNH trong giai đoạn cấp của SJS/TEN vì nguy cơ kích hoạt bùng phát hoại tử thượng bì toàn thân đe dọa tính mạng và da đang tổn thương lan rộng không thể đọc kết quả.\n- Do đó, xét nghiệm in vitro thực hiện trong ống nghiệm là Test chuyển dạng lympho bào (LTT - đo sự tăng sinh của lympho T của bệnh nhân khi ủ với thuốc nghi ngờ) là phương pháp duy nhất hoàn toàn an toàn cho bệnh nhân trong tình huống này (trên lâm sàng thực tế sẽ kết hợp chọn nhóm kháng sinh khác hoàn toàn về cấu trúc hóa học để điều trị viêm phổi ngay).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Test áp da - Patch test) chỉ được thực hiện sau khi SJS/DRESS đã khỏi hoàn toàn ít nhất 4–6 tuần (thậm chí 6 tháng); B (Test lẩy da) dùng cho dị ứng týp I; C (Test kích thích) chống chỉ định tuyệt đối trong SJS/TEN."
     },
     {
       "id": "q_35",
@@ -659,10 +659,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hồng ban nút"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 18: 1A, 2D, 3C, 4A, 5A)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C, 4A, 5A.",
-      "_e": 7,
-      "stem_id": "case_s312_3_di_ung_r21"
+      "stem_id": "case_s312_3_di_ung_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 18.3 (Đáp án C - Hồng ban đa dạng): Tổn thương da điển hình của SJS là hồng ban đa dạng có bọng nước và hình bia bắn không điển hình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Ban dát sẩn) đặc trưng cho DRESS; B (Sẩn phù) đặc trưng cho mày đay; D (Hồng ban nút) đặc trưng cho viêm mô mỡ dưới da."
     },
     {
       "id": "q_36",
@@ -677,10 +677,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Quá mẫn cấp, bán cấp"
       ],
       "correct_idx": 0,
-      "ans": "4A (Tổng hợp Case Câu 18: 1A, 2D, 3C, 4A, 5A)",
+      "ans": "4A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C, 4A, 5A.",
-      "_e": 7,
-      "stem_id": "case_s312_3_di_ung_r21"
+      "stem_id": "case_s312_3_di_ung_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 18.4 (Đáp án A - Quá mẫn chậm): SJS thuộc quá mẫn týp IVc theo phân loại Gell & Coombs cải tiến của Pichler (qua trung gian tế bào T độc CD8+).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Quá mẫn nhanh - týp I) đúng cho phản vệ, mày đay cấp.\n- C sai (Quá mẫn mạn tính): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Quá mẫn chậm).\n- D sai (Quá mẫn cấp, bán cấp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Quá mẫn chậm)."
     },
     {
       "id": "q_37",
@@ -695,10 +695,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. 0đ"
       ],
       "correct_idx": 0,
-      "ans": "5A (Tổng hợp Case Câu 18: 1A, 2D, 3C, 4A, 5A)",
+      "ans": "5A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C, 4A, 5A.",
-      "_e": 7,
-      "stem_id": "case_s312_3_di_ung_r21"
+      "stem_id": "case_s312_3_di_ung_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 18.5 (Đáp án A - 1 điểm): Trong thang điểm SCORTEN, tiêu chuẩn tuổi là >= 40 tuổi được tính 1 điểm. Bệnh nhân này 49 tuổi (>= 40) nên được 1 điểm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .5: 0 điểm chỉ đúng khi bệnh nhân < 40 tuổi; trong SCORTEN mỗi tiêu chuẩn chỉ có giá trị 0 hoặc 1 điểm, không có tiêu chuẩn đơn lẻ nào 2 hay 3 điểm.\n- B sai (2đ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 1đ).\n- C sai (3đ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 1đ).\n- D sai (0đ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 1đ)."
     },
     {
       "id": "q_38",
@@ -713,10 +713,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. SCOLARD"
       ],
       "correct_idx": 2,
-      "ans": "1C (Tổng hợp Case Câu 19: 1C, 2D, 3C, 4B)",
+      "ans": "1C",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1C, 2D, 3C, 4B.",
-      "_e": 8,
-      "stem_id": "case_s312_3_di_ung_r22"
+      "stem_id": "case_s312_3_di_ung_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 19.1 (Đáp án C - SCORTEN): SCORTEN (SCORe of Toxic Epidermal Necrosis) là thang điểm chuẩn quốc tế đánh giá độ nặng và tiên lượng tử vong cho SJS/Lyell.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A (SLEDAI) đúng khi đánh giá mức độ hoạt động bệnh Lupus ban đỏ hệ thống; B (VAS - Visual Analogue Scale) dùng đánh giá mức độ đau hoặc ngứa chủ quan; D (SCORAD - đã sửa từ SCOLARD) đúng khi đánh giá mức độ nặng của bệnh Viêm da cơ địa (Atopic Dermatitis)."
     },
     {
       "id": "q_39",
@@ -731,10 +731,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Khímáu"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 19: 1C, 2D, 3C, 4B)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1C, 2D, 3C, 4B.",
-      "_e": 8,
-      "stem_id": "case_s312_3_di_ung_r22"
+      "stem_id": "case_s312_3_di_ung_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 19.2 (Đáp án D - Khí máu động mạch):\n- Trong 7 tiêu chuẩn của SCORTEN có 3 chỉ số xét nghiệm máu: Ure máu > 10 mmol/L, Glucose máu > 14 mmol/L (thuộc xét nghiệm sinh hóa máu) và Bicarbonat huyết thanh HCO3- < 20 mmol/L. Để có chỉ số HCO3- (và đánh giá tình trạng toan chuyển hóa/suy hô hấp kèm theo), cần chỉ định xét nghiệm Khí máu động mạch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Tổng phân tích nước tiểu), B (Công thức máu), C (Đông máu cơ bản) tuy cần làm trên lâm sàng để theo dõi biến chứng nhưng KHÔNG có chỉ số nào nằm trong 7 tiêu chuẩn tính điểm SCORTEN."
     },
     {
       "id": "q_40",
@@ -749,10 +749,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hỏi tiền sử dị ứng thuốc"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 19: 1C, 2D, 3C, 4B)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1C, 2D, 3C, 4B.",
-      "_e": 8,
-      "stem_id": "case_s312_3_di_ung_r22"
+      "stem_id": "case_s312_3_di_ung_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 19.3 (Đáp án C - Đắp gạc sinh học vị trí loét/tì đè):\n- Theo bài giảng Tổn thương da do thuốc của Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN, chăm sóc da trong hội chứng Lyell tuân thủ nguyên tắc chăm sóc bệnh nhân bỏng nặng tại buồng vô khuẩn: giữ ấm (nhiệt độ phòng 28–30°C), hạn chế tối đa bóc tách lớp thượng bì hoại tử (vì lớp thượng bì đóng vai trò như một lớp gạc sinh học tự nhiên che chở trung bì bên dưới), và đắp gạc sinh học hoặc gạc tẩm vaselin/paraffin không dính lên vùng da trợt, loét tì đè.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Nằm giường bột Talc) không dùng cho hội chứng Lyell do dị ứng thuốc vì bột Talc đóng bánh với dịch rỉ viêm trên diện bỏng rộng làm tăng nguy cơ nhiễm khuẩn huyết.\n- B sai (Cấp thẻ cho BN): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Đắpgạcsinh học vị trí loét tì đè).\n- D sai (Hỏi tiền sử dị ứng thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Đắpgạcsinh học vị trí loét tì đè)."
     },
     {
       "id": "q_41",
@@ -767,10 +767,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hỏi tiền sử dị ứng thuốc"
       ],
       "correct_idx": 1,
-      "ans": "4B (Tổng hợp Case Câu 19: 1C, 2D, 3C, 4B)",
+      "ans": "4B",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1C, 2D, 3C, 4B.",
-      "_e": 8,
-      "stem_id": "case_s312_3_di_ung_r22"
+      "stem_id": "case_s312_3_di_ung_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 19.4 (Đáp án B - Dùng nhóm thuốc chống động kinh khác):\n- Khi bệnh nhân bị hội chứng Lyell do thuốc chống động kinh (thường là nhóm có vòng thơm - aromatic anticonvulsants như Carbamazepin, Phenytoin, Phenobarbital, Lamotrigin), TUYỆT ĐỐI CHỐNG CHỈ ĐỊNH dùng lại thuốc đó hoặc làm test kích thích. Phải chuyển sang nhóm thuốc chống động kinh có cấu trúc hóa học khác hẳn (không có vòng thơm để tránh dị ứng chéo), ví dụ như Valproat (Acid valproic), Levetiracetam, Gabapentin hoặc Topiramat (cắt cơn cấp bằng Benzodiazepin như Diazepam/Midazolam).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: A (Dùng lại thuốc sau khi làm test kích thích) là sai lầm chết người vì test kích thích chống chỉ định tuyệt đối ở bệnh nhân tiền sử SJS/TEN.\n- C sai (Cấp thẻ cho BN): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Dùngnhómthuốcchốngđộngkinh khác).\n- D sai (Hỏi tiền sử dị ứng thuốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Dùngnhómthuốcchốngđộngkinh khác)."
     },
     {
       "id": "q_42",
@@ -785,10 +785,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hồng ban đa dạng có bọng nước"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 20: 1A, 2A, 3C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C.",
-      "_e": 9,
-      "stem_id": "case_s312_3_di_ung_r23"
+      "stem_id": "case_s312_3_di_ung_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.1 (Đáp án A - Hồng ban nhiễm sắc cố định có bọng nước / Bullous Fixed Drug Eruption - FDE):\n- Chìa khóa vàng để chẩn đoán Hồng ban nhiễm sắc cố định (FDE) là: Tổn thương tái phát ĐÚNG TẠI VỊ TRÍ CŨ trên da/niêm mạc (môi, sinh dục, lưng, chi) mỗi khi bệnh nhân dùng lại thuốc thủ phạm (Cotrimoxazol - Sulfamethoxazol/Trimethoprim là tác nhân hàng đầu gây FDE tại Việt Nam cùng với nhóm NSAIDs và Tetracyclin).\n- Cơ chế miễn dịch: Do các tế bào lympho T nhớ cư trú tại mô (Tissue-resident memory CD8+ T cells - TRM) nằm lâu dài trong lớp thượng bì tại đúng vị trí tổn thương cũ. Khi tái tiếp xúc với thuốc, các tế bào T CD8+ TRM này được hoạt hóa ngay tại chỗ (sau 30 phút đến vài giờ, nhanh hơn lần đầu), tiết IFN-gamma và các hạt độc tế bào gây bọng nước và hoại tử thượng bì khu trú.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Hội chứng Stevens-Johnson), C (Hội chứng Lyell) và D (Hồng ban đa dạng có bọng nước) đều sai vì tổn thương trong các bệnh này phân bố lan tỏa đối xứng, kèm triệu chứng toàn thân nặng (trong SJS/Lyell) và không có tính chất đặc hiệu 'tái phát cố định tại đúng một vị trí cũ' như FDE."
     },
     {
       "id": "q_43",
@@ -803,10 +803,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Để lại sẹo lồi"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 20: 1A, 2A, 3C)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C.",
-      "_e": 9,
-      "stem_id": "case_s312_3_di_ung_r23"
+      "stem_id": "case_s312_3_di_ung_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.2 (Đáp án A - Vỡ, bội nhiễm bọng nước):\n- Khi bọng nước ở lưng, chi và vùng môi vỡ ra sẽ để lại vết trợt nông; biến chứng cấp tính thường gặp nhất là bội nhiễm vi khuẩn trên diện trợt, và sau khi lành sẽ để lại dát tăng sắc tố (dát thâm màu nâu đen/tím sẫm) tồn tại nhiều tháng đến nhiều năm (do melanin từ lớp đáy bị rơi xuống trung bì và bị đại thực bào ăn - pigment incontinence).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (U), C (Hoại tử sâu), D (Để lại sẹo lồi) đều sai vì FDE chỉ tổn thương ở thượng bì và vùng giáp ranh thượng bì - trung bì, khi lành chỉ để lại dát thâm nhiễm sắc chứ không gây sẹo lồi."
     },
     {
       "id": "q_44",
@@ -821,10 +821,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Ức chế miễn dịch"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 20: 1A, 2A, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C.",
-      "_e": 9,
-      "stem_id": "case_s312_3_di_ung_r23"
+      "stem_id": "case_s312_3_di_ung_r23",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.3 (Đáp án C - Ngừng thuốc đang sử dụng):\n- Biện pháp điều trị tiên quyết và bắt buộc đầu tiên trong mọi thể dị ứng thuốc (đặc biệt là FDE) là NGỪNG NGAY thuốc thủ phạm (Cotrimoxazol). Trong thể khu trú nhẹ-vừa, chỉ cần ngừng thuốc kết hợp chăm sóc vết trợt chống bội nhiễm, corticoid bôi tại chỗ và kháng histamin giảm ngứa là bệnh tự thoái lui.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Kháng histamin), B (Corticoid bôi), D (Ức chế miễn dịch) chỉ là điều trị triệu chứng hoặc dùng cho thể nặng lan tỏa; nếu không ngừng thuốc Cotrimoxazol thì tổn thương sẽ tiếp tục lan rộng thành FDE bọng nước toàn thân (Generalized Bullous FDE) rất giống SJS/TEN."
     },
     {
       "id": "q_45",
@@ -890,10 +890,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tăng tiểu cầu tiên phát"
       ],
       "correct_idx": 0,
-      "ans": "24.1: A (Tăng bạch cầu ái toan) (Tổng hợp Case Câu 24: 24.1: A (Tăng bạch cầu ái toan), 24.2: A (HHV-6))",
+      "ans": "A. Tăng bạch cầu ái toan (Eosinophilia)",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 24.1: A (Tăng bạch cầu ái toan), 24.2: A (HHV-6).",
-      "_e": 10,
-      "stem_id": "case_s312_3_di_ung_r27"
+      "stem_id": "case_s312_3_di_ung_r27",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 24.1 - Tăng bạch cầu ái toan (BCAT / Eosinophilia) trong DRESS (Đáp án A):\n- Hội chứng DRESS (Drug Reaction with Eosinophilia and Systemic Symptoms) thuộc quá mẫn týp IVb theo phân loại Gell & Coombs cải tiến.\n- Cơ chế: Tế bào lympho T CD4+ phân cực Th2 và ILC2 tiết lượng lớn IL-5 (interleukin-5), kích thích tủy xương sản xuất, giải phóng và kéo dài đời sống của bạch cầu ái toan (Eosinophil), đồng thời Eotaxin (CCL11) kéo bạch cầu ái toan xâm nhập vào da và các nội tạng (gan, thận, phổi, cơ tim) gây tổn thương đa cơ quan.\n- Theo thang điểm RegiSCAR, bất thường huyết học của DRESS gồm: Tăng bạch cầu ái toan ngoại vi (>= 0,7 G/L hoặc >= 10% tổng số bạch cầu được 1 điểm; >= 1,5 G/L hoặc >= 20% được 2 điểm) và/hoặc xuất hiện tế bào lympho không điển hình (atypical lymphocytes).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Tăng mạnh bạch cầu đa nhân trung tính (Neutrophilia >= 7 G/L) là đặc trưng của hội chứng AGEP (quá mẫn týp IVd qua IL-8/GM-CSF); còn giảm bạch cầu lympho/giảm bạch cầu hạt thường gặp trong SJS/TEN hoặc Lupus ban đỏ hệ thống.\n- B sai (Tăng đơn thuần bạch cầu ái kiềm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tăng bạch cầu ái toan (Eosinophilia)).\n- C sai (Giảm đơn độc hồng cầu lưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tăng bạch cầu ái toan (Eosinophilia)).\n- D sai (Tăng tiểu cầu tiên phát): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tăng bạch cầu ái toan (Eosinophilia)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nĐÃ SỬA: Đề gốc là ghi chú vắn tắt 2 câu hỏi về hội chứng DRESS ('BN bị DRESS: 1. Xét nghiệm -> BCAT; 2. Tác nhân -> HHV-6'). Phục dựng thành bộ 2 câu hỏi trắc nghiệm chuẩn của Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN:\n24.1. Bất thường huyết học đặc trưng nhất trong công thức máu của bệnh nhân mắc hội chứng DRESS là:\nA. Tăng bạch cầu ái toan (Eosinophilia)\nB. Tăng đơn thuần bạch cầu ái kiềm\nC. Giảm đơn độc hồng cầu lưới\nD. Tăng tiểu cầu tiên phát\n24.2. Sự tái hoạt hóa của loại virus nào sau đây đóng vai trò quan trọng trong cơ chế bệnh sinh và liên quan đến sự kéo dài/tái phát của hội chứng DRESS?\nA. HHV-6 (Human Herpesvirus 6)\nB. HPV (Human Papillomavirus)\nC. Virus viêm gan A (HAV)\nD. Virus Dengue\nĐÁP ÁN THAY ĐỔI: Bổ sung đáp án chuẩn 24.1: A, 24.2: A."
     },
     {
       "id": "q_49",
@@ -908,10 +908,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Virus dại (Rabies)"
       ],
       "correct_idx": 0,
-      "ans": "24.2: A (HHV-6) (Tổng hợp Case Câu 24: 24.1: A (Tăng bạch cầu ái toan), 24.2: A (HHV-6))",
+      "ans": "A. Tái hoạt hóa virus HHV-6",
       "hint": "Gợi ý (Lec 3: Tổn thương da do thuốc (type chậm)): Đối chiếu chuẩn kiến thức Lec 3: Tổn thương da do thuốc (type chậm) ĐHYHN. Đáp án chuẩn: 24.1: A (Tăng bạch cầu ái toan), 24.2: A (HHV-6).",
-      "_e": 10,
-      "stem_id": "case_s312_3_di_ung_r27"
+      "stem_id": "case_s312_3_di_ung_r27",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 24.2 - Vai trò của sự tái hoạt hóa virus HHV-6 trong DRESS (Đáp án A):\n- Một đặc điểm sinh bệnh học độc nhất của hội chứng DRESS (thường xảy ra ở tuần thứ 2–3 sau khởi phát triệu chứng) là sự TÁI HOẠT HÓA (reactivation) của các virus thuộc họ Herpesviridae đang tiềm ẩn trong cơ thể, đứng đầu là HHV-6 (Human Herpesvirus 6), tiếp theo là HHV-7, EBV và CMV.\n- Chính vòng xoắn bệnh lý giữa đáp ứng lympho T kháng thuốc và đáp ứng lympho T CD8+ kháng virus HHV-6 tái hoạt hóa giải thích tại sao hội chứng DRESS vẫn tiếp tục tiến triển nặng lên hoặc bùng phát tái phát nhiều đợt (flares) ngay cả sau khi đã ngừng hoàn toàn thuốc thủ phạm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: HPV, HAV và Dengue không tham gia vào cơ chế tái hoạt hóa virus nội sinh đặc hiệu của hội chứng DRESS (chỉ có nhóm Herpesvirus: HHV-6, HHV-7, EBV, CMV; trong đó HHV-6 đã được đưa vào tiêu chuẩn chẩn đoán J-SCAR của Nhật Bản).\n- B sai (Virus cúm A (Influenza A)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tái hoạt hóa virus HHV-6).\n- C sai (Virus Rota): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tái hoạt hóa virus HHV-6).\n- D sai (Virus dại (Rabies)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tái hoạt hóa virus HHV-6).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nĐÃ SỬA: Đề gốc là ghi chú vắn tắt 2 câu hỏi về hội chứng DRESS ('BN bị DRESS: 1. Xét nghiệm -> BCAT; 2. Tác nhân -> HHV-6'). Phục dựng thành bộ 2 câu hỏi trắc nghiệm chuẩn của Bộ môn Dị ứng - Miễn dịch lâm sàng ĐHYHN:\n24.1. Bất thường huyết học đặc trưng nhất trong công thức máu của bệnh nhân mắc hội chứng DRESS là:\nA. Tăng bạch cầu ái toan (Eosinophilia)\nB. Tăng đơn thuần bạch cầu ái kiềm\nC. Giảm đơn độc hồng cầu lưới\nD. Tăng tiểu cầu tiên phát\n24.2. Sự tái hoạt hóa của loại virus nào sau đây đóng vai trò quan trọng trong cơ chế bệnh sinh và liên quan đến sự kéo dài/tái phát của hội chứng DRESS?\nA. HHV-6 (Human Herpesvirus 6)\nB. HPV (Human Papillomavirus)\nC. Virus viêm gan A (HAV)\nD. Virus Dengue\nĐÁP ÁN THAY ĐỔI: Bổ sung đáp án chuẩn 24.1: A, 24.2: A."
     },
     {
       "id": "q_50",
@@ -960,10 +960,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Mày đay cấp"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 27: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh))",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh).",
-      "_e": 11,
-      "stem_id": "case_s312_3_di_ung_r30"
+      "stem_id": "case_s312_3_di_ung_r30",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 27.1 (Đáp án A - Viêm da cơ địa):\n- Trẻ nhũ nhi 5 tháng tuổi (< 2 tuổi), có tổn thương điển hình của Viêm da cơ địa thể nhũ nhi (chàm sữa - infantile eczema): ban đỏ, mụn nước, rỉ dịch, ngứa rát đối xứng ở vùng má và cằm 2 bên (thường chừa vùng tam giác mũi - miệng), kèm tiền sử gia đình rõ rệt có cơ địa dị ứng (mẹ hen phế quản, bố dị ứng tôm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Mày đay mạn) và D (Mày đay cấp) sai vì tổn thương cơ bản của mày đay là sẩn phù tự lặn trong < 24 giờ, không bao giờ có mụn nước trên bề mặt.\n- C sai (Hồng ban gìấy): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm da cơ địa)."
     },
     {
       "id": "q_53",
@@ -978,10 +978,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. IV"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 27: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh))",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh).",
-      "_e": 11,
-      "stem_id": "case_s312_3_di_ung_r30"
+      "stem_id": "case_s312_3_di_ung_r30",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 27.2 (Đáp án A - Quá mẫn týp I):\n- Mặc dù cơ chế viêm da cơ địa rất phức tạp (phối hợp týp I và týp IV), trong hệ thống câu hỏi trắc nghiệm ĐHYHN, viêm da cơ địa giai đoạn cấp ở trẻ nhỏ với cơ địa atopy, tăng IgE và đáp ứng Th2 (IL-4, IL-5, IL-13) được xếp vào nhóm liên quan quá mẫn týp I (để phân biệt với viêm da tiếp xúc dị ứng là týp IV).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (Týp II) và C (Týp III) không tham gia vào viêm da cơ địa; D (Týp IV) là cơ chế chính của viêm da tiếp xúc dị ứng."
     },
     {
       "id": "q_54",
@@ -996,10 +996,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. IL13"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 27: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh))",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh).",
-      "_e": 11,
-      "stem_id": "case_s312_3_di_ung_r30"
+      "stem_id": "case_s312_3_di_ung_r30",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 27.3 (Đáp án C - IL-6): Giai đoạn cấp của viêm da cơ địa qua trung gian Th2 tiết IL-4, IL-5, IL-13; không phải IL-6.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (IL-4), B (IL-5), D (IL-13) đều là các cytokine Th2 chủ chốt trong viêm da cơ địa."
     },
     {
       "id": "q_55",
@@ -1014,10 +1014,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 2,
-      "ans": "4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh) (Tổng hợp Case Câu 27: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh))",
+      "ans": "4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh)",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2A, 3C, 4C (hoặc 4D nếu câu hỏi hỏi chung các yếu tố nguy cơ và thúc đẩy bệnh).",
-      "_e": 11,
-      "stem_id": "case_s312_3_di_ung_r30"
+      "stem_id": "case_s312_3_di_ung_r30",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 27.4 (Đáp án C - Trời khô hanh):\n- Tiền sử mẹ bị hen phế quản (A) và bố nổi mày đay sau ăn tôm (B) là yếu tố DI TRUYỀN (tiền sử gia đình atopy - nằm trong tiêu chuẩn chính Hanifin & Rajka) quy định nguy cơ mắc bệnh bẩm sinh của trẻ.\n- Còn thời tiết 'trời khô hanh' (C - độ ẩm không khí thấp, mùa thu đông) làm tăng mất nước qua thượng bì (TEWL), làm suy giảm hoạt tính enzym phân cắt filaggrin thành các yếu tố giữ ẩm tự nhiên (NMF), khiến da khô nứt nẻ và trực tiếp làm BÙNG PHÁT / TĂNG NẶNG triệu chứng viêm da cơ địa ở trẻ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: A và B là yếu tố nguy cơ di truyền (cơ địa atopy gia đình), không phải yếu tố môi trường làm bùng phát đợt cấp khi thời tiết thay đổi.\n- D sai (Tất cả): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Trời khô hanh)."
     },
     {
       "id": "q_56",
@@ -1032,10 +1032,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. B & C"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 28: 1A, 2D, 3C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 12,
-      "stem_id": "case_s312_3_di_ung_r31"
+      "stem_id": "case_s312_3_di_ung_r31",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 28.1 (Đáp án A - Giai đoạn cấp tính):\n- Theo Giáo trình ĐHYHN, tổn thương da trong viêm da cơ địa được chia làm 3 giai đoạn dựa vào tính chất tổn thương cơ bản hiện tại (chứ không chỉ dựa vào tổng thời gian bị bệnh):\n  + Giai đoạn CẤP TÍNH: Đám đỏ da ranh giới không rõ, phù nề, trên bề mặt có nhiều MỤN NƯỚC, trợt da và TIẾT DỊCH RỈ VÀNG (như ở bệnh nhi 10 tháng tuổi này: 'nổi ban ở má, đỏ da, mụn nước tiết rỉ vàng').\n  + Giai đoạn BÁN CẤP: Đám đỏ da giảm phù nề, hết mụn nước rỉ dịch, bề mặt khô hơn, đóng vảy tiết và bong vảy da.\n  + Giai đoạn MẠN TÍNH: Da dày khô, thâm nhiễm, hằn cổ trâu (lichen hóa - lichenification), các sẩn huyết thanh do cào gãi mạn tính.\n- Ngoài ra, phân chia theo lứa tuổi: Giai đoạn nhũ nhi (< 2 tuổi) tổn thương chủ yếu là hình thái cấp tính (mụn nước, rỉ dịch) ở hai má, trán, cằm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Bán cấp) chỉ đúng khi tổn thương đã khô, hết rỉ dịch và bong vảy; C (Mạn tính) chỉ đúng khi tổn thương đã dày da, lichen hóa (thường gặp ở trẻ lớn > 2 tuổi và người lớn).\n- D sai (B & C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Cấp)."
     },
     {
       "id": "q_57",
@@ -1050,10 +1050,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Triệu chứng tăng theo thời gian"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 28: 1A, 2D, 3C)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 12,
-      "stem_id": "case_s312_3_di_ung_r31"
+      "stem_id": "case_s312_3_di_ung_r31",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 28.2 (Đáp án D) & Câu 28.3 (Đáp án C) - Bộ tiêu chuẩn Hanifin và Rajka (1980):\n- Chẩn đoán xác định Viêm da cơ địa khi có >= 3/4 tiêu chuẩn chính VÀ >= 3/23 tiêu chuẩn phụ.\n- 4 TIÊU CHUẨN CHÍNH (Major criteria) bắt buộc phải thuộc lòng:\n  (1) Ngứa (Pruritus).\n  (2) Hình thái và vị trí tổn thương điển hình theo lứa tuổi (Trẻ < 2 tuổi: mặt, má, mặt duỗi các chi; Trẻ lớn và người lớn: nếp gấp khuỷu tay, khoeo chân, cổ, lichen hóa).\n  (3) Tiến triển mạn tính hoặc tái đi tái lại nhiều lần (Chronic or chronically relapsing dermatitis).\n  (4) Tiền sử cá nhân hoặc gia đình mắc các bệnh cơ địa dị ứng / atopy (hen phế quản, viêm mũi dị ứng, viêm da cơ địa).\n- Do đó: Ở câu 28.2, 'Triệu chứng tăng theo thời gian' (D) KHÔNG phải là tiêu chuẩn chính (thực tế viêm da cơ địa ở trẻ em thường thuyên giảm dần khi trẻ lớn lên). Ở câu 28.3, 'Mẹ có tiền sử hen' (C) thuộc TIÊU CHUẨN CHÍNH số (4) chứ không phải tiêu chuẩn phụ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Viêm da mạn tính và tái phát), B (Ngứa), C (Mẹ tiền sử hen - tiền sử gia đình atopy) đều là 3 trong 4 tiêu chuẩn chính của Hanifin & Rajka 1980."
     },
     {
       "id": "q_58",
@@ -1068,10 +1068,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Khô da"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 28: 1A, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 12,
-      "stem_id": "case_s312_3_di_ung_r31"
+      "stem_id": "case_s312_3_di_ung_r31",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Chẩn đoán xác định Viêm da cơ địa khi có >= 3/4 tiêu chuẩn chính VÀ >= 3/23 tiêu chuẩn phụ.\n- 4 TIÊU CHUẨN CHÍNH (Major criteria) bắt buộc phải thuộc lòng:\n  (1) Ngứa (Pruritus).\n  (2) Hình thái và vị trí tổn thương điển hình theo lứa tuổi (Trẻ < 2 tuổi: mặt, má, mặt duỗi các chi; Trẻ lớn và người lớn: nếp gấp khuỷu tay, khoeo chân, cổ, lichen hóa).\n  (3) Tiến triển mạn tính hoặc tái đi tái lại nhiều lần (Chronic or chronically relapsing dermatitis).\n  (4) Tiền sử cá nhân hoặc gia đình mắc các bệnh cơ địa dị ứng / atopy (hen phế quản, viêm mũi dị ứng, viêm da cơ địa).\n- Do đó: Ở câu 28.2, 'Triệu chứng tăng theo thời gian' (D) KHÔNG phải là tiêu chuẩn chính (thực tế viêm da cơ địa ở trẻ em thường thuyên giảm dần khi trẻ lớn lên). Ở câu 28.3, 'Mẹ có tiền sử hen' (C) thuộc TIÊU CHUẨN CHÍNH số (4) chứ không phải tiêu chuẩn phụ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Ngứa khi ra mồ hôi), B (Tuổi khởi phát bệnh sớm < 2 tuổi), D (Khô da - Xerosis) đều là các tiêu chuẩn PHỤ chính xác trong 23 tiêu chuẩn phụ của Hanifin & Rajka 1980 (cùng với tăng IgE huyết thanh, dễ nhiễm trùng da do tụ cầu/Herpes, chàm núm vú, viêm môi, nếp gấp mí dưới Dennie-Morgan, quầng thâm quanh mắt, vảy phấn trắng, dày sừng nang lông, chứng da vẽ nổi trắng, đục thủy tinh thể dưới bao trước, giác mạc hình chóp, bệnh nặng lên do yếu tố môi trường/xúc cảm)."
     },
     {
       "id": "q_59",
@@ -1086,10 +1086,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Mạn"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 29: 1A, 2B, 3A)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2B, 3A.",
-      "_e": 13,
-      "stem_id": "case_s312_3_di_ung_r32"
+      "stem_id": "case_s312_3_di_ung_r32",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 29.1 (Đáp án A - Cấp tính):\n- Trẻ 10 tháng tuổi (thể nhũ nhi < 2 tuổi) có tổn thương ban đỏ, mụn nước/bọng nước nhỏ tập trung vùng má, ngứa nhiều -> Hình thái tổn thương da cấp tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B, C, D sai vì trẻ đang có tổn thương mụn nước/bọng nước xuất tiết điển hình của giai đoạn cấp, chưa chuyển sang đóng vảy khô (bán cấp) hay lichen hóa (mạn tính)."
     },
     {
       "id": "q_60",
@@ -1104,10 +1104,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Bệnh tái phát"
       ],
       "correct_idx": 1,
-      "ans": "2B (Tổng hợp Case Câu 29: 1A, 2B, 3A)",
+      "ans": "2B",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2B, 3A.",
-      "_e": 13,
-      "stem_id": "case_s312_3_di_ung_r32"
+      "stem_id": "case_s312_3_di_ung_r32",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 29.2 (Đáp án B - Bệnh diễn biến từ từ tăng dần):\n- Đối chiếu với 4 tiêu chuẩn chính của Hanifin & Rajka (1980): (1) Ngứa; (2) Viêm da mạn tính và tái phát nhiều lần (D); (3) Hình thái và vị trí điển hình theo tuổi - ban đỏ mụn nước ở má trẻ nhũ nhi (C); (4) Tiền sử cá nhân hoặc gia đình có bệnh atopy (A). 'Bệnh diễn biến từ từ tăng dần' (B) không nằm trong tiêu chuẩn Hanifin & Rajka.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A, C, D đều là các tiêu chuẩn chính có mặt ở bệnh nhi này.\n- D sai (Bệnh tái phát): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Bệnh diễn biến từ từ tăng dần)."
     },
     {
       "id": "q_61",
@@ -1122,10 +1122,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Xu hướng nhiễm trùng da"
       ],
       "correct_idx": 0,
-      "ans": "3A (Tổng hợp Case Câu 29: 1A, 2B, 3A)",
+      "ans": "3A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2B, 3A.",
-      "_e": 13,
-      "stem_id": "case_s312_3_di_ung_r32"
+      "stem_id": "case_s312_3_di_ung_r32",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 29.3 (Đáp án A - Mẹ bị viêm mũi dị ứng):\n- 'Mẹ bị viêm mũi dị ứng' là tiền sử gia đình mắc bệnh atopy, thuộc nhóm 4 TIÊU CHUẨN CHÍNH, không phải tiêu chuẩn phụ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: B (Tuổi khởi phát sớm), C (Ngứa khi ra mồ hôi), D (Xu hướng dễ nhiễm trùng da, đặc biệt là tụ cầu vàng S. aureus và virus Herpes simplex gây Eczema herpeticum) đều thuộc nhóm 23 tiêu chuẩn phụ của Hanifin & Rajka 1980."
     },
     {
       "id": "q_62",
@@ -1140,10 +1140,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. B&C"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 30: 1A, 2D, 3C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 14,
-      "stem_id": "case_s312_3_di_ung_r33"
+      "stem_id": "case_s312_3_di_ung_r33",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 30.1 (Đáp án A - Cấp tính): Trẻ 10 tháng tuổi có ban đỏ vùng má cằm 2 bên kèm mụn nước, rỉ dịch, cào gãi -> Tổn thương da giai đoạn cấp tính điển hình của viêm da cơ địa thời kỳ nhũ nhi (< 2 tuổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Bán cấp) và C (Mạn) sai vì tổn thương đang có mụn nước và rỉ dịch.\n- D sai (B&C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Cấp)."
     },
     {
       "id": "q_63",
@@ -1158,10 +1158,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Nặng lên khi trời lạnh"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 30: 1A, 2D, 3C)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 14,
-      "stem_id": "case_s312_3_di_ung_r33"
+      "stem_id": "case_s312_3_di_ung_r33",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 30.2 (Đáp án D - Nặng lên khi trời lạnh):\n- Trong bộ tiêu chuẩn Hanifin & Rajka (1980), 'Tiến triển bệnh chịu ảnh hưởng bởi các yếu tố môi trường (như nặng lên khi trời lạnh, hanh khô) và yếu tố tâm lý/cảm xúc' là một trong 23 TIÊU CHUẨN PHỤ, không phải tiêu chuẩn chính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Viêm da mạn tính và tái phát), B (Ngứa), C (Mẹ tiền sử hen) đều thuộc 4 tiêu chuẩn chính của Hanifin & Rajka."
     },
     {
       "id": "q_64",
@@ -1176,10 +1176,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Khô da"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 30: 1A, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 4: Viêm da dị ứng): Đối chiếu chuẩn kiến thức Lec 4: Viêm da dị ứng ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 14,
-      "stem_id": "case_s312_3_di_ung_r33"
+      "stem_id": "case_s312_3_di_ung_r33",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 30.3 (Đáp án C - Mẹ có tiền sử hen):\n- 'Mẹ có tiền sử hen phế quản' thuộc tiêu chuẩn chính số 4 (Tiền sử cá nhân hoặc gia đình mắc bệnh cơ địa dị ứng: hen phế quản, viêm mũi dị ứng, viêm da cơ địa), không phải tiêu chuẩn phụ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Nặng lên khi trời lạnh), B (Tuổi phát bệnh sớm), D (Khô da) đều là các tiêu chuẩn phụ trong bộ tiêu chuẩn Hanifin & Rajka 1980."
     },
     {
       "id": "q_65",
@@ -1415,10 +1415,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giảm"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 44: 1A, 2C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 5: Hen phế quản): Đối chiếu chuẩn kiến thức Lec 5: Hen phế quản ĐHYHN. Đáp án chuẩn: 1A, 2C.",
-      "_e": 15,
-      "stem_id": "case_s312_3_di_ung_r47"
+      "stem_id": "case_s312_3_di_ung_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 44.1 (Đáp án A - Tăng độ đàn hồi lồng ngực):\n- Như đã phân tích ở Câu 43, béo phì (BMI = 34 kg/m2) làm **GIẢM** độ đàn hồi (compliance) của thành ngực, giảm thể tích dự trữ thở ra (ERV) và giảm dung tích cặn chức năng (FRC).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Giảm ERV) và C (Giảm FRC) đều là biến đổi thực sự do béo phì gây ra.\n- D sai (Giảm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tăng độ đàn hồi lồng ngực)."
     },
     {
       "id": "q_79",
@@ -1433,10 +1433,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hen dị ứng"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 44: 1A, 2C)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 5: Hen phế quản): Đối chiếu chuẩn kiến thức Lec 5: Hen phế quản ĐHYHN. Đáp án chuẩn: 1A, 2C.",
-      "_e": 15,
-      "stem_id": "case_s312_3_di_ung_r47"
+      "stem_id": "case_s312_3_di_ung_r47",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 44.2 (Đáp án C - Kiểu hình Hen Th2 giảm / Th2-low / T2-low):\n- Theo phân loại kiểu hình hen phế quản của GINA và Giáo trình ĐHYHN, hen phế quản được chia thành 2 nhóm cơ chế nội sinh (Endotypes) lớn:\n  + **Nhóm Hen Th2-cao (Th2-high / T2-high)**: Gồm Hen dị ứng khởi phát sớm (tăng IgE, test da dương tính) và Hen tăng bạch cầu ái toan khởi phát muộn (tăng IL-4, IL-5, IL-13, tăng FeNO, tăng Eosinophil máu/đờm, đáp ứng tốt với ICS).\n  + **Nhóm Hen Th2-thấp (Th2-low / Non-T2)**: Đặc trưng điển hình bởi **Kiểu hình Hen liên quan đến béo phì (Obesity-associated asthma)** (thường gặp ở phụ nữ trưởng thành, BMI >= 30, triệu chứng khó thở nhiều nhưng **IgE bình thường, không tăng bạch cầu ái toan**, nền viêm chủ yếu liên quan đến stress oxy hóa, adipokine từ mô mỡ như Leptin, IL-6, TNF-alpha, IL-17 / bạch cầu trung tính, và ít đáp ứng hơn với ICS đơn thuần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Tăng bạch cầu ái toan), B (Th2 tăng), D (Hen dị ứng) đều thuộc cùng một nhóm **Th2-high**, chỉ đúng khi bệnh nhân có tiền sử dị ứng, tăng IgE đặc hiệu, tăng FeNO hoặc tăng bạch cầu ái toan máu/đờm."
     },
     {
       "id": "q_80",
@@ -1451,10 +1451,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tăng bạch cầu ái toan"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 45: 1A, 2C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 5: Hen phế quản): Đối chiếu chuẩn kiến thức Lec 5: Hen phế quản ĐHYHN. Đáp án chuẩn: 1A, 2C.",
-      "_e": 16,
-      "stem_id": "case_s312_3_di_ung_r48"
+      "stem_id": "case_s312_3_di_ung_r48",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 5.1 (Đáp án A - Tăng độ đàn hồi của lồng ngực):\n- Béo phì (BMI = 34 kg/m2) gây tải trọng khối mỡ đè ép lên thành ngực và cơ hoành, làm **giảm độ đàn hồi (độ giãn nở) của thành ngực**, giảm thể tích dự trữ thở ra (ERV), giảm dung tích cặn chức năng (FRC) và gây đóng đường thở nhỏ sớm dẫn đến ứ khí cục bộ (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Giảm FRC), C (Giảm ERV), D (Ứ khí cục bộ do xẹp đường thở ngoại vi sớm ở đáy phổi) đều là hậu quả sinh lý hô hấp đúng của béo phì."
     },
     {
       "id": "q_81",
@@ -1469,10 +1469,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Ứ khí cục bộ"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 45: 1A, 2C)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 5: Hen phế quản): Đối chiếu chuẩn kiến thức Lec 5: Hen phế quản ĐHYHN. Đáp án chuẩn: 1A, 2C.",
-      "_e": 16,
-      "stem_id": "case_s312_3_di_ung_r48"
+      "stem_id": "case_s312_3_di_ung_r48",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 5.2 (Đáp án C - Th2 giảm):\n- Bệnh nhân nữ, béo phì (BMI 34), khó giảm cân, khởi phát hen ở tuổi trưởng thành với xét nghiệm IgE huyết thanh không tăng -> Điển hình của kiểu hình **Hen liên quan đến béo phì (Obesity-related asthma)** thuộc nhóm nội hình **Th2 giảm (Th2-low / T2-low)**, không qua trung gian IgE và ít có viêm tăng bạch cầu ái toan.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (Qua trung gian IgE), B (Tăng bạch cầu ái toan), D (Th2 tăng) đều thuộc nhóm Hen Th2-cao (T2-high), trái ngược với dữ kiện IgE không tăng và kiểu hình hen béo phì ở bệnh nhân này."
     },
     {
       "id": "q_82",
@@ -1487,10 +1487,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Th2 tăng"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 45: 1A, 2C)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 5: Hen phế quản): Đối chiếu chuẩn kiến thức Lec 5: Hen phế quản ĐHYHN. Đáp án chuẩn: 1A, 2C.",
-      "_e": 16,
-      "stem_id": "case_s312_3_di_ung_r48"
+      "stem_id": "case_s312_3_di_ung_r48",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Bệnh nhân nữ, béo phì (BMI 34), khó giảm cân, khởi phát hen ở tuổi trưởng thành với xét nghiệm IgE huyết thanh không tăng -> Điển hình của kiểu hình **Hen liên quan đến béo phì (Obesity-related asthma)** thuộc nhóm nội hình **Th2 giảm (Th2-low / T2-low)**, không qua trung gian IgE và ít có viêm tăng bạch cầu ái toan.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Qua trung gian IgE): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Th2 giảm).\n- B sai (Tăng bạch cầu ái toan): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Th2 giảm).\n- D sai (Th2 tăng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Th2 giảm)."
     },
     {
       "id": "q_83",
@@ -1675,10 +1675,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. 5"
       ],
       "correct_idx": 1,
-      "ans": "1B (Tổng hợp Case Câu 56: 1B, 2A, 3C)",
+      "ans": "1B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1B, 2A, 3C.",
-      "_e": 17,
-      "stem_id": "case_s312_3_di_ung_r59"
+      "stem_id": "case_s312_3_di_ung_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 56.1 (Đáp án B - 3 tiêu chuẩn miễn dịch) - Đối chiếu chuẩn SLICC 2012:\n- Bộ tiêu chuẩn SLICC 2012 gồm 17 tiêu chuẩn, chia làm **11 tiêu chuẩn lâm sàng** và **6 tiêu chuẩn miễn dịch** (Chẩn đoán xác định SLE khi có >= 4/17 tiêu chuẩn, trong đó có ít nhất 1 tiêu chuẩn lâm sàng và 1 tiêu chuẩn miễn dịch; HOẶC sinh thiết thận có viêm thận Lupus kèm ANA hoặc anti-dsDNA dương tính):\n  + **6 Tiêu chuẩn miễn dịch của SLICC 2012** gồm: (1) ANA dương tính; (2) Anti-dsDNA dương tính; (3) Anti-Sm dương tính; (4) Kháng thể kháng phospholipid dương tính; (5) Bổ thể thấp (giảm C3, C4 hoặc CH50); (6) Nghiệm pháp **Coombs trực tiếp dương tính** (khi không có thiếu máu tan máu).\n  + Ở bệnh nhân này có: **ANA (+), anti-dsDNA (+), và Coombs trực tiếp (+)** -> Có đúng **3 tiêu chuẩn miễn dịch** (còn giảm Hb/tan máu, giảm BC, giảm TC được xếp vào nhóm **11 tiêu chuẩn lâm sàng** của SLICC 2012).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Nếu chọn 5 hoặc 6 là do nhầm các chỉ số huyết học (giảm Hb, giảm BC, giảm TC) sang nhóm tiêu chuẩn miễn dịch; thực tế trong SLICC 2012, cả 3 tiêu chuẩn huyết học (Thiếu máu tan máu, Giảm bạch cầu < 4 G/L hoặc lympho < 1,5 G/L, Giảm tiểu cầu < 100 G/L) đều nằm trong bảng **Tiêu chuẩn lâm sàng**.\n- A sai (2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 3).\n- C sai (4): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 3).\n- D sai (5): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 3)."
     },
     {
       "id": "q_94",
@@ -1693,10 +1693,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Ban hình đĩa"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 56: 1B, 2A, 3C)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1B, 2A, 3C.",
-      "_e": 17,
-      "stem_id": "case_s312_3_di_ung_r59"
+      "stem_id": "case_s312_3_di_ung_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 56.2 (Đáp án A - Sốt):\n- Trong bộ tiêu chuẩn **SLICC 2012**, triệu chứng **Sốt** KHÔNG được đưa vào làm tiêu chuẩn chẩn đoán.\n- Ngược lại, đến bộ tiêu chuẩn **EULAR/ACR 2019**, **Sốt > 38,3°C không rõ nguyên nhân** mới chính thức được đưa vào làm một miền lâm sàng (được tính **2 điểm**).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (Rụng tóc không sẹo - Non-scarring alopecia), C (Ban cánh bướm - Lupus da cấp), D (Ban hình đĩa - Lupus da mạn) đều là các tiêu chuẩn lâm sàng chính thức có mặt trong cả SLICC 2012 lẫn EULAR/ACR 2019 (lưu ý: Rụng tóc không sẹo và Loét miệng không có trong ACR 1997 cũ hoặc Rụng tóc bị lược bỏ ở ACR 1982/1997 rồi được đưa trở lại vào SLICC 2012)."
     },
     {
       "id": "q_95",
@@ -1711,10 +1711,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Thiếu vitamin B12 đơn độc"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 56: 1B, 2A, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1B, 2A, 3C.",
-      "_e": 17,
-      "stem_id": "case_s312_3_di_ung_r59"
+      "stem_id": "case_s312_3_di_ung_r59",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 56.3 (Đáp án C - Tất cả):\n- Theo Giáo trình ĐHYHN, thiếu máu trong SLE có 3 nhóm nguyên nhân chính phối hợp: (1) **Do cơ chế miễn dịch của bệnh**: Thiếu máu do bệnh viêm mạn tính (IL-6 làm tăng Hepcidin ức chế giải phóng sắt - phổ biến nhất, chiếm 60–80%) và Thiếu máu tan máu tự miễn (AIHA - có Coombs trực tiếp dương tính như ở bệnh nhân này); (2) **Do thuốc điều trị**: Thuốc ức chế miễn dịch ức chế tủy xương hoặc Corticoid/NSAIDs gây xuất huyết tiêu hóa rỉ rả thiếu sắt; (3) **Do biến chứng nội tạng**: Suy thận mạn làm giảm Erythropoietin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Corticoid gây xuất huyết tiêu hóa / ức chế miễn dịch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tất cả các nguyên nhân trên).\n- B sai (Viêm mạn tính và tan máu tự miễn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tất cả các nguyên nhân trên).\n- D sai (Thiếu vitamin B12 đơn độc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Tất cả các nguyên nhân trên)."
     },
     {
       "id": "q_96",
@@ -1729,12 +1729,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 57.1 (Đáp án D - Tất cả):\n- Phù 2 chi dưới, tăng cân nhanh trên bệnh nhân SLE có HA 160/90 mmHg và tiếng T2 đanh mạnh có thể do phối hợp của: (1) **Tổn thương thận (Viêm cầu thận Lupus / Hội chứng thận hư / Suy thận)** làm giảm áp lực keo máu và giữ muối nước; (2) **Suy tim** (do viêm cơ tim Lupus, tăng huyết áp ác tính); và (3) **Tăng áp lực động mạch phổi (TAĐMP)** biểu hiện bằng tiếng T2 đanh mạnh ở ổ van động mạch phổi gây suy tim phải ứ máu ngoại vi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- B sai (TAĐMP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả)."
     },
     {
       "id": "q_97",
@@ -1749,12 +1749,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A, B, C (và bilan protein niệu 24h, albumin máu, chức năng thận)"
       ],
       "correct_idx": 3,
-      "ans": "2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C) (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C)",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 57.2 (Đáp án D - Cả 1, 2, 3, 4):\n- (1) Công thức máu: Đánh giá mức độ thiếu máu (niêm mạc nhợt, mạch nhanh) và giảm bạch cầu/tiểu cầu trong đợt cấp SLE.\n- (2) Sinh hóa máu (Ure, Creatinin, Protein, Albumin máu, men gan) & Nước tiểu: Chẩn đoán suy thận, hội chứng thận hư và loại trừ phù do xơ gan.\n- (3) Bổ thể C3, C4 và anti-dsDNA: Đánh giá hoạt tính miễn dịch của đợt cấp viêm thận Lupus (khi đợt cấp hoạt động, C3 và C4 giảm thấp do bị tiêu thụ, còn hiệu giá anti-dsDNA tăng cao).\n- (4) Siêu âm Doppler tim: Đánh giá chức năng tâm thu thất trái, tràn dịch màng ngoài tim và đo áp lực động mạch phổi (do khám thấy T2 đanh mạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- B sai (Xét nghiệm virus (viêm gan B, C, HIV)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A, B, C (và bilan protein niệu 24h, albumin máu, chức năng thận))."
     },
     {
       "id": "q_98",
@@ -1769,12 +1769,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 57.3 (Đáp án B - Viêm cầu thận / Theo dõi Hội chứng thận hư / Thiếu máu / Lupus):\n- Tại sao chỉ chẩn đoán **Theo dõi Hội chứng thận hư (TD HCTH)** mà chưa chẩn đoán xác định HCTH? Vì theo tiêu chuẩn chẩn đoán Hội chứng thận hư ở người lớn của Bộ Y tế và ĐHYHN, phải có đủ **2 tiêu chuẩn bắt buộc**:\n  + (1) Protein niệu >= 3,5 g/24 giờ (bệnh nhân đã có: 3,56 g/24h).\n  + (2) **Protein máu giảm < 60 g/L VÀ Albumin máu giảm < 30 g/L**.\n- Do dữ kiện đề bài ghi **'chưa có / không có kết quả albumin máu'** nên chưa đủ tiêu chuẩn bắt buộc số (2) để khẳng định HCTH, chỉ được phép đặt chẩn đoán là **Theo dõi Hội chứng thận hư** kèm **Viêm cầu thận** (vì có đái máu 300 HC + tăng HA + protein niệu) và **Thiếu máu** (Hb 86 g/L) trên nền **Lupus ban đỏ hệ thống**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. B)."
     },
     {
       "id": "q_99",
@@ -1789,12 +1789,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - (1) Công thức máu: Đánh giá mức độ thiếu máu (niêm mạc nhợt, mạch nhanh) và giảm bạch cầu/tiểu cầu trong đợt cấp SLE.\n- (2) Sinh hóa máu (Ure, Creatinin, Protein, Albumin máu, men gan) & Nước tiểu: Chẩn đoán suy thận, hội chứng thận hư và loại trừ phù do xơ gan.\n- (3) Bổ thể C3, C4 và anti-dsDNA: Đánh giá hoạt tính miễn dịch của đợt cấp viêm thận Lupus (khi đợt cấp hoạt động, C3 và C4 giảm thấp do bị tiêu thụ, còn hiệu giá anti-dsDNA tăng cao).\n- (4) Siêu âm Doppler tim: Đánh giá chức năng tâm thu thất trái, tràn dịch màng ngoài tim và đo áp lực động mạch phổi (do khám thấy T2 đanh mạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. B)."
     },
     {
       "id": "q_100",
@@ -1809,12 +1809,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - (1) Công thức máu: Đánh giá mức độ thiếu máu (niêm mạc nhợt, mạch nhanh) và giảm bạch cầu/tiểu cầu trong đợt cấp SLE.\n- (2) Sinh hóa máu (Ure, Creatinin, Protein, Albumin máu, men gan) & Nước tiểu: Chẩn đoán suy thận, hội chứng thận hư và loại trừ phù do xơ gan.\n- (3) Bổ thể C3, C4 và anti-dsDNA: Đánh giá hoạt tính miễn dịch của đợt cấp viêm thận Lupus (khi đợt cấp hoạt động, C3 và C4 giảm thấp do bị tiêu thụ, còn hiệu giá anti-dsDNA tăng cao).\n- (4) Siêu âm Doppler tim: Đánh giá chức năng tâm thu thất trái, tràn dịch màng ngoài tim và đo áp lực động mạch phổi (do khám thấy T2 đanh mạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. B)."
     },
     {
       "id": "q_101",
@@ -1829,12 +1829,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. 1,2,3,4"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - (1) Công thức máu: Đánh giá mức độ thiếu máu (niêm mạc nhợt, mạch nhanh) và giảm bạch cầu/tiểu cầu trong đợt cấp SLE.\n- (2) Sinh hóa máu (Ure, Creatinin, Protein, Albumin máu, men gan) & Nước tiểu: Chẩn đoán suy thận, hội chứng thận hư và loại trừ phù do xơ gan.\n- (3) Bổ thể C3, C4 và anti-dsDNA: Đánh giá hoạt tính miễn dịch của đợt cấp viêm thận Lupus (khi đợt cấp hoạt động, C3 và C4 giảm thấp do bị tiêu thụ, còn hiệu giá anti-dsDNA tăng cao).\n- (4) Siêu âm Doppler tim: Đánh giá chức năng tâm thu thất trái, tràn dịch màng ngoài tim và đo áp lực động mạch phổi (do khám thấy T2 đanh mạnh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- D sai (1,2,3,4): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 1,2,3)."
     },
     {
       "id": "q_102",
@@ -1849,12 +1849,12 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hormon"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 57: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọn 2C), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D (chọn cả 1, 2, 3, 4 như câu 60.2; nếu đề chỉ hỏi xét nghiệm chẩn đoán nguyên nhân phù đơn thuần mới chọ.",
-      "_e": 18,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_3_di_ung_r60"
+      "stem_id": "case_s312_3_di_ung_r60",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Tại sao chỉ chẩn đoán **Theo dõi Hội chứng thận hư (TD HCTH)** mà chưa chẩn đoán xác định HCTH? Vì theo tiêu chuẩn chẩn đoán Hội chứng thận hư ở người lớn của Bộ Y tế và ĐHYHN, phải có đủ **2 tiêu chuẩn bắt buộc**:\n  + (1) Protein niệu >= 3,5 g/24 giờ (bệnh nhân đã có: 3,56 g/24h).\n  + (2) **Protein máu giảm < 60 g/L VÀ Albumin máu giảm < 30 g/L**.\n- Do dữ kiện đề bài ghi **'chưa có / không có kết quả albumin máu'** nên chưa đủ tiêu chuẩn bắt buộc số (2) để khẳng định HCTH, chỉ được phép đặt chẩn đoán là **Theo dõi Hội chứng thận hư** kèm **Viêm cầu thận** (vì có đái máu 300 HC + tăng HA + protein niệu) và **Thiếu máu** (Hb 86 g/L) trên nền **Lupus ban đỏ hệ thống**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A (Chẩn đoán xác định ngay HCTH) chỉ ĐÚNG khi đã có thêm kết quả xét nghiệm sinh hóa máu cho thấy **Albumin máu < 30 g/L và/hoặc Protein máu < 60 g/L**. Phương án C (Bỏ qua TD HCTH) sai vì Protein niệu 24h của bệnh nhân đã vượt ngưỡng thận hư (3,56 g/24h > 3,5 g/24h) kèm phù to nên bắt buộc phải theo dõi HCTH.\n- D sai (Hormon): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm cầu thận/ TD HCTH/ Thiếu máu/ Lupus.)."
     },
     {
       "id": "q_103",
@@ -1869,10 +1869,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A và B"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 58: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B.",
-      "_e": 19,
-      "stem_id": "case_s312_3_di_ung_r61"
+      "stem_id": "case_s312_3_di_ung_r61",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.1 (Đáp án D - Cả A và B):\n- Trên bệnh nhân nữ 24 tuổi mắc SLE tự ý bỏ điều trị Cyclophosphamide 2 tháng, vào viện vì phù 2 chi dưới tiến triển nhanh (tăng 5kg/2 tuần) và tăng huyết áp (160/90 mmHg), hai cơ chế gây phù hàng đầu cần đặt ra là: **Mất albumin qua nước tiểu** (do bùng phát viêm cầu thận Lupus / hội chứng thận hư làm giảm áp lực keo huyết tương) và **Suy tim** (do tăng huyết áp cấp tính, quá tải thể tích do suy thận hoặc tổn thương cơ tim/màng ngoài tim do Lupus).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Phương án C (Tăng áp lực tĩnh mạch cửa) SAI vì bệnh nhân không có tiền sử bệnh gan mạn tính, khám không có cổ trướng hay tuần hoàn bàng hệ; tăng áp lực tĩnh mạch cửa chỉ gây phù và cổ trướng trong Xơ gan mất bù hoặc Hội chứng Budd-Chiari.\n- A sai (Suy tim): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A và B).\n- B sai (Mất albumin qua nước tiểu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A và B).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nĐÃ SỬA: Đây là bản đầy đủ số liệu của Câu 57 (Bệnh nhân nữ 24 tuổi, SLE điều trị CYC 4 tháng, ngừng điều trị 2 tháng nay, phù 2 chi dưới, tăng 5kg/2 tuần, HA 160/90 mmHg):\n- Phù ở bệnh nhân này có thể do -> D (Cả A - Suy tim và B - Mất albumin qua nước tiểu).\n- Cần làm thêm những xét nghiệm cần thiết gì -> Chọn **a + b + c + d** (nếu câu hỏi chỉ hỏi xét nghiệm đánh giá trực tiếp nguyên nhân phù thì mới bỏ c, nhưng câu hỏi hỏi xét nghiệm cần thiết cho bệnh nhân SLE bỏ trị vào viện vì đợt cấp thận thì chọn cả 4 như đề ghi chú 'có đáp án có cả 4').\n- Chẩn đoán xác định khi có Protein niệu 3,56 g/24h, HC niệu 300, Hb 86 g/L, chưa có kết quả Albumin máu -> B (Viêm cầu thận / Theo dõi HCTH / Thiếu máu / Lupus).\nĐÁP ÁN THAY ĐỔI: Chuẩn hóa đáp án 1D, 2: a+b+c+d (hoặc a+b+d nếu chỉ hỏi XN tìm nguyên nhân phù), 3B."
     },
     {
       "id": "q_104",
@@ -1887,10 +1887,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Siêu âm Doppler Tim a+b+c+d (chọn các xn, có đáp án có cả 4)"
       ],
       "correct_idx": 0,
-      "ans": "2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù) (Tổng hợp Case Câu 58: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B)",
+      "ans": "a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù)",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B.",
-      "_e": 19,
-      "stem_id": "case_s312_3_di_ung_r61"
+      "stem_id": "case_s312_3_di_ung_r61",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.2 (Chọn cả a, b, c, d):\n- Cần làm đồng bộ: (a) Tổng phân tích tế bào máu ngoại vi; (b) Ure, Creatinin máu, Albumin máu và Tổng phân tích nước tiểu; (c) Bổ thể C3, C4, ANA, anti-dsDNA để xác định mức độ hoạt động miễn dịch của đợt cấp SLE; (d) Siêu âm Doppler tim.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Phương án A chỉ ĐÚNG khi đề bài cho thêm dữ kiện Albumin máu < 30 g/L và Protein máu < 60 g/L.\n- B sai (Ure,Cre, TPT nước tiểu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù)).\n- C sai (Bổ thể C3,C4,phức hợp miễn dịch ANA,anti DNA): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù)).\n- D sai (Siêu âm Doppler Tim a+b+c+d (chọn các xn, có đáp án có cả 4)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nĐÃ SỬA: Đây là bản đầy đủ số liệu của Câu 57 (Bệnh nhân nữ 24 tuổi, SLE điều trị CYC 4 tháng, ngừng điều trị 2 tháng nay, phù 2 chi dưới, tăng 5kg/2 tuần, HA 160/90 mmHg):\n- Phù ở bệnh nhân này có thể do -> D (Cả A - Suy tim và B - Mất albumin qua nước tiểu).\n- Cần làm thêm những xét nghiệm cần thiết gì -> Chọn **a + b + c + d** (nếu câu hỏi chỉ hỏi xét nghiệm đánh giá trực tiếp nguyên nhân phù thì mới bỏ c, nhưng câu hỏi hỏi xét nghiệm cần thiết cho bệnh nhân SLE bỏ trị vào viện vì đợt cấp thận thì chọn cả 4 như đề ghi chú 'có đáp án có cả 4').\n- Chẩn đoán xác định khi có Protein niệu 3,56 g/24h, HC niệu 300, Hb 86 g/L, chưa có kết quả Albumin máu -> B (Viêm cầu thận / Theo dõi HCTH / Thiếu máu / Lupus).\nĐÁP ÁN THAY ĐỔI: Chuẩn hóa đáp án 1D, 2: a+b+c+d (hoặc a+b+d nếu chỉ hỏi XN tìm nguyên nhân phù), 3B."
     },
     {
       "id": "q_105",
@@ -1905,10 +1905,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Hormon"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 58: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2: a+b+c+d (hoặc a+b+d nếu đề giới hạn xét nghiệm tìm nguyên nhân phù), 3B.",
-      "_e": 19,
-      "stem_id": "case_s312_3_di_ung_r61"
+      "stem_id": "case_s312_3_di_ung_r61",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 20.3 (Đáp án B - Viêm cầu thận / Theo dõi HCTH / Thiếu máu / Lupus):\n- Protein niệu 24h đạt 3,56 g (> 3,5 g/24h) nhưng chưa có chỉ số Albumin máu (< 30 g/L) và Protein máu (< 60 g/L) nên chưa đủ 2 tiêu chuẩn bắt buộc để khẳng định Hội chứng thận hư mà phải ghi là **Theo dõi HCTH**; có hồng cầu niệu 300/uL + HA 160/90 mmHg + protein niệu -> khẳng định **Viêm cầu thận**; Hb 86 g/L (< 120 g/L ở nữ) -> khẳng định **Thiếu máu**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Viêm cầu thận/HCTH/Thiếu máu/Lupus): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm cầu thận/Theo dõi HCTH/Thiếu máu/Lupus).\n- C sai (Viêm cầu thận/Thiếu máu/Lupus): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm cầu thận/Theo dõi HCTH/Thiếu máu/Lupus).\n- D sai (Hormon): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Viêm cầu thận/Theo dõi HCTH/Thiếu máu/Lupus).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nĐÃ SỬA: Đây là bản đầy đủ số liệu của Câu 57 (Bệnh nhân nữ 24 tuổi, SLE điều trị CYC 4 tháng, ngừng điều trị 2 tháng nay, phù 2 chi dưới, tăng 5kg/2 tuần, HA 160/90 mmHg):\n- Phù ở bệnh nhân này có thể do -> D (Cả A - Suy tim và B - Mất albumin qua nước tiểu).\n- Cần làm thêm những xét nghiệm cần thiết gì -> Chọn **a + b + c + d** (nếu câu hỏi chỉ hỏi xét nghiệm đánh giá trực tiếp nguyên nhân phù thì mới bỏ c, nhưng câu hỏi hỏi xét nghiệm cần thiết cho bệnh nhân SLE bỏ trị vào viện vì đợt cấp thận thì chọn cả 4 như đề ghi chú 'có đáp án có cả 4').\n- Chẩn đoán xác định khi có Protein niệu 3,56 g/24h, HC niệu 300, Hb 86 g/L, chưa có kết quả Albumin máu -> B (Viêm cầu thận / Theo dõi HCTH / Thiếu máu / Lupus).\nĐÁP ÁN THAY ĐỔI: Chuẩn hóa đáp án 1D, 2: a+b+c+d (hoặc a+b+d nếu chỉ hỏi XN tìm nguyên nhân phù), 3B."
     },
     {
       "id": "q_106",
@@ -1923,10 +1923,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Đaps án A và B"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 59: 1D, 2D, 3D, 4D)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3D, 4D.",
-      "_e": 20,
-      "stem_id": "case_s312_3_di_ung_r62"
+      "stem_id": "case_s312_3_di_ung_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 59.1 (Đáp án D - Cả Suy tim và Mất Albumin qua nước tiểu): Đây là 2 nguyên nhân trực tiếp gây phù 2 chi dưới thường gặp nhất ở bệnh nhân SLE có tổn thương thận - tim mạch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở các câu 59.2, 59.3, 59.4: Việc chỉ chọn đơn lẻ A, B hoặc C sẽ bỏ sót các thành tố lâm sàng và cận lâm sàng đồng mắc trong bệnh cảnh Viêm thận Lupus nặng (hội chứng thận hư không thuần khiết có kèm đái máu, tăng huyết áp và suy thận).\n- B sai (Mất Alb qua nước tiểu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đaps án A và B).\n- C sai (TALĐMP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đaps án A và B)."
     },
     {
       "id": "q_107",
@@ -1941,10 +1941,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 59: 1D, 2D, 3D, 4D)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3D, 4D.",
-      "_e": 20,
-      "stem_id": "case_s312_3_di_ung_r62"
+      "stem_id": "case_s312_3_di_ung_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 59.2 (Đáp án D - Tất cả): Tổn thương tim mạch trong SLE rất đa dạng, bao gồm viêm màng ngoài tim (gây đau ngực kiểu màng phổi), viêm cơ tim/tăng huyết áp gây suy tim, và tăng áp lực động mạch phổi (gây T2 đanh mạnh và suy tim phải).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở các câu 59.2, 59.3, 59.4: Việc chỉ chọn đơn lẻ A, B hoặc C sẽ bỏ sót các thành tố lâm sàng và cận lâm sàng đồng mắc trong bệnh cảnh Viêm thận Lupus nặng (hội chứng thận hư không thuần khiết có kèm đái máu, tăng huyết áp và suy thận).\n- B sai (Suy tim): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả).\n- C sai (TALĐMP thì phải): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả)."
     },
     {
       "id": "q_108",
@@ -1959,10 +1959,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các đáp"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 59: 1D, 2D, 3D, 4D)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3D, 4D.",
-      "_e": 20,
-      "stem_id": "case_s312_3_di_ung_r62"
+      "stem_id": "case_s312_3_di_ung_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 59.3 (Đáp án D - Tất cả): Để đánh giá toàn diện tổn thương thận Lupus cần làm Tổng phân tích nước tiểu (xem hồng cầu, bạch cầu, trụ niệu, protein niệu), định lượng Albumin máu (tiêu chuẩn bắt buộc để chẩn đoán HCTH), Ure/Creatinin máu và Siêu âm hệ tiết niệu (đánh giá kích thước thận, phân biệt thận cấp hay mạn và chuẩn bị cho sinh thiết thận).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở các câu 59.2, 59.3, 59.4: Việc chỉ chọn đơn lẻ A, B hoặc C sẽ bỏ sót các thành tố lâm sàng và cận lâm sàng đồng mắc trong bệnh cảnh Viêm thận Lupus nặng (hội chứng thận hư không thuần khiết có kèm đái máu, tăng huyết áp và suy thận).\n- B sai (Alb máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các đáp).\n- C sai (Siêu âm thận): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các đáp)."
     },
     {
       "id": "q_109",
@@ -1977,10 +1977,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "4D (Tổng hợp Case Câu 59: 1D, 2D, 3D, 4D)",
+      "ans": "4D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3D, 4D.",
-      "_e": 20,
-      "stem_id": "case_s312_3_di_ung_r62"
+      "stem_id": "case_s312_3_di_ung_r62",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 59.4 (Đáp án D - Tất cả): Bệnh nhân SLE bỏ điều trị vào viện vì phù to, tiểu ít sẫm màu (biểu hiện của đái máu/viêm cầu thận cấp và suy giảm mức lọc cầu thận) kèm Protein niệu > 3,52 g/24h (ngưỡng thận hư) là bệnh cảnh điển hình của Viêm thận Lupus tăng sinh lan tỏa (Class IV) biểu hiện đồng thời bằng: **Viêm cầu thận + Hội chứng thận hư (không thuần khiết) + Suy thận**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở các câu 59.2, 59.3, 59.4: Việc chỉ chọn đơn lẻ A, B hoặc C sẽ bỏ sót các thành tố lâm sàng và cận lâm sàng đồng mắc trong bệnh cảnh Viêm thận Lupus nặng (hội chứng thận hư không thuần khiết có kèm đái máu, tăng huyết áp và suy thận).\n- B sai (HCTH): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các đáp án trên).\n- C sai (Suy thận): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các đáp án trên)."
     },
     {
       "id": "q_110",
@@ -1995,10 +1995,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A, B"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 60.1 (Đáp án D) và Câu 60.2 (Đáp án D - 1, 2, 3, 4):\n- Hoàn toàn thống nhất với phân tích ở Câu 57 và 58: Cần làm đầy đủทั้ง 4 nhóm xét nghiệm (Huyết học, Sinh hóa thận - đạm máu, Miễn dịch đánh giá hoạt tính Lupus, và Siêu âm Doppler tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3 - Phương án A (`CYC 500-1000mg/kg điều trị hằng ngày trong 6 tháng`) SAI NGHIÊM TRỌNG (liều gây tử vong!): Liều chuẩn của Cyclophosphamide truyền tĩnh mạch theo phác đồ NIH là **500 – 1000 mg/m2 diện tích da, truyền MỖI THÁNG 1 LẦN trong 6 tháng** (hoặc phác đồ Euro-Lupus: **500 mg truyền mỗi 2 tuần x 6 liều**). Nếu dùng đường uống thì liều chỉ là **1 – 2 mg/kg/ngày**.\n- B sai (Suy tim): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A, B).\n- C sai (Tăng áp lực tĩnh mạch cửa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A, B)."
     },
     {
       "id": "q_111",
@@ -2013,10 +2013,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. D"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 60.3 (Đáp án C - Glucocorticoid bolus trong 3 ngày) - Phân tích bẫy liều lượng cực hay của Bộ môn:\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phác đồ điều trị tấn công (Induction) cho Viêm thận Lupus nặng bao gồm:\n  + **Glucocorticoid liều xung (Bolus / Pulse therapy)**: Truyền tĩnh mạch Methylprednisolon **500 – 1000 mg/ngày (hoặc 15 mg/kg/ngày) trong 3 ngày liên tiếp**, sau đó chuyển sang Prednisolon uống 0,5 – 1 mg/kg/ngày -> Do đó **Phương án C hoàn toàn ĐÚNG**.\n  + Phối hợp với Cyclophosphamide (CYC) hoặc Mycophenolate mofetil (MMF), nhưng ở đề này cả phương án A và B đều bị cài **BẪY SAI LIỀU LƯỢNG NGHIÊM TRỌNG** (xem phân tích bên dưới).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3 - Phương án B (`MMF 500mg điều trị hàng ngày trong 6 tháng`) SAI LIỀU: Liều điều trị tấn công chuẩn của Mycophenolate mofetil (MMF) trong viêm thận Lupus phải là **2 – 3 g/ngày (2000 – 3000 mg/ngày)** chia 2 lần trong 6 tháng (và liều duy trì là 1 – 2 g/ngày). Liều 500 mg/ngày là quá thấp, không đủ hiệu lực ức chế miễn dịch.\n- A sai (Hormon): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. D).\n- C sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. D)."
     },
     {
       "id": "q_112",
@@ -2031,10 +2031,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐáp án chuẩn của câu hỏi này là **3C**.\n- - Hoàn toàn thống nhất với phân tích ở Câu 57 và 58: Cần làm đầy đủทั้ง 4 nhóm xét nghiệm (Huyết học, Sinh hóa thận - đạm máu, Miễn dịch đánh giá hoạt tính Lupus, và Siêu âm Doppler tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3 - Phương án D SAI vì A và B sai liều.\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C)."
     },
     {
       "id": "q_113",
@@ -2049,10 +2049,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐáp án chuẩn của câu hỏi này là **3C**.\n- - Hoàn toàn thống nhất với phân tích ở Câu 57 và 58: Cần làm đầy đủทั้ง 4 nhóm xét nghiệm (Huyết học, Sinh hóa thận - đạm máu, Miễn dịch đánh giá hoạt tính Lupus, và Siêu âm Doppler tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Hormon): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C).\n- B sai (Virus): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C).\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C)."
     },
     {
       "id": "q_114",
@@ -2067,10 +2067,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cơ địa"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐáp án chuẩn của câu hỏi này là **3C**.\n- - Hoàn toàn thống nhất với phân tích ở Câu 57 và 58: Cần làm đầy đủทั้ง 4 nhóm xét nghiệm (Huyết học, Sinh hóa thận - đạm máu, Miễn dịch đánh giá hoạt tính Lupus, và Siêu âm Doppler tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Hormon): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C).\n- B sai (Virus): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C).\n- D sai (Cơ địa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C)."
     },
     {
       "id": "q_115",
@@ -2085,10 +2085,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. 1,2,3,4"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Hoàn toàn thống nhất với phân tích ở Câu 57 và 58: Cần làm đầy đủทั้ง 4 nhóm xét nghiệm (Huyết học, Sinh hóa thận - đạm máu, Miễn dịch đánh giá hoạt tính Lupus, và Siêu âm Doppler tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (1,2): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 1,3,4).\n- B sai (1,2,3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 1,3,4).\n- D sai (1,2,3,4): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 1,3,4)."
     },
     {
       "id": "q_116",
@@ -2103,10 +2103,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3 đáp án trên đều đúng"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 60: 1D, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2D, 3C.",
-      "_e": 21,
-      "stem_id": "case_s312_3_di_ung_r63"
+      "stem_id": "case_s312_3_di_ung_r63",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, phác đồ điều trị tấn công (Induction) cho Viêm thận Lupus nặng bao gồm:\n  + **Glucocorticoid liều xung (Bolus / Pulse therapy)**: Truyền tĩnh mạch Methylprednisolon **500 – 1000 mg/ngày (hoặc 15 mg/kg/ngày) trong 3 ngày liên tiếp**, sau đó chuyển sang Prednisolon uống 0,5 – 1 mg/kg/ngày -> Do đó **Phương án C hoàn toàn ĐÚNG**.\n  + Phối hợp với Cyclophosphamide (CYC) hoặc Mycophenolate mofetil (MMF), nhưng ở đề này cả phương án A và B đều bị cài **BẪY SAI LIỀU LƯỢNG NGHIÊM TRỌNG** (xem phân tích bên dưới).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (CYC 500-1000mg/kg điều trị hằng ngày trong 6 tháng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Glucocorticoid bolus trong 3 ngày).\n- B sai (MMF 500mg điều trị hàng ngày trong 6 tháng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Glucocorticoid bolus trong 3 ngày).\n- D sai (Cả 3 đáp án trên đều đúng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Glucocorticoid bolus trong 3 ngày)."
     },
     {
       "id": "q_117",
@@ -2121,10 +2121,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các ý trên"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 61: 1D, 2C, 3D)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2C, 3D.",
-      "_e": 22,
-      "stem_id": "case_s312_3_di_ung_r64"
+      "stem_id": "case_s312_3_di_ung_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 61.1 (Đáp án D - Tất cả các ý trên):\n- Trên một bệnh nhân mắc SLE đã 10 năm (có tiền sử dùng thuốc ức chế miễn dịch lâu năm), nay vào viện vì **sốt kéo dài 2 tháng + triệu chứng hô hấp + giảm nặng cả 3 dòng tế bào máu + các dấu hiệu hoạt động của Lupus (đau khớp, rụng tóc, ban cánh bướm, anti-dsDNA +)**, người thầy thuốc lâm sàng BẮT BUỘC phải đặt ra cả 3 chẩn đoán:\n  + (1) **Đợt cấp Lupus ban đỏ hệ thống**: Do có ban cánh bướm nhạy cảm ánh sáng, rụng tóc, viêm khớp, giảm 3 dòng và anti-dsDNA (+).\n  + (2) **Nhiễm trùng cơ hội / Nhiễm trùng hô hấp - huyết học (lao, nấm, vi khuẩn, CMV/EBV)**: Sốt kéo dài 2 tháng kèm triệu chứng hô hấp và bạch cầu giảm sâu (1,5 G/L) trên nền dùng thuốc ức chế miễn dịch bắt buộc phải loại trừ nhiễm trùng trước khi tăng liều corticoid/UCMD.\n  + (3) **Bệnh lý ác tính huyết học (Lơ-xê-mi cấp, loạn sinh tủy, u lympho - lymphoma)**: Bệnh nhân SLE lâu năm có dùng thuốc ức chế miễn dịch (như Cyclophosphamide, Azathioprin) có nguy cơ cao mắc bệnh ác tính hệ tạo máu gây sốt kéo dài và giảm 3 dòng ngoại vi (cần chọc hút/sinh thiết tủy xương nếu điều trị không đáp ứng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Nếu chỉ chọn A (Đợt cấp Lupus) mà bỏ qua C (Nhiễm trùng) và B (Bệnh ác tính) trên bệnh nhân sốt 2 tháng + BC 1,5 G/L rồi vội vàng Bolus Methylprednisolon liều cao thì bệnh nhân có thể tử vong vì sốc nhiễm khuẩn hoặc lao lan tỏa."
     },
     {
       "id": "q_118",
@@ -2139,10 +2139,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các ý trên"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 61: 1D, 2C, 3D)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2C, 3D.",
-      "_e": 22,
-      "stem_id": "case_s312_3_di_ung_r64"
+      "stem_id": "case_s312_3_di_ung_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 61.2 (Đáp án C - Giảm 3 dòng / Pancytopenia):\n- Dòng hồng cầu: Hb = 74 g/L (< 120 g/L ở nữ) -> Thiếu máu mức độ trung bình - nặng.\n- Dòng bạch cầu: BC = 1,5 G/L (< 4,0 G/L) -> Giảm bạch cầu nặng.\n- Dòng tiểu cầu: TC = 35 G/L (< 100 G/L) -> Giảm tiểu cầu nặng.\n=> Giảm toàn bộ cả 3 dòng tế bào máu ngoại vi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A và B sai vì cả 3 chỉ số Hb, BC, TC đều thấp hơn nhiều so với ngưỡng bình thường.\n- D sai (Tất cả các ý trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Giảm 3dòng)."
     },
     {
       "id": "q_119",
@@ -2157,10 +2157,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các ý trên"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 61: 1D, 2C, 3D)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 6: Lupus): Đối chiếu chuẩn kiến thức Lec 6: Lupus ĐHYHN. Đáp án chuẩn: 1D, 2C, 3D.",
-      "_e": 22,
-      "stem_id": "case_s312_3_di_ung_r64"
+      "stem_id": "case_s312_3_di_ung_r64",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 61.3 (Đáp án D - Tất cả các ý trên):\n- Giảm 3 dòng tế bào máu trong SLE là sự phối hợp của: (A) Độc tính ức chế tủy xương của thuốc ức chế miễn dịch (AZA, CYC, MTX); (B) Viêm mạn tính và hội chứng thực bào máu (MAS/HLH thứ phát sau SLE hoặc nhiễm trùng); và (C) Tự kháng thể chống hồng cầu, bạch cầu, tiểu cầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Do thuốc ức chế tủy): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các ý trên).\n- B sai (Do viêm mạn tính): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các ý trên).\n- C sai (Do có kháng thể): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các ý trên)."
     },
     {
       "id": "q_120",
@@ -2294,10 +2294,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 2,
-      "ans": "1C (Tổng hợp Case Câu 69: 1C, 2A, 3A)",
+      "ans": "1C",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2A, 3A.",
-      "_e": 23,
-      "stem_id": "case_s312_3_di_ung_r72"
+      "stem_id": "case_s312_3_di_ung_r72",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 69.1 (Đáp án C - Xơ cứng bì hệ thống / toàn thể):\n- Bệnh nhân có: (1) Hội chứng Raynaud; (2) Dày cứng da vùng đầu ngón tay (Sclerodactyly); (3) Sẹo lõm mô đệm đầu ngón tay (Digital pitting scars); (4) Tổn thương phổi (ho khan, RRPN giảm 2 đáy phổi gợi ý xơ hóa đáy phổi).\n- Đối chiếu theo **ACR 1980**: Đạt **3/3 tiêu chuẩn phụ** (>= 2/3 tiêu chuẩn phụ: xơ cứng đầu ngón + sẹo lõm đầu ngón + tổn thương đáy phổi).\n- Đối chiếu theo **ACR/EULAR 2013**: Xơ cứng ngón tay (4đ) + Sẹo lõm đầu ngón (3đ) + Hội chứng Raynaud (3đ) + Bệnh phổi kẽ (2đ) = **12 điểm (>= 9 điểm)**.\n=> Đủ tiêu chuẩn chẩn đoán xác định **Xơ cứng bì hệ thống (XCB toàn thể)** (loại trừ hoàn toàn XCB khu trú vì XCB khu trú chỉ có tổn thương da đơn thuần, không có Raynaud, không có sẹo lõm đầu ngón và không có tổn thương phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A và B (Xơ cứng bì khu trú - Morphea/Linear scleroderma) chỉ đúng khi tổn thương chỉ là các mảng hoặc dải cứng da khu trú mà KHÔNG có hội chứng Raynaud và KHÔNG có tổn thương nội tạng.\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. XCB toàn thể)."
     },
     {
       "id": "q_128",
@@ -2312,10 +2312,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 69: 1C, 2A, 3A)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2A, 3A.",
-      "_e": 23,
-      "stem_id": "case_s312_3_di_ung_r72"
+      "stem_id": "case_s312_3_di_ung_r72",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 69.2 (Đáp án A - Bệnh phổi kẽ) và Câu 69.3 (Đáp án A - HRCT):\n- Triệu chứng ho khan kéo dài kèm rì rào phế nang giảm ở 2 đáy phổi (hoặc ran nổ kiểu bóc băng dính - Velcro crackles ở 2 đáy phổi) là biểu hiện điển hình của **Bệnh phổi kẽ (Interstitial Lung Disease - ILD)** trong Xơ cứng bì.\n- Tiêu chuẩn vàng không xâm lấn để phát hiện sớm và phân loại tổn thương phổi kẽ (thường là hình ảnh viêm phổi kẽ không đặc hiệu - NSIP với tổn thương kính mờ, lưới mờ và giãn phế quản co kéo ở 2 đáy phổi) là **Chụp cắt lớp vi tính lồng ngực lớp mỏng độ phân giải cao (HRCT)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: C (Tăng áp lực động mạch phổi) thường biểu hiện bằng khó thở khi gắng sức, tiếng T2 đanh mạnh ở ổ van động mạch phổi mà nghe phổi thông khí vẫn bình thường (nếu không kèm bệnh phổi kẽ).\n- B sai (TDMP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Bệnh phổi kẽ).\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Bệnh phổi kẽ)."
     },
     {
       "id": "q_129",
@@ -2330,10 +2330,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 0,
-      "ans": "3A (Tổng hợp Case Câu 69: 1C, 2A, 3A)",
+      "ans": "3A",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2A, 3A.",
-      "_e": 23,
-      "stem_id": "case_s312_3_di_ung_r72"
+      "stem_id": "case_s312_3_di_ung_r72",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Bệnh nhân có: (1) Hội chứng Raynaud; (2) Dày cứng da vùng đầu ngón tay (Sclerodactyly); (3) Sẹo lõm mô đệm đầu ngón tay (Digital pitting scars); (4) Tổn thương phổi (ho khan, RRPN giảm 2 đáy phổi gợi ý xơ hóa đáy phổi).\n- Đối chiếu theo **ACR 1980**: Đạt **3/3 tiêu chuẩn phụ** (>= 2/3 tiêu chuẩn phụ: xơ cứng đầu ngón + sẹo lõm đầu ngón + tổn thương đáy phổi).\n- Đối chiếu theo **ACR/EULAR 2013**: Xơ cứng ngón tay (4đ) + Sẹo lõm đầu ngón (3đ) + Hội chứng Raynaud (3đ) + Bệnh phổi kẽ (2đ) = **12 điểm (>= 9 điểm)**.\n=> Đủ tiêu chuẩn chẩn đoán xác định **Xơ cứng bì hệ thống (XCB toàn thể)** (loại trừ hoàn toàn XCB khu trú vì XCB khu trú chỉ có tổn thương da đơn thuần, không có Raynaud, không có sẹo lõm đầu ngón và không có tổn thương phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: B (X-quang phổi thường quy) có độ nhạy thấp, ở giai đoạn sớm của bệnh phổi kẽ X-quang phổi hoàn toàn có thể bình thường, chỉ phát hiện được khi xơ hóa hai đáy phổi đã ở giai đoạn muộn.\n- C sai (Đtđ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HRCT).\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HRCT)."
     },
     {
       "id": "q_130",
@@ -2348,10 +2348,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giãn tĩnh mạch"
       ],
       "correct_idx": 2,
-      "ans": "1C (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "1C",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.1 (C - Xơ cứng bì hệ thống) & Câu 17.2 (C - ACR 1980):\n- Bệnh nhân có cứng da vùng khớp liên đốt hai bàn tay, Hội chứng Raynaud 3 pha điển hình, tổn thương thực quản (nuốt vướng do giảm nhu động 2/3 dưới thực quản) và tổn thương phổi - mạch phổi -> Chẩn đoán xác định **Xơ cứng bì hệ thống (toàn thể)** theo tiêu chuẩn **ACR 1980** (và ACR/EULAR 2013).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: A, B (Xơ cứng bì khu trú) sai vì bệnh nhân đã có Hội chứng Raynaud, tổn thương thực quản (nuốt vướng) và tổn thương phổi - tim mạch.\n- D sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. C)."
     },
     {
       "id": "q_131",
@@ -2366,10 +2366,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.3 (Hội chứng Raynaud):\n- Hiện tượng đầu ngón tay đổi màu qua 3 pha: Xanh nhợt (trắng) -> Xanh tím -> Đỏ khi tiếp xúc nước lạnh là mô tả kinh điển của Hội chứng Raynaud.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: A (SLICC 2012) và D (ACR 1982) là bộ tiêu chuẩn chẩn đoán **Lupus ban đỏ hệ thống (SLE)**.\n- B sai (Theo dõi XCB khu trú): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. XCB toàn thể)."
     },
     {
       "id": "q_132",
@@ -2384,10 +2384,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. ACR 1982"
       ],
       "correct_idx": 0,
-      "ans": "3: Hội chứng Raynaud (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "Hội chứng Raynaud",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.4 (Đáp án D - Cả Viêm phổi kẽ và Tăng áp động mạch phổi):\n- Ở bệnh nhân này có triệu chứng của cả hai biến chứng phổi lớn nhất trong Xơ cứng bì hệ thống:\n  + **Tăng áp lực động mạch phổi (PAH)**: Biểu hiện bằng khó thở khi gắng sức, tức ngực, nhịp tim nhanh và đặc biệt là nghe tim có tiếng **T2 đanh mạnh**.\n  + **Bệnh phổi kẽ (ILD)**: Biểu hiện bằng **rì rào phế nang (RRPN) 2 phổi giảm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .5: A (Nội soi dạ dày - thực quản) dùng để đánh giá biến chứng trào ngược/viêm thực quản do xơ cứng bì; C (X-quang ngực) có độ nhạy thấp trong giai đoạn sớm của bệnh phổi kẽ.\n- B sai (ACR 2012): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hội chứng Raynaud).\n- D sai (ACR 1982): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hội chứng Raynaud)."
     },
     {
       "id": "q_133",
@@ -2402,10 +2402,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. D"
       ],
       "correct_idx": 3,
-      "ans": "4D (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "4D",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 17.5 (Đáp án D - HRCT):\n- Để chẩn đoán xác định sớm biến chứng bệnh phổi kẽ trong Xơ cứng bì, cận lâm sàng chuẩn vàng là **HRCT (CT ngực lớp cắt mỏng độ phân giải cao)** (kết hợp Siêu âm Doppler tim để đo áp lực động mạch phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. D).\n- B sai (Gặp ở chi dưới nhiều hơn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. D).\n- C sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. D)."
     },
     {
       "id": "q_134",
@@ -2420,10 +2420,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A và B"
       ],
       "correct_idx": 3,
-      "ans": "5D (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "5D",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Ở bệnh nhân này có triệu chứng của cả hai biến chứng phổi lớn nhất trong Xơ cứng bì hệ thống:\n  + **Tăng áp lực động mạch phổi (PAH)**: Biểu hiện bằng khó thở khi gắng sức, tức ngực, nhịp tim nhanh và đặc biệt là nghe tim có tiếng **T2 đanh mạnh**.\n  + **Bệnh phổi kẽ (ILD)**: Biểu hiện bằng **rì rào phế nang (RRPN) 2 phổi giảm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Viêm phổi kẽ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A và B).\n- B sai (Tăng áp ĐMP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A và B).\n- C sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A và B)."
     },
     {
       "id": "q_135",
@@ -2438,10 +2438,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. HRCT (CT độ phân giải cao, lớp cắt mỏng)"
       ],
       "correct_idx": 3,
-      "ans": "5D (Tổng hợp Case Câu 70: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D)",
+      "ans": "5D",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1C, 2C, 3: Hội chứng Raynaud, 4D, 5D.",
-      "_e": 24,
-      "stem_id": "case_s312_3_di_ung_r73"
+      "stem_id": "case_s312_3_di_ung_r73",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Để chẩn đoán xác định sớm biến chứng bệnh phổi kẽ trong Xơ cứng bì, cận lâm sàng chuẩn vàng là **HRCT (CT ngực lớp cắt mỏng độ phân giải cao)** (kết hợp Siêu âm Doppler tim để đo áp lực động mạch phổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Nội soi dạ dày thực quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. HRCT (CT độ phân giải cao, lớp cắt mỏng)).\n- B sai (Công thức máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. HRCT (CT độ phân giải cao, lớp cắt mỏng)).\n- C sai (Chụp XQ ngực): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. HRCT (CT độ phân giải cao, lớp cắt mỏng))."
     },
     {
       "id": "q_136",
@@ -2456,10 +2456,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả A,B"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 71: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng là thuốc đầu tay điều trị dày cứng da))",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng .",
-      "_e": 25,
-      "stem_id": "case_s312_3_di_ung_r74"
+      "stem_id": "case_s312_3_di_ung_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 71.1 (Đáp án D - Cả Tăng áp động mạch phổi và Tăng huyết áp):\n- Tiếng T2 được tạo bởi sự đóng của van động mạch chủ (A2) và van động mạch phổi (P2). Do đó, tiếng **T2 đanh mạnh** xảy ra khi áp lực trong đại tuần hoàn hoặc tiểu tuần hoàn tăng cao làm van đóng mạnh: (A) **Tăng áp lực động mạch phổi** (gây P2 đanh mạnh tại ổ van ĐMP - biến chứng trực tiếp của Xơ cứng bì) và (B) **Tăng huyết áp hệ thống** (gây A2 đanh mạnh tại ổ van ĐMC, đặc biệt cần lưu ý cơn thận Xơ cứng bì - Scleroderma renal crisis gây tăng huyết áp ác tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: C (Viêm cơ tim) SAI vì trong viêm cơ tim, sức co bóp cơ tim giảm làm tiếng **T1 mờ** (và có thể có tiếng ngựa phi T3), chứ không gây T2 đanh mạnh.\n- A sai (Tăng áp động mạch phổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A,B).\n- B sai (Tăng huyết áp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả A,B)."
     },
     {
       "id": "q_137",
@@ -2474,10 +2474,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3 đáp án tên"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 71: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng là thuốc đầu tay điều trị dày cứng da))",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng .",
-      "_e": 25,
-      "stem_id": "case_s312_3_di_ung_r74"
+      "stem_id": "case_s312_3_di_ung_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 71.2 (Đáp án D - Cả 3 đáp án trên):\n- Giải đáp thắc mắc của sinh viên trong ghi chú (`TPTNT ???`): Tại sao bệnh nhân Xơ cứng bì lại bắt buộc phải làm cả **Tổng phân tích nước tiểu (B)** cùng với **Siêu âm Doppler tim (A)** và **X-quang phổi (C)**? Vì trong Xơ cứng bì hệ thống, ngoài tầm soát Bệnh phổi kẽ (X-quang/HRCT phổi) và Tăng áp động mạch phổi (Siêu âm Doppler tim), việc làm **Tổng phân tích nước tiểu** (kèm đo huyết áp, Creatinin máu) là bắt buộc để tầm soát **Tổn thương thận / Cơn thận xơ cứng bì (Scleroderma Renal Crisis)** (biểu hiện bằng protein niệu, đái máu vi thể, tăng huyết áp ác tính và suy thận cấp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: B (HCQ - Hydroxychloroquin) là thuốc nền tảng điều trị Lupus ban đỏ hệ thống và tổn thương khớp, không có tác dụng chống xơ hóa da trong Xơ cứng bì; C (Methotrexat) là thuốc ức chế miễn dịch cũng được dùng điều trị dày da giai đoạn sớm theo EULAR; D (Cyclosporin A) ít dùng trong Xơ cứng bì vì có nguy cơ gây độc thận và thúc đẩy **cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**."
     },
     {
       "id": "q_138",
@@ -2492,10 +2492,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cyclosporin"
       ],
       "correct_idx": 0,
-      "ans": "3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng là thuốc đầu tay điều trị dày cứng da) (Tổng hợp Case Câu 71: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng là thuốc đầu tay điều trị dày cứng da))",
+      "ans": "3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng là thuốc đầu tay điều trị dày cứng da)",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1D, 2D, 3A (D-penicillamin theo SGK kinh điển ĐHYHN; lưu ý theo khuyến cáo EULAR mới thì Methotrexat - C cũng .",
-      "_e": 25,
-      "stem_id": "case_s312_3_di_ung_r74"
+      "stem_id": "case_s312_3_di_ung_r74",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 71.3 (Đáp án A - D-penicillamin):\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, **D-penicillamin** (liều 250–500 mg/ngày) là thuốc chống xơ hóa kinh điển được sử dụng để điều trị làm mềm da trong Xơ cứng bì nhờ cơ chế: ngăn cản sự hình thành các liên kết chéo (cross-linking) giữa các chuỗi tropocollagen, làm giảm tổng hợp collagen mới của nguyên bào sợi (fibroblast) và ức chế miễn dịch nhẹ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (HCQ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. D-penicillamin).\n- C sai (Methotrexate): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. D-penicillamin).\n- D sai (Cyclosporin): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. D-penicillamin)."
     },
     {
       "id": "q_139",
@@ -2510,10 +2510,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Viêmdacơ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 72: 1A, 2C, 3B)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1A, 2C, 3B.",
-      "_e": 26,
-      "stem_id": "case_s312_3_di_ung_r75"
+      "stem_id": "case_s312_3_di_ung_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 72.1 (Đáp án A - Xơ cứng bì hệ thống) & Câu 72.2 (Đáp án C - Xơ cứng bì hệ thống thể giới hạn / Limited cutaneous SSc):\n- Bệnh nhân có: Xơ cứng da ngón tay (4đ) + Hội chứng Raynaud (3đ) + Tăng áp lực động mạch phổi 60 mmHg (2đ) + ANA và Anti-centromere 3+ (3đ) = **12 điểm (>= 9 điểm theo ACR/EULAR 2013)** -> Chẩn đoán xác định: **Xơ cứng bì hệ thống (Systemic Sclerosis)**.\n- Trong Xơ cứng bì hệ thống có 2 thể chính:\n  + **Thể giới hạn (Limited cutaneous SSc - lcSSc, bao gồm hội chứng CREST)**: Dày da chỉ ở ngón tay/bàn tay/cẳng tay (dưới khuỷu) và mặt; tự kháng thể đặc hiệu là **Anti-centromere (ACA)** (dương tính ở 50–80% bệnh nhân thể giới hạn). Ở câu 72.2, người ra đề dịch chữ 'Limited' thành 'tại chỗ / giới hạn' ở phương án C để phân biệt với 'Localized' (khu trú - phương án A).\n  + **Thể lan tỏa (Diffuse cutaneous SSc - dcSSc)**: Dày da lan lên cánh tay, đùi và thân mình; tự kháng thể đặc hiệu là **Anti-topoisomerase I (Anti-Scl-70)** và **Anti-RNA polymerase III**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1 & 72.2: Phương án 'Xơ cứng bì khu trú' (Localized scleroderma / Morphea) SAI vì XCB khu trú là bệnh da liễu đơn thuần, không có Raynaud, không có tăng áp ĐMP và thường không có Anti-centromere. Phương án 'Xơ cứng bì lan tỏa' SAI vì thể lan tỏa gắn với kháng thể Anti-Scl-70.\n- B sai (Xơcứngbìkhutrú): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơcứngbìhệthống).\n- C sai (Xơcứngbìlan tỏa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơcứngbìhệthống).\n- D sai (Viêmdacơ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơcứngbìhệthống)."
     },
     {
       "id": "q_140",
@@ -2528,10 +2528,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Xơcứngbìhìnhsine"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 72: 1A, 2C, 3B)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1A, 2C, 3B.",
-      "_e": 26,
-      "stem_id": "case_s312_3_di_ung_r75"
+      "stem_id": "case_s312_3_di_ung_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 72.3 (Đáp án B - Tiến triển chậm, tổn thương nội tạng nhẹ hơn):\n- Xơ cứng bì hệ thống thể giới hạn (có Anti-centromere +) có đặc điểm: Dày da **tiến triển rất chậm** trong nhiều năm, ít gặp bệnh phổi kẽ nặng và cơn thận xơ cứng bì, **tiên lượng nhìn chung tốt hơn** so với thể lan tỏa, nhưng ở giai đoạn muộn thường xuất hiện biến chứng **Tăng áp lực động mạch phổi (PAH)** (như bệnh nhân này có PAPs = 60 mmHg) và tổn thương thực quản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A ('Tiến triển nhanh, tổn thương nội tạng sớm như phổi kẽ, thận, cơ tim') và D ('Scl-70 +') chỉ ĐÚNG với **Xơ cứng bì hệ thống thể lan tỏa (dcSSc)**; C sai vì tiên lượng sống còn của thể giới hạn tốt hơn thể lan tỏa.\n- B sai (Xơcứngbìlan tỏa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Xơcứngbìtại chỗ)."
     },
     {
       "id": "q_141",
@@ -2546,10 +2546,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tiến triển chậm, Scl 70 (+)"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 72: 1A, 2C, 3B)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 1A, 2C, 3B.",
-      "_e": 26,
-      "stem_id": "case_s312_3_di_ung_r75"
+      "stem_id": "case_s312_3_di_ung_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Bệnh nhân có: Xơ cứng da ngón tay (4đ) + Hội chứng Raynaud (3đ) + Tăng áp lực động mạch phổi 60 mmHg (2đ) + ANA và Anti-centromere 3+ (3đ) = **12 điểm (>= 9 điểm theo ACR/EULAR 2013)** -> Chẩn đoán xác định: **Xơ cứng bì hệ thống (Systemic Sclerosis)**.\n- Trong Xơ cứng bì hệ thống có 2 thể chính:\n  + **Thể giới hạn (Limited cutaneous SSc - lcSSc, bao gồm hội chứng CREST)**: Dày da chỉ ở ngón tay/bàn tay/cẳng tay (dưới khuỷu) và mặt; tự kháng thể đặc hiệu là **Anti-centromere (ACA)** (dương tính ở 50–80% bệnh nhân thể giới hạn). Ở câu 72.2, người ra đề dịch chữ 'Limited' thành 'tại chỗ / giới hạn' ở phương án C để phân biệt với 'Localized' (khu trú - phương án A).\n  + **Thể lan tỏa (Diffuse cutaneous SSc - dcSSc)**: Dày da lan lên cánh tay, đùi và thân mình; tự kháng thể đặc hiệu là **Anti-topoisomerase I (Anti-Scl-70)** và **Anti-RNA polymerase III**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Tiến triển nhanh, tổn thương nội tạng sớm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Tiến triển chậm, tổn thương nội tạng nhẹ).\n- C sai (Tiến triển chậm, nhưng tiên lượng tệ hơn xơ cứng bì lan tỏa): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Tiến triển chậm, tổn thương nội tạng nhẹ).\n- D sai (Tiến triển chậm, Scl 70 (+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Tiến triển chậm, tổn thương nội tạng nhẹ)."
     },
     {
       "id": "q_142",
@@ -2564,10 +2564,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giãn tĩnh mạch"
       ],
       "correct_idx": 0,
-      "ans": "3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc) (Tổng hợp Case Câu 73: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn; 3.3: Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì); 3.4: Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp))",
+      "ans": "Xơ cứng bì hệ thống thể giới hạn (lcSSc)",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) v.",
-      "_e": 27,
-      "stem_id": "case_s312_3_di_ung_r76"
+      "stem_id": "case_s312_3_di_ung_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giá trị chẩn đoán và tiên lượng của các tự kháng thể đặc hiệu trong Xơ cứng bì hệ thống (Giáo trình ĐHYHN):\n- **Anti-centromere (ACA - Kháng thể kháng tâm động)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể giới hạn (lcSSc / Hội chứng CREST)**.\n  + Tổn thương nội tạng hay gặp nhất: **Tổn thương thực quản** (giảm nhu động 2/3 dưới thực quản và giãn cơ thắt thực quản dưới gây nuốt nghẹn, trào ngược dạ dày thực quản - chữ **E** trong CREST, gặp ở ~90% bệnh nhân) và **Tăng áp lực động mạch phổi (PAH)** ở giai đoạn muộn.\n  + Ít gặp bệnh phổi kẽ (ILD) nặng và rất hiếm gặp cơn thận xơ cứng bì -> Tiên lượng sống còn tốt hơn thể lan tỏa.\n- **Anti-topoisomerase I (Anti-Scl-70)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể lan tỏa (dcSSc)**.\n  + Liên quan chặt chẽ với **Bệnh phổi kẽ (ILD)** tiến triển sớm, tổn thương cơ tim và tiên lượng nặng.\n- **Anti-RNA polymerase III**:\n  + Gặp trong **Xơ cứng bì hệ thống thể lan tỏa**, dày da tiến triển rất nhanh và có nguy cơ rất cao bị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis - tăng huyết áp ác tính, suy thận cấp)** cũng như liên quan đến ung thư đồng mắc.\n2. Nguyên tắc điều trị Xơ cứng bì hệ thống (Câu 3.4):\n- Hiện chưa có thuốc điều trị khỏi hoàn toàn căn nguyên, điều trị chủ yếu là **cá thể hóa theo cơ quan tổn thương (organ-based therapy)**:\n  + Hội chứng Raynaud: Giữ ấm, chẹn kênh Calci (Nifedipin), ức chế PDE-5 (Sildenafil), Iloprost.\n  + Tổn thương thực quản: Ức chế bơm proton (PPI), thuốc tăng vận động ống tiêu hóa (Metoclopramid, Domperidon, Erythromycin), nằm đầu cao.\n  + Tổn thương da và khớp: Methotrexat, D-penicillamin, Mycophenolate mofetil, Corticoid liều thấp (< 10–15 mg/ngày; tránh dùng Corticoid liều cao vì kích hoạt cơn thận xơ cứng bì).\n  + Cơn thận xơ cứng bì: Thuốc đầu tay cứu mạng là **Ức chế men chuyển (ACEi như Captopril, Enalapril)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý lâm sàng: Trong thực tế miễn dịch học, 3 tự kháng thể đặc hiệu của Xơ cứng bì (Anti-centromere, Anti-Scl-70 và Anti-RNA polymerase III) thường **loại trừ lẫn nhau** (hiếm khi cùng dương tính trên một bệnh nhân). Nếu câu hỏi nhắc tới Anti-centromere (+) thì gắn liền với thể giới hạn, tổn thương thực quản, tăng áp ĐMP và tiên lượng chậm/nhẹ hơn; còn nếu câu hỏi riêng hỏi về Anti-RNA polymerase III (+) thì đáp án đúng là thể lan tỏa và nguy cơ cao **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- B sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơ cứng bì hệ thống thể giới hạn (lcSSc)).\n- C sai (Gặp ở chi dưới nhiều hơn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơ cứng bì hệ thống thể giới hạn (lcSSc)).\n- D sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xơ cứng bì hệ thống thể giới hạn (lcSSc)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện đầy đủ 4 câu hỏi của Case lâm sàng Xơ cứng bì hệ thống (Câu 73):\n'Bệnh nhân vào viện vì đau khớp, có Hội chứng Raynaud, dày cứng da đầu chi, xét nghiệm có ANA (+), Anti-centromere (+).\n73.1. Xét nghiệm Anti-centromere (+) định hướng đến thể bệnh nào?\n-> Đáp án: Xơ cứng bì hệ thống thể giới hạn (Limited cutaneous SSc / Hội chứng CREST).\n73.2. Ở bệnh nhân có Anti-centromere (+), tổn thương cơ quan nội tạng nào sau đây HAY GẶP NHẤT?\n-> Đáp án: Tổn thương thực quản (Rối loạn vận động thực quản / Trào ngược dạ dày - thực quản, gặp ở > 80–90% bệnh nhân; giai đoạn muộn có Tăng áp lực động mạch phổi).\n73.3. Tiên lượng của thể bệnh này (khi có Anti-centromere dương tính):\n-> Đáp án: Bệnh tiến triển chậm, tổn thương nội tạng (phổi kẽ, thận) nhẹ và ít gặp hơn, tiên lượng tốt hơn so với Xơ cứng bì hệ thống thể lan tỏa (tuy nhiên nếu đề có thêm Anti-RNA polymerase III (+) thì phải cảnh giác nguy cơ Cơn thận xơ cứng bì cấp và bệnh ác tính đồng mắc).\n73.4. Hướng điều trị cho bệnh nhân này:\n-> Đáp án: Điều trị triệu chứng và theo cơ quan tổn thương: (1) Điều trị Hội chứng Raynaud (giữ ấm + chẹn kênh Calci Nifedipin); (2) Điều trị tổn thương thực quản (thuốc ức chế bơm proton PPI như Omeprazol + thuốc trợ vận động Prokinetic); (3) Điều trị đau khớp (NSAIDs/Corticoid liều thấp/Methotrexat); (4) Làm mềm da và theo dõi định kỳ áp lực động mạch phổi bằng siêu âm Doppler tim.'\nĐÁP ÁN THAY ĐỔI: Bổ sung đầy đủ đáp án chuẩn cho cả 4 ý 3.1, 3.2, 3.3, 3.4."
     },
     {
       "id": "q_143",
@@ -2582,10 +2582,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giãn tĩnh mạch"
       ],
       "correct_idx": 0,
-      "ans": "3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn (Tổng hợp Case Câu 73: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn; 3.3: Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì); 3.4: Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp))",
+      "ans": "Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) v.",
-      "_e": 27,
-      "stem_id": "case_s312_3_di_ung_r76"
+      "stem_id": "case_s312_3_di_ung_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giá trị chẩn đoán và tiên lượng của các tự kháng thể đặc hiệu trong Xơ cứng bì hệ thống (Giáo trình ĐHYHN):\n- **Anti-centromere (ACA - Kháng thể kháng tâm động)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể giới hạn (lcSSc / Hội chứng CREST)**.\n  + Tổn thương nội tạng hay gặp nhất: **Tổn thương thực quản** (giảm nhu động 2/3 dưới thực quản và giãn cơ thắt thực quản dưới gây nuốt nghẹn, trào ngược dạ dày thực quản - chữ **E** trong CREST, gặp ở ~90% bệnh nhân) và **Tăng áp lực động mạch phổi (PAH)** ở giai đoạn muộn.\n  + Ít gặp bệnh phổi kẽ (ILD) nặng và rất hiếm gặp cơn thận xơ cứng bì -> Tiên lượng sống còn tốt hơn thể lan tỏa.\n- **Anti-topoisomerase I (Anti-Scl-70)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể lan tỏa (dcSSc)**.\n  + Liên quan chặt chẽ với **Bệnh phổi kẽ (ILD)** tiến triển sớm, tổn thương cơ tim và tiên lượng nặng.\n- **Anti-RNA polymerase III**:\n  + Gặp trong **Xơ cứng bì hệ thống thể lan tỏa**, dày da tiến triển rất nhanh và có nguy cơ rất cao bị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis - tăng huyết áp ác tính, suy thận cấp)** cũng như liên quan đến ung thư đồng mắc.\n2. Nguyên tắc điều trị Xơ cứng bì hệ thống (Câu 3.4):\n- Hiện chưa có thuốc điều trị khỏi hoàn toàn căn nguyên, điều trị chủ yếu là **cá thể hóa theo cơ quan tổn thương (organ-based therapy)**:\n  + Hội chứng Raynaud: Giữ ấm, chẹn kênh Calci (Nifedipin), ức chế PDE-5 (Sildenafil), Iloprost.\n  + Tổn thương thực quản: Ức chế bơm proton (PPI), thuốc tăng vận động ống tiêu hóa (Metoclopramid, Domperidon, Erythromycin), nằm đầu cao.\n  + Tổn thương da và khớp: Methotrexat, D-penicillamin, Mycophenolate mofetil, Corticoid liều thấp (< 10–15 mg/ngày; tránh dùng Corticoid liều cao vì kích hoạt cơn thận xơ cứng bì).\n  + Cơn thận xơ cứng bì: Thuốc đầu tay cứu mạng là **Ức chế men chuyển (ACEi như Captopril, Enalapril)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý lâm sàng: Trong thực tế miễn dịch học, 3 tự kháng thể đặc hiệu của Xơ cứng bì (Anti-centromere, Anti-Scl-70 và Anti-RNA polymerase III) thường **loại trừ lẫn nhau** (hiếm khi cùng dương tính trên một bệnh nhân). Nếu câu hỏi nhắc tới Anti-centromere (+) thì gắn liền với thể giới hạn, tổn thương thực quản, tăng áp ĐMP và tiên lượng chậm/nhẹ hơn; còn nếu câu hỏi riêng hỏi về Anti-RNA polymerase III (+) thì đáp án đúng là thể lan tỏa và nguy cơ cao **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- B sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn).\n- C sai (Gặp ở chi dưới nhiều hơn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn).\n- D sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện đầy đủ 4 câu hỏi của Case lâm sàng Xơ cứng bì hệ thống (Câu 73):\n'Bệnh nhân vào viện vì đau khớp, có Hội chứng Raynaud, dày cứng da đầu chi, xét nghiệm có ANA (+), Anti-centromere (+).\n73.1. Xét nghiệm Anti-centromere (+) định hướng đến thể bệnh nào?\n-> Đáp án: Xơ cứng bì hệ thống thể giới hạn (Limited cutaneous SSc / Hội chứng CREST).\n73.2. Ở bệnh nhân có Anti-centromere (+), tổn thương cơ quan nội tạng nào sau đây HAY GẶP NHẤT?\n-> Đáp án: Tổn thương thực quản (Rối loạn vận động thực quản / Trào ngược dạ dày - thực quản, gặp ở > 80–90% bệnh nhân; giai đoạn muộn có Tăng áp lực động mạch phổi).\n73.3. Tiên lượng của thể bệnh này (khi có Anti-centromere dương tính):\n-> Đáp án: Bệnh tiến triển chậm, tổn thương nội tạng (phổi kẽ, thận) nhẹ và ít gặp hơn, tiên lượng tốt hơn so với Xơ cứng bì hệ thống thể lan tỏa (tuy nhiên nếu đề có thêm Anti-RNA polymerase III (+) thì phải cảnh giác nguy cơ Cơn thận xơ cứng bì cấp và bệnh ác tính đồng mắc).\n73.4. Hướng điều trị cho bệnh nhân này:\n-> Đáp án: Điều trị triệu chứng và theo cơ quan tổn thương: (1) Điều trị Hội chứng Raynaud (giữ ấm + chẹn kênh Calci Nifedipin); (2) Điều trị tổn thương thực quản (thuốc ức chế bơm proton PPI như Omeprazol + thuốc trợ vận động Prokinetic); (3) Điều trị đau khớp (NSAIDs/Corticoid liều thấp/Methotrexat); (4) Làm mềm da và theo dõi định kỳ áp lực động mạch phổi bằng siêu âm Doppler tim.'\nĐÁP ÁN THAY ĐỔI: Bổ sung đầy đủ đáp án chuẩn cho cả 4 ý 3.1, 3.2, 3.3, 3.4."
     },
     {
       "id": "q_144",
@@ -2600,10 +2600,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giãn tĩnh mạch"
       ],
       "correct_idx": 0,
-      "ans": "3.3: Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì) (Tổng hợp Case Câu 73: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn; 3.3: Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì); 3.4: Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp))",
+      "ans": "Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì)",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) v.",
-      "_e": 27,
-      "stem_id": "case_s312_3_di_ung_r76"
+      "stem_id": "case_s312_3_di_ung_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giá trị chẩn đoán và tiên lượng của các tự kháng thể đặc hiệu trong Xơ cứng bì hệ thống (Giáo trình ĐHYHN):\n- **Anti-centromere (ACA - Kháng thể kháng tâm động)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể giới hạn (lcSSc / Hội chứng CREST)**.\n  + Tổn thương nội tạng hay gặp nhất: **Tổn thương thực quản** (giảm nhu động 2/3 dưới thực quản và giãn cơ thắt thực quản dưới gây nuốt nghẹn, trào ngược dạ dày thực quản - chữ **E** trong CREST, gặp ở ~90% bệnh nhân) và **Tăng áp lực động mạch phổi (PAH)** ở giai đoạn muộn.\n  + Ít gặp bệnh phổi kẽ (ILD) nặng và rất hiếm gặp cơn thận xơ cứng bì -> Tiên lượng sống còn tốt hơn thể lan tỏa.\n- **Anti-topoisomerase I (Anti-Scl-70)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể lan tỏa (dcSSc)**.\n  + Liên quan chặt chẽ với **Bệnh phổi kẽ (ILD)** tiến triển sớm, tổn thương cơ tim và tiên lượng nặng.\n- **Anti-RNA polymerase III**:\n  + Gặp trong **Xơ cứng bì hệ thống thể lan tỏa**, dày da tiến triển rất nhanh và có nguy cơ rất cao bị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis - tăng huyết áp ác tính, suy thận cấp)** cũng như liên quan đến ung thư đồng mắc.\n2. Nguyên tắc điều trị Xơ cứng bì hệ thống (Câu 3.4):\n- Hiện chưa có thuốc điều trị khỏi hoàn toàn căn nguyên, điều trị chủ yếu là **cá thể hóa theo cơ quan tổn thương (organ-based therapy)**:\n  + Hội chứng Raynaud: Giữ ấm, chẹn kênh Calci (Nifedipin), ức chế PDE-5 (Sildenafil), Iloprost.\n  + Tổn thương thực quản: Ức chế bơm proton (PPI), thuốc tăng vận động ống tiêu hóa (Metoclopramid, Domperidon, Erythromycin), nằm đầu cao.\n  + Tổn thương da và khớp: Methotrexat, D-penicillamin, Mycophenolate mofetil, Corticoid liều thấp (< 10–15 mg/ngày; tránh dùng Corticoid liều cao vì kích hoạt cơn thận xơ cứng bì).\n  + Cơn thận xơ cứng bì: Thuốc đầu tay cứu mạng là **Ức chế men chuyển (ACEi như Captopril, Enalapril)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý lâm sàng: Trong thực tế miễn dịch học, 3 tự kháng thể đặc hiệu của Xơ cứng bì (Anti-centromere, Anti-Scl-70 và Anti-RNA polymerase III) thường **loại trừ lẫn nhau** (hiếm khi cùng dương tính trên một bệnh nhân). Nếu câu hỏi nhắc tới Anti-centromere (+) thì gắn liền với thể giới hạn, tổn thương thực quản, tăng áp ĐMP và tiên lượng chậm/nhẹ hơn; còn nếu câu hỏi riêng hỏi về Anti-RNA polymerase III (+) thì đáp án đúng là thể lan tỏa và nguy cơ cao **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- B sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì)).\n- C sai (Gặp ở chi dưới nhiều hơn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì)).\n- D sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện đầy đủ 4 câu hỏi của Case lâm sàng Xơ cứng bì hệ thống (Câu 73):\n'Bệnh nhân vào viện vì đau khớp, có Hội chứng Raynaud, dày cứng da đầu chi, xét nghiệm có ANA (+), Anti-centromere (+).\n73.1. Xét nghiệm Anti-centromere (+) định hướng đến thể bệnh nào?\n-> Đáp án: Xơ cứng bì hệ thống thể giới hạn (Limited cutaneous SSc / Hội chứng CREST).\n73.2. Ở bệnh nhân có Anti-centromere (+), tổn thương cơ quan nội tạng nào sau đây HAY GẶP NHẤT?\n-> Đáp án: Tổn thương thực quản (Rối loạn vận động thực quản / Trào ngược dạ dày - thực quản, gặp ở > 80–90% bệnh nhân; giai đoạn muộn có Tăng áp lực động mạch phổi).\n73.3. Tiên lượng của thể bệnh này (khi có Anti-centromere dương tính):\n-> Đáp án: Bệnh tiến triển chậm, tổn thương nội tạng (phổi kẽ, thận) nhẹ và ít gặp hơn, tiên lượng tốt hơn so với Xơ cứng bì hệ thống thể lan tỏa (tuy nhiên nếu đề có thêm Anti-RNA polymerase III (+) thì phải cảnh giác nguy cơ Cơn thận xơ cứng bì cấp và bệnh ác tính đồng mắc).\n73.4. Hướng điều trị cho bệnh nhân này:\n-> Đáp án: Điều trị triệu chứng và theo cơ quan tổn thương: (1) Điều trị Hội chứng Raynaud (giữ ấm + chẹn kênh Calci Nifedipin); (2) Điều trị tổn thương thực quản (thuốc ức chế bơm proton PPI như Omeprazol + thuốc trợ vận động Prokinetic); (3) Điều trị đau khớp (NSAIDs/Corticoid liều thấp/Methotrexat); (4) Làm mềm da và theo dõi định kỳ áp lực động mạch phổi bằng siêu âm Doppler tim.'\nĐÁP ÁN THAY ĐỔI: Bổ sung đầy đủ đáp án chuẩn cho cả 4 ý 3.1, 3.2, 3.3, 3.4."
     },
     {
       "id": "q_145",
@@ -2618,10 +2618,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Giãn tĩnh mạch"
       ],
       "correct_idx": 0,
-      "ans": "3.4: Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp) (Tổng hợp Case Câu 73: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) và Tăng áp động mạch phổi muộn; 3.3: Tiến triển chậm, tổn thương phổi kẽ/thận ít gặp hơn, tiên lượng tốt hơn thể lan tỏa (lưu ý nếu có Anti-RNA polymerase III (+) thì tăng nguy cơ cơn thận xơ cứng bì); 3.4: Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp))",
+      "ans": "Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp)",
       "hint": "Gợi ý (Lec 7: Xơ cứng bì): Đối chiếu chuẩn kiến thức Lec 7: Xơ cứng bì ĐHYHN. Đáp án chuẩn: 3.1: Xơ cứng bì hệ thống thể giới hạn (lcSSc); 3.2: Tổn thương thực quản (rối loạn nhu động thực quản, GERD) v.",
-      "_e": 27,
-      "stem_id": "case_s312_3_di_ung_r76"
+      "stem_id": "case_s312_3_di_ung_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giá trị chẩn đoán và tiên lượng của các tự kháng thể đặc hiệu trong Xơ cứng bì hệ thống (Giáo trình ĐHYHN):\n- **Anti-centromere (ACA - Kháng thể kháng tâm động)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể giới hạn (lcSSc / Hội chứng CREST)**.\n  + Tổn thương nội tạng hay gặp nhất: **Tổn thương thực quản** (giảm nhu động 2/3 dưới thực quản và giãn cơ thắt thực quản dưới gây nuốt nghẹn, trào ngược dạ dày thực quản - chữ **E** trong CREST, gặp ở ~90% bệnh nhân) và **Tăng áp lực động mạch phổi (PAH)** ở giai đoạn muộn.\n  + Ít gặp bệnh phổi kẽ (ILD) nặng và rất hiếm gặp cơn thận xơ cứng bì -> Tiên lượng sống còn tốt hơn thể lan tỏa.\n- **Anti-topoisomerase I (Anti-Scl-70)**:\n  + Đặc hiệu cho **Xơ cứng bì hệ thống thể lan tỏa (dcSSc)**.\n  + Liên quan chặt chẽ với **Bệnh phổi kẽ (ILD)** tiến triển sớm, tổn thương cơ tim và tiên lượng nặng.\n- **Anti-RNA polymerase III**:\n  + Gặp trong **Xơ cứng bì hệ thống thể lan tỏa**, dày da tiến triển rất nhanh và có nguy cơ rất cao bị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis - tăng huyết áp ác tính, suy thận cấp)** cũng như liên quan đến ung thư đồng mắc.\n2. Nguyên tắc điều trị Xơ cứng bì hệ thống (Câu 3.4):\n- Hiện chưa có thuốc điều trị khỏi hoàn toàn căn nguyên, điều trị chủ yếu là **cá thể hóa theo cơ quan tổn thương (organ-based therapy)**:\n  + Hội chứng Raynaud: Giữ ấm, chẹn kênh Calci (Nifedipin), ức chế PDE-5 (Sildenafil), Iloprost.\n  + Tổn thương thực quản: Ức chế bơm proton (PPI), thuốc tăng vận động ống tiêu hóa (Metoclopramid, Domperidon, Erythromycin), nằm đầu cao.\n  + Tổn thương da và khớp: Methotrexat, D-penicillamin, Mycophenolate mofetil, Corticoid liều thấp (< 10–15 mg/ngày; tránh dùng Corticoid liều cao vì kích hoạt cơn thận xơ cứng bì).\n  + Cơn thận xơ cứng bì: Thuốc đầu tay cứu mạng là **Ức chế men chuyển (ACEi như Captopril, Enalapril)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý lâm sàng: Trong thực tế miễn dịch học, 3 tự kháng thể đặc hiệu của Xơ cứng bì (Anti-centromere, Anti-Scl-70 và Anti-RNA polymerase III) thường **loại trừ lẫn nhau** (hiếm khi cùng dương tính trên một bệnh nhân). Nếu câu hỏi nhắc tới Anti-centromere (+) thì gắn liền với thể giới hạn, tổn thương thực quản, tăng áp ĐMP và tiên lượng chậm/nhẹ hơn; còn nếu câu hỏi riêng hỏi về Anti-RNA polymerase III (+) thì đáp án đúng là thể lan tỏa và nguy cơ cao **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- B sai (Co tiểu động mạch chi trên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp)).\n- C sai (Gặp ở chi dưới nhiều hơn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp)).\n- D sai (Giãn tĩnh mạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Điều trị theo cơ quan đích (Nifedipin cho Raynaud, PPI cho thực quản, MTX/D-penicillamin cho da-khớp)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện đầy đủ 4 câu hỏi của Case lâm sàng Xơ cứng bì hệ thống (Câu 73):\n'Bệnh nhân vào viện vì đau khớp, có Hội chứng Raynaud, dày cứng da đầu chi, xét nghiệm có ANA (+), Anti-centromere (+).\n73.1. Xét nghiệm Anti-centromere (+) định hướng đến thể bệnh nào?\n-> Đáp án: Xơ cứng bì hệ thống thể giới hạn (Limited cutaneous SSc / Hội chứng CREST).\n73.2. Ở bệnh nhân có Anti-centromere (+), tổn thương cơ quan nội tạng nào sau đây HAY GẶP NHẤT?\n-> Đáp án: Tổn thương thực quản (Rối loạn vận động thực quản / Trào ngược dạ dày - thực quản, gặp ở > 80–90% bệnh nhân; giai đoạn muộn có Tăng áp lực động mạch phổi).\n73.3. Tiên lượng của thể bệnh này (khi có Anti-centromere dương tính):\n-> Đáp án: Bệnh tiến triển chậm, tổn thương nội tạng (phổi kẽ, thận) nhẹ và ít gặp hơn, tiên lượng tốt hơn so với Xơ cứng bì hệ thống thể lan tỏa (tuy nhiên nếu đề có thêm Anti-RNA polymerase III (+) thì phải cảnh giác nguy cơ Cơn thận xơ cứng bì cấp và bệnh ác tính đồng mắc).\n73.4. Hướng điều trị cho bệnh nhân này:\n-> Đáp án: Điều trị triệu chứng và theo cơ quan tổn thương: (1) Điều trị Hội chứng Raynaud (giữ ấm + chẹn kênh Calci Nifedipin); (2) Điều trị tổn thương thực quản (thuốc ức chế bơm proton PPI như Omeprazol + thuốc trợ vận động Prokinetic); (3) Điều trị đau khớp (NSAIDs/Corticoid liều thấp/Methotrexat); (4) Làm mềm da và theo dõi định kỳ áp lực động mạch phổi bằng siêu âm Doppler tim.'\nĐÁP ÁN THAY ĐỔI: Bổ sung đầy đủ đáp án chuẩn cho cả 4 ý 3.1, 3.2, 3.3, 3.4."
     },
     {
       "id": "q_146",
@@ -2653,10 +2653,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Viêm da cơ không có tổn thương cơ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 75: 1A, 2D, 3C)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 28,
-      "stem_id": "case_s312_3_di_ung_r78"
+      "stem_id": "case_s312_3_di_ung_r78",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 75.1 (Đáp án A - Viêm da cơ):\n- Bệnh nhân có đầy đủ cả **Hội chứng tổn thương cơ** (đau cơ, yếu cơ gốc chi đối xứng với dấu hiệu ghế đẩu dương tính, tăng các men cơ LDH = 2000 U/L, AST/ALT = 100–200 U/L) VÀ **Tổn thương da đặc hiệu** (Sẩn Gottron ở mặt mu các khớp ngón tay và Ban đỏ hình khăn choàng - Shawl sign ở vùng cổ, vai, lưng trên) -> Chẩn đoán xác định là **Viêm da cơ (Dermatomyositis)** theo tiêu chuẩn Bohan & Peter 1975.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Viêm đa cơ - Polymyositis) chỉ đúng khi bệnh nhân có yếu cơ gốc chi + tăng men cơ nhưng **KHÔNG có tổn thương da**; C và D (Viêm da cơ không có tổn thương cơ - Amyopathic DM) chỉ đúng khi bệnh nhân có ban da điển hình (Gottron, Heliotrope) kéo dài >= 6 tháng nhưng hoàn toàn **không có yếu cơ trên lâm sàng và men cơ bình thường**."
     },
     {
       "id": "q_148",
@@ -2671,10 +2671,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. A, B, C"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 75: 1A, 2D, 3C)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 28,
-      "stem_id": "case_s312_3_di_ung_r78"
+      "stem_id": "case_s312_3_di_ung_r78",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 75.2 (Đáp án D - Cả A, B và C):\n- Khi chẩn đoán Viêm da cơ ở người lớn, bắt buộc phải làm cận lâm sàng sàng lọc 3 nhóm bệnh lý/biến chứng lớn:\n  + **(A) Bệnh lý ác tính (Ung thư)**: Viêm da cơ ở người lớn có mối liên hệ cận ung thư (paraneoplastic) rất chặt chẽ (15–30% bệnh nhân có ung thư tiềm ẩn như ung thư vòm họng, phổi, vú, buồng trứng, dạ dày, đại trực tràng).\n  + **(B) Bệnh phổi kẽ (ILD)**: Gặp ở 30–40% bệnh nhân, cần chụp X-quang/HRCT ngực và đo chức năng hô hấp.\n  + **(C) Tổn thương tim mạch**: Viêm cơ tim, rối loạn dẫn truyền/loạn nhịp tim, tăng áp ĐMP (cần làm ECG, Troponin, Siêu âm tim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A ('Tổn thương đầu mút thần kinh - tấm vận động cơ') chỉ ĐÚNG trong bệnh **Nhược cơ (Myasthenia Gravis - tự kháng thể kháng thụ thể Acetylcholine)** hoặc hội chứng Lambert-Eaton; còn trong **Viêm đa cơ (Polymyositis)**, cơ chế chính là tế bào lympho **T độc CD8+** nhận diện kháng nguyên qua MHC lớp I và tấn công trực tiếp vào nội막 sợi cơ (endomysial infiltration).\n- B sai (Bệnh viêm phổi kẽ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. A, B, C).\n- C sai (Bệnh tim): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. A, B, C)."
     },
     {
       "id": "q_149",
@@ -2689,10 +2689,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. A,B,C"
       ],
       "correct_idx": 2,
-      "ans": "3C (Tổng hợp Case Câu 75: 1A, 2D, 3C)",
+      "ans": "3C",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3C.",
-      "_e": 28,
-      "stem_id": "case_s312_3_di_ung_r78"
+      "stem_id": "case_s312_3_di_ung_r78",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 75.3 (Đáp án C - Tự kháng thể và bổ thể tấn công mao mạch nuôi cơ):\n- Theo Giáo trình ĐHYHN, cơ chế bệnh sinh của **Viêm da cơ (Dermatomyositis)** khác biệt rõ với Viêm đa cơ:\n  + Trong **Viêm da cơ (DM)**: Là bệnh lý vi mạch qua trung gian miễn dịch dịch thể (Complement-mediated microangiopathy). Các tự kháng thể kích hoạt con đường bổ thể tạo phức hợp tấn công màng **C5b-9 (MAC)** lắng đọng trực tiếp lên **tế bào nội mô mao mạch trong cơ**, gây hoại tử mao mạch, giảm mật độ mao mạch, dẫn đến **thiếu máu cục bộ vi tuần hoàn và teo các sợi cơ ở vùng ngoại vi bó cơ (perifascicular atrophy)** kèm thâm nhiễm tế bào lympho B và T CD4+ quanh mạch máu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Tổn thương đầu mút thần kinh): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Kháng thể tấn công mao mạch gây tiêu cơ).\n- B sai (Kháng thể phá huỷ trực tiếp cơ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Kháng thể tấn công mao mạch gây tiêu cơ).\n- D sai (A,B,C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Kháng thể tấn công mao mạch gây tiêu cơ)."
     },
     {
       "id": "q_150",
@@ -2707,10 +2707,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Viêm da cơ không tổn thương cơ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 76: 1A, 2C, 3D, 4A)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3D, 4A.",
-      "_e": 29,
-      "stem_id": "case_s312_3_di_ung_r79"
+      "stem_id": "case_s312_3_di_ung_r79",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 76.1 (A - Viêm da cơ), 76.2 (C - Tổn thương mao mạch nuôi cơ), 76.3 (D - Sàng lọc cả Tim mạch, Phổi kẽ và Ung thư):\n- Bệnh nhân có yếu cơ gốc chi (dấu hiệu ghế đẩu +), tăng men cơ (CK 1200 U/L, AST/ALT 100 U/L, LDH tăng) kèm tổn thương da đặc hiệu (sẩn Gottron) và lắng đọng Calci dưới da ngón tay -> Chẩn đoán xác định **Viêm da cơ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Aspirin), C (Ức chế PDE-5 như Sildenafil) được dùng trong điều trị Hội chứng Raynaud và loét mạch đầu chi; D (Ức chế men chuyển - ACEi) được dùng trong điều trị tăng huyết áp và đặc biệt là thuốc đầu tay điều trị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**."
     },
     {
       "id": "q_151",
@@ -2725,10 +2725,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3 phương án trên"
       ],
       "correct_idx": 2,
-      "ans": "2C (Tổng hợp Case Câu 76: 1A, 2C, 3D, 4A)",
+      "ans": "2C",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3D, 4A.",
-      "_e": 29,
-      "stem_id": "case_s312_3_di_ung_r79"
+      "stem_id": "case_s312_3_di_ung_r79",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 76.4 (Đáp án A - Colchicin):\n- Lắng đọng calci ở da và mô dưới da (Calcinosis cutis) là biến chứng mạn tính gây đau và loét da gặp trong Viêm da cơ (đặc biệt thể trẻ em hoặc bệnh kéo dài) và Xơ cứng bì.\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, các thuốc được sử dụng để điều trị tình trạng lắng đọng calci và phản ứng viêm quanh nốt calci hóa bao gồm: **Thuốc chẹn kênh Calci (Diltiazem), Colchicin (chống viêm tại ổ lắng đọng tinh thể calci), Bisphosphonat (Alendronat, Pamidronat) và Warfarin liều thấp**.\n- Trong 4 phương án A (Colchicin), B (Aspirin), C (Ức chế PDE), D (Ức chế men chuyển), chỉ có **A (Colchicin)** nằm trong phác đồ điều trị Calcinosis của Bộ môn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Aspirin), C (Ức chế PDE-5 như Sildenafil) được dùng trong điều trị Hội chứng Raynaud và loét mạch đầu chi; D (Ức chế men chuyển - ACEi) được dùng trong điều trị tăng huyết áp và đặc biệt là thuốc đầu tay điều trị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- A sai (Kháng thể tấn công vào các sợi trục thần kinh -> teo, yếu cơ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Kháng thể tấn công làm tổn thương mao mạch nuôi cơ -> teo, yếu cơ)."
     },
     {
       "id": "q_152",
@@ -2743,10 +2743,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 76: 1A, 2C, 3D, 4A)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3D, 4A.",
-      "_e": 29,
-      "stem_id": "case_s312_3_di_ung_r79"
+      "stem_id": "case_s312_3_di_ung_r79",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Bệnh nhân có yếu cơ gốc chi (dấu hiệu ghế đẩu +), tăng men cơ (CK 1200 U/L, AST/ALT 100 U/L, LDH tăng) kèm tổn thương da đặc hiệu (sẩn Gottron) và lắng đọng Calci dưới da ngón tay -> Chẩn đoán xác định **Viêm da cơ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Aspirin), C (Ức chế PDE-5 như Sildenafil) được dùng trong điều trị Hội chứng Raynaud và loét mạch đầu chi; D (Ức chế men chuyển - ACEi) được dùng trong điều trị tăng huyết áp và đặc biệt là thuốc đầu tay điều trị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**.\n- A sai (Tăng áp lực động mạch phổi (RV khác là bệnh cơ tim)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả 3)."
     },
     {
       "id": "q_153",
@@ -2761,10 +2761,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Ức chế men chuyển"
       ],
       "correct_idx": 0,
-      "ans": "4A (Tổng hợp Case Câu 76: 1A, 2C, 3D, 4A)",
+      "ans": "4A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2C, 3D, 4A.",
-      "_e": 29,
-      "stem_id": "case_s312_3_di_ung_r79"
+      "stem_id": "case_s312_3_di_ung_r79",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - Lắng đọng calci ở da và mô dưới da (Calcinosis cutis) là biến chứng mạn tính gây đau và loét da gặp trong Viêm da cơ (đặc biệt thể trẻ em hoặc bệnh kéo dài) và Xơ cứng bì.\n- Theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN, các thuốc được sử dụng để điều trị tình trạng lắng đọng calci và phản ứng viêm quanh nốt calci hóa bao gồm: **Thuốc chẹn kênh Calci (Diltiazem), Colchicin (chống viêm tại ổ lắng đọng tinh thể calci), Bisphosphonat (Alendronat, Pamidronat) và Warfarin liều thấp**.\n- Trong 4 phương án A (Colchicin), B (Aspirin), C (Ức chế PDE), D (Ức chế men chuyển), chỉ có **A (Colchicin)** nằm trong phác đồ điều trị Calcinosis của Bộ môn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Aspirin), C (Ức chế PDE-5 như Sildenafil) được dùng trong điều trị Hội chứng Raynaud và loét mạch đầu chi; D (Ức chế men chuyển - ACEi) được dùng trong điều trị tăng huyết áp và đặc biệt là thuốc đầu tay điều trị **Cơn thận xơ cứng bì cấp (Scleroderma renal crisis)**."
     },
     {
       "id": "q_154",
@@ -2779,10 +2779,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 77: 1A, 2A, 3D)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2A, 3D.",
-      "_e": 30,
-      "stem_id": "case_s312_3_di_ung_r80"
+      "stem_id": "case_s312_3_di_ung_r80",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 77.1 (Đáp án A - Viêm da cơ): Sự kết hợp giữa tổn thương cơ - khớp và ban da đặc hiệu (**Sẩn Gottron** - các sẩn hoặc mảng màu đỏ tím hơi gồ cao ở mặt mu các khớp đốt bàn-ngón tay MCP và liên đốt ngón tay PIP/DIP) giúp chẩn đoán xác định **Viêm da cơ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Viêm đa cơ) sai vì Viêm đa cơ không có sẩn Gottron.\n- C sai (Xơ cứng bì): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. viêm da cơ).\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. viêm da cơ)."
     },
     {
       "id": "q_155",
@@ -2797,10 +2797,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 77: 1A, 2A, 3D)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2A, 3D.",
-      "_e": 30,
-      "stem_id": "case_s312_3_di_ung_r80"
+      "stem_id": "case_s312_3_di_ung_r80",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 77.2 (Đáp án A - HRCT): Nghe phổi có rì rào phế nang giảm gợi ý biến chứng **Bệnh phổi kẽ (ILD)** (rất hay gặp trong hội chứng kháng synthetase có anti-Jo1 hoặc anti-MDA5 dương tính). Chụp **HRCT lồng ngực** là tiêu chuẩn vàng để phát hiện sớm tổn thương phổi kẽ ngay khi X-quang ngực thường quy chưa thấy rõ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (X-quang phổi) có độ nhạy thấp ở giai đoạn sớm của bệnh phổi kẽ.\n- C sai (Xơ cứng bì): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HRCT).\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. HRCT)."
     },
     {
       "id": "q_156",
@@ -2815,10 +2815,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 77: 1A, 2A, 3D)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2A, 3D.",
-      "_e": 30,
-      "stem_id": "case_s312_3_di_ung_r80"
+      "stem_id": "case_s312_3_di_ung_r80",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 77.3 (Đáp án D - Tất cả): Ở bệnh nhân Viêm da cơ bắt buộc phải tầm soát đồng thời: Bệnh lý ác tính (ung thư), Bệnh phổi kẽ (ILD) và Tổn thương tim mạch / Tăng áp động mạch phổi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: Chọn riêng A, B hoặc C đều thiếu các biến chứng/bệnh đồng mắc trọng yếu của Viêm da cơ.\n- B sai (Bệnh phổi kẽ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả).\n- C sai (TAPDMP): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả)."
     },
     {
       "id": "q_157",
@@ -2833,10 +2833,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Bệnh ác tính"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 78: 1A, 2D, 3A)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3A.",
-      "_e": 31,
-      "stem_id": "case_s312_3_di_ung_r81"
+      "stem_id": "case_s312_3_di_ung_r81",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 78.1 (Đáp án A - Tổn thương phổi / Bệnh phổi kẽ):\n- Kháng thể **anti-Jo-1** (kháng thể kháng enzym Histidyl-tRNA synthetase) là tự kháng thể đặc hiệu cho cơ (Myositis-Specific Antibody - MSA) phổ biến nhất trong PM/DM (gặp ở 20–30% bệnh nhân).\n- Anti-Jo-1 (+) là dấu ấn huyết thanh học của **Hội chứng kháng Synthetase (Antisynthetase Syndrome)**, đặc trưng bởi bộ triệu chứng: Viêm cơ + **Bệnh phổi kẽ (ILD - gặp ở > 70–80% bệnh nhân có anti-Jo-1 dương tính)** + Viêm khớp không biến dạng + Hội chứng Raynaud + Sốt + 'Bàn tay người thợ cơ khí' (Mechanic's hands).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Thận) rất hiếm gặp tổn thương cầu thận tiên phát trong PM/DM (chỉ gặp tổn thương ống thận cấp thứ phát do Myoglobin niệu); D (Bệnh ác tính) liên quan đặc hiệu với kháng thể **anti-TIF1γ** và **anti-NXP2** chứ không phải anti-Jo-1.\n- C sai (Thực quản): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phổi)."
     },
     {
       "id": "q_158",
@@ -2851,10 +2851,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 78: 1A, 2D, 3A)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3A.",
-      "_e": 31,
-      "stem_id": "case_s312_3_di_ung_r81"
+      "stem_id": "case_s312_3_di_ung_r81",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 78.2 (Đáp án D - Tất cả):\n- **Glucocorticoid (C)** là thuốc điều trị đặc hiệu đầu tay (Prednisolon/Methylprednisolon 1–2 mg/kg/ngày, hoặc Bolus nếu có phổi kẽ/khó nuốt tiến triển nhanh).\n- **Hydroxychloroquin (A)** được phối hợp để kiểm soát tổn thương ban da nhạy cảm ánh sáng trong Viêm da cơ.\n- **Bù dịch + Lợi tiểu Furosemid (B)**: Bệnh nhân có hủy cơ cấp mạnh (CK = 2100 U/L) kèm **tiểu sẫm màu** (do Myoglobin từ cơ vân giải phóng vào máu và đào thải qua thận dễ gây tắc ống thận và suy thận cấp), nên cần bù dịch và dùng lợi tiểu quai (Furosemid) để tăng lưu lượng nước tiểu, rửa trôi Myoglobin khỏi ống thận.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: B (Đau cơ), C (ANA +), D (anti-Jo-1 +) đều KHÔNG nằm trong 5 tiêu chuẩn của Bohan & Peter 1975. Riêng **anti-Jo-1 (+)** là tiêu chuẩn miễn dịch duy nhất được đưa vào bộ tiêu chuẩn mới **EULAR/ACR 2017**.\n- A sai (HCQ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả)."
     },
     {
       "id": "q_159",
@@ -2869,10 +2869,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Jo1 (+)"
       ],
       "correct_idx": 0,
-      "ans": "3A (Tổng hợp Case Câu 78: 1A, 2D, 3A)",
+      "ans": "3A",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1A, 2D, 3A.",
-      "_e": 31,
-      "stem_id": "case_s312_3_di_ung_r81"
+      "stem_id": "case_s312_3_di_ung_r81",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 78.3 (Đáp án A - Tăng CK) - 5 tiêu chuẩn kinh điển của Bohan và Peter (1975):\n- Bộ tiêu chuẩn **Bohan & Peter (1975)** chỉ gồm đúng **5 tiêu chuẩn** (4 tiêu chuẩn cơ và 1 tiêu chuẩn da):\n  (1) **Yếu cơ gốc chi đối xứng** (tiến triển từ từ trong nhiều tuần đến nhiều tháng).\n  (2) **Tăng nồng độ các enzym cơ trong huyết thanh** (đặc biệt là **CK - Creatine Kinase**, Aldolase, LDH, AST, ALT) -> **Phương án A ĐÚNG**.\n  (3) **Điện cơ đồ (EMG)** có biến đổi nguồn gốc cơ (đơn vị vận động ngắn, biên độ thấp, đa pha; điện thế tự phát khi nghỉ).\n  (4) **Sinh thiết cơ** điển hình (thoái hóa, hoại tử sợi cơ, thực bào, tái tạo sợi cơ, teo cơ quanh bó và thâm nhiễm tế bào viêm đơn nhân).\n  (5) **Tổn thương da điển hình của Viêm da cơ** (Ban tím quanh hốc mắt - Heliotrope rash và Sẩn/Dấu hiệu Gottron).\n- Lưu ý cực kỳ quan trọng: Năm 1975 chưa đưa các tự kháng thể (ANA, anti-Jo-1) hay triệu chứng 'đau cơ' vào bộ tiêu chuẩn Bohan & Peter (anti-Jo-1 chỉ mới được đưa vào bộ tiêu chuẩn EULAR/ACR 2017 sau này).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Đaucơ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. TăngCK).\n- C sai (ANA(+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. TăngCK).\n- D sai (Jo1 (+)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. TăngCK)."
     },
     {
       "id": "q_160",
@@ -2887,10 +2887,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Đau cơ"
       ],
       "correct_idx": 1,
-      "ans": "1B (Tổng hợp Case Câu 79: 1B, 2: Viêm da cơ, 3D)",
+      "ans": "1B",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1B, 2: Viêm da cơ, 3D.",
-      "_e": 32,
-      "stem_id": "case_s312_3_di_ung_r82"
+      "stem_id": "case_s312_3_di_ung_r82",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 79.1 (Đáp án B - Tăng men cơ):\n- Trong 5 tiêu chuẩn của **Bohan và Peter (1975)** (Yếu cơ gốc chi đối xứng; Tăng men cơ; Điện cơ đồ bệnh lý cơ; Sinh thiết cơ; Ban da điển hình), chỉ có **Tăng men cơ (B)** nằm trong bộ tiêu chuẩn. Các tự kháng thể như anti-Jo-1 hay ANA hoàn toàn không có mặt trong tiêu chuẩn Bohan & Peter 1975.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Phương án A (Kháng thể kháng Jo-1) chỉ ĐÚNG khi câu hỏi hỏi về bộ tiêu chuẩn **EULAR/ACR 2017** (hoặc tiêu chuẩn Tanimoto 1995 của Nhật Bản); Phương án C (ANA) là tiêu chuẩn của Lupus ban đỏ hệ thống (SLICC 2012 / EULAR-ACR 2019); Phương án D (Đau cơ) chỉ có trong tiêu chuẩn Tanimoto 1995 chứ không có trong Bohan & Peter 1975.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện câu hỏi tình huống 79 (tương tự Câu 78):\n'Bệnh nhân vào viện vì đau và yếu cơ gốc chi, khám có ban da đặc hiệu (Heliotrope / Gottron), xét nghiệm có ANA (-), kháng thể kháng Jo-1 (+), tăng men cơ.\n79.1. Theo bộ tiêu chuẩn chẩn đoán của Bohan và Peter năm 1975, yếu tố nào sau đây nằm trong tiêu chuẩn chẩn đoán?\nA. Kháng thể kháng Jo-1 (+)\nB. Tăng men cơ trong máu\nC. Kháng thể kháng nhân ANA\nD. Đau cơ\n79.2. Chẩn đoán xác định của bệnh nhân là gì? -> Viêm da cơ (Dermatomyositis).\n79.3. Điều trị cho bệnh nhân bao gồm:\nA. Hydroxychloroquin (HCQ)\nB. Glucocorticoid\nC. Furosemid (khi có tiêu cơ vân tăng CK cao đe dọa ống thận)\nD. Tất cả các đáp án trên'\nĐÁP ÁN THAY ĐỔI: Giữ nguyên đáp án 1B, 2: Viêm da cơ, 3D."
     },
     {
       "id": "q_161",
@@ -2905,10 +2905,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Đau cơ"
       ],
       "correct_idx": 0,
-      "ans": "2: Viêm da cơ (Tổng hợp Case Câu 79: 1B, 2: Viêm da cơ, 3D)",
+      "ans": "Viêm da cơ",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1B, 2: Viêm da cơ, 3D.",
-      "_e": 32,
-      "stem_id": "case_s312_3_di_ung_r82"
+      "stem_id": "case_s312_3_di_ung_r82",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 79.2 (Chẩn đoán: Viêm da cơ):\n- Bệnh nhân có tổn thương cơ (yếu đau cơ + tăng men cơ) kèm theo ban da đặc hiệu -> Chẩn đoán là **Viêm da cơ (Dermatomyositis)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Phương án A (Kháng thể kháng Jo-1) chỉ ĐÚNG khi câu hỏi hỏi về bộ tiêu chuẩn **EULAR/ACR 2017** (hoặc tiêu chuẩn Tanimoto 1995 của Nhật Bản); Phương án C (ANA) là tiêu chuẩn của Lupus ban đỏ hệ thống (SLICC 2012 / EULAR-ACR 2019); Phương án D (Đau cơ) chỉ có trong tiêu chuẩn Tanimoto 1995 chứ không có trong Bohan & Peter 1975.\n- B sai (Tăng men cơ trong máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm da cơ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện câu hỏi tình huống 79 (tương tự Câu 78):\n'Bệnh nhân vào viện vì đau và yếu cơ gốc chi, khám có ban da đặc hiệu (Heliotrope / Gottron), xét nghiệm có ANA (-), kháng thể kháng Jo-1 (+), tăng men cơ.\n79.1. Theo bộ tiêu chuẩn chẩn đoán của Bohan và Peter năm 1975, yếu tố nào sau đây nằm trong tiêu chuẩn chẩn đoán?\nA. Kháng thể kháng Jo-1 (+)\nB. Tăng men cơ trong máu\nC. Kháng thể kháng nhân ANA\nD. Đau cơ\n79.2. Chẩn đoán xác định của bệnh nhân là gì? -> Viêm da cơ (Dermatomyositis).\n79.3. Điều trị cho bệnh nhân bao gồm:\nA. Hydroxychloroquin (HCQ)\nB. Glucocorticoid\nC. Furosemid (khi có tiêu cơ vân tăng CK cao đe dọa ống thận)\nD. Tất cả các đáp án trên'\nĐÁP ÁN THAY ĐỔI: Giữ nguyên đáp án 1B, 2: Viêm da cơ, 3D."
     },
     {
       "id": "q_162",
@@ -2923,10 +2923,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 79: 1B, 2: Viêm da cơ, 3D)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 8: Viêm đa cơ): Đối chiếu chuẩn kiến thức Lec 8: Viêm đa cơ ĐHYHN. Đáp án chuẩn: 1B, 2: Viêm da cơ, 3D.",
-      "_e": 32,
-      "stem_id": "case_s312_3_di_ung_r82"
+      "stem_id": "case_s312_3_di_ung_r82",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 79.3 (Đáp án D - Tất cả):\n- Phối hợp Glucocorticoid toàn thân (nền tảng), HCQ (cho tổn thương da) và lợi tiểu Furosemid kèm bù dịch (khi men cơ tăng cao có nguy cơ tổn thương thận cấp do myoglobin niệu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: Phương án A (Kháng thể kháng Jo-1) chỉ ĐÚNG khi câu hỏi hỏi về bộ tiêu chuẩn **EULAR/ACR 2017** (hoặc tiêu chuẩn Tanimoto 1995 của Nhật Bản); Phương án C (ANA) là tiêu chuẩn của Lupus ban đỏ hệ thống (SLICC 2012 / EULAR-ACR 2019); Phương án D (Đau cơ) chỉ có trong tiêu chuẩn Tanimoto 1995 chứ không có trong Bohan & Peter 1975.\n- B sai (Glucocorticoid): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nĐÃ SỬA: Hoàn thiện câu hỏi tình huống 79 (tương tự Câu 78):\n'Bệnh nhân vào viện vì đau và yếu cơ gốc chi, khám có ban da đặc hiệu (Heliotrope / Gottron), xét nghiệm có ANA (-), kháng thể kháng Jo-1 (+), tăng men cơ.\n79.1. Theo bộ tiêu chuẩn chẩn đoán của Bohan và Peter năm 1975, yếu tố nào sau đây nằm trong tiêu chuẩn chẩn đoán?\nA. Kháng thể kháng Jo-1 (+)\nB. Tăng men cơ trong máu\nC. Kháng thể kháng nhân ANA\nD. Đau cơ\n79.2. Chẩn đoán xác định của bệnh nhân là gì? -> Viêm da cơ (Dermatomyositis).\n79.3. Điều trị cho bệnh nhân bao gồm:\nA. Hydroxychloroquin (HCQ)\nB. Glucocorticoid\nC. Furosemid (khi có tiêu cơ vân tăng CK cao đe dọa ống thận)\nD. Tất cả các đáp án trên'\nĐÁP ÁN THAY ĐỔI: Giữ nguyên đáp án 1B, 2: Viêm da cơ, 3D."
     },
     {
       "id": "q_163",
@@ -2975,10 +2975,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 82: 1D, 2A, 3A, 4B)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3A, 4B.",
-      "_e": 33,
-      "stem_id": "case_s312_3_di_ung_r85"
+      "stem_id": "case_s312_3_di_ung_r85",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 82.1 (Đáp án D - Tất cả):\n- Để đánh giá toàn diện tổn thương thận ở bệnh nhân Viêm mạch Schönlein-Henoch có phù và tiểu sẫm màu, cần làm đồng thời: Tổng phân tích nước tiểu (xem hồng cầu, bạch cầu, trụ niệu), Tỷ lệ Protein/Creatinin niệu (hoặc Protein niệu 24h để định lượng mức độ mất protein), và Albumin máu (cùng Ure, Creatinin máu để xem đã đủ tiêu chuẩn Hội chứng thận hư hay có suy thận chưa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: C (Hội chứng thận hư) chỉ ĐÚNG khi đề bài cho thêm dữ kiện Protein niệu 24h >= 3,5 g/24h VÀ Albumin máu < 30 g/L, Protein máu < 60 g/L; B (Suy thận) chỉ ĐÚNG khi có tăng Creatinin máu / giảm mức lọc cầu thận (eGFR).\n- A sai (Albumin máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả)."
     },
     {
       "id": "q_166",
@@ -2993,10 +2993,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 82: 1D, 2A, 3A, 4B)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3A, 4B.",
-      "_e": 33,
-      "stem_id": "case_s312_3_di_ung_r85"
+      "stem_id": "case_s312_3_di_ung_r85",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 82.2 (Đáp án A - Viêm cầu thận):\n- Dữ kiện mới chỉ cho kết quả Tổng phân tích nước tiểu mẫu bất kỳ: Protein niệu 5 g/L và Hồng cầu niệu 200 tế bào/uL (đái máu rõ + protein niệu + phù). Chưa có kết quả Albumin máu (< 30 g/L) và Protein niệu 24h (>= 3,5 g/24h) nên **chưa đủ tiêu chuẩn khẳng định Hội chứng thận hư (loại C)**; cũng chưa có chỉ số Ure, Creatinin máu/mức lọc cầu thận nên **chưa thể khẳng định Suy thận (loại B và D)**. Do đó, chẩn đoán xác định chắc chắn nhất ở thời điểm này là **Viêm cầu thận**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: B (Sinh thiết thận) là thủ thuật xâm lấn, chỉ làm khi cần phân loại mô bệnh học cho ca bệnh thận nặng/không đáp ứng điều trị chứ tuyệt đối không làm định kỳ để theo dõi.\n- C sai (Hội chứng Thận hư): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêmcầuthận).\n- D sai (Tất cả): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêmcầuthận)."
     },
     {
       "id": "q_167",
@@ -3011,10 +3011,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả"
       ],
       "correct_idx": 0,
-      "ans": "3A (Tổng hợp Case Câu 82: 1D, 2A, 3A, 4B)",
+      "ans": "3A",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3A, 4B.",
-      "_e": 33,
-      "stem_id": "case_s312_3_di_ung_r85"
+      "stem_id": "case_s312_3_di_ung_r85",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 82.3 (Đáp án A - Tổng phân tích nước tiểu):\n- Theo Giáo trình ĐHYHN, mọi bệnh nhân Viêm mạch Schönlein-Henoch sau khi ra viện đều phải được theo dõi định kỳ bằng xét nghiệm **Tổng phân tích nước tiểu** (ít nhất trong 6 tháng đầu; nếu chưa có tổn thương thận thì kiểm tra định kỳ mỗi tháng trong 6 tháng rồi mỗi 6 tháng; nếu đã có tổn thương thận thì theo dõi định kỳ ít nhất mỗi 3 tháng/lần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: C (Cyclophosphamide) chỉ dùng khi sinh thiết thận có viêm cầu thận hình liềm tiến triển nhanh nặng (Rapidly Progressive Glomerulonephritis - RPGN) đe dọa suy thận giai đoạn cuối do nguy cơ gây suy buồng trứng/tinh hoàn ở trẻ 12–15 tuổi.\n- B sai (Sinh thiết thận): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. TPTnướctiểu).\n- D sai (Tất cả): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. TPTnướctiểu)."
     },
     {
       "id": "q_168",
@@ -3029,10 +3029,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. CsA"
       ],
       "correct_idx": 1,
-      "ans": "4B (Tổng hợp Case Câu 82: 1D, 2A, 3A, 4B)",
+      "ans": "4B",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3A, 4B.",
-      "_e": 33,
-      "stem_id": "case_s312_3_di_ung_r85"
+      "stem_id": "case_s312_3_di_ung_r85",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 82.4 (Đáp án B - Azathioprin / AZA):\n- Trong điều trị Viêm cầu thận Schönlein-Henoch ở trẻ em và thanh thiếu niên (12–15 tuổi) khi có chỉ định phối hợp thuốc ức chế miễn dịch cùng Glucocorticoid, theo bài giảng ĐHYHN, **Azathioprin (AZA)** (liều 2 mg/kg/ngày) phối hợp Prednisolon là lựa chọn ưu tiên hàng đầu vì hiệu quả tốt trong việc giảm tăng sinh gian mạch cầu thận và ít độc tính lên cơ quan sinh dục (vô sinh) hơn hẳn so với Cyclophosphamide ở lứa tuổi dậy thì.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (MMF): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. AZA).\n- C sai (CYC): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. AZA).\n- D sai (CsA): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. AZA)."
     },
     {
       "id": "q_169",
@@ -3047,10 +3047,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Tất cả các đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "1D (Tổng hợp Case Câu 83: 1D, 2A, 3B, 4A)",
+      "ans": "1D",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3B, 4A.",
-      "_e": 34,
-      "stem_id": "case_s312_3_di_ung_r86"
+      "stem_id": "case_s312_3_di_ung_r86",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 83.1 (Đáp án D - Tất cả): Cần kết hợp Tổng phân tích nước tiểu, Tỷ lệ Protein/Creatinin niệu (thay thế thuận tiện cho nước tiểu 24h ở trẻ em 12 tuổi) và Albumin máu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .2: B (HCTH) chỉ đúng khi có đủ Albumin máu < 30 g/L và Protein niệu >= 3,5 g/24h (hoặc >= 50 mg/kg/24h ở trẻ em); C (Suy thận mạn) sai vì đa số viêm thận Schönlein-Henoch ở trẻ em là cấp tính và hồi phục hoàn toàn, chỉ < 2–5% tiến triển thành suy thận mạn.\n- A sai (Albumin máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các đáp án trên)."
     },
     {
       "id": "q_170",
@@ -3065,10 +3065,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổng hợp Case Câu 83: 1D, 2A, 3B, 4A)",
+      "ans": "2A",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3B, 4A.",
-      "_e": 34,
-      "stem_id": "case_s312_3_di_ung_r86"
+      "stem_id": "case_s312_3_di_ung_r86",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 83.2 (Đáp án A - Viêm cầu thận): Có phù + tiểu sẫm màu + Hồng cầu niệu 200/uL + Protein niệu 5 g/L trên mẫu nước tiểu bất kỳ -> Chẩn đoán xác định **Viêm cầu thận** (chưa đủ tiêu chuẩn chẩn đoán Hội chứng thận hư vì chưa có Albumin máu < 30 g/L và Protein máu < 60 g/L; chưa có Creatinin máu và thời gian > 3 tháng để chẩn đoán Suy thận mạn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3: A (Cyclophosphamide) hạn chế dùng ở trẻ 12 tuổi do độc tính sinh dục và bàng quang xuất huyết, chỉ dùng khi có viêm cầu thận hình liềm nặng.\n- B sai (HCTH): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm cầu thận).\n- C sai (Suy thận mạn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm cầu thận).\n- D sai (Cả 3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm cầu thận)."
     },
     {
       "id": "q_171",
@@ -3083,10 +3083,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cyclosporin"
       ],
       "correct_idx": 1,
-      "ans": "3B (Tổng hợp Case Câu 83: 1D, 2A, 3B, 4A)",
+      "ans": "3B",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3B, 4A.",
-      "_e": 34,
-      "stem_id": "case_s312_3_di_ung_r86"
+      "stem_id": "case_s312_3_di_ung_r86",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 83.3 (Đáp án B - Azathioprin): Ở trẻ 12 tuổi bị viêm cầu thận Schönlein-Henoch, phác đồ phối hợp Corticoid + **Azathioprin (AZA)** là lựa chọn ưu tiên hàng đầu theo bài giảng Bộ môn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .4: B (Sinh thiết thận) và C (Siêu âm) không phải là xét nghiệm theo dõi định kỳ hoạt tính viêm cầu thận.\n- A sai (Cyclophosphamid): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Azathioprin).\n- D sai (Cyclosporin): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Azathioprin)."
     },
     {
       "id": "q_172",
@@ -3101,10 +3101,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3"
       ],
       "correct_idx": 0,
-      "ans": "4A (Tổng hợp Case Câu 83: 1D, 2A, 3B, 4A)",
+      "ans": "4A",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1D, 2A, 3B, 4A.",
-      "_e": 34,
-      "stem_id": "case_s312_3_di_ung_r86"
+      "stem_id": "case_s312_3_di_ung_r86",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 83.4 (Đáp án A - Tổng phân tích nước tiểu): Xét nghiệm nước tiểu định kỳ là công cụ chuẩn mực, đơn giản, không xâm lấn để theo dõi diễn biến lui bệnh hoặc tái phát của viêm thận Schönlein-Henoch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Sinh thiết thận): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổng phân tích nước tiểu).\n- C sai (Siêu âm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổng phân tích nước tiểu).\n- D sai (Cả 3): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tổng phân tích nước tiểu)."
     },
     {
       "id": "q_173",
@@ -3119,10 +3119,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Lupus ban đỏ hệ thống"
       ],
       "correct_idx": 0,
-      "ans": "1A (Tổng hợp Case Câu 84: 1A, 2D, 3D, 4D)",
+      "ans": "1A",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1A, 2D, 3D, 4D.",
-      "_e": 35,
-      "stem_id": "case_s312_3_di_ung_r87"
+      "stem_id": "case_s312_3_di_ung_r87",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 84.1 (Đáp án A - Viêm mạch Schönlein-Henoch):\n- Trẻ 12 tuổi có tam chứng lâm sàng kinh điển của **Viêm mạch IgA (Schönlein-Henoch)**: (1) Ban xuất huyết dạng chấm/nốt sờ thấy được (palpable purpura) đối xứng ở hai cẳng chân (vùng chịu trọng lực, kiểu đi bốt); (2) Đau khớp (cổ chân, gối); (3) Đau bụng quặn cấp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .1: B (Xuất huyết giảm tiểu cầu miễn dịch - ITP) có ban xuất huyết phẳng mặt da, đa hình thái, phân bố khắp cơ thể kèm giảm tiểu cầu nặng trên CTM; C (Hemophilia) gây tụ máu sâu trong cơ và khớp lớn do thiếu yếu tố VIII/IX.\n- D sai (Lupus ban đỏ hệ thống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm mạch IgA (Schönlein-Henoch))."
     },
     {
       "id": "q_174",
@@ -3137,10 +3137,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tổng hợp Case Câu 84: 1A, 2D, 3D, 4D)",
+      "ans": "2D",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1A, 2D, 3D, 4D.",
-      "_e": 35,
-      "stem_id": "case_s312_3_di_ung_r87"
+      "stem_id": "case_s312_3_di_ung_r87",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 84.2 (Đáp án D), Câu 84.3 (Đáp án D - Đau khớp) & Câu 84.4 (Đáp án D - Đau khớp) - So sánh chi tiết 3 bộ tiêu chuẩn chẩn đoán Viêm mạch Schönlein-Henoch trong Giáo trình ĐHYHN:\n- **(1) Bộ tiêu chuẩn ACR 1990 (Chẩn đoán khi có >= 2/4 tiêu chuẩn - Độ nhạy 87,1%, Độ đặc hiệu 87,7%)**:\n  1. Ban xuất huyết sờ thấy được trên da (Palpable purpura) không liên quan đến giảm tiểu cầu.\n  2. Tuổi khởi phát bệnh **<= 20 tuổi**.\n  3. **Đau bụng cấp** (đau bụng lan tỏa, nặng lên sau ăn, hoặc thiếu máu ruột/tiểu chảy phân máu).\n  4. Sinh thiết mảnh da thấy thâm nhiễm bạch cầu đa nhân trung tính trong thành các tiểu động mạch hoặc tiểu tĩnh mạch.\n  => **HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.3 chọn D)**.\n- **(2) Bộ tiêu chuẩn Michel 1992 (Chẩn đoán phân biệt với Viêm mạch quá mẫn khi có >= 3/6 tiêu chuẩn)**:\n  1. Ban xuất huyết sờ thấy được trên da.\n  2. Đau bụng liên quan đến mạch máu đường tiêu hóa.\n  3. Xuất huyết tiêu hóa.\n  4. Đái máu (Hồng cầu niệu).\n  5. Tuổi khởi phát **<= 20 tuổi**.\n  6. Không có tiền sử dùng thuốc mới trước khi phát bệnh.\n  => **CŨNG HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.4 chọn D)**.\n- **(3) Bộ tiêu chuẩn EULAR/PRINTO/PRES 2010 (Độ nhạy 100%, Độ đặc hiệu 87%)**:\n  + **Tiêu chuẩn bắt buộc**: Ban xuất huyết (thường sờ thấy được và mọc thành đám) ưu thế ở hai chi dưới, không do giảm tiểu cầu.\n  + **Kèm theo ít nhất 1/4 tiêu chuẩn phụ**:\n    1. Đau bụng lan tỏa khởi phát cấp tính (bao gồm lồng ruột và xuất huyết tiêu hóa).\n    2. Mô bệnh học: Viêm mạch hủy bạch cầu hoặc viêm cầu thận tăng sinh với lắng đọng ưu thế **IgA**.\n    3. **Viêm khớp hoặc Đau khớp (Arthritis or Arthralgia)** khởi phát cấp tính.\n    4. Tổn thương thận: Protein niệu (> 0,3 g/24h hoặc Albumin/Creatinin niệu > 30 mg/mmol) và/hoặc Đái máu.\n  => Như vậy, trong cả 3 bộ tiêu chuẩn, **CHỈ CÓ EULAR/PRINTO/PRES 2010 mới đưa triệu chứng ĐAU KHỚP / VIÊM KHỚP vào tiêu chuẩn chẩn đoán**!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- .3 & 84.4: A (Ban xuất huyết), B (Tuổi <= 20 tuổi), C (Đau bụng) đều có mặt trong cả hai bộ tiêu chuẩn ACR 1990 và Michel 1992. Còn phương án D (**Đau khớp**) chỉ ĐÚNG khi hỏi về tiêu chuẩn của **EULAR/PRINTO/PRES 2010**."
     },
     {
       "id": "q_175",
@@ -3155,10 +3155,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Đau khớp"
       ],
       "correct_idx": 3,
-      "ans": "3D (Tổng hợp Case Câu 84: 1A, 2D, 3D, 4D)",
+      "ans": "3D",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1A, 2D, 3D, 4D.",
-      "_e": 35,
-      "stem_id": "case_s312_3_di_ung_r87"
+      "stem_id": "case_s312_3_di_ung_r87",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - **(1) Bộ tiêu chuẩn ACR 1990 (Chẩn đoán khi có >= 2/4 tiêu chuẩn - Độ nhạy 87,1%, Độ đặc hiệu 87,7%)**:\n  1. Ban xuất huyết sờ thấy được trên da (Palpable purpura) không liên quan đến giảm tiểu cầu.\n  2. Tuổi khởi phát bệnh **<= 20 tuổi**.\n  3. **Đau bụng cấp** (đau bụng lan tỏa, nặng lên sau ăn, hoặc thiếu máu ruột/tiểu chảy phân máu).\n  4. Sinh thiết mảnh da thấy thâm nhiễm bạch cầu đa nhân trung tính trong thành các tiểu động mạch hoặc tiểu tĩnh mạch.\n  => **HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.3 chọn D)**.\n- **(2) Bộ tiêu chuẩn Michel 1992 (Chẩn đoán phân biệt với Viêm mạch quá mẫn khi có >= 3/6 tiêu chuẩn)**:\n  1. Ban xuất huyết sờ thấy được trên da.\n  2. Đau bụng liên quan đến mạch máu đường tiêu hóa.\n  3. Xuất huyết tiêu hóa.\n  4. Đái máu (Hồng cầu niệu).\n  5. Tuổi khởi phát **<= 20 tuổi**.\n  6. Không có tiền sử dùng thuốc mới trước khi phát bệnh.\n  => **CŨNG HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.4 chọn D)**.\n- **(3) Bộ tiêu chuẩn EULAR/PRINTO/PRES 2010 (Độ nhạy 100%, Độ đặc hiệu 87%)**:\n  + **Tiêu chuẩn bắt buộc**: Ban xuất huyết (thường sờ thấy được và mọc thành đám) ưu thế ở hai chi dưới, không do giảm tiểu cầu.\n  + **Kèm theo ít nhất 1/4 tiêu chuẩn phụ**:\n    1. Đau bụng lan tỏa khởi phát cấp tính (bao gồm lồng ruột và xuất huyết tiêu hóa).\n    2. Mô bệnh học: Viêm mạch hủy bạch cầu hoặc viêm cầu thận tăng sinh với lắng đọng ưu thế **IgA**.\n    3. **Viêm khớp hoặc Đau khớp (Arthritis or Arthralgia)** khởi phát cấp tính.\n    4. Tổn thương thận: Protein niệu (> 0,3 g/24h hoặc Albumin/Creatinin niệu > 30 mg/mmol) và/hoặc Đái máu.\n  => Như vậy, trong cả 3 bộ tiêu chuẩn, **CHỈ CÓ EULAR/PRINTO/PRES 2010 mới đưa triệu chứng ĐAU KHỚP / VIÊM KHỚP vào tiêu chuẩn chẩn đoán**!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Ban xuất huyết): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp).\n- B sai (12 tuổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp).\n- C sai (Đau bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp)."
     },
     {
       "id": "q_176",
@@ -3173,10 +3173,10 @@ COURSE_BANKS_DATA['s312_3_di_ung'] = {
         "D. Đau khớp"
       ],
       "correct_idx": 3,
-      "ans": "4D (Tổng hợp Case Câu 84: 1A, 2D, 3D, 4D)",
+      "ans": "4D",
       "hint": "Gợi ý (Lec 9: Viêm mạch): Đối chiếu chuẩn kiến thức Lec 9: Viêm mạch ĐHYHN. Đáp án chuẩn: 1A, 2D, 3D, 4D.",
-      "_e": 35,
-      "stem_id": "case_s312_3_di_ung_r87"
+      "stem_id": "case_s312_3_di_ung_r87",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- - **(1) Bộ tiêu chuẩn ACR 1990 (Chẩn đoán khi có >= 2/4 tiêu chuẩn - Độ nhạy 87,1%, Độ đặc hiệu 87,7%)**:\n  1. Ban xuất huyết sờ thấy được trên da (Palpable purpura) không liên quan đến giảm tiểu cầu.\n  2. Tuổi khởi phát bệnh **<= 20 tuổi**.\n  3. **Đau bụng cấp** (đau bụng lan tỏa, nặng lên sau ăn, hoặc thiếu máu ruột/tiểu chảy phân máu).\n  4. Sinh thiết mảnh da thấy thâm nhiễm bạch cầu đa nhân trung tính trong thành các tiểu động mạch hoặc tiểu tĩnh mạch.\n  => **HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.3 chọn D)**.\n- **(2) Bộ tiêu chuẩn Michel 1992 (Chẩn đoán phân biệt với Viêm mạch quá mẫn khi có >= 3/6 tiêu chuẩn)**:\n  1. Ban xuất huyết sờ thấy được trên da.\n  2. Đau bụng liên quan đến mạch máu đường tiêu hóa.\n  3. Xuất huyết tiêu hóa.\n  4. Đái máu (Hồng cầu niệu).\n  5. Tuổi khởi phát **<= 20 tuổi**.\n  6. Không có tiền sử dùng thuốc mới trước khi phát bệnh.\n  => **CŨNG HOÀN TOÀN KHÔNG CÓ TIÊU CHUẨN 'ĐAU KHỚP' (Câu 84.4 chọn D)**.\n- **(3) Bộ tiêu chuẩn EULAR/PRINTO/PRES 2010 (Độ nhạy 100%, Độ đặc hiệu 87%)**:\n  + **Tiêu chuẩn bắt buộc**: Ban xuất huyết (thường sờ thấy được và mọc thành đám) ưu thế ở hai chi dưới, không do giảm tiểu cầu.\n  + **Kèm theo ít nhất 1/4 tiêu chuẩn phụ**:\n    1. Đau bụng lan tỏa khởi phát cấp tính (bao gồm lồng ruột và xuất huyết tiêu hóa).\n    2. Mô bệnh học: Viêm mạch hủy bạch cầu hoặc viêm cầu thận tăng sinh với lắng đọng ưu thế **IgA**.\n    3. **Viêm khớp hoặc Đau khớp (Arthritis or Arthralgia)** khởi phát cấp tính.\n    4. Tổn thương thận: Protein niệu (> 0,3 g/24h hoặc Albumin/Creatinin niệu > 30 mg/mmol) và/hoặc Đái máu.\n  => Như vậy, trong cả 3 bộ tiêu chuẩn, **CHỈ CÓ EULAR/PRINTO/PRES 2010 mới đưa triệu chứng ĐAU KHỚP / VIÊM KHỚP vào tiêu chuẩn chẩn đoán**!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Ban xuất huyết): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp).\n- B sai (12 tuổi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp).\n- C sai (Đau bụng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Đau khớp)."
     }
   ],
   "defaultRefLabel": "Giáo trình Dị ứng - Miễn dịch Lâm sàng - Đại học Y Hà Nội & Thông tư 51/2017/TT-BYT về Phản vệ",
