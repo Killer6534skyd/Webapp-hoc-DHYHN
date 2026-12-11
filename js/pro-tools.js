@@ -1,5 +1,5 @@
 // =========================================================================
-// v2.4.7 PRO TOOLS MODULE
+// v2.5.0 PRO TOOLS MODULE
 // Features: Global Search (Ctrl+K), Print/PDF & Anki TSV, Vietnamese TTS,
 // SVG Score Trend & Topic Heatmap, Exam Challenge Code (#challenge=),
 // Pomodoro Timer, Recent Viewed Strip, Error-Type Tagging Widget,
@@ -363,13 +363,51 @@ function speakQuestionObj(q, onDone) {
     return;
   }
   window.speechSynthesis.cancel();
+  if (typeof clearTtsHandsFreeTimer === 'function') clearTtsHandsFreeTimer();
+
   const ansText = q.ans || (q.options && q.options[q.correct_idx]) || '';
   const briefExp = extractBriefExplanation(q.exp);
+  const viVoice = pickVietnameseVoice();
+  const isHandsFree = !!(typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.ttsHandsFreeQuiz);
+
+  ttsState.active = true;
+  ttsState.currentQId = q.id;
+  ttsState.phaseNote = isHandsFree ? 'Đang đọc đề...' : '';
+  renderTtsStatusBar();
+
+  if (isHandsFree) {
+    const stemUtter = new SpeechSynthesisUtterance('Câu số ' + q.num + '. ' + stripSpeechText(q.q));
+    stemUtter.lang = 'vi-VN';
+    stemUtter.rate = ttsState.rate || 1.05;
+    if (viVoice) stemUtter.voice = viVoice;
+    stemUtter.onend = function () {
+      if (!ttsState.active) return;
+      ttsState.phaseNote = '⏳ Tự nhẩm 5 giây...';
+      renderTtsStatusBar();
+      ttsHandsFreeTimer = setTimeout(function () {
+        if (!ttsState.active) return;
+        ttsState.phaseNote = 'Đọc đáp án...';
+        renderTtsStatusBar();
+        const ansUtter = new SpeechSynthesisUtterance('Đáp án chuẩn: ' + stripSpeechText(ansText) + '. Giải thích: ' + stripSpeechText(briefExp));
+        ansUtter.lang = 'vi-VN';
+        ansUtter.rate = ttsState.rate || 1.05;
+        if (viVoice) ansUtter.voice = viVoice;
+        ansUtter.onend = function () {
+          if (typeof onDone === 'function') onDone();
+        };
+        ansUtter.onerror = function () { stopTtsPlayback(); };
+        window.speechSynthesis.speak(ansUtter);
+      }, 5000);
+    };
+    stemUtter.onerror = function () { stopTtsPlayback(); };
+    window.speechSynthesis.speak(stemUtter);
+    return;
+  }
+
   const fullSpeech = 'Câu số ' + q.num + '. ' + stripSpeechText(q.q) + '. Đáp án chuẩn: ' + stripSpeechText(ansText) + '. Giải thích: ' + stripSpeechText(briefExp);
   const utter = new SpeechSynthesisUtterance(fullSpeech);
   utter.lang = 'vi-VN';
   utter.rate = ttsState.rate || 1.05;
-  const viVoice = pickVietnameseVoice();
   if (viVoice) utter.voice = viVoice;
   utter.onend = function () {
     if (typeof onDone === 'function') onDone();
@@ -377,9 +415,6 @@ function speakQuestionObj(q, onDone) {
   utter.onerror = function () {
     stopTtsPlayback();
   };
-  ttsState.active = true;
-  ttsState.currentQId = q.id;
-  renderTtsStatusBar();
   window.speechSynthesis.speak(utter);
 }
 
@@ -431,12 +466,14 @@ function setTtsRate(rateVal) {
 }
 
 function stopTtsPlayback() {
+  if (typeof clearTtsHandsFreeTimer === 'function') clearTtsHandsFreeTimer();
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
     try { window.speechSynthesis.cancel(); } catch (e) {}
   }
   ttsState.active = false;
   ttsState.playlistMode = false;
   ttsState.currentQId = null;
+  ttsState.phaseNote = '';
   ttsState.queue = [];
   ttsState.queueIdx = 0;
   renderTtsStatusBar();
@@ -450,13 +487,15 @@ function renderTtsStatusBar() {
     return;
   }
   const q = QUESTIONS_BANK.find(x => x.id === ttsState.currentQId);
+  const hfOn = !!(typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.ttsHandsFreeQuiz);
   bar.classList.remove('hidden');
   bar.innerHTML =
     '<div class="flex items-center gap-2 min-w-0">' +
       '<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-teal-600 text-white text-xs animate-pulse">🔊</span>' +
-      '<span class="text-xs font-bold text-teal-950 truncate">Đang đọc: ' + (q ? ('Câu #' + q.num + ' — ' + escapeHtml(q.topic)) : '...') + (ttsState.playlistMode ? (' (' + (ttsState.queueIdx + 1) + '/' + ttsState.queue.length + ')') : '') + '</span>' +
+      '<span class="text-xs font-bold text-teal-950 truncate">Đang đọc: ' + (q ? ('Câu #' + q.num + ' — ' + escapeHtml(q.topic)) : '...') + (ttsState.playlistMode ? (' (' + (ttsState.queueIdx + 1) + '/' + ttsState.queue.length + ')') : '') + (ttsState.phaseNote ? (' • ' + ttsState.phaseNote) : '') + '</span>' +
     '</div>' +
-    '<div class="flex items-center gap-1.5 shrink-0">' +
+    '<div class="flex items-center gap-1.5 shrink-0 flex-wrap">' +
+      '<button type="button" onclick="toggleTtsHandsFreeMode()" class="px-2 py-1 rounded-lg border text-[11px] font-bold transition ' + (hfOn ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100') + '" title="Đọc đề → nghỉ 5s tự nhẩm → đọc đáp án → tự qua câu">' + (hfOn ? '🎧 Tự nhẩm 5s: BẬT' : '🎧 Tự nhẩm 5s') + '</button>' +
       '<select onchange="setTtsRate(this.value)" class="app-select px-2 py-1 text-[11px] font-mono font-bold">' +
         [0.9, 1.05, 1.25, 1.45].map(r => '<option value="' + r + '"' + (Math.abs(ttsState.rate - r) < 0.05 ? ' selected' : '') + '>' + r + 'x</option>').join('') +
       '</select>' +
@@ -627,6 +666,7 @@ function openShareExamChallengeModal() {
     '</div>' +
   '</div>';
   footerEl.innerHTML =
+    '<button type="button" onclick="openQrShareModal(\'📱 Quét QR Làm Đề Thi Nhóm\', document.getElementById(\'shareChallengeUrlInp\').value, \'Quét bằng Camera điện thoại để mở ngay bộ đề thi nhóm.\')" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold">📱 Mã QR</button>' +
     '<button type="button" onclick="copyTextWithToast(document.getElementById(\'shareChallengeUrlInp\').value, \'🤝 Đã sao chép Link Đề Thi Nhóm!\')" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold">📋 Copy Link</button>' +
     '<button type="button" onclick="copyTextWithToast(document.getElementById(\'shareChallengeCodeBox\').value, \'🔑 Đã sao chép Mã Đề Nhóm!\')" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">🔑 Copy Mã</button>' +
     '<button type="button" onclick="closeCustomDataModal()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold">Đóng</button>';
@@ -807,10 +847,12 @@ function togglePomodoroRunning() {
         pomodoroState.phase = 'break';
         pomodoroState.remainingSec = pomodoroState.breakMin * 60;
         showToast('🍅 Hoàn thành 1 phiên Pomodoro! Nghỉ thư giãn ' + pomodoroState.breakMin + ' phút nhé.');
+        if (typeof sendStudyBrowserNotification === 'function') sendStudyBrowserNotification('🍅 Hết phiên Pomodoro!', 'Nghỉ thư giãn ' + pomodoroState.breakMin + ' phút rồi tiếp tục ôn nhé.');
       } else {
         pomodoroState.phase = 'focus';
         pomodoroState.remainingSec = pomodoroState.focusMin * 60;
         showToast('🔔 Hết giờ nghỉ! Bắt đầu chu kỳ tập trung mới.');
+        if (typeof sendStudyBrowserNotification === 'function') sendStudyBrowserNotification('🔔 Hết giờ nghỉ Pomodoro!', 'Bắt đầu chu kỳ tập trung ' + pomodoroState.focusMin + ' phút mới.');
       }
     }
     renderPomodoroUI();
@@ -1863,7 +1905,9 @@ function jumpFromQuestionNavigator(mode, target) {
     studyTopNavInlineFilter = 'all';
     if (typeof applyStudyFilters === 'function') applyStudyFilters();
   }
-  if (typeof ensureStudyQuestionRendered === 'function') {
+  if (typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.singleQuestionMode && typeof jumpSingleModeToQuestionId === 'function') {
+    jumpSingleModeToQuestionId(qId);
+  } else if (typeof ensureStudyQuestionRendered === 'function') {
     ensureStudyQuestionRendered(qId);
   }
   const cardEl = document.getElementById('card-' + qId);

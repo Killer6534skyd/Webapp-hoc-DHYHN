@@ -320,14 +320,18 @@ function startExamSession(customQuestions, customTitle, customMinutes) {
     });
   }
 
+  const tutorMode = !!(document.getElementById('examTutorModeToggle') && document.getElementById('examTutorModeToggle').checked);
+  const strictNoBack = !!(document.getElementById('examStrictNoBackToggle') && document.getElementById('examStrictNoBackToggle').checked);
+  const blockSize = parseInt((document.getElementById('examBlockSizeSelect') && document.getElementById('examBlockSizeSelect').value) || '0', 10) || 0;
+
   if (examState.timerId) clearInterval(examState.timerId);
   examReviewFullExpanded = {};
   const durationSec = Math.max(60, minutes * 60);
   examState = {
     active: true, paused: false, submitted: false, title: title, questions: pool,
     currentIndex: 0, userAnswers: {}, flagged: {}, hintsShown: {}, eliminated: {},
-    confidence: {}, questionTimeSec: {}, optionOrders: optionOrders, shuffleOptions: shuffleOptions,
-    allowHints: allowHints, isCrossCourse: isCrossCourse,
+    confidence: {}, questionTimeSec: {}, examHighlights: {}, optionOrders: optionOrders, shuffleOptions: shuffleOptions,
+    allowHints: allowHints, tutorMode: tutorMode, strictNoBack: strictNoBack, blockSize: blockSize, isCrossCourse: isCrossCourse,
     durationSec: durationSec, remainingSec: durationSec, elapsedSec: 0, timerId: null, reviewFilter: 'all'
   };
 
@@ -453,7 +457,8 @@ function renderExamActiveQuestion() {
 
   const prevBtn = document.getElementById('btnExamPrev');
   const nextBtn = document.getElementById('btnExamNext');
-  if (prevBtn) prevBtn.disabled = examState.currentIndex === 0;
+  const tutorReveal = !!(examState.tutorMode && selected !== null);
+  if (prevBtn) prevBtn.disabled = examState.currentIndex === 0 || !!examState.strictNoBack;
   if (nextBtn) nextBtn.textContent = examState.currentIndex === examState.questions.length - 1 ? 'Nộp bài →' : 'Câu tiếp theo →';
 
   const displayOrder = getExamDisplayOptionOrder(q);
@@ -463,18 +468,38 @@ function renderExamActiveQuestion() {
     const optText = isShuffled ? relabelOptionPrefix(q.options[origIdx], dispIdx) : q.options[origIdx];
     const isChosen = selected === origIdx;
     const isElim = !!elimMap[origIdx];
-    const cls = isChosen
+    let cls = isChosen
       ? 'border-teal-600 bg-teal-50/90 text-teal-950 font-semibold ring-2 ring-teal-500/25'
       : 'border-slate-200 bg-slate-50/60 hover:bg-slate-100 text-slate-800';
-    const badgeCls = isChosen ? 'bg-teal-700 text-white border-teal-700' : 'bg-white text-slate-600 border-slate-300';
+    let badgeCls = isChosen ? 'bg-teal-700 text-white border-teal-700' : 'bg-white text-slate-600 border-slate-300';
+    let badgeTxt = String(dispIdx + 1);
+    if (tutorReveal) {
+      if (origIdx === q.correct_idx) {
+        cls = 'border-emerald-500 bg-emerald-50/90 text-emerald-950 font-semibold ring-2 ring-emerald-500/30';
+        badgeCls = 'bg-emerald-600 text-white border-emerald-600';
+        badgeTxt = '✓';
+      } else if (isChosen) {
+        cls = 'border-rose-400 bg-rose-50 text-rose-900 line-through';
+        badgeCls = 'bg-rose-600 text-white border-rose-600';
+        badgeTxt = '✗';
+      }
+    }
     return '<div class="flex items-stretch gap-1.5">' +
       '<button type="button" onclick="selectExamOption(' + origIdx + ')" oncontextmenu="toggleExamOptionEliminate(event, ' + origIdx + ')" title="Nhấn để chọn • Chuột phải để gạch bỏ phương án nhiễu" class="flex-1 text-left px-4 py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] study-scalable-text ' + cls + (isElim ? ' exam-opt-eliminated' : '') + '">' +
-        '<span class="w-6 h-6 rounded-lg border flex items-center justify-center text-xs font-bold font-mono shrink-0 ' + badgeCls + '">' + (dispIdx + 1) + '</span>' +
+        '<span class="w-6 h-6 rounded-lg border flex items-center justify-center text-xs font-bold font-mono shrink-0 ' + badgeCls + '">' + badgeTxt + '</span>' +
         '<span class="flex-1 leading-relaxed pt-0.5">' + renderFormattedMedicalText(optText, null, { inlineOnly: true }) + '</span>' +
       '</button>' +
       '<button type="button" onclick="toggleExamOptionEliminate(event, ' + origIdx + ')" class="px-2.5 rounded-xl border text-xs font-bold transition shrink-0 ' + (isElim ? 'bg-slate-800 text-white border-slate-800' : 'bg-white hover:bg-rose-50 text-slate-400 hover:text-rose-600 border-slate-200') + '" title="' + (isElim ? 'Khôi phục phương án này' : 'Gạch bỏ phương án nhiễu (Chuột phải)') + '">' + (isElim ? '↺' : '✕') + '</button>' +
     '</div>';
   }).join('');
+
+  const tutorExpHtml = tutorReveal
+    ? '<div class="p-3.5 rounded-xl border text-xs sm:text-sm space-y-2 study-scalable-text ' + (selected === q.correct_idx ? 'bg-emerald-50/80 border-emerald-300' : 'bg-rose-50/70 border-rose-300') + '">' +
+        '<div class="font-extrabold ' + (selected === q.correct_idx ? 'text-emerald-900' : 'text-rose-900') + '">' + (selected === q.correct_idx ? '🎓 Chế độ Gia sư: Chính xác!' : '🎓 Chế độ Gia sư: Chưa chính xác!') + ' → Đáp án chuẩn: ' + renderFormattedMedicalText(q.ans || (q.options && q.options[q.correct_idx]) || '', null, { inlineOnly: true }) + '</div>' +
+        (q.is_trap && q.trap_note ? '<div class="rounded-lg bg-amber-50 border border-amber-300 px-3 py-2 text-xs text-amber-950"><strong>⚠️ Bẫy lâm sàng:</strong> ' + renderFormattedMedicalText(q.trap_note, null, { structured: true }) + '</div>' : '') +
+        '<div class="text-slate-700 leading-relaxed">' + renderFormattedMedicalText(q.exp, null, { structured: true }) + '</div>' +
+      '</div>'
+    : '';
 
   const confBarHtml =
     '<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">' +
@@ -484,7 +509,11 @@ function renderExamActiveQuestion() {
         '<button type="button" onclick="setExamConfidence(\'unsure\')" class="px-2.5 py-1 rounded-full border font-bold transition ' + (conf === 'unsure' ? 'bg-amber-500 text-white border-amber-500' : 'bg-white text-amber-800 border-amber-200 hover:bg-amber-50') + '">🟡 Phân vân</button>' +
         '<button type="button" onclick="setExamConfidence(\'guess\')" class="px-2.5 py-1 rounded-full border font-bold transition ' + (conf === 'guess' ? 'bg-rose-600 text-white border-rose-600' : 'bg-white text-rose-800 border-rose-200 hover:bg-rose-50') + '">🔴 Đoán mò</button>' +
       '</div>' +
-      '<button type="button" onclick="openShareExamChallengeModal()" class="px-2.5 py-1 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition" title="Tạo mã chia sẻ đúng bộ đề này cho bạn học">🤝 Mã Đề Nhóm</button>' +
+      '<div class="flex items-center gap-1.5">' +
+        '<button type="button" onclick="highlightSelectedExamText()" class="px-2.5 py-1 rounded-lg border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-900 text-[11px] font-bold transition" title="Bôi đen chữ trong đề rồi bấm để đánh dấu vàng dữ kiện">🖍️ Bôi vàng đề</button>' +
+        ((examState.examHighlights && examState.examHighlights[q.id] && examState.examHighlights[q.id].length > 0) ? '<button type="button" onclick="clearExamQuestionHighlights()" class="px-2 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-500 text-[11px] font-semibold" title="Xóa bôi vàng câu này">🧹</button>' : '') +
+        '<button type="button" onclick="openShareExamChallengeModal()" class="px-2.5 py-1 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[11px] font-bold transition" title="Tạo mã chia sẻ đúng bộ đề này cho bạn học">🤝 Mã Đề Nhóm</button>' +
+      '</div>' +
     '</div>';
 
   const hintBtnHtml = examState.allowHints
@@ -494,14 +523,24 @@ function renderExamActiveQuestion() {
   const courseTag = q._sourceCourseName
     ? '<span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-800 border border-indigo-200 text-xs font-bold">📘 ' + escapeHtml(q._sourceCourseName) + '</span>'
     : '';
+  const blockBadge = examState.blockSize > 0
+    ? '<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-bold">🧱 Block ' + (Math.floor(examState.currentIndex / examState.blockSize) + 1) + '</span>'
+    : '';
 
   const stemBannerHtml = renderQuestionStemBanner(q, 'exam');
   const mediaHtml = renderQuestionMediaGallery(q, false);
+  const qTextRendered = typeof renderExamTextWithTempHighlights === 'function'
+    ? renderExamTextWithTempHighlights(q.q, q.id)
+    : renderFormattedMedicalText(q.q, null, { inlineOnly: true });
+
   document.getElementById('examQuestionCard').innerHTML =
     stemBannerHtml +
     '<div class="flex items-center justify-between gap-2 flex-wrap">' +
       '<div class="flex items-center gap-1.5 flex-wrap">' +
         '<span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white text-xs font-bold font-mono">Câu ' + (examState.currentIndex + 1) + '</span>' +
+        blockBadge +
+        (examState.tutorMode ? '<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-bold">🎓 Gia sư</span>' : '') +
+        (examState.strictNoBack ? '<span class="px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200 text-[11px] font-bold">🔒 Khóa câu trước</span>' : '') +
         courseTag +
         '<span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 text-xs font-semibold">' + escapeHtml(q.topic) + '</span>' +
         '<span class="px-2 py-0.5 rounded-md bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">' + escapeHtml(q.part) + '</span>' +
@@ -512,9 +551,10 @@ function renderExamActiveQuestion() {
         (isFlagged ? '<span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">🚩 Đang đặt cờ</span>' : '') +
       '</div>' +
     '</div>' +
-    '<div class="text-[15px] sm:text-base font-bold text-slate-900 leading-relaxed study-scalable-text">' + renderFormattedMedicalText(q.q, null, { inlineOnly: true }) + '</div>' +
+    '<div class="text-[15px] sm:text-base font-bold text-slate-900 leading-relaxed study-scalable-text">' + qTextRendered + '</div>' +
     mediaHtml +
     '<div class="space-y-2.5 pt-1">' + optsHtml + '</div>' +
+    tutorExpHtml +
     confBarHtml +
     hintBtnHtml;
 }
@@ -558,13 +598,19 @@ function toggleExamFlagCurrent() {
 
 function navigateExamQuestion(delta) {
   if (!examState.active || examState.paused) return;
-  const nextIdx = examState.currentIndex + delta;
+  if (delta < 0 && examState.strictNoBack) {
+    showToast('🔒 Chế độ Khóa câu đã qua đang bật — không thể quay lại câu trước!');
+    return;
+  }
+  const prevIdx = examState.currentIndex;
+  const nextIdx = prevIdx + delta;
   if (nextIdx >= examState.questions.length) {
     requestSubmitExam();
     return;
   }
   if (nextIdx >= 0 && nextIdx < examState.questions.length) {
     examState.currentIndex = nextIdx;
+    if (typeof checkExamBlockCheckpoint === 'function') checkExamBlockCheckpoint(prevIdx, nextIdx);
     renderExamActiveQuestion();
     renderExamPalette();
     if (typeof saveExamRecoveryDraft === 'function') saveExamRecoveryDraft();
@@ -573,7 +619,13 @@ function navigateExamQuestion(delta) {
 
 function jumpToExamQuestion(idx) {
   if (!examState.active || examState.paused) return;
+  if (examState.strictNoBack && idx < examState.currentIndex) {
+    showToast('🔒 Chế độ Khóa câu đã qua đang bật — không thể quay lại câu trước!');
+    return;
+  }
+  const prevIdx = examState.currentIndex;
   examState.currentIndex = idx;
+  if (typeof checkExamBlockCheckpoint === 'function') checkExamBlockCheckpoint(prevIdx, idx);
   renderExamActiveQuestion();
   renderExamPalette();
   if (typeof saveExamRecoveryDraft === 'function') saveExamRecoveryDraft();
@@ -678,8 +730,16 @@ function finalizeExamSubmission(autoByTimeout) {
     stemWrongCount: stemCalc.stemWrongCount,
     durationSec: examState.elapsedSec,
     learnerName: (userProgress.profile && userProgress.profile.name) ? userProgress.profile.name : 'Sinh viên Y khoa',
-    answersSnapshot: Object.assign({}, examState.userAnswers)
+    answersSnapshot: Object.assign({}, examState.userAnswers),
+    questionIds: examState.questions.map(q => q._origId || q.id),
+    wrongQuestionIds: examState.questions.filter(q => {
+      const ch = examState.userAnswers.hasOwnProperty(q.id) ? examState.userAnswers[q.id] : null;
+      return ch !== q.correct_idx;
+    }).map(q => q._origId || q.id)
   });
+  if (typeof recordExamPositionFatigueTelemetry === 'function') {
+    recordExamPositionFatigueTelemetry(examState.questions, examState.userAnswers);
+  }
   saveProgress();
   updateTopStats();
   document.getElementById('examActivePanel').classList.add('hidden');
@@ -736,6 +796,12 @@ function renderExamResultsView(correct, total, score10, topicStats, autoByTimeou
     }
   });
   const avgSecPerQ = total > 0 ? Math.round((examState.elapsedSec || 0) / total) : 0;
+  const sessionDeltaHtml = typeof renderExamSessionDeltaHtml === 'function'
+    ? renderExamSessionDeltaHtml(score10, pct, avgSecPerQ, topicStats)
+    : '';
+  const timeTrapHtml = typeof renderTimeAccuracyTrapHtml === 'function'
+    ? renderTimeAccuracyTrapHtml()
+    : '';
   const confMatrixHtml =
     '<div class="p-4 rounded-xl border border-indigo-200 bg-indigo-50/40 space-y-2.5">' +
       '<div class="flex items-center justify-between gap-2 flex-wrap">' +
@@ -817,7 +883,9 @@ function renderExamResultsView(correct, total, score10, topicStats, autoByTimeou
         '</div>' +
       '</div>' +
       '<div class="px-4 py-3 rounded-xl border text-xs sm:text-sm font-semibold ' + gradeColor + '">Đánh giá năng lực: ' + gradeLabel + '</div>' +
+      sessionDeltaHtml +
       confMatrixHtml +
+      timeTrapHtml +
       '<div class="space-y-2">' +
         '<h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Kết quả theo từng Chủ đề bệnh học trong đề</h3>' +
         '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' + topicRowsHtml + '</div>' +

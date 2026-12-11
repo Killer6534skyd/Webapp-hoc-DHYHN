@@ -1,6 +1,6 @@
 # Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)
 
-Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.4.7** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
+Project này được tách và chuẩn hóa từ file đơn lẻ `2.1.1.html` (~7.5 MB) thành cấu trúc thư mục mô-đun để dễ quản lý, chỉnh sửa câu hỏi từng môn, kiểm tra lỗi tự động và triển khai lên GitHub Pages / Vercel (hiện tại là **Phiên bản 2.5.0** — xem chi tiết tại [CHANGELOG.md](CHANGELOG.md)).
 
 Dùng thử tại:
 - **Vercel:** https://tewnpuck.vercel.app/
@@ -16,8 +16,10 @@ webapp-hoc-dhyhn/
 ├── .github/
 │   └── workflows/
 │       └── deploy-pages.yml          # Tự động kiểm tra & xuất bản lên GitHub Pages
+├── assets/
+│   └── themes/                       # 8 hình nền Mây Trời Mộng Mơ tối ưu offline PWA
 ├── styles/
-│   └── main.css                      # CSS tùy chỉnh, 6 phông chữ, Compact Mode, Image Occlusion & @media print
+│   └── main.css                      # CSS tùy chỉnh, 10 bảng màu Theme, kính mờ, Compact Mode & @media print
 ├── data/
 │   ├── courses-init.js               # Khởi tạo COURSE_BANKS_DATA
 │   ├── courses-bootstrap.js          # Nạp khóa học tự tạo từ localStorage & hydrate dữ liệu
@@ -34,14 +36,17 @@ webapp-hoc-dhyhn/
 ├── js/
 │   ├── state.js                      # State toàn cục, SRS SM-2, trộn phương án thông minh, mật độ & quota ngày
 │   ├── study.js                      # Ôn tập, Ẩn A/B/C/D (Stem-First), 3 chế độ đáp án, nhãn lỗi & TTS
-│   ├── exam.js                       # Thi thử thích ứng, Ma trận tự tin, giữ Case, gạch nhiễu & tự khôi phục
+│   ├── exam.js                       # Thi thử thích ứng, Gia sư, Khóa câu/Block, Bôi vàng đề, Ma trận tự tin & khôi phục
 │   ├── flashcard.js                  # Flashcard 3D tích hợp SRS & Chế độ Điền khuyết (Cloze)
 │   ├── analytics.js                  # Dashboard 21 học phần, Study Streak, sao lưu All-in-One, phím tắt
 │   ├── profiles-cloud.js             # Đa profile, đồng bộ Google/Microsoft & Apps Script
 │   ├── question-manager.js           # Quản lý câu hỏi, media, Image Occlusion, Errata Patch & chống trùng lặp
 │   ├── annotations.js                # Bôi đậm (highlight) & ghi chú (comment) trực tiếp trên văn bản
-│   ├── clinical-tools.js             # Hằng số XN (có chế độ tự kiểm tra), 9 thang điểm, 7 công thức & 8 bảng so sánh
-│   ├── pro-tools.js                  # Tìm toàn khóa Ctrl+K, In PDF/Anki, TTS, SVG Charts, Mã đề nhóm, Pomodoro, Pinboard
+│   ├── clinical-tools.js             # Hằng số XN, 9 thang điểm, 7 công thức, 8 bảng so sánh & 💊 Thuốc thiết yếu
+│   ├── pro-tools.js                  # Tìm toàn khóa Ctrl+K, Bộ chọn câu G, PDF/Anki, TTS 5s, Mã đề nhóm, Pomodoro, Pinboard
+│   ├── theme-studio.js               # Kho 10 bảng màu giao diện, 8 hình nền mây trời & Chế độ Một tay Mobile
+│   ├── study-advanced.js             # Chia đôi Case, Từng câu, Biến thể, Lọc đa ĐK, Free-Recall, Đúng/Sai, Sinh tồn, SVG QR, Gói ôn
+│   ├── exam-analytics-pro.js         # Thuốc Lâm sàng, Cheat Sheet A4, Phễu SRS, Radar lỗ hổng, Giờ vàng, Tính điểm ĐHYHN, Gộp JSON
 │   ├── course-hub.js                 # Quản lý danh sách học phần, đổi môn, tạo môn mới, prompt AI
 │   └── init.js                       # Khởi chạy ứng dụng khi tải trang (DOMContentLoaded)
 └── scripts/

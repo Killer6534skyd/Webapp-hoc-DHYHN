@@ -709,9 +709,9 @@ function renderClinicalCalculatorsHtml(kw) {
 }
 
 function renderClinicalDrawerContent() {
-  const tabs = ['labs', 'scores', 'calcs', 'compare'];
-  const activeCls = 'py-1.5 px-2 rounded-xl text-[11px] font-extrabold bg-teal-700 text-white shadow-xs transition text-center';
-  const idleCls = 'py-1.5 px-2 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center';
+  const tabs = ['labs', 'scores', 'calcs', 'compare', 'drugs'];
+  const activeCls = 'py-1.5 px-1.5 rounded-xl text-[11px] font-extrabold bg-teal-700 text-white shadow-xs transition text-center';
+  const idleCls = 'py-1.5 px-1.5 rounded-xl text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition text-center';
   tabs.forEach(t => {
     const btn = document.getElementById('clinicalTabBtn-' + t);
     if (btn) btn.className = clinicalActiveTab === t ? activeCls : idleCls;
@@ -721,6 +721,11 @@ function renderClinicalDrawerContent() {
   const searchInp = document.getElementById('clinicalSearchInput');
   if (!body) return;
   const kw = (searchInp ? searchInp.value : '').trim().toLowerCase();
+
+  if (clinicalActiveTab === 'drugs') {
+    body.innerHTML = typeof renderClinicalDrugsTabHtml === 'function' ? renderClinicalDrugsTabHtml(kw) : '';
+    return;
+  }
 
   if (clinicalActiveTab === 'labs') {
     const matchedGroups = CLINICAL_LAB_GROUPS.map(g => {

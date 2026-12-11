@@ -1,4 +1,4 @@
-const CACHE_NAME = 'webapp-hoc-dhyhn-v2.4.7';
+const CACHE_NAME = 'webapp-hoc-dhyhn-v2.5.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -17,8 +17,19 @@ const CORE_ASSETS = [
   './js/annotations.js',
   './js/clinical-tools.js',
   './js/pro-tools.js',
+  './js/theme-studio.js',
+  './js/study-advanced.js',
+  './js/exam-analytics-pro.js',
   './js/course-hub.js',
-  './js/init.js'
+  './js/init.js',
+  './assets/themes/sky_clear_clouds.jpg',
+  './assets/themes/sky_lilac_pastel.jpg',
+  './assets/themes/sky_peach_dawn.jpg',
+  './assets/themes/sky_rose_sunset.jpg',
+  './assets/themes/sky_whale_gold.jpg',
+  './assets/themes/sky_starry_teal.jpg',
+  './assets/themes/sky_midnight_moon.jpg',
+  './assets/themes/sky_moon_gold.jpg'
 ];
 
 self.addEventListener('install', event => {

@@ -339,6 +339,11 @@ function switchActiveCourse(courseId, closeHubAfter) {
   resetUserProgressMemoryForCourseSwitch();
   if (typeof activeStudyQuestionId !== 'undefined') activeStudyQuestionId = null;
   if (typeof studyTopNavInlineFilter !== 'undefined') studyTopNavInlineFilter = 'all';
+  if (typeof studyCohortFilter !== 'undefined') studyCohortFilter = 'all';
+  if (typeof studyMultiFilterState !== 'undefined') studyMultiFilterState = { active: false, parts: [], topics: [] };
+  if (typeof studySingleIdx !== 'undefined') studySingleIdx = 0;
+  if (typeof studyFreeRecallChecked !== 'undefined') studyFreeRecallChecked = {};
+  if (typeof studyProgressiveUnlocked !== 'undefined') studyProgressiveUnlocked = {};
   if (typeof closeQuestionNavigatorModal === 'function') closeQuestionNavigatorModal();
   loadProgress();
   applySubjectConfigUI();

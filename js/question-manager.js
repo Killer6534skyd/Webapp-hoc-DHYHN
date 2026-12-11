@@ -1136,7 +1136,7 @@ function exportMedicalErrataPatch() {
 
   const payload = {
     format: 'HMU_MEDICAL_ERRATA_PATCH_V1',
-    version: '2.4.7',
+    version: '2.5.0',
     exportedAt: new Date().toLocaleString('vi-VN'),
     courseId: activeCourseId,
     courseName: (activeCourseObj && activeCourseObj.shortName) || activeCourseId,

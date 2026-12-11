@@ -65,9 +65,17 @@ function getFilteredStudyQuestions() {
   const topicVal = document.getElementById('studyFilterTopic').value;
   const statusVal = document.getElementById('studyFilterStatus').value;
   const searchVal = (document.getElementById('studySearchInput').value || '').trim().toLowerCase();
+  const hasMulti = typeof studyMultiFilterState !== 'undefined' && studyMultiFilterState && studyMultiFilterState.active;
+  const curCohort = typeof studyCohortFilter !== 'undefined' ? studyCohortFilter : 'all';
   return QUESTIONS_BANK.filter(q => {
-    if (partVal !== 'all' && q.part !== partVal) return false;
-    if (topicVal !== 'all' && q.topic !== topicVal) return false;
+    if (hasMulti) {
+      if (studyMultiFilterState.parts.length > 0 && !studyMultiFilterState.parts.includes(q.part)) return false;
+      if (studyMultiFilterState.topics.length > 0 && !studyMultiFilterState.topics.includes(q.topic)) return false;
+    } else {
+      if (partVal !== 'all' && q.part !== partVal) return false;
+      if (topicVal !== 'all' && q.topic !== topicVal) return false;
+    }
+    if (curCohort !== 'all' && typeof questionMatchesCohortTag === 'function' && !questionMatchesCohortTag(q, curCohort)) return false;
     const hasAns = userProgress.answers.hasOwnProperty(q.id);
     const isCorrect = hasAns && userProgress.answers[q.id] === q.correct_idx;
     const isBookmarked = !!userProgress.bookmarks[q.id];
@@ -137,6 +145,7 @@ function renderStudyQuickFilterChips() {
     { key: 'unanswered', label: 'Chưa làm (' + unansCount + ')', tone: 'slate' }
   ];
 
+  const cohortHtml = typeof renderStudyCohortChipsHtml === 'function' ? renderStudyCohortChipsHtml() : '';
   bar.innerHTML = chips.map(ch => {
     const active = curStatus === ch.key;
     let cls = 'px-2.5 py-1 rounded-full text-[11px] font-semibold border transition whitespace-nowrap ';
@@ -156,7 +165,7 @@ function renderStudyQuickFilterChips() {
       cls += 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100';
     }
     return '<button type="button" onclick="applyStudyQuickFilter(\'' + ch.key + '\')" class="' + cls + '">' + ch.label + '</button>';
-  }).join('');
+  }).join('') + cohortHtml;
 }
 
 
@@ -208,6 +217,10 @@ function applyStudyFilters() {
     } else {
       container.innerHTML = '<div class="bg-white rounded-xl border border-slate-200 p-8 text-center space-y-2"><div class="text-3xl">🔍</div><h3 class="text-base font-bold text-slate-800">Không tìm thấy câu hỏi phù hợp với bộ lọc</h3><p class="text-xs text-slate-500">Hãy thử đổi bộ lọc trạng thái hoặc xóa từ khóa tìm kiếm.</p></div>';
     }
+    return;
+  }
+  if (typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.singleQuestionMode && typeof renderSingleStudyQuestionView === 'function') {
+    renderSingleStudyQuestionView();
     return;
   }
   renderStudyListProgressive(list, container);
@@ -591,9 +604,19 @@ function renderStudyQuestionCard(q) {
   const displayOrder = getStudyDisplayOptionOrder(q);
   const isShuffledCard = !!(studyDisplayPrefs && studyDisplayPrefs.shuffleOptions && canShuffleQuestionOptions(q));
   const hideOptionsForStemFirst = !!(studyDisplayPrefs && studyDisplayPrefs.stemFirstMode && !hasAnswered && !expOpen && !studyStemOptionsRevealed[q.id]);
+  const isProgLocked = typeof isProgressiveCaseQuestionLocked === 'function' && isProgressiveCaseQuestionLocked(q);
+  const freeRecallBlockHtml = typeof renderFreeRecallBlockHtml === 'function' ? renderFreeRecallBlockHtml(q, hasAnswered) : '';
+  const hideOptionsForFreeRecall = !!(typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.freeRecallMode && !hasAnswered && !expOpen && !(typeof studyFreeRecallChecked !== 'undefined' && studyFreeRecallChecked[q.id] && studyFreeRecallChecked[q.id].revealed));
 
   let optionsBlockHtml = '';
-  if (hideOptionsForStemFirst) {
+  if (isProgLocked) {
+    optionsBlockHtml = '<div class="p-4 rounded-xl border-2 border-dashed border-sky-300 bg-sky-50/60 text-center space-y-2">' +
+      '<div class="text-xs font-extrabold text-sky-950">🔒 Mở khóa Case từng bước: Hãy trả lời ý trước trong cùng Case lâm sàng này để mở khóa bước tiếp theo!</div>' +
+      '<button type="button" onclick="unlockProgressiveCaseQuestion(\'' + q.id + '\')" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-sky-100 border border-sky-300 text-sky-900 text-xs font-bold transition">🔓 Mở khóa ngay câu này</button>' +
+    '</div>';
+  } else if (hideOptionsForFreeRecall) {
+    optionsBlockHtml = freeRecallBlockHtml;
+  } else if (hideOptionsForStemFirst) {
     optionsBlockHtml = '<div class="p-4 rounded-xl border-2 border-dashed border-amber-300 bg-amber-50/50 text-center space-y-2">' +
       '<div class="text-xs font-bold text-amber-950">🧠 Chế độ Đọc Đề Ẩn Phương án — Hãy tự suy luận chẩn đoán / cơ chế trong đầu trước!</div>' +
       '<button type="button" onclick="revealStudyStemOptions(\'' + q.id + '\')" class="px-4 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-xs transition">👁️ Hiện các phương án A/B/C/D (Space)</button>' +
@@ -615,7 +638,7 @@ function renderStudyQuestionCard(q) {
       }
       return '<button type="button" onclick="handleStudyOptionClick(event, \'' + q.id + '\', ' + origIdx + ')" class="study-option-btn w-full text-left px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl border transition flex items-start gap-3 text-[13.5px] sm:text-[14.5px] study-scalable-text annotatable-region ' + btnClass + '" data-q-id="' + q.id + '">' + iconHtml + '<span class="flex-1 leading-relaxed pt-0.5">' + renderFormattedMedicalText(optLabelled, q.id, { inlineOnly: true }) + '</span></button>';
     }).join('');
-    optionsBlockHtml = '<div class="study-options-list space-y-2">' + optionsHtml + '</div>';
+    optionsBlockHtml = (freeRecallBlockHtml ? freeRecallBlockHtml : '') + '<div class="study-options-list space-y-2">' + optionsHtml + '</div>';
   }
 
   const errorTagRow = (hasAnswered && !isCorrect && typeof renderErrorTagPillsHtml === 'function')
@@ -627,22 +650,33 @@ function renderStudyQuestionCard(q) {
     : '';
 
   const answerMode = (studyDisplayPrefs && studyDisplayPrefs.answerDisplayMode) || 'full';
-  const expSection = expOpen
+  let expSection = expOpen
     ? renderAnswerBoxContentHtml(q, answerMode, !!studyFullExpExpanded[q.id], hasAnswered, true)
     : '';
+  if (expSection && typeof injectMedicalAbbrTooltipsIntoHtml === 'function') {
+    expSection = injectMedicalAbbrTooltipsIntoHtml(expSection);
+  }
 
   const stemBannerHtml = renderQuestionStemBanner(q, 'study');
   const mediaGalleryHtml = renderQuestionMediaGallery(q, false);
+  const variantMatches = typeof getVariantMatchesForQuestion === 'function' ? getVariantMatchesForQuestion(q.id) : [];
+  const variantBadge = variantMatches.length > 0
+    ? '<button type="button" onclick="openVariantCompareModal(\'' + q.id + '\')" class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 transition" title="Xem đối chiếu các câu hỏi biến thể cùng kiến thức ở đề/phần khác">🔁 ' + variantMatches.length + ' biến thể</button>'
+    : '';
 
-  return '<article id="card-' + q.id + '" data-q-id="' + q.id + '" class="app-card app-card-hover ' + (isStem ? 'border-sky-300' : '') + ' p-4 sm:p-5 space-y-3.5">' +
-    stemBannerHtml +
+  let stemTextHtml = renderFormattedMedicalText(q.q, q.id, { inlineOnly: true });
+  if (typeof injectMedicalAbbrTooltipsIntoHtml === 'function') {
+    stemTextHtml = injectMedicalAbbrTooltipsIntoHtml(stemTextHtml);
+  }
+
+  const mainQuestionInnerHtml =
     '<div class="flex items-center justify-between gap-2 flex-wrap">' +
       '<div class="flex items-center gap-1.5 flex-wrap">' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold font-mono bg-slate-900 text-white" title="Mã câu hỏi: #' + q.num + ' (' + escapeHtml(q.id) + ')">#' + q.num + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-teal-50 text-teal-800 border border-teal-200">' + escapeHtml(q.part) + '</span>' +
         '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-600">' + escapeHtml(q.topic) + '</span>' +
         (isShuffledCard ? '<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-teal-50 text-teal-700 border border-teal-200" title="Đã xáo trộn thứ tự phương án">🔀</span>' : '') +
-        statusBadge + srsBadge + trapBadge + customBadge + highlightCountBadge + commentCountBadge + mediaBadge +
+        statusBadge + srsBadge + trapBadge + variantBadge + customBadge + highlightCountBadge + commentCountBadge + mediaBadge +
       '</div>' +
       '<div class="flex items-center gap-1 flex-wrap">' +
         '<button type="button" onclick="toggleHighYieldPin(\'' + q.id + '\')" class="px-2 py-1 rounded-lg border text-xs font-semibold transition ' + (isPinned ? 'bg-teal-700 border-teal-700 text-white' : 'bg-white border-slate-200 text-slate-600 hover:bg-teal-50') + '" title="Ghim vào Sổ tay Tóm tắt 10 Phút Trước Giờ Thi">' + (isPinned ? '📌 Đã ghim' : '📌 Ghim') + '</button>' +
@@ -650,7 +684,7 @@ function renderStudyQuestionCard(q) {
         '<button type="button" onclick="toggleBookmark(\'' + q.id + '\')" class="px-2 py-1 rounded-lg border text-xs font-semibold transition ' + (isBookmarked ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-100') + '">' + (isBookmarked ? '⭐ Đã lưu' : '☆ Lưu') + '</button>' +
       '</div>' +
     '</div>' +
-    '<div class="text-[14.5px] sm:text-[15.5px] font-bold text-slate-900 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '">' + renderFormattedMedicalText(q.q, q.id, { inlineOnly: true }) + '</div>' +
+    '<div class="text-[14.5px] sm:text-[15.5px] font-bold text-slate-900 leading-relaxed annotatable-region study-scalable-text" data-q-id="' + q.id + '">' + stemTextHtml + '</div>' +
     mediaGalleryHtml +
     optionsBlockHtml +
     errorTagRow +
@@ -661,7 +695,15 @@ function renderStudyQuestionCard(q) {
       '<button type="button" onclick="copyQuestionAiPrompt(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-xs font-semibold transition" title="Sao chép Prompt kèm đầy đủ ngữ cảnh câu hỏi để dán hỏi AI (ChatGPT/Gemini/Claude)">🤖 Hỏi AI</button>' +
       (hasAnswered && !expOpen ? '<button type="button" onclick="clearSingleStudyAnswer(\'' + q.id + '\')" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-rose-50 hover:text-rose-700 text-slate-500 text-xs font-semibold transition">↺ Làm lại</button>' : '') +
     '</div>' +
-    hintSection + expSection +
+    hintSection + expSection;
+
+  const useSplitCase = !!(typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.splitCaseView && stemBannerHtml);
+  const bodyLayoutHtml = useSplitCase
+    ? '<div class="study-case-split"><div class="study-case-split-left">' + stemBannerHtml + '</div><div class="study-case-split-right space-y-3.5">' + mainQuestionInnerHtml + '</div></div>'
+    : (stemBannerHtml + mainQuestionInnerHtml);
+
+  return '<article id="card-' + q.id + '" data-q-id="' + q.id + '" class="app-card app-card-hover ' + (isStem ? 'border-sky-300' : '') + ' p-4 sm:p-5 space-y-3.5">' +
+    bodyLayoutHtml +
   '</article>';
 }
 
@@ -681,12 +723,17 @@ function selectStudyAnswer(qId, optionIdx) {
   userProgress.answers[qId] = optionIdx;
   updateQuestionSrs(qId, isCorrect ? 'correct' : 'wrong');
   recordDailyAnsweredProgress(1);
+  if (typeof recordAnswerHourTelemetry === 'function') recordAnswerHourTelemetry(isCorrect);
   recordRecentViewedQuestion(qId);
   studyExpOpen[qId] = !!(studyDisplayPrefs && studyDisplayPrefs.autoShowExplanation);
   saveProgress();
   updateTopStats();
   renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
+  if (typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.progressiveCaseMode && qObj && qObj.stem_id) {
+    const nextCaseQ = QUESTIONS_BANK.find(x => x.stem_id === qObj.stem_id && x.stem_idx === (qObj.stem_idx || 0) + 1);
+    if (nextCaseQ) rerenderSingleStudyCard(nextCaseQ.id);
+  }
   if (typeof renderStudyTopNavigator === 'function') renderStudyTopNavigator();
 }
 

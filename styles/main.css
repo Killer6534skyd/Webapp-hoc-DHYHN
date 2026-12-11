@@ -69,6 +69,255 @@
   --app-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
 }
 
+/* ==========================================================================
+   CURATED PALETTE THEMES (Warm Sepia, Matcha, Sage, Rose, Sky, Aurora, Berry, Starry)
+   ========================================================================== */
+
+[data-palette="sepia"] {
+  --app-bg: #faf3e3;
+  --app-surface: #fffcf4;
+  --app-surface-subtle: #f5ebd4;
+  --app-surface-hover: #efe1c2;
+  --app-border: #e5d5b3;
+  --app-border-strong: #cfb889;
+  --app-text: #2c2116;
+  --app-text-secondary: #5c4936;
+  --app-text-muted: #7a6650;
+  --app-accent: #8c5828;
+  --app-accent-hover: #70441c;
+  --app-accent-soft: #f9eed4;
+  --app-accent-soft-border: #e3c68b;
+  --app-header-bg: rgba(255, 252, 244, 0.90);
+  --app-sidebar-bg: #fdf8eb;
+}
+
+[data-palette="matcha"] {
+  --app-bg: #eaf8e7;
+  --app-surface: #f7fdf5;
+  --app-surface-subtle: #dff2dc;
+  --app-surface-hover: #cfe8cb;
+  --app-border: #c1e6ba;
+  --app-border-strong: #8ec995;
+  --app-text: #023336;
+  --app-text-secondary: #205248;
+  --app-text-muted: #457263;
+  --app-accent: #1d7a53;
+  --app-accent-hover: #023336;
+  --app-accent-soft: #daf3dc;
+  --app-accent-soft-border: #8dd19f;
+  --app-header-bg: rgba(247, 253, 245, 0.90);
+  --app-sidebar-bg: #f1fbf0;
+}
+
+[data-palette="sage"] {
+  --app-bg: #e7f5dc;
+  --app-surface: #f8fcf4;
+  --app-surface-subtle: #dcebc8;
+  --app-surface-hover: #cfe1b9;
+  --app-border: #c6d9ad;
+  --app-border-strong: #98a77c;
+  --app-text: #26311a;
+  --app-text-secondary: #4a5937;
+  --app-text-muted: #667550;
+  --app-accent: #5d6c44;
+  --app-accent-hover: #475432;
+  --app-accent-soft: #e3f0d2;
+  --app-accent-soft-border: #b6c99b;
+  --app-header-bg: rgba(248, 252, 244, 0.90);
+  --app-sidebar-bg: #f2f8ea;
+}
+
+[data-palette="rose"] {
+  --app-bg: #f6e8df;
+  --app-surface: #fffaf7;
+  --app-surface-subtle: #faede5;
+  --app-surface-hover: #f5dfd4;
+  --app-border: #ecd1c5;
+  --app-border-strong: #d9a99d;
+  --app-text: #2e294e;
+  --app-text-secondary: #585075;
+  --app-text-muted: #7d6d7c;
+  --app-accent: #3e3c6e;
+  --app-accent-hover: #2d2b54;
+  --app-accent-soft: #fce6e8;
+  --app-accent-soft-border: #f3b5bd;
+  --app-header-bg: rgba(255, 250, 247, 0.90);
+  --app-sidebar-bg: #fdf5f0;
+}
+
+[data-palette="sky"] {
+  --app-bg: #f4e7fb;
+  --app-surface: #fdfaff;
+  --app-surface-subtle: #efe3fa;
+  --app-surface-hover: #e5d5f7;
+  --app-border: #dcc7f2;
+  --app-border-strong: #c8a8e9;
+  --app-text: #271f42;
+  --app-text-secondary: #504475;
+  --app-text-muted: #766899;
+  --app-accent: #6d54b5;
+  --app-accent-hover: #563e9b;
+  --app-accent-soft: #f0e4fc;
+  --app-accent-soft-border: #c8a8e9;
+  --app-header-bg: rgba(253, 250, 255, 0.88);
+  --app-sidebar-bg: #f9f2fe;
+}
+
+[data-palette="aurora"] {
+  --app-bg: #0b1c2a;
+  --app-surface: #12283a;
+  --app-surface-subtle: #163348;
+  --app-surface-hover: #1d4059;
+  --app-border: #204963;
+  --app-border-strong: #2d6580;
+  --app-text: #e6f9f7;
+  --app-text-secondary: #a8d8d5;
+  --app-text-muted: #76aeb2;
+  --app-accent: #09d1c7;
+  --app-accent-hover: #46dfb1;
+  --app-accent-soft: rgba(9, 209, 199, 0.16);
+  --app-accent-soft-border: rgba(70, 223, 177, 0.35);
+  --app-header-bg: rgba(14, 34, 50, 0.90);
+  --app-sidebar-bg: #0e2233;
+}
+
+[data-palette="berry"] {
+  --app-bg: #23101d;
+  --app-surface: #301627;
+  --app-surface-subtle: #3d1c32;
+  --app-surface-hover: #4d243f;
+  --app-border: #592b49;
+  --app-border-strong: #852e4e;
+  --app-text: #fdf0f3;
+  --app-text-secondary: #e2b8c4;
+  --app-text-muted: #b58695;
+  --app-accent: #e05a70;
+  --app-accent-hover: #fb9590;
+  --app-accent-soft: rgba(220, 88, 109, 0.18);
+  --app-accent-soft-border: rgba(251, 149, 144, 0.36);
+  --app-header-bg: rgba(42, 18, 34, 0.90);
+  --app-sidebar-bg: #291221;
+}
+
+[data-palette="starry"] {
+  --app-bg: #12182b;
+  --app-surface: #1a223b;
+  --app-surface-subtle: #212c4a;
+  --app-surface-hover: #2a375c;
+  --app-border: #2e3d66;
+  --app-border-strong: #43558a;
+  --app-text: #edf1fc;
+  --app-text-secondary: #bcc7e6;
+  --app-text-muted: #8b99bf;
+  --app-accent: #82a7e8;
+  --app-accent-hover: #a5bff2;
+  --app-accent-soft: rgba(130, 167, 232, 0.18);
+  --app-accent-soft-border: rgba(165, 191, 242, 0.36);
+  --app-header-bg: rgba(22, 29, 52, 0.90);
+  --app-sidebar-bg: #151c33;
+}
+
+/* Harmonize primary teal buttons & borders with custom palettes */
+[data-palette] .bg-teal-700 { background-color: var(--app-accent) !important; }
+[data-palette] .hover\:bg-teal-800:hover { background-color: var(--app-accent-hover) !important; }
+[data-palette] .text-teal-700,
+[data-palette] .text-teal-800 { color: var(--app-accent) !important; }
+[data-palette] .bg-teal-50 { background-color: var(--app-accent-soft) !important; }
+[data-palette] .border-teal-200 { border-color: var(--app-accent-soft-border) !important; }
+[data-palette]:not([data-theme="dark"]) .bg-white { background-color: var(--app-surface) !important; }
+[data-palette]:not([data-theme="dark"]) .border-slate-200 { border-color: var(--app-border) !important; }
+[data-palette]:not([data-theme="dark"]) .text-slate-900 { color: var(--app-text) !important; }
+[data-palette]:not([data-theme="dark"]) .text-slate-700 { color: var(--app-text-secondary) !important; }
+[data-palette]:not([data-theme="dark"]) .text-slate-500 { color: var(--app-text-muted) !important; }
+
+/* Dreamy Sky Wallpaper Frosted-Glass Layer */
+body.has-sky-wallpaper {
+  position: relative;
+}
+body.has-sky-wallpaper::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-image: var(--app-wallpaper-url);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  opacity: var(--app-wallpaper-opacity, 0.30);
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+body.has-sky-wallpaper .app-shell {
+  position: relative;
+  z-index: 1;
+}
+body.has-sky-wallpaper .app-card,
+body.has-sky-wallpaper .app-sidebar,
+body.has-sky-wallpaper #topBarSwitcherRoot,
+body.has-sky-wallpaper .app-footer {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+body.has-sky-wallpaper:not([data-theme="dark"]) .app-card,
+body.has-sky-wallpaper:not([data-theme="dark"]) .app-sidebar,
+body.has-sky-wallpaper:not([data-theme="dark"]) #topBarSwitcherRoot {
+  background-color: color-mix(in srgb, var(--app-surface) 88%, transparent) !important;
+}
+[data-theme="dark"] body.has-sky-wallpaper .app-card,
+[data-theme="dark"] body.has-sky-wallpaper .app-sidebar,
+[data-theme="dark"] body.has-sky-wallpaper #topBarSwitcherRoot {
+  background-color: color-mix(in srgb, var(--app-surface) 86%, transparent) !important;
+}
+
+/* #1 Split-Pane Clinical Case View (Desktop >= 1024px) */
+@media (min-width: 1024px) {
+  .study-case-split {
+    display: grid;
+    grid-template-columns: minmax(260px, 5fr) minmax(360px, 7fr);
+    gap: 1rem;
+    align-items: start;
+  }
+  .study-case-split-left {
+    position: sticky;
+    top: 4.5rem;
+  }
+  .study-case-split-right {
+    min-width: 0;
+  }
+}
+
+/* #6 Temporary Clinical Highlight during Active Exam */
+.exam-temp-hl {
+  background-color: rgba(250, 204, 21, 0.45);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* #19 Medical Abbreviation Interactive Dotted Tooltip */
+.med-abbr-tip {
+  text-decoration: underline dotted var(--app-accent);
+  text-underline-offset: 3px;
+  cursor: help;
+  font-weight: 700;
+}
+
+/* #27 Mobile One-Handed Thumb Mode */
+@media (max-width: 1023.98px) {
+  body.one-handed-mode .study-option-btn {
+    padding-top: 0.9rem !important;
+    padding-bottom: 0.9rem !important;
+    font-size: 0.96rem !important;
+  }
+  body.one-handed-mode #examQuestionCard {
+    padding-bottom: 1.5rem;
+  }
+  body.one-handed-mode #floatingQuestionNavBtn {
+    padding: 0.7rem 1rem !important;
+    font-size: 0.82rem !important;
+  }
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }

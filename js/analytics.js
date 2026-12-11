@@ -75,6 +75,8 @@ function renderAnalyticsDashboard() {
           '<td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded text-xs font-semibold ' + statusBadgeCls + '">' + statusLabel + '</span></td>' +
           '<td class="py-2.5 px-3 text-right whitespace-nowrap space-x-1">' +
             '<button type="button" onclick="openSessionDetailModal(' + idx + ')" class="px-2 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold">👁️ Chi tiết</button>' +
+            (s.type === 'Thi thử Tính giờ' ? '<button type="button" onclick="retakeSavedExamSession(' + idx + ', false)" class="px-2 py-1 rounded bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-semibold" title="Thi lại bộ câu của đề này">🔁 Thi lại</button>' : '') +
+            (s.type === 'Thi thử Tính giờ' && s.correct < s.total ? '<button type="button" onclick="retakeSavedExamSession(' + idx + ', true)" class="px-2 py-1 rounded bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-200 text-xs font-semibold" title="Chỉ thi lại các câu sai của đề này">🎯 Câu sai</button>' : '') +
             '<button type="button" onclick="exportSingleSession(' + idx + ')" class="px-2 py-1 rounded bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-semibold">⬇️ Xuất phiên</button>' +
           '</td>' +
         '</tr>'
@@ -94,6 +96,7 @@ function renderAnalyticsDashboard() {
 
   renderCrossCourseAnalyticsSummary();
   if (typeof renderAnalyticsVisualCharts === 'function') renderAnalyticsVisualCharts();
+  if (typeof renderDeepAnalyticsInsightsSection === 'function') renderDeepAnalyticsInsightsSection();
 }
 
 function renderCrossCourseAnalyticsSummary() {
@@ -329,7 +332,7 @@ function openKeyboardShortcutsHelpModal() {
   const footerEl = document.getElementById('customDataModalFooter');
   if (!modal || !titleEl || !bodyEl || !footerEl) return;
 
-  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.4.7)';
+  titleEl.textContent = '⌨️ Bảng Phím Tắt Nhanh (Phiên bản 2.5.0)';
   bodyEl.innerHTML = '<div class="space-y-4 text-xs">' +
     '<div class="p-3 rounded-xl bg-teal-50 border border-teal-200 text-teal-950">' +
       'Sử dụng phím tắt trên bàn phím máy tính giúp tăng tốc độ làm đề, lật Flashcard và tra cứu câu hỏi. Nhấn <kbd class="px-1.5 py-0.5 rounded bg-white border border-teal-300 font-mono font-bold">?</kbd> bất kỳ lúc nào để mở bảng này.' +
@@ -387,6 +390,7 @@ document.addEventListener('keydown', function (e) {
   }
 
   if (e.key === 'Escape') {
+    if (typeof stopSurvivalTimer === 'function') stopSurvivalTimer();
     if (typeof closeQuestionNavigatorModal === 'function') closeQuestionNavigatorModal();
     if (typeof closeGlobalSearchModal === 'function') closeGlobalSearchModal();
     if (typeof closeClinicalDrawer === 'function') closeClinicalDrawer();
@@ -504,12 +508,14 @@ document.addEventListener('keydown', function (e) {
     const keyUpper = (e.key || '').toUpperCase();
     if (keyUpper === 'J' || e.code === 'ArrowRight') {
       e.preventDefault();
-      moveStudyCardFocus(1);
+      if (typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.singleQuestionMode && typeof stepStudyQuestion === 'function') stepStudyQuestion(1);
+      else moveStudyCardFocus(1);
       return;
     }
     if (keyUpper === 'K' || e.code === 'ArrowLeft') {
       e.preventDefault();
-      moveStudyCardFocus(-1);
+      if (typeof studyAdvPrefs !== 'undefined' && studyAdvPrefs && studyAdvPrefs.singleQuestionMode && typeof stepStudyQuestion === 'function') stepStudyQuestion(-1);
+      else moveStudyCardFocus(-1);
       return;
     }
     const active = getActiveStudyCardQuestion();
@@ -633,7 +639,7 @@ function exportAllCoursesFullBackup() {
 
   const payload = {
     format: 'HMU_ALL_COURSES_BACKUP_V1',
-    version: '2.4.7',
+    version: '2.5.0',
     exportedAt: new Date().toLocaleString('vi-VN'),
     activeCourseId: activeCourseId,
     courseCount: includedCourses,
@@ -1147,6 +1153,8 @@ function renderUserProfileAndAdvisor() {
                 '<td class="py-2.5 px-3 font-mono text-xs">' + formatTime(s.durationSec || 0) + '</td>' +
                 '<td class="py-2.5 px-3 text-right whitespace-nowrap space-x-1">' +
                   '<button type="button" onclick="openSessionDetailModal(' + idx + ')" class="px-2 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold">👁️ Chi tiết</button>' +
+                  (s.type === 'Thi thử Tính giờ' ? '<button type="button" onclick="retakeSavedExamSession(' + idx + ', false)" class="px-2 py-1 rounded bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-semibold" title="Thi lại đề này">🔁 Thi lại</button>' : '') +
+                  (s.type === 'Thi thử Tính giờ' && s.correct < s.total ? '<button type="button" onclick="retakeSavedExamSession(' + idx + ', true)" class="px-2 py-1 rounded bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-200 text-xs font-semibold" title="Thi lại câu sai">🎯 Câu sai</button>' : '') +
                   '<button type="button" onclick="exportSingleSession(' + idx + ')" class="px-2 py-1 rounded bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-semibold">⬇️ Xuất phiên</button>' +
                   '<button type="button" onclick="deleteSingleSession(' + idx + ')" class="px-2 py-1 rounded hover:bg-rose-50 text-rose-600 text-xs font-semibold" title="Xóa phiên này">🗑️</button>' +
                 '</td>' +

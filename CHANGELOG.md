@@ -2,6 +2,44 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.0] - 2026-12-11
+
+### 🎨 Kho Giao diện Đa sắc (10 Theme) & 8 Hình nền Mây Trời Mộng Mơ ([`js/theme-studio.js`](js/theme-studio.js))
+- **10 Bảng màu Giao diện Sáng / Ấm / Botanical / Pastel / Tối** (tinh chỉnh từ bộ Color Palette xu hướng & mây trời):
+  - **Sáng & Bảo vệ mắt:** *☀️ Sáng Chuẩn Y khoa*, *📜 Giấy Ấm (Warm Sepia)*, *🍵 Xanh Matcha Rừng*, *🌿 Lá Xô Thơm (Sage)*, *🌸 Thạch Anh Hồng (Rose Quartz)*, *☁️ Mây Trời Pastel (Lilac Sky)*.
+  - **Tối dịu mắt ban đêm:** *🌙 Tối Đêm (Slate Dark)*, *🌌 Cực Quang Biển Sâu (Aurora Dark)*, *🍇 Hoàng Hôn Tím Đậm (Twilight Berry Dark)*, *🌠 Đêm Sao Mộng Mơ (Starry Night)*.
+- **8 Hình nền Mây Trời Mộng Mơ (`assets/themes/*.jpg`):** *Mây Trời Xanh*, *Mây Tím Pastel*, *Bình Minh Ấm*, *Hoàng Hôn Hồng*, *Cá Voi Mây Chiều*, *Đêm Sao Ngọc*, *Trăng Đêm Mộng Mơ*, *Trăng Vàng Đêm Sao* — hiệu ứng kính mờ (`backdrop-filter: blur`), thanh chỉnh độ rõ nền `12%–65%`, **8 gói phối sẵn 1 chạm**, anti-FOUC chống nháy sáng khi tải trang và cache offline qua Service Worker.
+- **Chế độ Một tay trên Điện thoại (One-Handed Thumb Mode):** Phóng to nút lựa chọn và thao tác chính vừa tầm ngón cái khi học trên màn hình dọc.
+
+### 📚 30 Tính năng Y khoa Chuyên sâu & Ôn thi Thực chiến ([`js/study-advanced.js`](js/study-advanced.js), [`js/exam-analytics-pro.js`](js/exam-analytics-pro.js))
+- **Ôn tập, Đọc Case & Luyện Phản xạ:**
+  1. **Chia đôi màn hình cho Case Lâm sàng dài (`🪟 Chia đôi Case`):** Ghim bệnh sử cố định bên trái, các tiểu câu bên phải trên màn hình rộng.
+  2. **Chế độ Từng câu tập trung (`🎯 Từng câu`):** Hiển thị 1 câu/màn hình kèm thanh tiến trình và điều hướng `←/→`, `J/K`.
+  3. **Đối chiếu Câu hỏi Biến thể (`🔁 X biến thể`):** Tự phát hiện các câu cùng kiến thức xuyên các phần/đợt thi và mở hộp thoại đối chiếu cạnh nhau.
+  4. **Lọc Đa Điều kiện & Lưu Bộ lọc Nhanh (`🎛️ Lọc nâng cao`):** Ghép nhiều Phần & Chủ đề cùng lúc, lưu Preset 1 chạm.
+  5. **Chip lọc theo Khóa / Nguồn đề (`K117..K124`, `37HMU`, `EC`, `ISSR`, `ALC`, `Phân hiệu`).**
+  6. **Tự gõ Đáp án Free-Recall (`⌨️ Tự gõ`):** Gõ trước đáp án/chẩn đoán để hệ thống chấm % khớp từ khóa trước khi mở A/B/C/D (luyện vấn đáp / OSCE).
+  7. **Mở khóa Case từng bước (`🔒 Mở Case từng bước`):** Hoàn thành câu trước mới mở khóa bước tiếp theo trong cùng Case.
+  8. **Luyện Phản xạ Đúng / Sai (`⚖️ Đúng/Sai`):** Chuyển đổi câu trắc nghiệm 4 đáp án thành bài tập nhận định Đúng/Sai độc lập.
+  9. **Từ điển & Tooltip Viết tắt Y khoa Tự động (`📖 Viết tắt` / `📚 Từ điển`):** 75+ thuật ngữ viết tắt ĐHYHN hiển thị tooltip ngay trên đề & giải thích.
+  10. **Chế độ Sinh tồn / Marathon Streak (`🔥 Sinh tồn`):** 3 mạng (`♥♥♥`), giới hạn `30s / 45s / ♾️`, lưu kỷ lục chuỗi đúng theo từng môn.
+  11. **Nghe Đọc Tự động Tai nghe (`🎧 Tự nhẩm 5s`):** Đọc đề → đếm ngược 5 giây im lặng để tự nhẩm → đọc đáp án & giải thích → tự chuyển câu.
+  12. **Tạo Mã QR Thuần JS (`#13`) & Chia sẻ Gói Câu hỏi Tuyển chọn (`📦 Gói câu hỏi` / `#pack=...`).**
+- **Thi thử Thực chiến, Dược lý Lâm sàng & Phân tích Sâu:**
+  13. **Chế độ Gia sư trong Thi thử (`🎓 Tutor Mode`):** Chấm Đúng/Sai & hiện giải thích ngay từng câu trong khi vẫn giữ đồng hồ và lưu phiên.
+  14. **Bôi vàng Dữ kiện Lâm sàng (`🖍️ Bôi vàng đề`):** Đánh dấu trực tiếp các từ khóa quan trọng trên thân câu hỏi khi đang làm bài thi.
+  15. **Khóa câu đã qua (`🔒`) & Chia Block đề dài (`15 / 25 / 40 câu / Block`).**
+  16. **So sánh Phong độ Giữa Các Lần Thi** & **Phát hiện Đọc ẩu (`< 5s` mà Sai) vs Đắn đo lâu (`≥ 60s`).**
+  17. **Mở rộng Ngăn Tra cứu Lâm sàng (`L`) — Tab thứ 5 `💊 Thuốc`:** 15 nhóm thuốc trọng tâm ĐHYHN (Lithium, SSRIs, Clomipramine, Haloperidol, Clozapine, Lao `2RHZE/4RHE`, HP/PPI, Adrenalin TT51, Atropin/2-PAM, Morphine/Naloxone, Kháng sinh, Allopurinol...).
+  18. **Tự tạo Cheat Sheet Cấp tốc 1 tờ A4 (`📄 Cheat Sheet`):** Gom câu bẫy, câu sai & bảng Hỏi→Đáp, Copy Markdown hoặc In A4.
+  19. **Phễu Ghi nhớ SRS & Dự báo 7 ngày tới** (kèm cân bằng lịch SRS) + **Radar Lỗ hổng Từ khóa Bẫy** + **Khung Giờ Vàng & Đường cong Mệt mỏi** + **Nhật ký Tiến bộ Theo Ngày**.
+  20. **Thông báo Trình duyệt cho Pomodoro/SRS**, **Bảng Tính Quy đổi Điểm ĐHYHN (Hệ 10 & Hệ 4)**, **Sức khỏe Bộ nhớ & Gộp File JSON 2 Thiết bị Thông minh** và nút **Thi lại Đề cũ / Thi lại Câu sai** từ bảng Lịch sử phiên thi.
+
+### 🌐 Đồng bộ Toàn hệ thống (**21 Học phần • 4.855 Câu hỏi**)
+- Cập nhật đồng bộ phiên bản **v2.5.0** trên toàn bộ giao diện, `package.json`, `README.md`, `js/analytics.js`, `js/pro-tools.js`, `js/question-manager.js` và Service Worker (`sw.js`).
+
+---
+
 ## [v2.4.7] - 2026-12-11
 
 ### 🧠 Mở rộng Học phần S3.8 Tâm thần học (Năm Y5): +81 Câu Review Đợt 2 & Đợt 3 K120 (`140 → 221 Câu`, `19 → 33 Case`)
