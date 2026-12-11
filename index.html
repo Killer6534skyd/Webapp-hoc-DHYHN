@@ -1515,15 +1515,293 @@
         </section>
 
         <!-- =================================================================
-             VIEW 7: GUIDE, AI PROMPTS & DATA SCHEMA
+             VIEW 7: GIỚI THIỆU, HƯỚNG DẪN & TOOLKIT AI
              ================================================================= -->
-        <section id="view-guide" class="view-panel hidden space-y-5">
-          <div class="rounded-2xl bg-gradient-to-br from-slate-900 via-teal-950 to-emerald-950 text-white p-5 sm:p-6 shadow-sm space-y-3">
+        <section id="view-guide" class="view-panel hidden space-y-6">
+          <!-- Hero Showcase -->
+          <div class="rounded-2xl overflow-hidden bg-gradient-to-br from-slate-950 via-teal-950 to-indigo-950 text-white shadow-md border border-teal-500/20">
+            <div class="p-4 sm:p-6 pb-0">
+              <img src="assets/banner-v250.svg" alt="Banner Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN v2.5.0" class="w-full h-auto rounded-xl border border-white/10 shadow-sm" loading="lazy">
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <div class="space-y-2 max-w-3xl">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-400 text-slate-950">✨ Phiên bản 2.5.0 PRO</span>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-teal-200 border border-white/15">🏥 Chuẩn Giáo trình ĐHYHN &amp; Bộ Y tế</span>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/25 text-indigo-200 border border-indigo-400/25">⚡ Chạy Offline 100% — Không cần đăng ký</span>
+                  </div>
+                  <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white">Học Y Khoa Thông Minh Hơn, Nhớ Sâu Hơn &amp; Đẹp Hơn Mỗi Ngày</h2>
+                  <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed">Tất cả trong một ứng dụng gọn nhẹ: từ kiến thức cơ sở <strong>Y1–Y3</strong> đến chùm ca bệnh lâm sàng <strong>Y4–Y6</strong>, ôn thẻ nhớ <strong>SRS SM-2</strong>, phòng thi bấm giờ thực chiến, ngăn tra cứu xét nghiệm — thuốc, đến <strong>10 bảng màu + 8 hình nền Mây Trời</strong> giúp bạn học khuya không mỏi mắt.</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="openCourseHubModal()" class="px-4 py-2.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-xs shadow-sm transition">🎓 Chọn Học phần (21 Môn)</button>
+                  <button type="button" onclick="openThemeStudioModal()" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/20 font-bold text-xs transition">🎨 Kho 10 Theme &amp; Mây Trời</button>
+                  <button type="button" onclick="switchTab('exam')" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">⏱️ Thi thử Ngay</button>
+                  <button type="button" onclick="openSurvivalChallengeModal()" class="px-4 py-2.5 rounded-xl bg-rose-500/90 hover:bg-rose-400 text-white font-bold text-xs transition">🔥 Chế độ Sinh tồn</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
+                <div class="rounded-xl bg-white/10 border border-white/10 px-3.5 py-2.5">
+                  <div class="text-lg font-extrabold text-emerald-300">21 Học phần</div>
+                  <div class="text-[11px] text-slate-200/85">Phủ rộng Y1 • Y2 • Y3 • Y5</div>
+                </div>
+                <div class="rounded-xl bg-white/10 border border-white/10 px-3.5 py-2.5">
+                  <div class="text-lg font-extrabold text-teal-200">4.855 Câu hỏi</div>
+                  <div class="text-[11px] text-slate-200/85">Kèm gợi ý, giải thích &amp; bẫy đề</div>
+                </div>
+                <div class="rounded-xl bg-white/10 border border-white/10 px-3.5 py-2.5">
+                  <div class="text-lg font-extrabold text-sky-300">330 Case Bệnh án</div>
+                  <div class="text-[11px] text-slate-200/85">Tự chia đôi màn hình khi giải đề</div>
+                </div>
+                <div class="rounded-xl bg-white/10 border border-white/10 px-3.5 py-2.5">
+                  <div class="text-lg font-extrabold text-amber-300">10 Theme • 8 Nền</div>
+                  <div class="text-[11px] text-slate-200/85">Font Y khoa &amp; Chế độ 1 tay</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Audience / Who is this for -->
+          <div class="app-card p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">🌟 Phù hợp cho mọi người học</span>
+                <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">Dù Bạn Đang Ở Giai Đoạn Nào, App Đều Có Công Cụ Riêng</h3>
+              </div>
+              <button type="button" onclick="openCourseHubModal()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition">📚 Xem danh sách 21 môn</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+              <div class="rounded-2xl p-4 border border-teal-200 bg-teal-50/50 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-2xl">🧬</span>
+                  <span class="px-2 py-0.5 rounded-full bg-teal-700 text-white text-[10px] font-bold">SINH VIÊN Y1–Y3</span>
+                </div>
+                <h4 class="text-sm font-extrabold text-slate-900">Nắm chắc Y học Cơ sở</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">1.156 câu S1.2 (Nguyên tử - Tế bào), 429 câu S2.2, Thần kinh - Hành vi, Sinh dục - Sinh sản &amp; Tin học Stata kèm công thức.</p>
+              </div>
+
+              <div class="rounded-2xl p-4 border border-sky-200 bg-sky-50/50 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-2xl">🩺</span>
+                  <span class="px-2 py-0.5 rounded-full bg-sky-700 text-white text-[10px] font-bold">Y4–Y6 &amp; ÔN THI</span>
+                </div>
+                <h4 class="text-sm font-extrabold text-slate-900">Thực chiến 15 Chuyên khoa</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">Ung thư, Truyền nhiễm, Tâm thần, Da liễu, Lao, TMH, Mắt, RHM, PHCN, GMHS... Chấm phạt câu Case chuẩn thi ĐHYHN.</p>
+              </div>
+
+              <div class="rounded-2xl p-4 border border-violet-200 bg-violet-50/50 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-2xl">🦉</span>
+                  <span class="px-2 py-0.5 rounded-full bg-violet-700 text-white text-[10px] font-bold">HỌC NHÓM &amp; CÚ ĐÊM</span>
+                </div>
+                <h4 class="text-sm font-extrabold text-slate-900">Học chill, không áp lực</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">Âm thanh tiếng mưa &amp; đồng hồ Pomodoro, giao diện giấy ấm / Mây Trời dịu mắt, đua Sinh tồn và bắn gói câu hỏi qua mã QR.</p>
+              </div>
+
+              <div class="rounded-2xl p-4 border border-amber-200 bg-amber-50/50 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-2xl">🧑‍🏫</span>
+                  <span class="px-2 py-0.5 rounded-full bg-amber-700 text-white text-[10px] font-bold">BIÊN SOẠN &amp; CLB</span>
+                </div>
+                <h4 class="text-sm font-extrabold text-slate-900">Tự tạo Bộ đề Riêng</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">Nạp đề từ Excel/JSON trong 30 giây, gắn ảnh X-quang, ECG, audio tiếng tim phổi, đồng bộ Google Drive cho cả nhóm dùng chung.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Interactive Steps -->
+          <div class="app-card p-5 space-y-4">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 text-[11px] font-bold">🧭 Lộ trình 4 bước cực dễ</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">Làm Chủ Học Phần Chỉ Trong 15 Phút Mỗi Ngày</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5">
+              <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between space-y-3 hover:border-teal-400 transition">
+                <div class="space-y-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-teal-600 text-white font-extrabold text-xs flex items-center justify-center">1</span>
+                    <h4 class="text-sm font-extrabold text-slate-900">Ôn Chủ động</h4>
+                  </div>
+                  <p class="text-xs text-slate-600 leading-relaxed">Bật <strong>Tự nhớ lại (Free Recall)</strong> để não bộ tự gợi đáp án, gạch bỏ phương án nhiễu và bôi sáng từ khóa quan trọng.</p>
+                </div>
+                <button type="button" onclick="switchTab('study')" class="w-full py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition">📖 Mở Ôn tập →</button>
+              </div>
+
+              <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between space-y-3 hover:border-sky-400 transition">
+                <div class="space-y-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-sky-600 text-white font-extrabold text-xs flex items-center justify-center">2</span>
+                    <h4 class="text-sm font-extrabold text-slate-900">Nhảy câu Siêu tốc</h4>
+                  </div>
+                  <p class="text-xs text-slate-600 leading-relaxed">Mở bảng <strong>Chọn câu (G)</strong> xem trực quan câu đúng/sai/đánh dấu ⭐, hoặc nhấn <strong>Ctrl+K</strong> tìm mọi bệnh học trong 1 giây.</p>
+                </div>
+                <button type="button" onclick="openQuestionNavigatorModal('study')" class="w-full py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 text-xs font-bold transition">🧭 Mở Bảng Chọn câu →</button>
+              </div>
+
+              <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between space-y-3 hover:border-emerald-400 transition">
+                <div class="space-y-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white font-extrabold text-xs flex items-center justify-center">3</span>
+                    <h4 class="text-sm font-extrabold text-slate-900">Tra cứu &amp; Flashcard</h4>
+                  </div>
+                  <p class="text-xs text-slate-600 leading-relaxed">Kéo ngăn <strong>Tra cứu Lâm sàng (L)</strong> để check xét nghiệm, thuốc, Glasgow ngay lúc làm bài; ôn lại bằng thẻ nhớ <strong>SRS SM-2</strong>.</p>
+                </div>
+                <button type="button" onclick="openClinicalDrawer()" class="w-full py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold transition">🩺 Mở Ngăn Lâm sàng →</button>
+              </div>
+
+              <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between space-y-3 hover:border-amber-400 transition">
+                <div class="space-y-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-amber-600 text-white font-extrabold text-xs flex items-center justify-center">4</span>
+                    <h4 class="text-sm font-extrabold text-slate-900">Thi thử &amp; Vá lỗ hổng</h4>
+                  </div>
+                  <p class="text-xs text-slate-600 leading-relaxed">Làm đề thi bấm giờ chuẩn ĐHYHN, xem biểu đồ chủ đề yếu trong <strong>Thống kê</strong> và tạo bộ đề ôn riêng phần hay sai.</p>
+                </div>
+                <button type="button" onclick="switchTab('analytics')" class="w-full py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition">📊 Xem Thống kê →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Dreamy Sky Themes Showcase -->
+          <div class="app-card p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-bold">🎨 Cá nhân hóa không gian học</span>
+                <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">Chạm Để Thử Ngay 8 Bầu Trời &amp; Bảng Màu Mộng Mơ</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Kết hợp 10 bảng màu (Sáng, Tối, Giấy Ấm Sepia, Matcha, Sage, Thạch Anh Hồng, Mây Tím, Cực Quang...) với 8 hình nền mây trời mịn mắt.</p>
+              </div>
+              <button type="button" onclick="openThemeStudioModal()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">✨ Mở Kho Giao diện Đầy đủ</button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <button type="button" onclick="applyThemePresetCombo('light','sky_clear_clouds',32)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-teal-500 transition shadow-xs">
+                <img src="assets/themes/sky_clear_clouds.jpg" alt="Mây Trời Xanh" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">☁️ Sáng Mây Xanh</div>
+                  <div class="text-[10px] text-slate-500">Trong trẻo, tỉnh táo</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('sky','sky_lilac_pastel',34)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-violet-500 transition shadow-xs">
+                <img src="assets/themes/sky_lilac_pastel.jpg" alt="Mây Tím Pastel" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">💜 Mây Tím Pastel</div>
+                  <div class="text-[10px] text-slate-500">Nhẹ nhàng, thư giãn</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('rose','sky_peach_dawn',32)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-rose-500 transition shadow-xs">
+                <img src="assets/themes/sky_peach_dawn.jpg" alt="Bình Minh Ấm" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">🍑 Thạch Anh Hồng</div>
+                  <div class="text-[10px] text-slate-500">Kem đào sáng ấm</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('berry','sky_rose_sunset',28)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-pink-500 transition shadow-xs">
+                <img src="assets/themes/sky_rose_sunset.jpg" alt="Hoàng Hôn Hồng" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">🌅 Hoàng Hôn Tím</div>
+                  <div class="text-[10px] text-slate-500">Nền tối chiều tà</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('sepia','sky_whale_gold',28)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-amber-500 transition shadow-xs">
+                <img src="assets/themes/sky_whale_gold.jpg" alt="Cá Voi Mây Chiều" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">🐋 Cá Voi Mây Chiều</div>
+                  <div class="text-[10px] text-slate-500">Giấy ấm chống chói</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('aurora','sky_starry_teal',30)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-cyan-500 transition shadow-xs">
+                <img src="assets/themes/sky_starry_teal.jpg" alt="Đêm Sao Ngọc" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">✨ Cực Quang Ngọc</div>
+                  <div class="text-[10px] text-slate-500">Tối sâu xanh mint</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('starry','sky_midnight_moon',34)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-indigo-500 transition shadow-xs">
+                <img src="assets/themes/sky_midnight_moon.jpg" alt="Trăng Đêm Mộng Mơ" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">🌙 Đêm Sao Mộng Mơ</div>
+                  <div class="text-[10px] text-slate-500">Dịu mắt cày đêm</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="applyThemePresetCombo('dark','sky_moon_gold',30)" class="group text-left rounded-xl overflow-hidden border border-slate-200 hover:border-yellow-500 transition shadow-xs">
+                <img src="assets/themes/sky_moon_gold.jpg" alt="Trăng Vàng Đêm Sao" class="w-full h-20 object-cover group-hover:scale-105 transition duration-300" loading="lazy">
+                <div class="p-2 bg-white">
+                  <div class="text-xs font-extrabold text-slate-900">🌟 Trăng Vàng Đêm</div>
+                  <div class="text-[10px] text-slate-500">Ánh trăng huyền ảo</div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Keyboard Shortcuts & Feature Sticker Strip -->
+          <div class="app-card p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-base font-extrabold text-slate-900">⌨️ Bí Kíp Phím Tắt &amp; Sticker Tính Năng Đỉnh</h3>
+              <button type="button" onclick="openGlobalSearchModal()" class="px-3 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition">🔍 Thử Tìm kiếm (Ctrl+K)</button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs">
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-teal-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">Ctrl+K</kbd></div>
+                <div class="font-bold text-slate-800">Tìm toàn bộ Đề</div>
+                <div class="text-[11px] text-slate-500">Gõ từ khóa hoặc <code>#ID</code></div>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-sky-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">G</kbd></div>
+                <div class="font-bold text-slate-800">Bảng Chọn Câu</div>
+                <div class="text-[11px] text-slate-500">Xem đúng/sai/đánh dấu</div>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-emerald-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">L</kbd></div>
+                <div class="font-bold text-slate-800">Tra Lâm sàng</div>
+                <div class="text-[11px] text-slate-500">XN, Thuốc, Thang điểm</div>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-violet-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">Z</kbd></div>
+                <div class="font-bold text-slate-800">Chế độ Tập trung</div>
+                <div class="text-[11px] text-slate-500">Ẩn thanh bên để luyện đề</div>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-amber-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">A–D</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">← →</kbd></div>
+                <div class="font-bold text-slate-800">Chọn &amp; Chuyển câu</div>
+                <div class="text-[11px] text-slate-500">Bấm phím không cần chuột</div>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 space-y-1">
+                <div class="font-extrabold text-rose-700"><kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">F</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-white border border-slate-300">H</kbd></div>
+                <div class="font-bold text-slate-800">Đánh dấu &amp; Gợi ý</div>
+                <div class="text-[11px] text-slate-500">Lưu câu khó chỉ 1 chạm</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-1 text-[11px] font-bold">
+              <span class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200">🔤 5 Font Y khoa (IBM Plex, Inter, Source Serif/Sans, STIX Math)</span>
+              <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200">🤖 Nút Gọi Gia Sư AI &amp; Giọng đọc Tiếng Việt</span>
+              <span class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200">🌧️ Pomodoro + Âm thanh Mưa/Tiếng ồn trắng</span>
+              <span class="px-2.5 py-1 rounded-full bg-rose-50 text-rose-800 border border-rose-200">📱 Chế độ 1 Tay Ngón cái trên Mobile</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">📲 Chia sẻ Bộ câu hỏi bằng Mã QR</span>
+            </div>
+          </div>
+
+          <!-- Authoring, AI Prompts & Schema Toolkit -->
+          <div class="rounded-2xl bg-slate-900 text-white p-5 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <div class="space-y-1 max-w-2xl">
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-teal-200 border border-white/15">📖 Hướng dẫn &amp; Prompt AI</span>
-                <h2 class="text-lg sm:text-xl font-extrabold tracking-tight">Tái sử dụng Hệ thống cho Bất kỳ Môn học Nào</h2>
-                <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed">Mở rộng dễ dàng cho Nội, Ngoại, Sản, Nhi, Dược lý, Giải phẫu hoặc bất kỳ học phần nào bằng JSON hoặc 4 mẫu Prompt chuẩn bên dưới.</p>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-teal-200 border border-white/15">🛠️ Góc Biên soạn &amp; Nạp đề AI</span>
+                <h3 class="text-base sm:text-lg font-extrabold">Tự Mở Rộng Cho Môn Học Mới Trong Vài Phút</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">Biến PDF/Word đề cương thành bộ đề chuẩn y khoa hoặc tùy biến môn học ngay trên trình duyệt mà không cần viết code.</p>
               </div>
               <div class="flex flex-wrap items-center gap-2">
                 <button type="button" onclick="openSubjectConfigModal()" class="px-4 py-2 rounded-xl bg-white text-slate-900 font-bold text-xs shadow-xs hover:bg-slate-100 transition">⚙️ Đổi Tên Môn Học</button>
@@ -1532,7 +1810,7 @@
             </div>
           </div>
 
-          <!-- 3 Ways to Use -->
+          <!-- 3 Ways to Author -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="app-card p-5 space-y-2">
               <div class="w-8 h-8 rounded-xl bg-teal-50 border border-teal-200 text-teal-800 font-extrabold text-sm flex items-center justify-center">1</div>
@@ -1622,14 +1900,18 @@ Yêu cầu kỹ thuật bắt buộc:
             </div>
           </div>
 
-          <!-- Technical Schema -->
-          <div class="app-card p-4 sm:p-5 space-y-4">
-            <div>
-              <h3 class="text-base font-extrabold text-slate-900">💻 Cấu trúc Schema Dữ liệu Chuẩn</h3>
-              <p class="text-xs text-slate-500 mt-0.5">Chuẩn dữ liệu của mỗi học phần trong <code>data/courses/*.js</code>.</p>
-            </div>
+          <!-- Technical Schema (Collapsible for clean beginner view) -->
+          <details class="app-card p-4 sm:p-5 group">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-3">
+              <div>
+                <h3 class="text-base font-extrabold text-slate-900">💻 Cấu trúc Schema Dữ liệu Chuẩn (Dành cho Lập trình / Biên soạn)</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Nhấn để xem cấu trúc <code>QUESTIONS_BANK</code>, <code>BUILTIN_STEM_CLUSTERS</code> và <code>DEFAULT_SUBJECT_CONFIG</code> trong <code>data/courses/*.js</code>.</p>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold group-open:hidden">Xem chi tiết ▾</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold hidden group-open:inline">Thu gọn ▴</span>
+            </summary>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-4 pt-4 border-t border-slate-200">
               <div class="space-y-1.5">
                 <div class="text-xs font-bold text-slate-700">1. Cấu trúc câu hỏi trong <code>QUESTIONS_BANK</code>:</div>
                 <pre class="p-3.5 rounded-xl bg-slate-900 text-emerald-300 text-[11px] font-mono overflow-x-auto leading-relaxed">{
@@ -1672,7 +1954,7 @@ const DEFAULT_SUBJECT_CONFIG = {
 };</pre>
               </div>
             </div>
-          </div>
+          </details>
         </section>
       </main>
 

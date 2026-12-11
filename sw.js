@@ -22,6 +22,7 @@ const CORE_ASSETS = [
   './js/exam-analytics-pro.js',
   './js/course-hub.js',
   './js/init.js',
+  './assets/banner-v250.svg',
   './assets/themes/sky_clear_clouds.jpg',
   './assets/themes/sky_lilac_pastel.jpg',
   './assets/themes/sky_peach_dawn.jpg',

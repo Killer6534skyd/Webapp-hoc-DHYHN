@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN Y1-Y6 v2.5.0">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071921"/>
+      <stop offset="50%" stop-color="#0d3b3e"/>
+      <stop offset="100%" stop-color="#13233f"/>
+    </linearGradient>
+    <linearGradient id="tealPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="skyWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.14"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded Canvas Background -->
+  <rect width="1200" height="380" rx="24" fill="url(#bgGrad)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glowLeft)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glowRight)"/>
+
+  <!-- Decorative Soft Sky & Cloud Waves -->
+  <path d="M0 300 Q 220 250 450 290 T 900 275 T 1200 245 L 1200 380 L 0 380 Z" fill="url(#skyWave)"/>
+  <path d="M0 330 Q 300 295 620 330 T 1200 300 L 1200 380 L 0 380 Z" fill="#ffffff" fill-opacity="0.04"/>
+
+  <!-- Subtle Medical Grid Dots Top Right -->
+  <g fill="#99f6e4" fill-opacity="0.16">
+    <circle cx="960" cy="48" r="2"/><circle cx="988" cy="48" r="2"/><circle cx="1016" cy="48" r="2"/><circle cx="1044" cy="48" r="2"/><circle cx="1072" cy="48" r="2"/><circle cx="1100" cy="48" r="2"/><circle cx="1128" cy="48" r="2"/>
+    <circle cx="960" cy="74" r="2"/><circle cx="988" cy="74" r="2"/><circle cx="1016" cy="74" r="2"/><circle cx="1044" cy="74" r="2"/><circle cx="1072" cy="74" r="2"/><circle cx="1100" cy="74" r="2"/><circle cx="1128" cy="74" r="2"/>
+    <circle cx="960" cy="100" r="2"/><circle cx="988" cy="100" r="2"/><circle cx="1016" cy="100" r="2"/><circle cx="1044" cy="100" r="2"/><circle cx="1072" cy="100" r="2"/><circle cx="1100" cy="100" r="2"/><circle cx="1128" cy="100" r="2"/>
+  </g>
+
+  <!-- Right Floating Visual Card: Medical Crest + Theme Preview Swatches -->
+  <g transform="translate(796, 56)">
+    <rect x="0" y="0" width="354" height="268" rx="20" fill="#0f172a" fill-opacity="0.58" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    <!-- Medical Icon + EKG -->
+    <rect x="22" y="22" width="54" height="54" rx="14" fill="url(#tealPill)"/>
+    <path d="M49 34 v30 M34 49 h30" stroke="#042f2e" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M92 50 h36 l10 -18 l12 34 l12 -24 l8 8 h158" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="92" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#99f6e4">HMU CLINICAL ENGINE</text>
+
+    <!-- Theme & Color Palette Preview Pills inside Right Card -->
+    <text x="23" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">10 THEME ĐA SẮC &amp; NỀN MÂY TRỜI</text>
+    <g transform="translate(23, 120)">
+      <circle cx="18" cy="14" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="56" cy="14" r="13" fill="#8c5828" stroke="#faf3e3" stroke-width="2"/>
+      <circle cx="94" cy="14" r="13" fill="#4da674" stroke="#eaf8e7" stroke-width="2"/>
+      <circle cx="132" cy="14" r="13" fill="#fe979b" stroke="#f6e8df" stroke-width="2"/>
+      <circle cx="170" cy="14" r="13" fill="#c8a8e9" stroke="#f4e7fb" stroke-width="2"/>
+      <circle cx="208" cy="14" r="13" fill="#09d1c7" stroke="#213a58" stroke-width="2"/>
+      <circle cx="246" cy="14" r="13" fill="#dc586d" stroke="#4c1d3d" stroke-width="2"/>
+      <circle cx="284" cy="14" r="13" fill="#7ea8e6" stroke="#141a2e" stroke-width="2"/>
+    </g>
+
+    <!-- Mini Quick Feature Chips -->
+    <g transform="translate(23, 168)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+      <rect x="0" y="0" width="149" height="32" rx="10" fill="#14b8a6" fill-opacity="0.18" stroke="#2dd4bf" stroke-opacity="0.35"/>
+      <text x="74.5" y="20" fill="#ccfbf1">🧠 SRS SM-2 Thông minh</text>
+      <rect x="159" y="0" width="149" height="32" rx="10" fill="#6366f1" fill-opacity="0.20" stroke="#a5b4fc" stroke-opacity="0.35"/>
+      <text x="233.5" y="20" fill="#e0e7ff">📱 QR + Offline PWA</text>
+
+      <rect x="0" y="42" width="149" height="32" rx="10" fill="#f59e0b" fill-opacity="0.18" stroke="#fcd34d" stroke-opacity="0.35"/>
+      <text x="74.5" y="62" fill="#fef3c7">🩺 Tra cứu Lâm sàng</text>
+      <rect x="159" y="42" width="149" height="32" rx="10" fill="#ec4899" fill-opacity="0.18" stroke="#f9a8d4" stroke-opacity="0.35"/>
+      <text x="233.5" y="62" fill="#fce7f3">🔥 Sinh tồn &amp; Gia sư</text>
+    </g>
+  </g>
+
+  <!-- Left Hero Content -->
+  <g transform="translate(56, 54)">
+    <!-- Top Version & Badge Row -->
+    <rect x="0" y="0" width="108" height="28" rx="14" fill="url(#tealPill)"/>
+    <text x="54" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#042f2e">v2.5.0 PRO</text>
+
+    <rect x="120" y="0" width="236" height="28" rx="14" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.20"/>
+    <text x="238" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">CHUẨN ĐHYHN &amp; BỘ Y TẾ • Y1–Y6</text>
+
+    <!-- Main Title -->
+    <text x="0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff">Hệ Thống Ôn Tập &amp; Thi Thử</text>
+    <text x="0" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="800" fill="#5eead4">Y Khoa Đa Học Phần ĐHYHN</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1">Nền tảng học tập Y khoa Toàn diện • Không cần cài đặt • Mở chạy ngay mọi lúc mọi nơi</text>
+
+    <!-- 4 Key Metric Cards -->
+    <g transform="translate(0, 200)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
+      <rect x="0" y="0" width="164" height="72" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="16" y="32" font-size="24" font-weight="800" fill="#5eead4">21 Môn</text>
+      <text x="16" y="54" font-size="12" font-weight="600" fill="#cbd5e1">Xuyên suốt Y1 – Y6</text>
+
+      <rect x="178" y="0" width="164" height="72" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="194" y="32" font-size="24" font-weight="800" fill="#6ee7b7">4.855 Câu</text>
+      <text x="194" y="54" font-size="12" font-weight="600" fill="#cbd5e1">Giải thích chi tiết 100%</text>
+
+      <rect x="356" y="0" width="164" height="72" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="372" y="32" font-size="24" font-weight="800" fill="#93c5fd">330 Case</text>
+      <text x="372" y="54" font-size="12" font-weight="600" fill="#cbd5e1">Chùm lâm sàng thực tế</text>
+
+      <rect x="534" y="0" width="178" height="72" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="550" y="32" font-size="24" font-weight="800" fill="#fcd34d">50+ Công cụ</text>
+      <text x="550" y="54" font-size="12" font-weight="600" fill="#cbd5e1">Thi thử • AI • Theme đẹp</text>
+    </g>
+  </g>
+</svg>
