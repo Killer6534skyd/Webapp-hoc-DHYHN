@@ -312,13 +312,26 @@ body {
   background-color: var(--app-accent);
 }
 
+/* Default desktop positions for Floating Question Navigator & Back-to-Top */
+#floatingQuestionNavBtn {
+  bottom: 1.25rem;
+}
+#backToTopBtn {
+  bottom: 4.5rem;
+}
+
 /* Reserve bottom space for mobile bottom nav */
 @media (max-width: 1023.98px) {
   .app-footer {
     padding-bottom: calc(4.4rem + env(safe-area-inset-bottom, 0px));
   }
-  #backToTopBtn {
+  #floatingQuestionNavBtn {
     bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
+    right: 0.85rem;
+  }
+  #backToTopBtn {
+    bottom: calc(8rem + env(safe-area-inset-bottom, 0px));
+    right: 0.85rem;
   }
   #appToast {
     bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
@@ -333,9 +346,12 @@ body {
   .app-footer {
     padding-bottom: 1rem !important;
   }
-  #backToTopBtn,
+  #floatingQuestionNavBtn,
   #appToast {
     bottom: 1rem !important;
+  }
+  #backToTopBtn {
+    bottom: 4.25rem !important;
   }
   .app-topbar-inner {
     padding-top: 0.35rem !important;
@@ -1001,6 +1017,212 @@ body.zen-mode main {
 }
 
 /* ==========================================================================
+   Question Navigator (Top Selector Palette + Always-Accessible Popup)
+   ========================================================================== */
+
+.qnav-inline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2.25rem, 1fr));
+  gap: 0.35rem;
+}
+
+.qnav-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2.65rem, 1fr));
+  gap: 0.45rem;
+}
+
+.qnav-chip {
+  position: relative;
+  height: 2rem;
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.12s ease, box-shadow 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.qnav-modal-grid .qnav-chip {
+  height: 2.35rem;
+  font-size: 0.78rem;
+  border-radius: 0.6rem;
+}
+
+.qnav-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+}
+
+.qnav-chip.qnav-unanswered {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+.qnav-chip.qnav-unanswered:hover {
+  background-color: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.qnav-chip.qnav-answered {
+  background-color: #0d9488;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.qnav-chip.qnav-correct {
+  background-color: #10b981;
+  border-color: #059669;
+  color: #ffffff;
+}
+
+.qnav-chip.qnav-wrong {
+  background-color: #f43f5e;
+  border-color: #e11d48;
+  color: #ffffff;
+}
+
+.qnav-chip.qnav-marked.qnav-unanswered {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.qnav-chip.qnav-marked {
+  box-shadow: 0 0 0 1.5px #f59e0b inset;
+}
+
+.qnav-chip.qnav-current {
+  outline: 2px solid #0f766e;
+  outline-offset: 1.5px;
+  z-index: 1;
+}
+
+.qnav-mark-badge {
+  position: absolute;
+  top: -0.22rem;
+  right: -0.22rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 9999px;
+  background-color: #f59e0b;
+  color: #ffffff;
+  font-size: 0.56rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+  pointer-events: none;
+}
+
+.qnav-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.28rem 0.62rem;
+  border-radius: 9999px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #334155;
+  font-weight: 700;
+  transition: all 0.14s ease;
+  cursor: pointer;
+}
+
+.qnav-pill-btn:hover {
+  border-color: #0d9488;
+  background-color: #f0fdfa;
+}
+
+.qnav-pill-btn.is-active {
+  background-color: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
+}
+
+.qnav-list-item {
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.85rem;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.qnav-list-item:hover {
+  border-color: #0d9488;
+  box-shadow: 0 3px 10px rgba(15, 118, 110, 0.08);
+}
+
+.qnav-list-item.is-current {
+  border-color: #0f766e;
+  background-color: #f0fdfa;
+  box-shadow: 0 0 0 1.5px #0f766e;
+}
+
+@keyframes qnavJumpPulse {
+  0% { box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.55); border-color: #0d9488; }
+  50% { box-shadow: 0 0 0 6px rgba(13, 148, 136, 0.22); border-color: #0d9488; }
+  100% { box-shadow: 0 0 0 0 rgba(13, 148, 136, 0); }
+}
+
+.qnav-jump-flash {
+  animation: qnavJumpPulse 1.15s ease-out 1;
+}
+
+[data-theme="dark"] .qnav-chip.qnav-unanswered {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .qnav-chip.qnav-unanswered:hover {
+  background-color: #263449;
+  border-color: #475569;
+}
+
+[data-theme="dark"] .qnav-chip.qnav-marked.qnav-unanswered {
+  background-color: rgba(245, 158, 11, 0.22);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+[data-theme="dark"] .qnav-chip.qnav-current {
+  outline-color: #2dd4bf;
+}
+
+[data-theme="dark"] .qnav-pill-btn {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .qnav-pill-btn:hover {
+  border-color: #2dd4bf;
+  background-color: #0f2928;
+}
+
+[data-theme="dark"] .qnav-list-item {
+  background-color: #141d27;
+  border-color: #273549;
+}
+
+[data-theme="dark"] .qnav-list-item.is-current {
+  background-color: rgba(13, 148, 136, 0.16);
+  border-color: #2dd4bf;
+  box-shadow: 0 0 0 1.5px #2dd4bf;
+}
+
+/* ==========================================================================
    v2.4.0 Print / Save-as-PDF Stylesheet (Feature 6)
    ========================================================================== */
 
@@ -1024,6 +1246,10 @@ body.zen-mode main {
   .app-shell,
   #mobileBottomNav,
   #backToTopBtn,
+  #floatingQuestionNavBtn,
+  #questionNavigatorModal,
+  #studyQuestionNavigatorCard,
+  #examReviewTopNavigatorCard,
   #appModal,
   #appToast,
   #customDataModal,

@@ -185,8 +185,10 @@ function debouncedRenderManageQuestionsList() {
 function applyStudyFilters() {
   renderStudyQuickFilterChips();
   const list = getFilteredStudyQuestions();
+  studyFilteredListCache = list;
   document.getElementById('studyFilteredCount').textContent = String(list.length);
   const container = document.getElementById('studyQuestionsContainer');
+  if (typeof renderStudyTopNavigator === 'function') renderStudyTopNavigator();
   if (list.length === 0) {
     if (QUESTIONS_BANK.length === 0) {
       container.innerHTML = '<div class="bg-white rounded-2xl border-2 border-dashed border-teal-300 p-8 text-center space-y-4 max-w-3xl mx-auto my-4 shadow-xs">' +
@@ -672,6 +674,7 @@ function handleStudyOptionClick(e, qId, optionIdx) {
 function selectStudyAnswer(qId, optionIdx) {
   const qObj = QUESTIONS_BANK.find(x => x.id === qId);
   const isCorrect = !!(qObj && optionIdx === qObj.correct_idx);
+  if (typeof activeStudyQuestionId !== 'undefined') activeStudyQuestionId = qId;
   if (studyDisplayPrefs && studyDisplayPrefs.activeRecallMask) {
     activeRecallSessionAnswers[qId] = optionIdx;
   }
@@ -684,9 +687,11 @@ function selectStudyAnswer(qId, optionIdx) {
   updateTopStats();
   renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
+  if (typeof renderStudyTopNavigator === 'function') renderStudyTopNavigator();
 }
 
 function clearSingleStudyAnswer(qId) {
+  if (typeof activeStudyQuestionId !== 'undefined') activeStudyQuestionId = qId;
   if (studyDisplayPrefs && studyDisplayPrefs.activeRecallMask) {
     delete activeRecallSessionAnswers[qId];
   } else {
@@ -699,9 +704,11 @@ function clearSingleStudyAnswer(qId) {
   updateTopStats();
   renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
+  if (typeof renderStudyTopNavigator === 'function') renderStudyTopNavigator();
 }
 
 function toggleBookmark(qId) {
+  if (typeof activeStudyQuestionId !== 'undefined') activeStudyQuestionId = qId;
   if (userProgress.bookmarks[qId]) delete userProgress.bookmarks[qId];
   else userProgress.bookmarks[qId] = true;
   recordRecentViewedQuestion(qId);
@@ -709,6 +716,7 @@ function toggleBookmark(qId) {
   updateTopStats();
   renderStudyQuickFilterChips();
   rerenderSingleStudyCard(qId);
+  if (typeof renderStudyTopNavigator === 'function') renderStudyTopNavigator();
 }
 
 function toggleStudyHint(qId) {

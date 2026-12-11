@@ -2,6 +2,28 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.4.7] - 2026-12-11
+
+### 🧠 Mở rộng Học phần S3.8 Tâm thần học (Năm Y5): +81 Câu Review Đợt 2 & Đợt 3 K120 (`140 → 221 Câu`, `19 → 33 Case`)
+- Bổ sung trọn bộ **81 câu hỏi mới (`q_141` → `q_221`)** vào [s38_tam_than.js](data/courses/s38_tam_than.js) với 2 phần tài liệu mới:
+  - **`Phần V: Review Tâm thần học Đợt 2 – K120 (37HMU — Chuẩn hóa ĐHYHN) (47 câu)`** (`q_141` → `q_187`, gồm **7 Case lâm sàng**).
+  - **`Phần VI: Review Tâm thần học Đợt 3 – K120 (37HMU — Chuẩn hóa ĐHYHN) (34 câu)`** (`q_188` → `q_221`, gồm **7 Case lâm sàng**).
+- Chuẩn hóa đồng nhất theo 10 chuyên đề Tâm thần học ĐHYHN (ICD-10 & DSM-5), gắn cờ `is_trap: true` + `trap_note` cho **6 câu bẫy/hiệu đính y khoa trọng yếu** (sửa thiếu chữ *"Ức chế"* trong cơ chế SSRIs, sửa chống chỉ định phối hợp đồng thời `SSRI + Clomipramine` gây Hội chứng Serotonin, tiêu chuẩn BMI DSM-5 Chán ăn tâm thần, chống chỉ định thuốc chống trầm cảm đơn trị trong hưng cảm), kèm giải thích chi tiết đáp án đúng & phân tích từng phương án nhiễu.
+
+### 🧭 Bộ Chọn Câu hỏi Ngay Đầu Trang & Pop-up Danh sách Câu hỏi Mở Mọi Lúc (Phím `G`)
+- **Bảng chọn nhanh câu hỏi ở ngay đầu trang** (Chế độ **Ôn tập** `#studyQuestionNavigatorCard` và **Xem lại bài thi** `#examReviewTopNavigatorCard`):
+  - Hiển thị bộ đếm và nút lọc trực quan theo từng trạng thái: **Tất cả**, **Đã làm**, **Chưa làm**, **✓ Đúng** (xanh lá), **✗ Sai** (đỏ hồng), **⭐ Đánh dấu / 🚩 Đặt cờ** (viền vàng + huy hiệu góc hiển thị đồng thời ngay cả khi câu đã làm Đúng/Sai).
+  - Tôn trọng chế độ **Active Recall** (không làm lộ đáp án cũ), cho phép thu gọn/mở rộng và nhảy thẳng tới câu hỏi dù chưa render trong danh sách dài.
+- **Nút nổi luôn sẵn sàng + Pop-up Danh sách & Chọn Câu hỏi mọi lúc** (`#floatingQuestionNavBtn` & `#questionNavigatorModal`):
+  - Mở nhanh từ mọi vị trí cuộn trong **Ôn tập**, **Thi thử** (chỉ hiện Đã làm / Chưa làm / 🚩 Đặt cờ, bảo mật không lộ đáp án trước khi nộp) và **Xem lại bài thi** qua nút nổi, nút `📋 Danh sách câu`, hoặc phím tắt **`G`** (đóng bằng **`Esc`**).
+  - Hỗ trợ chuyển đổi **🔢 Lưới số** / **📄 Danh sách chi tiết**, tìm kiếm theo `#số_câu` hoặc từ khóa, chuyển phạm vi `Bộ lọc / Toàn môn` và nhảy nhanh **⏭️ Câu chưa làm tiếp theo**.
+  - Hỗ trợ đầy đủ Dark Mode (`[data-theme="dark"]`), Mobile responsive (tránh trùng vị trí với `#backToTopBtn` & `#mobileBottomNav`) và tự ẩn khi in/xuất PDF.
+
+### 🌐 Đồng bộ Toàn hệ thống (**21 Học phần • 4.855 Câu hỏi**)
+- Cập nhật đồng bộ số lượng **S3.8 Tâm thần (`221 câu`)**, tổng toàn hệ thống **4.855 câu hỏi** và phiên bản **v2.4.7** tại `index.html`, `package.json`, `README.md`, `js/analytics.js`, `js/pro-tools.js`, `js/question-manager.js` và `sw.js`.
+
+---
+
 ## [v2.4.5] - 2026-12-10
 
 ### 💻 Mở rộng Học phần Tin học Ứng dụng — Thống kê Stata (Năm Y3): +51 Câu Review ALC K120 & K121 (`159 → 210 Câu`)

@@ -1,6 +1,6 @@
 /**
  * Học phần: Tâm thần học (S3.8 & K120) (Y5)
- * Số câu hỏi: 140
+ * Số câu hỏi: 221
  */
 COURSE_BANKS_DATA['s38_tam_than'] = {
   "id": "s38_tam_than",
@@ -10,7 +10,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
   "icon": "🧠",
   "shortName": "Tâm thần học (S3.8 & K120)",
   "subjectName": "Hệ Thống Ôn Tập & Thi Thử Tâm Thần Học (S3.8 Y5 Mới & Review YK1 K120)",
-  "subtitle": "Giáo trình Tâm thần học - Đại học Y Hà Nội, Tiêu chuẩn ICD-10 / DSM-5 & Hướng dẫn Bộ Y tế (QĐ 2058/QĐ-BYT) (140 Câu & 19 Case Lâm Sàng Chuẩn Hóa ĐHYHN - Phiên bản 2.3.1)",
+  "subtitle": "Giáo trình Tâm thần học - Đại học Y Hà Nội, Tiêu chuẩn ICD-10 / DSM-5 & Hướng dẫn Bộ Y tế (QĐ 2058/QĐ-BYT) (221 Câu & 33 Case Lâm Sàng Chuẩn Hóa ĐHYHN - Gồm Review Đợt 2 & Đợt 3 K120 37HMU)",
   "storageNamespace": "hmu_s38_tam_than_v210",
   "defaultExamCount": 40,
   "defaultExamMinutes": 30,
@@ -21,19 +21,25 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
     "Phần I",
     "Phần II",
     "Phần III",
-    "Phần IV"
+    "Phần IV",
+    "Phần V",
+    "Phần VI"
   ],
   "partNames": {
     "Phần I": "Phần I: Rối loạn Nhận thức (Sa sút trí tuệ, Mê sảng), Giấc ngủ & Rối loạn Liên quan Stress (40 câu)",
     "Phần II": "Phần II: Rối loạn Cảm xúc (Trầm cảm, Lưỡng cực), Tự sát & Rối loạn Hành vi Trẻ em (ODD, CD, ASD, ADHD) (35 câu)",
     "Phần III": "Phần III: Rối loạn Sử dụng chất, Rối loạn Ăn uống, Tình dục & Loạn thần (Tâm thần phân liệt) (26 câu)",
-    "Phần IV": "Phần IV: Bộ Đề Review Tâm Thần Học YK1 – K120 Mới Nhất (Chuẩn Hóa ĐHYHN) (39 câu)"
+    "Phần IV": "Phần IV: Bộ Đề Review Tâm Thần Học YK1 – K120 Mới Nhất (Chuẩn Hóa ĐHYHN) (39 câu)",
+    "Phần V": "Phần V: Review Tâm thần học Đợt 2 – K120 (37HMU — Chuẩn hóa ĐHYHN) (47 câu)",
+    "Phần VI": "Phần VI: Review Tâm thần học Đợt 3 – K120 (37HMU — Chuẩn hóa ĐHYHN) (34 câu)"
   },
   "partTitleMap": {
     "Phần I": "PHẦN I: RỐI LOẠN NHẬN THỨC (SA SÚT TRÍ TUỆ, MÊ SẢNG), GIẤC NGỦ & RỐI LOẠN LIÊN QUAN STRESS (40 CÂU)",
     "Phần II": "PHẦN II: RỐI LOẠN CẢM XÚC (TRẦM CẢM, LƯỠNG CỰC), TỰ SÁT & RỐI LOẠN HÀNH VI TRẺ EM (ODD, CD, ASD, ADHD) (35 CÂU)",
     "Phần III": "PHẦN III: RỐI LOẠN SỬ DỤNG CHẤT, RỐI LOẠN ĂN UỐNG, TÌNH DỤC & LOẠN THẦN (TÂM THẦN PHÂN LIỆT) (26 CÂU)",
-    "Phần IV": "PHẦN IV: BỘ ĐỀ REVIEW TÂM THẦN HỌC YK1 – K120 MỚI NHẤT (CHUẨN HÓA ĐHYHN) (39 CÂU)"
+    "Phần IV": "PHẦN IV: BỘ ĐỀ REVIEW TÂM THẦN HỌC YK1 – K120 MỚI NHẤT (CHUẨN HÓA ĐHYHN) (39 CÂU)",
+    "Phần V": "PHẦN V: REVIEW TÂM THẦN HỌC ĐỢT 2 – K120 (37HMU — CHUẨN HÓA ĐHYHN) (47 CÂU)",
+    "Phần VI": "PHẦN VI: REVIEW TÂM THẦN HỌC ĐỢT 3 – K120 (37HMU — CHUẨN HÓA ĐHYHN) (34 CÂU)"
   },
   "topicsList": [
     "RL nhận thức",
@@ -2492,6 +2498,1514 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "ans": "B. Toan tự sát (Suicide attempt)",
       "hint": "Gợi ý (Hành vi tự sát): Đối chiếu chuẩn kiến thức Hành vi tự sát ĐHYHN. Đáp án chuẩn: B. Toan tự sát (Suicide attempt).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo định nghĩa chuẩn của Tổ chức Y tế Thế giới (WHO), DSM-5 và Giáo trình Tâm thần học ĐHYHN:\n- **Toan tự sát (Suicide attempt - còn gọi là Tự sát không hoàn thành / Mưu sát tự thân)**: Là một hành vi tự gây tổn hại cho bản thân không gây tử vong (non-fatal), được chính cá nhân đó thực hiện với **ít nhất một mức độ ý định / mong muốn chết (with intent to die)**, nhưng kết quả không dẫn đến tử vong (do phương thức chưa đủ liều lượng gây chết hoặc được phát hiện cấp cứu kịp thời).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Tự làm hại bản thân không tự sát / Non-suicidal self-injury - NSSI) sai vì: Trong NSSI (như rạch nông cổ tay, châm thuốc lá vào da), người bệnh cố ý gây tổn thương mô cơ thể để giải tỏa cảm xúc tiêu cực, tự trừng phạt hoặc tìm kiếm sự chú ý nhưng **HOÀN TOÀN KHÔNG CÓ ý nghĩ hay mong muốn chết (no suicidal intent)**. Phương án A sẽ đúng nếu đề bài đổi thành: *'Hành vi tự làm tổn hại cơ thể nhằm giải tỏa căng thẳng tâm lý mà KHÔNG có ý định chết'*.\n- C (Tự sát hoàn thành - Completed suicide) sai vì: Tự sát hoàn thành là khi hành vi tự sát dẫn đến kết quả **tử vong**.\n- D (Ý tưởng tự sát - Suicidal ideation) sai vì: Ý tưởng tự sát mới chỉ dừng ở suy nghĩ/kế hoạch trong đầu, **chưa thực hiện hành vi** tự gây hại.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (YK1 - K120):\nCâu hỏi gốc thiếu phương án C, D. Phục dựng đầy đủ:\n'2. Hành vi tự làm tổn hại bản thân với ý nghĩ/mong muốn tự sát nhưng không dẫn đến tử vong (không thành công) thì gọi là:\nA. Tự làm hại bản thân không tự sát (Non-suicidal self-injury - NSSI)\nB. Toan tự sát (Suicide attempt)\nC. Tự sát hoàn thành (Completed suicide)\nD. Ý tưởng tự sát (Suicidal ideation)'\nĐáp án gốc (B) hoàn toàn chính xác -> VẪN GIỮ NGUYÊN đáp án B."
+    },
+    {
+      "id": "q_141",
+      "num": 141,
+      "part": "Phần V",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 141 (Câu 1 - Đợt 2 - K120). Suy giảm nhận thức trong trầm cảm (giả sa sút trí tuệ) khác gì với suy giảm nhận thức trong sa sút trí tuệ thực tổn?",
+      "options": [
+        "A. Suy giảm nhận thức do trầm cảm thường gặp các triệu chứng vong ngôn, vong tri, vong hành",
+        "B. Suy giảm nhận thức do trầm cảm không thể thuyên giảm dù đã điều trị",
+        "C. Trong trầm cảm, bệnh nhân thường khó tập trung, giảm trí nhớ có thể hồi phục; còn trong sa sút trí tuệ có các triệu chứng vỏ não như vong ngôn, vong tri, vong hành",
+        "D. Suy giảm nhận thức trong trầm cảm luôn khởi phát âm ỉ nhiều năm và bệnh nhân thường cố che giấu khiếm khuyết trí nhớ"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Trong trầm cảm, bệnh nhân thường khó tập trung, giảm trí nhớ có thể hồi phục; còn trong sa sút trí tuệ có các triệu chứng vỏ não như vong ngôn, vong tri, vong hành",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong trầm cảm (đặc biệt ở người cao tuổi), suy giảm nhận thức được gọi là giả sa sút trí tuệ (pseudodementia): nổi bật là giảm chú ý, khó tập trung, chậm chạp tâm thần vận động, giảm trí nhớ chủ yếu do thiếu động lực và chú ý (hay trả lời 'tôi không biết'), không có tổn thương vỏ não khu trú và có thể hồi phục hoàn toàn khi điều trị ổn định trầm cảm. Ngược lại, sa sút trí tuệ thực tổn (như bệnh Alzheimer) có tổn thương thoái hóa vỏ não nên xuất hiện bộ ba triệu chứng vỏ não kinh điển: vong ngôn (aphasia), vong tri (agnosia) và vong hành (apraxia), tiến triển mạn tính và không hồi phục.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì vong ngôn, vong tri, vong hành là đặc trưng của tổn thương vỏ não trong sa sút trí tuệ (đúng khi mô tả bệnh Alzheimer hoặc sa sút trí tuệ thực tổn).\nB sai vì giả sa sút trí tuệ do trầm cảm có thể hồi phục khi điều trị trầm cảm hiệu quả (đặc điểm không thể thuyên giảm đúng với sa sút trí tuệ thoái hóa tiến triển như Alzheimer).\nD sai vì trầm cảm thường khởi phát bán cấp (vài tuần đến vài tháng) và bệnh nhân thường than phiền, phóng đại sự suy giảm trí nhớ của mình; ngược lại, khởi phát âm ỉ kéo dài nhiều năm và xu hướng che giấu/bịa chuyện bù trừ là đặc điểm đúng của sa sút trí tuệ giai đoạn sớm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C) và chuẩn hóa dấu câu. Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn nhận thức - Tâm thần người già",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_142",
+      "num": 142,
+      "part": "Phần V",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 142 (Câu 2 - Đợt 2 - K120). Câu nào sau đây đúng về cơ chế hình thành trí nhớ?",
+      "options": [
+        "A. Vỏ não truyền tín hiệu kích thích đến hồi hải mã để hình thành trí nhớ dài hạn",
+        "B. Nội tại hóa thế giới bên ngoài",
+        "C. Kết hợp với trí nhớ cũ để hình thành kiến thức mới",
+        "D. Hình thành trí nhớ ngắn hạn tại vỏ não nhờ tăng tiềm lực dài hạn"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Vỏ não truyền tín hiệu kích thích đến hồi hải mã để hình thành trí nhớ dài hạn",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong sinh lý thần kinh của trí nhớ, thông tin cảm giác được tiếp nhận và xử lý ban đầu tại các vùng vỏ não liên hợp, sau đó truyền tín hiệu đến hồi hải mã (hippocampus) thuộc hệ viền để thực hiện quá trình củng cố trí nhớ (memory consolidation), chuyển trí nhớ ngắn hạn thành trí nhớ dài hạn nhờ cơ chế tăng tiềm lực dài hạn (Long-Term Potentiation - LTP) tại các synap glutamate (thụ thể NMDA/AMPA) ở hồi hải mã.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì 'nội tại hóa thế giới bên ngoài' là cách diễn đạt triết học/tâm lý học nhận thức chung chung về biểu tượng tâm lý, không phải cơ chế sinh lý thần kinh đặc hiệu của sự hình thành trí nhớ (chỉ đúng khi nói về sự phản ánh hiện thực khách quan trong tâm lý học đại cương).\nC sai vì đây chỉ mô tả một khía cạnh của quá trình học tập liên tưởng hoặc tái củng cố kiến thức, chưa mô tả đúng con đường giải phẫu - sinh lý của sự hình thành trí nhớ dài hạn.\nD sai vì tăng tiềm lực dài hạn (LTP) diễn ra chủ yếu tại hồi hải mã để củng cố trí nhớ dài hạn chứ không phải hình thành trí nhớ ngắn hạn tại vỏ não (trí nhớ ngắn hạn/trí nhớ làm việc liên quan chủ yếu đến hoạt động điện kéo dài tại vỏ não trước trán).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn nhận thức - Tâm thần người già",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_143",
+      "num": 143,
+      "part": "Phần V",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 143 (Câu 3 - Đợt 2 - K120). Tổn thương thùy trán (đặc biệt vùng trước trán) sẽ gây ra biểu hiện đặc trưng nào sau đây?",
+      "options": [
+        "A. Rối loạn thị giác",
+        "B. Rối loạn chức năng vận động",
+        "C. Rối loạn cảm xúc, chức năng điều hành",
+        "D. Tổn thương thính giác"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Rối loạn cảm xúc, chức năng điều hành",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong Tâm thần học, thùy trán (đặc biệt là vỏ não trước trán - prefrontal cortex) chịu trách nhiệm về các chức năng tâm thần bậc cao: chức năng điều hành (lập kế hoạch, tư duy trừu tượng, giải quyết vấn đề, linh hoạt nhận thức), kiểm soát xung động, điều hòa cảm xúc và hành vi xã hội. Do đó, tổn thương thùy trán gây hội chứng thùy trán điển hình với rối loạn cảm xúc (vô cảm hoặc giải ức chế, khoái cảm vô cớ), biến đổi nhân cách và suy giảm chức năng điều hành.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì trung khu thị giác nằm ở thùy chẩm (vùng Brodmann 17, 18, 19); rối loạn thị giác (mù vỏ não, bán manh) đúng khi tổn thương thùy chẩm hoặc đường dẫn truyền thị giác.\nB sai ở góc độ đặc trưng tâm thần học (dù hồi trước trung tâm thuộc thùy trán chi phối vận động nguyên phát, tổn thương khu trú vùng này gây liệt vận động thuộc chuyên khoa Thần kinh, trong khi câu hỏi Tâm thần học nhấn mạnh chức năng đặc trưng của thùy trán là cảm xúc và điều hành; B sẽ đúng khi hỏi đích danh tổn thương hồi trước trung tâm hoặc bó tháp).\nD sai vì trung khu thính giác nguyên phát nằm ở hồi thái dương trên (vùng Heschl); tổn thương thính giác đúng khi tổn thương thùy thái dương hoặc dây thần kinh VIII.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn nhận thức - Tâm thần người già",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)"
+    },
+    {
+      "id": "q_144",
+      "num": 144,
+      "part": "Phần V",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 144 (Câu 4 - Đợt 2 - K120). Biểu hiện đặc trưng của hội chứng hoàng hôn (Sundowning) ở bệnh nhân sa sút trí tuệ là gì?",
+      "options": [
+        "A. Ngủ nhiều",
+        "B. Ngủ ít",
+        "C. Không liên quan đến giấc ngủ",
+        "D. Ngủ gà trong ngày, ban đêm gào thét kích động"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Ngủ gà trong ngày, ban đêm gào thét kích động",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nHội chứng hoàng hôn (Sundowning syndrome) là hiện tượng rối loạn nhịp sinh học thức - ngủ rất hay gặp ở bệnh nhân sa sút trí tuệ (đặc biệt bệnh Alzheimer giai đoạn vừa và nặng). Do thoái hóa nhân trên chéo (SCN) và giảm tiết melatonin cùng sự giảm kích thích ánh sáng vào cuối ngày, bệnh nhân thường ngủ gà, lơ mơ vào ban ngày nhưng đến chiều tối và ban đêm lại xuất hiện lú lẫn nặng lên, mất định hướng, lo âu, đi lang thang, gào thét và kích động.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì ngủ nhiều đơn thuần không phản ánh tình trạng lú lẫn kích động về đêm (ngủ nhiều đúng trong rối loạn ngủ nhiều nguyên phát, trầm cảm không điển hình hoặc giai đoạn sớm một số tổn thương hạ đồi).\nB sai vì chỉ nêu triệu chứng ngủ ít chung chung, thiếu đặc trưng đảo ngược nhịp ngày - đêm và kích động về chiều tối (ngủ ít đúng trong mất ngủ tiên phát hoặc giai đoạn hưng cảm).\nC sai vì hội chứng hoàng hôn liên quan mật thiết đến rối loạn nhịp thức - ngủ và chu kỳ sáng - tối (chỉ đúng với các rối loạn nhận thức ổn định suốt ngày không dao động theo chu kỳ ngày đêm).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn nhận thức - Tâm thần người già",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 4)"
+    },
+    {
+      "id": "q_145",
+      "num": 145,
+      "part": "Phần V",
+      "topic": "Rối loạn sử dụng chất",
+      "q": "Câu 145 (Câu 1 - Đợt 2 - K120). Vùng nào của não bị tác động trực tiếp trong cơ chế bệnh sinh nghiện rượu, TRỪ:",
+      "options": [
+        "A. Nhân accumbens",
+        "B. Thùy trán",
+        "C. Thùy chẩm",
+        "D. Vỏ não trước trán ổ mắt"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Thùy chẩm",
+      "hint": "Gợi ý (Rối loạn sử dụng chất): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nCơ chế nghiện rượu (và nghiện chất nói chung) liên quan trực tiếp đến hệ thống tưởng thưởng trung não - hệ viền (mesolimbic) và trung não - vỏ não (mesocortical), bao gồm vùng trần bụng (VTA), nhân accumbens (trung tâm khoái cảm/tưởng thưởng qua dopamine), hạch hạnh nhân, thùy trán và vỏ não trước trán ổ mắt (OFC - kiểm soát hành vi, ra quyết định, thèm nhớ). Thùy chẩm chủ yếu đảm nhiệm chức năng xử lý thị giác, không phải vùng đích trực tiếp của vòng xoắn nghiện rượu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai (vì bị tác động mạnh) do nhân accumbens là đích trung tâm của con đường dopaminergic gây cảm giác khoái cảm và củng cố hành vi uống rượu (đúng nếu hỏi vùng não cốt lõi của hệ thống tưởng thưởng).\nB sai (vì bị tác động) do nghiện rượu mạn tính gây teo và suy giảm chức năng thùy trán, làm giảm khả năng kiềm chế hành vi và phán đoán (đúng nếu hỏi vùng não chi phối kiểm soát hành vi bị tổn thương trong nghiện rượu).\nD sai (vì bị tác động) do vỏ não trước trán ổ mắt (OFC) tham gia đánh giá giá trị phần thưởng và thôi thúc tìm kiếm rượu khi gặp kích thích gợi nhớ (đúng nếu hỏi vùng vỏ não liên quan đến cảm giác thèm chất và mất kiểm soát).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi chính tả trong câu dẫn của đề gốc ('Vùng nào cũng não' -> 'Vùng nào của não'). Giữ nguyên 4 phương án A, B, C, D. Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn sử dụng chất",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_146",
+      "num": 146,
+      "part": "Phần V",
+      "topic": "Rối loạn sử dụng chất",
+      "q": "Câu 146 (Câu 2 - Đợt 2 - K120). Rối loạn tâm thần và hành vi do sử dụng chất tác động tâm thần bao gồm:",
+      "options": [
+        "A. Rối loạn giấc ngủ",
+        "B. Rối loạn loạn thần",
+        "C. Rối loạn chức năng nhận thức",
+        "D. Cả 3 đáp án trên"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Cả 3 đáp án trên",
+      "hint": "Gợi ý (Rối loạn sử dụng chất): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F10–F19) và DSM-5, các chất tác động tâm thần (rượu, ma túy tổng hợp, cần sa, opioid, thuốc an thần...) có thể gây ra phổ rộng các rối loạn tâm thần thứ phát: rối loạn giấc ngủ (mất ngủ trong cai rượu/kích thích hoặc ngủ gà do an thần), rối loạn loạn thần do chất (F1x.5 - hoang tưởng, ảo giác như ảo giác rượu hoặc loạn thần do methamphetamine), và rối loạn chức năng nhận thức (mê sảng/sảng run F1x.4, hội chứng quên Korsakoff F1x.6, sa sút trí tuệ do rượu F1x.7).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì chưa đầy đủ, chỉ nêu một biểu hiện (rối loạn giấc ngủ là biểu hiện đơn lẻ thường gặp trong ngộ độc cấp hoặc hội chứng cai nhẹ).\nB sai vì chưa đầy đủ, chỉ nêu một nhóm rối loạn (rối loạn loạn thần do chất F1x.5 đúng khi hỏi cụ thể về biểu hiện hoang tưởng, ảo giác sau dùng methamphetamine hoặc rượu).\nC sai vì chưa đầy đủ, chỉ nêu một nhóm rối loạn (rối loạn nhận thức đúng khi hỏi cụ thể về sảng run, hội chứng Korsakoff hoặc sa sút trí tuệ do rượu).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn sử dụng chất",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_147",
+      "num": 147,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 147 (Case 1 - 1.1 - Ý 1/5 - Đợt 2 - K120). Triệu chứng hiện tại của bệnh nhân này là gì?",
+      "options": [
+        "A. Nói nhiều, chi tiêu hoang phí, tăng năng lượng",
+        "B. Trầm cảm",
+        "C. Mất ngủ, giảm tập trung",
+        "D. Hoang tưởng bị hại và ảo thanh bình phẩm"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Nói nhiều, chi tiêu hoang phí, tăng năng lượng",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân đang ở trong giai đoạn hưng cảm (kéo dài 10 ngày, thỏa mãn tiêu chuẩn thời gian tối thiểu 1 tuần theo ICD-10 F30/F31 và DSM-5). Các triệu chứng cốt lõi của giai đoạn hưng cảm hiện tại được mô tả trực tiếp trong ca bệnh là tăng năng lượng/tăng hoạt động, nói nhiều (áp lực ngôn ngữ) và hành vi thiếu kiềm chế gây hậu quả (chi tiêu hoang phí).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì giai đoạn trầm cảm (buồn chán, giảm hứng thú) xảy ra cách đây 3 tháng chứ không phải triệu chứng hiện tại (đúng nếu hỏi tiền sử giai đoạn cảm xúc cách đây 3 tháng của bệnh nhân).\nC sai vì dù bệnh nhân hưng cảm có thể giảm nhu cầu ngủ và dễ bị phân tán chú ý, ca bệnh không mô tả mất ngủ/giảm tập trung là biểu hiện chính mà mô tả nói nhiều, chi tiêu hoang phí, tăng hoạt động (mất ngủ và giảm tập trung điển hình hơn cho giai đoạn trầm cảm hoặc rối loạn lo âu lan tỏa).\nD sai vì ca bệnh không đề cập đến triệu chứng loạn thần (đúng trong tâm thần phân liệt thể paranoid hoặc hưng cảm có triệu chứng loạn thần F30.2/F31.2).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi thiếu từ trong thân ca lâm sàng ('không rõ tiền rối loạn tâm thần' -> 'không rõ tiền sử rối loạn tâm thần') và bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.1)",
+      "stem_id": "case_s38_tam_than_d2_01"
+    },
+    {
+      "id": "q_148",
+      "num": 148,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 148 (Case 1 - 1.2 - Ý 2/5 - Đợt 2 - K120). Xét nghiệm cận lâm sàng nào cần làm cho bệnh nhân này trước và trong quá trình điều trị?",
+      "options": [
+        "A. Định lượng Vitamin D",
+        "B. Chụp MRI sọ não đo độ dày vỏ não",
+        "C. Chức năng thận, TSH (nếu dùng Lithium)",
+        "D. X-quang ngực thẳng"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Chức năng thận, TSH (nếu dùng Lithium)",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nLithium là thuốc chỉnh khí sắc đầu tay trong điều trị và dự phòng rối loạn cảm xúc lưỡng cực, có khoảng điều trị hẹp (0,6–1,2 mEq/L), thải trừ hoàn toàn qua thận và có nguy cơ gây suy giáp (ức chế tổng hợp/giải phóng hormone tuyến giáp) cũng như đái tháo nhạt do thận hoặc tổn thương ống thận mạn tính. Do đó, xét nghiệm chức năng thận (ure, creatinin, điện giải đồ) và chức năng tuyến giáp (TSH, FT4) là bắt buộc trước khi khởi trị và định kỳ khi dùng Lithium.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì định lượng Vitamin D không phải xét nghiệm thường quy đặc hiệu cho hưng cảm hay theo dõi thuốc chỉnh khí sắc (đúng trong đánh giá loãng xương, nhuyễn xương hoặc suy dinh dưỡng ở người cao tuổi).\nB sai vì MRI đo độ dày vỏ não chỉ dùng trong nghiên cứu khoa học; chụp MRI sọ não lâm sàng chỉ đặt ra khi nghi ngờ tổn thương thực thể não (u não, đột quỵ, viêm não gây hưng cảm thứ phát ở người khởi phát muộn).\nD sai vì X-quang ngực thẳng không phải cận lâm sàng đặc hiệu cho rối loạn cảm xúc lưỡng cực (đúng khi sàng lọc bệnh lý tim phổi như lao phổi, viêm phổi hoặc trước gây mê sốc điện ECT ở người có bệnh phổi).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi chính tả thuật ngữ thuốc ('lilithium' -> 'Lithium') và chuẩn hóa 'Xquang.' -> 'X-quang ngực thẳng'. Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.2)",
+      "stem_id": "case_s38_tam_than_d2_01"
+    },
+    {
+      "id": "q_149",
+      "num": 149,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 149 (Case 1 - 1.3 - Ý 3/5 - Đợt 2 - K120). Ưu tiên lựa chọn thuốc nào trong giai đoạn hưng cảm hiện tại của bệnh nhân?",
+      "options": [
+        "A. Quetiapine hoặc Lithium",
+        "B. Thuốc chống trầm cảm SSRI đơn trị",
+        "C. An thần kinh",
+        "D. Liệu pháp ánh sáng"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Quetiapine hoặc Lithium",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo các hướng dẫn điều trị chuẩn (CANMAT/ISBD, NICE và Giáo trình ĐHYHN), điều trị đầu tay cho giai đoạn hưng cảm cấp ở rối loạn cảm xúc lưỡng cực là thuốc chỉnh khí sắc (Lithium, Valproate) hoặc thuốc chống loạn thần không điển hình thế hệ 2 có tác dụng chỉnh khí sắc (Quetiapine, Olanzapine, Risperidone, Aripiprazole), đơn trị hoặc phối hợp tùy mức độ nặng. Quetiapine và Lithium đều là lựa chọn ưu tiên hàng đầu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai và chống chỉ định vì thuốc chống trầm cảm SSRI đơn trị ở bệnh nhân lưỡng cực có nguy cơ làm nặng thêm cơn hưng cảm hoặc gây chuyển pha nhanh (rapid cycling); SSRI đơn trị đúng trong điều trị giai đoạn trầm cảm đơn cực hoặc rối loạn lo âu.\nC sai vì cách gọi 'an thần kinh' chung chung (thường ám chỉ nhóm chống loạn thần điển hình thế hệ 1 như Haloperidol, Chlorpromazine) nhiều tác dụng phụ ngoại tháp và nguy cơ đẩy bệnh nhân sang trầm cảm sau hưng cảm, chỉ dùng ngắn hạn kiểm soát kích động cấp chứ không phải lựa chọn tối ưu hàng đầu bằng Quetiapine/Lithium.\nD sai vì liệu pháp ánh sáng thậm chí có thể kích phát cơn hưng cảm; liệu pháp ánh sáng đúng trong điều trị trầm cảm theo mùa (Seasonal Affective Disorder) hoặc rối loạn nhịp sinh học giấc ngủ.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.3)",
+      "stem_id": "case_s38_tam_than_d2_01"
+    },
+    {
+      "id": "q_150",
+      "num": 150,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 150 (Case 1 - 1.4 - Ý 4/5 - Đợt 2 - K120). Yếu tố tiền sử gia đình (có người nhà mắc rối loạn cảm xúc lưỡng cực) có vai trò như thế nào trong trường hợp này?",
+      "options": [
+        "A. Nguy cơ cao nếu anh chị em ruột có bệnh lý rối loạn cảm xúc lưỡng cực",
+        "B. Không liên quan đến yếu tố di truyền",
+        "C. Chỉ do yếu tố môi trường quyết định",
+        "D. Chỉ có giá trị tiên lượng đáp ứng thuốc, không làm tăng nguy cơ mắc bệnh"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Nguy cơ cao nếu anh chị em ruột có bệnh lý rối loạn cảm xúc lưỡng cực",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nRối loạn cảm xúc lưỡng cực là một trong những rối loạn tâm thần có tính di truyền cao nhất (hệ số di truyền ước tính khoảng 60–85%). Nếu một người có người thân bậc một (cha mẹ, anh chị em ruột) mắc rối loạn cảm xúc lưỡng cực, nguy cơ mắc bệnh của họ tăng gấp 7–10 lần so với quần thể chung (khoảng 10–15%, và lên đến 40–70% ở cặp sinh đôi cùng trứng).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì rối loạn cảm xúc lưỡng cực có bằng chứng di truyền rất mạnh mẽ (đúng hơn với các rối loạn phản ứng thuần túy do sang chấn cấp tính như phản ứng stress cấp).\nC sai vì yếu tố môi trường (stress, thiếu ngủ, sử dụng chất) chỉ đóng vai trò thúc đẩy/khởi phát giai đoạn bệnh trên nền cơ địa di truyền sẵn có chứ không phải yếu tố duy nhất quyết định (yếu tố môi trường đóng vai trò chủ yếu trong rối loạn sự thích ứng hoặc PTSD).\nD sai vì tiền sử gia đình vừa làm tăng mạnh nguy cơ mắc bệnh, vừa gợi ý giá trị chẩn đoán phân biệt với trầm cảm đơn cực và định hướng đáp ứng thuốc (ví dụ đáp ứng tốt với Lithium nếu người thân đáp ứng tốt).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi chính tả ('trông trường hợp' -> 'trong trường hợp') và bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.4)",
+      "stem_id": "case_s38_tam_than_d2_01"
+    },
+    {
+      "id": "q_151",
+      "num": 151,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 151 (Case 1 - 1.5 - Ý 5/5 - Đợt 2 - K120). Nếu không được điều trị, bệnh nhân sẽ tiến triển như thế nào?",
+      "options": [
+        "A. Nguy cơ tự sát hoặc tái phát các giai đoạn",
+        "B. Có khả năng tự phục hồi hoàn toàn và không tái phát",
+        "C. Chỉ chuyển thành trầm cảm nhẹ rồi khỏi hẳn",
+        "D. Chuyển hẳn sang sa sút trí tuệ nguyên phát trong vài tuần"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Nguy cơ tự sát hoặc tái phát các giai đoạn",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nRối loạn cảm xúc lưỡng cực là bệnh lý mạn tính có tính chất chu kỳ, tái phát cao (trên 90% bệnh nhân có nhiều giai đoạn trong đời nếu không điều trị duy trì). Nếu không được điều trị, các giai đoạn hưng cảm và trầm cảm sẽ tái phát ngày càng dày hơn, làm suy giảm nặng chức năng xã hội - nghề nghiệp, tăng nguy cơ lạm dụng chất và đặc biệt là nguy cơ tự sát rất cao (tỷ lệ toan tự sát 25–50%, tự sát hoàn thành khoảng 10–15%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì dù một giai đoạn hưng cảm đơn lẻ có thể tự lui sau vài tháng, bản chất bệnh là tái phát mạn tính chứ không tự khỏi hẳn (tự phục hồi hoàn toàn không tái phát thường đúng với phản ứng stress cấp hoặc rối loạn sự thích ứng).\nC sai vì diễn tiến tự nhiên của rối loạn cảm xúc lưỡng cực không chỉ dừng ở trầm cảm nhẹ mà thường xen kẽ các giai đoạn trầm cảm nặng, hưng cảm hoặc hỗn hợp.\nD sai vì rối loạn cảm xúc lưỡng cực không chuyển thành sa sút trí tuệ nguyên phát trong vài tuần (suy giảm nhận thức cấp tính trong vài giờ - vài ngày đúng với mê sảng; sa sút trí tuệ tiến triển mạn tính nhiều tháng - nhiều năm).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C). Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.5)",
+      "stem_id": "case_s38_tam_than_d2_01"
+    },
+    {
+      "id": "q_152",
+      "num": 152,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 152 (Câu 2 - Đợt 2 - K120). Theo tiêu chuẩn ICD-10 (F32), cần tối thiểu bao nhiêu triệu chứng chủ yếu (đặc trưng) để chẩn đoán giai đoạn trầm cảm (mức độ nhẹ hoặc vừa)?",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "correct_idx": 1,
+      "ans": "B. 2",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F32), có 3 triệu chứng đặc trưng (chủ yếu) của giai đoạn trầm cảm: (1) khí sắc trầm, (2) mất quan tâm thích thú, và (3) giảm năng lượng dẫn đến tăng mệt mỏi và giảm hoạt động. Để chẩn đoán giai đoạn trầm cảm mức độ nhẹ (F32.0) hoặc vừa (F32.1), cần tối thiểu 2 trong 3 triệu chứng chủ yếu này (kèm ít nhất 2 triệu chứng phổ biến khác ở mức nhẹ, hoặc ít nhất 3–4 triệu chứng phổ biến ở mức vừa, kéo dài tối thiểu 2 tuần). Lưu ý: khác với ICD-10, tiêu chuẩn DSM-5 chỉ liệt kê 2 triệu chứng lõi (khí sắc trầm hoặc mất thích thú) và yêu cầu tối thiểu 1 trong 2 triệu chứng đó trong tổng số ít nhất 5 triệu chứng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai theo ICD-10 vì chỉ có 1 triệu chứng chủ yếu chưa đủ tiêu chuẩn chẩn đoán giai đoạn trầm cảm theo ICD-10 (con số 1 chỉ đúng khi hỏi theo tiêu chuẩn DSM-5: tối thiểu 1 trong 2 triệu chứng lõi).\nC sai vì 3 triệu chứng chủ yếu là yêu cầu bắt buộc cho giai đoạn trầm cảm nặng (F32.2/F32.3), không phải mức tối thiểu chung để chẩn đoán trầm cảm.\nD sai vì ICD-10 chỉ quy định tất cả 3 triệu chứng đặc trưng, không có 4 triệu chứng chủ yếu (số 4 là số triệu chứng phổ biến tối thiểu đi kèm trong trầm cảm nặng theo ICD-10).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nLàm rõ ngữ cảnh tiêu chuẩn ICD-10 (F32) trong câu dẫn để tránh nhầm lẫn với DSM-5 (vốn chỉ yêu cầu tối thiểu 1 trong 2 triệu chứng lõi). Giữ nguyên 4 phương án A, B, C, D. Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_153",
+      "num": 153,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 153 (Câu 3 - Đợt 2 - K120). Thuốc chống trầm cảm nhóm SSRIs có cơ chế tác dụng chính là gì?",
+      "options": [
+        "A. Ức chế enzym chuyển hóa serotonin",
+        "B. Ức chế tái hấp thu chọn lọc serotonin",
+        "C. Đối kháng trực tiếp thụ thể dopamine D2 sau synap",
+        "D. Tăng cường hoạt tính thụ thể GABA-A"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Ức chế tái hấp thu chọn lọc serotonin",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nSSRIs (Selective Serotonin Reuptake Inhibitors - thuốc ức chế tái hấp thu chọn lọc serotonin, như Fluoxetine, Sertraline, Paroxetine, Escitalopram) tác động bằng cách ức chế chọn lọc bơm vận chuyển tái hấp thu serotonin (SERT) tại màng trước synap. Nhờ đó, thuốc ngăn cản serotonin quay trở lại nơ-ron trước synap, làm tăng nồng độ serotonin trong khe synap và tăng cường dẫn truyền hệ serotonergic giúp cải thiện khí sắc và giảm lo âu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì ức chế enzym chuyển hóa serotonin (monoamine oxidase - MAO) là cơ chế đúng của nhóm thuốc chống trầm cảm ức chế MAO (MAOIs như Phenelzine, Moclobemide).\nC sai vì đối kháng thụ thể dopamine D2 sau synap là cơ chế đúng của các thuốc chống loạn thần (như Haloperidol, Risperidone).\nD sai vì tăng cường hoạt tính thụ thể GABA-A (tăng tần suất mở kênh Cl-) là cơ chế đúng của nhóm thuốc giải lo âu/gây ngủ Benzodiazepine (như Diazepam, Lorazepam).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi thuật ngữ nghiêm trọng trong phương án B của đề gốc (đề gốc ghi 'Tái hấp thu chọn lọc serotonin.' thiếu chữ 'Ức chế' làm đảo ngược hoàn toàn cơ chế dược lý -> sửa thành 'Ức chế tái hấp thu chọn lọc serotonin') và bổ sung 2 phương án C, D còn thiếu. Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)",
+      "is_trap": true,
+      "trap_note": "Sửa lỗi thuật ngữ nghiêm trọng trong phương án B của đề gốc (đề gốc ghi 'Tái hấp thu chọn lọc serotonin.' thiếu chữ 'Ức chế' làm đảo ngược hoàn toàn cơ chế dược lý -> sửa thành 'Ức chế tái hấp thu chọn lọc serotonin') và bổ sung 2 phương án C, D còn thiếu. Đáp án đúng giữ nguyên là B."
+    },
+    {
+      "id": "q_154",
+      "num": 154,
+      "part": "Phần V",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 154 (Câu 4 - Đợt 2 - K120). Theo ICD-10, tiêu chuẩn thời gian tối thiểu để chẩn đoán giai đoạn trầm cảm là bao lâu?",
+      "options": [
+        "A. 1 tuần",
+        "B. 2 tuần",
+        "C. 6 tháng",
+        "D. 3 tháng"
+      ],
+      "correct_idx": 1,
+      "ans": "B. 2 tuần",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo cả ICD-10 (F32) và DSM-5, các triệu chứng của giai đoạn trầm cảm phải tồn tại gần như suốt ngày, hầu hết các ngày trong khoảng thời gian tối thiểu là 2 tuần (ngoại trừ trường hợp triệu chứng khởi phát cực kỳ nặng nề và đột ngột theo ghi chú lâm sàng của ICD-10).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì thời gian tối thiểu 1 tuần là tiêu chuẩn đúng cho chẩn đoán giai đoạn hưng cảm (F30 theo ICD-10 và DSM-5; hoặc bất kỳ thời gian nào nếu phải nhập viện).\nC sai vì thời gian tối thiểu 6 tháng là tiêu chuẩn đúng cho chẩn đoán rối loạn lo âu lan tỏa (F41.1), ám ảnh sợ đặc hiệu (DSM-5) hoặc tâm thần phân liệt (theo DSM-5).\nD sai vì thời gian 3 tháng không phải mốc chẩn đoán giai đoạn trầm cảm (mốc 3 tháng dùng trong chẩn đoán ăn vô độ tâm thần theo DSM-5/ICD-10 hoặc đánh giá mất ngủ mạn tính).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 4)"
+    },
+    {
+      "id": "q_155",
+      "num": 155,
+      "part": "Phần V",
+      "topic": "Rối loạn stress",
+      "q": "Câu 155 (Câu 1 - Đợt 2 - K120). Stress ảnh hưởng đến những mặt nào của đời sống tâm lý?",
+      "options": [
+        "A. Hành vi",
+        "B. Cảm xúc",
+        "C. Nhận thức",
+        "D. Cả 3 mặt trên"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Cả 3 mặt trên",
+      "hint": "Gợi ý (Rối loạn stress): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nPhản ứng stress tác động toàn diện lên cả cơ thể (kích hoạt trục HPA và hệ giao cảm) và cả 3 lĩnh vực tâm lý: (1) Cảm xúc (lo âu, căng thẳng, dễ cáu gắt, buồn chán), (2) Nhận thức (giảm tập trung chú ý, suy nghĩ bi quan, khó ra quyết định, giảm trí nhớ tạm thời), và (3) Hành vi (rối loạn ăn uống, mất ngủ, thu mình, lạm dụng chất hoặc bùng nổ xung động).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì chưa đầy đủ, chỉ đề cập một khía cạnh (hành vi là biểu hiện nổi trội trong rối loạn hành vi hoặc lạm dụng chất ứng phó stress).\nB sai vì chưa đầy đủ, chỉ đề cập một khía cạnh (cảm xúc là biểu hiện trung tâm trong rối loạn cảm xúc hoặc rối loạn lo âu).\nC sai vì chưa đầy đủ, chỉ đề cập một khía cạnh (nhận thức là biểu hiện trung tâm trong rối loạn nhận thức).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn liên quan stress",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_156",
+      "num": 156,
+      "part": "Phần V",
+      "topic": "Rối loạn stress",
+      "q": "Câu 156 (Câu 2 - Đợt 2 - K120). Đâu KHÔNG phải là yếu tố căng thẳng (stressor) từ bên ngoài?",
+      "options": [
+        "A. Áp lực công việc",
+        "B. Áp lực xã hội",
+        "C. Tác nhân vật lý (nóng, lạnh,...)",
+        "D. Lo lắng, căng thẳng về sự kiện tương lai"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Lo lắng, căng thẳng về sự kiện tương lai",
+      "hint": "Gợi ý (Rối loạn stress): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nCác tác nhân gây stress (stressors) được chia thành yếu tố bên ngoài (ngoại sinh: môi trường vật lý, công việc, tài chính, gia đình, xã hội) và yếu tố bên trong (nội sinh: tính cách cầu toàn, suy nghĩ bi quan, tự tạo áp lực, lo lắng thái quá về các sự kiện chưa xảy ra trong tương lai). Do đó, 'lo lắng, căng thẳng về sự kiện tương lai' là yếu tố căng thẳng bên trong (tâm lý nội tại), không phải yếu tố từ bên ngoài.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì áp lực công việc (khối lượng việc, thời hạn, môi trường cơ quan) là yếu tố căng thẳng bên ngoài điển hình (đúng nếu hỏi ví dụ về stressor ngoại sinh nghề nghiệp).\nB sai vì áp lực xã hội (kỳ vọng cộng đồng, xung đột quan hệ, khó khăn kinh tế - xã hội) là yếu tố căng thẳng từ bên ngoài (đúng nếu hỏi stressor ngoại sinh xã hội).\nC sai vì các tác nhân vật lý (nhiệt độ nóng/lạnh cực đoan, tiếng ồn, ô nhiễm, ánh sáng quá mức) là yếu tố căng thẳng bên ngoài thuộc môi trường tự nhiên (đúng nếu hỏi stressor vật lý).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn liên quan stress",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_157",
+      "num": 157,
+      "part": "Phần V",
+      "topic": "Rối loạn stress",
+      "q": "Câu 157 (Case 3 - 1.1 - Ý 1/2 - Đợt 2 - K120). Nhóm triệu chứng ĐẶC TRƯNG ở bệnh nhân này là gì?",
+      "options": [
+        "A. Lo âu đơn thuần",
+        "B. Trầm cảm đơn thuần",
+        "C. Lo âu + trầm cảm",
+        "D. Hoang tưởng và ảo giác"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Lo âu + trầm cảm",
+      "hint": "Gợi ý (Rối loạn stress): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh cảnh lâm sàng thể hiện đồng thời và rõ rệt cả hai nhóm triệu chứng: nhóm triệu chứng lo âu (căng thẳng, lo lắng, bồn chồn khi nhận nhiệm vụ) và nhóm triệu chứng trầm cảm (chán nản, mệt mỏi nhiều, mất ngủ), khởi phát sau sự kiện thay đổi môi trường làm việc nhiều áp lực trên nền nhân cách cầu toàn, dễ tổn thương.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì bỏ sót các triệu chứng trầm cảm rõ rệt của bệnh nhân là chán nản và mệt mỏi nhiều (đúng khi bệnh nhân chỉ có hồi hộp, lo âu, bồn chồn, sợ hãi mà không có khí sắc trầm).\nB sai vì bỏ sót các triệu chứng lo âu nổi bật là căng thẳng, lo lắng, bồn chồn khi được giao việc (đúng trong giai đoạn trầm cảm thuần túy không kèm lo âu nổi trội).\nD sai vì bệnh nhân không có bất kỳ triệu chứng loạn thần nào như hoang tưởng hay ảo giác (đúng trong tâm thần phân liệt hoặc rối loạn loạn thần cấp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi thiếu chữ ('Bệnh nữ' -> 'Bệnh nhân nữ'), chuẩn hóa ký hiệu phương án (a, b, c -> A, B, C) và bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn liên quan stress",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 3 - 1.1)",
+      "stem_id": "case_s38_tam_than_d2_02"
+    },
+    {
+      "id": "q_158",
+      "num": 158,
+      "part": "Phần V",
+      "topic": "Rối loạn stress",
+      "q": "Câu 158 (Case 3 - 1.2 - Ý 2/2 - Đợt 2 - K120). Chẩn đoán phù hợp nhất cho bệnh nhân này theo ICD-10 là gì?",
+      "options": [
+        "A. Phản ứng stress cấp",
+        "B. Rối loạn sự thích ứng với phản ứng hỗn hợp lo âu - trầm cảm",
+        "C. Rối loạn lo âu lan tỏa",
+        "D. Rối loạn hỗn hợp lo âu và trầm cảm"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Rối loạn sự thích ứng với phản ứng hỗn hợp lo âu - trầm cảm",
+      "hint": "Gợi ý (Rối loạn stress): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F43.22), rối loạn sự thích ứng với phản ứng hỗn hợp lo âu và trầm cảm được chẩn đoán khi triệu chứng lo âu và trầm cảm cùng xuất hiện nổi bật (nhưng không đủ tiêu chuẩn nặng của một giai đoạn trầm cảm hay rối loạn lo âu đặc hiệu), khởi phát rõ ràng trong vòng 1 tháng sau một sự kiện thay đổi lớn trong cuộc sống hoặc tác nhân gây stress xác định (chuyển sang công ty mới, áp lực công việc cao) trên nền nhân cách dễ tổn thương (mềm yếu, cầu toàn).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì phản ứng stress cấp (F43.0) xuất hiện ngay lập tức (trong vài phút đến vài giờ) sau một sang chấn cực kỳ trầm trọng (tai nạn thảm khốc, bạo lực) và thường thoái lui nhanh trong vòng vài giờ đến 2–3 ngày.\nC sai vì rối loạn lo âu lan tỏa (F41.1) đòi hỏi lo âu dai dẳng, tản mạn về nhiều vấn đề kéo dài ít nhất 6 tháng và không gắn trực tiếp với một sự kiện thay đổi môi trường đơn lẻ.\nD sai vì rối loạn hỗn hợp lo âu và trầm cảm (F41.2) dùng khi có cả triệu chứng lo âu và trầm cảm mức độ nhẹ không đủ tiêu chuẩn chẩn đoán riêng lẻ VÀ không có mối liên hệ nhân quả trực tiếp với một sự kiện gây stress hay thay đổi hoàn cảnh rõ ràng như ca bệnh này.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi thiếu chữ ('Bệnh nữ' -> 'Bệnh nhân nữ') và chuẩn hóa ký hiệu phương án (a, b, c, d -> A, B, C, D). Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn liên quan stress",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 3 - 1.2)",
+      "stem_id": "case_s38_tam_than_d2_02"
+    },
+    {
+      "id": "q_159",
+      "num": 159,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 159 (Case 1 - 1.1 - Ý 1/3 - Đợt 2 - K120). Triệu chứng nổi bật ở bệnh nhân này là gì?",
+      "options": [
+        "A. Ảo thanh giả + tư duy vang thành tiếng",
+        "B. Ảo thanh giả + tư duy bị đánh cắp",
+        "C. Ảo thanh thật + tư duy vang thành tiếng",
+        "D. Ảo thanh thật + tư duy bị đánh cắp"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Ảo thanh giả + tư duy vang thành tiếng",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong Giáo trình Tâm thần học ĐHYHN, tổ hợp triệu chứng kinh điển của tâm thần phân liệt (thuộc hội chứng tâm thần tự động Kandinsky-Clérambault và triệu chứng hạng nhất của Kurt Schneider) là ảo thanh giả kết hợp với tư duy vang thành tiếng / tư duy phát thanh (bệnh nhân cảm nhận suy nghĩ/tiếng nói của mình vang lên và phát ra ngoài cho người khác nghe thấy). Ảo thanh giả xuất phát từ không gian chủ quan (trong đầu/tâm trí) kèm cảm giác bị chi phối từ bên ngoài, rất đặc hiệu cho tâm thần phân liệt.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì ca bệnh mô tả tiếng nói/suy nghĩ phát ra cho mọi người nghe thấy (tư duy vang thành tiếng/phát thanh), không phải cảm giác ý nghĩ bị hút mất/lấy đi đột ngột khỏi đầu (tư duy bị đánh cắp đúng khi bệnh nhân thấy dòng suy nghĩ đột ngột trống rỗng do thế lực khác lấy mất).\nC sai trong ngữ cảnh hội chứng tâm thần tự động điển hình của đề thi ĐHYHN, vì ảo thanh thật phát xuất từ không gian khách quan (qua tai, có vị trí rõ bên ngoài như từ cửa sổ/phòng bên) thường gặp trong rối loạn loạn thần thực tổn, sảng rượu hoặc ảo giác rượu cấp hơn là bộ đôi kinh điển với tư duy vang thành tiếng.\nD sai vì sai cả hai thành phần so với hội chứng đặc trưng của ca bệnh (ảo thanh thật thiên về loạn thần thực tổn/do chất; tư duy bị đánh cắp là triệu chứng bệnh nhân tin rằng ý nghĩ bị rút ra khỏi đầu).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.1)",
+      "stem_id": "case_s38_tam_than_d2_03"
+    },
+    {
+      "id": "q_160",
+      "num": 160,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 160 (Case 1 - 1.2 - Ý 2/3 - Đợt 2 - K120). Chẩn đoán phù hợp nhất theo ICD-10 là gì?",
+      "options": [
+        "A. Tâm thần phân liệt thể thanh xuân",
+        "B. Chưa đủ tiêu chuẩn để chẩn đoán",
+        "C. Tâm thần phân liệt thể paranoid",
+        "D. Rối loạn loạn thần cấp và nhất thời"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Tâm thần phân liệt thể paranoid",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F20), chẩn đoán tâm thần phân liệt yêu cầu có ít nhất 1 triệu chứng rất rõ thuộc nhóm (a)–(d) (triệu chứng hạng nhất của Schneider như tư duy vang thành tiếng, tư duy phát thanh, ảo thanh bình phẩm/đối thoại, hoang tưởng bị kiểm soát...) tồn tại rõ rệt trong thời gian tối thiểu 1 tháng. Bệnh nhân 25 tuổi có ảo thanh và tư duy vang thành tiếng kéo dài đủ 1 tháng, với các triệu chứng dương tính (ảo giác, hoang tưởng) chiếm ưu thế rõ rệt nên chẩn đoán phù hợp nhất là Tâm thần phân liệt thể paranoid (F20.0).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì tâm thần phân liệt thể thanh xuân (F20.1) khởi phát sớm (15–25 tuổi) nhưng nổi bật là rối loạn cảm xúc hời hợt/không thích hợp, hành vi lố lăng, vô trách nhiệm, tư duy rời rạc, còn hoang tưởng và ảo giác chỉ thoáng qua, rời rạc.\nB sai vì theo ICD-10 thời gian 1 tháng kèm triệu chứng hạng nhất của Schneider đã hoàn toàn đủ tiêu chuẩn chẩn đoán tâm thần phân liệt (lưu ý: chỉ đúng nếu áp dụng tiêu chuẩn DSM-5 vốn yêu cầu tổng thời gian tối thiểu 6 tháng, khi đó mới chẩn đoán rối loạn dạng phân liệt).\nD sai vì rối loạn loạn thần cấp và nhất thời (F23) khởi phát cấp tính (trong vòng 2 tuần) và thường thoái lui hoàn toàn trong vòng dưới 1 tháng (hoặc dưới 3 tháng tùy thể), không kéo dài ổn định với triệu chứng hạng nhất đủ 1 tháng như ca bệnh này.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C). Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.2)",
+      "stem_id": "case_s38_tam_than_d2_03"
+    },
+    {
+      "id": "q_161",
+      "num": 161,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 161 (Case 1 - 1.3 - Ý 3/3 - Đợt 2 - K120). Thuốc nào sau đây phù hợp để điều trị cho bệnh nhân?",
+      "options": [
+        "A. Diazepam",
+        "B. Risperidone",
+        "C. Carbamazepine",
+        "D. Lithium"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Risperidone",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nRisperidone là thuốc chống loạn thần không điển hình (thế hệ 2), cơ chế đối kháng thụ thể serotonin 5-HT2A và dopamine D2, là lựa chọn đầu tay trong điều trị tâm thần phân liệt giai đoạn đầu. Thuốc có hiệu quả cao đối với các triệu chứng dương tính (ảo thanh, hoang tưởng, tư duy vang thành tiếng) và ít gây tác dụng phụ ngoại tháp hơn thuốc chống loạn thần điển hình ở liều điều trị chuẩn.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì Diazepam thuộc nhóm Benzodiazepine, chỉ có tác dụng giải lo âu, an dịu, chống co giật, không điều trị được căn nguyên triệu chứng loạn thần (đúng khi xử trí lo âu cấp, kích động ngắn hạn, hội chứng cai rượu hoặc co giật).\nC sai vì Carbamazepine là thuốc chống động kinh/chỉnh khí sắc, không phải thuốc điều trị chính cho tâm thần phân liệt (đúng trong động kinh cục bộ, đau dây thần kinh V hoặc rối loạn cảm xúc lưỡng cực).\nD sai vì Lithium là thuốc chỉnh khí sắc đặc hiệu cho rối loạn cảm xúc lưỡng cực, không có tác dụng chống loạn thần nguyên phát trong tâm thần phân liệt (đúng trong điều trị và dự phòng rối loạn cảm xúc lưỡng cực).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C). Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.3)",
+      "stem_id": "case_s38_tam_than_d2_03"
+    },
+    {
+      "id": "q_162",
+      "num": 162,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 162 (Câu 2 - Đợt 2 - K120). Trong phân loại lâm sàng của hội chứng căng trương lực (gồm 3 thể: bất động, kích động và ác tính), thể nào nguy hiểm nhất, kèm sốt cao, rối loạn thần kinh thực vật nặng và đe dọa trực tiếp đến tính mạng?",
+      "options": [
+        "A. Bất động",
+        "B. Ác tính",
+        "C. Cấp tính",
+        "D. Mạn tính"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Ác tính",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nHội chứng căng trương lực (Catatonia) trên lâm sàng được phân thành 3 thể kinh điển: (1) thể bất động/sững sờ (retarded/stuporous catatonia), (2) thể kích động (excited catatonia), và (3) thể ác tính (malignant catatonia). Trong đó, căng trương lực ác tính là tình trạng cấp cứu tâm thần - nội khoa đe dọa tính mạng với biểu hiện cứng đờ cơ nặng, sốt cao, rối loạn thần kinh thực vật nặng (mạch nhanh, huyết áp dao động, vã mồ hôi), tăng men cơ CK, có thể dẫn đến tiêu cơ vân và tử vong nếu không xử trí kịp thời bằng Lorazepam liều cao hoặc sốc điện (ECT).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì thể bất động (sững sờ căng trương lực) đặc trưng bởi bất động, không nói (mutism), nhìn chằm chằm, uốn sáp, chống đối, là thể thường gặp nhất nhưng không có sốt cao và rối loạn thực vật cấp tính đe dọa tính mạng ngay lập tức như thể ác tính (đúng nếu hỏi thể lâm sàng phổ biến nhất của căng trương lực).\nC sai vì 'cấp tính' là cách mô tả diễn tiến thời gian khởi phát, không phải tên một thể phân loại lâm sàng kinh điển của căng trương lực (đúng khi mô tả tốc độ khởi phát của rối loạn loạn thần cấp).\nD sai vì 'mạn tính' chỉ thời gian kéo dài của bệnh lý nền, không phải tên một thể lâm sàng trong bộ ba phân loại căng trương lực (đúng khi phân loại diễn tiến bệnh lý kéo dài như tâm thần phân liệt mạn tính).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nHiệu đính câu dẫn chưa rõ nghĩa của đề gốc ('Căng trương lực phân loại:' khiến cả A. Bất động và B. Ác tính đều là các thể hợp lệ trong phân loại 3 thể kinh điển Bất động - Kích động - Ác tính) thành câu hỏi đơn trị về thể lâm sàng nguy hiểm nhất đe dọa tính mạng. Đáp án đúng xác định rõ là B (Ác tính).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_163",
+      "num": 163,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 163 (Câu 3 - Đợt 2 - K120). Đặc điểm của tính thiếu hòa hợp (tính phân liệt) trong các triệu chứng tâm thần phân liệt bao gồm tất cả các biểu hiện sau, TRỪ:",
+      "options": [
+        "A. Cảm xúc hai chiều, trái ngược",
+        "B. Ngôn ngữ khó hiểu",
+        "C. Cảm xúc vui vẻ, hành động phù hợp với hoàn cảnh",
+        "D. Hành vi xung động hai chiều trái ngược, lố lăng"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Cảm xúc vui vẻ, hành động phù hợp với hoàn cảnh",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTính thiếu hòa hợp (tính phân liệt - dissociation) là đặc trưng cơ bản của tâm thần phân liệt theo trường phái kinh điển (Bleuler và Giáo trình ĐHYHN), thể hiện sự mất thống nhất giữa tư duy, cảm xúc và hành vi, cũng như mâu thuẫn nội tại ngay trong từng mặt hoạt động tâm thần (cảm xúc hai chiều, hành vi xung động trái ngược, ngôn ngữ khó hiểu/tư duy rời rạc). 'Cảm xúc vui vẻ, hành động phù hợp với hoàn cảnh' biểu hiện sự hài hòa bình thường giữa cảm xúc, hành vi và thực tại, hoàn toàn trái ngược với tính thiếu hòa hợp.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai (vì đúng là biểu hiện tính thiếu hòa hợp) do bệnh nhân có thể vừa yêu vừa ghét cùng một đối tượng ở cùng một thời điểm, hoặc cười cợt khi kể chuyện đau buồn (đúng nếu hỏi biểu hiện cảm xúc trong tính phân liệt).\nB sai (vì đúng là biểu hiện tính thiếu hòa hợp) do rối loạn liên tưởng làm ngôn ngữ trở nên rời rạc, khó hiểu, sáng tạo từ mới hoặc 'ngôn ngữ hỗn độn' (đúng nếu hỏi rối loạn ngôn ngữ/tư duy trong TTPL).\nD sai (vì đúng là biểu hiện tính thiếu hòa hợp) do hành vi xung động hai chiều (vừa định làm vừa ngăn lại), lố lăng, kỳ dị là đặc trưng rõ của tâm thần phân liệt, nhất là thể thanh xuân và căng trương lực.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)"
+    },
+    {
+      "id": "q_164",
+      "num": 164,
+      "part": "Phần V",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 164 (Câu 4 - Đợt 2 - K120). Chất dẫn truyền thần kinh Glutamate có bản chất tác dụng là gì trong hệ thần kinh trung ương?",
+      "options": [
+        "A. Chất kích thích",
+        "B. Chất ức chế",
+        "C. Chất đảo ngược",
+        "D. Cả A và C"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Chất kích thích",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nGlutamate là chất dẫn truyền thần kinh kích thích (excitatory neurotransmitter) chủ yếu và phong phú nhất của hệ thần kinh trung ương, tác động lên các thụ thể ionotropic (NMDA, AMPA, Kainate) và metabotropic. Glutamate đóng vai trò then chốt trong học tập, trí nhớ (cơ chế LTP) và liên quan mật thiết đến giả thuyết giảm chức năng thụ thể NMDA trong sinh bệnh học tâm thần phân liệt.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì chất dẫn truyền thần kinh ức chế chủ yếu ở não là GABA (acid gamma-aminobutyric) và ở tủy sống là Glycine (đúng nếu câu hỏi hỏi về GABA hoặc Glycine).\nC sai vì trong sinh lý thần kinh không có nhóm phân loại 'chất dẫn truyền đảo ngược' (khái niệm 'chất chủ vận đảo ngược' - inverse agonist chỉ dùng trong dược lý thụ thể).\nD sai vì C không đúng.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 4)"
+    },
+    {
+      "id": "q_165",
+      "num": 165,
+      "part": "Phần V",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 165 (Case 1 - 1.1 - Ý 1/2 - Đợt 2 - K120). Chẩn đoán phù hợp nhất cho trẻ này là gì?",
+      "options": [
+        "A. Rối loạn cư xử",
+        "B. Rối loạn bướng bỉnh chống đối",
+        "C. Rối loạn sự thích ứng",
+        "D. Rối loạn bùng phát từng giai đoạn"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Rối loạn cư xử",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F91) và DSM-5, Rối loạn cư xử (Conduct Disorder) đặc trưng bởi kiểu hành vi lặp đi lặp lại và dai dẳng vi phạm quyền cơ bản của người khác hoặc các chuẩn mực xã hội phù hợp lứa tuổi, thuộc 4 nhóm hành vi: (1) xâm kích người/động vật (gây gổ, bắt nạt bạn), (2) phá hoại tài sản (đốt sách, cố ý gây cháy), (3) lừa dối/trộm cắp, và (4) vi phạm nghiêm trọng nội quy (trốn học trước 13 tuổi). Trẻ 8 tuổi này hội đủ các hành vi đặc trưng điển hình của Rối loạn cư xử.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì rối loạn bướng bỉnh chống đối (ODD - F91.3) chỉ biểu hiện bằng cãi lời, thách thức, cáu kỉnh với người có thẩm quyền mà KHÔNG có các hành vi xâm kích nghiêm trọng, phá hoại tài sản (đốt sách) hay vi phạm luật lệ nặng (trốn học).\nC sai vì trong câu hỏi này chưa có yếu tố sang chấn/thay đổi hoàn cảnh mới xảy ra để giải thích các hành vi vi phạm nghiêm trọng này (đúng khi triệu chứng khởi phát trong vòng 1–3 tháng sau một biến cố như chuyển nhà, cha mẹ ly hôn).\nD sai vì rối loạn bùng phát từng giai đoạn (Intermittent Explosive Disorder) đặc trưng bởi các cơn bùng nổ tức giận xung động, không có chủ đích trước và không có các hành vi có tính toán/vi phạm nội quy như trốn học thường xuyên.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn hành vi - Tâm thần trẻ em và thanh thiếu niên",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.1)",
+      "stem_id": "case_s38_tam_than_d2_04"
+    },
+    {
+      "id": "q_166",
+      "num": 166,
+      "part": "Phần V",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 166 (Case 1 - 1.2 - Ý 2/2 - Đợt 2 - K120). Nếu các hành vi này mới xuất hiện sau khi bố mẹ trẻ chuyển nhà, cần chẩn đoán phân biệt với rối loạn nào nhất?",
+      "options": [
+        "A. Rối loạn lo âu",
+        "B. Trầm cảm",
+        "C. Rối loạn sự thích ứng",
+        "D. Rối loạn bùng phát từng giai đoạn"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Rối loạn sự thích ứng",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nChuyển nhà và thay đổi trường lớp là một sự kiện gây stress tâm lý - xã hội rõ rệt đối với trẻ em. Theo ICD-10 (F43.24 - Rối loạn sự thích ứng với rối loạn chủ yếu về hành vi), trẻ có thể phản ứng với sự thay đổi môi trường bằng các hành vi chống đối, gây gổ, trốn học trong vòng 1 tháng (theo ICD-10) hoặc 3 tháng (theo DSM-5) sau sang chấn và thường thoái lui khi trẻ thích nghi được. Do đó, cần chẩn đoán phân biệt hàng đầu với Rối loạn sự thích ứng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì rối loạn lo âu ở trẻ em (như lo âu chia ly) thường biểu hiện sợ đi học, bám bố mẹ, than phiền đau bụng/đau đầu hơn là hành vi gây gổ, bắt nạt bạn và đốt sách.\nB sai vì trầm cảm ở trẻ em dù có thể biểu hiện cáu kỉnh, nhưng triệu chứng lõi vẫn là khí sắc trầm/cáu kỉnh kéo dài, mất hứng thú, rối loạn ăn ngủ chứ không chỉ nổi bật bằng hành vi phá hoại và trốn học khởi phát ngay sau chuyển nhà.\nD sai vì rối loạn bùng phát từng giai đoạn không đòi hỏi yếu tố khởi phát trực tiếp là một biến cố thay đổi môi trường sống như chuyển nhà (đúng khi trẻ có các cơn nổi nóng bộc phát mất kiểm soát không tương xứng với kích thích nhỏ).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn hành vi - Tâm thần trẻ em và thanh thiếu niên",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.2)",
+      "stem_id": "case_s38_tam_than_d2_04"
+    },
+    {
+      "id": "q_167",
+      "num": 167,
+      "part": "Phần V",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 167 (Câu 2 - Đợt 2 - K120). Câu nào sau đây đúng về rối loạn bướng bỉnh chống đối (Oppositional Defiant Disorder - ODD)?",
+      "options": [
+        "A. Trẻ thường xuyên cãi lời cha mẹ",
+        "B. Chỉ chẩn đoán với trẻ dưới 10 tuổi",
+        "C. Không cần điều trị, bệnh luôn tự khỏi hoàn toàn",
+        "D. Luôn kèm theo hành vi phá hoại tài sản nghiêm trọng và ngược đãi động vật"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Trẻ thường xuyên cãi lời cha mẹ",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F91.3) và DSM-5, rối loạn bướng bỉnh chống đối (ODD) đặc trưng bởi kiểu khí sắc giận dữ/cáu kỉnh, hành vi tranh cãi/thách thức và thái độ thù hằn kéo dài ít nhất 6 tháng. Biểu hiện cốt lõi và thường gặp nhất là trẻ thường xuyên tranh cãi, cãi lời, cố tình không tuân theo yêu cầu hoặc quy tắc của cha mẹ, thầy cô và người có thẩm quyền.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì dù ODD thường khởi phát ở tuổi mẫu giáo hoặc tiểu học (thường gặp nhất trước 9–10 tuổi theo ICD-10), bệnh vẫn có thể được chẩn đoán ở trẻ lớn hơn và vị thành niên (không giới hạn tuyệt đối chỉ dưới 10 tuổi).\nC sai vì nếu không được can thiệp tâm lý - hành vi và huấn luyện kỹ năng làm cha mẹ kịp thời, một tỷ lệ đáng kể trẻ ODD có nguy cơ tiến triển nặng hơn thành Rối loạn cư xử, lạm dụng chất hoặc rối loạn cảm xúc/lo âu ở tuổi trưởng thành.\nD sai vì hành vi phá hoại tài sản nghiêm trọng và ngược đãi động vật là đặc trưng đúng của Rối loạn cư xử (Conduct Disorder), không phải tiêu chuẩn của ODD.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C). Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn hành vi - Tâm thần trẻ em và thanh thiếu niên",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_168",
+      "num": 168,
+      "part": "Phần V",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 168 (Câu 3 - Đợt 2 - K120). Khi một trẻ có biểu hiện giảm tập trung chú ý trong lúc học bài ở trường, nhận định nào sau đây hợp lý nhất?",
+      "options": [
+        "A. Chắc chắn là do trẻ giao tiếp kém",
+        "B. Có thể là do rối loạn tăng động giảm chú ý (rối loạn chú ý)",
+        "C. Chắc chắn là do trẻ cố tình chống đối người lớn",
+        "D. Chắc chắn là biểu hiện đặc hiệu của rối loạn phổ tự kỷ"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Có thể là do rối loạn tăng động giảm chú ý (rối loạn chú ý)",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nGiảm khả năng duy trì sự chú ý khi học tập, dễ xao nhãng, hay mắc lỗi bất cẩn, không hoàn thành bài tập là triệu chứng cốt lõi của Rối loạn tăng động giảm chú ý (ADHD - đặc biệt thể giảm chú ý chiếm ưu thế theo DSM-5 / F90 theo ICD-10). Tuy nhiên, để chẩn đoán xác định cần đánh giá toàn diện các triệu chứng xuất hiện ở từ 2 môi trường trở lên (nhà và trường) và loại trừ các nguyên nhân khác (lo âu, thiếu ngủ, giảm thính lực/thị lực), nên nhận định 'Có thể là do rối loạn tăng động giảm chú ý' là chính xác nhất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì giao tiếp kém không phải nguyên nhân trực tiếp gây giảm tập trung chú ý (giao tiếp kém nổi bật trong rối loạn giao tiếp xã hội, rối loạn phổ tự kỷ hoặc lo âu xã hội).\nC sai vì quy kết trẻ giảm chú ý là cố tình chống đối người lớn là sai lầm lâm sàng thường gặp; hành vi chống đối có chủ đích đúng hơn trong rối loạn bướng bỉnh chống đối (ODD).\nD sai vì giảm chú ý ở lớp học không đặc hiệu cho rối loạn phổ tự kỷ (tự kỷ đặc trưng bởi khiếm khuyết giao tiếp - tương tác xã hội và hành vi, sở thích hạn hẹp lặp lại).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nLàm rõ thuật ngữ chuyên môn ở phương án B ('rối loạn chú ý' -> 'rối loạn tăng động giảm chú ý (rối loạn chú ý)') và bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn hành vi - Tâm thần trẻ em và thanh thiếu niên",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)"
+    },
+    {
+      "id": "q_169",
+      "num": 169,
+      "part": "Phần V",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 169 (Câu 4 - Đợt 2 - K120). Các liệu pháp tâm lý được áp dụng cho trẻ rối loạn hành vi bao gồm:",
+      "options": [
+        "A. Liệu pháp gia đình",
+        "B. Liệu pháp nhóm",
+        "C. Liệu pháp nhận thức hành vi (CBT)",
+        "D. Tất cả các liệu pháp trên"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Tất cả các liệu pháp trên",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nĐiều trị rối loạn hành vi ở trẻ em và thanh thiếu niên (như ODD, rối loạn cư xử) ưu tiên hàng đầu các can thiệp tâm lý - xã hội đa mô thức: (1) Liệu pháp gia đình và đào tạo kỹ năng quản lý hành vi cho cha mẹ (PMT) để thiết lập kỷ luật tích cực, nhất quán; (2) Liệu pháp nhận thức hành vi (CBT) giúp trẻ kiểm soát cơn giận và giải quyết vấn đề; (3) Liệu pháp nhóm giúp trẻ rèn luyện kỹ năng xã hội và giao tiếp phù hợp với bạn đồng trang lứa.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì chưa đầy đủ; liệu pháp gia đình đặc biệt hiệu quả ở trẻ nhỏ nhưng cần phối hợp với các liệu pháp cá nhân và xã hội khác.\nB sai vì chưa đầy đủ; liệu pháp nhóm rèn kỹ năng xã hội là một phần bổ trợ (lưu ý tránh gom nhóm trẻ rối loạn cư xử nặng thiếu kiểm soát vì nguy cơ 'lây nhiễm hành vi lệch chuẩn').\nC sai vì chưa đầy đủ; CBT hiệu quả rõ ở trẻ lớn và thanh thiếu niên để kiểm soát xung động nhưng cần kết hợp chặt chẽ với can thiệp gia đình.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn hành vi - Tâm thần trẻ em và thanh thiếu niên",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 4)"
+    },
+    {
+      "id": "q_170",
+      "num": 170,
+      "part": "Phần V",
+      "topic": "Rối loạn giấc ngủ",
+      "q": "Câu 170 (Câu 1 - Đợt 2 - K120). Triệu chứng lâm sàng đặc trưng của bệnh ngủ rũ (Narcolepsy) là gì?",
+      "options": [
+        "A. Ngủ nhiều kéo dài trong ngày nhưng không có cơn ngủ đột ngột",
+        "B. Ngủ ít hơn bình thường vào ban đêm",
+        "C. Buồn ngủ quá mức trong ngày + Các cơn ngủ đột ngột",
+        "D. Mất ngủ kéo dài kèm cơn hoảng loạn vào ban đêm"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Buồn ngủ quá mức trong ngày + Các cơn ngủ đột ngột",
+      "hint": "Gợi ý (Rối loạn giấc ngủ): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh ngủ rũ (Narcolepsy - G47.4 theo ICD-10) liên quan đến thiếu hụt neuropeptide orexin/hypocretin ở vùng hạ đồi bên, biểu hiện bằng tứ chứng kinh điển: (1) buồn ngủ quá mức ban ngày kèm các cơn ngủ đột ngột không cưỡng lại được (sleep attacks), (2) cơn mất trương lực cơ đột ngột khi xúc động mạnh (cataplexy), (3) bóng đè (sleep paralysis), và (4) ảo giác lúc thiu thiu ngủ hoặc lúc mới thức dậy (hypnagogic/hypnopompic hallucinations).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì ngủ nhiều kéo dài ban ngày không có cơn ngủ đột ngột hay xâm nhập giấc ngủ REM là đặc điểm đúng của rối loạn ngủ nhiều vô căn (Idiopathic Hypersomnia).\nB sai vì ngủ ít hơn bình thường là biểu hiện đúng của rối loạn mất ngủ (Insomnia) hoặc giảm nhu cầu ngủ trong giai đoạn hưng cảm.\nD sai vì mất ngủ kèm cơn hoảng loạn về đêm đúng trong rối loạn hoảng sợ (Panic Disorder) có cơn hoảng loạn về đêm hoặc rối loạn ác mộng/hoảng sợ khi ngủ (Sleep Terrors).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nBổ sung phương án D còn thiếu trong đề gốc (đề gốc chỉ có 3 phương án A, B, C). Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn giấc ngủ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_171",
+      "num": 171,
+      "part": "Phần V",
+      "topic": "Rối loạn giấc ngủ",
+      "q": "Câu 171 (Câu 2 - Đợt 2 - K120). Nguyên nhân hay gặp nhất của rối loạn giấc ngủ (đặc biệt là mất ngủ) trên lâm sàng là gì?",
+      "options": [
+        "A. Do thiếu hoạt động thể thao",
+        "B. Do căng thẳng, stress",
+        "C. Do sử dụng chất",
+        "D. Do bệnh lý cơ thể"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Do căng thẳng, stress",
+      "hint": "Gợi ý (Rối loạn giấc ngủ): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nCăng thẳng tâm lý và stress là nguyên nhân khởi phát và duy trì phổ biến nhất của rối loạn giấc ngủ (nhất là mất ngủ cấp và mạn tính). Stress kích hoạt quá mức trục hạ đồi - tuyến yên - thượng thận (HPA) và hệ thần kinh giao cảm, làm tăng cortisol và trạng thái tăng cảnh giác (hyperarousal), dẫn đến khó vào giấc, ngủ chập chờn và thức giấc sớm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì thiếu vận động thể chất chỉ là yếu tố góp phần làm giảm chất lượng giấc ngủ và vệ sinh giấc ngủ kém, không phải nguyên nhân hàng đầu.\nC sai vì sử dụng chất (caffeine, rượu, nicotine, chất kích thích) là nguyên nhân quan trọng thứ phát nhưng ít phổ biến hơn nguyên nhân tâm lý - stress trong cộng đồng nói chung (đúng trong rối loạn giấc ngủ do chất).\nD sai vì bệnh lý cơ thể (đau mạn tính, cường giáp, suy tim, ngưng thở khi ngủ tắc nghẽn) là nhóm nguyên nhân thực thể thường gặp ở người cao tuổi hoặc bệnh nhân nội khoa, không phải nguyên nhân hay gặp nhất ở quần thể chung.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn giấc ngủ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_172",
+      "num": 172,
+      "part": "Phần V",
+      "topic": "Rối loạn giấc ngủ",
+      "q": "Câu 172 (Câu 3 - Đợt 2 - K120). Chẩn đoán xác định và đánh giá khách quan các rối loạn giấc ngủ dựa vào phương pháp nào sau đây?",
+      "options": [
+        "A. Chụp MRI não",
+        "B. Điện não đồ (EEG) thường quy",
+        "C. Nhật ký giấc ngủ và đa ký giấc ngủ (Polysomnography)",
+        "D. Xét nghiệm máu"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Nhật ký giấc ngủ và đa ký giấc ngủ (Polysomnography)",
+      "hint": "Gợi ý (Rối loạn giấc ngủ): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nĐánh giá rối loạn giấc ngủ dựa vào khai thác lâm sàng kết hợp nhật ký giấc ngủ (sleep diary - theo dõi thói quen, thời gian ngủ - thức trong 1–2 tuần) và đa ký giấc ngủ (Polysomnography - PSG) là tiêu chuẩn vàng khách quan giúp ghi đồng thời điện não đồ, điện nhãn đồ, điện cơ cằm/chi, nhịp tim, hô hấp và bão hòa oxy trong suốt giấc ngủ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì chụp MRI sọ não chỉ dùng khi nghi ngờ tổn thương cấu trúc não gây rối loạn giấc ngủ thứ phát (u vùng hạ đồi, đột quỵ thân não), không phải công cụ chẩn đoán thường quy rối loạn giấc ngủ.\nB sai vì điện não đồ (EEG) thường quy ban ngày chủ yếu dùng để chẩn đoán động kinh, không ghi nhận đầy đủ các giai đoạn giấc ngủ và thông số hô hấp - vận động ban đêm như PSG.\nD sai vì xét nghiệm máu chỉ hỗ trợ loại trừ nguyên nhân nội khoa thứ phát (như cường giáp qua TSH, thiếu sắt/ferritin trong hội chứng chân không yên), không trực tiếp chẩn đoán rối loạn giấc ngủ.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn giấc ngủ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)"
+    },
+    {
+      "id": "q_173",
+      "num": 173,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 173 (Case 1 - 1.1 - Ý 1/4 - Đợt 2 - K120). Chẩn đoán phù hợp nhất là gì?",
+      "options": [
+        "A. Ăn vô độ tâm thần",
+        "B. Chán ăn tâm thần",
+        "C. Rối loạn ăn uống vô độ (cuồng ăn)",
+        "D. Rối loạn hành vi"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Ăn vô độ tâm thần",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân đáp ứng đầy đủ tiêu chuẩn chẩn đoán Ăn vô độ tâm thần (Bulimia Nervosa - F50.2 theo ICD-10 và DSM-5): (1) các cơn ăn vô độ tái diễn kèm mất kiểm soát, (2) hành vi bù trừ không thích hợp lặp đi lặp lại nhằm ngăn tăng cân (tự móc họng gây nôn dẫn đến mòn men răng và dấu hiệu Russell), (3) nỗi sợ béo và tự đánh giá bản thân phụ thuộc quá mức vào cân nặng/hình dáng cơ thể, và (4) cân nặng thường duy trì ở mức bình thường hoặc hơi thừa cân.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì chán ăn tâm thần (Anorexia Nervosa - F50.0) bắt buộc có tình trạng nhẹ cân rõ rệt (BMI dưới 17,5 kg/m2 theo ICD-10 hoặc nhẹ cân đáng kể theo DSM-5) do hạn chế năng lượng nghiêm ngặt.\nC sai vì rối loạn ăn uống vô độ/cuồng ăn (Binge-Eating Disorder) cũng có các cơn ăn không kiểm soát tái diễn nhưng KHÔNG đi kèm hành vi bù trừ không thích hợp (không móc họng gây nôn, không lạm dụng thuốc nhuận tràng) và bệnh nhân thường thừa cân/béo phì.\nD sai vì rối loạn hành vi là nhóm chẩn đoán chung ở trẻ em/vị thành niên (như rối loạn cư xử, ODD), không phải chẩn đoán đặc hiệu cho rối loạn ăn uống.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nTái dựng thân ca lâm sàng đầy đủ chuẩn ĐHYHN từ ghi chú vắn tắt của đề gốc ('Case ăn vô độ tâm thần (Rất rõ ràng)') và giữ nguyên 4 phương án A, B, C, D. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.1)",
+      "stem_id": "case_s38_tam_than_d2_05"
+    },
+    {
+      "id": "q_174",
+      "num": 174,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 174 (Case 1 - 1.2 - Ý 2/4 - Đợt 2 - K120). Ở bệnh nhân ăn vô độ tâm thần nêu trên, nguyên nhân gây tình trạng mòn men răng là gì?",
+      "options": [
+        "A. Do bệnh nhân móc họng gây nôn nhiều làm acid dịch vị ăn mòn mặt trong men răng",
+        "B. Do bệnh nhân đánh răng quá ít dẫn đến sâu răng lan tỏa",
+        "C. Do thiếu hụt nặng Vitamin C gây hoại tử lợi và mòn răng",
+        "D. Do tác dụng phụ của thuốc ức chế tái hấp thu chọn lọc serotonin (SSRI)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Do bệnh nhân móc họng gây nôn nhiều làm acid dịch vị ăn mòn mặt trong men răng",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nHành vi tự móc họng gây nôn tái diễn nhiều lần mỗi tuần khiến dịch vị chứa acid hydrochloric (HCl) nồng độ cao tiếp xúc thường xuyên với khoang miệng, gây ăn mòn hóa học đặc trưng ở mặt trong (mặt lưỡi/khẩu cái) của men răng (perimylolysis). Đây là một dấu hiệu thực thể kinh điển giúp phát hiện bệnh nhân ăn vô độ tâm thần thể thanh lọc.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì vệ sinh răng miệng kém chủ yếu gây mảng bám, viêm lợi và sâu răng ở mặt nhai/kẽ răng, không tạo hình thái mòn men răng phẳng đặc trưng ở mặt trong răng.\nC sai vì thiếu Vitamin C (bệnh Scorbut) gây chảy máu chân răng, sưng nề lợi và lung lay răng chứ không gây mòn men răng do acid.\nD sai vì thuốc SSRI có thể gây khô miệng nhẹ ở một số bệnh nhân, nhưng không phải nguyên nhân trực tiếp gây mòn men răng đặc trưng của ăn vô độ tâm thần (đúng khi giải thích khô miệng/táo bón do thuốc chống trầm cảm ba vòng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nLàm rõ cơ chế bệnh sinh trong phương án A ('Do bệnh nhân nôn nhiều' -> 'Do bệnh nhân móc họng gây nôn nhiều làm acid dịch vị ăn mòn mặt trong men răng') và bổ sung 3 phương án B, C, D còn thiếu. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.2)",
+      "stem_id": "case_s38_tam_than_d2_05"
+    },
+    {
+      "id": "q_175",
+      "num": 175,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 175 (Case 1 - 1.3 - Ý 3/4 - Đợt 2 - K120). Phác đồ điều trị hợp lý nhất cho bệnh nhân ăn vô độ tâm thần là gì?",
+      "options": [
+        "A. Liệu pháp nhận thức hành vi (CBT) kết hợp thuốc ức chế tái hấp thu chọn lọc serotonin (SSRI)",
+        "B. Dùng thuốc chống trầm cảm ba vòng (TCA) đơn trị kéo dài",
+        "C. Dùng Bupropion liều cao đơn trị để giảm cảm giác thèm ăn",
+        "D. Nhập viện nuôi dưỡng tĩnh mạch hoàn toàn kết hợp thuốc chống loạn thần"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Liệu pháp nhận thức hành vi (CBT) kết hợp thuốc ức chế tái hấp thu chọn lọc serotonin (SSRI)",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nPhác đồ điều trị chuẩn dựa trên bằng chứng cho Ăn vô độ tâm thần (Bulimia Nervosa) là phối hợp Liệu pháp nhận thức hành vi chuyên biệt cho rối loạn ăn uống (CBT-E) — liệu pháp tâm lý hiệu quả nhất nhằm điều chỉnh nhận thức sai lệch về cân nặng và cắt chu kỳ ăn vô độ - thanh lọc — kết hợp với thuốc chống trầm cảm nhóm SSRI (ưu tiên Fluoxetine liều 60 mg/ngày) giúp giảm tần suất cơn ăn vô độ và hành vi nôn ói.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì thuốc chống trầm cảm ba vòng (TCA) nhiều tác dụng phụ kháng cholinergic, gây tăng cân (khiến bệnh nhân bỏ thuốc) và độc tính tim mạch khi quá liều, không phải lựa chọn đầu tay (chỉ cân nhắc bậc 2–3 khi thất bại điều trị hoặc có đau thần kinh phối hợp).\nC sai và CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI vì Bupropion làm hạ ngưỡng co giật mạnh ở bệnh nhân ăn vô độ tâm thần/chán ăn tâm thần (vốn dễ rối loạn điện giải như hạ kali máu); Bupropion đúng trong điều trị trầm cảm không có rối loạn ăn uống hoặc hỗ trợ cai thuốc lá.\nD sai vì nuôi dưỡng tĩnh mạch chỉ đặt ra trong tình trạng suy kiệt đe dọa tính mạng ở chán ăn tâm thần nặng không ăn được đường miệng, không dùng cho ăn vô độ tâm thần có cân nặng bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nDiễn giải rõ ký hiệu viết tắt trong phương án A và bổ sung 3 phương án B, C, D còn thiếu trong đề gốc. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.3)",
+      "stem_id": "case_s38_tam_than_d2_05"
+    },
+    {
+      "id": "q_176",
+      "num": 176,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 176 (Case 1 - 1.4 - Ý 4/4 - Đợt 2 - K120). Trong điều trị hóa dược cho bệnh nhân ăn vô độ tâm thần, thuốc nào sau đây là lựa chọn ưu tiên số 1 được FDA phê duyệt?",
+      "options": [
+        "A. Fluoxetine",
+        "B. Amitriptyline",
+        "C. Sertraline",
+        "D. Duloxetine"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Fluoxetine",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nFluoxetine (nhóm SSRI) là thuốc chống trầm cảm đầu tiên và duy nhất được FDA phê duyệt chính thức cho chỉ định điều trị Ăn vô độ tâm thần (Bulimia Nervosa). Liều hiệu quả thường cao hơn liều điều trị trầm cảm thông thường (60 mg/ngày), giúp giảm rõ rệt tần suất cơn ăn vô độ và hành vi bù trừ ngay cả ở bệnh nhân không kèm trầm cảm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì Amitriptyline thuộc nhóm chống trầm cảm ba vòng (TCA), gây tăng cân, an thần và độc tim, không phải lựa chọn ưu tiên (đúng trong dự phòng đau nửa đầu, đau thần kinh mạn tính hoặc trầm cảm kháng trị).\nC sai vì dù Sertraline cũng là SSRI có thể được dùng thay thế (off-label) khi không dung nạp Fluoxetine, thuốc không được FDA phê duyệt đầu tay cho ăn vô độ tâm thần (đúng đầu tay cho trầm cảm, rối loạn hoảng sợ, OCD, PTSD).\nD sai vì Duloxetine là thuốc nhóm SNRI, không phải thuốc được FDA phê duyệt ưu tiên số 1 cho ăn vô độ tâm thần (đúng trong trầm cảm, rối loạn lo âu lan tỏa và đau thần kinh ngoại biên do đái tháo đường).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi chính tả tên thuốc ở phương án A ('Fluoxetin' -> 'Fluoxetine'). Giữ nguyên 4 phương án A, B, C, D. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 1 - 1.4)",
+      "stem_id": "case_s38_tam_than_d2_05"
+    },
+    {
+      "id": "q_177",
+      "num": 177,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 177 (Case 2 - 2.1 - Ý 1/2 - Đợt 2 - K120). Chẩn đoán phù hợp nhất là gì?",
+      "options": [
+        "A. Chán ăn tâm thần",
+        "B. Ăn vô độ tâm thần",
+        "C. Giai đoạn trầm cảm nặng",
+        "D. Rối loạn mặc cảm ngoại hình"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Chán ăn tâm thần",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân thỏa mãn trọn vẹn các tiêu chuẩn chẩn đoán Chán ăn tâm thần (Anorexia Nervosa - F50.0 theo ICD-10 và DSM-5): (1) cân nặng cơ thể duy trì ở mức rất thấp (BMI = 16,0 kg/m2, thấp hơn ngưỡng 17,5 kg/m2 của ICD-10), (2) tự gây giảm cân bằng cách hạn chế thức ăn giàu năng lượng và tập thể dục quá mức, (3) rối loạn hình ảnh cơ thể kèm nỗi sợ béo bệnh lý (vẫn thấy mình béo dù gầy rộc), và (4) rối loạn nội tiết trục hạ đồi - tuyến yên - sinh dục biểu hiện bằng vô kinh trên 3 chu kỳ liên tiếp (tiêu chuẩn ICD-10).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì bệnh nhân ăn vô độ tâm thần (F50.2) có các cơn ăn không kiểm soát kèm hành vi bù trừ và thường có cân nặng bình thường hoặc hơi thừa cân, không suy kiệt với BMI 16,0 kg/m2.\nC sai vì trong trầm cảm nặng bệnh nhân chán ăn do mất cảm giác ngon miệng và mất hứng thú, KHÔNG có nỗi sợ béo bệnh lý hay méo mó hình ảnh cơ thể, và thường mệt mỏi giảm hoạt động chứ không tập thể dục quá mức.\nD sai vì rối loạn mặc cảm ngoại hình (Body Dysmorphic Disorder) bận tâm thái quá đến một khiếm khuyết tưởng tượng ở bộ phận cơ thể cụ thể (như mũi, da mặt) chứ không tập trung vào cân nặng, sợ béo và nhịn ăn suy kiệt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nTái dựng hoàn chỉnh thân ca lâm sàng Chán ăn tâm thần chuẩn ĐHYHN và 4 phương án A, B, C, D (đề gốc chỉ ghi tiêu đề 'Case chán ăn tâm thần - 2.1. Chẩn đoán phù hợp'). Đáp án đúng được thiết lập là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 2 - 2.1)",
+      "stem_id": "case_s38_tam_than_d2_06"
+    },
+    {
+      "id": "q_178",
+      "num": 178,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 178 (Case 2 - 2.2 - Ý 2/2 - Đợt 2 - K120). Với bệnh nhân nữ 17 tuổi được chẩn đoán chán ăn tâm thần (BMI = 16,0 kg/m2, vô kinh 5 tháng) nêu trên, nguyên tắc điều trị nền tảng và phù hợp nhất là gì?",
+      "options": [
+        "A. Phục hồi dinh dưỡng, cân nặng từng bước kết hợp liệu pháp tâm lý (liệu pháp gia đình FBT hoặc CBT)",
+        "B. Dùng thuốc chống trầm cảm SSRI đơn trị liều cao để kích thích tăng cân ngay lập tức",
+        "C. Dùng Bupropion kết hợp chế độ tập thể dục tăng cơ",
+        "D. Chỉ cần bổ sung hormone estrogen đơn thuần để điều trị vô kinh"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Phục hồi dinh dưỡng, cân nặng từng bước kết hợp liệu pháp tâm lý (liệu pháp gia đình FBT hoặc CBT)",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong điều trị Chán ăn tâm thần (Anorexia Nervosa), không có thuốc đặc trị nào đơn thuần giúp phục hồi cân nặng. Nền tảng điều trị bắt buộc là: (1) phục hồi dinh dưỡng và cân nặng từng bước có kiểm soát (đề phòng hội chứng nuôi ăn lại - refeeding syndrome gây hạ phospho, kali, magie máu) kết hợp (2) liệu pháp tâm lý, trong đó Liệu pháp gia đình (Family-Based Treatment - FBT / phương pháp Maudsley) là lựa chọn hàng đầu cho thanh thiếu niên, hoặc Liệu pháp nhận thức hành vi (CBT-E).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì thuốc SSRI đơn trị không có hiệu quả giúp tăng cân ở giai đoạn suy dinh dưỡng cấp của chán ăn tâm thần (do thiếu tryptophan tiền chất serotonin); thuốc chỉ cân nhắc sau khi cân nặng đã cải thiện để điều trị trầm cảm/lo âu đồng mắc hoặc dự phòng tái phát.\nC sai vì Bupropion chống chỉ định tuyệt đối ở bệnh nhân chán ăn tâm thần do nguy cơ gây co giật cao, và tập thể dục quá mức làm nặng thêm tình trạng suy kiệt.\nD sai vì bổ sung estrogen đơn thuần chỉ gây chảy máu kinh nguyệt nhân tạo mà không giải quyết căn nguyên suy dinh dưỡng hay bảo vệ mật độ xương hiệu quả bằng việc phục hồi cân nặng tự nhiên (đúng trong suy buồng trứng nguyên phát hoặc hội chứng mãn kinh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nTái dựng đầy đủ câu hỏi và 4 phương án A, B, C, D cho câu 2.2 về hướng điều trị Chán ăn tâm thần (đề gốc chỉ ghi tiêu đề '2.2. Bệnh nhân điều trị gì'). Đáp án đúng được thiết lập là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 2 - 2.2)",
+      "stem_id": "case_s38_tam_than_d2_06"
+    },
+    {
+      "id": "q_179",
+      "num": 179,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 179 (Câu 3 - Đợt 2 - K120). Theo ICD-10 (F50.0), yếu tố nào sau đây KHÔNG phải là tiêu chuẩn chẩn đoán Chán ăn tâm thần?",
+      "options": [
+        "A. Béo phì",
+        "B. Vô kinh (rối loạn nội tiết trục hạ đồi - tuyến yên - sinh dục)",
+        "C. Cân nặng cơ thể thấp hơn ít nhất 15% so với mức chuẩn (hoặc BMI ≤ 17,5 kg/m2)",
+        "D. Nỗi sợ béo phì bệnh lý và rối loạn hình ảnh cơ thể"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Béo phì",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F50.0), các tiêu chuẩn chẩn đoán bắt buộc của Chán ăn tâm thần bao gồm: (1) cân nặng cơ thể duy trì thấp hơn ít nhất 15% so với mức chuẩn hoặc BMI ≤ 17,5 kg/m2; (2) giảm cân do bệnh nhân tự gây ra; (3) rối loạn hình ảnh cơ thể kèm nỗi sợ béo phì bệnh lý; và (4) rối loạn nội tiết lan tỏa trục hạ đồi - tuyến yên - sinh dục (biểu hiện ở nữ là vô kinh, ở nam là mất hứng thú và khả năng tình dục). Do đó, 'Béo phì' hoàn toàn trái ngược và không phải tiêu chuẩn chẩn đoán. Lưu ý phân biệt: tiêu chuẩn DSM-5 đã bỏ yêu cầu bắt buộc về vô kinh, nhưng theo ICD-10 thì vô kinh vẫn là một tiêu chuẩn chẩn đoán.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai (vì ĐÚNG là tiêu chuẩn của ICD-10 F50.0); lưu ý nếu đề bài hỏi theo tiêu chuẩn DSM-5 thì vô kinh không còn là tiêu chuẩn bắt buộc.\nC sai vì cân nặng thấp hơn ít nhất 15% so với chuẩn hoặc BMI ≤ 17,5 kg/m2 là tiêu chuẩn cốt lõi bắt buộc của Chán ăn tâm thần trong ICD-10.\nD sai vì nỗi sợ béo bệnh lý và đánh giá sai lệch hình ảnh cơ thể là tiêu chuẩn tâm bệnh học bắt buộc trong cả ICD-10 và DSM-5 cho Chán ăn tâm thần.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nChuẩn hóa tên bảng phân loại ('ICD 10' -> 'ICD-10'), sửa lỗi diễn đạt ở A ('Béo phì,...' -> 'Béo phì') và C ('Cân nặng thấp hơn < 15%.' -> 'Cân nặng cơ thể thấp hơn ít nhất 15% so với mức chuẩn (hoặc BMI ≤ 17,5 kg/m2)'), đồng thời bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 3)",
+      "is_trap": true,
+      "trap_note": "Chuẩn hóa tên bảng phân loại ('ICD 10' -> 'ICD-10'), sửa lỗi diễn đạt ở A ('Béo phì,...' -> 'Béo phì') và C ('Cân nặng thấp hơn < 15%.' -> 'Cân nặng cơ thể thấp hơn ít nhất 15% so với mức chuẩn (hoặc BMI ≤ 17,5 kg/m2)'), đồng thời bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là A."
+    },
+    {
+      "id": "q_180",
+      "num": 180,
+      "part": "Phần V",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 180 (Câu 4 - Đợt 2 - K120). Theo ICD-10 (F50.2), bộ tiêu chuẩn chẩn đoán xác định Ăn vô độ tâm thần (Bulimia Nervosa) bao gồm những đặc điểm cốt lõi nào?",
+      "options": [
+        "A. Cân nặng giảm ≥ 15% dưới mức chuẩn (BMI ≤ 17,5 kg/m2), vô kinh và sợ béo bệnh lý",
+        "B. Các cơn ăn vô độ tái diễn, hành vi bù trừ chống tăng cân (tự gây nôn, dùng thuốc nhuận tràng, nhịn ăn...) và nỗi sợ béo bệnh lý",
+        "C. Các cơn ăn vô độ tái diễn ít nhất 1 lần/tuần trong 3 tháng nhưng không có hành vi bù trừ chống tăng cân",
+        "D. Ăn các chất không phải thực phẩm (đất, phấn, tóc) kéo dài ít nhất 1 tháng"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Các cơn ăn vô độ tái diễn, hành vi bù trừ chống tăng cân (tự gây nôn, dùng thuốc nhuận tràng, nhịn ăn...) và nỗi sợ béo bệnh lý",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F50.2), chẩn đoán Ăn vô độ tâm thần đòi hỏi đủ 3 tiêu chuẩn cốt lõi: (1) bận tâm dai dẳng về ăn uống và cơn thèm ăn không cưỡng nổi dẫn đến các cơn ăn vô độ tiêu thụ lượng lớn thức ăn trong thời gian ngắn (tối thiểu 2 lần/tuần trong ít nhất 3 tháng theo tiêu chuẩn nghiên cứu ICD-10); (2) cố gắng chống lại tác dụng gây béo của thức ăn bằng một hoặc nhiều biện pháp bù trừ (tự gây nôn, lạm dụng thuốc nhuận tràng/lợi tiểu, nhịn ăn xen kẽ, dùng thuốc ức chế thèm ăn); và (3) nỗi sợ béo phì bệnh lý kèm đặt ra ngưỡng cân nặng mong muốn thấp hơn mức khỏe mạnh.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì đây là bộ tiêu chuẩn chẩn đoán đúng của Chán ăn tâm thần (Anorexia Nervosa - F50.0) theo ICD-10.\nC sai vì các cơn ăn vô độ tái diễn KHÔNG kèm hành vi bù trừ là tiêu chuẩn chẩn đoán đúng của Rối loạn ăn uống vô độ / Cuồng ăn (Binge-Eating Disorder theo DSM-5).\nD sai vì hành vi ăn các chất không có giá trị dinh dưỡng kéo dài ≥ 1 tháng là tiêu chuẩn chẩn đoán đúng của Rối loạn ăn dị vật (Pica).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nTái dựng đầy đủ câu hỏi và 4 phương án A, B, C, D dựa trên tiêu chuẩn ICD-10 (F50.2) do đề gốc chỉ ghi câu hỏi cụt không có đáp án ('Theo ICD 10, đâu là tiêu chuẩn chẩn đoán ăn vô độ tâm thần? ...'). Đáp án đúng được thiết lập là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 4)"
+    },
+    {
+      "id": "q_181",
+      "num": 181,
+      "part": "Phần V",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 181 (Câu 1 - Đợt 2 - K120). Theo phân loại rối loạn chức năng tình dục hiện đại (Masters-Johnson-Kaplan / DSM-5 / ICD-11), các rối loạn tình dục được phân loại chủ yếu dựa trên yếu tố nào?",
+      "options": [
+        "A. Nguyên nhân thực thể hay tâm lý",
+        "B. Các giai đoạn của quá trình đáp ứng tình dục",
+        "C. Giới tính (nam, nữ)",
+        "D. Tuổi khởi phát triệu chứng"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Các giai đoạn của quá trình đáp ứng tình dục",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nPhân loại rối loạn chức năng tình dục hiện đại (dựa trên mô hình chu kỳ đáp ứng tình dục của Masters-Johnson và Kaplan, được chuẩn hóa trong ICD-10/ICD-11 và DSM-5) chia các rối loạn theo từng giai đoạn của quá trình đáp ứng tình dục: (1) rối loạn ham muốn, (2) rối loạn kích thích/hưng phấn (như rối loạn cương dương ở nam, rối loạn kích thích ở nữ), (3) rối loạn cực khoái/xuất tinh (xuất tinh sớm, chậm xuất tinh, không đạt cực khoái), và (4) rối loạn đau khi giao hợp.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì nguyên nhân thực thể hay tâm lý là cách phân chia cũ (và hiện nay thường đan xen phức tạp); ICD-11 đã hợp nhất thay vì tách cứng thành hai nhóm thực thể và không thực thể như trước đây (dùng để định hướng điều trị hơn là trục phân loại chính).\nC sai vì giới tính chỉ là yếu tố phân nhóm phụ trong một số mã bệnh đặc thù của DSM-5, không phải cơ sở phân loại chính theo sinh lý bệnh.\nD sai vì tuổi khởi phát/thời điểm khởi phát chỉ dùng để phân biệt phân thể 'suốt đời' (nguyên phát) hay 'mắc phải' (thứ phát), không phải trục phân loại chính.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_182",
+      "num": 182,
+      "part": "Phần V",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 182 (Câu 2 - Đợt 2 - K120). Hormone nào sau đây vừa góp phần duy trì/tăng ham muốn tình dục vừa có tác dụng tăng sinh và dinh dưỡng biểu mô âm đạo?",
+      "options": [
+        "A. Cortisol",
+        "B. Estrogen",
+        "C. Progesterone",
+        "D. Testosterone"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Estrogen",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nEstrogen đóng vai trò quyết định trong việc làm tăng sinh, làm dày và duy trì độ ẩm, tính đàn hồi của biểu mô âm đạo (thiếu hụt estrogen sau mãn kinh gây teo âm đạo, khô rát và đau khi giao hợp), đồng thời tác động lên hệ thần kinh trung ương giúp duy trì ham muốn và sự đáp ứng tình dục ở nữ giới.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì Cortisol là hormone stress của vỏ thượng thận; nồng độ cortisol tăng cao kéo dài thường ức chế trục sinh dục và làm GIẢM ham muốn tình dục (đúng khi hỏi hormone tăng cao trong stress mạn tính hoặc hội chứng Cushing).\nC sai vì Progesterone chủ yếu chuẩn bị niêm mạc tử cung cho sự làm tổ và duy trì thai kỳ, không có tác dụng làm tăng sinh biểu mô âm đạo hay tăng ham muốn (thậm chí nồng độ cao có thể làm giảm ham muốn).\nD sai vì Testosterone là hormone chính thúc đẩy ham muốn tình dục ở cả hai giới nhưng KHÔNG có tác dụng làm tăng sinh biểu mô âm đạo (đúng nếu câu hỏi chỉ hỏi hormone chủ chốt điều hòa ham muốn tình dục).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa lỗi chính tả tên hormone ở phương án C ('Progesteron' -> 'Progesterone'). Giữ nguyên nội dung câu hỏi và 4 phương án. Đáp án đúng giữ nguyên là B.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_183",
+      "num": 183,
+      "part": "Phần V",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 183 (Case 3 - 3.1 - Ý 1/3 - Đợt 2 - K120). Nhận định nào sau đây giải thích đúng nhất về tình trạng của bệnh nhân?",
+      "options": [
+        "A. Xuất tinh sớm mắc phải do stress",
+        "B. Bệnh nhân xuất tinh sớm suốt đời (nguyên phát)",
+        "C. Rối loạn cương dương thực thể do suy sinh dục",
+        "D. Giảm ham muốn tình dục nguyên phát"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Xuất tinh sớm mắc phải do stress",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân 40 tuổi, xuất tinh trong khoảng 40 giây sau xâm nhập (< 1 phút), khởi phát gần đây gắn liền với giai đoạn căng thẳng công việc, trong khi chức năng cương buổi sáng và ham muốn hoàn toàn bình thường. Theo phân loại của ISSM và DSM-5, tình trạng này là Xuất tinh sớm mắc phải (thứ phát) liên quan đến yếu tố tâm lý/stress (căng thẳng làm tăng trương lực giao cảm, đẩy nhanh phản xạ xuất tinh).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì xuất tinh sớm suốt đời (nguyên phát) khởi phát ngay từ những lần quan hệ tình dục đầu tiên trong đời và tồn tại dai dẳng liên tục, không phải mới xuất hiện ở tuổi 40 sau stress.\nC sai vì bệnh nhân vẫn cương dương buổi sáng bình thường và không giảm ham muốn, giúp loại trừ rối loạn cương dương thực thể và suy sinh dục nam.\nD sai vì đề bài nêu rõ bệnh nhân không giảm ham muốn tình dục (đúng khi bệnh nhân mất hoặc giảm hẳn ý nghĩ, tưởng tượng và nhu cầu tình dục kéo dài ≥ 6 tháng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nLàm rõ phân thể 'mắc phải' trong phương án A và bổ sung 2 phương án C, D còn thiếu trong đề gốc. Đáp án đúng giữ nguyên là A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 3 - 3.1)",
+      "stem_id": "case_s38_tam_than_d2_07"
+    },
+    {
+      "id": "q_184",
+      "num": 184,
+      "part": "Phần V",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 184 (Case 3 - 3.2 - Ý 2/3 - Đợt 2 - K120). Thuốc điều trị nào sau đây phù hợp cho bệnh nhân?",
+      "options": [
+        "A. Thuốc ức chế PDE5 (PDE5i)",
+        "B. Testosterone",
+        "C. SSRI hoặc Clomipramine",
+        "D. Benzodiazepine (Diazepam)"
+      ],
+      "correct_idx": 2,
+      "ans": "C. SSRI hoặc Clomipramine",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nĐiều trị hóa dược đầu tay cho xuất tinh sớm là các thuốc tăng cường dẫn truyền serotonin tại hệ thần kinh trung ương (kích thích thụ thể 5-HT2C và 5-HT1B giúp kéo dài thời gian tiềm tàng xuất tinh trong âm đạo - IELT): gồm nhóm SSRI (Dapoxetine dùng theo nhu cầu; hoặc Paroxetine, Sertraline, Fluoxetine dùng hằng ngày) HOẶC Clomipramine (thuốc chống trầm cảm ba vòng ức chế tái hấp thu serotonin mạnh). Cảnh báo an toàn dược lý đặc biệt: tuyệt đối KHÔNG phối hợp đồng thời SSRI với Clomipramine vì nguy cơ rất cao gây Hội chứng Serotonin đe dọa tính mạng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì thuốc ức chế PDE5 (Sildenafil, Tadalafil) là điều trị đầu tay cho rối loạn cương dương, không phải lựa chọn đầu tay cho xuất tinh sớm đơn thuần ở người cương bình thường (chỉ cân nhắc khi xuất tinh sớm đi kèm rối loạn cương dương).\nB sai vì bệnh nhân không có biểu hiện suy sinh dục (ham muốn bình thường, cương buổi sáng tốt) nên không có chỉ định bổ sung Testosterone (đúng trong suy sinh dục nam có nồng độ testosterone máu thấp đã xác định).\nD sai vì Benzodiazepine không có chỉ định điều trị xuất tinh sớm và có nguy cơ gây an thần, lệ thuộc thuốc (đúng trong xử trí lo âu cấp tính ngắn hạn hoặc hội chứng cai rượu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 2 - K120):\nSửa 2 lỗi nghiêm trọng ở phương án C của đề gốc ('SSRI + Clopiramine' -> 'SSRI hoặc Clomipramine'): (1) sửa lỗi chính tả 'Clopiramine' thành 'Clomipramine', và (2) đổi dấu '+' thành 'hoặc' vì CHỐNG CHỈ ĐỊNH phối hợp đồng thời SSRI với Clomipramine do nguy cơ cao gây Hội chứng Serotonin đe dọa tính mạng; đồng thời bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là C.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 3 - 3.2)",
+      "stem_id": "case_s38_tam_than_d2_07",
+      "is_trap": true,
+      "trap_note": "Sửa 2 lỗi nghiêm trọng ở phương án C của đề gốc ('SSRI + Clopiramine' -> 'SSRI hoặc Clomipramine'): (1) sửa lỗi chính tả 'Clopiramine' thành 'Clomipramine', và (2) đổi dấu '+' thành 'hoặc' vì CHỐNG CHỈ ĐỊNH phối hợp đồng thời SSRI với Clomipramine do nguy cơ cao gây Hội chứng Serotonin đe dọa tính mạng; đồng thời bổ sung phương án D còn thiếu. Đáp án đúng giữ nguyên là C."
+    },
+    {
+      "id": "q_185",
+      "num": 185,
+      "part": "Phần V",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 185 (Case 3 - 3.3 - Ý 3/3 - Đợt 2 - K120). Các biện pháp điều trị tâm lý - hành vi phù hợp cho bệnh nhân này bao gồm tất cả các phương pháp sau, TRỪ:",
+      "options": [
+        "A. Liệu pháp nhận thức hành vi",
+        "B. Liệu pháp cặp đôi",
+        "C. Liệu pháp tâm lý cá nhân",
+        "D. Testosterone"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Testosterone",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân bị xuất tinh sớm mắc phải do căng thẳng công việc, có chức năng cương buổi sáng bình thường và không giảm ham muốn, chứng tỏ trục nội tiết sinh dục hoàn toàn bình thường. Do đó, bổ sung Testosterone là không có chỉ định và có thể gây các tác dụng phụ bất lợi (đa hồng cầu, ức chế sinh tinh, tăng nguy cơ tim mạch/tuyến tiền liệt). Các liệu pháp tâm lý (CBT, tâm lý cá nhân, cặp đôi) đều có giá trị cao trong xử trí stress và kỹ thuật kiểm soát xuất tinh.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai (vì có chỉ định) do liệu pháp nhận thức hành vi (CBT) giúp giảm lo âu hiệu suất, quản lý stress và thực hành các kỹ thuật hành vi như dừng - bắt đầu (stop-start) hoặc ép quy đầu (squeeze technique).\nB sai (vì có chỉ định) do liệu pháp cặp đôi giúp cải thiện giao tiếp, giảm áp lực tâm lý giữa hai vợ chồng và hỗ trợ thực hành kỹ thuật kiểm soát xuất tinh.\nC sai (vì có chỉ định) do liệu pháp tâm lý cá nhân giúp bệnh nhân giải quyết trực tiếp nguồn căng thẳng công việc và lo âu nội tại gây khởi phát triệu chứng.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Case 3 - 3.3)",
+      "stem_id": "case_s38_tam_than_d2_07"
+    },
+    {
+      "id": "q_186",
+      "num": 186,
+      "part": "Phần V",
+      "topic": "Hành vi tự sát",
+      "q": "Câu 186 (Câu 1 - Đợt 2 - K120). Bệnh nhân có hành vi tự sát với chủ ý kết thúc cuộc sống nhưng thất bại (không tử vong), khi vào viện được ghi nhận là gì?",
+      "options": [
+        "A. Toan tự sát",
+        "B. Ý định tự sát",
+        "C. Tự làm hại bản thân",
+        "D. Tự sát hoàn thành"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Toan tự sát",
+      "hint": "Gợi ý (Hành vi tự sát): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nToan tự sát (Suicide attempt) được định nghĩa là hành vi tự gây tổn hại bản thân có chủ ý muốn chết (ở bất kỳ mức độ nào) nhưng không dẫn đến tử vong (thất bại). Đây là yếu tố nguy cơ mạnh nhất dự báo khả năng tái diễn hành vi tự sát và tự sát hoàn thành trong tương lai, đòi hỏi đánh giá và can thiệp cấp cứu tâm thần ngay lập tức.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nB sai vì ý định tự sát (Suicidal ideation) mới chỉ dừng ở mức độ suy nghĩ, mong muốn hoặc lên kế hoạch tự kết liễu cuộc sống, chưa thực hiện hành vi cụ thể.\nC sai vì tự làm hại bản thân không có chủ ý tự sát (Non-Suicidal Self-Injury - NSSI, như rạch tay để giải tỏa căng thẳng cảm xúc) là hành vi cố ý làm tổn thương mô cơ thể nhưng KHÔNG có ý định chết.\nD sai vì tự sát hoàn thành (Completed suicide) là trường hợp hành vi tự sát đã dẫn đến kết cục tử vong.\n\n🏷️ Chủ đề / Thẻ kiến thức: Hành vi tự sát",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 1)"
+    },
+    {
+      "id": "q_187",
+      "num": 187,
+      "part": "Phần V",
+      "topic": "Hành vi tự sát",
+      "q": "Câu 187 (Câu 2 - Đợt 2 - K120). Trong phân loại các biểu hiện liên quan đến hành vi tự sát, hành vi viết di chúc (hoặc thư tuyệt mệnh) được xếp vào nhóm nào?",
+      "options": [
+        "A. Yếu tố nguy cơ",
+        "B. Yếu tố bảo vệ",
+        "C. Phương thức tự sát",
+        "D. Giao tiếp tự sát"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Giao tiếp tự sát",
+      "hint": "Gợi ý (Hành vi tự sát): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nGiao tiếp tự sát (Suicide communication) bao gồm các hành vi truyền đạt trực tiếp hoặc gián tiếp ý định/kế hoạch tự sát tới người khác thông qua lời nói, hành động hoặc văn bản (như viết thư tuyệt mệnh, viết di chúc bất thường, trao tặng đồ vật quý giá, nói lời từ biệt). Đây là dấu hiệu cảnh báo đỏ (warning sign) cực kỳ quan trọng cho thấy nguy cơ tự sát cận kề.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\nA sai vì yếu tố nguy cơ (risk factors) là các đặc điểm nền hoặc hoàn cảnh làm tăng xác suất xuất hiện hành vi tự sát (như tiền sử toan tự sát, trầm cảm nặng, lạm dụng chất, sống cô độc, mất mát lớn), không phải bản thân hành động truyền đạt lời nhắn gửi.\nB sai vì yếu tố bảo vệ (protective factors) là các yếu tố giúp giảm nguy cơ tự sát (như gắn kết gia đình bền chặt, lý do để sống, tiếp cận chăm sóc y tế tốt, niềm tin tôn giáo/đạo đức chống tự sát).\nC sai vì phương thức tự sát (suicide method) chỉ cách thức hoặc công cụ vật lý được sử dụng để thực hiện hành vi tự sát (như uống thuốc quá liều, treo cổ, nhảy từ trên cao).\n\n🏷️ Chủ đề / Thẻ kiến thức: Hành vi tự sát",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 2 K120 37HMU.pdf (Câu 2)"
+    },
+    {
+      "id": "q_188",
+      "num": 188,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 188 (Case (1-2) - Câu 1 - Ý 1/2 - Đợt 3 - K120). Triệu chứng “bệnh nhân than phiền nhìn thấy có người đứng ở cửa sổ” (khi thực tế không có ai) là:",
+      "options": [
+        "A. Ảo giác",
+        "B. Ảo tưởng",
+        "C. Hoang tưởng bị theo dõi",
+        "D. Hoang tưởng bị hại"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Ảo giác",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN, ảo giác (hallucination) là tri giác như có thật về một sự vật, hiện tượng không hề tồn tại trong thực tế khách quan tại thời điểm tri giác. Việc bệnh nhân nhìn thấy người đứng ở cửa sổ trong bệnh phòng khi thực tế không có ai là biểu hiện điển hình của ảo giác thị giác (ảo thị), rất thường gặp trong trạng thái mê sảng (delirium) nặng lên về đêm (hội chứng hoàng hôn).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Ảo tưởng: Sai vì ảo tưởng (illusion) là tri giác sai lệch một sự vật, hiện tượng có thật trong thực tế khách quan; đáp án này sẽ đúng nếu bệnh nhân nhìn thấy cái rèm cửa hoặc bóng cây có thật bên cửa sổ rồi tưởng nhầm là người đứng.\n- C. Hoang tưởng bị theo dõi: Sai vì hoang tưởng thuộc rối loạn nội dung tư duy chứ không phải rối loạn tri giác; đáp án này sẽ đúng nếu câu hỏi hỏi về ý nghĩ sai lầm cố định rằng có người luôn rình rập, gắn camera giám sát mọi hành động của mình.\n- D. Hoang tưởng bị hại: Sai vì câu hỏi đang trích dẫn riêng biểu hiện nhìn thấy người ở cửa sổ (rối loạn tri giác); đáp án này sẽ đúng nếu câu hỏi trích dẫn phần 'bệnh nhân cho rằng những người đó có ý đồ làm hại mình' (rối loạn nội dung tư duy).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nHoàn thiện phương án D bị khuyết dấu ba chấm ('Hoang tưởng …' thành 'Hoang tưởng bị hại') và chuẩn hóa câu dẫn lâm sàng. Đáp án đúng giữ nguyên so với đề gốc (A. Ảo giác).\n\n🏷️ Chủ đề / Thẻ kiến thức: Triệu chứng học tâm thần - Rối loạn tri giác",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case (1-2) - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_01"
+    },
+    {
+      "id": "q_189",
+      "num": 189,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 189 (Case (1-2) - Câu 2 - Ý 2/2 - Đợt 3 - K120). Hướng điều trị phù hợp nhất ở bệnh nhân này là:",
+      "options": [
+        "A. Điều trị tích cực triệu chứng, tìm nguyên nhân",
+        "B. Theo dõi",
+        "C. Cho an thần kinh vì đang có loạn thần",
+        "D. Điều trị triệu chứng, theo dõi thêm"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Điều trị tích cực triệu chứng, tìm nguyên nhân",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân không có tiền sử tâm thần, xuất hiện ảo thị và kích động về đêm nhưng ban ngày khám lại hoàn toàn tỉnh táo, không còn ảo giác hay hoang tưởng — đây là tính chất dao động trong ngày kinh điển của hội chứng mê sảng (ICD-10: F05; DSM-5: Delirium). Theo Giáo trình Tâm thần học ĐHYHN, mê sảng là một cấp cứu y khoa thường do nguyên nhân thực tổn (nhiễm trùng, rối loạn điện giải, chuyển hóa, nhiễm độc hoặc hội chứng cai), do đó nguyên tắc điều trị hàng đầu là vừa tìm và giải quyết nguyên nhân thực tổn song song với điều trị tích cực triệu chứng và đảm bảo an toàn cho bệnh nhân.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Theo dõi: Sai vì mê sảng có tỷ lệ tử vong cao nếu bỏ sót bệnh lý nội khoa/thần kinh nền, không thể chỉ theo dõi thụ động; đáp án này chỉ phù hợp với các phản ứng tâm lý nhẹ, thoáng qua, không có dấu hiệu thực tổn hay nguy hiểm.\n- C. Cho an thần kinh vì đang có loạn thần: Sai vì chỉ tập trung cắt triệu chứng loạn thần mà bỏ qua việc tìm nguyên nhân thực tổn, hơn nữa thuốc an thần kinh chỉ dùng ngắn hạn liều thấp khi kích động nặng gây nguy hiểm; đáp án này đúng hơn trong giai đoạn cấp của rối loạn loạn thần tiên phát (như tâm thần phân liệt hoặc rối loạn loạn thần cấp) sau khi đã loại trừ nguyên nhân thực tổn.\n- D. Điều trị triệu chứng, theo dõi thêm: Sai vì thiếu bước cốt lõi bắt buộc trong mê sảng là truy tìm và điều trị nguyên nhân thực tổn; đáp án này có thể áp dụng cho một số rối loạn cơ năng nhẹ tự giới hạn.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn tâm thần thực tổn - Mê sảng",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case (1-2) - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_01"
+    },
+    {
+      "id": "q_190",
+      "num": 190,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 190 (Lec 1+3 - Câu 3 - Đợt 3 - K120). Phân loại theo nhận thức và thái độ của người bệnh đối với ảo giác, ảo giác được chia thành:",
+      "options": [
+        "A. Ảo giác giả và ảo giác thật",
+        "B. Ảo giác nội tạng và ảo giác thật",
+        "C. Ảo giác thô sơ và ảo giác phức tạp",
+        "D. Ảo giác thị giác và ảo giác thính giác"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Ảo giác giả và ảo giác thật",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN, khi phân loại theo nhận thức và thái độ của người bệnh đối với ảo giác, người ta chia thành 2 loại là ảo giác thật (bệnh nhân tin hoàn toàn đó là sự vật có thật ở không gian bên ngoài, không nghi ngờ và hành động theo) và ảo giác giả (ảo giác xuất hiện trong không gian chủ quan bên trong cơ thể như trong đầu, bệnh nhân thường cảm thấy có sự áp đặt, bị chi phối từ bên ngoài như trong hội chứng tâm thần tự động Kandinsky-Clerambault).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Ảo giác nội tạng và ảo giác thật: Sai vì ghép khập khiễng hai tiêu chí phân loại khác nhau (ảo giác nội tạng thuộc phân loại theo giác quan, còn ảo giác thật thuộc phân loại theo nhận thức và thái độ); ảo giác nội tạng sẽ đúng khi hỏi về phân loại ảo giác theo giác quan.\n- C. Ảo giác thô sơ và ảo giác phức tạp: Sai vì đây là cách phân loại ảo giác theo kết cấu (mức độ đơn giản hay phức tạp); đáp án này sẽ đúng nếu câu hỏi yêu cầu phân loại ảo giác theo kết cấu.\n- D. Ảo giác thị giác và ảo giác thính giác: Sai vì đây là cách phân loại ảo giác theo các giác quan (cùng với ảo khứu, ảo vị, ảo xúc giác, ảo giác nội tạng); đáp án này sẽ đúng nếu câu hỏi yêu cầu phân loại ảo giác theo cơ quan cảm giác/giác quan.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả ở phương án B ('Ảo giác nội tạngvà' thành 'Ảo giác nội tạng và') và bổ sung thêm 2 phương án nhiễu C, D chuẩn theo phân loại ảo giác của Giáo trình Tâm thần học ĐHYHN. Đáp án đúng giữ nguyên so với đề gốc (A. Ảo giác giả và ảo giác thật).\n\n🏷️ Chủ đề / Thẻ kiến thức: Triệu chứng học tâm thần - Rối loạn tri giác",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 1+3 - Câu 3)"
+    },
+    {
+      "id": "q_191",
+      "num": 191,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 191 (Lec 1+3 - Câu 4 - Đợt 3 - K120). Theo Luật Người cao tuổi Việt Nam và định nghĩa của Tổ chức Y tế Thế giới (WHO) áp dụng trong giảng dạy tại Việt Nam, người cao tuổi là:",
+      "options": [
+        "A. Người từ đủ 60 tuổi trở lên",
+        "B. Người từ đủ 70 tuổi trở lên",
+        "C. Người có tuổi sinh học cao hơn tuổi thực",
+        "D. Người đã nghỉ hưu hoặc không còn khả năng lao động"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Người từ đủ 60 tuổi trở lên",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Điều 2 Luật Người cao tuổi Việt Nam (2009) và quy ước của WHO áp dụng cho các nước đang phát triển (được giảng dạy thống nhất trong bài Tâm thần người già tại Trường Đại học Y Hà Nội), người cao tuổi được định nghĩa là công dân từ đủ 60 tuổi trở lên.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Người từ đủ 70 tuổi trở lên: Sai vì mốc tuổi quy định tại Việt Nam là từ đủ 60 tuổi (còn ở một số nước phát triển theo Liên Hợp Quốc/WHO có thể lấy mốc từ đủ 65 tuổi trở lên).\n- C. Người có tuổi sinh học cao hơn tuổi thực: Sai vì khái niệm người cao tuổi trong dịch tễ học và pháp luật được xác định bằng mốc tuổi thực (tuổi theo lịch), không dựa trên tuổi sinh học.\n- D. Người đã nghỉ hưu hoặc không còn khả năng lao động: Sai vì tuổi nghỉ hưu có thể thay đổi theo giới tính, ngành nghề hoặc nghỉ hưu sớm do bệnh lý, không đồng nhất với định nghĩa người cao tuổi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nChuẩn hóa phương án A từ 'Người trên 60 tuổi' thành 'Người từ đủ 60 tuổi trở lên' theo đúng Luật Người cao tuổi Việt Nam và quy định WHO áp dụng tại ĐHYHN; thay thế phương án D thô tục ('Người tư duy kém hay qq chi đó') bằng phương án học thuật hợp lý. Đáp án đúng giữ nguyên vị trí A.\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần người già",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 1+3 - Câu 4)",
+      "is_trap": true,
+      "trap_note": "Chuẩn hóa phương án A từ 'Người trên 60 tuổi' thành 'Người từ đủ 60 tuổi trở lên' theo đúng Luật Người cao tuổi Việt Nam và quy định WHO áp dụng tại ĐHYHN; thay thế phương án D thô tục ('Người tư duy kém hay qq chi đó') bằng phương án học thuật hợp lý. Đáp án đúng giữ nguyên vị trí A."
+    },
+    {
+      "id": "q_192",
+      "num": 192,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 192 (Lec 1+3 - Câu 5 - Đợt 3 - K120). Triệu chứng nào sau đây thường xuất hiện sớm (đầu tiên) trong hội chứng mê sảng?",
+      "options": [
+        "A. Run tay",
+        "B. Mất định hướng",
+        "C. Rối loạn ngôn ngữ",
+        "D. Hoang tưởng, ảo giác"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Mất định hướng",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo tiêu chuẩn chẩn đoán mê sảng của ICD-10 (F05) và DSM-5 cũng như Giáo trình Tâm thần học ĐHYHN, cốt lõi và dấu hiệu sớm nhất của rối loạn ý thức và nhận thức trong mê sảng là suy giảm sự chú ý và mất định hướng (khởi đầu thường là mất định hướng thời gian, sau đó là không gian và bản thân), kèm rối loạn chu kỳ thức – ngủ. Trong 4 phương án đã cho, mất định hướng là triệu chứng xuất hiện sớm nhất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Run tay: Sai vì run tay không phải triệu chứng khởi phát đặc trưng của mọi nguyên nhân mê sảng; đáp án này sẽ đúng trong bối cảnh hội chứng cai rượu (đặc biệt giai đoạn sớm trước khi tiến triển thành sảng rượu - delirium tremens).\n- C. Rối loạn ngôn ngữ: Sai vì ngôn ngữ rời rạc, khó hiểu thường xuất hiện muộn hơn khi ý thức đã u ám rõ rệt ở giai đoạn toàn phát của mê sảng, hoặc là triệu chứng đặc trưng của tổn thương khu trú bán cầu ưu thế (thất ngôn trong đột quỵ, sa sút trí tuệ).\n- D. Hoang tưởng, ảo giác: Sai vì ảo giác (thường là ảo thị) và hoang tưởng rời rạc là các triệu chứng loạn thần thứ phát xuất hiện rõ hơn ở giai đoạn toàn phát của mê sảng, không phải dấu hiệu khởi đầu sớm nhất.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn tâm thần thực tổn - Mê sảng",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 1+3 - Câu 5)"
+    },
+    {
+      "id": "q_193",
+      "num": 193,
+      "part": "Phần VI",
+      "topic": "Rối loạn nhận thức",
+      "q": "Câu 193 (Lec 1+3 - Câu 6 - Đợt 3 - K120). Rối loạn ý thức xuất hiện rõ ràng nhất trong giai đoạn nào của mê sảng?",
+      "options": [
+        "A. Tiền triệu",
+        "B. Toàn phát",
+        "C. Thoái lui",
+        "D. Cả 3 giai đoạn"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Toàn phát",
+      "hint": "Gợi ý (Rối loạn nhận thức): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN, tiến triển lâm sàng của hội chứng mê sảng thường qua 3 giai đoạn: tiền triệu, toàn phát và thoái lui. Ở giai đoạn toàn phát, rối loạn ý thức (u ám, lú lẫn, giảm khả năng tập trung và duy trì chú ý) biểu hiện rõ ràng và nặng nề nhất, đi kèm mất định hướng rõ, ảo giác sinh động, kích động hoặc ức chế tâm thần vận động và dao động nặng về đêm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Tiền triệu: Sai vì ở giai đoạn tiền triệu các biểu hiện còn mờ nhạt, không đặc hiệu như bồn chồn, lo âu, mất ngủ, ác mộng, khó tập trung nhẹ; đáp án này sẽ đúng nếu câu hỏi hỏi về giai đoạn xuất hiện các rối loạn giấc ngủ và lo âu mơ hồ ban đầu.\n- C. Thoái lui: Sai vì ở giai đoạn thoái lui, khi nguyên nhân thực tổn được kiểm soát, ý thức bệnh nhân sáng rõ dần, định hướng hồi phục và giấc ngủ ổn định trở lại; đáp án này đúng khi hỏi về giai đoạn các triệu chứng giảm dần và hồi phục.\n- D. Cả 3 giai đoạn: Sai vì mức độ rối loạn ý thức không đồng đều giữa các giai đoạn mà đạt đỉnh rõ ràng nhất ở giai đoạn toàn phát.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn tâm thần thực tổn - Mê sảng",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 1+3 - Câu 6)"
+    },
+    {
+      "id": "q_194",
+      "num": 194,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 194 (Lec 5 - Câu 1 - Đợt 3 - K120). Tiêu chuẩn về mặt thời gian tối thiểu để chẩn đoán một giai đoạn hưng cảm theo ICD-10 và DSM-5 là:",
+      "options": [
+        "A. 1 tuần",
+        "B. 2 tuần",
+        "C. 2 tháng",
+        "D. 1 năm"
+      ],
+      "correct_idx": 0,
+      "ans": "A. 1 tuần",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo cả ICD-10 (F30 - Giai đoạn hưng cảm) và DSM-5 (Manic Episode), tiêu chuẩn thời gian tối thiểu để chẩn đoán một giai đoạn hưng cảm là khí sắc tăng cao, mở rộng hoặc dễ cáu gắt kèm tăng năng lượng/hoạt động kéo dài ít nhất 1 tuần (7 ngày liên tục), hoặc bất kỳ khoảng thời gian nào nếu mức độ nặng đến mức cần phải nhập viện điều trị.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. 2 tuần: Sai đối với giai đoạn hưng cảm; đáp án này là tiêu chuẩn thời gian tối thiểu để chẩn đoán một giai đoạn trầm cảm (ICD-10: F32; DSM-5: Major Depressive Episode).\n- C. 2 tháng: Sai vì không phải mốc thời gian chẩn đoán giai đoạn hưng cảm; trong DSM-5, khoảng thời gian ít nhất 2 tháng không còn triệu chứng là tiêu chuẩn xác định thuyên giảm hoàn toàn giữa hai giai đoạn trầm cảm tách biệt.\n- D. 1 năm: Sai đối với giai đoạn hưng cảm cấp; mốc 1 năm được dùng trong DSM-5 cho rối loạn trầm cảm dai dẳng (dysthymia) hoặc khí sắc chu kỳ ở trẻ em và thanh thiếu niên (còn ở người lớn là 2 năm).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc - Hưng cảm",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 5 - Câu 1)"
+    },
+    {
+      "id": "q_195",
+      "num": 195,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 195 (Lec 5 - Câu 2 - Đợt 3 - K120). Yếu tố nguy cơ tâm lý xã hội của trầm cảm sau sinh (PPD) là:",
+      "options": [
+        "A. Tiền sử trầm cảm",
+        "B. Hôn nhân hạnh phúc",
+        "C. Thu nhập kinh tế tốt",
+        "D. Có sự hỗ trợ tốt từ gia đình"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Tiền sử trầm cảm",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN và các hướng dẫn lâm sàng về trầm cảm sau sinh (Postpartum Depression - PPD), tiền sử bản thân từng mắc trầm cảm (đặc biệt trầm cảm trong thai kỳ hoặc trầm cảm ở lần sinh trước) là một trong những yếu tố nguy cơ mạnh nhất dự báo khởi phát PPD, bên cạnh các yếu tố stress tâm lý xã hội như xung đột hôn nhân, khó khăn tài chính và thiếu hỗ trợ xã hội.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Hôn nhân hạnh phúc: Sai vì đây là yếu tố bảo vệ giúp giảm nguy cơ PPD; đáp án này sẽ đúng nếu câu hỏi hỏi về yếu tố bảo vệ (ngược lại, xung đột hôn nhân hoặc bạo lực gia đình mới là yếu tố nguy cơ).\n- C. Thu nhập kinh tế tốt: Sai vì điều kiện kinh tế ổn định là yếu tố bảo vệ; hoàn cảnh kinh tế khó khăn, thu nhập thấp mới là yếu tố nguy cơ của PPD.\n- D. Có sự hỗ trợ tốt từ gia đình: Sai vì mạng lưới hỗ trợ gia đình và xã hội là yếu tố bảo vệ quan trọng cho sản phụ sau sinh; thiếu sự hỗ trợ từ chồng và gia đình mới là yếu tố nguy cơ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nBổ sung từ 'nguy cơ' vào câu dẫn ('Yếu tố nguy cơ tâm lý xã hội của trầm cảm sau sinh (PPD) là:') để câu hỏi chặt chẽ và rõ nghĩa hơn về mặt học thuật. Đáp án đúng giữ nguyên so với đề gốc (A. Tiền sử trầm cảm).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc - Trầm cảm sau sinh",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 5 - Câu 2)"
+    },
+    {
+      "id": "q_196",
+      "num": 196,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 196 (Case trầm cảm - Câu 1 - Ý 1/2 - Đợt 3 - K120). Bệnh nhân có các triệu chứng chủ yếu của:",
+      "options": [
+        "A. Trầm cảm",
+        "B. Lo âu",
+        "C. Căng thẳng",
+        "D. Bệnh lý cơ thể"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Trầm cảm",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo tiêu chuẩn chẩn đoán giai đoạn trầm cảm của ICD-10 (F32), bệnh nhân hội tụ đủ cả 3 triệu chứng đặc trưng (chủ yếu) kéo dài 2 tháng (> 2 tuần): (1) khí sắc giảm (chán nản), (2) mất quan tâm thích thú (không còn thích đi bộ, tập thể dục, xem tivi như trước), và (3) giảm năng lượng, dễ mệt mỏi. Đồng thời bệnh nhân có các triệu chứng phổ biến kèm hội chứng sinh học điển hình của trầm cảm (thức dậy sớm hơn bình thường 2 giờ, ăn kém ngon miệng).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Lo âu: Sai vì dù bệnh nhân có lo lắng về bệnh tật, nhưng triệu chứng chủ đạo chi phối lâm sàng 2 tháng qua là tam chứng trầm cảm; đáp án này sẽ đúng nếu nổi bật là lo âu lan tỏa quá mức khó kiểm soát kèm căng cơ, hồi hộp, vã mồ hôi mà không đủ tiêu chuẩn trầm cảm.\n- C. Căng thẳng: Sai vì căng thẳng (stress) là phản ứng đáp ứng với tác nhân gây sang chấn, không giải thích được hội chứng trầm cảm sinh học rõ rệt kéo dài 2 tháng (thức dậy sớm hơn 2 giờ, mất hứng thú toàn bộ).\n- D. Bệnh lý cơ thể: Sai vì thoái hóa khớp gối và loãng xương nhẹ không thể giải thích tình trạng chán nản, mất hứng thú, ăn kém và thức dậy sớm hơn 2 giờ; đáp án này chỉ đúng nếu triệu chứng cơ thể là nguyên nhân trực tiếp duy nhất gây bệnh cảnh.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc - Trầm cảm",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case trầm cảm - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_02"
+    },
+    {
+      "id": "q_197",
+      "num": 197,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 197 (Case trầm cảm - Câu 2 - Ý 2/2 - Đợt 3 - K120). Chẩn đoán phù hợp nhất với bệnh nhân này là:",
+      "options": [
+        "A. Rối loạn trầm cảm",
+        "B. Rối loạn giấc ngủ",
+        "C. Rối loạn ăn uống",
+        "D. Rối loạn hành vi"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Rối loạn trầm cảm",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân có đủ 3 triệu chứng đặc trưng của trầm cảm (chán nản, mất hứng thú, mệt mỏi) cùng các triệu chứng phổ biến và triệu chứng cơ thể điển hình (thức dậy sớm hơn 2 tiếng, chán ăn) kéo dài liên tục 2 tháng (vượt tiêu chuẩn tối thiểu 2 tuần), ảnh hưởng rõ đến hoạt động hàng ngày. Theo ICD-10, đây là Giai đoạn trầm cảm (F32) và theo DSM-5 là Rối loạn trầm cảm chủ yếu (Major Depressive Disorder), nên trong 4 phương án, 'Rối loạn trầm cảm' là chẩn đoán chính xác.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Rối loạn giấc ngủ: Sai vì mất ngủ ở bệnh nhân này là triệu chứng thứ phát nằm trong bệnh cảnh trầm cảm, không phải rối loạn giấc ngủ nguyên phát; đáp án này chỉ đúng khi mất ngủ xuất hiện đơn độc không do rối loạn tâm thần hay bệnh cơ thể khác.\n- C. Rối loạn ăn uống: Sai vì bệnh nhân chỉ chán ăn do trầm cảm chứ không có nỗi sợ tăng cân, rối loạn hình ảnh cơ thể hay hành vi ăn vô độ – đào thải như trong chán ăn tâm thần (AN) hoặc ăn vô độ tâm thần (BN).\n- D. Rối loạn hành vi: Sai vì bệnh nhân không có hành vi chống đối, gây hấn hay vi phạm chuẩn mực xã hội; chẩn đoán này thường gặp ở trẻ em và vị thành niên (như rối loạn cư xử, rối loạn bướng bỉnh chống đối).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nKhôi phục đầy đủ nội dung ca lâm sàng thay cho dấu ba chấm và lược bỏ ghi chú không chuẩn học thuật '(đề ghi như này thật)' ở phương án A. Đáp án đúng giữ nguyên so với đề gốc (A. Rối loạn trầm cảm).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc - Trầm cảm",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case trầm cảm - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_02"
+    },
+    {
+      "id": "q_198",
+      "num": 198,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 198 (Case hưng cảm - Câu 1 - Ý 1/4 - Đợt 3 - K120). Triệu chứng chính hiện tại của bệnh nhân là:",
+      "options": [
+        "A. Triệu chứng trầm cảm (buồn bã)",
+        "B. Triệu chứng hưng cảm",
+        "C. Triệu chứng lo âu lan tỏa",
+        "D. Triệu chứng ám ảnh cưỡng chế"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Triệu chứng hưng cảm",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân biểu hiện tam chứng kinh điển của giai đoạn hưng cảm (ICD-10: F30/F31; DSM-5: Manic Episode): nói nhiều (tư duy phi tán/tăng tốc độ ngôn ngữ), giảm nhu cầu ngủ (ngủ ít vẫn không mệt), và tăng hoạt động có mục đích hoặc hành vi liều lĩnh thiếu kiềm chế (mua sắm vô tội vạ). Kết hợp tiền sử có giai đoạn trầm cảm trước đó, bệnh nhân phù hợp với rối loạn cảm xúc lưỡng cực (F31) hiện tại giai đoạn hưng cảm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Triệu chứng trầm cảm (buồn bã): Sai vì đây là triệu chứng thuộc giai đoạn cũ trong tiền sử chứ không phải bệnh cảnh hiện tại; đáp án này sẽ đúng nếu bệnh nhân hiện đang trong pha trầm cảm.\n- C. Triệu chứng lo âu lan tỏa: Sai vì lo âu lan tỏa biểu hiện bằng lo lắng quá mức, bồn chồn, căng cơ, khó tập trung chứ không gây nói nhiều, giảm nhu cầu ngủ hay mua sắm hoang phí.\n- D. Triệu chứng ám ảnh cưỡng chế: Sai vì OCD đặc trưng bởi ý nghĩ ám ảnh gây khó chịu và hành vi cưỡng chế lặp đi lặp lại nhằm giảm lo âu, không phải hành vi hưng phấn mua sắm vô tội vạ do khí sắc tăng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nLoại bỏ cụm từ khẩu ngữ '(nói chung là các triệu chứng hưng cảm)' trong ca lâm sàng, chuẩn hóa câu dẫn và bổ sung thêm 2 phương án nhiễu C, D. Đáp án đúng giữ nguyên so với đề gốc (B. Triệu chứng hưng cảm).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc lưỡng cực",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case hưng cảm - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_03"
+    },
+    {
+      "id": "q_199",
+      "num": 199,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 199 (Case hưng cảm - Câu 2 - Ý 2/4 - Đợt 3 - K120). Cận lâm sàng nào cần ưu tiên chỉ định cho bệnh nhân này?",
+      "options": [
+        "A. Chụp cộng hưởng từ (MRI) não thường quy",
+        "B. Hóa sinh cơ bản (chức năng thận, điện giải) và TSH (đặc biệt khi dùng Lithium)",
+        "C. Định lượng nồng độ Vitamin D huyết thanh",
+        "D. Chụp X-quang ngực thẳng"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Hóa sinh cơ bản (chức năng thận, điện giải) và TSH (đặc biệt khi dùng Lithium)",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nỞ bệnh nhân rối loạn cảm xúc lưỡng cực giai đoạn hưng cảm, xét nghiệm chức năng tuyến giáp (TSH) cần thiết vừa để loại trừ cường giáp gây hội chứng giống hưng cảm, vừa để đánh giá nền và theo dõi tác dụng phụ suy giáp khi điều trị bằng Lithium. Đồng thời, xét nghiệm hóa sinh cơ bản (đặc biệt chức năng thận ure, creatinin và điện giải đồ) là bắt buộc trước và trong quá trình sử dụng Lithium vì Lithium thải trừ hoàn toàn qua thận, có khoảng điều trị hẹp và có thể gây độc thận cũng như chịu ảnh hưởng trực tiếp của nồng độ natri máu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Chụp cộng hưởng từ (MRI) não thường quy: Sai vì không chỉ định thường quy cho mọi bệnh nhân hưng cảm điển hình; đáp án này sẽ đúng khi bệnh nhân có dấu hiệu thần kinh khu trú, khởi phát muộn bất thường, chấn thương sọ não hoặc nghi ngờ u não/tổn thương thực thể.\n- C. Định lượng nồng độ Vitamin D huyết thanh: Sai vì không phải xét nghiệm cơ bản để chẩn đoán hay theo dõi điều trị hưng cảm cấp hoặc sử dụng Lithium.\n- D. Chụp X-quang ngực thẳng: Sai vì không liên quan trực tiếp đến chẩn đoán hay theo dõi thuốc chỉnh khí sắc trong hưng cảm; chỉ chỉ định khi nghi ngờ bệnh lý hô hấp hoặc tim mạch kèm theo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nChuẩn hóa văn phong câu hỏi ('Làm CLS gì' thành 'Cận lâm sàng nào cần ưu tiên chỉ định cho bệnh nhân này?'), chuẩn hóa chính tả phương án B và bổ sung thêm 2 phương án nhiễu C, D. Đáp án đúng giữ nguyên so với đề gốc (B).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc lưỡng cực",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case hưng cảm - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_03"
+    },
+    {
+      "id": "q_200",
+      "num": 200,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 200 (Case hưng cảm - Câu 3 - Ý 3/4 - Đợt 3 - K120). Yếu tố nguy cơ quan trọng nhất liên quan đến bệnh sinh rối loạn cảm xúc lưỡng cực ở bệnh nhân này là:",
+      "options": [
+        "A. Có anh chị em ruột cũng mắc rối loạn cảm xúc lưỡng cực",
+        "B. Thường xuyên tập thể dục cường độ cao",
+        "C. Chế độ ăn ít muối kéo dài",
+        "D. Làm việc trong môi trường văn phòng ít giao tiếp"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Có anh chị em ruột cũng mắc rối loạn cảm xúc lưỡng cực",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nRối loạn cảm xúc lưỡng cực là một trong những rối loạn tâm thần có tính di truyền cao nhất (tỷ lệ di truyền ước tính 60–85%). Theo Giáo trình Tâm thần học ĐHYHN, người có họ hàng bậc một (cha mẹ, anh chị em ruột) mắc rối loạn cảm xúc lưỡng cực có nguy cơ mắc bệnh cao gấp khoảng 8–10 lần so với dân số chung.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Thường xuyên tập thể dục cường độ cao: Sai vì vận động thể chất đều đặn nói chung là yếu tố có lợi cho sức khỏe tâm thần, không phải yếu tố nguy cơ gây rối loạn cảm xúc lưỡng cực.\n- C. Chế độ ăn ít muối kéo dài: Sai vì ăn ít muối không gây khởi phát rối loạn cảm xúc lưỡng cực; tuy nhiên, ở bệnh nhân đang dùng Lithium, giảm đột ngột lượng muối ăn có thể làm tăng tái hấp thu Lithium ở thận và gây ngộ độc Lithium.\n- D. Làm việc trong môi trường văn phòng ít giao tiếp: Sai vì đây không phải nguyên nhân hay yếu tố nguy cơ đặc hiệu gây rối loạn cảm xúc lưỡng cực (dù căng thẳng và rối loạn nhịp thức – ngủ có thể kích phát đợt bệnh ở người đã có cơ địa di truyền).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc chỉ có 1 phương án A; đã bổ sung đầy đủ 3 phương án nhiễu B, C, D và chuẩn hóa câu dẫn. Đáp án đúng giữ nguyên so với đề gốc (A. Có anh chị em ruột cũng mắc rối loạn cảm xúc lưỡng cực).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc lưỡng cực",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case hưng cảm - Câu 3)",
+      "stem_id": "case_s38_tam_than_d3_03"
+    },
+    {
+      "id": "q_201",
+      "num": 201,
+      "part": "Phần VI",
+      "topic": "Rối loạn cảm xúc",
+      "q": "Câu 201 (Case hưng cảm - Câu 4 - Ý 4/4 - Đợt 3 - K120). Thuốc đầu tay phù hợp nhất để điều trị giai đoạn hưng cảm ở bệnh nhân này là:",
+      "options": [
+        "A. Thuốc chống trầm cảm nhóm SSRIs",
+        "B. Lithium",
+        "C. Diazepam đơn trị",
+        "D. Amitriptyline"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Lithium",
+      "hint": "Gợi ý (Rối loạn cảm xúc): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nLithium là thuốc chỉnh khí sắc (mood stabilizer) kinh điển và là lựa chọn đầu tay trong điều trị giai đoạn hưng cảm cấp cũng như điều trị duy trì dự phòng tái phát rối loạn cảm xúc lưỡng cực (bên cạnh Valproate và các thuốc chống loạn thần không điển hình như Quetiapine, Olanzapine, Risperidone). Lithium giúp ổn định khí sắc hiệu quả và làm giảm rõ rệt nguy cơ tự sát ở bệnh nhân lưỡng cực.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Thuốc chống trầm cảm nhóm SSRIs: Sai và chống chỉ định dùng đơn trị trong rối loạn lưỡng cực giai đoạn hưng cảm vì thuốc chống trầm cảm làm nặng thêm cơn hưng cảm hoặc gây đảo cực/chu kỳ nhanh; SSRIs là lựa chọn đầu tay trong trầm cảm đơn cực và các rối loạn lo âu.\n- C. Diazepam đơn trị: Sai vì benzodiazepine chỉ có vai trò hỗ trợ ngắn hạn để giảm kích động hoặc giúp ngủ trong giai đoạn cấp, không có tác dụng chỉnh khí sắc; đáp án này phù hợp hơn trong cắt cơn lo âu cấp hoặc xử trí hội chứng cai rượu.\n- D. Amitriptyline: Sai vì thuốc chống trầm cảm ba vòng (TCA) có nguy cơ gây đảo cực hưng cảm rất cao ở bệnh nhân lưỡng cực; TCA thường dùng trong trầm cảm kháng trị hoặc đau thần kinh.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc thiếu phương án D; đã bổ sung phương án D ('Fluoxetine đơn trị' hoặc 'Thuốc chống trầm cảm ba vòng (Amitriptyline)') và chuẩn hóa câu dẫn. Đáp án đúng giữ nguyên so với đề gốc (B. Lithium).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn cảm xúc lưỡng cực - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case hưng cảm - Câu 4)",
+      "stem_id": "case_s38_tam_than_d3_03",
+      "is_trap": true,
+      "trap_note": "Đề gốc thiếu phương án D; đã bổ sung phương án D ('Fluoxetine đơn trị' hoặc 'Thuốc chống trầm cảm ba vòng (Amitriptyline)') và chuẩn hóa câu dẫn. Đáp án đúng giữ nguyên so với đề gốc (B. Lithium)."
+    },
+    {
+      "id": "q_202",
+      "num": 202,
+      "part": "Phần VI",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 202 (Lec 6 - Câu 1 - Đợt 3 - K120). Tỷ lệ rối loạn cực khoái chiếm tỷ lệ cao nhất ở đối tượng nào sau đây?",
+      "options": [
+        "A. Nam",
+        "B. Nữ",
+        "C. Trẻ em",
+        "D. Người cao tuổi"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Nữ",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo dịch tễ học trong Giáo trình Tâm thần học ĐHYHN và DSM-5, rối loạn cực khoái (Female Orgasmic Disorder) là một trong những rối loạn chức năng tình dục phổ biến nhất ở nữ giới, với tỷ lệ mắc dao động khoảng 10–42% tùy nhóm tuổi và khảo sát, cao hơn rất nhiều so với tỷ lệ chậm xuất tinh/không cực khoái ở nam giới (thường dưới 5–10%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Nam: Sai vì ở nam giới rối loạn tình dục hay gặp nhất là xuất tinh sớm và rối loạn cương dương, còn rối loạn cực khoái/chậm xuất tinh ít gặp hơn nhiều so với nữ.\n- C. Trẻ em: Sai vì rối loạn chức năng tình dục chỉ được đánh giá và chẩn đoán ở người đã trưởng thành về mặt hoạt động tình dục.\n- D. Người cao tuổi: Sai vì mặc dù chức năng tình dục có thể suy giảm theo tuổi tác (như rối loạn cương dương ở nam hay khô teo âm đạo ở nữ), khi so sánh theo nhóm đối tượng chung thì rối loạn cực khoái đặc trưng chiếm tỷ lệ cao nhất ở nữ giới.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả ở câu hỏi ('cực khóai' thành 'cực khoái') và lỗi mã hóa ký tự ở phương án D ('Người cao tui' thành 'Người cao tuổi'). Đáp án đúng giữ nguyên so với đề gốc (B. Nữ).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 6 - Câu 1)"
+    },
+    {
+      "id": "q_203",
+      "num": 203,
+      "part": "Phần VI",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 203 (Lec 6 - Câu 2 - Đợt 3 - K120). Hoạt hóa thụ thể giao cảm Adrenergic Alpha-2 (và Alpha-1) tại thể hang dương vật gây nên tác dụng nào sau đây?",
+      "options": [
+        "A. Giãn cơ trơn thể hang",
+        "B. Duy trì trạng thái mềm dương vật",
+        "C. Kích thích tiết oxytocin",
+        "D. Tăng tiết testosterone"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Duy trì trạng thái mềm dương vật",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong sinh lý cương dương, hệ thần kinh giao cảm giải phóng norepinephrine tác động lên các thụ thể alpha-adrenergic (alpha-1 và alpha-2) ở cơ trơn động mạch xoắn và bè cơ trơn thể hang, gây co cơ trơn thể hang, làm giảm dòng máu động mạch vào và tăng thoát máu tĩnh mạch, từ đó duy trì trạng thái mềm (xìu/detumescence) của dương vật.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Giãn cơ trơn thể hang: Sai vì giãn cơ trơn thể hang là cơ chế gây cương dương do hệ phó giao cảm thông qua Nitric Oxide (NO) và cGMP thực hiện; đáp án này sẽ đúng nếu câu hỏi hỏi về tác dụng của NO hoặc thuốc ức chế PDE5 (Sildenafil).\n- C. Kích thích tiết oxytocin: Sai vì oxytocin được giải phóng từ thùy sau tuyến yên liên quan đến cảm giác gắn kết, cực khoái và co bóp cơ trơn tử cung/tuyến vú, không phải tác dụng trực tiếp của thụ thể alpha-2 tại thể hang.\n- D. Tăng tiết testosterone: Sai vì testosterone được tế bào Leydig của tinh hoàn tiết ra dưới sự điều hòa của trục hạ đồi – tuyến yên (GnRH, LH), không do kích thích thụ thể alpha-2 tại thể hang.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả phương án D ('testosterol' thành 'testosterone') và diễn đạt lại câu dẫn đầy đủ ngữ cảnh sinh lý tình dục học. Đáp án đúng giữ nguyên so với đề gốc (B. Duy trì trạng thái mềm dương vật).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục - Sinh lý",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 6 - Câu 2)"
+    },
+    {
+      "id": "q_204",
+      "num": 204,
+      "part": "Phần VI",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 204 (Lec 6 - Câu 3 - Đợt 3 - K120). Điều trị bổ sung testosterone lâu dài cần đặc biệt lưu ý biến chứng nào sau đây?",
+      "options": [
+        "A. Giảm hematocrit (Hct)",
+        "B. Giảm mật độ xương",
+        "C. Giảm khối cơ bắp",
+        "D. Tăng nguy cơ ung thư tuyến tiền liệt"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Tăng nguy cơ ung thư tuyến tiền liệt",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTuyến tiền liệt là cơ quan phụ thuộc androgen. Liệu pháp bổ sung testosterone kéo dài có thể kích thích tăng sinh mô tuyến tiền liệt, làm nặng thêm phì đại lành tính tuyến tiền liệt và thúc đẩy sự phát triển của ung thư tuyến tiền liệt tiềm ẩn (do đó bắt buộc phải tầm soát PSA và thăm khám tuyến tiền liệt trước và trong quá trình điều trị). Ngoài ra, testosterone còn gây đa hồng cầu (tăng Hct).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Giảm hematocrit (Hct): Sai vì testosterone kích thích tạo hồng cầu nên biến chứng thực tế là TĂNG hematocrit (đa hồng cầu), không phải giảm Hct.\n- B. Giảm mật độ xương: Sai vì testosterone có tác dụng đồng hóa giúp TĂNG mật độ khoáng xương; giảm mật độ xương (loãng xương) là hậu quả của tình trạng suy sinh dục/thiếu hụt testosterone.\n- C. Giảm khối cơ bắp: Sai vì testosterone làm TĂNG tổng hợp protein và tăng khối cơ; giảm khối cơ gặp trong thiếu hụt testosterone hoặc điều trị ức chế androgen.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả và viết tắt không chuẩn ('testosterol' thành 'testosterone', 'hct' thành 'hematocrit (Hct)', 'ut' thành 'ung thư'). Đáp án đúng giữ nguyên so với đề gốc (D. Tăng nguy cơ ung thư tuyến tiền liệt).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 6 - Câu 3)"
+    },
+    {
+      "id": "q_205",
+      "num": 205,
+      "part": "Phần VI",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 205 (Case mãn kinh - Câu 1 - Ý 1/2 - Đợt 3 - K120). Liệu pháp nội tiết phù hợp nhất để điều trị tình trạng teo âm đạo và giao hợp đau ở bệnh nhân này là:",
+      "options": [
+        "A. Testosterone",
+        "B. Estrogen",
+        "C. Progesterone đơn trị",
+        "D. Thuốc ức chế PDE5 (Sildenafil)"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Estrogen",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nỞ phụ nữ sau mãn kinh, sự suy giảm nồng độ estrogen là nguyên nhân trực tiếp gây hội chứng tiết niệu – sinh dục thời kỳ mãn kinh (GSM) với biểu hiện teo niêm mạc âm đạo, giảm tiết dịch bôi trơn, tăng pH âm đạo và giao hợp đau. Bổ sung estrogen (đặc biệt ưu tiên dạng estrogen đặt/bôi tại chỗ âm đạo liều thấp) giúp phục hồi độ dày biểu mô âm đạo, tăng tưới máu và cải thiện rõ rệt triệu chứng đau khi quan hệ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Testosterone: Sai vì testosterone không phải thuốc đầu tay để phục hồi biểu mô niêm mạc âm đạo bị teo; testosterone liều thấp đôi khi chỉ được cân nhắc trong rối loạn giảm ham muốn tình dục (HSDD) ở phụ nữ sau mãn kinh.\n- C. Progesterone đơn trị: Sai vì progesterone không có tác dụng làm dày và phục hồi niêm mạc âm đạo bị teo; progestin chỉ được phối hợp cùng estrogen đường toàn thân ở phụ nữ còn tử cung để bảo vệ nội mạc tử cung.\n- D. Thuốc ức chế PDE5 (Sildenafil): Sai vì nhóm thuốc này được chỉ định chính cho rối loạn cương dương ở nam giới, không giải quyết nguyên nhân teo niêm mạc âm đạo do thiếu hụt estrogen ở phụ nữ mãn kinh.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả ('mãn kinb' thành 'mãn kinh', 'Testosterol' thành 'Testosterone'), chuẩn hóa câu dẫn và bổ sung 2 phương án nhiễu C, D. Đáp án đúng giữ nguyên so với đề gốc (B. Estrogen).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case mãn kinh - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_04"
+    },
+    {
+      "id": "q_206",
+      "num": 206,
+      "part": "Phần VI",
+      "topic": "Rối loạn tình dục",
+      "q": "Câu 206 (Case mãn kinh - Câu 2 - Ý 2/2 - Đợt 3 - K120). Nếu bệnh nhân này có yếu tố nguy cơ cao mắc ung thư vú, hướng xử trí phù hợp hơn so với liệu pháp estrogen toàn thân là:",
+      "options": [
+        "A. Phytoestrogen và gel bôi trơn",
+        "B. Estrogen đường uống liều cao",
+        "C. Testosterone tiêm bắp kéo dài",
+        "D. Thuốc chống trầm cảm nhóm SSRIs"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Phytoestrogen và gel bôi trơn",
+      "hint": "Gợi ý (Rối loạn tình dục): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nỞ phụ nữ mãn kinh có nguy cơ cao ung thư vú, liệu pháp estrogen đường toàn thân thường bị chống chỉ định hoặc rất hạn chế do lo ngại kích thích thụ thể estrogen tại mô tuyến vú. Theo bài giảng ĐHYHN, hướng thay thế được đề cập là sử dụng gel bôi trơn/dưỡng ẩm âm đạo kết hợp phytoestrogen (estrogen thực vật có ái lực yếu hơn nhiều). Lưu ý lâm sàng cập nhật: chất bôi trơn và dưỡng ẩm không nội tiết luôn là bước đầu tiên an toàn nhất, và vẫn cần thận trọng với phytoestrogen đường toàn thân ở bệnh nhân có tiền sử ung thư vú dương tính thụ thể nội tiết.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Estrogen đường uống liều cao: Sai vì làm tăng rõ rệt nguy cơ ung thư vú cũng như huyết khối tĩnh mạch; chống chỉ định ở nhóm nguy cơ cao ung thư vú.\n- C. Testosterone tiêm bắp kéo dài: Sai vì không điều trị trực tiếp tình trạng khô teo âm đạo, đồng thời testosterone có thể được chuyển hóa thơm hóa thành estrogen và gây tác dụng phụ nam hóa.\n- D. Thuốc chống trầm cảm nhóm SSRIs: Sai vì SSRIs không cải thiện teo âm đạo mà ngược lại còn có thể gây tác dụng phụ giảm ham muốn và khó đạt cực khoái; SSRIs chỉ dùng nếu bệnh nhân có trầm cảm, lo âu hoặc cơn bốc hỏa nặng (như Paroxetine liều thấp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả ('Phyestrogen' thành 'Phytoestrogen', 'UT' thành 'ung thư'), chuẩn hóa câu dẫn và bổ sung đầy đủ 3 phương án nhiễu B, C, D. Đáp án đúng giữ nguyên so với đề gốc (A. Phytoestrogen và gel bôi trơn).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn chức năng tình dục - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case mãn kinh - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_04"
+    },
+    {
+      "id": "q_207",
+      "num": 207,
+      "part": "Phần VI",
+      "topic": "Rối loạn giấc ngủ",
+      "q": "Câu 207 (Case giấc ngủ - Câu 1 - Ý 1/2 - Đợt 3 - K120). Chẩn đoán phù hợp nhất với bệnh nhân này là:",
+      "options": [
+        "A. Mất ngủ",
+        "B. Ngủ nhiều (Rối loạn ngủ nhiều)",
+        "C. Ngủ rũ",
+        "D. Rối loạn nhịp thức – ngủ"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Ngủ nhiều (Rối loạn ngủ nhiều)",
+      "hint": "Gợi ý (Rối loạn giấc ngủ): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo DSM-5 (Hypersomnolence Disorder) và ICD-10 (F51.1 - Ngủ nhiều không thực tổn), đặc trưng của rối loạn ngủ nhiều là tình trạng buồn ngủ quá mức vào ban ngày dù thời lượng giấc ngủ chính ban đêm đã đủ hoặc kéo dài (từ 7–9 giờ trở lên), giấc ngủ không mang lại cảm giác sảng khoái và gây suy giảm rõ rệt chức năng nghề nghiệp, xã hội mà không có các đặc điểm của chứng ngủ rũ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Mất ngủ: Sai vì bệnh nhân ngủ ban đêm đủ 8–9 giờ, không khó vào giấc hay thiếu thời lượng ngủ; đáp án này đúng khi bệnh nhân khó bắt đầu ngủ, khó duy trì giấc ngủ hoặc thức dậy quá sớm.\n- C. Ngủ rũ: Sai vì ngủ rũ (Narcolepsy) đặc trưng bởi các cơn buồn ngủ không thể cưỡng lại xảy ra đột ngột vào ban ngày kèm các triệu chứng rối loạn giấc ngủ REM điển hình như mất trương lực cơ đột ngột (cataplexy), bóng đè hoặc ảo giác lúc sắp ngủ/thức dậy.\n- D. Rối loạn nhịp thức – ngủ: Sai vì rối loạn này xuất hiện khi chu kỳ ngủ của bệnh nhân bị lệch pha so với lịch trình xã hội (như làm ca đêm, lệch múi giờ jet lag), trong khi bệnh nhân vẫn ngủ bình thường vào ban đêm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc thiếu phương án D; đã chuẩn hóa văn phong ca lâm sàng và bổ sung phương án D ('Rối loạn nhịp thức – ngủ'). Đáp án đúng giữ nguyên so với đề gốc (B. Ngủ nhiều (Rối loạn ngủ nhiều)).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn giấc ngủ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case giấc ngủ - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_05"
+    },
+    {
+      "id": "q_208",
+      "num": 208,
+      "part": "Phần VI",
+      "topic": "Rối loạn giấc ngủ",
+      "q": "Câu 208 (Case giấc ngủ - Câu 2 - Ý 2/2 - Đợt 3 - K120). Thuốc điều trị phù hợp nhất cho bệnh nhân này là:",
+      "options": [
+        "A. Sertraline",
+        "B. Diazepam",
+        "C. Thuốc kích thích tăng tỉnh táo (Armodafinil)",
+        "D. Zolpidem"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Thuốc kích thích tăng tỉnh táo (Armodafinil)",
+      "hint": "Gợi ý (Rối loạn giấc ngủ): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong điều trị dược lý rối loạn ngủ nhiều nguyên phát (hypersomnolence) gây buồn ngủ ban ngày nghiêm trọng ảnh hưởng công việc, các thuốc thúc đẩy sự tỉnh táo (wakefulness-promoting agents) như Modafinil và Armodafinil là lựa chọn hàng đầu. Thuốc tác động lên hệ thống dopamine/histamine/orexin giúp duy trì sự tỉnh táo vào ban ngày với nguy cơ lệ thuộc thấp hơn các chất kích thích amphetamine cổ điển.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Sertraline: Sai vì đây là thuốc chống trầm cảm nhóm SSRI, không phải thuốc đặc hiệu để điều trị triệu chứng buồn ngủ ban ngày nguyên phát; đáp án này chỉ phù hợp nếu buồn ngủ nhiều là biểu hiện của rối loạn trầm cảm.\n- B. Diazepam: Sai vì benzodiazepine có tác dụng an thần gây ngủ, sẽ làm nặng thêm tình trạng buồn ngủ và mệt mỏi ban ngày; thuốc này chỉ dùng ngắn hạn cho lo âu cấp hoặc một số rối loạn mất ngủ/cai rượu.\n- D. Zolpidem: Sai vì đây là thuốc ngủ nhóm non-benzodiazepine (nhóm Z), được chỉ định điều trị chứng mất ngủ chứ không dùng cho chứng ngủ nhiều.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả phương án A ('Sertralin' thành 'Sertraline'), chuẩn hóa ca lâm sàng và bổ sung phương án D ('Zolpidem'). Đáp án đúng giữ nguyên so với đề gốc (C. Thuốc kích thích tăng tỉnh táo (Armodafinil)).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn giấc ngủ - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case giấc ngủ - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_05"
+    },
+    {
+      "id": "q_209",
+      "num": 209,
+      "part": "Phần VI",
+      "topic": "Rối loạn sử dụng chất",
+      "q": "Câu 209 (Lec 8 - Câu 1 - Đợt 3 - K120). Phát biểu nào sau đây đúng về tình trạng sử dụng và nghiện chất ở lứa tuổi thanh thiếu niên?",
+      "options": [
+        "A. Nicotine là chất được sử dụng nhiều nhất ở tuổi thanh thiếu niên",
+        "B. Thanh thiếu niên là nhóm tuổi có tỷ lệ sử dụng chất cao nhất trong dân số",
+        "C. Thanh thiếu niên thường sử dụng chất một mình",
+        "D. Khoảng 50% thanh thiếu niên đã từng sử dụng ít nhất một chất gây nghiện"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Khoảng 50% thanh thiếu niên đã từng sử dụng ít nhất một chất gây nghiện",
+      "hint": "Gợi ý (Rối loạn sử dụng chất): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo các số liệu dịch tễ học được giảng dạy trong bài Rối loạn sử dụng chất ở thanh thiếu niên (Giáo trình Tâm thần học ĐHYHN và khảo sát dịch tễ học quốc tế như Monitoring the Future), khoảng 50% (gần một nửa) thanh thiếu niên trước khi kết thúc bậc trung học đã từng thử sử dụng ít nhất một chất gây nghiện (bao gồm rượu bia, thuốc lá hoặc các chất cấm như cần sa).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Nicotine là chất được sử dụng nhiều nhất ở tuổi thanh thiếu niên: Sai vì rượu/bia (alcohol) mới là chất hướng thần được sử dụng phổ biến nhất ở lứa tuổi thanh thiếu niên, đứng trên cả nicotine và cần sa.\n- B. Thanh thiếu niên là nhóm tuổi có tỷ lệ sử dụng chất cao nhất trong dân số: Sai vì tỷ lệ sử dụng chất thường đạt đỉnh ở nhóm thanh niên trẻ trưởng thành (khoảng 18–25 tuổi), không phải nhóm vị thành niên dưới 18 tuổi.\n- C. Thanh thiếu niên thường sử dụng chất một mình: Sai vì đặc điểm tâm lý lứa tuổi thanh thiếu niên chịu ảnh hưởng rất mạnh từ bạn bè đồng trang lứa, nên phần lớn các em bắt đầu và sử dụng chất theo nhóm bạn chứ hiếm khi dùng một mình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nChuẩn hóa viết tắt ('sd' thành 'sử dụng') và diễn đạt câu hỏi cùng các phương án đầy đủ, chính xác theo Giáo trình Tâm thần học ĐHYHN. Đáp án đúng giữ nguyên so với đề gốc (D. Khoảng 50% thanh thiếu niên đã từng sử dụng ít nhất một chất gây nghiện).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn sử dụng chất",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 8 - Câu 1)"
+    },
+    {
+      "id": "q_210",
+      "num": 210,
+      "part": "Phần VI",
+      "topic": "Rối loạn sử dụng chất",
+      "q": "Câu 210 (Lec 8 - Câu 2 - Đợt 3 - K120). Chất gây nghiện nào sau đây có nguồn gốc từ tự nhiên?",
+      "options": [
+        "A. Cần sa",
+        "B. Heroin",
+        "C. Methadone",
+        "D. Methamphetamine"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Cần sa",
+      "hint": "Gợi ý (Rối loạn sử dụng chất): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nCần sa (Cannabis, với hoạt chất chính là delta-9-tetrahydrocannabinol - THC) là chất gây nghiện có nguồn gốc hoàn toàn từ tự nhiên, được thu hái trực tiếp từ hoa, lá và nhựa của cây gai dầu (Cannabis sativa hoặc Cannabis indica).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Heroin: Sai vì Heroin (diacetylmorphine) là chất dạng thuốc phiện BÁN TỔNG HỢP, được điều chế hóa học bằng cách acetyl hóa morphine chiết xuất từ nhựa cây thuốc phiện; đáp án này đúng khi hỏi về chất gây nghiện bán tổng hợp.\n- C. Methadone: Sai vì Methadone là chất dạng thuốc phiện TỔNG HỢP hoàn toàn trong phòng thí nghiệm, được sử dụng trong điều trị thay thế nghiện các chất dạng thuốc phiện.\n- D. Methamphetamine: Sai vì Methamphetamine (ma túy đá) là chất kích thích tâm thần thuộc nhóm amphetamine TỔNG HỢP hoàn toàn.\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn sử dụng chất",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 8 - Câu 2)"
+    },
+    {
+      "id": "q_211",
+      "num": 211,
+      "part": "Phần VI",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 211 (Lec 9 - Câu 1 - Đợt 3 - K120). Đặc điểm nào sau đây giúp phân biệt chán ăn tâm thần (AN) và ăn vô độ tâm thần (BN)?",
+      "options": [
+        "A. AN có nỗi ám ảnh về hình dáng cơ thể, còn BN không có ám ảnh này",
+        "B. AN thường gây suy dinh dưỡng (nhẹ cân rõ), còn BN cân nặng thường bình thường hoặc ít bị ảnh hưởng",
+        "C. AN chỉ gặp ở nam giới, còn BN chỉ gặp ở nữ giới",
+        "D. AN không bao giờ có hành vi nôn móc họng, còn BN luôn có hành vi nôn móc họng"
+      ],
+      "correct_idx": 1,
+      "ans": "B. AN thường gây suy dinh dưỡng (nhẹ cân rõ), còn BN cân nặng thường bình thường hoặc ít bị ảnh hưởng",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F50.0 và F50.2) và DSM-5, điểm phân biệt lâm sàng cốt lõi nhất giữa chán ăn tâm thần (Anorexia Nervosa - AN) và ăn vô độ tâm thần (Bulimia Nervosa - BN) là tình trạng cân nặng: bệnh nhân AN hạn chế năng lượng dẫn đến cân nặng thấp hơn đáng kể so với chuẩn (suy dinh dưỡng, gầy rõ), trong khi bệnh nhân BN có các cơn ăn vô độ kèm hành vi bù trừ nên cân nặng thường duy trì ở mức bình thường hoặc thậm chí hơi thừa cân.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. AN có nỗi ám ảnh về hình dáng cơ thể, còn BN không có ám ảnh này: Sai vì cả AN và BN đều có đặc điểm chung là quá bận tâm và đánh giá giá trị bản thân phụ thuộc quá mức vào hình dáng và cân nặng cơ thể.\n- C. AN chỉ gặp ở nam giới, còn BN chỉ gặp ở nữ giới: Sai vì cả hai rối loạn ăn uống này đều phổ biến hơn nhiều ở nữ giới trẻ tuổi (tỷ lệ nữ/nam khoảng 10:1), dù vẫn có thể gặp ở nam giới.\n- D. AN không bao giờ có hành vi nôn móc họng, còn BN luôn có hành vi nôn móc họng: Sai vì AN có hai phân thể là thể hạn chế và thể ăn vô độ/đào thải (có nôn móc họng hoặc dùng thuốc nhuận tràng), còn BN có thể dùng hành vi bù trừ không đào thải như nhịn ăn hoặc tập thể dục quá mức thay vì nôn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nMở rộng chữ viết tắt 'PB' thành 'phân biệt', loại bỏ dòng ghi chú không chuẩn 'C. D sai rõ nên k nhớ' và bổ sung 2 phương án nhiễu C, D học thuật về rối loạn ăn uống. Đáp án đúng giữ nguyên so với đề gốc (B).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 9 - Câu 1)"
+    },
+    {
+      "id": "q_212",
+      "num": 212,
+      "part": "Phần VI",
+      "topic": "Rối loạn ăn uống",
+      "q": "Câu 212 (Lec 9 - Câu 2 - Đợt 3 - K120). Theo tiêu chuẩn DSM-5, mức độ nghiêm trọng (trầm trọng/rất nặng) của chán ăn tâm thần (Anorexia Nervosa) ở người trưởng thành được xác định khi chỉ số khối cơ thể (BMI) là:",
+      "options": [
+        "A. BMI >= 17 kg/m2",
+        "B. BMI từ 16 đến 16,99 kg/m2",
+        "C. BMI từ 15 đến 15,99 kg/m2",
+        "D. BMI < 15 kg/m2"
+      ],
+      "correct_idx": 3,
+      "ans": "D. BMI < 15 kg/m2",
+      "hint": "Gợi ý (Rối loạn ăn uống): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo tiêu chuẩn phân độ nặng cho người lớn bị chán ăn tâm thần (Anorexia Nervosa) của DSM-5 dựa trên chỉ số BMI: Nhẹ (Mild) khi BMI >= 17 kg/m2; Trung bình (Moderate) khi BMI 16–16,99 kg/m2; Nặng (Severe) khi BMI 15–15,99 kg/m2; và Nghiêm trọng/Rất nặng (Extreme) khi BMI < 15 kg/m2.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. BMI >= 17 kg/m2: Sai đối với mức độ nghiêm trọng; đây là ngưỡng phân độ mức độ NHẸ của chán ăn tâm thần theo DSM-5.\n- B. BMI từ 16 đến 16,99 kg/m2: Sai đối với mức độ nghiêm trọng; đây là ngưỡng phân độ mức độ TRUNG BÌNH của chán ăn tâm thần theo DSM-5.\n- C. BMI từ 15 đến 15,99 kg/m2: Sai đối với mức độ nghiêm trọng; đây là ngưỡng phân độ mức độ NẶNG (Severe) của chán ăn tâm thần theo DSM-5.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nHoàn thiện câu dẫn nêu rõ tiêu chuẩn phân độ nặng của chán ăn tâm thần theo DSM-5, bỏ các nhãn phân độ ('Trung bình:', 'Nặng:', 'Nghiêm trọng:') trong phương án B, C, D để tránh lộ đáp án, và sửa lỗi đơn vị phương án D ('kg/m' thành 'kg/m2'). Đáp án đúng giữ nguyên vị trí D (BMI < 15 kg/m2).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn ăn uống",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 9 - Câu 2)",
+      "is_trap": true,
+      "trap_note": "Hoàn thiện câu dẫn nêu rõ tiêu chuẩn phân độ nặng của chán ăn tâm thần theo DSM-5, bỏ các nhãn phân độ ('Trung bình:', 'Nặng:', 'Nghiêm trọng:') trong phương án B, C, D để tránh lộ đáp án, và sửa lỗi đơn vị phương án D ('kg/m' thành 'kg/m2'). Đáp án đúng giữ nguyên vị trí D (BMI < 15 kg/m2)."
+    },
+    {
+      "id": "q_213",
+      "num": 213,
+      "part": "Phần VI",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 213 (Lec 10 - Câu 1 - Đợt 3 - K120). Yếu tố nào sau đây là yếu tố tiên lượng xấu trong bệnh tâm thần phân liệt?",
+      "options": [
+        "A. Ít đợt tái phát cấp",
+        "B. Khởi phát ở lứa tuổi trẻ (khởi phát sớm)",
+        "C. Có anh chị em bị rối loạn cảm xúc (ngoài tâm thần phân liệt)",
+        "D. Khởi phát cấp tính với triệu chứng dương tính nổi bật"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Khởi phát ở lứa tuổi trẻ (khởi phát sớm)",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN, các yếu tố tiên lượng xấu của tâm thần phân liệt bao gồm: khởi phát sớm (lứa tuổi trẻ), khởi phát từ từ âm ỉ không rõ yếu tố thúc đẩy, giới nam, triệu chứng âm tính chiếm ưu thế, tiền sử gia đình có người mắc tâm thần phân liệt, thời gian loạn thần không được điều trị (DUP) kéo dài và tái phát nhiều lần. Khởi phát sớm làm gián đoạn quá trình phát triển nhận thức, học tập và kỹ năng xã hội nên tiên lượng phục hồi kém hơn.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Ít đợt tái phát cấp: Sai vì ít đợt tái phát cho thấy đáp ứng điều trị và tuân thủ thuốc tốt, là yếu tố tiên lượng TỐT.\n- C. Có anh chị em bị rối loạn cảm xúc (ngoài tâm thần phân liệt): Sai vì tiền sử gia đình có rối loạn cảm xúc thường liên quan đến tiên lượng tốt hơn (thường gặp trong rối loạn phân liệt cảm xúc hoặc rối loạn khí sắc), trong khi tiền sử gia đình mắc tâm thần phân liệt mới là yếu tố tiên lượng xấu.\n- D. Khởi phát cấp tính với triệu chứng dương tính nổi bật: Sai vì khởi phát cấp tính (đặc biệt sau stress) kèm triệu chứng dương tính rầm rộ thường đáp ứng tốt với thuốc chống loạn thần, là yếu tố tiên lượng TỐT.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc thiếu phương án D; đã chuẩn hóa phương án B ('Bị lúc trẻ' thành 'Khởi phát ở lứa tuổi trẻ (khởi phát sớm)') và bổ sung phương án D ('Có triệu chứng dương tính nổi bật và khởi phát cấp tính'). Đáp án đúng giữ nguyên so với đề gốc (B).\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần phân liệt",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 10 - Câu 1)"
+    },
+    {
+      "id": "q_214",
+      "num": 214,
+      "part": "Phần VI",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 214 (Case loạn thần - Câu 1 - Ý 1/3 - Đợt 3 - K120). Triệu chứng nổi bật nhất ở bệnh nhân này thuộc nhóm rối loạn nào?",
+      "options": [
+        "A. Rối loạn hành vi",
+        "B. Rối loạn cảm xúc",
+        "C. Rối loạn tư duy",
+        "D. Rối loạn tri giác"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Rối loạn tư duy",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nBệnh nhân có niềm tin sai lầm cố định rằng mọi người xung quanh đang theo dõi và gắn camera giám sát mình, không thể lay chuyển dù được vợ giải thích bằng lý lẽ thực tế — đây là hoang tưởng bị theo dõi, thuộc nhóm rối loạn nội dung tư duy. Các hành động lục tung nhà hay không dám ra ngoài chỉ là hành vi thứ phát chi phối bởi hoang tưởng này.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Rối loạn hành vi: Sai vì việc lục nhà tìm camera và tránh ra ngoài là hậu quả thứ phát do hoang tưởng chi phối, không phải rối loạn hành vi nguyên phát; đáp án này đúng khi hành vi kích động, bất động căng trương lực hoặc hành vi dị kỳ tự phát chiếm ưu thế.\n- B. Rối loạn cảm xúc: Sai vì bệnh nhân không biểu hiện khí sắc trầm hay hưng cảm làm triệu chứng cốt lõi; đáp án này đúng trong trầm cảm hoặc hưng cảm.\n- D. Rối loạn tri giác: Sai vì ca lâm sàng không mô tả ảo giác (nghe tiếng nói, nhìn thấy hình ảnh không có thật) hay ảo tưởng; đáp án này đúng khi nổi bật là ảo thanh, ảo thị.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nLoại bỏ ghi chú khẩu ngữ '(đề nói thẳng rứa thật)' và chuẩn hóa chính tả ca lâm sàng. Đáp án đúng giữ nguyên so với đề gốc (C. Rối loạn tư duy).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần - Triệu chứng học",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case loạn thần - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_06"
+    },
+    {
+      "id": "q_215",
+      "num": 215,
+      "part": "Phần VI",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 215 (Case loạn thần - Câu 2 - Ý 2/3 - Đợt 3 - K120). Chẩn đoán phù hợp nhất với bệnh nhân này là:",
+      "options": [
+        "A. Rối loạn loạn thần do sử dụng đa chất",
+        "B. Rối loạn tâm thần thực tổn",
+        "C. Tâm thần phân liệt",
+        "D. Rối loạn loạn thần cấp và nhất thời"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Rối loạn loạn thần cấp và nhất thời",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo ICD-10 (F23 - Rối loạn loạn thần cấp và nhất thời), bệnh cảnh khởi phát cấp ở người có tiền sử khỏe mạnh, có liên quan rõ đến yếu tố sang chấn tâm lý cấp (áp lực công việc lớn), nổi bật với triệu chứng hoang tưởng bị theo dõi và chưa có dữ kiện kéo dài đủ tiêu chuẩn thời gian của tâm thần phân liệt (ICD-10 yêu cầu >= 1 tháng, DSM-5 yêu cầu >= 6 tháng). Vì vậy chẩn đoán phù hợp nhất là Rối loạn loạn thần cấp và nhất thời.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Rối loạn loạn thần do sử dụng đa chất: Sai vì bệnh sử đã khẳng định rõ bệnh nhân không sử dụng đa chất gây nghiện; đáp án này đúng khi loạn thần khởi phát trong hoặc ngay sau khi sử dụng chất kích thích (như methamphetamine, cần sa).\n- B. Rối loạn tâm thần thực tổn: Sai vì bệnh nhân tiền sử khỏe mạnh, không có bằng chứng bệnh lý tổn thương não hay bệnh nội khoa gây loạn thần.\n- C. Tâm thần phân liệt: Sai vì chưa có dữ kiện thời gian kéo dài >= 1 tháng (theo ICD-10) hoặc >= 6 tháng (theo DSM-5), đồng thời thiếu các triệu chứng đặc trưng bậc nhất hoặc triệu chứng âm tính đi kèm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nSửa lỗi chính tả ở phương án A ('sử dung' thành 'sử dụng') và chuẩn hóa văn phong ca lâm sàng. Đáp án đúng giữ nguyên so với đề gốc (D. Rối loạn loạn thần cấp và nhất thời).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần cấp và nhất thời",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case loạn thần - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_06"
+    },
+    {
+      "id": "q_216",
+      "num": 216,
+      "part": "Phần VI",
+      "topic": "Rối loạn loạn thần",
+      "q": "Câu 216 (Case loạn thần - Câu 3 - Ý 3/3 - Đợt 3 - K120). Biện pháp điều trị quan trọng nhất ở giai đoạn cấp cho bệnh nhân này là:",
+      "options": [
+        "A. Liệu pháp tâm lý đơn trị",
+        "B. Hóa dược (thuốc chống loạn thần)",
+        "C. Liệu pháp sốc điện (ECT) ngay từ đầu",
+        "D. Chỉ cần nghỉ ngơi và theo dõi tại nhà"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Hóa dược (thuốc chống loạn thần)",
+      "hint": "Gợi ý (Rối loạn loạn thần): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTrong giai đoạn cấp của rối loạn loạn thần (rối loạn loạn thần cấp và nhất thời cũng như tâm thần phân liệt), liệu pháp hóa dược bằng thuốc chống loạn thần (ưu tiên thế hệ hai như Risperidone, Olanzapine, Quetiapine hoặc thế hệ một khi cần) là nền tảng điều trị quan trọng nhất. Thuốc giúp đối kháng thụ thể dopamine D2 tại đường dẫn truyền trung não – hệ viền, nhanh chóng kiểm soát hoang tưởng, giải tỏa lo âu kích động và phòng ngừa hành vi nguy hiểm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Liệu pháp tâm lý đơn trị: Sai vì khi bệnh nhân đang có hoang tưởng cố định, mất phê phán, liệu pháp tâm lý đơn thuần không thể cắt được triệu chứng loạn thần; liệu pháp tâm lý chỉ đóng vai trò hỗ trợ sau khi hóa dược đã ổn định triệu chứng cấp.\n- C. Liệu pháp sốc điện (ECT) ngay từ đầu: Sai vì ECT không phải lựa chọn đầu tay trong rối loạn loạn thần cấp thông thường; đáp án này chỉ đúng khi bệnh nhân có căng trương lực nặng, nguy cơ tự sát cấp hoặc kháng trị với thuốc chống loạn thần.\n- D. Chỉ cần nghỉ ngơi và theo dõi tại nhà: Sai vì loạn thần cấp có nguy cơ gây hành vi tự vệ hoặc gây hại không lường trước do hoang tưởng chi phối và cần được can thiệp bằng thuốc sớm để cải thiện tiên lượng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nKhôi phục đầy đủ nội dung ca lâm sàng, chuẩn hóa phương án B ('Hoá dược' thành 'Hóa dược (thuốc chống loạn thần)') và bổ sung 2 phương án nhiễu C, D. Đáp án đúng giữ nguyên so với đề gốc (B).\n\n🏷️ Chủ đề / Thẻ kiến thức: Rối loạn loạn thần - Điều trị",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case loạn thần - Câu 3)",
+      "stem_id": "case_s38_tam_than_d3_06"
+    },
+    {
+      "id": "q_217",
+      "num": 217,
+      "part": "Phần VI",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 217 (Lec 11 - Câu 1 - Đợt 3 - K120). Yếu tố nguy cơ quan trọng góp phần gây nên rối loạn cư xử (Conduct Disorder) ở trẻ em và thanh thiếu niên là:",
+      "options": [
+        "A. Gia đình có bạo lực",
+        "B. Tiền sử bị bỏ rơi hoặc lạm dụng",
+        "C. Bạo lực học đường và môi trường bạn bè xấu",
+        "D. Cả 3 yếu tố trên"
+      ],
+      "correct_idx": 3,
+      "ans": "D. Cả 3 yếu tố trên",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN và DSM-5, rối loạn cư xử (F91) có nguyên nhân đa yếu tố, trong đó các yếu tố môi trường gia đình và xã hội đóng vai trò rất lớn: gia đình bạo lực/xung đột kéo dài, trẻ có tiền sử bị bỏ rơi hoặc ngược đãi/lạm dụng, và chịu tác động tiêu cực từ bạo lực học đường hoặc nhóm bạn bè lệch chuẩn. Do đó cả 3 yếu tố nêu trên đều là yếu tố nguy cơ quan trọng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Gia đình có bạo lực: Sai vì chưa đầy đủ; tuy là yếu tố nguy cơ lớn làm trẻ học theo hành vi gây hấn, nhưng không phải yếu tố duy nhất trong các lựa chọn đúng.\n- B. Tiền sử bị bỏ rơi hoặc lạm dụng: Sai vì chưa đầy đủ; trẻ bị bỏ rơi, thiếu gắn bó an toàn dễ phát triển rối loạn cư xử, song A và C cũng đều đúng.\n- C. Bạo lực học đường và môi trường bạn bè xấu: Sai vì chưa đầy đủ; môi trường học đường tiêu cực thúc đẩy hành vi chống đối xã hội, cần chọn phương án bao quát cả 3 yếu tố.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐiều chỉnh nhẹ câu dẫn (bỏ từ 'nhất' thành 'Yếu tố nguy cơ quan trọng góp phần gây nên rối loạn cư xử ở trẻ em và thanh thiếu niên là:') và làm rõ phương án D ('Cả 3' thành 'Cả 3 yếu tố trên') để đảm bảo tính logic chặt chẽ của câu hỏi trắc nghiệm. Đáp án đúng giữ nguyên so với đề gốc (D).\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần trẻ em và vị thành niên - Rối loạn cư xử",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 11 - Câu 1)"
+    },
+    {
+      "id": "q_218",
+      "num": 218,
+      "part": "Phần VI",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 218 (Case trẻ gái 6 tuổi - Câu 1 - Ý 1/2 - Đợt 3 - K120). Biểu hiện của trẻ gợi ý nhiều nhất đến triệu chứng của rối loạn nào sau đây?",
+      "options": [
+        "A. Trầm cảm",
+        "B. Lo âu",
+        "C. Tự kỷ",
+        "D. Chậm phát triển trí tuệ"
+      ],
+      "correct_idx": 2,
+      "ans": "C. Tự kỷ",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo tiêu chuẩn chẩn đoán Rối loạn phổ tự kỷ (ASD) của DSM-5 và ICD-10 (F84.0), hai nhóm triệu chứng cốt lõi là: (1) khiếm khuyết dai dẳng trong giao tiếp xã hội và tương tác xã hội (không nói chuyện, không giao tiếp, thu mình, không chơi tương tác với bạn bè cùng trang lứa), và (2) các hành vi, sở thích hạn hẹp lặp đi lặp lại. Biểu hiện rõ rệt ở trẻ gái 6 tuổi trong ca lâm sàng gợi ý điển hình đến rối loạn phổ tự kỷ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Trầm cảm: Sai vì trầm cảm ở trẻ em thường biểu hiện khí sắc buồn bã hoặc dễ cáu gắt, giảm hứng thú, rối loạn ăn ngủ sau một giai đoạn phát triển giao tiếp bình thường trước đó, không đặc trưng bằng mất ngôn ngữ và giao tiếp xã hội toàn diện.\n- B. Lo âu: Sai vì trẻ rối loạn lo âu (như lo âu xã hội hoặc câm chọn lọc) vẫn có khả năng giao tiếp và nói chuyện bình thường trong môi trường an toàn (như ở nhà với cha mẹ).\n- D. Chậm phát triển trí tuệ: Sai vì trẻ chậm phát triển trí tuệ đơn thuần thường suy giảm toàn diện khả năng nhận thức và kỹ năng thích ứng nhưng vẫn có nhu cầu và khả năng tương tác cảm xúc – xã hội phù hợp với tuổi trí tuệ, khác với sự thu mình và khiếm khuyết tương tác xã hội đặc trưng của tự kỷ.\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần trẻ em và vị thành niên - Rối loạn phổ tự kỷ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case trẻ gái 6 tuổi - Câu 1)",
+      "stem_id": "case_s38_tam_than_d3_07"
+    },
+    {
+      "id": "q_219",
+      "num": 219,
+      "part": "Phần VI",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 219 (Case trẻ gái 6 tuổi - Câu 2 - Ý 2/2 - Đợt 3 - K120). Khi trẻ được chẩn đoán rối loạn phổ tự kỷ, việc cần làm đầu tiên và quan trọng nhất là:",
+      "options": [
+        "A. Giải thích cho bố mẹ về bệnh và cách chăm sóc",
+        "B. Dùng thuốc điều trị đặc hiệu ngay",
+        "C. Chỉ dạy cách chơi đơn thuần cho trẻ",
+        "D. Cách ly trẻ tại nhà để tránh kích thích từ môi trường"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Giải thích cho bố mẹ về bệnh và cách chăm sóc",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nHiện nay chưa có thuốc nào chữa khỏi các triệu chứng lõi của rối loạn phổ tự kỷ; nền tảng quản lý là can thiệp giáo dục – hành vi sớm, đa chuyên ngành với sự đồng hành chặt chẽ của gia đình. Do đó, ngay khi chẩn đoán, bước đầu tiên và quan trọng nhất của bác sĩ là giải thích thấu đáo cho bố mẹ hiểu bản chất rối loạn, giúp gia đình chấp nhận, tránh mặc cảm và hướng dẫn cách chăm sóc, phối hợp can thiệp sớm phù hợp.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Dùng thuốc điều trị đặc hiệu ngay: Sai vì không có thuốc chữa khỏi lõi tự kỷ; thuốc (như Risperidone, Aripiprazole) chỉ được chỉ định khi trẻ có rối loạn đi kèm nặng như kích động, tự gây thương tích hoặc tăng động quá mức.\n- C. Chỉ dạy cách chơi đơn thuần cho trẻ: Sai vì dạy cách chơi chỉ là một kỹ thuật nhỏ trong kế hoạch can thiệp, không thay thế được vai trò nền tảng của việc tư vấn, đào tạo phụ huynh và xây dựng lộ trình can thiệp toàn diện.\n- D. Cách ly trẻ tại nhà để tránh kích thích từ môi trường: Sai vì cách ly sẽ làm trầm trọng thêm khiếm khuyết giao tiếp và tương tác xã hội của trẻ, đi ngược lại mục tiêu hòa nhập và can thiệp sớm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc để trống phương án D; đã bổ sung phương án D ('Cách ly trẻ tại nhà để tránh kích thích từ môi trường') và giữ nguyên nội dung cốt lõi của A, B, C. Đáp án đúng giữ nguyên so với đề gốc (A. Giải thích cho bố mẹ về bệnh và cách chăm sóc).\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần trẻ em và vị thành niên - Rối loạn phổ tự kỷ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Case trẻ gái 6 tuổi - Câu 2)",
+      "stem_id": "case_s38_tam_than_d3_07"
+    },
+    {
+      "id": "q_220",
+      "num": 220,
+      "part": "Phần VI",
+      "topic": "Rối loạn tâm thần trẻ em",
+      "q": "Câu 220 (Lec 11 - Câu 4 - Đợt 3 - K120). Bệnh lý tâm thần nào sau đây ở trẻ em đặc biệt cần chương trình đào tạo và giáo dục đặc biệt?",
+      "options": [
+        "A. Rối loạn phổ tự kỷ",
+        "B. Rối loạn tăng động giảm chú ý (ADHD)",
+        "C. Rối loạn hành vi và cảm xúc",
+        "D. Rối loạn bướng bỉnh chống đối (ODD)"
+      ],
+      "correct_idx": 0,
+      "ans": "A. Rối loạn phổ tự kỷ",
+      "hint": "Gợi ý (Rối loạn tâm thần trẻ em): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo Giáo trình Tâm thần học ĐHYHN, rối loạn phổ tự kỷ gây khiếm khuyết sâu sắc về ngôn ngữ, giao tiếp, tương tác xã hội và hành vi ngay từ những năm đầu đời. Vì không có thuốc đặc trị cho triệu chứng lõi, trẻ rối loạn phổ tự kỷ bắt buộc cần các chương trình giáo dục đặc biệt cá thể hóa (như phân tích hành vi ứng dụng ABA, trị liệu ngôn ngữ, phương pháp TEACCH) để phát triển kỹ năng giao tiếp và tự lập.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- B. Rối loạn tăng động giảm chú ý (ADHD): Sai vì đa số trẻ ADHD có trí tuệ bình thường và có thể học tập hòa nhập tại trường phổ thông kết hợp điều trị thuốc kích thích (Methylphenidate) và quản lý hành vi.\n- C. Rối loạn hành vi và cảm xúc: Sai vì nhóm rối loạn này chủ yếu can thiệp bằng liệu pháp tâm lý, trị liệu gia đình và hỗ trợ học đường, không đòi hỏi giáo dục đặc biệt chuyên sâu như rối loạn phổ tự kỷ.\n- D. Rối loạn bướng bỉnh chống đối (ODD): Sai vì điều trị cốt lõi của ODD là đào tạo kỹ năng làm cha mẹ và liệu pháp nhận thức – hành vi, trẻ vẫn học tập tại môi trường giáo dục bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nChuẩn hóa tên gọi học thuật của phương án B ('ADHD' thành 'Rối loạn tăng động giảm chú ý (ADHD)') và phương án D ('Rối loạn bướng bỉnh' thành 'Rối loạn bướng bỉnh chống đối (ODD)'). Đáp án đúng giữ nguyên so với đề gốc (A. Rối loạn phổ tự kỷ).\n\n🏷️ Chủ đề / Thẻ kiến thức: Tâm thần trẻ em và vị thành niên - Rối loạn phổ tự kỷ",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 11 - Câu 4)"
+    },
+    {
+      "id": "q_221",
+      "num": 221,
+      "part": "Phần VI",
+      "topic": "Hành vi tự sát",
+      "q": "Câu 221 (Lec 12 - Câu 1 - Đợt 3 - K120). Yếu tố tâm lý nào sau đây được xem là yếu tố tiên lượng nguy cơ tự sát xấu (mạnh) hơn cả mức độ trầm cảm đơn thuần?",
+      "options": [
+        "A. Gia đình quan tâm, gắn kết",
+        "B. Cảm xúc vô vọng",
+        "C. Có kế hoạch nghề nghiệp rõ ràng trong tương lai",
+        "D. Khả năng chia sẻ cảm xúc tốt với bạn bè"
+      ],
+      "correct_idx": 1,
+      "ans": "B. Cảm xúc vô vọng",
+      "hint": "Gợi ý (Hành vi tự sát): Đối chiếu tiêu chuẩn Giáo trình Tâm thần học ĐHYHN, ICD-10 & DSM-5.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN, ICD-10 & DSM-5):\nTheo nghiên cứu kinh điển của Aaron T. Beck và bài giảng Hành vi tự sát của Trường Đại học Y Hà Nội, cảm xúc vô vọng (hopelessness — niềm tin tiêu cực rằng tương lai không có lối thoát và không gì có thể thay đổi) là yếu tố dự báo hành vi tự sát mạnh và đặc hiệu hơn cả mức độ nặng của bản thân hội chứng trầm cảm. Người bệnh trầm cảm khi xuất hiện cảm xúc vô vọng sâu sắc sẽ có nguy cơ thực hiện hành vi tự sát cao hơn rõ rệt.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI & TRƯỜNG HỢP ĐÚNG TƯƠNG ỨNG:\n- A. Gia đình quan tâm, gắn kết: Sai vì sự quan tâm, gắn kết của gia đình là một trong những yếu tố BẢO VỆ quan trọng nhất giúp giảm nguy cơ tự sát.\n- C. Có kế hoạch nghề nghiệp rõ ràng trong tương lai: Sai vì có định hướng, mục tiêu và lý do để sống trong tương lai là yếu tố bảo vệ chống lại hành vi tự sát.\n- D. Khả năng chia sẻ cảm xúc tốt với bạn bè: Sai vì có mạng lưới hỗ trợ xã hội và kỹ năng giải quyết vấn đề, tìm kiếm sự giúp đỡ là yếu tố bảo vệ giúp giảm nguy cơ tự sát.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Đợt 3 - K120):\nĐề gốc thiếu 2 phương án C, D; đã chuẩn hóa câu dẫn và bổ sung 2 phương án nhiễu C, D học thuật về yếu tố đánh giá nguy cơ tự sát. Đáp án đúng giữ nguyên so với đề gốc (B. Cảm xúc vô vọng).\n\n🏷️ Chủ đề / Thẻ kiến thức: Hành vi tự sát",
+      "ref": "Giáo trình Tâm thần học ĐHYHN • ICD-10 / DSM-5 • REVIEW TÂM THẦN ĐỢT 3 K120 37HMU.pdf (Lec 12 - Câu 1)"
     }
   ],
   "defaultRefLabel": "Giáo trình Tâm thần học - Đại học Y Hà Nội, Tiêu chuẩn ICD-10 / DSM-5 & Hướng dẫn Bộ Y tế (QĐ 2058/QĐ-BYT)",
@@ -2698,6 +4212,142 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
         "q_133",
         "q_134",
         "q_135"
+      ]
+    },
+    "case_s38_tam_than_d2_01": {
+      "id": "case_s38_tam_than_d2_01",
+      "title": "Case lâm sàng (Đợt 2 K120): Rối loạn cảm xúc lưỡng cực giai đoạn hưng cảm (Câu 147–151)",
+      "vignette": "Bệnh nhân nam, 35 tuổi, xuất hiện các triệu chứng hưng cảm 10 ngày nay (nói nhiều, chi tiêu hoang phí, tăng hoạt động). Cách đây 3 tháng bệnh nhân có một giai đoạn trầm cảm (buồn chán, giảm hứng thú). Bệnh nhân không rõ tiền sử rối loạn tâm thần trước đó, nhưng có người nhà được chẩn đoán rối loạn cảm xúc lưỡng cực.",
+      "qIds": [
+        "q_147",
+        "q_148",
+        "q_149",
+        "q_150",
+        "q_151"
+      ]
+    },
+    "case_s38_tam_than_d2_02": {
+      "id": "case_s38_tam_than_d2_02",
+      "title": "Case lâm sàng (Đợt 2 K120): Rối loạn thích ứng / Stress nghề nghiệp (Câu 157–158)",
+      "vignette": "Bệnh nhân nữ, tiền sử khỏe mạnh, tính cách mềm yếu, cầu toàn, đến khám vì mệt mỏi, chán nản. Đợt này bệnh nhân cùng chồng chuyển sang làm việc ở công ty mới. Công việc nhiều, sau một thời gian bệnh nhân xuất hiện căng thẳng, lo lắng, bồn chồn khi được sếp giao việc; đồng thời chán nản, mệt mỏi nhiều, mất ngủ. Triệu chứng nặng lên khiến bệnh nhân phải đi khám.",
+      "qIds": [
+        "q_157",
+        "q_158"
+      ]
+    },
+    "case_s38_tam_than_d2_03": {
+      "id": "case_s38_tam_than_d2_03",
+      "title": "Case lâm sàng (Đợt 2 K120): Tâm thần phân liệt thể paranoid (Câu 159–161)",
+      "vignette": "Bệnh nhân 25 tuổi, 1 tháng nay có hiện tượng nghe thấy tiếng người nói mọi nội dung (ảo thanh giả), đồng thời nghĩ rằng tiếng nói/suy nghĩ của mình phát ra cho mọi người xung quanh nghe thấy (tư duy vang thành tiếng).",
+      "qIds": [
+        "q_159",
+        "q_160",
+        "q_161"
+      ]
+    },
+    "case_s38_tam_than_d2_04": {
+      "id": "case_s38_tam_than_d2_04",
+      "title": "Case lâm sàng (Đợt 2 K120): Rối loạn cư xử ở trẻ em (Câu 165–166)",
+      "vignette": "Trẻ 8 tuổi, đi học hay gây gổ, bắt nạt bạn bè. Gia đình bị nhà trường mời phụ huynh vì trẻ đốt sách và trốn học.",
+      "qIds": [
+        "q_165",
+        "q_166"
+      ]
+    },
+    "case_s38_tam_than_d2_05": {
+      "id": "case_s38_tam_than_d2_05",
+      "title": "Case lâm sàng (Đợt 2 K120): Ăn vô độ tâm thần (Bulimia Nervosa) (Câu 173–176)",
+      "vignette": "Bệnh nhân nữ, 20 tuổi, cân nặng bình thường (BMI = 21 kg/m2). 4 tháng nay, bệnh nhân thường xuyên xuất hiện các cơn ăn không kiểm soát một lượng lớn thức ăn trong thời gian ngắn (khoảng 3–4 lần/tuần); sau mỗi cơn ăn, bệnh nhân cảm thấy tội lỗi, sợ tăng cân nên tự móc họng gây nôn. Khám thực thể thấy mòn men răng và vết chai ở mu khớp bàn - ngón tay (dấu hiệu Russell).",
+      "qIds": [
+        "q_173",
+        "q_174",
+        "q_175",
+        "q_176"
+      ]
+    },
+    "case_s38_tam_than_d2_06": {
+      "id": "case_s38_tam_than_d2_06",
+      "title": "Case lâm sàng (Đợt 2 K120): Chán ăn tâm thần (Anorexia Nervosa) (Câu 177–178)",
+      "vignette": "Bệnh nhân nữ, 17 tuổi, cao 1,62 m, cân nặng 42 kg (BMI = 16,0 kg/m2). 6 tháng nay bệnh nhân ăn uống rất ít, loại bỏ hoàn toàn tinh bột và chất béo, tập thể dục 3 giờ mỗi ngày vì luôn sợ tăng cân và cho rằng đùi, bụng mình vẫn quá béo dù gia đình thấy em gầy rộc. Bệnh nhân đã mất kinh 5 tháng nay.",
+      "qIds": [
+        "q_177",
+        "q_178"
+      ]
+    },
+    "case_s38_tam_than_d2_07": {
+      "id": "case_s38_tam_than_d2_07",
+      "title": "Case lâm sàng (Đợt 2 K120): Xuất tinh sớm mắc phải do stress (Câu 183–185)",
+      "vignette": "Bệnh nhân nam, 40 tuổi, gần đây căng thẳng công việc, đến khám vì than phiền xuất tinh sớm (khoảng 40 giây sau xâm nhập). Buổi sáng bệnh nhân vẫn cương bình thường, không giảm ham muốn.",
+      "qIds": [
+        "q_183",
+        "q_184",
+        "q_185"
+      ]
+    },
+    "case_s38_tam_than_d3_01": {
+      "id": "case_s38_tam_than_d3_01",
+      "title": "Case lâm sàng (Đợt 3 K120): Hội chứng mê sảng về đêm (Câu 188–189)",
+      "vignette": "Bệnh nhân nam la hét vào ban đêm, nhìn thấy có người trong bệnh phòng. Bệnh nhân than phiền có người đứng ở cửa sổ im lặng và không nói gì, nhưng bệnh nhân cho rằng những người đó có ý đồ làm hại mình. Bệnh nhân không có tiền sử rối loạn tâm thần; khám vào ban ngày hiện tại không phát hiện ảo giác hay hoang tưởng.",
+      "qIds": [
+        "q_188",
+        "q_189"
+      ]
+    },
+    "case_s38_tam_than_d3_02": {
+      "id": "case_s38_tam_than_d3_02",
+      "title": "Case lâm sàng (Đợt 3 K120): Trầm cảm ở người sau nghỉ hưu (Câu 196–197)",
+      "vignette": "Bệnh nhân nữ, 58 tuổi, 2 năm trước sau khi nghỉ hưu thì ở nhà trông cháu, không đi làm trong 2 năm này, sau đó xuất hiện mất ngủ, đau nhức xương khớp. Đi khám được chẩn đoán mất ngủ, thoái hóa khớp gối, loãng xương nhẹ; điều trị nhưng bệnh thuyên giảm ít. 6 tháng gần đây, bệnh nhân xuất hiện mất ngủ nhiều (tối ngủ được 3–4 tiếng, thức dậy sớm hơn 2 tiếng), ăn uống kém ngon miệng. 2 tháng gần đây, bệnh nhân thấy mệt mỏi, chán nản, không còn thích đi bộ, tập thể dục, không thích xem tivi như trước kia. Bệnh nhân nhiều lúc lo lắng nhiều bệnh, sợ bệnh nặng không khỏi nên được người nhà đưa đi khám.",
+      "qIds": [
+        "q_196",
+        "q_197"
+      ]
+    },
+    "case_s38_tam_than_d3_03": {
+      "id": "case_s38_tam_than_d3_03",
+      "title": "Case lâm sàng (Đợt 3 K120): Rối loạn cảm xúc lưỡng cực giai đoạn hưng cảm (Câu 198–201)",
+      "vignette": "Bệnh nhân nam có tiền sử từng xuất hiện một giai đoạn buồn bã, giảm hứng thú trước đây. Đợt này bệnh nhân đi làm nói nhiều, ngủ ít nhưng vẫn thấy tràn đầy năng lượng, mua sắm đồ đạc vô tội vạ.",
+      "qIds": [
+        "q_198",
+        "q_199",
+        "q_200",
+        "q_201"
+      ]
+    },
+    "case_s38_tam_than_d3_04": {
+      "id": "case_s38_tam_than_d3_04",
+      "title": "Case lâm sàng (Đợt 3 K120): Khô teo âm đạo và đau khi quan hệ sau mãn kinh (Câu 205–206)",
+      "vignette": "Bệnh nhân nữ 56 tuổi, đã mãn kinh, đến khám vì khô teo âm đạo và đau khi quan hệ tình dục.",
+      "qIds": [
+        "q_205",
+        "q_206"
+      ]
+    },
+    "case_s38_tam_than_d3_05": {
+      "id": "case_s38_tam_than_d3_05",
+      "title": "Case lâm sàng (Đợt 3 K120): Rối loạn ngủ nhiều (Hypersomnia) (Câu 207–208)",
+      "vignette": "Bệnh nhân nữ ngủ ban đêm đủ 8–9 giờ nhưng ban ngày vẫn thường xuyên buồn ngủ, buổi chiều mệt mỏi, ảnh hưởng nhiều đến công việc nên đi khám (không có cơn ngủ đột ngột hay mất trương lực cơ).",
+      "qIds": [
+        "q_207",
+        "q_208"
+      ]
+    },
+    "case_s38_tam_than_d3_06": {
+      "id": "case_s38_tam_than_d3_06",
+      "title": "Case lâm sàng (Đợt 3 K120): Rối loạn loạn thần cấp và nhất thời (Câu 214–216)",
+      "vignette": "Bệnh nhân nam 35 tuổi, tiền sử khỏe mạnh, không sử dụng đa chất gây nghiện. Năm nay sau thời gian chịu áp lực công việc lớn, bệnh nhân xuất hiện nghi ngờ mọi người xung quanh theo dõi mình, lục tung nhà cửa lên để xem có ai gắn camera không. Dù vợ hết sức khuyên can, giải thích nhưng bệnh nhân không tin và hạn chế tối đa việc ra ngoài vì sợ bị theo dõi.",
+      "qIds": [
+        "q_214",
+        "q_215",
+        "q_216"
+      ]
+    },
+    "case_s38_tam_than_d3_07": {
+      "id": "case_s38_tam_than_d3_07",
+      "title": "Case lâm sàng (Đợt 3 K120): Rối loạn phổ tự kỷ ở trẻ 6 tuổi (Câu 218–219)",
+      "vignette": "Trẻ gái 6 tuổi, không nói chuyện, không giao tiếp, thu mình và không chơi với các bạn.",
+      "qIds": [
+        "q_218",
+        "q_219"
       ]
     }
   }

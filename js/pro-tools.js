@@ -1,5 +1,5 @@
 // =========================================================================
-// v2.4.5 PRO TOOLS MODULE
+// v2.4.7 PRO TOOLS MODULE
 // Features: Global Search (Ctrl+K), Print/PDF & Anki TSV, Vietnamese TTS,
 // SVG Score Trend & Topic Heatmap, Exam Challenge Code (#challenge=),
 // Pomodoro Timer, Recent Viewed Strip, Error-Type Tagging Widget,
@@ -8,7 +8,7 @@
 // =========================================================================
 
 // -------------------------------------------------------------------------
-// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 21 Courses / 4,774+ Questions
+// 1. GLOBAL CROSS-COURSE SEARCH (Ctrl + K) — 21 Courses / 4,855+ Questions
 // -------------------------------------------------------------------------
 let globalSearchModalOpen = false;
 let globalSearchDebounceTimer = null;
@@ -1362,3 +1362,559 @@ function copyQuestionAiPrompt(qId) {
 
   copyTextWithToast(prompt, '🤖 Đã copy Prompt Hỏi AI kèm đầy đủ ngữ cảnh câu #' + q.num + '!');
 }
+
+// -------------------------------------------------------------------------
+// 22. QUESTION NAVIGATOR (TOP PALETTE + FLOATING BUTTON + POPUP MODAL — G)
+// -------------------------------------------------------------------------
+const STUDY_TOPNAV_COLLAPSED_KEY = 'hmu_study_topnav_collapsed_v1';
+let activeStudyQuestionId = null;
+let studyTopNavInlineFilter = 'all';
+let examReviewTopNavInlineFilter = 'all';
+let questionNavModalState = {
+  open: false,
+  mode: 'study',
+  filter: 'all',
+  viewMode: 'grid',
+  studyScope: 'filtered'
+};
+
+function isStudyTopNavCollapsed() {
+  try {
+    return localStorage.getItem(STUDY_TOPNAV_COLLAPSED_KEY) === '1';
+  } catch (e) {
+    return false;
+  }
+}
+
+function toggleStudyTopNavCollapsed() {
+  const next = !isStudyTopNavCollapsed();
+  try {
+    localStorage.setItem(STUDY_TOPNAV_COLLAPSED_KEY, next ? '1' : '0');
+  } catch (e) {}
+  applyStudyTopNavCollapseUI();
+}
+
+function applyStudyTopNavCollapseUI() {
+  const body = document.getElementById('studyTopNavBody');
+  const btn = document.getElementById('btnToggleStudyTopNav');
+  const collapsed = isStudyTopNavCollapsed();
+  if (body) body.classList.toggle('hidden', collapsed);
+  if (btn) {
+    btn.textContent = collapsed ? 'Mở rộng ▾' : 'Thu gọn ▴';
+    btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+  }
+}
+
+function detectActiveQuestionNavMode() {
+  if (currentTab === 'exam' && examState) {
+    if (examState.active && !examState.submitted) return 'exam_active';
+    if (examState.submitted && Array.isArray(examState.questions) && examState.questions.length > 0) return 'exam_review';
+  }
+  return 'study';
+}
+
+function getQuestionNavItems(mode, studyScope) {
+  if (mode === 'exam_active' || mode === 'exam_review') {
+    const qs = (examState && Array.isArray(examState.questions)) ? examState.questions : [];
+    return qs.map((q, idx) => {
+      const hasAns = !!(examState.userAnswers && examState.userAnswers.hasOwnProperty(q.id));
+      const chosen = hasAns ? examState.userAnswers[q.id] : null;
+      const isCorrect = mode === 'exam_review' && hasAns && chosen === q.correct_idx;
+      const isWrong = mode === 'exam_review' && hasAns && chosen !== q.correct_idx;
+      const isMarked = !!(examState.flagged && examState.flagged[q.id]);
+      return {
+        q: q,
+        target: idx,
+        displayNum: idx + 1,
+        origNum: q.num,
+        answered: hasAns,
+        correct: isCorrect,
+        wrong: isWrong,
+        marked: isMarked,
+        isCurrent: mode === 'exam_active' && idx === examState.currentIndex
+      };
+    });
+  }
+
+  const useAll = studyScope === 'all';
+  const sourceList = useAll
+    ? (Array.isArray(QUESTIONS_BANK) ? QUESTIONS_BANK : [])
+    : (Array.isArray(studyFilteredListCache) ? studyFilteredListCache : (Array.isArray(QUESTIONS_BANK) ? QUESTIONS_BANK : []));
+  const isRecallMasked = !!(typeof studyDisplayPrefs !== 'undefined' && studyDisplayPrefs && studyDisplayPrefs.activeRecallMask);
+  const ansMap = isRecallMasked
+    ? (typeof activeRecallSessionAnswers !== 'undefined' ? activeRecallSessionAnswers : {})
+    : ((userProgress && userProgress.answers) || {});
+  const bmMap = (userProgress && userProgress.bookmarks) || {};
+
+  return sourceList.map(q => {
+    const hasAns = ansMap.hasOwnProperty(q.id);
+    const chosen = hasAns ? ansMap[q.id] : null;
+    return {
+      q: q,
+      target: q.id,
+      displayNum: q.num,
+      origNum: q.num,
+      answered: hasAns,
+      correct: hasAns && chosen === q.correct_idx,
+      wrong: hasAns && chosen !== q.correct_idx,
+      marked: !!bmMap[q.id],
+      isCurrent: activeStudyQuestionId === q.id
+    };
+  });
+}
+
+function getQuestionNavCounts(items) {
+  let answered = 0, unanswered = 0, correct = 0, wrong = 0, marked = 0;
+  for (let i = 0; i < items.length; i++) {
+    const it = items[i];
+    if (it.answered) answered++;
+    else unanswered++;
+    if (it.correct) correct++;
+    if (it.wrong) wrong++;
+    if (it.marked) marked++;
+  }
+  return { total: items.length, answered, unanswered, correct, wrong, marked };
+}
+
+function matchesQuestionNavFilter(item, filter) {
+  if (filter === 'answered') return item.answered;
+  if (filter === 'unanswered') return !item.answered;
+  if (filter === 'correct') return item.correct;
+  if (filter === 'wrong') return item.wrong;
+  if (filter === 'marked') return item.marked;
+  return true;
+}
+
+function buildQuestionNavChipHtml(item, mode) {
+  let cls = 'qnav-chip ';
+  if (item.correct) cls += 'qnav-correct';
+  else if (item.wrong) cls += 'qnav-wrong';
+  else if (item.answered) cls += 'qnav-answered';
+  else cls += 'qnav-unanswered';
+  if (item.marked) cls += ' qnav-marked';
+  if (item.isCurrent) cls += ' qnav-current';
+
+  const statusLabel = item.correct
+    ? 'Đã làm • Đúng'
+    : (item.wrong ? 'Đã làm • Sai' : (item.answered ? 'Đã làm' : 'Chưa làm'));
+  const markLabel = item.marked ? (mode === 'study' ? ' • ⭐ Đánh dấu' : ' • 🚩 Đặt cờ') : '';
+  const topicText = (item.q && item.q.topic) ? (' • ' + item.q.topic) : '';
+  const titleAttr = escapeHtml('Câu ' + item.displayNum + ' (' + statusLabel + markLabel + ')' + topicText);
+  const badgeHtml = item.marked
+    ? '<span class="qnav-mark-badge" aria-hidden="true">' + (mode === 'study' ? '★' : '⚑') + '</span>'
+    : '';
+  const targetArg = (mode === 'study')
+    ? ('\'' + escapeHtml(String(item.target)) + '\'')
+    : String(item.target);
+
+  return '<button type="button" onclick="jumpFromQuestionNavigator(\'' + mode + '\', ' + targetArg + ')" class="' + cls + '" title="' + titleAttr + '">' +
+    item.displayNum + badgeHtml +
+  '</button>';
+}
+
+function setStudyTopNavInlineFilter(filterKey) {
+  studyTopNavInlineFilter = (studyTopNavInlineFilter === filterKey && filterKey !== 'all') ? 'all' : filterKey;
+  if (isStudyTopNavCollapsed()) {
+    try { localStorage.setItem(STUDY_TOPNAV_COLLAPSED_KEY, '0'); } catch (e) {}
+  }
+  renderStudyTopNavigator();
+}
+
+function renderStudyTopNavigator() {
+  const card = document.getElementById('studyQuestionNavigatorCard');
+  const pillsEl = document.getElementById('studyTopNavStatsPills');
+  const gridEl = document.getElementById('studyInlinePaletteGrid');
+  const countLabel = document.getElementById('studyTopNavCountLabel');
+  const recallBadge = document.getElementById('studyTopNavRecallBadge');
+  if (!card || !pillsEl || !gridEl) return;
+
+  if (!Array.isArray(QUESTIONS_BANK) || QUESTIONS_BANK.length === 0) {
+    card.classList.add('hidden');
+    updateFloatingQuestionNavButton();
+    return;
+  }
+  card.classList.remove('hidden');
+
+  const isRecallMasked = !!(typeof studyDisplayPrefs !== 'undefined' && studyDisplayPrefs && studyDisplayPrefs.activeRecallMask);
+  if (recallBadge) recallBadge.classList.toggle('hidden', !isRecallMasked);
+
+  const items = getQuestionNavItems('study', 'filtered');
+  const counts = getQuestionNavCounts(items);
+  if (countLabel) {
+    countLabel.textContent = '(' + counts.total + ' câu trong danh sách hiện tại)';
+  }
+
+  const pills = [
+    { key: 'all', label: 'Tất cả', val: counts.total, cls: '' },
+    { key: 'answered', label: 'Đã làm', val: counts.answered, cls: 'text-teal-800 border-teal-200 bg-teal-50/70' },
+    { key: 'unanswered', label: 'Chưa làm', val: counts.unanswered, cls: 'text-slate-700 border-slate-200 bg-slate-50' },
+    { key: 'correct', label: '✓ Đúng', val: counts.correct, cls: 'text-emerald-800 border-emerald-200 bg-emerald-50/80' },
+    { key: 'wrong', label: '✗ Sai', val: counts.wrong, cls: 'text-rose-800 border-rose-200 bg-rose-50/80' },
+    { key: 'marked', label: '⭐ Đánh dấu', val: counts.marked, cls: 'text-amber-900 border-amber-300 bg-amber-50/80' }
+  ];
+
+  pillsEl.innerHTML = pills.map(p => {
+    const activeCls = studyTopNavInlineFilter === p.key ? 'is-active' : p.cls;
+    return '<button type="button" onclick="setStudyTopNavInlineFilter(\'' + p.key + '\')" class="qnav-pill-btn ' + activeCls + '">' +
+      '<span>' + p.label + '</span>' +
+      '<span class="font-mono font-extrabold">' + p.val + '</span>' +
+    '</button>';
+  }).join('');
+
+  const visibleItems = items.filter(it => matchesQuestionNavFilter(it, studyTopNavInlineFilter));
+  if (visibleItems.length === 0) {
+    gridEl.innerHTML = '<div class="col-span-full py-3 text-center text-xs text-slate-500">Không có câu hỏi nào thuộc nhóm trạng thái này trong bộ lọc hiện tại.</div>';
+  } else {
+    gridEl.innerHTML = visibleItems.map(it => buildQuestionNavChipHtml(it, 'study')).join('');
+  }
+
+  applyStudyTopNavCollapseUI();
+  updateFloatingQuestionNavButton();
+  refreshQuestionNavigatorIfOpen();
+}
+
+function setExamReviewTopNavInlineFilter(filterKey) {
+  examReviewTopNavInlineFilter = (examReviewTopNavInlineFilter === filterKey && filterKey !== 'all') ? 'all' : filterKey;
+  renderExamReviewTopNavigator();
+}
+
+function renderExamReviewTopNavigator() {
+  const pillsEl = document.getElementById('examReviewTopNavPills');
+  const gridEl = document.getElementById('examReviewPaletteGrid');
+  if (!pillsEl || !gridEl) return;
+
+  const items = getQuestionNavItems('exam_review');
+  const counts = getQuestionNavCounts(items);
+
+  const pills = [
+    { key: 'all', label: 'Tất cả', val: counts.total, cls: '' },
+    { key: 'answered', label: 'Đã làm', val: counts.answered, cls: 'text-teal-800 border-teal-200 bg-teal-50/70' },
+    { key: 'unanswered', label: 'Chưa làm', val: counts.unanswered, cls: 'text-slate-700 border-slate-200 bg-slate-50' },
+    { key: 'correct', label: '✓ Đúng', val: counts.correct, cls: 'text-emerald-800 border-emerald-200 bg-emerald-50/80' },
+    { key: 'wrong', label: '✗ Sai', val: counts.wrong, cls: 'text-rose-800 border-rose-200 bg-rose-50/80' },
+    { key: 'marked', label: '🚩 Đặt cờ', val: counts.marked, cls: 'text-amber-900 border-amber-300 bg-amber-50/80' }
+  ];
+
+  pillsEl.innerHTML = pills.map(p => {
+    const activeCls = examReviewTopNavInlineFilter === p.key ? 'is-active' : p.cls;
+    return '<button type="button" onclick="setExamReviewTopNavInlineFilter(\'' + p.key + '\')" class="qnav-pill-btn ' + activeCls + '">' +
+      '<span>' + p.label + '</span>' +
+      '<span class="font-mono font-extrabold">' + p.val + '</span>' +
+    '</button>';
+  }).join('');
+
+  const visibleItems = items.filter(it => matchesQuestionNavFilter(it, examReviewTopNavInlineFilter));
+  if (visibleItems.length === 0) {
+    gridEl.innerHTML = '<div class="col-span-full py-3 text-center text-xs text-slate-500">Không có câu hỏi nào thuộc nhóm trạng thái này.</div>';
+  } else {
+    gridEl.innerHTML = visibleItems.map(it => buildQuestionNavChipHtml(it, 'exam_review')).join('');
+  }
+}
+
+function openQuestionNavigatorModal(forcedMode, presetFilter) {
+  const modal = document.getElementById('questionNavigatorModal');
+  if (!modal) return;
+  const mode = forcedMode || detectActiveQuestionNavMode();
+  questionNavModalState.mode = mode;
+  questionNavModalState.open = true;
+  if (presetFilter) questionNavModalState.filter = presetFilter;
+  else if (mode === 'exam_active' && (questionNavModalState.filter === 'correct' || questionNavModalState.filter === 'wrong')) {
+    questionNavModalState.filter = 'all';
+  }
+  const searchEl = document.getElementById('questionNavSearchInput');
+  if (searchEl) searchEl.value = '';
+  modal.classList.remove('hidden');
+  renderQuestionNavigatorModal();
+}
+
+function closeQuestionNavigatorModal() {
+  const modal = document.getElementById('questionNavigatorModal');
+  if (modal) modal.classList.add('hidden');
+  questionNavModalState.open = false;
+}
+
+function refreshQuestionNavigatorIfOpen() {
+  if (questionNavModalState.open) {
+    renderQuestionNavigatorModal();
+  }
+}
+
+function setQuestionNavFilter(filter) {
+  questionNavModalState.filter = filter || 'all';
+  renderQuestionNavigatorModal();
+}
+
+function setQuestionNavViewMode(viewMode) {
+  questionNavModalState.viewMode = viewMode === 'list' ? 'list' : 'grid';
+  renderQuestionNavigatorModal();
+}
+
+function setQuestionNavStudyScope(scope) {
+  questionNavModalState.studyScope = scope === 'all' ? 'all' : 'filtered';
+  renderQuestionNavigatorModal();
+}
+
+function renderQuestionNavigatorModal() {
+  const mode = questionNavModalState.mode || detectActiveQuestionNavMode();
+  const modeBadge = document.getElementById('questionNavModeBadge');
+  const progBadge = document.getElementById('questionNavProgressBadge');
+  const titleEl = document.getElementById('questionNavModalTitle');
+  const tabsEl = document.getElementById('questionNavFilterTabs');
+  const bodyEl = document.getElementById('questionNavModalBody');
+  const legendEl = document.getElementById('questionNavLegend');
+  const scopeWrap = document.getElementById('questionNavScopeWrap');
+  const scopeFilteredBtn = document.getElementById('questionNavScopeFilteredBtn');
+  const scopeAllBtn = document.getElementById('questionNavScopeAllBtn');
+  const gridBtn = document.getElementById('questionNavViewGridBtn');
+  const listBtn = document.getElementById('questionNavViewListBtn');
+  const nextUnansBtn = document.getElementById('btnQuestionNavNextUnanswered');
+  const searchEl = document.getElementById('questionNavSearchInput');
+  if (!tabsEl || !bodyEl) return;
+
+  const isStudy = mode === 'study';
+  const isExamActive = mode === 'exam_active';
+  const isExamReview = mode === 'exam_review';
+
+  if (scopeWrap) scopeWrap.classList.toggle('hidden', !isStudy);
+  if (isStudy && scopeFilteredBtn && scopeAllBtn) {
+    const filteredCnt = Array.isArray(studyFilteredListCache) ? studyFilteredListCache.length : 0;
+    const allCnt = Array.isArray(QUESTIONS_BANK) ? QUESTIONS_BANK.length : 0;
+    scopeFilteredBtn.textContent = 'Bộ lọc (' + filteredCnt + ')';
+    scopeAllBtn.textContent = 'Toàn môn (' + allCnt + ')';
+    const isAllScope = questionNavModalState.studyScope === 'all';
+    scopeFilteredBtn.className = 'px-2.5 py-1 rounded-lg transition ' + (!isAllScope ? 'bg-teal-700 text-white' : 'text-slate-600 hover:bg-slate-100');
+    scopeAllBtn.className = 'px-2.5 py-1 rounded-lg transition ' + (isAllScope ? 'bg-teal-700 text-white' : 'text-slate-600 hover:bg-slate-100');
+  }
+
+  if (gridBtn && listBtn) {
+    const isList = questionNavModalState.viewMode === 'list';
+    gridBtn.className = 'px-2.5 py-1 rounded-lg transition ' + (!isList ? 'bg-teal-700 text-white' : 'text-slate-600 hover:bg-slate-100');
+    listBtn.className = 'px-2.5 py-1 rounded-lg transition ' + (isList ? 'bg-teal-700 text-white' : 'text-slate-600 hover:bg-slate-100');
+  }
+
+  const items = getQuestionNavItems(mode, questionNavModalState.studyScope);
+  const counts = getQuestionNavCounts(items);
+
+  if (modeBadge) {
+    modeBadge.textContent = isExamActive ? 'Thi thử đang làm' : (isExamReview ? 'Xem lại bài thi' : 'Ôn tập & Giải đáp');
+  }
+  if (progBadge) {
+    progBadge.textContent = isExamActive
+      ? (counts.answered + '/' + counts.total + ' đã chọn')
+      : (counts.answered + '/' + counts.total + ' đã làm • ' + counts.correct + ' đúng • ' + counts.wrong + ' sai');
+  }
+  if (titleEl) {
+    titleEl.textContent = isExamActive
+      ? ('Danh sách Câu hỏi Bài thi (' + counts.total + ' câu)')
+      : (isExamReview ? ('Bảng Xem lại Kết quả Bài thi (' + counts.total + ' câu)') : ('Danh sách & Chọn nhanh Câu hỏi — ' + ((activeCourseObj && activeCourseObj.shortName) || 'Học phần')));
+  }
+
+  const filterDefs = isExamActive
+    ? [
+        { key: 'all', label: 'Tất cả', val: counts.total },
+        { key: 'answered', label: 'Đã làm', val: counts.answered },
+        { key: 'unanswered', label: 'Chưa làm', val: counts.unanswered },
+        { key: 'marked', label: '🚩 Đặt cờ', val: counts.marked }
+      ]
+    : [
+        { key: 'all', label: 'Tất cả', val: counts.total },
+        { key: 'answered', label: 'Đã làm', val: counts.answered },
+        { key: 'unanswered', label: 'Chưa làm', val: counts.unanswered },
+        { key: 'correct', label: '✓ Đúng', val: counts.correct },
+        { key: 'wrong', label: '✗ Sai', val: counts.wrong },
+        { key: 'marked', label: isStudy ? '⭐ Đánh dấu' : '🚩 Đặt cờ', val: counts.marked }
+      ];
+
+  tabsEl.innerHTML = filterDefs.map(f => {
+    const isAct = questionNavModalState.filter === f.key;
+    return '<button type="button" onclick="setQuestionNavFilter(\'' + f.key + '\')" class="qnav-pill-btn ' + (isAct ? 'is-active' : '') + '">' +
+      '<span>' + f.label + '</span>' +
+      '<span class="font-mono font-extrabold">' + f.val + '</span>' +
+    '</button>';
+  }).join('');
+
+  if (legendEl) {
+    if (isExamActive) {
+      legendEl.innerHTML =
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-teal-600 inline-block"></span> Đã làm</span>' +
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-100 border border-slate-300 inline-block"></span> Chưa làm</span>' +
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-amber-100 border border-amber-400 inline-block"></span> 🚩 Đặt cờ</span>';
+    } else {
+      legendEl.innerHTML =
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-emerald-500 inline-block"></span> Đúng</span>' +
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-rose-500 inline-block"></span> Sai</span>' +
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-100 border border-slate-300 inline-block"></span> Chưa làm</span>' +
+        '<span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-amber-100 border border-amber-400 inline-block"></span> ' + (isStudy ? '⭐ Đánh dấu' : '🚩 Đặt cờ') + '</span>';
+    }
+  }
+
+  if (nextUnansBtn) {
+    nextUnansBtn.classList.toggle('hidden', counts.unanswered === 0);
+  }
+
+  const rawQuery = (searchEl ? searchEl.value : '').trim().toLowerCase();
+  const numQuery = rawQuery.replace(/^#/, '');
+  const isPureNum = /^\d+$/.test(numQuery);
+
+  const matched = items.filter(it => {
+    if (!matchesQuestionNavFilter(it, questionNavModalState.filter)) return false;
+    if (!rawQuery) return true;
+    if (isPureNum) {
+      return String(it.displayNum) === numQuery || String(it.origNum) === numQuery || String(it.displayNum).includes(numQuery);
+    }
+    const hay = ((it.q && it.q.q) || '') + ' ' + ((it.q && it.q.topic) || '') + ' ' + ((it.q && it.q.part) || '');
+    return hay.toLowerCase().includes(rawQuery);
+  });
+
+  if (matched.length === 0) {
+    bodyEl.innerHTML = '<div class="p-8 text-center space-y-2 text-xs text-slate-500">' +
+      '<div class="text-3xl">🧭</div>' +
+      '<div class="font-bold text-slate-800">Không tìm thấy câu hỏi phù hợp</div>' +
+      '<div>Hãy thử đổi trạng thái lọc hoặc xóa từ khóa tìm kiếm.</div>' +
+    '</div>';
+    return;
+  }
+
+  if (questionNavModalState.viewMode === 'list') {
+    bodyEl.innerHTML = '<div class="space-y-2">' + matched.map(it => {
+      const targetArg = isStudy ? ('\'' + escapeHtml(String(it.target)) + '\'') : String(it.target);
+      const statusBadge = it.correct
+        ? '<span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[10.5px] font-bold">✓ Đúng</span>'
+        : (it.wrong
+          ? '<span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[10.5px] font-bold">✗ Sai</span>'
+          : (it.answered
+            ? '<span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-800 text-[10.5px] font-bold">✓ Đã làm</span>'
+            : '<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10.5px] font-semibold">○ Chưa làm</span>'));
+      const markBadge = it.marked
+        ? '<span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-300 text-[10.5px] font-bold">' + (isStudy ? '⭐ Đánh dấu' : '🚩 Đặt cờ') + '</span>'
+        : '';
+      const qText = (it.q && it.q.q) ? String(it.q.q) : '';
+      const snippet = qText.length > 165 ? (qText.slice(0, 165) + '…') : qText;
+      return '<button type="button" onclick="jumpFromQuestionNavigator(\'' + mode + '\', ' + targetArg + ')" class="qnav-list-item ' + (it.isCurrent ? 'is-current' : '') + '">' +
+        '<div class="flex items-center justify-between gap-2 flex-wrap mb-1">' +
+          '<div class="flex items-center gap-1.5 flex-wrap">' +
+            '<span class="px-2 py-0.5 rounded-md bg-slate-900 text-white font-mono text-[11px] font-bold">#' + it.displayNum + '</span>' +
+            statusBadge + markBadge +
+            (it.q && it.q.topic ? '<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10.5px] font-semibold">' + escapeHtml(it.q.topic) + '</span>' : '') +
+          '</div>' +
+          '<span class="text-[11px] font-bold text-teal-700 shrink-0">Mở câu →</span>' +
+        '</div>' +
+        '<div class="text-xs sm:text-[13px] font-semibold text-slate-800 leading-snug">' + escapeHtml(snippet) + '</div>' +
+      '</button>';
+    }).join('') + '</div>';
+  } else {
+    bodyEl.innerHTML = '<div class="qnav-modal-grid">' + matched.map(it => buildQuestionNavChipHtml(it, mode)).join('') + '</div>';
+  }
+}
+
+function jumpFromQuestionNavigator(mode, target) {
+  closeQuestionNavigatorModal();
+
+  if (mode === 'exam_active') {
+    if (!examState || !examState.active) return;
+    if (examState.paused) {
+      showToast('⏸️ Bài thi đang tạm dừng — nhấn Tiếp tục để chuyển câu.');
+      return;
+    }
+    const idx = Number(target);
+    if (!Number.isNaN(idx) && idx >= 0 && idx < examState.questions.length) {
+      jumpToExamQuestion(idx);
+      const card = document.getElementById('examQuestionCard');
+      if (card && typeof card.scrollIntoView === 'function') {
+        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    return;
+  }
+
+  if (mode === 'exam_review') {
+    const idx = Number(target);
+    let el = document.getElementById('exam-review-q-' + idx);
+    if (!el && typeof filterExamReview === 'function') {
+      filterExamReview('all');
+      el = document.getElementById('exam-review-q-' + idx);
+    }
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      el.classList.remove('qnav-jump-flash');
+      void el.offsetWidth;
+      el.classList.add('qnav-jump-flash');
+      setTimeout(() => el.classList.remove('qnav-jump-flash'), 1250);
+    }
+    return;
+  }
+
+  // Study mode jump (works with progressive rendering & even out-of-filter questions)
+  const qId = String(target);
+  activeStudyQuestionId = qId;
+  if (currentTab !== 'study' && typeof switchTab === 'function') {
+    switchTab('study', true);
+  }
+  const inCache = Array.isArray(studyFilteredListCache) && studyFilteredListCache.some(q => q.id === qId);
+  if (!inCache) {
+    const fp = document.getElementById('studyFilterPart');
+    const ft = document.getElementById('studyFilterTopic');
+    const fs = document.getElementById('studyFilterStatus');
+    const si = document.getElementById('studySearchInput');
+    if (fp) fp.value = 'all';
+    if (ft) ft.value = 'all';
+    if (fs) fs.value = 'all';
+    if (si) si.value = '';
+    studyTopNavInlineFilter = 'all';
+    if (typeof applyStudyFilters === 'function') applyStudyFilters();
+  }
+  if (typeof ensureStudyQuestionRendered === 'function') {
+    ensureStudyQuestionRendered(qId);
+  }
+  const cardEl = document.getElementById('card-' + qId);
+  if (cardEl) {
+    cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    cardEl.classList.remove('qnav-jump-flash');
+    void cardEl.offsetWidth;
+    cardEl.classList.add('qnav-jump-flash');
+    setTimeout(() => cardEl.classList.remove('qnav-jump-flash'), 1250);
+  }
+  if (typeof recordRecentViewedQuestion === 'function') {
+    recordRecentViewedQuestion(qId);
+  }
+  renderStudyTopNavigator();
+}
+
+function jumpToNextUnansweredFromNavigator() {
+  const mode = questionNavModalState.mode || detectActiveQuestionNavMode();
+  const items = getQuestionNavItems(mode, questionNavModalState.studyScope);
+  const firstUnans = items.find(it => !it.answered);
+  if (!firstUnans) {
+    showToast('🎉 Bạn đã làm hết tất cả câu hỏi trong danh sách này!');
+    return;
+  }
+  jumpFromQuestionNavigator(mode, firstUnans.target);
+}
+
+function updateFloatingQuestionNavButton() {
+  const btn = document.getElementById('floatingQuestionNavBtn');
+  const badge = document.getElementById('floatingQuestionNavBadge');
+  if (!btn || !badge) return;
+
+  if (currentTab === 'study' && Array.isArray(QUESTIONS_BANK) && QUESTIONS_BANK.length > 0) {
+    const items = getQuestionNavItems('study', 'filtered');
+    const counts = getQuestionNavCounts(items);
+    badge.textContent = counts.answered + '/' + counts.total;
+    btn.classList.remove('hidden');
+    return;
+  }
+
+  if (currentTab === 'exam' && examState && (examState.active || examState.submitted) && Array.isArray(examState.questions) && examState.questions.length > 0) {
+    const mode = examState.active && !examState.submitted ? 'exam_active' : 'exam_review';
+    const items = getQuestionNavItems(mode);
+    const counts = getQuestionNavCounts(items);
+    badge.textContent = mode === 'exam_active'
+      ? (counts.answered + '/' + counts.total)
+      : (counts.correct + '/' + counts.total + ' ✓');
+    btn.classList.remove('hidden');
+    return;
+  }
+
+  btn.classList.add('hidden');
+}
+

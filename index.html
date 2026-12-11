@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 21 Học Phần (4.774 Câu Hỏi) | Phiên bản 2.4.5 — Copyright © 2026 CorruptedP</title>
+  <title>Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) — 21 Học Phần (4.855 Câu Hỏi) | Phiên bản 2.4.7 — Copyright © 2026 CorruptedP</title>
   <meta name="description" content="Ôn tập các Module YHN - By CrptedP" />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -64,7 +64,7 @@
             <div class="text-sm font-extrabold text-slate-900 tracking-tight truncate">Ôn tập ĐHYHN</div>
             <div class="flex items-center gap-1.5 mt-0.5">
               <span class="text-[11px] text-slate-500 truncate">Đa Học Phần Y1–Y6</span>
-              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.4.5</span>
+              <span class="px-1.5 py-0 rounded bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold font-mono shrink-0">v2.4.7</span>
             </div>
           </div>
         </div>
@@ -324,7 +324,7 @@
               <button type="button" id="quickCourseBtn-s37_s38_ung_thu" data-course-year="Y5" onclick="switchActiveCourse('s37_s38_ung_thu')" class="hidden"><span>🎗️</span><span>S3.7 Ung thư (344 câu)</span></button>
               <button type="button" id="quickCourseBtn-nckh3_y5" data-course-year="Y5" onclick="switchActiveCourse('nckh3_y5')" class="hidden"><span>🔬</span><span>NCKH3 Y học (96 câu)</span></button>
               <button type="button" id="quickCourseBtn-s36_gmhs_hscc" data-course-year="Y5" onclick="switchActiveCourse('s36_gmhs_hscc')" class="hidden"><span>🚑</span><span>S3.6 GMHS &amp; HSCC (105 câu)</span></button>
-              <button type="button" id="quickCourseBtn-s38_tam_than" data-course-year="Y5" onclick="switchActiveCourse('s38_tam_than')" class="hidden"><span>🧠</span><span>S3.8 Tâm thần (140 câu)</span></button>
+              <button type="button" id="quickCourseBtn-s38_tam_than" data-course-year="Y5" onclick="switchActiveCourse('s38_tam_than')" class="hidden"><span>🧠</span><span>S3.8 Tâm thần (221 câu)</span></button>
               <button type="button" id="quickCourseBtn-s39_yhct" data-course-year="Y5" onclick="switchActiveCourse('s39_yhct')" class="hidden"><span>🌿</span><span>S3.9 YHCT (95 câu)</span></button>
               <button type="button" id="quickCourseBtn-s311_csskbd" data-course-year="Y5" onclick="switchActiveCourse('s311_csskbd')" class="hidden"><span>🏡</span><span>S3.11 YHGĐ &amp; CSSKBĐ (197 câu)</span></button>
               <button type="button" id="quickCourseBtn-s312_1_phcn" data-course-year="Y5" onclick="switchActiveCourse('s312_1_phcn')" class="hidden"><span>♿</span><span>S3.12.1 PHCN (121 câu)</span></button>
@@ -516,6 +516,43 @@
           <!-- Recently Viewed Questions Quick Jump Strip (Feature 14) -->
           <div id="studyRecentViewedStrip" class="hidden flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 px-1"></div>
 
+          <!-- Top Question Selector & Status Palette (Always visible at start of Study view) -->
+          <div id="studyQuestionNavigatorCard" class="app-card p-3 sm:p-3.5 space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap min-w-0">
+                <span class="text-xs sm:text-[13px] font-extrabold text-slate-900 flex items-center gap-1.5">
+                  <span>🧭</span>
+                  <span>Chọn nhanh câu hỏi</span>
+                </span>
+                <span id="studyTopNavRecallBadge" class="hidden px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-50 text-indigo-800 border border-indigo-200">🧠 Active Recall</span>
+                <span id="studyTopNavCountLabel" class="text-[11px] font-semibold text-slate-500"></span>
+              </div>
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button type="button" onclick="openQuestionNavigatorModal('study')" class="px-2.5 py-1 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-[11px] font-bold shadow-2xs transition flex items-center gap-1" title="Mở bảng chọn &amp; danh sách câu hỏi đầy đủ (Phím G)">
+                  <span>📋</span><span>Xem danh sách (Pop-up)</span>
+                </button>
+                <button type="button" id="btnToggleStudyTopNav" onclick="toggleStudyTopNavCollapsed()" class="px-2.5 py-1 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-[11px] font-semibold transition" aria-expanded="true">Thu gọn ▴</button>
+              </div>
+            </div>
+
+            <!-- Clickable Live Status Summary Pills (Đã làm / Chưa làm / Đúng / Sai / Đánh dấu) -->
+            <div id="studyTopNavStatsPills" class="flex items-center gap-1.5 flex-wrap text-[11px]"></div>
+
+            <!-- Collapsible Inline Palette Grid + Legend -->
+            <div id="studyTopNavBody" class="space-y-2 pt-1 border-t border-slate-100">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[10.5px] text-slate-500">
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-emerald-500 inline-block"></span> Đúng</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-rose-500 inline-block"></span> Sai</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-100 border border-slate-300 inline-block"></span> Chưa làm</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-amber-100 border border-amber-400 inline-block"></span> ⭐ Đánh dấu</span>
+                </div>
+                <span class="text-[10.5px] text-slate-400 hidden sm:inline">Nhấn số để nhảy nhanh • Phím <kbd class="px-1 py-0.5 rounded bg-slate-100 border border-slate-200 font-mono text-[10px] text-slate-600">G</kbd> mở Pop-up bất kỳ lúc nào</span>
+              </div>
+              <div id="studyInlinePaletteGrid" class="qnav-inline-grid max-h-36 overflow-y-auto pr-1 py-0.5"></div>
+            </div>
+          </div>
+
           <div id="studyQuestionsContainer" class="space-y-3.5"></div>
         </section>
 
@@ -649,8 +686,9 @@
                     <span id="examHeaderTitle" class="text-sm font-extrabold text-slate-900 block truncate">Đề thi chuẩn</span>
                     <div class="text-xs text-slate-500 mt-0.5">Câu <strong id="examCurrentIndexLabel" class="text-teal-700">1</strong> / <span id="examTotalCountLabel">37</span></div>
                   </div>
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2 flex-wrap">
                     <div id="examClockBadge" class="px-3 py-1.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 font-mono text-sm sm:text-base font-bold flex items-center gap-1.5"><span>⏳</span><span id="examTimerText">30:00</span></div>
+                    <button type="button" onclick="openQuestionNavigatorModal('exam_active')" class="px-3 py-1.5 rounded-xl border border-teal-200 bg-teal-50 hover:bg-teal-100 text-xs font-bold text-teal-900 transition" title="Mở danh sách câu hỏi &amp; chọn nhanh câu (Phím G)">📋 Danh sách câu</button>
                     <button id="btnPauseExam" onclick="togglePauseExam()" class="px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 transition">⏸️ Tạm dừng</button>
                     <button onclick="requestSubmitExam()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition">✅ Nộp bài</button>
                   </div>
@@ -678,9 +716,12 @@
 
             <div class="lg:col-span-4">
               <div class="app-card p-4 sticky top-[72px] space-y-3">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-2">
                   <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Bảng câu hỏi</h3>
-                  <span id="examAnsweredCounter" class="text-xs font-bold text-teal-700">Đã làm: 0/37</span>
+                  <div class="flex items-center gap-2">
+                    <span id="examAnsweredCounter" class="text-xs font-bold text-teal-700">Đã làm: 0/37</span>
+                    <button type="button" onclick="openQuestionNavigatorModal('exam_active')" class="px-2 py-0.5 rounded-md border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-[10.5px] font-bold transition" title="Mở Pop-up danh sách chi tiết">🔍 Chi tiết</button>
+                  </div>
                 </div>
                 <div class="flex flex-wrap gap-3 text-[11px] text-slate-500 pb-2 border-b border-slate-100">
                   <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-teal-600 inline-block"></span> Đã chọn</span>
@@ -1594,10 +1635,10 @@ const DEFAULT_SUBJECT_CONFIG = {
           <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
             <span class="font-bold text-slate-700">Copyright © 2026 CorruptedP</span>
             <span class="text-slate-300">•</span>
-            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.4.5</span>
+            <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-bold text-[11px] font-mono">Phiên bản 2.4.7</span>
           </div>
           <div class="text-[11px] text-slate-400 text-center sm:text-right">
-            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 21 Học phần (4.774 câu hỏi)
+            Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6) • 21 Học phần (4.855 câu hỏi)
           </div>
         </div>
       </footer>
@@ -1631,8 +1672,15 @@ const DEFAULT_SUBJECT_CONFIG = {
   </nav>
 
   <!-- Subtle Back-to-Top Floating Button -->
-  <button type="button" id="backToTopBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hidden fixed bottom-5 right-5 z-30 w-10 h-10 rounded-full bg-white border border-slate-200 shadow-md text-slate-600 hover:text-teal-700 hover:border-teal-300 flex items-center justify-center transition" title="Cuộn lên đầu trang" aria-label="Cuộn lên đầu trang">
+  <button type="button" id="backToTopBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hidden fixed right-5 z-30 w-10 h-10 rounded-full bg-white border border-slate-200 shadow-md text-slate-600 hover:text-teal-700 hover:border-teal-300 flex items-center justify-center transition" title="Cuộn lên đầu trang" aria-label="Cuộn lên đầu trang">
     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Always-Accessible Floating Question List & Selector Button -->
+  <button type="button" id="floatingQuestionNavBtn" onclick="openQuestionNavigatorModal()" class="hidden fixed right-5 z-30 px-3.5 py-2.5 rounded-full bg-teal-700 hover:bg-teal-800 text-white shadow-lg border border-teal-600/80 flex items-center gap-2 text-xs font-extrabold transition" title="Mở Pop-up chọn câu hỏi &amp; xem danh sách bất kỳ lúc nào (Phím G)" aria-label="Mở danh sách câu hỏi">
+    <span class="text-sm leading-none">🧭</span>
+    <span class="hidden sm:inline">Danh sách câu</span>
+    <span id="floatingQuestionNavBadge" class="px-1.5 py-0.5 rounded-full bg-white/20 text-white font-mono text-[11px] font-bold">0/0</span>
   </button>
 
   <!-- =======================================================================
@@ -1977,7 +2025,7 @@ function doGet(e) {
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-teal-500/25 text-teal-200 border border-teal-400/30">Y1 – Y6</span>
-              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.4.5</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">Phiên bản 2.4.7</span>
             </div>
             <h2 class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 truncate">Chọn học phần cần ôn luyện</h2>
           </div>
@@ -2010,7 +2058,7 @@ function doGet(e) {
           <span>Hiện khi mở web</span>
         </label>
         <div class="flex items-center gap-2 ml-auto">
-          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.4.5 • © 2026 CorruptedP</span>
+          <span class="hidden md:inline text-[11px] font-semibold text-slate-400">Phiên bản 2.4.7 • © 2026 CorruptedP</span>
           <button type="button" onclick="openSubjectConfigModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-semibold text-xs">⚙️ Tùy chỉnh</button>
           <button type="button" onclick="closeCourseHubModal()" class="px-3.5 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs">Tiếp tục ôn →</button>
         </div>
@@ -2019,7 +2067,7 @@ function doGet(e) {
   </div>
 
   <!-- =======================================================================
-       GLOBAL CROSS-COURSE SEARCH MODAL (Ctrl + K — 21 Courses / 4,774+ Qs)
+       GLOBAL CROSS-COURSE SEARCH MODAL (Ctrl + K — 21 Courses / 4,855+ Qs)
        ======================================================================= -->
   <div id="globalSearchModal" onclick="if(event.target===this) closeGlobalSearchModal()" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] flex items-start justify-center p-3 sm:p-6 pt-8 sm:pt-14">
     <div class="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 shadow-2xl max-w-3xl w-full max-h-[84vh] flex flex-col overflow-hidden">
@@ -2081,6 +2129,56 @@ function doGet(e) {
     </div>
     <div id="clinicalDrawerBody" class="flex-1 overflow-y-auto p-3.5 space-y-3 bg-slate-50/50"></div>
   </aside>
+
+  <!-- =======================================================================
+       QUESTION NAVIGATOR & LIST POPUP MODAL (Always-accessible — Key G)
+       ======================================================================= -->
+  <div id="questionNavigatorModal" onclick="if(event.target===this) closeQuestionNavigatorModal()" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] flex items-center justify-center p-2.5 sm:p-5">
+    <div class="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 shadow-2xl max-w-4xl w-full max-h-[90vh] max-h-[90dvh] flex flex-col overflow-hidden">
+      <!-- Header -->
+      <div class="px-4 py-3 sm:px-5 sm:py-3.5 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-teal-500/20 border border-teal-400/30 flex items-center justify-center text-base shrink-0">🧭</div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span id="questionNavModeBadge" class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-teal-500/25 text-teal-200 border border-teal-400/30">Ôn tập</span>
+              <span id="questionNavProgressBadge" class="px-2 py-0.5 rounded-md text-[10px] font-bold font-mono bg-white/10 text-slate-200">0/0 đã làm</span>
+            </div>
+            <h3 id="questionNavModalTitle" class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 truncate">Danh sách &amp; Chọn nhanh Câu hỏi</h3>
+          </div>
+        </div>
+        <button type="button" onclick="closeQuestionNavigatorModal()" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/15 transition shrink-0">Esc ✕</button>
+      </div>
+
+      <!-- Filter Pills, Search & View Toggle -->
+      <div class="px-3.5 py-2.5 sm:px-5 sm:py-3 bg-slate-50 border-b border-slate-200 space-y-2.5 shrink-0">
+        <div id="questionNavFilterTabs" class="flex items-center gap-1.5 flex-wrap text-xs"></div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="questionNavSearchInput" type="search" oninput="renderQuestionNavigatorModal()" placeholder="Tìm nhanh theo số câu (#15, 15) hoặc từ khóa đề bài, chủ đề..." class="app-input flex-1 min-w-[180px] px-3 py-1.5 text-xs sm:text-sm" />
+          <div id="questionNavScopeWrap" class="hidden inline-flex rounded-xl border border-slate-200 bg-white p-0.5 text-[11px] font-bold shrink-0">
+            <button type="button" id="questionNavScopeFilteredBtn" onclick="setQuestionNavStudyScope('filtered')" class="px-2.5 py-1 rounded-lg transition">Bộ lọc hiện tại</button>
+            <button type="button" id="questionNavScopeAllBtn" onclick="setQuestionNavStudyScope('all')" class="px-2.5 py-1 rounded-lg transition">Toàn học phần</button>
+          </div>
+          <div class="inline-flex rounded-xl border border-slate-200 bg-white p-0.5 text-[11px] font-bold shrink-0">
+            <button type="button" id="questionNavViewGridBtn" onclick="setQuestionNavViewMode('grid')" class="px-2.5 py-1 rounded-lg transition">🔢 Lưới số</button>
+            <button type="button" id="questionNavViewListBtn" onclick="setQuestionNavViewMode('list')" class="px-2.5 py-1 rounded-lg transition">📄 Danh sách</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scrollable Grid or Detailed List Body -->
+      <div id="questionNavModalBody" class="p-3.5 sm:p-5 overflow-y-auto flex-1 bg-slate-50/40 min-h-[200px]"></div>
+
+      <!-- Footer Legend & Next Unanswered Jump -->
+      <div class="px-3.5 py-2.5 sm:px-5 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-[11px] shrink-0">
+        <div id="questionNavLegend" class="flex flex-wrap items-center gap-x-3 gap-y-1 text-slate-600"></div>
+        <div class="flex items-center gap-2 ml-auto">
+          <button type="button" id="btnQuestionNavNextUnanswered" onclick="jumpToNextUnansweredFromNavigator()" class="px-3 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-200 text-xs font-bold transition">⏭️ Câu chưa làm tiếp theo</button>
+          <button type="button" onclick="closeQuestionNavigatorModal()" class="px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Floating Exit Button for Focus / Zen Mode -->
   <button type="button" id="zenModeExitFloatingBtn" onclick="toggleZenMode(false)" class="hidden fixed bottom-5 left-5 z-40 px-3.5 py-2 rounded-full bg-slate-900/90 hover:bg-slate-900 text-white text-xs font-bold shadow-lg border border-white/15 transition">✕ Thoát Focus (Z)</button>

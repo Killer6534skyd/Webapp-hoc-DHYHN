@@ -609,6 +609,7 @@ function switchTab(tabName, skipScrollRestore) {
   else if (tabName === 'analytics') renderAnalyticsDashboard();
   else if (tabName === 'user') renderUserProfileAndAdvisor();
   else if (tabName === 'manage') renderManageQuestionsList();
+  if (typeof updateFloatingQuestionNavButton === 'function') updateFloatingQuestionNavButton();
 
   if (skipScrollRestore) {
     isRestoringTabScroll = false;

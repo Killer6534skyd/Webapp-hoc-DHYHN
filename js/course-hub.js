@@ -337,6 +337,9 @@ function switchActiveCourse(courseId, closeHubAfter) {
   CLOUD_VAULT_KEY = activeSubjectConfig.storageNamespace + '_cloud_vault';
 
   resetUserProgressMemoryForCourseSwitch();
+  if (typeof activeStudyQuestionId !== 'undefined') activeStudyQuestionId = null;
+  if (typeof studyTopNavInlineFilter !== 'undefined') studyTopNavInlineFilter = 'all';
+  if (typeof closeQuestionNavigatorModal === 'function') closeQuestionNavigatorModal();
   loadProgress();
   applySubjectConfigUI();
   rebuildCourseSpecificDropdowns();
