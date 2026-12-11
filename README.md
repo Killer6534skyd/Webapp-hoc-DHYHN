@@ -22,6 +22,8 @@
   &nbsp;•&nbsp;
   🌐 <a href="https://killer6534skyd.github.io/Webapp-hoc-DHYHN/">Bản Dự Phòng (GitHub Pages)</a>
   &nbsp;•&nbsp;
+  📘 <a href="STANDARDS_GUIDE.md">Tiêu chuẩn Import &amp; Duy trì (AI / Dev)</a>
+  &nbsp;•&nbsp;
   📦 <a href="https://github.com/Killer6534skyd/Webapp-hoc-DHYHN/releases">Xem Các Bản Phát Hành</a>
 </h3>
 
@@ -139,6 +141,8 @@ Làm bài hoàn toàn bằng bàn phím trên laptop/PC để tiết kiệm th�
 ---
 
 ## 🛠️ Dành cho Người Biên Soạn & Nhà Phát Triển
+
+> 📘 **Đọc ngay tài liệu chuẩn mực:** [**STANDARDS_GUIDE.md**](STANDARDS_GUIDE.md) — Bộ tiêu chuẩn đầy đủ về chính xác Y khoa (cấm bịa kiến thức), quy chuẩn JSON/Case thân chung, danh mục tính năng cốt lõi cần bảo toàn và SOP dành cho AI / Người duy trì dự án.
 
 ### Thêm bộ đề mới ngay trên Web (Không cần biết code)
 1. Mở tab **📖 Giới thiệu & Hướng dẫn** ngay trên thanh menu của ứng dụng.

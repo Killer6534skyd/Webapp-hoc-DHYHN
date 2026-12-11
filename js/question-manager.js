@@ -1319,17 +1319,20 @@ function importQuestionsArray(arr, options) {
       }
       existingNorms.push({ num: 'Mới', id: 'new_' + idx, q: item.q, norm: normalizeQuestionForDedup(item.q) });
     }
-    const cIdx = (typeof item.correct_idx === 'number' && item.correct_idx >= 0 && item.correct_idx < item.options.length) ? item.correct_idx : 0;
+    const cleanOptions = item.options.map(o => String(o || '').trim()).filter(Boolean);
+    if (cleanOptions.length < 2) return;
+    const cIdx = (typeof item.correct_idx === 'number' && item.correct_idx >= 0 && item.correct_idx < cleanOptions.length) ? item.correct_idx : 0;
     const cleanImportedAns = typeof sanitizeSingleQuestionAnswer === 'function'
-      ? sanitizeSingleQuestionAnswer(item.ans || item.options[cIdx] || '', item.options, cIdx)
-      : (item.ans || item.options[cIdx] || '');
-    userProgress.customQuestions.push({
-      id: 'q_custom_' + Date.now() + '_' + idx,
+      ? sanitizeSingleQuestionAnswer(item.ans || cleanOptions[cIdx] || '', cleanOptions, cIdx)
+      : (item.ans || cleanOptions[cIdx] || '');
+    const customId = 'q_custom_' + Date.now() + '_' + idx;
+    const importedObj = {
+      id: customId,
       part: item.part || defaultPart,
       part_title: item.part_title || (defaultPart.toUpperCase() + ': CÂU HỎI TỰ BIÊN SOẠN & BỔ SUNG'),
       topic: item.topic || defaultTopic,
-      q: item.q,
-      options: item.options,
+      q: String(item.q).trim(),
+      options: cleanOptions,
       correct_idx: cIdx,
       ans: cleanImportedAns,
       hint: item.hint || 'Gợi ý: Đối chiếu Giáo trình Đại học Y Hà Nội & Hướng dẫn Bộ Y tế.',
@@ -1338,7 +1341,25 @@ function importQuestionsArray(arr, options) {
       ref_url: item.ref_url || '',
       is_trap: !!item.is_trap,
       trap_note: item.trap_note || ''
-    });
+    };
+    if (Array.isArray(item.media) && item.media.length > 0) {
+      importedObj.media = item.media;
+    }
+    if (item.stem_id) {
+      const sid = String(item.stem_id).trim();
+      importedObj.stem_id = sid;
+      if (!userProgress.stemGroups) userProgress.stemGroups = {};
+      if (!userProgress.stemGroups[sid] && (item.stem_vignette || item.stem_title)) {
+        userProgress.stemGroups[sid] = {
+          id: sid,
+          title: item.stem_title || ('Case lâm sàng: ' + sid),
+          vignette: item.stem_vignette || ''
+        };
+      }
+      if (!userProgress.questionStemMap) userProgress.questionStemMap = {};
+      userProgress.questionStemMap[customId] = sid;
+    }
+    userProgress.customQuestions.push(importedObj);
     added++;
   });
   syncQuestionsBankWithCustomizations();

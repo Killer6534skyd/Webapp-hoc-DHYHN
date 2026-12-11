@@ -124,4 +124,41 @@ for (const cid of courseIds) {
   totalQuestions += c.questions.length;
 }
 
+// 4. Kiểm tra storageNamespace không trùng lặp, cluster qIds hợp lệ & đồng bộ số câu trên TopBar index.html
+const usedNamespaces = new Set();
+for (const cid of courseIds) {
+  const c = courses[cid];
+  assert(c.storageNamespace && !usedNamespaces.has(c.storageNamespace), `Học phần ${cid} bị thiếu hoặc trùng storageNamespace: ${c.storageNamespace}`);
+  usedNamespaces.add(c.storageNamespace);
+
+  const qIdSet = new Set();
+  const qNumSet = new Set();
+  for (const q of c.questions) {
+    assert(!qIdSet.has(q.id), `Học phần ${cid} có trùng ID câu hỏi: ${q.id}`);
+    assert(!qNumSet.has(q.num), `Học phần ${cid} có trùng số câu num: ${q.num}`);
+    qIdSet.add(q.id);
+    qNumSet.add(q.num);
+    if (q.stem_id && c.clusters) {
+      assert(c.clusters[q.stem_id], `Câu hỏi ${q.id} (${cid}) tham chiếu stem_id không tồn tại trong clusters: ${q.stem_id}`);
+    }
+  }
+  if (c.clusters) {
+    for (const [sid, cl] of Object.entries(c.clusters)) {
+      assert(Array.isArray(cl.qIds) && cl.qIds.length > 0, `Chùm Case ${sid} (${cid}) thiếu danh sách qIds`);
+      for (const qid of cl.qIds) {
+        assert(qIdSet.has(qid), `Chùm Case ${sid} (${cid}) tham chiếu qId không tồn tại: ${qid}`);
+      }
+    }
+  }
+}
+
+const topBarBtns = Array.from(indexHtml.matchAll(/id="quickCourseBtn-([^"]+)"[\s\S]*?\((\d+(?:\.\d+)?)\s*câu\)/g));
+for (const m of topBarBtns) {
+  const cid = m[1];
+  const shown = parseInt(m[2].replace(/\./g, ''), 10);
+  if (courses[cid]) {
+    assert(shown === courses[cid].questions.length, `Nhãn số câu trên TopBar của ${cid} bị lệch (${shown} != ${courses[cid].questions.length})`);
+  }
+}
+
 console.log(`✓ Đã xác thực toàn vẹn ${courseIds.length} học phần với tổng cộng ${totalQuestions} câu hỏi (0 rò rỉ đáp án Case, 0 giải thích gộp câu, 0 phương án lỗi).`);
