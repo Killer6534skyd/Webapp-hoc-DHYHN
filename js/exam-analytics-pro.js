@@ -699,7 +699,7 @@ function openStorageHealthAndMergerModal() {
     '</div>' +
     '<div class="p-3.5 rounded-xl border border-indigo-200 bg-indigo-50/50 space-y-2.5">' +
       '<div class="font-extrabold text-indigo-950">🔀 Gộp File Sao lưu Thông minh (Không ghi đè mất tiến độ cũ)</div>' +
-      '<p class="text-slate-700 leading-relaxed">Chọn file sao lưu <code>.json</code> từ thiết bị khác (hỗ trợ cả file 1 môn lẫn file <strong>All-in-One 21 môn</strong>). Hệ thống sẽ <strong>GỘP (Merge)</strong>: giữ lại toàn bộ câu đã làm, hợp nhất câu đánh dấu ⭐, câu ghim 📌, ghi chú Comment và lịch sử phiên thi của cả 2 máy!</p>' +
+      '<p class="text-slate-700 leading-relaxed">Chọn file sao lưu <code>.json</code> từ thiết bị khác (hỗ trợ cả file 1 môn lẫn file <strong>All-in-One 22 môn</strong>). Hệ thống sẽ <strong>GỘP (Merge)</strong>: giữ lại toàn bộ câu đã làm, hợp nhất câu đánh dấu ⭐, câu ghim 📌, ghi chú Comment và lịch sử phiên thi của cả 2 máy!</p>' +
       '<label class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold cursor-pointer transition">' +
         '<span>📥 Chọn file .json để Gộp thông minh</span>' +
         '<input type="file" accept=".json,application/json" class="hidden" onchange="handleSmartMergeBackupFile(event)" />' +

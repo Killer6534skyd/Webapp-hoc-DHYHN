@@ -2,6 +2,16 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.3] - 2026-12-15
+
+### 🏛️ Thêm Mới Học Phần Chủ Nghĩa Xã Hội Khoa Học — CNXHKH (Năm Y3 • +518 Câu)
+- **Tạo mới học phần thứ 22 ([`data/courses/cnxhkh_y3.js`](data/courses/cnxhkh_y3.js))**, nâng tổng quy mô hệ thống lên **22 Học phần • 5.433 Câu hỏi • 335 Case**:
+  - Tổng hợp trọn vẹn **518 câu hỏi** từ 7 tài liệu ôn thi ĐHYHN chia thành 7 phần (`Phần I`: Word-ngũ 27 câu; `Phần II`: Test CNXH Chương 1–12 & Tại chức YHN 2010 110 câu; `Phần III`: Review Phân hiệu ĐHYHN 62 câu; `Phần IV`: Review CNXH K118 37HMU 41 câu; `Phần V`: Ngân hàng 215 câu Bộ GD&ĐT; `Phần VI`: Review RHM 2021 33 câu; `Phần VII`: Review Phạm Hoàng Hà 30 câu) và 8 chủ đề chuẩn Giáo trình.
+  - Chuẩn hóa **29 câu bẫy/hiệu đính (`is_trap: true` + `trap_note`)** gồm 17 câu đảo đáp án sai từ tài liệu gốc (như Cương lĩnh 1991 → 2011 ở `#215-110`, số lượng tôn giáo, tác phẩm kinh điển) và 12 câu đính chính thuật ngữ/cập nhật số liệu; xử lý gọn 2 câu Đúng/Sai (`2` phương án `A/B`) và nhúng ảnh gốc Câu 23 Word-ngũ vào `q_23`.
+- **Cập nhật đồng bộ:** Course Hub năm **Y3 (`4 → 5` môn)**, TopBar, bộ kiểm định [`scripts/validate-project.js`](scripts/validate-project.js), PWA [`sw.js`](sw.js) và tài liệu dự án sang **`v2.5.3`**.
+
+---
+
 ## [v2.5.2] - 2026-12-11
 
 ### 💻 Mở rộng Học phần Tin học Ứng dụng — Thống kê Stata (Năm Y3): +13 Câu Review K120 Đội SVTN (`210 → 223 Câu`)

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'webapp-hoc-dhyhn-v2.5.2';
+const CACHE_NAME = 'webapp-hoc-dhyhn-v2.5.3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const CORE_ASSETS = [
   './favicon.svg',
   './styles/main.css',
   './data/courses-init.js',
+  './data/courses/cnxhkh_y3.js',
   './data/courses-bootstrap.js',
   './js/state.js',
   './js/study.js',

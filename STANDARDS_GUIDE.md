@@ -2,7 +2,7 @@
 
 > **Tài liệu chuẩn mực duy nhất (Single Source of Truth)** dành cho **AI Agent, Lập trình viên, Ban biên soạn đề và Cộng tác viên** khi nạp câu hỏi mới, mở rộng học phần, bảo trì mã nguồn hoặc nâng cấp tính năng cho [Webapp-hoc-DHYHN](https://github.com/Killer6534skyd/Webapp-hoc-DHYHN).
 >
-> **Phiên bản tham chiếu:** `v2.5.2` (**21 Học phần • 4.915 Câu hỏi • 335 Chùm Case Lâm sàng**)
+> **Phiên bản tham chiếu:** `v2.5.3` (**22 Học phần • 5.433 Câu hỏi • 335 Chùm Case Lâm sàng**)
 
 ---
 
@@ -195,7 +195,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
 - **Không dùng ES Module (`import`/`export`) ở code chạy browser:** Toàn bộ file trong `data/` và `js/` dùng global scope theo đúng thứ tự nạp `<script>` cuối `index.html`, để [`scripts/build-single-html.py`](scripts/build-single-html.py) có thể đóng gói thành 1 file HTML độc lập chạy hoàn toàn qua `file://`.
 - **Thứ tự nạp Script bất biến trong `index.html`:**
   1. `data/courses-init.js` (khởi tạo `var COURSE_BANKS_DATA = {}`)
-  2. Toàn bộ 21+ file `data/courses/*.js`
+  2. Toàn bộ 22+ file `data/courses/*.js`
   3. `data/courses-bootstrap.js` (`COURSE_SCRIPT_MANIFEST`, `sanitizeSingleQuestionAnswer`, `hydrateCourseData`)
   4. `js/state.js` → `js/study.js` → `js/exam.js` → `js/flashcard.js` → `js/analytics.js` → `js/profiles-cloud.js` → `js/question-manager.js` → `js/annotations.js` → `js/clinical-tools.js` → `js/pro-tools.js` → `js/theme-studio.js` → `js/study-advanced.js` → `js/exam-analytics-pro.js` → `js/course-hub.js` → `js/init.js` (luôn cuối cùng!).
 
@@ -211,7 +211,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
 | [`js/exam-analytics-pro.js`](js/exam-analytics-pro.js) | Chế độ Gia sư trong thi (`Tutor Mode`), bôi vàng dữ kiện trong đề thi, Khóa câu đã qua & chia Block, so sánh phong độ giữa các lần thi, phát hiện Đọc ẩu (`<5s` sai) vs Đắn đo (`≥60s`), Ngăn Lâm sàng Tab 5 Thuốc thiết yếu, Auto Cheat Sheet A4, Phễu SRS 7 ngày, Radar từ khóa bẫy, Bảng quy đổi điểm ĐHYHN, Sức khỏe bộ nhớ & Smart JSON Merge 2 thiết bị, Khôi phục đề khi sập tab (`hmu_exam_draft_recovery_v1`). |
 | [`js/flashcard.js`](js/flashcard.js) | Flashcard 3D lật thẻ, Cloze Blank Masking, đánh giá SRS 3–4 mức (Khó/Vừa/Dễ), phím tắt `Space`, `1/2/3`, `←/→`. |
 | [`js/analytics.js`](js/analytics.js) | Dashboard thống kê tỷ lệ đúng theo chủ đề, SVG Score Trend, Topic Heatmap, Xuất/Nhập toàn bộ backup JSON đa học phần, Bảng Phím Tắt (`?`). |
-| [`js/pro-tools.js`](js/pro-tools.js) | Bảng Chọn câu Trực quan ngay đầu trang & Pop-up mọi lúc (`G` / `openQuestionNavigatorModal()`), Tìm kiếm toàn cục 21 môn (`Ctrl+K` / `openGlobalSearchModal()`), Đọc giọng Tiếng Việt TTS, Pomodoro + Tiếng mưa/Brown Noise, Error Tagging, High-Yield Pinboard, Print/PDF A4 & Export Anki TSV, Image Occlusion Editor. |
+| [`js/pro-tools.js`](js/pro-tools.js) | Bảng Chọn câu Trực quan ngay đầu trang & Pop-up mọi lúc (`G` / `openQuestionNavigatorModal()`), Tìm kiếm toàn cục 22 môn (`Ctrl+K` / `openGlobalSearchModal()`), Đọc giọng Tiếng Việt TTS, Pomodoro + Tiếng mưa/Brown Noise, Error Tagging, High-Yield Pinboard, Print/PDF A4 & Export Anki TSV, Image Occlusion Editor. |
 | [`js/clinical-tools.js`](js/clinical-tools.js) | Ngăn Tra cứu Lâm sàng trượt bên (`L` / `openClinicalDrawer()`): Giá trị Xét nghiệm bình thường, Thang điểm (Glasgow, CURB-65, APGAR...), Công thức Y khoa, Cấp cứu/Phác đồ Bộ Y tế. |
 | [`js/annotations.js`](js/annotations.js) | Bôi highlight nhiều màu & ghi chú bình luận neo trực tiếp vào text câu hỏi/giải thích (`inlineHighlights`, `inlineComments`). |
 | [`js/question-manager.js`](js/question-manager.js) | Thêm/Sửa/Xóa câu hỏi trực tiếp trên Web, quản lý & nhóm Case thân chung, Lịch sử chỉnh sửa tự động lưu 7 ngày (`questionEditHistory`), Kiểm tra trùng lặp `≥ 85%` & Nhập hàng loạt JSON (`importQuestionsArray`), Xuất Errata Patch. |
@@ -275,7 +275,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
 ### SOP 3: Nâng Cấp Tính Năng Giao Diện / Module JS Mới
 1. Nếu thêm file JS/CSS hoặc hình nền/font mới:
    - Nạp đúng thứ tự trong `index.html`.
-   - Thêm đường dẫn tài nguyên vào `CORE_ASSETS` trong [`sw.js`](sw.js) và **tăng `CACHE_NAME`** (VD `'webapp-hoc-dhyhn-v2.5.2'`) để PWA tự làm mới cache cho người dùng cũ.
+   - Thêm đường dẫn tài nguyên vào `CORE_ASSETS` trong [`sw.js`](sw.js) và **tăng `CACHE_NAME`** (VD `'webapp-hoc-dhyhn-v2.5.3'`) để PWA tự làm mới cache cho người dùng cũ.
 2. Kiểm tra cú pháp từng file JS bằng `node --check`.
 3. Mọi state mới cần lưu bền vững phải đưa vào `userProgress` (nếu gắn với học phần) hoặc một key `hmu_*_v1` rõ ràng (nếu toàn cục), kèm giá trị mặc định an toàn khi nâng cấp từ dữ liệu `localStorage` cũ (`parsed.newField || default`).
 
@@ -287,7 +287,7 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
 1. **Lớp tĩnh tại CI & Local (`npm run check` → [`scripts/validate-project.js`](scripts/validate-project.js)):**
    - Kiểm tra 100% thẻ `<link>` / `<script>` nội bộ trong `index.html` tồn tại trên ổ đĩa.
    - Chạy `node --check` trên toàn bộ file JS (bao gồm cả file dữ liệu `data/` và logic `js/`).
-   - Chạy `hydrateCourseData()` trên toàn bộ 21+ học phần và chặn cứng:
+   - Chạy `hydrateCourseData()` trên toàn bộ 22+ học phần và chặn cứng:
      - Sai `correct_idx`, rỗng phương án, trùng lặp phương án, cắt cụt ngoặc đơn `(` `)`.
      - Lọt văn bản meta/phục dựng trong câu hỏi hoặc phương án (`phục dựng`, `bị khuyết`, `phương án câu X`, `...`).
      - Dính ghép nhiều đáp án trong 1 lựa chọn hoặc dính nội dung câu hỏi kế tiếp (`21. Điều trị...`).
