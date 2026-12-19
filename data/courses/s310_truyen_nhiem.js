@@ -972,12 +972,14 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 9. BN nhi, hắt hơi chảy mũi trong, sốt 39.5°C, test nhanh cúm dương tính, không có triệu chứng khác. Dùng gì hiệu quả và phù hợp nhất:",
       "options": [
         "A. Oseltamivir",
-        "B. Paracetamol"
+        "B. Paracetamol",
+        "C. Aspirin",
+        "D. Amoxicillin"
       ],
       "correct_idx": 1,
-      "ans": "B. Paracetamol (để hạ sốt, giảm triệu chứng; hoặc phối hợp Oseltamivir nếu trẻ < 2 tuổi thuộc nhóm nguy cơ cao)",
+      "ans": "B. Paracetamol",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
-      "exp": "Trước một trẻ đang sốt cao 39,5°C kèm viêm long hô hấp trên đơn thuần chưa có biến chứng, thuốc cần dùng ngay hiệu quả và an toàn nhất để hạ sốt, phòng co giật do sốt cao là Paracetamol (liều 10–15 mg/kg/lần). Về thuốc kháng virus Oseltamivir: chỉ định trong 48 giờ đầu nếu trẻ thuộc nhóm nguy cơ cao (như trẻ < 2 tuổi, suy dinh dưỡng nặng, bệnh tim phổi mạn tính) hoặc có dấu hiệu cúm nặng."
+      "exp": "Trước một trẻ đang sốt cao 39,5°C kèm viêm long hô hấp trên đơn thuần, chưa có biến chứng hay yếu tố nguy cơ nặng, thuốc cần dùng ngay hiệu quả và an toàn nhất để hạ sốt, giảm khó chịu và phòng co giật do sốt cao là Paracetamol (liều 10–15 mg/kg/lần mỗi 4–6 giờ).\n\n• Phân tích các phương án khác:\n- A. Oseltamivir: Thuốc kháng virus cúm nhóm ức chế neuraminidase; không phải lựa chọn đầu tay thay thế hạ sốt cho cúm nhẹ không biến chứng ở trẻ khỏe mạnh. Sẽ được chỉ định phối hợp sớm trong 48 giờ đầu nếu trẻ có dấu hiệu cúm nặng/biến chứng hoặc thuộc nhóm nguy cơ cao (trẻ < 2 tuổi, suy dinh dưỡng nặng, bệnh tim phổi mạn tính, suy giảm miễn dịch).\n- C. Aspirin: CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI ở trẻ em nghi mắc cúm hoặc thủy đậu vì nguy cơ gây Hội chứng Reye (tổn thương gan cấp và bệnh não cấp đe dọa tính mạng).\n- D. Amoxicillin: Sai vì cúm là bệnh do virus (Influenza), kháng sinh không có tác dụng diệt virus và chỉ dùng khi có bằng chứng bội nhiễm vi khuẩn (như viêm tai giữa mủ, viêm phổi vi khuẩn thứ phát)."
     },
     {
       "id": "q_49",
@@ -2201,15 +2203,15 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 7. Thai phụ 32 tuần, sống cùng nhà với 1 người bị não mô cầu. Điều trị dự phòng như thế nào cho thai phụ:",
       "options": [
-        "a. Đeo khẩu trang",
-        "b. Ciprofloxacin 500mg",
-        "c. Azithromycin 500mg",
-        "d. Không nhớ"
+        "A. Đeo khẩu trang đơn thuần, không cần dùng thuốc",
+        "B. Ciprofloxacin 500mg uống liều duy nhất",
+        "C. Azithromycin 500mg uống liều duy nhất",
+        "D. Rifampicin 600mg uống mỗi 12 giờ trong 2 ngày"
       ],
       "correct_idx": 2,
-      "ans": "c. Azithromycin 500mg (uống liều duy nhất, hoặc Ceftriaxone 250mg tiêm bắp liều duy nhất)",
+      "ans": "C. Azithromycin 500mg uống liều duy nhất",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
-      "exp": "Người sống cùng nhà với bệnh nhân não mô cầu cần điều trị dự phòng sau phơi nhiễm bằng kháng sinh. Vì Ciprofloxacin chống chỉ định cho phụ nữ mang thai nên thai phụ 32 tuần được chỉ định dùng Azithromycin 500 mg uống 1 liều duy nhất (hoặc Ceftriaxone 250 mg tiêm bắp 1 liều duy nhất)."
+      "exp": "Người sống cùng nhà (tiếp xúc gần) với bệnh nhân viêm màng não mô cầu (Neisseria meningitidis) bắt buộc phải điều trị dự phòng sau phơi nhiễm bằng kháng sinh càng sớm càng tốt (tốt nhất trong 24 giờ đầu). Ở phụ nữ mang thai 32 tuần, phác đồ an toàn được khuyến cáo là Azithromycin 500 mg uống 1 liều duy nhất (hoặc Ceftriaxone 250 mg tiêm bắp 1 liều duy nhất).\n\n• Phân tích các phương án khác:\n- A. Đeo khẩu trang đơn thuần: Sai vì không loại trừ được vi khuẩn não mô cầu đã cư trú ở vùng tỵ hầu sau phơi nhiễm gần.\n- B. Ciprofloxacin 500mg uống liều duy nhất: Sai cho thai phụ vì nhóm fluoroquinolon CHỐNG CHỈ ĐỊNH cho phụ nữ có thai và trẻ em (nguy cơ tổn thương sụn khớp thai nhi). Sẽ đúng cho người lớn khỏe mạnh KHÔNG mang thai.\n- D. Rifampicin 600mg uống trong 2 ngày: Tránh dùng ở phụ nữ có thai (nguy cơ gây quái thai/rối loạn đông máu ở trẻ sơ sinh giai đoạn cuối thai kỳ). Sẽ đúng cho trẻ em hoặc người lớn không mang thai."
     },
     {
       "id": "q_118",
@@ -2238,13 +2240,15 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Thủy đậu",
       "q": "Câu 9. Thai phụ 32 tuần bị thủy đậu thì điều trị gì:",
       "options": [
-        "a. Acyclovir",
-        "b. Không điều trị gì"
+        "A. Acyclovir",
+        "B. Không cần điều trị thuốc kháng virus, chỉ theo dõi",
+        "C. Corticoid toàn thân liều cao",
+        "D. Tiêm vắc-xin phòng thủy đậu sống giảm độc lực ngay lập tức"
       ],
       "correct_idx": 0,
-      "ans": "a. Acyclovir",
+      "ans": "A. Acyclovir",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
-      "exp": "Thai phụ mắc thủy đậu ở 3 tháng cuối thai kỳ có nguy cơ cao biến chứng viêm phổi thủy đậu nặng đe dọa tính mạng, nên bắt buộc điều trị bằng Acyclovir (uống 800mg × 5 lần/ngày trong 7 ngày hoặc truyền tĩnh mạch nếu có biến chứng viêm phổi)."
+      "exp": "Thai phụ mắc thủy đậu (đặc biệt ở 3 tháng cuối thai kỳ như tuần 32) có nguy cơ rất cao bị biến chứng viêm phổi thủy đậu nặng đe dọa tính mạng cả mẹ và thai nhi. Do đó bắt buộc phải điều trị sớm bằng thuốc kháng virus đặc hiệu Acyclovir (uống 800 mg × 5 lần/ngày trong 7 ngày, hoặc truyền tĩnh mạch 10 mg/kg mỗi 8 giờ nếu có biến chứng viêm phổi/tổn thương nặng).\n\n• Phân tích các phương án khác:\n- B. Không cần điều trị thuốc kháng virus: Sai vì bỏ lỡ cửa sổ điều trị ở đối tượng nguy cơ cao, làm tăng nguy cơ viêm phổi thủy đậu nặng. Chỉ theo dõi điều trị triệu chứng ở trẻ nhỏ khỏe mạnh mắc thủy đậu thể nhẹ không biến chứng.\n- C. Corticoid toàn thân liều cao: Sai và nguy hiểm vì ức chế miễn dịch làm virus Varicella-Zoster lan tràn nặng hơn (tăng nguy cơ thủy đậu xuất huyết, viêm phổi, viêm não).\n- D. Tiêm vắc-xin thủy đậu sống giảm độc lực: CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI cho phụ nữ đang mang thai (vắc-xin sống giảm độc lực chỉ tiêm dự phòng trước khi mang thai ít nhất 1–3 tháng)."
     },
     {
       "id": "q_120",
@@ -2552,13 +2556,15 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "HIV/AIDS",
       "q": "Câu 30. Bệnh nhân HIV có tình trạng mảng trắng ở bờ lưỡi như hình, không đau, cạo không ra. Hỏi bệnh nhân bị bệnh gì:",
       "options": [
-        "a. Nấm Candida miệng",
-        "b. Bạch sản lông ở lưỡi (Giai đoạn lâm sàng 3)"
+        "A. Nấm Candida miệng",
+        "B. Bạch sản lông ở lưỡi (Oral hairy leukoplakia)",
+        "C. Loét áp-tơ (Aphthous ulcer) tái diễn",
+        "D. Sarcoma Kaposi niêm mạc miệng"
       ],
       "correct_idx": 1,
-      "ans": "b. Bạch sản lông ở lưỡi (Oral hairy leukoplakia - Giai đoạn lâm sàng 3)",
+      "ans": "B. Bạch sản lông ở lưỡi (Oral hairy leukoplakia)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
-      "exp": "Bạch sản lông ở bờ bên lưỡi (do virus EBV) có đặc điểm là mảng trắng dạng nếp gấp lông, không đau và cạo KHÔNG bong ra được (thuộc GĐLS 3); ngược lại nấm Candida miệng tạo giả mạc trắng cạo bong ra được."
+      "exp": "Ở bệnh nhân nhiễm HIV, mảng trắng dạng nếp gấp lông dọc bờ bên lưỡi, KHÔNG đau và CẠO KHÔNG BONG RA ĐƯỢC là biểu hiện kinh điển của BẠCH SẢN LÔNG Ở LƯỠI (Oral hairy leukoplakia — do virus Epstein-Barr [EBV] gây tăng sản biểu mô), xếp vào Giai đoạn lâm sàng 3 theo phân loại WHO.\n\n• Phân tích các phương án khác:\n- A. Nấm Candida miệng: Sai vì nấm Candida miệng (tưa miệng) tạo các mảng giả mạc màu trắng ngà như cặn sữa, CẠO DỄ BONG để lộ nền niêm mạc đỏ rướm máu bên dưới. Sẽ đúng nếu mô tả mảng trắng cạo bong dễ dàng.\n- C. Loét áp-tơ tái diễn: Sai vì tổn thương là vết loét tròn/bầu dục đáy vàng có viền đỏ xung quanh và rất ĐAU rát khi ăn uống, không phải mảng trắng không đau.\n- D. Sarcoma Kaposi niêm mạc miệng: Sai vì tổn thương điển hình là các mảng/nốt màu đỏ tím hoặc nâu tím ở vòm miệng cứng/lợi (liên quan HHV-8, thuộc GĐLS 4), không phải mảng trắng bờ lưỡi."
     },
     {
       "id": "q_138",
@@ -3968,13 +3974,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm gan virus",
       "q": "Câu 55 (Đợt 3 YK2 K119 - G5Y5 tr.19). Trước khi quyết định tiêm vắc-xin phòng bệnh viêm gan virus B cho một người trưởng thành, cần chỉ định xét nghiệm sàng lọc nào sau đây?",
       "options": [
-        "A. HBsAg và Anti-HBs (HBsAb) (Lưu ý: Nếu đề chỉ cho chọn 1 xét nghiệm đơn lẻ thì HBsAg dùng để loại trừ người đang nhiễm HBV, còn Anti-HBs đánh giá đã có kháng thể bảo vệ ≥ 10 mIU/mL chưa)",
+        "A. HBsAg và Anti-HBs (HBsAb)",
         "B. HBcAg trong máu",
         "C. HBeAg đơn thuần",
         "D. Anti-HBe đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Bộ đôi HBsAg và Anti-HBs (HBsAb) (Nếu đề chỉ có các lựa chọn đơn lẻ HBsAg, HBsAb, HBcAg, HBeAg như G5Y5 tr.19 thì ưu tiên HBsAg để sàng lọc loại trừ đang nhiễm HBV trước tiêm, hoặc HBsAb để kiểm tra kháng thể)",
+      "ans": "A. HBsAg và Anti-HBs (HBsAb)",
       "hint": "Gợi ý: Quy trình chuẩn trước tiêm vắc-xin viêm gan B là làm HBsAg (xem có đang mắc bệnh không) và Anti-HBs (xem đã có kháng thể bảo vệ ≥ 10 mIU/mL chưa).",
       "exp": "Trên thực hành lâm sàng và theo hướng dẫn tiêm chủng: Trước khi tiêm vắc-xin viêm gan B cho người lớn, cần xét nghiệm bộ đôi HBsAg và Anti-HBs (HBsAb): (1) HBsAg giúp xác định người đó có đang nhiễm virus viêm gan B hay không (nếu HBsAg dương tính thì việc tiêm vắc-xin không còn tác dụng bảo vệ mà cần khám chuyên khoa); (2) Anti-HBs (HBsAb) định lượng nồng độ kháng thể bảo vệ (nếu Anti-HBs ≥ 10 mIU/mL là đã có miễn dịch bảo vệ, không cần tiêm; chỉ tiêm vắc-xin khi cả HBsAg âm tính và Anti-HBs < 10 mIU/mL). Lưu ý: Trong đề thi YK2 K119 (G5Y5 tr.19), nếu 4 đáp án tách rời (A. HBsAb; B. HBsAg; C. HBcAg; D. HBeAg), xét nghiệm bắt buộc đầu tiên để sàng lọc loại trừ nhiễm HBV là HBsAg.",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -4180,10 +4186,10 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: TỔNG HỢP ĐỀ REVIEW K117, K118 & K119 MỚI BỔ SUNG (73 CÂU)",
       "topic": "Viêm gan virus",
-      "q": "Câu 66 (Review YK1 & YK2 K118 - G5Y5 tr.26 Câu 11 & tr.30 Câu 10). Bệnh nhân có tiền sử tiêm chích ma túy đường tĩnh mạch, đợt này vào viện vì mệt mỏi, xét nghiệm men gan AST, ALT tăng cao. Trong các lựa chọn dưới đây (A, C, D, E), bệnh nhân có nguy cơ cao nhất mắc loại virus viêm gan nào?",
+      "q": "Câu 66 (Review YK1 & YK2 K118 - G5Y5 tr.26 Câu 11 & tr.30 Câu 10). Bệnh nhân có tiền sử tiêm chích ma túy đường tĩnh mạch, đợt này vào viện vì mệt mỏi, xét nghiệm men gan AST, ALT tăng cao. Trong các lựa chọn dưới đây, bệnh nhân có nguy cơ cao nhất mắc loại virus viêm gan nào?",
       "options": [
         "A. Viêm gan virus A (HAV)",
-        "B. Viêm gan virus C (HCV) (và HBV nếu có trong đáp án)",
+        "B. Viêm gan virus C (HCV)",
         "C. Viêm gan virus D (HDV đơn độc)",
         "D. Viêm gan virus E (HEV)"
       ],

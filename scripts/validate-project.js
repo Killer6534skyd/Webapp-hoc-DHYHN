@@ -54,13 +54,19 @@ const courses = sandbox.COURSE_BANKS_DATA || {};
 const courseIds = Object.keys(courses);
 assert(courseIds.length >= 22, `Số lượng học phần không đủ (hiện có ${courseIds.length})`);
 
-const OPT_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đáp án gốc|đề gốc bị|phương án câu\s*\d+|bị khuyết|thiếu phương án|bổ sung phương án|hoy đại loại|viêm gì đấy|gì đấy|giữ nguyên đáp án|vẫn giữ nguyên|theo chuẩn bài giảng|dựa trên hệ thống|phương án [A-E]\s*\(|^\s*[A-E]\s*[.)]\s*$|^\s*[A-E]\s*[.)]\s*(?:\.\.\.|…)|(?:…|\.\.\.)\s*do\b|\*\*|^\s*[A-E]\s*[.)]\s*(?:sai vì:|đúng vì:|đối chiếu|lưu ý:|hiệu đính:|câu hỏi gốc|theo bài giảng|xem lại|chọn cái này)|:\)\)|:\(\(|haizz|1 cj đó|k có đáp án)/i;
+const OPT_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đáp án gốc|đề gốc bị|đề gốc ghi|đề gốc gõ|phương án câu\s*\d+|bị khuyết|thiếu phương án|bổ sung phương án|hoy đại loại|viêm gì đấy|gì đấy|gì gì|j đấy|giữ nguyên đáp án|theo chuẩn bài giảng|dựa trên hệ thống|phương án [A-E]\s*\(|^\s*[A-E]\s*[.)]\s*$|^\s*[A-E]\s*[.)]\s*(?:\.\.\.|…)|(?:…|\.\.\.)\s*do\b|\*\*|^\s*[A-E]\s*[.)]\s*(?:sai vì:|đúng vì:|đối chiếu|lưu ý:|hiệu đính:|câu hỏi gốc|theo bài giảng|xem lại|chọn cái này|chuẩn hóa kiến thức)|:\)\)|:\(\(|haizz|1 cj đó|k có đáp án|chọn A để xác nhận|câu hỏi tự luận|\[hiệu đính|\[bổ sung|chốt đáp án|đáp án cần chọn|không nhớ|clbtntn|chị chọn|mình đã chọn|\bvcl\b|\bờm\b|\bt chọn\b|\btrong slide\b|=>\s*loại|=>\s*chọn|→\s*chọn|->\s*chọn|\?\?|\(lưu ý\b|trúng hết|rv\s*k\d|yhtt)/i;
 const OPT_MERGED_RE = /\s+[B-D]\.\s+(?!Mác\b)[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ]/;
 const OPT_GLUED_NEXT_Q_RE = /\s+(?:Câu\s*\d+\s*[:.]|\d{1,2}\.\s+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ])/;
-const STEM_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đề gốc bị|bị khuyết hoàn toàn|câu hỏi phục dựng)/i;
+const STEM_META_LEAK_RE = /(phục dựng|đã sửa|đáp án thay đổi|đề gốc bị|bị khuyết hoàn toàn|câu hỏi phục dựng|\[khôi phục|\[đề gốc\]|chốt đáp án|đáp án cần chọn|không nhớ|clbtntn|chị chọn(?:\s+[A-E]\b|\s+(?:câu|đáp án|ý))|mình đã chọn|bài này khó đó|lỗi cần kiểm định|kiểm định toàn bộ nội dung|(?:^|\n)\s*đáp án\s*:\s*[\-\+\dA-E]|câu \d+ để trống|đánh số \d+ lần)/i;
 const ANS_CASE_LEAK_RE = /Tổng hợp Case/i;
 const ANS_MULTI_CAU_RE = /Câu\s*\d+\s*:/gi;
 const EXP_MULTI_SUB_RE = /(?:^|\n)\s*(?:[-•*+]\s*)?(?:\d+\.\s*)?\*{0,2}Câu\s*\d+\b/gi;
+
+function isTrueFalseOptions(opts) {
+  if (!Array.isArray(opts) || opts.length !== 2) return false;
+  const bodies = opts.map(o => String(o || '').replace(/^[A-E]\s*[.)]\s*/i, '').trim().toLowerCase());
+  return bodies.some(b => /^đúng\b/.test(b)) && bodies.some(b => /^sai\b/.test(b));
+}
 
 let totalQuestions = 0;
 for (const cid of courseIds) {
@@ -69,6 +75,10 @@ for (const cid of courseIds) {
   for (const q of c.questions) {
     assert(q.id && typeof q.q === 'string', `Câu hỏi thiếu id hoặc nội dung trong học phần ${cid}`);
     assert(Array.isArray(q.options) && q.options.length >= 2, `Câu hỏi ${q.id} (${cid}) thiếu phương án lựa chọn`);
+    assert(
+      q.options.length >= 3 || isTrueFalseOptions(q.options),
+      `Câu hỏi ${q.id} (${cid}) có <= 2 phương án nhưng không phải câu Đúng/Sai hợp lệ: ${JSON.stringify(q.options)}`
+    );
     assert(
       typeof q.correct_idx === 'number' && q.correct_idx >= 0 && q.correct_idx < q.options.length,
       `Câu hỏi ${q.id} (${cid}) có correct_idx không hợp lệ: ${q.correct_idx}`
@@ -87,37 +97,35 @@ for (const cid of courseIds) {
       assert(multiSubHits.length < 2, `Câu hỏi thân chung ${q.id} (${cid}) đang đổ giải thích của nhiều câu con (${multiSubHits.length} mục Câu X) vào cùng 1 câu`);
     }
 
-    const isEssay = q.options.length === 2 && /Câu hỏi tự luận/i.test(String(q.options[1] || ''));
-    if (!isEssay) {
-      assert(!STEM_META_LEAK_RE.test(q.q), `Câu hỏi ${q.id} (${cid}) chứa nội dung meta/phục dựng trong thân câu hỏi`);
-      const seenOpts = new Set();
-      q.options.forEach((opt, idx) => {
-        const s = String(opt || '').trim();
-        assert(s.length >= 2, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] rỗng`);
-        assert(!OPT_META_LEAK_RE.test(s), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị lỗi meta/placeholder: "${s.slice(0, 80)}"`);
-        const optBody = s.replace(/^[A-E]\s*[.)]\s*/, '');
-        assert(!OPT_MERGED_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính ghép nhiều đáp án: "${s.slice(0, 80)}"`);
-        assert(!OPT_GLUED_NEXT_Q_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính nội dung câu hỏi kế tiếp: "${s.slice(0, 80)}"`);
-        const opens = (s.match(/\(/g) || []).length;
-        const closes = (s.match(/\)/g) || []).length;
-        assert(opens === closes, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị cắt cụt ngoặc đơn: "${s.slice(0, 80)}"`);
-        const norm = s.replace(/^[A-E]\s*[.)]\s*/i, '').trim();
-        assert(!seenOpts.has(norm), `Câu hỏi ${q.id} (${cid}) có phương án bị trùng lặp: "${norm.slice(0, 80)}"`);
-        seenOpts.add(norm);
-      });
+    const stemBody = q.q.replace(/^Câu\s*\d+\s*\([^)]*\)\.\s*/i, '');
+    assert(!STEM_META_LEAK_RE.test(stemBody), `Câu hỏi ${q.id} (${cid}) chứa nội dung meta/phục dựng/rò rỉ đáp án trong thân câu hỏi: "${stemBody.slice(0, 100)}"`);
+    const seenOpts = new Set();
+    q.options.forEach((opt, idx) => {
+      const s = String(opt || '').trim();
+      assert(s.length >= 2, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] rỗng`);
+      assert(!OPT_META_LEAK_RE.test(s), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị lỗi meta/placeholder/rò rỉ: "${s.slice(0, 80)}"`);
+      const optBody = s.replace(/^[A-E]\s*[.)]\s*/, '');
+      assert(!OPT_MERGED_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính ghép nhiều đáp án: "${s.slice(0, 80)}"`);
+      assert(!OPT_GLUED_NEXT_Q_RE.test(optBody), `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị dính nội dung câu hỏi kế tiếp: "${s.slice(0, 80)}"`);
+      const opens = (s.match(/\(/g) || []).length;
+      const closes = (s.match(/\)/g) || []).length;
+      assert(opens === closes, `Câu hỏi ${q.id} (${cid}) có phương án [${idx}] bị cắt cụt ngoặc đơn: "${s.slice(0, 80)}"`);
+      const norm = s.replace(/^[A-E]\s*[.)]\s*/i, '').trim();
+      assert(!seenOpts.has(norm), `Câu hỏi ${q.id} (${cid}) có phương án bị trùng lặp: "${norm.slice(0, 80)}"`);
+      seenOpts.add(norm);
+    });
 
-      // Đảm bảo các câu hỏi thân chung của học phần Tâm thần (và các bộ chuẩn hóa mới) đều giải thích rõ từng phương án sai
-      if (cid === 's38_tam_than' && q.stem_id && q.options.length >= 3) {
-        const expStr = String(q.exp || '');
-        const wrongIdx = expStr.search(/PHƯƠNG ÁN KHÁC SAI|PHÂN TÍCH.*SAI|PHƯƠNG ÁN SAI|các phương án sai|loại trừ/i);
-        assert(wrongIdx >= 0, `Câu hỏi thân chung ${q.id} (${cid}) thiếu mục phân tích tại sao các phương án khác sai`);
-        const wrongSlice = expStr.slice(wrongIdx);
-        for (let idx = 0; idx < q.options.length; idx++) {
-          if (idx === q.correct_idx) continue;
-          const letter = String.fromCharCode(65 + idx);
-          const hasLetter = new RegExp('(?:^|[\\s\\-•+(*,])' + letter + '(?:\\s*[:(\\.\\-,]|\\s+sai|\\s+và|\\s+là|\\s*\\))', 'm').test(wrongSlice);
-          assert(hasLetter, `Câu hỏi thân chung ${q.id} (${cid}) chưa giải thích tại sao phương án ${letter} sai`);
-        }
+    // Đảm bảo các câu hỏi thân chung của học phần Tâm thần (và các bộ chuẩn hóa mới) đều giải thích rõ từng phương án sai
+    if (cid === 's38_tam_than' && q.stem_id && q.options.length >= 3) {
+      const expStr = String(q.exp || '');
+      const wrongIdx = expStr.search(/PHƯƠNG ÁN KHÁC SAI|PHÂN TÍCH.*SAI|PHƯƠNG ÁN SAI|các phương án sai|loại trừ/i);
+      assert(wrongIdx >= 0, `Câu hỏi thân chung ${q.id} (${cid}) thiếu mục phân tích tại sao các phương án khác sai`);
+      const wrongSlice = expStr.slice(wrongIdx);
+      for (let idx = 0; idx < q.options.length; idx++) {
+        if (idx === q.correct_idx) continue;
+        const letter = String.fromCharCode(65 + idx);
+        const hasLetter = new RegExp('(?:^|[\\s\\-•+(*,])' + letter + '(?:\\s*[:(\\.\\-,]|\\s+sai|\\s+và|\\s+là|\\s*\\))', 'm').test(wrongSlice);
+        assert(hasLetter, `Câu hỏi thân chung ${q.id} (${cid}) chưa giải thích tại sao phương án ${letter} sai`);
       }
     }
   }

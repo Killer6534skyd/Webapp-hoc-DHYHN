@@ -1466,13 +1466,13 @@ COURSE_BANKS_DATA['s38_tam_than'] = {
       "topic": "RL giấc ngủ",
       "q": "Câu 81 (Câu 70 - K117/K118). Theo DSM V tiêu chuẩn chẩn đoán mất ngủ không bao gồm?",
       "options": [
-        "A. Xuất hiện ít nhất 3 tháng",
+        "A. Xuất hiện kéo dài ít nhất 3 tháng",
         "B. Diễn biến ít nhất 3 đêm/tuần",
-        "C. Khó ngủ xảy ra mặc dù có đủ cơ hội để ngủ",
-        "D. Mất ngủ do tác dụng trực tiếp của chất hoặc giải thích tốt hơn bởi rối loạn giấc ngủ khác / Không gây ảnh hưởng chức năng ban ngày (Vì A, B, C đều là 3 tiêu chuẩn ĐÚNG của Mất ngủ theo DSM-5)"
+        "C. Khó ngủ xảy ra mặc dù có đủ điều kiện và cơ hội thuận lợi để ngủ",
+        "D. Mất ngủ giải thích được hoàn toàn bởi tác dụng trực tiếp của một chất hoặc một rối loạn giấc ngủ khác"
       ],
       "correct_idx": 3,
-      "ans": "D. Mất ngủ do tác dụng trực tiếp của chất hoặc giải thích tốt hơn bởi rối loạn giấc ngủ khác / Không gây ảnh hưởng chức năng ban ngày (Vì A, B, C đều là 3 tiêu chuẩn ĐÚNG của Mất ngủ theo DSM-5)",
+      "ans": "D. Mất ngủ giải thích được hoàn toàn bởi tác dụng trực tiếp của một chất hoặc một rối loạn giấc ngủ khác",
       "hint": "Gợi ý (RL giấc ngủ): Đối chiếu chuẩn kiến thức RL giấc ngủ ĐHYHN. Đáp án chuẩn: D. Mất ngủ do tác dụng trực tiếp của chất hoặc giải thích tốt hơn bởi rối loạn giấc ngủ khác / Không gây ảnh h.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo **DSM-5**, các tiêu chuẩn chẩn đoán xác định **Rối loạn mất ngủ (Insomnia Disorder)** bao gồm:\n- **Tiêu chuẩn A**: Phàn nàn chủ yếu về sự không hài lòng với số lượng hoặc chất lượng giấc ngủ, biểu hiện bằng >= 1 triệu chứng: khó vào giấc ngủ, khó duy trì giấc ngủ (hay thức giấc giữa đêm), hoặc thức giấc sớm vào buổi sáng và không ngủ lại được.\n- **Tiêu chuẩn B**: Gây đau khổ đáng kể trên lâm sàng hoặc suy giảm chức năng xã hội, nghề nghiệp, học tập vào ban ngày.\n- **Tiêu chuẩn C (Tần suất - Phương án B)**: Tình trạng khó ngủ xảy ra **ít nhất 3 đêm mỗi tuần**.\n- **Tiêu chuẩn D (Thời gian - Phương án A)**: Tình trạng khó ngủ hiện diện **ít nhất 3 tháng**.\n- **Tiêu chuẩn E (Cơ hội ngủ - Phương án C)**: Tình trạng khó ngủ xảy ra **mặc dù có đủ cơ hội và điều kiện thuận lợi cho giấc ngủ**.\n- **Tiêu chuẩn F, G, H (Tiêu chuẩn loại trừ)**: Không được giải thích tốt hơn bởi một rối loạn giấc ngủ - thức khác, không phải do tác dụng sinh lý của một chất (thuốc, chất lạm dụng), và các bệnh tâm thần/cơ thể đồng mắc không giải thích đầy đủ phàn nàn mất ngủ.\nVì A, B, C đều là các tiêu chuẩn chính thức của DSM-5 nên phương án D là phương án ngoại lệ ('KHÔNG bao gồm').\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Ít nhất 3 tháng), B (Ít nhất 3 đêm/tuần), C (Dù có đủ cơ hội để ngủ) đều là các tiêu chuẩn ĐÚNG của Rối loạn mất ngủ theo DSM-5 nên bị loại khi câu hỏi hỏi 'KHÔNG bao gồm'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117/K118):\nCâu hỏi gốc có phương án D bị khuyết ('…') và đáp án gốc là D. Phục dựng đầy đủ phương án D theo tiêu chuẩn chẩn đoán Rối loạn mất ngủ (Insomnia Disorder) của DSM-5:\n'Theo DSM-5, tiêu chuẩn chẩn đoán rối loạn mất ngủ (mạn tính) KHÔNG bao gồm:\nA. Xuất hiện kéo dài ít nhất 3 tháng\nB. Diễn biến ít nhất 3 đêm/tuần\nC. Khó ngủ xảy ra mặc dù có đủ điều kiện và cơ hội thuận lợi để ngủ\nD. Mất ngủ giải thích được hoàn toàn bởi tác dụng sinh lý trực tiếp của một chất hoặc một rối loạn giấc ngủ khác (như ngưng thở khi ngủ, ngủ rũ)'\nĐáp án gốc (D) chính xác -> VẪN GIỮ NGUYÊN đáp án D."
     },

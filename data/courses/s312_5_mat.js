@@ -209,12 +209,12 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
       "q": "Câu 10 (Câu 6 - Ý 2/2 - Test Uyên). Xử trí:",
       "options": [
         "A. Kháng sinh toàn thân",
-        "B. Dẫn lưu mủ túi lệ",
-        "C. Tiếp khẩu??",
-        "D. Cả 3"
+        "B. Dẫn lưu mủ túi lệ khi khối viêm đã hóa mủ",
+        "C. Phẫu thuật tiếp khẩu túi lệ – mũi (DCR) sau khi hết giai đoạn viêm cấp",
+        "D. Phối hợp cả 3 biện pháp theo từng giai đoạn bệnh"
       ],
       "correct_idx": 3,
-      "ans": "D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh toàn thân + Chích dẫn lưu mủ túi lệ khi áp-xe hóa + Phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp; lưu ý trong giai đoạn cấp tính chỉ thực hiện A và B).",
+      "ans": "D. Phối hợp cả 3 biện pháp theo từng giai đoạn bệnh",
       "hint": "Gợi ý (LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc): Đối chiếu chuẩn kiến thức LEC 3: Nguyên nhân đỏ mắt + Loét giác mạc ĐHYHN. Đáp án chuẩn: Câu 1: C (Viêm mủ túi lệ / Viêm túi lệ cấp); Câu 2: D (Cả 3 biện pháp theo đúng trình tự giai đoạn: Kháng sinh.",
       "stem_id": "case_s312_5_mat_r9",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCâu 2 - Phác đồ xử trí chuẩn Bộ môn Mắt ĐHYHN (Đáp án D - phối hợp theo giai đoạn):\n- Giai đoạn đang viêm cấp tính (sốt 39°C, sưng nóng đỏ đau):\n  + Nội khoa (Phương án A): Dùng kháng sinh toàn thân phổ rộng liều cao (đường uống hoặc đường tiêm tĩnh mạch tùy mức độ nặng, hướng tới cầu khuẩn Gram dương như Cephalosporin thế hệ 1-3 hoặc Amoxicillin-Clavulanate), kết hợp kháng sinh tra mắt tại chỗ, thuốc giảm đau - hạ sốt - chống viêm.\n  + Ngoại khoa cấp cứu tại chỗ (Phương án B): Khi khối viêm đã hóa mủ rõ (mềm, bập bềnh ở trung tâm), tiến hành chích rạch da vùng túi lệ để dẫn lưu mủ ra ngoài, giảm áp lực và tránh vỡ tự nhiên gây sẹo xấu/rò túi lệ.\n  + Chống chỉ định trong giai đoạn cấp: TUYỆT ĐỐI KHÔNG bơm rửa hay thông lệ đạo trong giai đoạn viêm cấp vì niêm mạc đang phù nề mủn nát, bơm thông sẽ làm thủng lệ đạo (tạo đường giả) và đẩy vi khuẩn lan rộng vào mô mềm hốc mắt gây viêm tổ chức hốc mắt hoặc huyết khối xoang hang!\n- Giai đoạn sau khi đã hết viêm cấp (tối thiểu 2 - 4 tuần sau khi hết sưng nóng đỏ đau):\n  + Ngoại khoa triệt căn (Phương án C): Để giải quyết tận gốc nguyên nhân tắc ống lệ - mũi và ngăn ngừa tái phát các đợt viêm cấp, chỉ định phẫu thuật Nối thông túi lệ - mũi (Tiếp khẩu túi lệ - mũi / Dacryocystorhinostomy - DCR) nhằm tạo đường dẫn lưu nước mắt trực tiếp từ túi lệ sang ngách mũi giữa qua cửa sổ xương lệ. (Ở người quá già yếu hoặc túi lệ xơ teo nhỏ không thể tiếp khẩu thì chỉ định phẫu thuật cắt bỏ túi lệ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- + Nếu chỉ dùng đơn độc A (kháng sinh) hoặc B (dẫn lưu mủ) mà không xử lý tắc ống lệ - mũi bằng C (phẫu thuật tiếp khẩu túi lệ - mũi sau khi hết viêm cấp) thì bệnh chắc chắn sẽ tái phát nhiều đợt viêm mủ túi lệ cấp."
@@ -769,16 +769,15 @@ COURSE_BANKS_DATA['s312_5_mat'] = {
       "num": 42,
       "part": "Phần III",
       "topic": "Lec 7: Chấn thương",
-      "q": "Câu 42 (Câu 36 - Test Uyên). Đây là bệnh lý gì?\n[Hình ảnh lâm sàng câu STT 63 (dòng 64-65): Đám máu đỏ tươi phẳng nằm dưới kết mạc nhãn cầu che lấp củng mạc trắng, giới hạn rõ, không ảnh hưởng giác mạc - Xuất huyết dưới kết mạc]",
+      "q": "Câu 42 (Câu 36 - Test Uyên). Quan sát tổn thương mắt có đám máu đỏ tươi phẳng, đồng nhất, nằm dưới kết mạc nhãn cầu che lấp củng mạc trắng, giới hạn rõ, giác mạc trong suốt và không nhìn thấy tia mạch giãn rời rạc. Đây là bệnh lý gì?",
       "options": [
-        "A. Glôcôm b. Xuất huyết kết mạc ??",
-        "B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc - Subconjunctival hemorrhage)",
-        "C. Viêm củng mạc d. Đỏ mắt",
-        "D. Glôcôm",
-        "E. Viêm kết mạc"
+        "A. Glôcôm cấp",
+        "B. Xuất huyết dưới kết mạc",
+        "C. Viêm củng mạc",
+        "D. Viêm kết mạc cấp"
       ],
       "correct_idx": 1,
-      "ans": "B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc - Subconjunctival hemorrhage)",
+      "ans": "B. Xuất huyết dưới kết mạc",
       "hint": "Gợi ý (Lec 7: Chấn thương): Đối chiếu chuẩn kiến thức Lec 7: Chấn thương ĐHYHN. Đáp án chuẩn: B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc - Subconjunctival hemorrhage).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Phân tích hình ảnh lâm sàng:\n- Trên hình ảnh quan sát thấy một đám máu màu đỏ tươi đồng nhất, phẳng, nằm ngay dưới lớp kết mạc nhãn cầu trong suốt và phía trước lớp củng mạc trắng (che lấp hoàn toàn màu trắng của củng mạc tại vùng xuất huyết), giới hạn rất rõ nét với vùng kết mạc lành xung quanh, không nhìn thấy hình các tia mạch máu giãn rời rạc; giác mạc hoàn toàn trong suốt, đồng tử tròn đều.\n- Đây là hình ảnh lâm sàng điển hình của XUẤT HUYẾT DƯỚI KẾT MẠC (Subconjunctival hemorrhage - trong lâm sàng thường gọi tắt là Xuất huyết kết mạc) [Phương án B].\n2. Nguyên nhân, triệu chứng và hướng xử trí Xuất huyết dưới kết mạc:\n- Nguyên nhân:\n  + Tại chỗ: Chấn thương đụng dập nhãn cầu hoặc hốc mắt (lưu ý nếu chấn thương sọ mặt mà xuất huyết dưới kết mạc lan từ phía sau hốc mắt ra trước không thấy giới hạn phía sau kèm tụ máu mi hình đeo kính râm -> gợi ý vỡ nền sọ trước), dụi mắt mạnh, sau phẫu thuật mắt hoặc trong viêm kết mạc cấp xuất huyết do Enterovirus 70 / Coxsackievirus A24 / Adenovirus.\n  + Toàn thân: Cơn tăng huyết áp đột ngột, xơ vữa mạch máu ở người cao tuổi, các cơn làm tăng áp lực tĩnh mạch cảnh (Valsalva) đột ngột như ho sặc sụa (ho gà), hắt hơi mạnh, nôn ói, táo bón rặn mạnh, nâng vật nặng, hoặc rối loạn đông cầm máu / đang dùng thuốc chống đông, kháng kết tập tiểu cầu.\n- Triệu chứng cơ năng: Hầu như KHÔNG CÓ TRIỆU CHỨNG CƠ NĂNG — bệnh nhân hoàn toàn không đau nhức, không cộm chói, không chảy nước mắt, không có tiết tố, thị lực hoàn toàn bình thường (bệnh nhân thường tình cờ phát hiện khi soi gương hoặc được người khác nhìn thấy báo cho biết).\n- Diễn biến và điều trị: Xuất huyết dưới kết mạc tự phát là tình trạng lành tính; máu dưới kết mạc sẽ tự tiêu hủy và hấp thu hoàn toàn trong vòng 1 - 2 tuần (màu sắc chuyển dần từ đỏ tươi -> đỏ sẫm -> tím -> vàng xanh rồi trắng trở lại giống như vết bầm máu dưới da) mà không cần điều trị đặc hiệu; có thể nhỏ nước mắt nhân tạo nếu hơi khô cộm và cần ĐO KIỂM TRA HUYẾT ÁP cho người bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Glôcôm (Sai): Trong Glôcôm cấp, đỏ mắt là do CƯƠNG TỤ RÌA (các mạch máu sâu quanh rìa giãn to nhưng vẫn nhìn thấy từng mạch máu trên nền củng mạc), kèm phù mờ giác mạc, đồng tử giãn méo, nhãn áp tăng cao và đau nhức đầu - mắt dữ dội.\n- C. Viêm củng mạc (Scleritis - Sai): Viêm củng mạc có hình ảnh cương tụ mạch máu sâu màu đỏ tím/đỏ sẫm ánh xanh tím của củng mạc (có thể dạng nốt hoặc lan tỏa), các mạch máu sâu đan chéo không di động và triệu chứng nổi bật nhất là ĐAU NHỨC MẮT ÂM Ỉ DỮ DỘI lan lên đầu (thường đau tăng về đêm làm bệnh nhân thức giấc), ấn vào nhãn cầu qua mi rất đau.\n- D. Đỏ mắt (Sai): 'Đỏ mắt' chỉ là một triệu chứng cơ năng/hội chứng chung (gồm cương tụ nông, cương tụ sâu và xuất huyết dưới kết mạc), không phải là chẩn đoán bệnh lý cụ thể.\n- E. Viêm kết mạc (Sai): Trong viêm kết mạc thông thường, đỏ mắt là do CƯƠNG TỤ KẾT MẠC NÔNG (nhìn rõ mạng lưới các mạch máu nông giãn ngoằn ngoèo đỏ tươi ở cùng đồ và nhạt dần về phía rìa, giữa các mạch máu vẫn thấy nền củng mạc trắng) kèm theo có TIẾT TỐ (ghèn/dử mắt) dính mi buổi sáng, chứ không phải một đám máu tràn ra ngoài lòng mạch che kín củng mạc mà không có tiết tố như hình này.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (Test Uyên):\nCâu hỏi và đáp án gốc (`B`) đã chính xác. Lược bỏ dấu hỏi chấm `???` ở phương án B trong đề gốc ('b. Xuất huyết kết mạc ???' -> 'B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc)') và chuẩn hóa các phương án thành A, B, C, D, E. (ĐÁP ÁN CHUẨN: B. Xuất huyết dưới kết mạc (Xuất huyết kết mạc - Subconjunctival hemorrhage))"
     },

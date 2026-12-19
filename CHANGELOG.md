@@ -2,6 +2,27 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.4] - 2026-12-19
+
+### 🩺 Tổng Rà Soát & Chuẩn Hóa Chất Lượng Y Khoa Toàn Hệ Thống (617 Câu Hỏi / 20 Học Phần)
+- **Xử lý triệt để lỗi rò rỉ đáp án, ghi chú hiệu đính và nội dung meta trong câu hỏi & phương án** trên toàn bộ **22 học phần (5.433 câu hỏi)**:
+  - **[`s28_than_kinh_hanh_vi.js`](data/courses/s28_than_kinh_hanh_vi.js) (`282/412` câu):** Khắc phục toàn bộ lỗi hiển thị rò rỉ đáp án/hướng dẫn (toàn bộ 50 câu Phần III như `#139`, `#142` và các phần I, II, IV, V, VI, VII), tách giải thích gộp Case, chuẩn hóa các sai sót chuyên môn và đưa **412/412 câu về chuẩn 4 phương án A–D**.
+  - **[`s12_nguyen_tu_phan_tu_te_bao.js`](data/courses/s12_nguyen_tu_phan_tu_te_bao.js) (`160/1.156` câu):** Chuyển đổi toàn bộ **157 câu** dạng ≤ 2 phương án / placeholder tự luận (gồm các bài tập Hóa đại cương ISSR và các mục kiểm định trọng tâm Lec 8–19) sang trắc nghiệm 4 phương án A–D có kiểm chứng tính toán và gỡ toàn bộ đáp án lộ / nhãn hiệu đính (`q_103`, `q_194`, `q_679`).
+  - **[`s211_sinh_duc_sinh_san.js`](data/courses/s211_sinh_duc_sinh_san.js) (`57/288` câu):** Chuyển đổi 51 câu ≤ 2 phương án / placeholder tự luận và làm sạch 6 câu lỗi ghi chú sinh viên (`q_11`, `q_72`, `q_84`, `q_192`, `q_199`, `q_283`).
+  - **[`s22_ntmd.js`](data/courses/s22_ntmd.js) (`50/429` câu):** Gỡ toàn bộ nhãn `[Bổ sung: ...]` ở 37 câu, làm sạch ghi chú trong đề/phương án (`q_153`, `q_224`, `q_315`, `q_361`, `q_404`, `q_419`...) và tách 2 phương án trùng nhiệt độ ở `q_361`.
+  - **[`s37_s38_ung_thu.js`](data/courses/s37_s38_ung_thu.js) (`25/344` câu):** Bổ sung đủ 4 phương án cho các câu thiếu, thay thế các phương án ghi chú sinh viên (`q_288`, `q_289`) và gỡ các ngoặc hướng dẫn lộ cách chọn (`q_68`, `q_78`, `q_83`, `q_151`, `q_220`, `q_269`).
+  - **15 học phần còn lại (`43` câu):** Chuẩn hóa câu ≤ 2 phương án và gỡ toàn bộ rò rỉ đáp án/ghi chú ở `s310_truyen_nhiem`, `s312_6_tmh`, `s312_7_rhm`, `s311_csskbd`, `nckh3_y5`, `s312_1_phcn`, `s312_3_di_ung`, `s312_8_ptthtm`, `s36_gmhs_hscc`, `s312_4_da_lieu`, `s312_5_mat`, `cnxhkh_y3`, `s312_2_lao`, `s38_tam_than`, `s39_yhct`.
+- **Kiểm định & đính chính chuyên môn y khoa theo giáo trình ĐHYHN:**
+  - Chỉnh lại khóa đáp án sai ở `s312_6_tmh` (`q_53`: `3 → 2`), `s36_gmhs_hscc` (`q_27`: `0 → 1`), và đính chính các bẫy hóa sinh/di truyền/sinh học tế bào trọng tâm (vị trí `Arginase` tại gan, chì ức chế `ALA dehydratase` & `ferrochelatase`, `urobilinogen` nước tiểu tăng trong vàng da trước gan, `5'GU` cho nối / `3'AG` nhận nối, thứ tự khuếch tán qua màng `O₂ > CO₂ > ethanol > urea > glycerol`, cân bằng `G1P ⇄ G6P`...).
+  - Bảo toàn 100% `id`, `num`, tổng số câu và `storageNamespace` để không mất tiến độ ôn tập / SRS của người dùng.
+  - Mọi câu được chỉnh sửa/bổ sung đều có giải thích chi tiết: lý do đáp án đúng, lý do từng phương án sai bị loại và trường hợp nào phương án đó sẽ đúng.
+
+### 🛡️ Nâng Cấp Bộ Kiểm Định Tự Động ([`scripts/validate-project.js`](scripts/validate-project.js))
+- Cấm tuyệt đối câu hỏi có `≤ 2` phương án không phải Đúng/Sai hợp lệ (**0** câu placeholder tự luận còn sót trên toàn hệ thống).
+- Mở rộng bộ lọc `STEM_META_LEAK_RE` và `OPT_META_LEAK_RE` chặn vĩnh viễn nhãn `[Bổ sung:]`, `[Hiệu đính...]`, `→ CHỌN`, `=> loại`, `Đáp án:` trong đề và ghi chú sinh viên lẫn vào câu hỏi/phương án.
+
+---
+
 ## [v2.5.3] - 2026-12-15
 
 ### 🏛️ Thêm Mới Học Phần Chủ Nghĩa Xã Hội Khoa Học — CNXHKH (Năm Y3 • +518 Câu)

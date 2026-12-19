@@ -788,7 +788,7 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
       "num": 44,
       "part": "Phần I",
       "topic": "LEC 4: Kỹ thuật rạch da trong PTTH TM",
-      "q": "Câu 44 (Câu 42 - K117 - đợt 2). Cho hình ảnh BN có nốt gì đó ở chỗ má trái ( bên ngoài rãnh mũi má 1 tí). Chọn hướng rạch\ncắt tổn thương",
+      "q": "Câu 44 (Câu 42 - K117 - đợt 2). Hình ảnh bệnh nhân có một tổn thương nhỏ ở vùng má trái (ngay phía ngoài rãnh mũi - má). Hướng rạch hình thoi cắt bỏ tổn thương để đạt thẩm mỹ cao nhất là:",
       "options": [
         "A. Chéo lên trên ra ngoài",
         "B. Chéo xuống dưới ra ngoài",
@@ -796,7 +796,7 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
         "D. Dọc"
       ],
       "correct_idx": 1,
-      "ans": "B. Chéo xuống dưới ra ngoài (từ trên xuống dưới, từ trong ra ngoài - song song với rãnh mũi - má và đường căng da RSTL vùng má)",
+      "ans": "B. Chéo xuống dưới ra ngoài",
       "hint": "Gợi ý (LEC 4: Kỹ thuật rạch da trong PTTH TM): Đối chiếu chuẩn kiến thức LEC 4: Kỹ thuật rạch da trong PTTH TM ĐHYHN. Đáp án chuẩn: B. Chéo xuống dưới ra ngoài (từ trên xuống dưới, từ trong ra ngoài - song song với rãnh mũi - má và đường căng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phẫu thuật Tạo hình - Đại học Y Hà Nội (Bài 4: Kỹ thuật rạch da trong Phẫu thuật Tạo hình Thẩm mỹ), ở vùng má ngay sát phía ngoài rãnh mũi - má (nasolabial fold), các cơ bám da mặt (cơ gò má lớn, cơ gò má bé, cơ nâng môi trên) bám từ xương gò má - hàm trên chạy chếch xuống dưới và vào trong để bám vào da môi trên và khóe miệng. Vì các đường nhăn da tự nhiên và đường căng da ở tư thế nghỉ (RSTL) luôn vuông góc với trục co của các cơ bám da mặt và chạy song song với rãnh mũi - má, nên hướng của đường căng da và nếp rãnh mũi - má tại vùng má trái sẽ đi theo chiều 'chéo từ trên xuống dưới và từ trong ra ngoài' (từ vùng cánh mũi chạy chếch xuống dưới ra phía ngoài khóe miệng). Khi thiết kế đường cắt hình thoi (fusiform/elliptical excision) có trục dài theo hướng chéo xuống dưới ra ngoài (song song với rãnh mũi - má), hai mép vết mổ sẽ chịu lực căng nhỏ nhất và đường sẹo sau mổ sẽ nằm ẩn song song với nếp rãnh mũi - má tự nhiên.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chéo lên trên ra ngoài): Sai tại vị trí sát rãnh mũi - má vì hướng từ trong ra ngoài mà đi chếch lên trên chính là hướng dọc theo các thớ cơ gò má lớn/bé, tức là vuông góc với rãnh mũi - má, sẽ để lại sẹo cắt ngang vuông góc với rãnh mũi - má rất lộ và dễ co kéo. Hướng 'chéo lên trên ra ngoài' chỉ đúng đối với các nếp chân chim (crow's feet) ở phần dưới ngoài góc mắt ngoài hoặc vùng thái dương trên.\n- Phương án C (Ngang): Sai tại vùng má cạnh rãnh mũi - má; hướng nằm ngang chỉ đúng khi cắt tổn thương ở vùng trán (song song với nếp nhăn trán ngang do cơ trán chạy dọc) hoặc vùng cổ trước.\n- Phương án D (Dọc thẳng đứng): Sai tại vùng má cạnh rãnh mũi - má; hướng dọc thẳng đứng chỉ đúng khi cắt tổn thương ở vùng gian mày (glabella - do cơ cau mày chạy ngang) hoặc vùng môi trên/môi dưới (do cơ vòng miệng chạy vòng ngang quanh khe miệng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nHiệu đính câu hỏi tình huống lâm sàng có hình ảnh từ bản recall K117: 'Hình ảnh bệnh nhân có một khối u sắc tố nhỏ ở vùng má trái (nằm ngay phía ngoài rãnh mũi - má một chút). Để cắt bỏ tổn thương theo hình thoi (hình elip) đạt thẩm mỹ cao nhất, trục dài của đường rạch hình thoi nên được thiết kế theo hướng nào? A. Chéo từ trong ra ngoài, từ dưới lên trên; B. Chéo từ trên xuống dưới, từ trong ra ngoài (song song với rãnh mũi - má); C. Nằm ngang; D. Nằm dọc thẳng đứng'. ĐÃ SỬA: Diễn đạt rõ chiều giải phẫu từ trên xuống dưới, từ trong ra ngoài (song song với rãnh mũi - má trái và đường căng da vùng má). ĐÁP ÁN: Giữ nguyên đáp án B (Chéo xuống dưới ra ngoài)."
     },
@@ -1445,9 +1445,9 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
       "topic": "LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình",
       "q": "Câu 82 (Câu 74 - Ý 2/5 - K117 - Đợt 1). Nếu để vết thương liền tự nhiên thì các biến chứng có thể xảy ra là?",
       "options": [
-        "A. Viêm xương hay nhiễm trùng á",
-        "B. Hoại tử xương sọ",
-        "C. Vạt tự do",
+        "A. Nhiễm trùng vết thương và viêm xương sọ",
+        "B. Khô và hoại tử bản ngoài xương sọ",
+        "C. Thời gian chăm sóc kéo dài nhiều tháng khó liền thương",
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 3,
@@ -1600,15 +1600,15 @@ COURSE_BANKS_DATA['s312_8_ptthtm'] = {
       "num": 91,
       "part": "Phần III",
       "topic": "LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình",
-      "q": "Câu 91 (Câu 80 - K117 - Đợt 1). Người bệnh THA, tai biến liệt nửa người, bị khuyết da và tổ chức dưới da 4 x 6cm vùng cổ chân (Không nhớ lắm) không lộ gân xương, chọn bậc thang tạo hình.",
+      "q": "Câu 91 (Câu 80 - K117 - Đợt 1). Người bệnh có tiền sử tăng huyết áp, tai biến mạch máu não liệt nửa người, bị khuyết da và tổ chức dưới da 4 × 6 cm vùng cổ chân, đáy vết thương KHÔNG lộ gân xương. Phương pháp đóng tổn khuyết phù hợp nhất theo Bậc thang tạo hình là:",
       "options": [
-        "A. ghép da",
-        "B. Vạt tự do",
-        "C. Vạt lân cận",
-        "D. Đóng trực tiếp"
+        "A. Ghép da tự thân",
+        "B. Chuyển vạt tự do vi phẫu",
+        "C. Chuyển vạt lân cận",
+        "D. Khâu đóng trực tiếp"
       ],
       "correct_idx": 0,
-      "ans": "A. Ghép da",
+      "ans": "A. Ghép da tự thân",
       "hint": "Gợi ý (LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình): Đối chiếu chuẩn kiến thức LEC 5 + 8: Các phương pháp đóng vết thương - Đóng tổn khuyết dựa trên bậc thang tạo hình ĐHYHN. Đáp án chuẩn: A. Ghép da.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phẫu thuật Tạo hình - Đại học Y Hà Nội (Bài 5+8: Đóng tổn khuyết dựa trên Bậc thang tạo hình), việc lựa chọn phương pháp tạo hình phải dựa trên cả hai yếu tố: **tình trạng tại chỗ của tổn khuyết** và **tình trạng toàn thân của người bệnh**:\n1. **Tại chỗ**: Tổn khuyết vùng cổ chân có kích thước lớn (4 x 6 cm) ở vùng da cổ chân rất căng và ít mô thừa nên hoàn toàn không thể khâu đóng trực tiếp (loại D). Tuy nhiên, dữ kiện quan trọng nhất là đáy vết thương **KHÔNG lộ gân xương** (còn mô liên kết/mô hạt giàu mạch máu), nghĩa là nền nhận hoàn toàn đủ điều kiện nuôi sống mảnh da ghép.\n2. **Toàn thân**: Bệnh nhân có bệnh lý nền nặng (tăng huyết áp, tai biến mạch máu não liệt nửa người), khả năng chịu đựng các cuộc đại phẫu kéo dài (như chuyển vạt tự do vi phẫu mất nhiều giờ gây mê) rất kém và có nguy cơ tai biến tim mạch - mạch não tái phát cao, đồng thời chân liệt cũng không đòi hỏi chịu lực tỳ đè vận động nặng như người khỏe mạnh.\nVì vậy, theo nguyên tắc chọn bậc thang đơn giản, an toàn và ít xâm lấn nhất nhưng đạt hiệu quả đóng kín vết thương, **Ghép da tự thân (A)** (có thể thực hiện nhanh chóng dưới gây tê tại chỗ/tê vùng) là chỉ định chuẩn xác nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Vạt tự do vi phẫu): Sai vì: (1) Đáy vết thương không lộ gân xương nên không cần dùng đến bậc cao nhất của bậc thang tạo hình; (2) Bệnh nhân có tiền sử THA, tai biến mạch máu não liệt nửa người là đối tượng nguy cơ rất cao nếu gây mê kéo dài và mạch máu ngoại vi thường bị xơ vữa dễ gây tắc miệng nối vi phẫu. Vạt tự do chỉ đúng khi 'bệnh nhân toàn trạng cho phép VÀ tổn khuyết vùng 1/3 dưới cẳng chân - cổ chân rộng có LỘ XƯƠNG, LỘ GÂN, LỘ KHỚP mà không còn vạt lân cận nào khả thi'.\n- Phương án C (Vạt lân cận - ví dụ vạt sural cuống ngoại vi hoặc vạt mắt cá ngoài): Sai vì đáy vết thương không lộ gân xương nên ghép da đã giải quyết tốt mà không phải hy sinh vạt vùng bắp chân. Vạt lân cận chỉ đúng khi 'tổn khuyết 4 x 6 cm ở vùng cổ chân có LỘ GÂN (gân Achilles, gân chày trước mất bao gân) hoặc LỘ XƯƠNG MẮT CÁ / XƯƠNG CHÀY không thể ghép da được, trên bệnh nhân không phù hợp mổ vi phẫu'.\n- Phương án D (Đóng trực tiếp): Sai vì khuyết da 4 x 6 cm ở vùng cổ chân không thể kéo khâu trực tiếp do chu vi cổ chân nhỏ, da căng, nếu cố khâu sẽ hoại tử mép da hoặc gây hội chứng chèn ép khoang/chèn ép mạch máu nuôi bàn chân. Đóng trực tiếp chỉ đúng với vết thương rách da không mất chất hoặc khuyết rất hẹp (< 1 cm) ở cổ chân.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - Đợt 1):\nHiệu đính câu hỏi tình huống lâm sàng từ bản recall K117: 'Bệnh nhân có tiền sử tăng huyết áp, tai biến mạch máu não di chứng liệt nửa người, có tổn khuyết da và tổ chức dưới da kích thước 4 x 6 cm ở vùng cổ chân, khám đáy vết thương KHÔNG lộ gân xương (đã có mô hạt sạch). Theo Bậc thang tạo hình (Reconstructive Ladder), phương pháp đóng tổn khuyết phù hợp nhất cho bệnh nhân này là gì? A. Ghép da tự thân; B. Chuyển vạt tự do vi phẫu; C. Chuyển vạt lân cận; D. Khâu đóng trực tiếp'. ĐÃ SỬA: Chuẩn hóa câu chữ. ĐÁP ÁN: Giữ nguyên đáp án A (Ghép da)."
     },

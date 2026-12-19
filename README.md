@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v250.svg" alt="Banner Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN v2.5.3" width="100%" />
+<img src="assets/banner-v250.svg" alt="Banner Hệ Thống Ôn Tập & Thi Thử Y Khoa Đa Học Phần ĐHYHN v2.5.4" width="100%" />
 
 <br/><br/>
 
@@ -9,7 +9,7 @@
 **Học Y khoa thông minh hơn, nhớ lâu hơn và thư giãn hơn mỗi ngày — mở chạy ngay trên trình duyệt, không cần cài đặt.**
 
 <p>
-  <a href="https://github.com/Killer6534skyd/Webapp-hoc-DHYHN/releases/tag/v2.5.3"><img src="https://img.shields.io/badge/Phiên_bản-v2.5.3_PRO-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="v2.5.3 PRO" /></a>
+  <a href="https://github.com/Killer6534skyd/Webapp-hoc-DHYHN/releases/tag/v2.5.4"><img src="https://img.shields.io/badge/Phiên_bản-v2.5.4_PRO-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="v2.5.4 PRO" /></a>
   <img src="https://img.shields.io/badge/Học_phần-22_Môn_(Y1–Y6)-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="22 Học phần" />
   <img src="https://img.shields.io/badge/Ngân_hàng-5.433_Câu_hỏi-0284c7?style=for-the-badge" alt="5.433 Câu hỏi" />
   <img src="https://img.shields.io/badge/Lâm_sàng-335_Chùm_Case-6366f1?style=for-the-badge" alt="335 Case" />
@@ -67,7 +67,7 @@ Dù bạn là tân sinh viên Y1 mới làm quen sinh học phân tử, sinh vi�
 
 ## 🎨 Bộ Sưu Tập 10 Giao Diện & 8 Hình Nền Mây Trời Mộng Mơ
 
-Không chỉ có **Sáng / Tối**, phiên bản **v2.5.3** mang đến **10 bảng màu chuẩn thẩm mỹ** (*Sáng ĐHYHN, Tối Slate, Giấy Ấm Sepia chống ánh sáng xanh, Xanh Matcha, Lá Sage, Thạch Anh Hồng, Mây Tím Pastel, Cực Quang Biển Sâu, Hoàng Hôn Tím Đậm, Đêm Sao Mộng Mơ*) phối cùng **8 hình nền Mây Trời dịu mắt** (có thanh chỉnh độ mờ nền), **5 font chữ Y khoa chuyên biệt** (*IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math*) và **Chế độ 1 Tay (Thumb Mode)** tối ưu cho màn hình điện thoại:
+Không chỉ có **Sáng / Tối**, phiên bản **v2.5.4** mang đến **10 bảng màu chuẩn thẩm mỹ** (*Sáng ĐHYHN, Tối Slate, Giấy Ấm Sepia chống ánh sáng xanh, Xanh Matcha, Lá Sage, Thạch Anh Hồng, Mây Tím Pastel, Cực Quang Biển Sâu, Hoàng Hôn Tím Đậm, Đêm Sao Mộng Mơ*) phối cùng **8 hình nền Mây Trời dịu mắt** (có thanh chỉnh độ mờ nền), **5 font chữ Y khoa chuyên biệt** (*IBM Plex Sans, Inter, Source Sans 3, Source Serif 4, STIX Two Math*) và **Chế độ 1 Tay (Thumb Mode)** tối ưu cho màn hình điện thoại:
 
 | ☁️ Mây Trời Xanh | 💜 Mây Tím Pastel | 🍑 Bình Minh Ấm | 🌅 Hoàng Hôn Hồng |
 | :---: | :---: | :---: | :---: |
@@ -173,7 +173,7 @@ Webapp-hoc-DHYHN/
 ├── manifest.json / sw.js        # Cấu hình cài đặt PWA & cache chạy Offline
 ├── styles/main.css              # 10 Theme màu, nền Mây Trời & tối ưu in/mobile
 ├── assets/
-│   ├── banner-v250.svg          # Banner Vector giới thiệu hệ thống v2.5.3
+│   ├── banner-v250.svg          # Banner Vector giới thiệu hệ thống v2.5.4
 │   └── themes/                  # 8 hình nền bầu trời mộng mơ độ phân giải tối ưu
 ├── data/
 │   ├── courses-init.js          # Khởi tạo kho học phần & hàm hydrate dữ liệu
@@ -192,5 +192,5 @@ Webapp-hoc-DHYHN/
 
 <div align="center">
   <b>🩺 Chúc bạn ôn tập thật hiệu quả, bứt phá điểm A+ mọi kỳ thi Y khoa!</b><br/>
-  <sub>Phiên bản v2.5.3 • Xây dựng với ❤️ dành cho cộng đồng sinh viên Y khoa ĐHYHN</sub>
+  <sub>Phiên bản v2.5.4 • Xây dựng với ❤️ dành cho cộng đồng sinh viên Y khoa ĐHYHN</sub>
 </div>

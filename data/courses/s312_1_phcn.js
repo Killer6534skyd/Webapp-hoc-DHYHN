@@ -594,18 +594,18 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 32,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 32 (Câu 22 - Ý 1/2 - ĐHYHN). Chọn phương pháp PHCN nào:",
+      "q": "Câu 32 (Câu 22 - Ý 1/2 - ĐHYHN). Trên bệnh nhân có nẹp vít kim loại kết hợp xương, phương pháp vật lý trị liệu nào sau đây AN TOÀN có thể lựa chọn?",
       "options": [
-        "A. Không chọn cả 3 vì đều là CCĐ",
-        "B. Chườm nóng",
-        "C. Siêu âm vì sóng ngắn là CCĐ",
-        "D. Sóng ngắn vì siêu âm là CCĐ"
+        "A. Sóng ngắn (nhiệt sâu cao tần) lên vùng có nẹp vít",
+        "B. Chườm nóng (nhiệt nông bề mặt)",
+        "C. Vi sóng (sóng cực ngắn) lên vùng có nẹp vít",
+        "D. Điện từ trường nhiệt tần số cao lên vùng có nẹp vít"
       ],
       "correct_idx": 1,
-      "ans": "B. Chườm nóng (hoặc C. Siêu âm vì sóng ngắn là chống chỉ định - tùy cấu trúc câu gốc, cả Chườm nóng và Siêu âm đều dùng được khi có nẹp vít kim loại)",
-      "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: B. Chườm nóng (hoặc C. Siêu âm vì sóng ngắn là chống chỉ định - tùy cấu trúc câu gốc, cả Chườm nóng và .",
-      "_e": 4,
-      "stem_id": "case_s312_1_phcn_r25"
+      "ans": "B. Chườm nóng (nhiệt nông bề mặt)",
+      "hint": "Phân biệt nhiệt nông bề mặt với các phương thức nhiệt sâu điện từ (sóng ngắn, vi sóng) khi vùng điều trị có kim loại.",
+      "stem_id": "case_s312_1_phcn_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH PHCN ĐHYHN):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (bài Nhiệt trị liệu và Điện trị liệu), kim loại cấy ghép trong cơ thể (nẹp vít kết hợp xương, khớp nhân tạo) là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của các phương thức nhiệt sâu bằng sóng điện từ cao tần như sóng ngắn, vi sóng vì sóng điện từ tập trung mật độ dòng điện quanh vật liệu kim loại, làm nóng chảy/tăng nhiệt đột ngột nẹp vít và gây bỏng sâu mô mềm lân cận.\n- Chườm nóng (túi chườm ấm/paraffin - nhiệt nông bề mặt chỉ xuyên sâu vài milimet vào da và mô dưới da) KHÔNG làm nóng nẹp vít ở sâu trong xương nên AN TOÀN để giảm đau, giãn cơ cho bệnh nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Sóng ngắn, C. Vi sóng và D. Điện từ trường nhiệt tần số cao: Đều là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI tại vùng có nẹp vít kim loại do nguy cơ sinh nhiệt khu trú gây bỏng sâu mô lành và hoại tử quanh xương. Các phương pháp này chỉ được áp dụng ở bệnh nhân đau cơ xương khớp KHÔNG có kim loại cấy ghép, máy tạo nhịp tim, khối u ác tính hay rối loạn cảm giác nhiệt."
     },
     {
       "id": "q_33",
@@ -621,9 +621,9 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       ],
       "correct_idx": 1,
       "ans": "B. Vì làm nóng nẹp vít và vùng cơ lân cận",
-      "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: B. Chườm nóng (hoặc C. Siêu âm vì sóng ngắn là chống chỉ định - tùy cấu trúc câu gốc, cả Chườm nóng và .",
-      "_e": 4,
-      "stem_id": "case_s312_1_phcn_r25"
+      "hint": "Nghĩ tới tương tác giữa sóng điện từ cao tần (sóng ngắn) và vật liệu dẫn điện kim loại trong mô sâu.",
+      "stem_id": "case_s312_1_phcn_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH PHCN ĐHYHN):\nSóng ngắn (Shortwave diathermy) sử dụng điện trường/từ trường tần số cao (27,12 MHz) để tạo nhiệt nội sinh ở lớp mô sâu. Khi vùng điều trị có nẹp vít kim loại, vật liệu dẫn điện tập trung mật độ đường sức điện từ rất cao, làm NÓNG NẸP VÍT VÀ CÁC VÙNG CƠ, MÔ MỀM LÂN CẬN đột ngột, dễ gây bỏng sâu nặng mà bệnh nhân khó nhận biết kịp thời.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Làm tăng đau: Không phải cơ chế chống chỉ định đặc hiệu trực tiếp của nẹp vít kim loại (tăng đau có thể gặp khi dùng nhiệt trong viêm cấp tính đang sưng nóng đỏ đau).\n- C. Đau đầu, chóng mặt, gây ngất: Không phải cơ chế chống chỉ định của nẹp vít kim loại ở chi thể/cột sống.\n- D. Cả 3: Sai vì chỉ B nêu đúng cơ chế vật lý trực tiếp gây chống chỉ định tuyệt đối của sóng ngắn trên vùng có nẹp vít kim loại."
     },
     {
       "id": "q_34",
@@ -1049,15 +1049,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "q": "Câu 57 (Câu 34 - Ý 3/3 - ĐHYHN). Biện pháp giảm đau cho BN trừ",
       "options": [
         "A. Chườm nóng",
-        "B. Siêu âm",
-        "C. Kéo giãn",
-        "D. Không chọn cả 3 vì đều là CCĐ"
+        "B. Siêu âm trị liệu",
+        "C. Kéo giãn cột sống bằng máy",
+        "D. Điện xung giảm đau (TENS)"
       ],
       "correct_idx": 2,
-      "ans": "C. Kéo giãn cột sống",
+      "ans": "C. Kéo giãn cột sống bằng máy",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "stem_id": "case_s312_1_phcn_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích câu 14.1 (Chẩn đoán sơ bộ -> Chọn A. Đau dây thần kinh tọa):\n- Bệnh nhân có triệu chứng đau từ cột sống thắt lưng lan xuống vùng mông, mặt sau đùi và cẳng chân trái (đúng đường đi của dây thần kinh tọa), khám có nghiệm pháp căng rễ Lasègue bên trái dương tính ở góc 60 độ (< 70 độ).\n2. Giải thích câu 14.2 (Biện pháp giảm đau cho bệnh nhân, TRỪ -> Chọn C. Kéo giãn):\n- Bệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (vì lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 14.1: Phương án B (Chấn thương tủy sống) SAI vì chóp cùng tủy sống ở người lớn kết thúc ở bờ dưới đốt sống L1 (hoặc L1-L2); tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ (đau thần kinh tọa) hoặc hội chứng đuôi ngựa chứ không còn tủy sống. Phương án C (Trật đốt sống) thường xảy ra sau chấn thương mạnh kèm biến dạng bậc thang cột sống và liệt nặng.\n- Ở câu 14.2: Phương án A (Chườm nóng) và B (Siêu âm trị liệu) đều SAI (vì là các biện pháp ĐÚNG, an toàn giúp giảm đau và giãn cơ cho cụ già 87 tuổi này). Phương án C (Kéo giãn cột sống) chỉ ĐÚNG ở bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm cột sống thắt lưng hoặc thoái hóa cột sống chưa có biến chứng loãng xương nặng.\n- D sai (Không chọn cả 3 vì đều là CCĐ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Kéo giãn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 34 gồm 2 câu hỏi (14.1 và 14.2) về bệnh nhân 87 tuổi, tiền sử loãng xương, đột ngột đau CSTL lan xuống mông, mặt sau đùi, cẳng chân trái, Lasègue trái 60 độ (+). ĐÃ SỬA GÌ: Bổ sung phương án D cho câu 14.1 và 14.2 để đủ 4 lựa chọn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án 14.1: A (Đau dây thần kinh tọa) và 14.2 (TRỪ): C (Kéo giãn cột sống)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH PHCN ĐHYHN):\nBệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp lún thân đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa). Vì câu hỏi tìm biện pháp ngoại trừ ('TRỪ') nên C là đáp án đúng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chườm nóng, B. Siêu âm trị liệu và D. Điện xung giảm đau (TENS): Đều là các biện pháp giảm đau - giãn cơ an toàn, có thể chỉ định cho bệnh nhân cao tuổi loãng xương không có chống chỉ định khu trú (nên không chọn ở câu hỏi TRỪ).\n- Lưu ý: Kéo giãn cột sống (C) sẽ là biện pháp ĐÚNG khi chỉ định cho bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm hoặc thoái hóa cột sống chưa có loãng xương nặng hay mất vững cột sống."
     },
     {
       "id": "q_58",

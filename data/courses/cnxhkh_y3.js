@@ -1823,9 +1823,9 @@ COURSE_BANKS_DATA['cnxhkh_y3'] = {
       "q": "Câu 77 (TEST-CNXH • Phần 1 - Câu 50). Quan niệm tổng quát về xã hội XHCN ở Việt Nam (với 8 đặc trưng) lần đầu tiên được nêu rõ tại:",
       "options": [
         "A. Đại hội đại biểu toàn quốc ĐCSVN lần thứ X năm 2006.",
-        "B. Đại hội đại biểu toàn quốc ĐCSVN lần thứ VI năm 1986. [Bổ sung]",
-        "C. Đại hội đại biểu toàn quốc ĐCSVN lần thứ VIII năm 1996. [Bổ sung]",
-        "D. Đại hội đại biểu toàn quốc ĐCSVN lần thứ IX năm 2001. [Bổ sung]"
+        "B. Đại hội đại biểu toàn quốc ĐCSVN lần thứ VI năm 1986.",
+        "C. Đại hội đại biểu toàn quốc ĐCSVN lần thứ VIII năm 1996.",
+        "D. Đại hội đại biểu toàn quốc ĐCSVN lần thứ IX năm 2001."
       ],
       "correct_idx": 0,
       "ans": "A. Đại hội đại biểu toàn quốc ĐCSVN lần thứ X năm 2006.",
@@ -3384,7 +3384,7 @@ COURSE_BANKS_DATA['cnxhkh_y3'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: REVIEW PHÂN HIỆU ĐHYHN (ĐỀ MỚI & TỐNG CÔNG MINH) (62 CÂU)",
       "topic": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
-      "q": "Câu 145 (Review Phân hiệu • P1 - Câu 8). [Khôi phục trích dẫn kinh điển hay ra thi] Câu nói: “Thực hiện sự nghiệp giải phóng thế giới ấy – đó là sứ mệnh lịch sử của giai cấp vô sản hiện đại” là của ai?",
+      "q": "Câu 145 (Review Phân hiệu • P1 - Câu 8). Câu nói: “Thực hiện sự nghiệp giải phóng thế giới ấy – đó là sứ mệnh lịch sử của giai cấp vô sản hiện đại” là của ai?",
       "options": [
         "A. C. Mác",
         "B. Ph. Ăngghen",

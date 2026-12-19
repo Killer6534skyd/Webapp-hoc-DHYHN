@@ -184,15 +184,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 1 (Phần I). [Câu 1] Câu 1: chọn câu sai về GP tuỷ sống:",
+      "q": "Câu 1 (Phần I). Chọn câu SAI về giải phẫu chất xám tủy sống theo phân chia lá Rexed:",
       "options": [
-        "A. Lá tuỷ I -> VI thuộc sừng sau",
-        "B. lá tuỷ XI có các neuron cảm giác"
+        "A. Lá tủy I đến VI thuộc sừng sau tủy sống",
+        "B. Lá tủy IX có các nơron cảm giác",
+        "C. Lá tủy VII thuộc vùng chất xám trung gian (chứa cột nhân Clarke và nhân trung gian bên)",
+        "D. Lá tủy X nằm bao quanh ống trung tâm tủy sống"
       ],
       "correct_idx": 1,
-      "ans": "B. lá tuỷ XI có các neuron cảm giác",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo phân chia chất xám tủy sống của Rexed (giáo trình Giải phẫu thần kinh ĐHYHN), chất xám tủy sống gồm 10 lá đánh số từ sau ra trước (I đến X). Lá tủy IX nằm ở sừng trước tủy sống, tập...",
-      "exp": "Theo phân chia chất xám tủy sống của Rexed (giáo trình Giải phẫu thần kinh ĐHYHN), chất xám tủy sống gồm 10 lá đánh số từ sau ra trước (I đến X). Lá tủy IX nằm ở sừng trước tủy sống, tập trung các nhóm nhân chứa thân nơron vận động (nơron vận động alpha chi phối sợi cơ ngoại suốt và nơron vận động gamma chi phối sợi cơ nội suốt), tuyệt đối không phải nơron cảm giác. Vì câu hỏi yêu cầu chọn câu SAI, đồng thời trong đề gốc còn ghi nhầm thành 'lá XI' (không tồn tại), nên B là đáp án chắc chắn cần chọn.\n\n• Phân tích các phương án khác:\n- Phương án A (Lá tủy I -> VI thuộc sừng sau): SAI với yêu cầu 'chọn câu sai' vì đây là phát biểu ĐÚNG. Theo giải phẫu tủy sống ĐHYHN, các lá I đến VI tạo nên sừng sau tủy sống, là nơi tiếp nhận các xung động cảm giác từ ngoại biên (lá I, II tiếp nhận đau - nhiệt; lá III, IV tiếp nhận xúc giác; lá V, VI tiếp nhận cảm giác bản thể và tạng). Phương án A sẽ ĐÚNG nếu đề hỏi 'Chọn câu đúng về phân chia lá tủy Rexed ở sừng sau'.\n- Các phương án C, D bị khuyết trong đề review (thường là: Lá VII thuộc chất xám trung gian chứa cột nhân Clarke và nhân trung gian bên; Lá X nằm quanh ống trung tâm): đều là các phát biểu ĐÚNG về giải phẫu tủy sống, chỉ đúng khi đề yêu cầu chọn phát biểu đúng.\n\n• Ghi chú hiệu đính:\nĐề gốc bị chép thiếu 2 phương án C, D (trong bộ đề chuẩn ĐHYHN thường có thêm các ý đúng như: 'Lá tủy X nằm quanh ống trung tâm', 'Lá tủy VII thuộc vùng chất xám trung gian') và mắc lỗi đánh máy 'lá tuỷ XI' thay vì 'lá tủy IX' (chất xám tủy sống theo phân chia Rexed chỉ có 10 lá từ I đến X, không có lá XI). Dù sửa 'lá XI' thành 'lá IX' thì phương án B vẫn là phát biểu SAI, nên đáp án vẫn giữ nguyên là B."
+      "ans": "B. Lá tủy IX có các nơron cảm giác",
+      "hint": "Gợi ý: Đối chiếu 10 lá chất xám Rexed (I–X) từ sau ra trước: sừng sau (I–VI), vùng trung gian (VII), sừng trước (VIII–IX) và chất xám quanh ống trung tâm (X).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo phân chia chất xám tủy sống của Rexed (Giáo trình Giải phẫu học ĐHYHN), chất xám tủy sống gồm 10 lá đánh số từ sau ra trước (I đến X). Lá tủy IX nằm ở SỪNG TRƯỚC tủy sống, tập trung các nhóm nhân chứa thân nơron VẬN ĐỘNG (nơron vận động alpha chi phối sợi cơ ngoại suốt và nơron vận động gamma chi phối sợi cơ nội suốt), KHÔNG phải nơron cảm giác. Do đề hỏi chọn câu SAI nên B là đáp án đúng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai (vì là phát biểu đúng): Các lá I đến VI hợp nên sừng sau tủy sống, tiếp nhận xung cảm giác từ ngoại biên (lá I–II nhận đau nhiệt; lá III–IV nhận xúc giác; lá V–VI nhận cảm giác bản thể và tạng). A sẽ đúng khi đề hỏi 'Chọn câu ĐÚNG về sừng sau tủy sống'.\n- C sai (vì là phát biểu đúng): Lá VII chiếm phần lớn vùng chất xám trung gian, chứa nhân ngực sau (nhân Clarke ở C8–L2 cho dải tủy - tiểu não sau) và nhân trung gian bên (sừng bên T1–L2 cho hệ giao cảm). C sẽ đúng khi đề hỏi vị trí nhân Clarke hoặc sừng bên.\n- D sai (vì là phát biểu đúng): Lá X là dải chất xám nằm bao quanh ống trung tâm (mép xám trước và sau). D sẽ đúng khi đề hỏi vị trí của lá tủy X.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Sửa lỗi đánh máy 'lá tủy XI' thành 'Lá tủy IX' (Rexed chỉ có 10 lá I–X) và bổ sung đầy đủ phương án C, D theo Giải phẫu tủy sống ĐHYHN.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc gõ nhầm 'lá tủy XI' thay vì 'lá tủy IX' (Rexed chỉ có 10 lá I–X); lá IX chứa nơron vận động alpha/gamma ở sừng trước, không phải nơron cảm giác."
     },
     {
       "id": "q_2",
@@ -200,16 +204,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 2 (Phần I). [Câu 2] Câu 2: Đâu không phải là đặc điểm của vùng broca",
+      "q": "Câu 2 (Phần I). Đâu KHÔNG PHẢI là đặc điểm của vùng Broca?",
       "options": [
-        "A. Là vùng B44 B45",
+        "A. Tương ứng với vùng Brodmann 44 và 45",
         "B. Nằm ở thùy đỉnh",
-        "C. Nằm ngay trước rãnh trung tâm"
+        "C. Nằm ngay phía trước vùng vận động sơ cấp (phần dưới hồi trước trung tâm)",
+        "D. Thường chỉ phát triển ưu thế ở bán cầu não trội"
       ],
       "correct_idx": 1,
       "ans": "B. Nằm ở thùy đỉnh",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Vùng Broca (trung tâm vận động ngôn ngữ) tương ứng với vùng Brodmann 44 (phần nắp) và Brodmann 45 (phần tam giác), nằm ở hồi trán dưới của THÙY TRÁN (thường ở bán cầu ưu thế là bán cầu trái)....",
-      "exp": "Vùng Broca (trung tâm vận động ngôn ngữ) tương ứng với vùng Brodmann 44 (phần nắp) và Brodmann 45 (phần tam giác), nằm ở hồi trán dưới của THÙY TRÁN (thường ở bán cầu ưu thế là bán cầu trái). Do đó khẳng định 'Nằm ở thùy đỉnh' (B) là hoàn toàn sai. Đồng thời cần lưu ý tinh tế về phương án C trong bản chép tay: rãnh trung tâm ngăn cách hồi trước trung tâm (vùng vận động sơ cấp, B4) ở phía trước và hồi sau trung tâm (vùng cảm giác sơ cấp, B3-1-2) ở phía sau. Cấu trúc nằm 'ngay trước rãnh trung tâm' là hồi trước trung tâm, còn vùng Broca nằm ở phía trước của phần dưới hồi trước trung tâm (có hồi trước trung tâm và rãnh trước trung tâm chen giữa). Vì vậy, theo đề gốc chuẩn của ĐHYHN (với ý C là 'nằm ngay trước vùng vận động sơ cấp'), B là đáp án đúng của câu hỏi phủ định.\n\n• Phân tích các phương án khác:\n- Phương án A (Là vùng B44, B45): SAI vì đây là đặc điểm ĐÚNG của vùng Broca (phần nắp là B44, phần tam giác là B45). Sẽ ĐÚNG nếu đề hỏi 'Vùng Broca tương ứng với vùng Brodmann nào?'.\n- Phương án C (Nằm ngay trước rãnh trung tâm): Nếu theo đề gốc chuẩn ('nằm ngay phía trước vùng vận động sơ cấp' / 'nằm trước hồi trước trung tâm') thì là nhận định ĐÚNG nên bị loại trong câu hỏi 'không phải là đặc điểm'. Còn nếu giữ nguyên văn 'nằm ngay trước rãnh trung tâm', đặc điểm này ĐÚNG cho HỒI TRƯỚC TRUNG TÂM (vùng vận động sơ cấp B4), không đúng cho vùng Broca.\n- Phương án B sẽ ĐÚNG nếu đề hỏi về vị trí của vùng cảm giác sơ cấp (hồi sau trung tâm, B3-1-2) hoặc vùng liên hợp thị giác - ngôn ngữ (hồi góc B39, hồi trên viền B40) vốn nằm ở thùy đỉnh.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án D (theo bộ đề chuẩn ĐHYHN, 4 phương án gốc thường là: A. Là vùng B44, B45; B. Nằm ở thùy đỉnh; C. Nằm ngay phía trước vùng vận động sơ cấp; D. Chỉ có ở bán cầu não trội). Ngoài ra, sinh viên chép nhầm ý C thành 'Nằm ngay trước rãnh trung tâm' thay vì 'Nằm ngay trước hồi trước trung tâm / vùng vận động sơ cấp'. Xét chặt chẽ giải phẫu: cả B (sai thùy não) và C (sai mốc rãnh trung tâm) đều không đúng với vùng Broca; nhưng sau khi hiệu đính ý C theo đề gốc chuẩn ('nằm ngay trước vùng vận động sơ cấp'), đáp án sai duy nhất vẫn giữ nguyên là B."
+      "hint": "Gợi ý: Phân biệt vị trí giải phẫu vùng Broca (vận động ngôn ngữ) với vùng Wernicke và hồi sau trung tâm.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học ĐHYHN, vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của hồi trán dưới thuộc THÙY TRÁN (tương ứng vùng Brodmann 44 và 45), ngay phía trước phần dưới hồi trước trung tâm. Nhận định vùng Broca 'nằm ở thùy đỉnh' là SAI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai (vì là phát biểu đúng): Vùng Broca tương ứng chính xác với vùng Brodmann 44 và 45. A sẽ đúng nếu đề yêu cầu chọn phát biểu đúng về mã Brodmann của vùng Broca.\n- C sai (vì là phát biểu đúng): Vùng Broca nằm ngay trước phần dưới hồi trước trung tâm (vùng vận động sơ cấp chi phối cơ mặt, lưỡi, thanh quản). C sẽ đúng nếu đề hỏi vị trí liên quan của vùng Broca.\n- D sai (vì là phát biểu đúng): Vùng Broca thường nằm ở bán cầu ưu thế (bán cầu trái ở >95% người thuận tay phải). D sẽ đúng nếu đề hỏi đặc điểm ưu thế bán cầu.\n- Lưu ý: Phương án B ('Nằm ở thùy đỉnh') sẽ đúng khi hỏi về hồi sau trung tâm (vùng cảm giác thân thể sơ cấp S1, Brodmann 3-1-2) hoặc hồi góc/hồi trên viền."
     },
     {
       "id": "q_3",
@@ -307,16 +312,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 8 (Phần I). [Câu 8] Câu 8: Tổn thương vùng vận động sơ cấp nằm ở vùng não của não",
+      "q": "Câu 8 (Phần I). Vùng vận động sơ cấp của vỏ đại não tương ứng với vị trí nào sau đây?",
       "options": [
-        "A. Brodman 1, 2, 3",
-        "B. Hồi ngay sau rãnh trước trung tâm",
-        "C. Hồi ngay trước rãnh sau trung tâm"
+        "A. Vùng Brodmann 3, 1, 2",
+        "B. Hồi trước trung tâm (nằm ngay sau rãnh trước trung tâm)",
+        "C. Hồi sau trung tâm (nằm ngay trước rãnh sau trung tâm)",
+        "D. Vùng Brodmann 17 quanh rãnh cựa"
       ],
       "correct_idx": 1,
-      "ans": "B. Hồi ngay sau rãnh trước trung tâm",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Vùng vận động sơ cấp (Brodmann 4) nằm ở hồi trước trung tâm của thùy trán. Về ranh giới giải phẫu mặt ngoài bán cầu đại não, hồi trước trung tâm nằm giữa hai rãnh: phía trước là rãnh trước...",
-      "exp": "Vùng vận động sơ cấp (Brodmann 4) nằm ở hồi trước trung tâm của thùy trán. Về ranh giới giải phẫu mặt ngoài bán cầu đại não, hồi trước trung tâm nằm giữa hai rãnh: phía trước là rãnh trước trung tâm và phía sau là rãnh trung tâm (rãnh Rolando). Do đó, hồi trước trung tâm chính là 'hồi ngay sau rãnh trước trung tâm' (và ngay trước rãnh trung tâm).\n\n• Phân tích các phương án khác:\n- Phương án A (Brodmann 1, 2, 3): SAI vì Brodmann 3, 1, 2 là vùng cảm giác thân thể sơ cấp nằm ở hồi sau trung tâm. Sẽ ĐÚNG nếu đề hỏi vùng Brodmann của vỏ não cảm giác sơ cấp.\n- Phương án C (Hồi ngay trước rãnh sau trung tâm): SAI vì hồi nằm ngay trước rãnh sau trung tâm (và ngay sau rãnh trung tâm) là HỒI SAU TRUNG TÂM — vị trí của vùng cảm giác sơ cấp. Sẽ ĐÚNG nếu đề hỏi mô tả vị trí giải phẫu của vùng cảm giác sơ cấp.\n\n• Ghi chú hiệu đính:\nĐề gốc có lỗi diễn đạt lặp từ ('vùng não của não'), sai chính tả 'Brodman' -> sửa thành 'Brodmann', và thiếu phương án D (thường là 'Hồi ngay sau rãnh trung tâm' hoặc 'Brodmann 6'). Sau khi hiệu đính câu chữ, đáp án vẫn giữ nguyên là B."
+      "ans": "B. Hồi trước trung tâm (nằm ngay sau rãnh trước trung tâm)",
+      "hint": "Gợi ý: Xác định ranh giới của hồi trước trung tâm (giữa rãnh trước trung tâm và rãnh trung tâm Rolando) và mã Brodmann tương ứng.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học ĐHYHN (bài Đại não), vùng vận động sơ cấp (M1 — vùng Brodmann 4) nằm tại HỒI TRƯỚC TRUNG TÂM thuộc thùy trán, giới hạn phía trước bởi rãnh trước trung tâm và phía sau bởi rãnh trung tâm (rãnh Rolando). Do đó, hồi trước trung tâm chính là 'hồi nằm ngay sau rãnh trước trung tâm'.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Vùng Brodmann 3, 1, 2 là vùng CẢM GIÁC thân thể sơ cấp (S1) nằm ở hồi sau trung tâm (thùy đỉnh). A sẽ đúng khi đề hỏi mã Brodmann của vùng cảm giác thân thể sơ cấp.\n- C sai: Hồi nằm ngay trước rãnh sau trung tâm là HỒI SAU TRUNG TÂM (thùy đỉnh) đảm nhiệm chức năng cảm giác thân thể sơ cấp. C sẽ đúng nếu đề hỏi vị trí vùng cảm giác sơ cấp.\n- D sai: Vùng Brodmann 17 nằm hai bên bờ rãnh cựa ở thùy chẩm là vùng THỊ GIÁC sơ cấp. D sẽ đúng nếu đề hỏi vùng thị giác sơ cấp."
     },
     {
       "id": "q_9",
@@ -360,15 +366,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 11 (Phần I). [Câu 11] Câu 11: Thần kinh ruột \nA. Đám rối cơ, đám rối Meissner",
+      "q": "Câu 11 (Phần I). Cấu tạo của hệ thần kinh ruột (hệ thần kinh nội tại ống tiêu hóa) bao gồm hai đám rối chính nào sau đây?",
       "options": [
-        "A. Đám rối cơ (Auerbach) và đám rối dưới niêm mạc (Meissner)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đám rối cơ ruột (Auerbach) và đám rối dưới niêm mạc (Meissner)",
+        "B. Đám rối giao cảm cạnh sống và đám rối giao cảm trước sống",
+        "C. Đám rối thần kinh cánh tay và đám rối thắt lưng - cùng",
+        "D. Đám rối mạch mạc não thất và đám rối tĩnh mạch đốt sống"
       ],
       "correct_idx": 0,
-      "ans": "A. Đám rối cơ (Auerbach) và đám rối dưới niêm mạc (Meissner)",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (hệ thần kinh nội tại ống tiêu hóa) có thể hoạt động tương đối độc lập, gồm 2 đám rối chính nằm trong thành...",
-      "exp": "Theo giáo trình Giải phẫu và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (hệ thần kinh nội tại ống tiêu hóa) có thể hoạt động tương đối độc lập, gồm 2 đám rối chính nằm trong thành ống tiêu hóa: (1) Đám rối cơ (đám rối Auerbach) nằm giữa lớp cơ vòng và lớp cơ dọc, chi phối chủ yếu hoạt động co bóp, nhu động ống tiêu hóa; và (2) Đám rối dưới niêm mạc (đám rối Meissner) nằm ở tầng dưới niêm mạc, chi phối bài tiết dịch tiêu hóa, hấp thu và điều hòa lưu lượng máu tại chỗ.\n\n• Phân tích các phương án khác:\n- Đề gốc thiếu các phương án nhiễu B, C, D. Trong bộ đề chuẩn ĐHYHN, các phương án nhiễu thường là: 'Chỉ gồm các sợi cholinergic tiền hạch và hậu hạch đến chi phối' (SAI vì hệ thần kinh ruột có đầy đủ nơron cảm giác, nơron liên hợp và nơron vận động nội tại tự chủ) hoặc gán sai chức năng giữa đám rối Auerbach và Meissner (ví dụ nói đám rối Meissner nằm giữa 2 lớp cơ để điều hòa nhu động).\n\n• Ghi chú hiệu đính:\nĐề gốc bị chép quá vắn tắt, thiếu câu dẫn hoàn chỉnh và thiếu 3 phương án nhiễu B, C, D (đối chiếu Review K118 ĐHYHN câu 60, câu gốc hỏi về cấu tạo của hệ thần kinh ruột / đám rối ruột gồm đám rối cơ Auerbach và đám rối dưới niêm mạc Meissner). Đáp án giữ nguyên là A."
+      "ans": "A. Đám rối cơ ruột (Auerbach) và đám rối dưới niêm mạc (Meissner)",
+      "hint": "Gợi ý: Ghi nhớ hai đám rối nội tại nằm trong thành ống tiêu hóa chịu trách nhiệm điều hòa nhu động và bài tiết dịch tiêu hóa.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (ENS) có khả năng hoạt động bán tự chủ nhờ hai đám rối chính nằm trong thành ống tiêu hóa:\n1. Đám rối cơ ruột (đám rối Auerbach): nằm giữa lớp cơ vòng và lớp cơ dọc, chi phối chủ yếu hoạt động co bóp, nhu động ống tiêu hóa.\n2. Đám rối dưới niêm mạc (đám rối Meissner): nằm ở tầng dưới niêm mạc, chi phối bài tiết dịch tiêu hóa, hấp thu và điều hòa lưu lượng máu tại chỗ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Đám rối/chuỗi hạch cạnh sống và đám rối trước sống (đám rối tạng, mạc treo tràng trên/dưới) thuộc hệ thần kinh giao cảm ngoại lai, không phải hệ thần kinh nội tại trong thành ruột. B sẽ đúng khi đề hỏi vị trí các hạch giao cảm.\n- C sai: Đám rối cánh tay (C5–T1) và thắt lưng - cùng là các đám rối thần kinh bản thể (soma) chi phối vận động và cảm giác cho chi trên, chi dưới. C sẽ đúng khi đề hỏi nguồn gốc các dây thần kinh chi phối tứ chi.\n- D sai: Đám rối mạch mạc là cấu trúc mạch - biểu mô trong các não thất có nhiệm vụ bài tiết dịch não tủy; đám rối tĩnh mạch đốt sống là hệ thống dẫn lưu máu vùng cột sống. D sẽ đúng khi đề hỏi cấu trúc sản xuất dịch não tủy."
     },
     {
       "id": "q_12",
@@ -376,17 +384,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 12 (Phần I). [Câu 12] Câu 12: Tế bào không có trong vết tai trong",
+      "q": "Câu 12 (Phần I). Loại tế bào nào sau đây KHÔNG CÓ trong vết (vết cầu nang, vết soan nang) của tai trong?",
       "options": [
-        "A. Tế bào Golgi I",
-        "B. Tế bào Golgi II",
+        "A. Tế bào lông (cảm giác thăng bằng) loại I",
+        "B. Tế bào lông (cảm giác thăng bằng) loại II",
         "C. Tế bào Schwann",
         "D. Tế bào nâng đỡ"
       ],
       "correct_idx": 2,
       "ans": "C. Tế bào Schwann",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Mô học ĐHYHN (bài Mô học cơ quan thính giác - thăng bằng), vết tai trong (vết soan nang và vết cầu nang - macula) là cơ quan cảm thụ thăng bằng tĩnh, có cấu tạo là biểu mô cảm...",
-      "exp": "Theo giáo trình Mô học ĐHYHN (bài Mô học cơ quan thính giác - thăng bằng), vết tai trong (vết soan nang và vết cầu nang - macula) là cơ quan cảm thụ thăng bằng tĩnh, có cấu tạo là biểu mô cảm giác trụ gồm 2 loại tế bào chính: (1) Tế bào cảm giác thăng bằng (tế bào lông) gồm 2 loại là loại I (hình bình) và loại II (hình trụ), và (2) Tế bào nâng đỡ (tế bào chống đỡ). Tế bào Schwann là tế bào thần kinh đệm ngoại biên tạo bao myelin cho sợi thần kinh tiền đình ở mô liên kết bên dưới màng đáy, KHÔNG nằm trong biểu mô vết tai trong. (Đồng thời, tế bào Golgi loại I/II là phân loại nơron theo chiều dài sợi trục ở hệ thần kinh trung ương, hoàn toàn không có ở vết tai trong).\n\n• Phân tích các phương án khác:\n- Phương án A và B (theo đề gốc chuẩn là Tế bào lông loại I và loại II): SAI với yêu cầu 'không có' vì cả hai loại tế bào lông này đều là tế bào cảm thụ thăng bằng chính trong vết soan nang và cầu nang. Tuy nhiên nếu xét nguyên văn 'Tế bào Golgi I, II' thì chúng chỉ có ở hệ thần kinh trung ương (ví dụ vỏ tiểu não, vỏ đại não, tủy sống), sẽ ĐÚNG nếu đề hỏi về phân loại nơron theo chiều dài sợi trục hoặc tế bào tầng hạt tiểu não.\n- Phương án D (Tế bào nâng đỡ): SAI vì tế bào nâng đỡ có mặt trong biểu mô vết tai trong, nằm xen kẽ để chống đỡ, nuôi dưỡng các tế bào lông và tiết chất nền tạo màng thạch nhĩ. Sẽ ĐÚNG nếu đề hỏi tế bào có chức năng tiết chất tạo màng thạch nhĩ/nâng đỡ trong vết tai trong.\n\n• Ghi chú hiệu đính:\nĐề gốc bị sinh viên chép nhầm nghiêm trọng thuật ngữ ở phương án A và B: 'Tế bào Golgi I' và 'Tế bào Golgi II' thực chất là lỗi nhớ nhầm từ 'Tế bào lông loại I' và 'Tế bào lông loại II' (hoặc tế bào cảm giác thăng bằng loại I, II) trong giáo trình Mô học cơ quan thính giác - tiền đình ĐHYHN. Nếu sửa A, B thành tế bào lông loại I và II theo đề gốc chuẩn thì đáp án đúng là C. Tế bào Schwann. Còn nếu giữ nguyên chữ 'Tế bào Golgi I, II' (vốn là nơron thần kinh trung ương/tiểu não) thì cả A, B và C đều không có trong biểu mô vết tai trong."
+      "hint": "Gợi ý: Đối chiếu thành phần biểu mô cảm giác tiền đình ở vết cầu nang - soan nang (tế bào cảm giác có lông và tế bào chống đỡ) với tế bào tạo myelin ngoại biên.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Mô học ĐHYHN (bài Cơ quan thính giác và thăng bằng), vết cầu nang và vết soan nang (macula) được phủ bởi biểu mô cảm giác tiền đình gồm: các tế bào cảm giác thăng bằng (tế bào lông loại I hình quả lê và tế bào lông loại II hình trụ) và các tế bào nâng đỡ (tế bào chống đỡ) tiết ra màng thạch nhĩ. Tế bào Schwann là tế bào thần kinh đệm tạo bao myelin cho sợi trục ở thần kinh ngoại biên, KHÔNG nằm trong biểu mô cảm giác của vết tai trong.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai (vì có trong vết): Tế bào lông loại I có thân hình bầu/quả lê được đầu tận thần kinh dạng đài (calyx) bao bọc, là thành phần chính của vết và mào bóng tiền đình. A sẽ đúng nếu đề hỏi loại tế bào cảm thụ thăng bằng có trong vết tai trong.\n- B sai (vì có trong vết): Tế bào lông loại II hình trụ, tiếp xúc synap với các đầu tận thần kinh dạng nút ở cực đáy, cũng hiện diện ở vết và mào tiền đình. B sẽ đúng nếu đề hỏi tế bào cảm thụ trong biểu mô tiền đình.\n- D sai (vì có trong vết): Tế bào nâng đỡ xen kẽ giữa các tế bào lông giúp chống đỡ cơ học và chế tiết chất nền tạo màng thạch nhĩ. D sẽ đúng nếu đề hỏi tế bào tạo màng thạch nhĩ.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Sửa lỗi chép nhầm thuật ngữ 'Tế bào Golgi I / II' thành 'Tế bào lông loại I / II' theo chuẩn Mô học ĐHYHN.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc chép nhầm 'Tế bào Golgi I / II' (thực chất là tế bào lông cảm giác thăng bằng loại I và loại II trong vết tai trong)."
     },
     {
       "id": "q_13",
@@ -412,17 +422,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 14 (Phần I). [Câu 14] Câu 14: Người bệnh được chụp phim cắt lớp vi Ünh tưới máu não (CTA- perfusion) thấy toàn bộ vùng tổn thương có lưu lượng tưới máu não < 10 ml/100mg/min. Theo bạn, nhận định nào sau đây là đúng về lưu lượng tưới máu não này?",
+      "q": "Câu 14 (Phần I). Người bệnh được chụp cắt lớp vi tính tưới máu não (CT-perfusion) thấy toàn bộ vùng tổn thương có lưu lượng tưới máu não (CBF) < 10 ml/100g/phút. Nhận định nào sau đây là ĐÚNG về vùng nhu mô não này?",
       "options": [
-        "A. Lưu lượng tưới máu não của vùng tế bào thần kinh chết không có khả năng phục hồi.",
-        "B. Lưu lượng tưới máu não hoàn toàn bình thường.",
-        "C. Lưu lượng tưới máu não của vùng nhu mô não tranh sáng tranh tối (vùng tế bào thần kinh bị tổn thương nhưng có thể phục hồi nếu được điều trị tái thông mạch).",
-        "D. Lưu lượng tưới máu não là vùng tế bào thần kinh hoạt động điện kém nhưng còn khả năng phục hồi"
+        "A. Lưu lượng tưới máu não của vùng tế bào thần kinh chết không có khả năng phục hồi (lõi nhồi máu)",
+        "B. Lưu lượng tưới máu não hoàn toàn bình thường",
+        "C. Lưu lượng tưới máu não của vùng tranh sáng tranh tối (penumbra — có thể phục hồi nếu tái thông kịp thời)",
+        "D. Lưu lượng tưới máu não của vùng thiếu máu nhẹ (oligemia lành tính) còn hoạt động điện sinh lý bình thường"
       ],
       "correct_idx": 0,
-      "ans": "A. Lưu lượng tưới máu não của vùng tế bào thần kinh chết không có khả năng phục hồi.",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo giáo trình Sinh lý tuần hoàn não và Thần kinh học ĐHYHN, lưu lượng tưới máu não (CBF) bình thường trung bình khoảng 50–55 ml/100g mô não/phút. Khi có tắc mạch não, mô não phân vùng theo...",
-      "exp": "Theo giáo trình Sinh lý tuần hoàn não và Thần kinh học ĐHYHN, lưu lượng tưới máu não (CBF) bình thường trung bình khoảng 50–55 ml/100g mô não/phút. Khi có tắc mạch não, mô não phân vùng theo ngưỡng CBF: (1) CBF 20–50 ml/100g/phút: giảm tưới máu lành tính (oligemia), chức năng tế bào còn bảo tồn; (2) CBF 10–20 ml/100g/phút: vùng tranh sáng tranh tối (penumbra) — mất hoạt động điện nhưng màng tế bào còn nguyên vẹn, có thể hồi phục nếu tái thông mạch sớm; (3) CBF < 10 ml/100g/phút: vùng lõi hoại tử (infarct core) — cạn kiệt ATP, suy bơm Na+/K+-ATPase, phù độc tế bào và chết tế bào thần kinh không hồi phục.\n\n• Phân tích các phương án khác:\n- Phương án B (Lưu lượng tưới máu não hoàn toàn bình thường): SAI vì CBF bình thường là khoảng 50–55 ml/100g/phút (chất xám ~70–80, chất trắng ~20–25 ml/100g/phút). Sẽ ĐÚNG nếu đề cho giá trị ~50 ml/100g/phút.\n- Phương án C (Vùng nhu mô não tranh sáng tranh tối): SAI vì ngưỡng của vùng tranh sáng tranh tối (penumbra) là 10–20 ml/100g/phút (một số tài liệu ghi 10–18 hoặc 12–20 ml/100g/phút). Sẽ ĐÚNG nếu đề cho CBF trong khoảng 10–20 ml/100g/phút.\n- Phương án D (Vùng tế bào thần kinh hoạt động điện kém nhưng còn khả năng phục hồi): SAI vì đây chính là mô tả sinh lý của vùng tranh sáng tranh tối (CBF khoảng 10–20 ml/100g/phút). Sẽ ĐÚNG khi CBF nằm trên ngưỡng chết tế bào (> 10 ml/100g/phút) nhưng dưới ngưỡng mất hoạt động điện (< 18–20 ml/100g/phút).\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 3 lỗi kỹ thuật: (1) Lỗi OCR 'vi Ünh' -> sửa thành 'vi tính'; (2) Viết 'CTA-perfusion' -> chuẩn thuật ngữ CĐHA là 'CT-perfusion (CTP)' (chụp CLVT tưới máu não), còn CTA là chụp mạch máu não CLVT; (3) Lỗi đơn vị nghiêm trọng '< 10 ml/100mg/min' -> phải sửa thành '< 10 ml/100g/phút' (100g nhu mô não, không phải 100mg). Sau khi sửa đơn vị chuẩn thành < 10 ml/100g/phút, đáp án giữ nguyên là A."
+      "ans": "A. Lưu lượng tưới máu não của vùng tế bào thần kinh chết không có khả năng phục hồi (lõi nhồi máu)",
+      "hint": "Gợi ý: So sánh các ngưỡng lưu lượng máu não (CBF): bình thường ~50–55, tranh sáng tranh tối ~10–20, và lõi hoại tử < 10 ml/100g/phút.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý tuần hoàn não & Chẩn đoán hình ảnh ĐHYHN, lưu lượng tưới máu não (CBF) bình thường là 50–55 ml/100g não/phút. Khi CBF giảm xuống dưới ngưỡng sống còn (< 10–12 ml/100g/phút), bơm Na+/K+-ATPase ngừng hoạt động hoàn toàn, xảy ra khử cực màng không hồi phục, phù độc tế bào và hoại tử -> tạo thành LÕI NHỒI MÁU (tế bào thần kinh chết không có khả năng phục hồi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Lưu lượng máu não bình thường là khoảng 50–55 ml/100g/phút (chất xám ~70–80, chất trắng ~20–25 ml/100g/phút). B chỉ đúng khi CBF nằm trong ngưỡng sinh lý ~50 ml/100g/phút.\n- C sai: Vùng tranh sáng tranh tối (ischemic penumbra) có CBF giảm trong khoảng 10–20 ml/100g/phút (mất chức năng điện sinh lý nhưng màng tế bào còn toàn vẹn, có thể cứu sống nếu tái tưới máu sớm). C sẽ đúng nếu đề cho CBF = 12–18 ml/100g/phút.\n- D sai: Vùng giảm tưới máu nhẹ (oligemia lành tính) có CBF khoảng 20–35 ml/100g/phút, tế bào tăng chiết xuất oxy để bù trừ và chưa bị hoại tử. D sẽ đúng nếu đề cho CBF từ 20–35 ml/100g/phút.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Sửa lỗi OCR 'vi Ünh' → 'vi tính', thuật ngữ 'CTA-perfusion' → 'CT-perfusion', và đơn vị sai 'ml/100mg/min' → 'ml/100g/phút'.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc ghi sai đơn vị 'ml/100mg/min' (chuẩn là ml/100g/phút) và ghi nhầm 'CTA-perfusion' (chuẩn là CT-perfusion)."
     },
     {
       "id": "q_15",
@@ -430,16 +442,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 15 (Phần I). [Câu 15] Câu 15: Viêm màng não là do tổn thương gì:",
+      "q": "Câu 15 (Phần I). Viêm màng não là tình trạng tổn thương viêm chủ yếu tại cấu trúc nào sau đây?",
       "options": [
-        "A. Màng mềm",
+        "A. Màng mềm (màng nuôi và màng nhện)",
         "B. Màng cứng",
-        "C. Màng mềm + nhu mô não"
+        "C. Màng mềm kèm nhu mô não",
+        "D. Đơn thuần nhu mô não"
       ],
       "correct_idx": 0,
-      "ans": "A. Màng mềm",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Vi sinh và Thần kinh học ĐHYHN, não và tủy sống được bao bọc bởi 3 lớp màng từ ngoài vào trong: màng cứng, màng nhện và màng nuôi (trong đó màng nhện và màng nuôi hợp thành...",
-      "exp": "Theo giáo trình Vi sinh và Thần kinh học ĐHYHN, não và tủy sống được bao bọc bởi 3 lớp màng từ ngoài vào trong: màng cứng, màng nhện và màng nuôi (trong đó màng nhện và màng nuôi hợp thành màng mềm - leptomeninges, bao quanh khoang dưới nhện chứa dịch não tủy). Viêm màng não (meningitis) là tình trạng viêm cấp hoặc mạn tính của màng mềm (màng nhện và màng nuôi) kèm theo biến đổi dịch não tủy trong khoang dưới nhện, chưa tổn thương trực tiếp vào nhu mô não.\n\n• Phân tích các phương án khác:\n- Phương án B (Màng cứng): SAI vì viêm màng cứng (pachymeningitis) là bệnh lý riêng biệt hiếm gặp, không phải định nghĩa kinh điển của viêm màng não thông thường. Sẽ ĐÚNG nếu đề hỏi về viêm màng cứng (pachymeningitis) hoặc áp xe ngoài/dưới màng cứng.\n- Phương án C (Màng mềm + nhu mô não): SAI vì khi tổn thương viêm xảy ra đồng thời ở cả màng mềm và nhu mô não thì được gọi là VIÊM NÃO - MÀNG NÃO (meningoencephalitis), không phải viêm màng não đơn thuần. Sẽ ĐÚNG nếu đề hỏi định nghĩa 'Viêm não - màng não'.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án D (theo Review K118 ĐHYHN câu 26, đề đầy đủ có 4 phương án: Màng nuôi/màng mềm, Màng cứng, Nhu mô não, Nhu mô não + màng mềm). Đáp án giữ nguyên là A."
+      "ans": "A. Màng mềm (màng nuôi và màng nhện)",
+      "hint": "Gợi ý: Phân biệt giải phẫu 3 lớp màng não (màng cứng, màng nhện, màng nuôi) và phân biệt viêm màng não với viêm não - màng não.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu bệnh và Truyền nhiễm ĐHYHN, viêm màng não (meningitis) là tình trạng viêm cấp hoặc mạn tính của MÀNG MỀM (leptomeninges, bao gồm màng nhện và màng nuôi) và khoang dưới nhện chứa dịch não tủy bao quanh não và tủy sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Màng cứng là lớp màng xơ dày nằm ngoài cùng sát bản trong xương sọ; viêm đơn độc màng cứng gọi là viêm màng cứng dày (pachymeningitis), hiếm gặp hơn nhiều. B chỉ đúng khi đề hỏi viêm màng cứng dày.\n- C sai: Tổn thương đồng thời cả màng mềm lẫn nhu mô não được gọi là VIÊM NÃO - MÀNG NÃO (meningoencephalitis). C sẽ đúng khi đề hỏi định nghĩa viêm não - màng não.\n- D sai: Tổn thương viêm khu trú tại nhu mô não là VIÊM NÃO (encephalitis). D sẽ đúng khi đề hỏi định nghĩa bệnh viêm não."
     },
     {
       "id": "q_16",
@@ -447,17 +460,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 16 (Phần I). [Câu 16] Câu 16: Đối với bệnh nhân việc bị động kinh, việc đưa lời khuyên là vô cùng quan trọng. Chọn đáp án phù hợp nhất",
+      "q": "Câu 16 (Phần I). Đối với bệnh nhân bị động kinh, việc tư vấn lối sống và điều trị là vô cùng quan trọng. Chọn lời khuyên PHÙ HỢP NHẤT sau đây:",
       "options": [
-        "A. Bắt buộc ngủ ngắn vào buổi trưa",
-        "B. Không bơi lội",
-        "C. Không lái xe",
-        "D. Khi mang thai, có thể điều chỉnh thuốc động kinh"
+        "A. Bắt buộc ngủ ngắn vào buổi trưa hằng ngày",
+        "B. Cấm tuyệt đối bơi lội suốt đời trong mọi hoàn cảnh",
+        "C. Cấm tuyệt đối lái xe suốt đời dù đã hết cơn hoàn toàn nhiều năm",
+        "D. Khi dự định mang thai hoặc đang mang thai, cần tư vấn bác sĩ để điều chỉnh thuốc chống động kinh phù hợp"
       ],
       "correct_idx": 3,
-      "ans": "D. Khi mang thai, có thể điều chỉnh thuốc động kinh",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo giáo trình Thần kinh học ĐHYHN (bài Động kinh), phụ nữ bị động kinh hoàn toàn có thể lập gia đình và mang thai, nhưng cần được bác sĩ chuyên khoa tư vấn và theo dõi sát: tuyệt đối không...",
-      "exp": "Theo giáo trình Thần kinh học ĐHYHN (bài Động kinh), phụ nữ bị động kinh hoàn toàn có thể lập gia đình và mang thai, nhưng cần được bác sĩ chuyên khoa tư vấn và theo dõi sát: tuyệt đối không tự ý ngừng thuốc đột ngột, mà có thể điều chỉnh phác đồ/liều lượng thuốc chống động kinh (ưu tiên đơn trị liệu, liều thấp nhất có hiệu quả, tránh các thuốc nguy cơ gây dị tật cao như acid valproic, và chỉnh liều khi nồng độ thuốc thay đổi do tăng thể tích phân bố/thanh thải trong thai kỳ, kết hợp bổ sung acid folic). Do đó, D là nhận định y khoa chính xác và linh hoạt nhất.\n\n• Phân tích các phương án khác:\n- Phương án A (Bắt buộc ngủ ngắn vào buổi trưa): SAI vì bệnh nhân động kinh được khuyên ngủ đủ giấc, đúng giờ, tránh thức khuya/thiếu ngủ (thiếu ngủ làm giảm ngưỡng co giật), nhưng không có khuyến cáo 'bắt buộc ngủ ngắn buổi trưa'. Sẽ ĐÚNG nếu sửa thành 'Ngủ đủ giấc, đúng giờ, tránh thiếu ngủ'.\n- Phương án B (Không bơi lội): SAI vì quá cực đoan; bệnh nhân động kinh không bị cấm tuyệt đối bơi lội nếu cơn đã kiểm soát, mà lời khuyên đúng là 'không bơi một mình, luôn có người giám sát biết cứu hộ'. Sẽ ĐÚNG nếu sửa thành 'Không bơi lội một mình'.\n- Phương án C (Không lái xe): Là lời khuyên an toàn quan trọng đối với bệnh nhân động kinh CHƯA kiểm soát được cơn (nguy cơ tai nạn chết người nếu lên cơn khi lái xe). Tuy nhiên, phát biểu 'Không lái xe' chung chung thiếu điều kiện 'khi chưa kiểm soát cơn' (nhiều hướng dẫn cho phép lái xe sau thời gian dài không cơn, dù quy định tại VN khá chặt chẽ). Sẽ ĐÚNG nhất nếu đề hỏi biện pháp phòng ngừa tai nạn cho bệnh nhân động kinh đang còn cơn hoặc chưa kiểm soát ổn định.\n\n• Ghi chú hiệu đính:\nCâu dẫn có lỗi đánh máy thừa chữ 'việc' ('bệnh nhân việc bị động kinh'). Ngoài ra, trong thực hành lâm sàng và bài giảng Động kinh ĐHYHN, cả C ('Không lái xe') và D ('Khi mang thai, có thể điều chỉnh thuốc động kinh') đều mang hàm ý đúng tùy góc độ, nhưng B và C viết quá tuyệt đối (bệnh nhân đã kiểm soát cơn ổn định lâu dài có thể cân nhắc các hoạt động dưới hướng dẫn/quy định, còn tư vấn thai kỳ là nguyên tắc bắt buộc khi quản lý phụ nữ động kinh). Đáp án phù hợp nhất được chọn là D (có phân tích rõ trường hợp C)."
+      "ans": "D. Khi dự định mang thai hoặc đang mang thai, cần tư vấn bác sĩ để điều chỉnh thuốc chống động kinh phù hợp",
+      "hint": "Gợi ý: Đối chiếu nguyên tắc quản lý bệnh nhân động kinh (giấc ngủ, an toàn hoạt động và quản lý thai kỳ tránh tự ý ngừng thuốc).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Thần kinh học ĐHYHN (bài Động kinh), phụ nữ bị động kinh hoàn toàn có thể lập gia đình và mang thai nhưng cần được bác sĩ chuyên khoa tư vấn trước và trong thai kỳ để điều chỉnh phác đồ/liều thuốc chống động kinh (ưu tiên đơn trị liệu, liều thấp nhất kiểm soát được cơn, hạn chế thuốc nguy cơ dị tật cao như valproat, bổ sung acid folic và tuyệt đối không tự ý ngừng thuốc đột ngột).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Bệnh nhân động kinh được khuyên ngủ đủ giấc, đúng giờ, tránh thức khuya/thiếu ngủ (vì thiếu ngủ làm hạ ngưỡng co giật), nhưng không có quy định bắt buộc phải ngủ trưa. A sẽ đúng nếu sửa thành 'Ngủ đủ giấc, đúng giờ, tránh thiếu ngủ'.\n- B sai: Không cấm tuyệt đối bơi lội nếu cơn đã được kiểm soát ổn định; lời khuyên chuẩn là không bơi một mình và luôn có người giám sát biết cứu hộ. B sẽ đúng nếu sửa thành 'Không bơi lội một mình'.\n- C sai: Bệnh nhân đang còn cơn hoặc chưa kiểm soát cơn ổn định tuyệt đối không được lái xe vì nguy cơ tai nạn tử vong; tuy nhiên phát biểu cấm suốt đời dù đã khỏi/ổn định lâu dài là quá cực đoan. C sẽ đúng khi áp dụng cho bệnh nhân động kinh chưa kiểm soát được cơn."
     },
     {
       "id": "q_17",
@@ -503,13 +516,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 19 (Phần I). [Câu 19] Câu 19: Trung tâm các phản xạ giữ thăng bằng và chỉnh thế là:",
       "options": [
-        "A. Thùy nhung",
-        "B. Thùy sau",
-        "C. Thùy trước",
-        "D. Nhộng ïểu não"
+        "A. Thùy nhung - cục (nguyên tiểu não)",
+        "B. Thùy sau (tân tiểu não)",
+        "C. Thùy trước (cổ tiểu não)",
+        "D. Nhộng tiểu não"
       ],
       "correct_idx": 0,
-      "ans": "A. Thùy nhung",
+      "ans": "A. Thùy nhung - cục (nguyên tiểu não)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo phân chia chức năng tiểu não trong giáo trình Sinh lý thần kinh và Giải phẫu ĐHYHN: Thùy nhung - cục (flocculonodular lobe, gọi tắt là thùy nhung, tương ứng với nguyên tiểu não / tiền...",
       "exp": "Theo phân chia chức năng tiểu não trong giáo trình Sinh lý thần kinh và Giải phẫu ĐHYHN: Thùy nhung - cục (flocculonodular lobe, gọi tắt là thùy nhung, tương ứng với nguyên tiểu não / tiền đình tiểu não) liên hệ mật thiết hai chiều với các nhân tiền đình ở thân não. Đây là trung tâm điều hòa các phản xạ GIỮ THĂNG BẰNG, CHỈNH THẾ (duy trì tư thế thẳng đứng) và phối hợp vận động nhãn cầu theo tư thế đầu.\n\n• Phân tích các phương án khác:\n- Phương án B (Thùy sau): SAI vì phần lớn bán cầu tiểu não thuộc thùy sau là tân tiểu não (tiểu não vỏ não), liên hệ với vỏ đại não qua nhân cầu để lập kế hoạch, phối hợp các động tác chủ ý tinh vi, chính xác và đúng tầm, đúng hướng. Sẽ ĐÚNG nếu đề hỏi trung tâm phối hợp động tác chủ ý tinh vi.\n- Phương án C (Thùy trước): SAI vì thùy trước (cùng phần lớn thùy nhộng) thuộc cổ tiểu não (tủy - tiểu não), có vai trò chủ yếu điều hòa trương lực cơ và phối hợp vận động các cơ thân mình, gốc chi. Sẽ ĐÚNG nếu đề hỏi vùng tiểu não điều hòa trương lực cơ.\n- Phương án D (Nhộng tiểu não): SAI vì thùy nhộng tiểu não thuộc phần tủy - tiểu não, chủ yếu kiểm soát tư thế và trương lực cơ vùng trục thân mình (tổn thương gây thất điều thân mình), trong khi trung tâm phản xạ thăng bằng - chỉnh thế kinh điển theo giáo trình Sinh lý ĐHYHN là thùy nhung (nguyên tiểu não).\n\n• Ghi chú hiệu đính:\nĐề gốc có lỗi OCR ở phương án D ('Nhộng ïểu não' -> sửa thành 'Nhộng tiểu não'). Nội dung và đáp án giữ nguyên là A."
     },
@@ -573,15 +586,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 23 (Phần I). [Câu 23] Câu 23: Đặc điểm của sợi C",
+      "q": "Câu 23 (Phần I). Theo phân loại sợi thần kinh của Erlanger – Gasser, đặc điểm nào sau đây ĐÚNG với sợi thần kinh loại C?",
       "options": [
-        "A. Đường kính to nhất",
-        "B. Dẫn truyền chậm nhất"
+        "A. Đường kính lớn nhất trong các loại sợi thần kinh",
+        "B. Tốc độ dẫn truyền chậm nhất (khoảng 0,5–2 m/giây)",
+        "C. Có bao myelin dày bọc quanh sợi trục",
+        "D. Dẫn truyền thông tin cảm giác bản thể từ thoi cơ về tủy sống"
       ],
       "correct_idx": 1,
-      "ans": "B. Dẫn truyền chậm nhất",
-      "hint": "Gợi ý (Sinh lý Thần kinh): Theo phân loại sợi thần kinh của Erlanger - Gasser trong giáo trình Sinh lý thần kinh ĐHYHN, sợi C là loại sợi KHÔNG CÓ BAO MYELIN, có đường kính nhỏ nhất (0,2–1,5 µm) nên có tốc độ dẫn...",
-      "exp": "Theo phân loại sợi thần kinh của Erlanger - Gasser trong giáo trình Sinh lý thần kinh ĐHYHN, sợi C là loại sợi KHÔNG CÓ BAO MYELIN, có đường kính nhỏ nhất (0,2–1,5 µm) nên có tốc độ dẫn truyền CHẬM NHẤT (chỉ khoảng 0,5–2 m/giây). Sợi C đảm nhiệm dẫn truyền cảm giác đau chậm (đau âm ỉ, bỏng rát, định vị kém), cảm giác nhiệt, xúc giác thô sơ và là các sợi hậu hạch của hệ thần kinh tự chủ.\n\n• Phân tích các phương án khác:\n- Phương án A (Đường kính to nhất): SAI vì sợi có đường kính lớn nhất (12–20 µm) và dẫn truyền nhanh nhất (70–120 m/s) là sợi A-alpha (Aα / nhóm Ia, Ib) có bao myelin dày. Sẽ ĐÚNG nếu đề hỏi đặc điểm của sợi Aα (chi phối vận động cơ vân và cảm giác bản thể từ thoi cơ).\n- Các phương án C, D bị khuyết trong đề gốc:\n  + Có bao myelin: SAI vì sợi C hoàn toàn không có bao myelin; sẽ ĐÚNG với sợi nhóm A (Aα, Aβ, Aγ, Aδ) và sợi B (tiền hạch tự chủ).\n  + Dẫn truyền thông tin từ thoi cơ về tủy sống: SAI vì chức năng này thuộc về sợi Ia (Aα) và nhóm II (Aβ).\n\n• Ghi chú hiệu đính:\nĐề gốc bị chép thiếu 2 phương án C, D (theo Review K118 ĐHYHN câu 9, đề chuẩn có thêm: C. Có bao myelin; D. Dẫn truyền thông tin từ thoi cơ về tủy sống). Đáp án vẫn giữ nguyên là B."
+      "ans": "B. Tốc độ dẫn truyền chậm nhất (khoảng 0,5–2 m/giây)",
+      "hint": "Gợi ý: So sánh đường kính, sự hiện diện của bao myelin và tốc độ dẫn truyền giữa sợi nhóm A (Aα, Aβ, Aγ, Aδ), sợi B và sợi C.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo phân loại sợi thần kinh của Erlanger – Gasser trong Giáo trình Sinh lý học ĐHYHN, sợi C là sợi KHÔNG CÓ BAO MYELIN, đường kính nhỏ nhất (0,2–1,5 µm) nên có tốc độ dẫn truyền CHẬM NHẤT (0,5–2 m/s). Sợi C dẫn truyền cảm giác đau chậm (đau âm ỉ, bỏng rát), nhiệt độ, xúc giác thô và là sợi hậu hạch hệ thần kinh tự chủ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Sợi có đường kính lớn nhất (12–20 µm) và dẫn truyền nhanh nhất (70–120 m/s) là sợi Aα (nhóm Ia, Ib) có bao myelin dày. A sẽ đúng khi đề hỏi về sợi Aα.\n- C sai: Sợi C hoàn toàn KHÔNG có bao myelin (dẫn truyền liên tục nên rất chậm). C sẽ đúng khi đề hỏi về sợi nhóm A hoặc sợi B (tiền hạch tự chủ có myelin mỏng).\n- D sai: Thông tin từ thoi cơ về tủy sống được dẫn truyền qua sợi Ia (Aα) và sợi nhóm II (Aβ) có myelin, tốc độ rất nhanh. D sẽ đúng khi đề hỏi về sợi hướng tâm của thoi cơ (Ia/II)."
     },
     {
       "id": "q_24",
@@ -589,16 +604,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 24 (Phần I). [Câu 24] Câu 24: Cơ chế hình thành trí nhớ dài hạn",
+      "q": "Câu 24 (Phần I). Cơ chế hình thành trí nhớ dài hạn (long-term memory) theo Sinh lý học thần kinh là gì?",
       "options": [
-        "A. Cấu trúc + pepïd nhớ",
-        "B. Cấu trúc + thời gian dẫn truyền",
-        "C. Thời gian dẫn truyền +..."
+        "A. Biến đổi cấu trúc, chức năng synap và tổng hợp các peptid nhớ mới",
+        "B. Biến đổi cấu trúc synap và kéo dài thời gian dẫn truyền qua synap",
+        "C. Kéo dài thời gian dẫn truyền qua synap và hoạt động của vòng nơron dội lại",
+        "D. Chỉ do sự tăng tạm thời nồng độ ion Ca2+ tại cúc tận cùng trước synap"
       ],
       "correct_idx": 0,
-      "ans": "A. Cấu trúc + pepïd nhớ",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), cơ chế hình thành TRÍ NHỚ DÀI HẠN (long-term memory) đòi hỏi những biến đổi bền vững về hình thái và phân tử ở tế bào thần...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), cơ chế hình thành TRÍ NHỚ DÀI HẠN (long-term memory) đòi hỏi những biến đổi bền vững về hình thái và phân tử ở tế bào thần kinh, bao gồm hai trụ cột chính: (1) Biến đổi cấu trúc và chức năng của synap (tăng số lượng cúc tận cùng, tăng diện tích màng synap, tăng số lượng túi chứa chất dẫn truyền và hình thành các kết nối synap mới - tính mềm dẻo thần kinh); và (2) Hoạt hóa bộ máy di truyền tổng hợp các protein/peptid mới gọi là 'peptid nhớ' (tăng phiên mã mRNA và tổng hợp protein cấu trúc synap).\n\n• Phân tích các phương án khác:\n- Phương án B (Cấu trúc + thời gian dẫn truyền) và Phương án C (Thời gian dẫn truyền +...): SAI vì 'kéo dài thời gian dẫn truyền qua synap' (ví dụ vòng dội thần kinh / duy trì dòng Ca2+ trước synap làm tăng giải phóng chất dẫn truyền tạm thời) là cơ chế của TRÍ NHỚ TẠM THỜI / TRÍ NHỚ NGẮN HẠN (tồn tại vài giây đến vài phút hoặc vài giờ), không phải cơ chế bền vững của trí nhớ dài hạn. Các phương án chứa 'thời gian dẫn truyền' sẽ ĐÚNG khi đề hỏi về cơ chế của trí nhớ tạm thời/ngắn hạn.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc lỗi OCR ở phương án A ('pepïd' -> sửa thành 'peptid'), chép vắn tắt và thiếu phương án D (đối chiếu Review K118 ĐHYHN câu 47 & Review Phân hiệu câu 34: đề chuẩn có 4 phương án phân biệt giữa cơ chế trí nhớ dài hạn và trí nhớ ngắn hạn). Sau khi sửa lỗi chính tả, đáp án vẫn giữ nguyên là A."
+      "ans": "A. Biến đổi cấu trúc, chức năng synap và tổng hợp các peptid nhớ mới",
+      "hint": "Gợi ý: Phân biệt cơ chế sinh lý bền vững (cấu trúc + phân tử) của trí nhớ dài hạn với cơ chế điện sinh học tạm thời của trí nhớ ngắn hạn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), trí nhớ dài hạn được hình thành nhờ hai cơ chế bền vững: (1) Biến đổi cấu trúc và chức năng của synap (tăng số lượng cúc tận cùng, tăng diện tích màng synap, tăng số túi chứa chất dẫn truyền và hình thành synap mới); và (2) Hoạt hóa bộ máy di truyền tổng hợp các protein/peptid nhớ mới.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Gộp nhầm yếu tố 'kéo dài thời gian dẫn truyền qua synap' (vốn thuộc cơ chế trí nhớ ngắn hạn/tạm thời) thay vì tổng hợp peptid nhớ.\n- C sai: 'Kéo dài thời gian dẫn truyền qua synap' và 'vòng nơron dội lại (reverberating circuit)' là cơ chế của TRÍ NHỚ NGẮN HẠN / TẠM THỜI (chỉ duy trì vài giây đến vài phút). C sẽ đúng khi đề hỏi cơ chế trí nhớ ngắn hạn.\n- D sai: Tăng tạm thời nồng độ Ca2+ tại cúc tận cùng trước synap gây hiện tượng tăng cường sau kích thích (post-tetanic potentiation), thuộc cơ chế trí nhớ tạm thời. D sẽ đúng khi hỏi cơ chế tăng giải phóng chất dẫn truyền tức thời."
     },
     {
       "id": "q_25",
@@ -665,7 +681,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Đĩa đệm",
         "B. Tủy sống",
         "C. Thân đốt sống",
-        "D. Lỗ ïếp hợp"
+        "D. Lỗ tiếp hợp"
       ],
       "correct_idx": 0,
       "ans": "A. Đĩa đệm",
@@ -678,16 +694,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 29 (Phần I). [Câu 29] Câu 29: Hình ảnh chỉ mũi tên dưới đây là của vị trí nào? (Hình y chang nha mấy ní)\n[MÔ TẢ HÌNH ẢNH MRA KÈM THEO]: Phim cộng hưởng từ mạch máu não (TOF-MRA) đa giác Willis. Mũi tên màu đỏ chỉ thẳng vào đoạn M1 của động mạch não giữa (nhánh lớn chạy ngang ra ngoài từ chỗ tận cùng của động mạch cảnh trong).",
+      "q": "Câu 29 (Phần I). Trên phim cộng hưởng từ mạch máu não (TOF-MRA) đa giác Willis, mũi tên đỏ chỉ vào đoạn M1 của nhánh động mạch lớn chạy ngang ra ngoài từ đầu tận động mạch cảnh trong. Đây là mạch máu nào?",
       "options": [
-        "A. ĐM não giữa",
-        "B. ĐM não sau",
-        "C. ĐM não trước"
+        "A. Động mạch não giữa",
+        "B. Động mạch não sau",
+        "C. Động mạch não trước",
+        "D. Động mạch thông sau"
       ],
       "correct_idx": 0,
-      "ans": "A. ĐM não giữa",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim cộng hưởng từ mạch máu não không tiêm thuốc (TOF-MRA) tái tạo đa giác Willis nhìn từ trên xuống/dưới lên: phía trước chạy thẳng dọc đường giữa ra trước là hai động mạch não trước...",
-      "exp": "Trên phim cộng hưởng từ mạch máu não không tiêm thuốc (TOF-MRA) tái tạo đa giác Willis nhìn từ trên xuống/dưới lên: phía trước chạy thẳng dọc đường giữa ra trước là hai động mạch não trước (ACA); phía sau là động mạch thân nền chia đôi thành hai động mạch não sau (PCA); và tách từ đầu tận động mạch cảnh trong chạy NGANG RA NGOÀI hai bên với khẩu kính lớn nhất là đoạn M1 của ĐỘNG MẠCH NÃO GIỮA (MCA). Mũi tên đỏ chỉ thẳng vào đoạn M1 của động mạch não giữa bên phải.\n\n• Phân tích các phương án khác:\n- Phương án B (ĐM não sau): SAI vì hai ĐM não sau nằm ở phần sau của đa giác Willis, tách ra từ chỗ chia đôi hình chữ Y ở đỉnh ĐM thân nền và vòng ra sau ôm quanh cuống não. Sẽ ĐÚNG nếu mũi tên chỉ vào nhánh tách từ đỉnh ĐM thân nền ở phía dưới hình.\n- Phương án C (ĐM não trước): SAI vì hai ĐM não trước chạy hướng vào trong và thẳng ra trước dọc khe liên bán cầu (nối với nhau qua ĐM thông trước). Sẽ ĐÚNG nếu mũi tên chỉ vào nhánh chạy thẳng lên phía trên chính giữa của hình MRA.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án D (thường là ĐM thông sau hoặc ĐM cảnh trong) và có câu chú thích không trang trọng của sinh viên '(Hình y chang nha mấy ní)'. Dựa trên hình MRA đa giác Willis đính kèm, đáp án giữ nguyên là A."
+      "ans": "A. Động mạch não giữa",
+      "hint": "Gợi ý: Xác định nhánh tận lớn nhất của động mạch cảnh trong chạy ngang ra phía ngoài vào rãnh Sylvius.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên phim TOF-MRA dựng hình đa giác Willis, ĐỘNG MẠCH NÃO GIỮA (MCA) là nhánh tận lớn nhất của động mạch cảnh trong, có đoạn gốc (M1) chạy ngang sang phía ngoài hướng về rãnh bên (Sylvius) để cấp máu cho hầu hết mặt ngoài bán cầu đại não và vùng nhân nền - bao trong.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Động mạch não sau (PCA) là hai nhánh tận tách từ đỉnh động mạch thân nền ở phía sau vòng quanh cuống não ra thùy chẩm. B sẽ đúng nếu mũi tên chỉ nhánh tách hình chữ Y từ động mạch thân nền.\n- C sai: Động mạch não trước (ACA) chạy vào trong và ra phía trước dọc khe liên bán cầu (nối hai bên qua ĐM thông trước). C sẽ đúng nếu mũi tên chỉ nhánh đi thẳng ra trước sát đường giữa.\n- D sai: Động mạch thông sau là nhánh mảnh nối dọc từ trước ra sau giữa ĐM cảnh trong và ĐM não sau để khép kín vòng Willis. D sẽ đúng nếu mũi tên chỉ nhánh nối mảnh phía bên vòng Willis."
     },
     {
       "id": "q_30",
@@ -713,15 +730,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 31 (Phần I). [Câu 31] Câu 31: Chụp tủy sống theo thuyết 3 trục của Dennis trong đánh giá tủy sống trong?",
+      "q": "Câu 31 (Phần I). Thuyết 3 cột (3 trục) của Denis trong đánh giá độ vững cột sống sau chấn thương được áp dụng trên phương pháp chẩn đoán hình ảnh nào?",
       "options": [
-        "A. X quang",
-        "B. CLVT",
-        "C. MRI",
-        "D. Tất cả đáp án trên"
+        "A. X-quang quy ước",
+        "B. Chụp cắt lớp vi tính (CLVT)",
+        "C. Chụp cộng hưởng từ (MRI)",
+        "D. Tất cả các phương pháp trên"
       ],
       "correct_idx": 3,
-      "ans": "D. Tất cả đáp án trên",
+      "ans": "D. Tất cả các phương pháp trên",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo giáo trình Chẩn đoán hình ảnh và Chấn thương chỉnh hình ĐHYHN, thuyết 3 cột (3 trục) của Denis chia cột sống thành cột trước, cột giữa và cột sau nhằm đánh giá tình trạng mất vững cột...",
       "exp": "Theo giáo trình Chẩn đoán hình ảnh và Chấn thương chỉnh hình ĐHYHN, thuyết 3 cột (3 trục) của Denis chia cột sống thành cột trước, cột giữa và cột sau nhằm đánh giá tình trạng mất vững cột sống sau chấn thương (mất vững khi tổn thương từ 2 cột trở lên hoặc tổn thương cột giữa). Mô hình giải phẫu 3 cột này được ứng dụng xuyên suốt trên TẤT CẢ các phương pháp chẩn đoán hình ảnh cột sống: X-quang quy ước (đánh giá sơ bộ trục và xẹp thân đốt), CLVT/CT (tiêu chuẩn vàng đánh giá vỡ xương, mảnh rời ở cột giữa) và MRI (tiêu chuẩn vàng đánh giá tổn thương dây chằng, đĩa đệm và chèn ép tủy sống).\n\n• Phân tích các phương án khác:\n- Phương án A (X-quang): SAI vì chưa đủ; X-quang có thể áp dụng thuyết Denis nhưng bỏ sót nhiều tổn thương kín đáo của cột giữa và mô mềm. Chỉ đúng riêng lẻ nếu đề hỏi phương pháp đầu tay đơn giản nhất.\n- Phương án B (CLVT): SAI vì chưa đủ; CLVT đánh giá tốt nhất phần xương của 3 cột nhưng kém hơn MRI về phức hợp dây chằng sau và tủy sống. Chỉ đúng riêng lẻ nếu đề hỏi phương pháp tốt nhất đánh giá vỡ xương cột giữa.\n- Phương án C (MRI): SAI vì chưa đủ; MRI đánh giá tốt nhất dây chằng và tủy sống nhưng thuyết Denis không chỉ giới hạn riêng ở MRI. Chỉ đúng riêng lẻ nếu đề hỏi phương pháp tốt nhất đánh giá tổn thương tủy sống và dây chằng.\n\n• Ghi chú hiệu đính:\nĐề gốc có lỗi diễn đạt lặp từ ('trong đánh giá tủy sống trong?') và viết sai chính tả tên tác giả 'Dennis' -> chuẩn là 'Denis' (thuyết 3 cột/3 trục của Francis Denis đánh giá độ vững cột sống trong chấn thương cột sống). Đáp án giữ nguyên là D."
     },
@@ -785,17 +802,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 35 (Phần I). [Câu 35] Câu 35: Hội chứng tự kỉ nào mà do bị đa gen:",
+      "q": "Câu 35 (Phần I). Trong các bệnh/hội chứng sau đây, bệnh lý nào chủ yếu di truyền theo cơ chế ĐA GEN / ĐA NHÂN TỐ?",
       "options": [
-        "A. Re°",
-        "B. Down",
-        "C. Jacobs",
+        "A. Hội chứng Rett",
+        "B. Hội chứng Down",
+        "C. Hội chứng Jacobs (47,XYY)",
         "D. Tâm thần phân liệt"
       ],
       "correct_idx": 3,
       "ans": "D. Tâm thần phân liệt",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Di truyền Y học ĐHYHN (bài Cơ sở di truyền các rối loạn tâm thần), các rối loạn tâm thần được phân chia theo cơ chế di truyền: (1) Bất thường số lượng/cấu trúc NST (Down...",
-      "exp": "Theo giáo trình Di truyền Y học ĐHYHN (bài Cơ sở di truyền các rối loạn tâm thần), các rối loạn tâm thần được phân chia theo cơ chế di truyền: (1) Bất thường số lượng/cấu trúc NST (Down 47,XX/XY,+21; Jacobs 47,XYY; DiGeorge mất đoạn 22q11); (2) Di truyền đơn gen (Hội chứng Rett do đột biến gen MECP2 trên NST X; Hội chứng X dễ gãy Fragile X do gen FMR1); và (3) Di truyền ĐA GEN / ĐA NHÂN TỐ (nhiều gen nhỏ tương tác với môi trường): tiêu biểu là TÂM THẦN PHÂN LIỆT, rối loạn cảm xúc lưỡng cực, trầm cảm và phần lớn rối loạn phổ tự kỷ không hội chứng. Do đó, trong 4 phương án, Tâm thần phân liệt (D) là bệnh do di truyền đa gen.\n\n• Phân tích các phương án khác:\n- Phương án A (Hội chứng Rett - đề ghi nhầm Re°): SAI vì Hội chứng Rett là bệnh lý di truyền ĐƠN GEN (đột biến gen MECP2 trội liên kết NST X, thường gặp ở bé gái, gây thoái triển phát triển và động tác xoa tay đặc trưng). Sẽ ĐÚNG nếu đề hỏi 'Hội chứng có biểu hiện giống tự kỷ nào sau đây do di truyền đơn gen?'.\n- Phương án B (Hội chứng Down): SAI vì Hội chứng Down do BẤT THƯỜNG NHIỄM SẮC THỂ (thừa 1 NST 21 - trisomy 21 thuần, thể khảm hoặc chuyển đoạn Robertson), không phải di truyền đa gen. Sẽ ĐÚNG nếu đề hỏi bệnh do bất thường số lượng NST thường.\n- Phương án C (Hội chứng Jacobs - 47,XYY): SAI vì Hội chứng Jacobs do BẤT THƯỜNG SỐ LƯỢNG NST GIỚI TÍNH (thừa 1 NST Y ở nam giới). Sẽ ĐÚNG nếu đề hỏi rối loạn hành vi/hung hãn do bất thường số lượng NST giới tính.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 2 lỗi nghiêm trọng: (1) Lỗi OCR ở phương án A: 'Re°' -> sửa thành 'Rett' (Hội chứng Rett); (2) Lỗi chép nhầm câu dẫn: sinh viên ghi 'Hội chứng tự kỉ nào mà do bị đa gen' nhưng đối chiếu Review Phân hiệu ĐHYHN câu 18, đề gốc chuẩn là 'Bệnh / hội chứng nào sau đây do di truyền đa gen?'. Tâm thần phân liệt không phải là hội chứng tự kỷ mà là một rối loạn tâm thần di truyền đa gen/đa nhân tố. Sau khi hiệu đính câu dẫn và sửa 'Re°' -> 'Rett', đáp án là D. Tâm thần phân liệt."
+      "exp": "Theo giáo trình Di truyền Y học ĐHYHN (bài Cơ sở di truyền các rối loạn tâm thần), các rối loạn tâm thần được phân chia theo cơ chế di truyền: (1) Bất thường số lượng/cấu trúc NST (Down 47,XX/XY,+21; Jacobs 47,XYY; DiGeorge mất đoạn 22q11); (2) Di truyền đơn gen (Hội chứng Rett do đột biến gen MECP2 trên NST X; Hội chứng X dễ gãy Fragile X do gen FMR1); và (3) Di truyền ĐA GEN / ĐA NHÂN TỐ (nhiều gen nhỏ tương tác với môi trường): tiêu biểu là TÂM THẦN PHÂN LIỆT, rối loạn cảm xúc lưỡng cực, trầm cảm và phần lớn rối loạn phổ tự kỷ không hội chứng. Do đó, trong 4 phương án, Tâm thần phân liệt (D) là bệnh do di truyền đa gen.\n\n• Phân tích các phương án khác:\n- Phương án A (Hội chứng Rett - đề ghi nhầm Re°): SAI vì Hội chứng Rett là bệnh lý di truyền ĐƠN GEN (đột biến gen MECP2 trội liên kết NST X, thường gặp ở bé gái, gây thoái triển phát triển và động tác xoa tay đặc trưng). Sẽ ĐÚNG nếu đề hỏi 'Hội chứng có biểu hiện giống tự kỷ nào sau đây do di truyền đơn gen?'.\n- Phương án B (Hội chứng Down): SAI vì Hội chứng Down do BẤT THƯỜNG NHIỄM SẮC THỂ (thừa 1 NST 21 - trisomy 21 thuần, thể khảm hoặc chuyển đoạn Robertson), không phải di truyền đa gen. Sẽ ĐÚNG nếu đề hỏi bệnh do bất thường số lượng NST thường.\n- Phương án C (Hội chứng Jacobs - 47,XYY): SAI vì Hội chứng Jacobs do BẤT THƯỜNG SỐ LƯỢNG NST GIỚI TÍNH (thừa 1 NST Y ở nam giới). Sẽ ĐÚNG nếu đề hỏi rối loạn hành vi/hung hãn do bất thường số lượng NST giới tính.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 2 lỗi nghiêm trọng: (1) Lỗi OCR ở phương án A: 'Re°' -> sửa thành 'Rett' (Hội chứng Rett); (2) Lỗi chép nhầm câu dẫn: sinh viên ghi 'Hội chứng tự kỉ nào mà do bị đa gen' nhưng đối chiếu Review Phân hiệu ĐHYHN câu 18, đề gốc chuẩn là 'Bệnh / hội chứng nào sau đây do di truyền đa gen?'. Tâm thần phân liệt không phải là hội chứng tự kỷ mà là một rối loạn tâm thần di truyền đa gen/đa nhân tố. Sau khi hiệu đính câu dẫn và sửa 'Re°' -> 'Rett', đáp án là D. Tâm thần phân liệt.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc bị lỗi OCR 'Re°' (Hội chứng Rett) và chép nhầm câu dẫn thành 'Hội chứng tự kỉ nào mà do bị đa gen' (chuẩn đề ĐHYHN là 'Bệnh/hội chứng nào sau đây do di truyền đa gen?')."
     },
     {
       "id": "q_36",
@@ -803,7 +822,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 36 (Phần I). [Câu 36] Câu 36: Trong chuyển hoá glucid tại não, chất nào dưới đấy tạo năng lượng >50% thay thế glucose",
+      "q": "Câu 36 (Phần I). Trong chuyển hóa năng lượng tại não khi cơ thể nhịn đói kéo dài, chất nào dưới đây có thể tạo >50% năng lượng thay thế cho glucose?",
       "options": [
         "A. Thể cetonic",
         "B. Protein",
@@ -821,16 +840,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 37 (Phần I). [Câu 37] Câu 37: Đặc điểm chuyển hoá glucose của não:",
+      "q": "Câu 37 (Phần I). Đặc điểm nào sau đây ĐÚNG về chuyển hóa glucose của não?",
       "options": [
-        "A. chuyển hoá glucose mạnh",
-        "B. có chuyển hoá kị khí glucose",
-        "C. chuyển hoá phụ thuộc insulin"
+        "A. Não chuyển hóa glucose rất mạnh theo con đường ái khí là chủ yếu",
+        "B. Não chuyển hóa glucose chủ yếu theo con đường kỵ khí",
+        "C. Quá trình vận chuyển glucose vào tế bào não phụ thuộc hoàn toàn vào insulin",
+        "D. Não có lượng dự trữ glycogen rất lớn giúp chịu thiếu đường kéo dài"
       ],
       "correct_idx": 0,
-      "ans": "A. chuyển hoá glucose mạnh",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Hóa sinh và Sinh lý tuần hoàn não ĐHYHN, dù trọng lượng não chỉ chiếm khoảng 2% trọng lượng cơ thể nhưng não có hoạt động CHUYỂN HÓA GLUCOSE RẤT MẠNH: tiêu thụ khoảng 20% tổng...",
-      "exp": "Theo giáo trình Hóa sinh và Sinh lý tuần hoàn não ĐHYHN, dù trọng lượng não chỉ chiếm khoảng 2% trọng lượng cơ thể nhưng não có hoạt động CHUYỂN HÓA GLUCOSE RẤT MẠNH: tiêu thụ khoảng 20% tổng lượng oxy và 20–25% tổng lượng glucose của toàn cơ thể (khoảng 100–120g glucose/ngày), chủ yếu theo con đường oxy hóa ÁI KHÍ hoàn toàn (đường phân + chu trình Krebs + chuỗi hô hấp tế bào) để tạo lượng lớn ATP nuôi bơm Na+/K+-ATPase. Dự trữ glycogen ở não rất ít nên não cực kỳ nhạy cảm với hạ đường huyết và thiếu oxy.\n\n• Phân tích các phương án khác:\n- Phương án B (Có chuyển hóa kị khí glucose): SAI vì ở điều kiện sinh lý bình thường, chuyển hóa glucose tại não gần như hoàn toàn là ÁI KHÍ; con đường đường phân kỵ khí tạo lactat ở não rất thấp và không đủ duy trì sự sống tế bào thần kinh (chỉ xảy ra thoáng qua khi thiếu máu/thiếu oxy bệnh lý gây toan lactic). Sẽ ĐÚNG nếu hỏi đặc điểm chuyển hóa glucose của hồng cầu trưởng thành (không có ty thể) hoặc cơ vân khi vận động gắng sức tối đa.\n- Phương án C (Chuyển hóa phụ thuộc insulin): SAI vì quá trình vận chuyển glucose qua hàng rào máu - não (kênh GLUT1) và vào trong nơron (kênh GLUT3) KHÔNG phụ thuộc insulin. Sẽ ĐÚNG nếu đề hỏi sự vận chuyển glucose vào tế bào cơ vân và mô mỡ (qua kênh GLUT4 phụ thuộc insulin).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án D (thường là 'dự trữ glycogen rất lớn ở não'). Đáp án giữ nguyên là A."
+      "ans": "A. Não chuyển hóa glucose rất mạnh theo con đường ái khí là chủ yếu",
+      "hint": "Gợi ý: Đối chiếu nhu cầu tiêu thụ glucose/oxy của não, kênh vận chuyển GLUT1/GLUT3 và khả năng dự trữ glycogen tại não.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Hóa sinh Y học ĐHYHN, não chỉ chiếm khoảng 2% trọng lượng cơ thể nhưng tiêu thụ khoảng 20% tổng lượng oxy và 20–25% tổng lượng glucose của cơ thể ở trạng thái nghỉ. Não chuyển hóa glucose rất mạnh chủ yếu qua con đường ái khí (đường phân + chu trình Krebs + chuỗi hô hấp tế bào) để tạo lượng lớn ATP cho bơm Na+/K+-ATPase.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Chuyển hóa kỵ khí chỉ tạo 2 ATP/1 phân tử glucose, hoàn toàn không đủ đáp ứng nhu cầu năng lượng khổng lồ của não. B sẽ đúng khi đề hỏi về tế bào hồng cầu trưởng thành (không có ty thể) hoặc cơ vân khi vận động gắng sức tối đa thiếu oxy.\n- C sai: Glucose qua hàng rào máu - não nhờ chất vận chuyển GLUT1 và vào nơron qua GLUT3, hoàn toàn KHÔNG phụ thuộc vào insulin. C sẽ đúng khi đề hỏi về mô cơ vân hoặc mô mỡ (sử dụng GLUT4 phụ thuộc insulin).\n- D sai: Dự trữ glycogen ở não cực kỳ ít (chỉ có một lượng rất nhỏ trong tế bào hình sao), do đó não cực kỳ nhạy cảm với hạ đường huyết. D sẽ đúng khi đề hỏi về gan hoặc cơ vân."
     },
     {
       "id": "q_38",
@@ -859,9 +879,9 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 39 (Phần I). [Câu 39] Câu 39: Chất nào sau đây không có cơ chế tác dụng G-protein ức chế:",
       "options": [
         "A. Nicotin",
-        "B. GMB",
+        "B. GHB (Gamma-Hydroxybutyrate)",
         "C. Opioid",
-        "D. Carbannoid"
+        "D. Cannabinoid"
       ],
       "correct_idx": 0,
       "ans": "A. Nicotin",
@@ -894,15 +914,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 41 (Phần I). [Câu 41] Câu 41: Ấu trùng loại KST nào chỉ kí sinh ở 1 phủ tạng",
+      "q": "Câu 41 (Phần I). Trong các ký sinh trùng sau đây, loài nào có vị trí ký sinh đích đặc hiệu chủ yếu ở MỘT phủ tạng thay vì ký sinh đa phủ tạng?",
       "options": [
-        "A. Sán lá phổi",
-        "B. Sán dây lợn/bò…"
+        "A. Sán lá phổi (Paragonimus westermani)",
+        "B. Ấu trùng sán dây lợn (Cysticercus cellulosae)",
+        "C. Ấu trùng giun đũa chó, mèo (Toxocara spp.)",
+        "D. Ấu trùng giun đầu gai (Gnathostoma spinigerum)"
       ],
       "correct_idx": 0,
-      "ans": "A. Sán lá phổi",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Ký sinh trùng Y học ĐHYHN, ấu trùng sán dây lợn (Cysticercus cellulosae) là điển hình nhất của tình trạng ký sinh ĐA PHỦ TẠNG (xâm nhập qua thành ruột vào tuần hoàn máu và đến...",
-      "exp": "Theo giáo trình Ký sinh trùng Y học ĐHYHN, ấu trùng sán dây lợn (Cysticercus cellulosae) là điển hình nhất của tình trạng ký sinh ĐA PHỦ TẠNG (xâm nhập qua thành ruột vào tuần hoàn máu và đến tạo nang ở rất nhiều cơ quan: cơ vân, mô dưới da, hệ thần kinh trung ương/não, nhãn cầu, cơ tim). Trong khi đó, sán lá phổi (Paragonimus westermani) có cơ quan đích đặc hiệu là PHỔI (tạo ổ nang trong nhu mô phổi, dù một tỷ lệ nhỏ có thể di chuyển lạc chỗ lên não hoặc dưới da). Do đề gốc bị khuyết C và D, trong phạm vi các phương án còn lại (A so với B - sán dây lợn), A là lựa chọn phù hợp hơn (với lưu ý chuyên môn về trường hợp lạc chỗ của sán lá phổi).\n\n• Phân tích các phương án khác:\n- Phương án B (Sán dây lợn/bò): SAI nếu xét ấu trùng sán dây lợn (Cysticercus cellulosae) vì loài này ký sinh ở rất nhiều cơ quan (cơ, não, mắt, dưới da, tim). Phương án 'Sán dây lợn' sẽ ĐÚNG nếu đề hỏi 'Ấu trùng loại KST nào ký sinh ở nhiều cơ quan/phủ tạng nhất (kể cả não, mắt, cơ)?'. Riêng ấu trùng sán dây bò (Cysticercus bovis) không ký sinh gây bệnh ấu trùng ở người.\n- Ghi chú các phương án C, D bị khuyết: Nếu đề gốc có 'Sán lá gan nhỏ (Clonorchis sinensis)' thì đây là loài chỉ ký sinh khu trú tại một cơ quan duy nhất là đường mật trong gan (không lạc chỗ sang phổi hay não), sẽ là đáp án chính xác tuyệt đối.\n\n• Ghi chú hiệu đính:\nĐề gốc bị chép thiếu phương án C, D và gộp chung 'Sán dây lợn/bò…' ở phương án B. Về mặt Ký sinh trùng học ĐHYHN: ấu trùng sán dây lợn (Cysticercus cellulosae) ký sinh ở nhiều phủ tạng (cơ, não, mắt, dưới da); sán lá phổi (Paragonimus westermani) ký sinh chủ yếu ở phổi nhưng vẫn có thể lạc chỗ lên não, gan, dưới da; trong khi sán lá gan nhỏ (Clonorchis sinensis) hay sán dây bò (ấu trùng chỉ ký sinh ở bò, không gây bệnh ấu trùng ở người) có đặc tính riêng. Giữa 2 phương án còn lưu trong đề gốc (A và B), đáp án gần nhất là A. Sán lá phổi (lưu ý nếu đề gốc có C/D là Sán lá gan nhỏ thì Sán lá gan nhỏ mới là loài điển hình nhất chỉ ký sinh ở 1 phủ tạng là đường mật trong gan)."
+      "ans": "A. Sán lá phổi (Paragonimus westermani)",
+      "hint": "Gợi ý: So sánh ký sinh trùng có cơ quan đích chủ yếu tại một tạng (phổi) với các loài gây hội chứng ấu trùng di chuyển hoặc tạo nang đa cơ quan.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ký sinh trùng Y học ĐHYHN, sán lá phổi (Paragonimus westermani) có cơ quan đích đặc hiệu chính là PHỔI (tạo ổ nang trong nhu mô phổi gây ho ra máu màu gỉ sắt; tuy nhiên một tỷ lệ nhỏ vẫn có thể lạc chỗ lên não hoặc dưới da). Trong khi đó, ba loài còn lại đều đặc trưng cho tình trạng ấu trùng ký sinh hoặc di chuyển đa phủ tạng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Ấu trùng sán dây lợn (Cysticercus cellulosae) là điển hình nhất của ký sinh ĐA PHỦ TẠNG (tạo nang ở cơ vân, mô dưới da, não, mắt, cơ tim). B sẽ đúng khi đề hỏi loài ấu trùng tạo nang đa cơ quan thường gây động kinh do nang sán não.\n- C sai: Ấu trùng giun đũa chó/mèo (Toxocara canis/cati) ở người không phát triển thành giun trưởng thành mà gây hội chứng ấu trùng di chuyển nội tạng (gan, phổi, não, mắt). C sẽ đúng khi đề hỏi căn nguyên hội chứng ấu trùng di chuyển nội tạng/nhãn cầu.\n- D sai: Ấu trùng giun đầu gai (Gnathostoma) di chuyển qua nhiều cơ quan gây u cục di chuyển dưới da, tổn thương mắt và viêm não - màng não tăng bạch cầu ái toan. D sẽ đúng khi hỏi ký sinh trùng gây khối u di chuyển dưới da kèm tổn thương thần kinh trung ương.\n- Lưu ý mở rộng: Nếu trong đề thi có phương án 'Sán lá gan nhỏ (Clonorchis sinensis)', loài này chỉ ký sinh khu trú ở một cơ quan duy nhất là đường mật trong gan (không lạc chỗ) nên sẽ là đáp án chính xác nhất."
     },
     {
       "id": "q_42",
@@ -946,15 +968,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 44 (Phần I). [Câu 44] Câu 44: Stress cấp và mạn ảnh hưởng như thế nào \nA. Ảnh hưởng lên cả thể chất và ïnh thần",
+      "q": "Câu 44 (Phần I). Stress cấp tính và stress mạn tính ảnh hưởng đến cơ thể con người như thế nào?",
       "options": [
         "A. Ảnh hưởng lên cả thể chất và tinh thần",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Chỉ ảnh hưởng lên các cơ quan thể chất (tim mạch, tiêu hóa), không ảnh hưởng tinh thần",
+        "C. Chỉ ảnh hưởng lên tâm lý - tinh thần, không gây biến đổi chức năng cơ thể",
+        "D. Chỉ stress mạn tính mới gây ảnh hưởng, còn stress cấp tính không gây biến đổi sinh lý"
       ],
       "correct_idx": 0,
       "ans": "A. Ảnh hưởng lên cả thể chất và tinh thần",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo giáo trình Tâm lý học y học và Sinh lý Stress ĐHYHN, cả stress cấp tính và stress mạn tính đều hoạt hóa hệ thần kinh giao cảm - tủy thượng thận (SAM) và trục hạ đồi - tuyến yên - vỏ...",
-      "exp": "Theo giáo trình Tâm lý học y học và Sinh lý Stress ĐHYHN, cả stress cấp tính và stress mạn tính đều hoạt hóa hệ thần kinh giao cảm - tủy thượng thận (SAM) và trục hạ đồi - tuyến yên - vỏ thượng thận (HPA), gây ra những biến đổi sâu rộng trên CẢ THỂ CHẤT (tăng nhịp tim, tăng huyết áp, rối loạn tiêu hóa/loét dạ dày, suy giảm miễn dịch, tăng đường huyết, đau đầu, căng cơ, rối loạn giấc ngủ) VÀ TINH THẦN (lo âu, căng thẳng, giảm tập trung chú ý, suy giảm trí nhớ, dễ kích thích, trầm cảm, kiệt sức).\n\n• Phân tích các phương án khác:\n- Các phương án nhiễu B, C, D bị khuyết trong đề gốc (chỉ ảnh hưởng thể chất / chỉ ảnh hưởng tinh thần / chỉ stress mạn mới ảnh hưởng): Đều SAI vì cơ thể con người là một chỉnh thể thống nhất tâm - sinh lý; đáp ứng stress cấp gây phản ứng thần kinh - nội tiết và cảm xúc tức thì, còn stress mạn gây tổn hại kéo dài lên cả bệnh lý cơ thể (tâm căn/tim mạch/miễn dịch) và rối loạn tâm thần.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc lỗi OCR ('ïnh thần' -> sửa thành 'tinh thần') và chép thiếu 3 phương án nhiễu B, C, D (thường là: Chỉ ảnh hưởng thể chất; Chỉ ảnh hưởng tinh thần; Không ảnh hưởng gì). Đáp án giữ nguyên là A."
+      "hint": "Gợi ý: Liên hệ tác động đồng thời của trục giao cảm - tủy thượng thận (SAM) và trục HPA lên cơ quan đích lẫn cảm xúc, nhận thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Tâm lý học Y học và bài giảng Stress (Module S2.8 ĐHYHN), cả stress cấp tính lẫn stress mạn tính đều hoạt hóa hệ thần kinh giao cảm - tủy thượng thận (SAM) và trục hạ đồi - tuyến yên - vỏ thượng thận (HPA), tác động sâu rộng lên CẢ THỂ CHẤT (tăng nhịp tim, tăng huyết áp, rối loạn tiêu hóa/loét dạ dày, suy giảm miễn dịch, tăng đường huyết, căng cơ, rối loạn giấc ngủ) VÀ TINH THẦN (lo âu, giảm tập trung, suy giảm trí nhớ, dễ kích thích, trầm cảm, kiệt sức).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Stress luôn đi kèm đáp ứng cảm xúc - nhận thức mạnh mẽ (lo âu, căng thẳng, giảm trí nhớ, trầm cảm) thông qua hệ viền và vỏ não trước trán chứ không chỉ gây triệu chứng cơ thể.\n- C sai: Cơ thể là một chỉnh thể thống nhất tâm - sinh lý; catecholamine và cortisol từ đáp ứng stress trực tiếp gây biến đổi tim mạch, chuyển hóa, miễn dịch và tiêu hóa.\n- D sai: Stress cấp tính gây ra phản ứng 'chiến đấu hay bỏ chạy' tức thì rất mạnh mẽ (nhịp tim nhanh, vã mồ hôi, tăng huyết áp, giãn đồng tử, tăng đường huyết). D chỉ đúng một phần nếu nói rằng tổn thương mạn tính như teo hồi hải mã hay suy giảm miễn dịch kéo dài chủ yếu gặp ở stress mạn tính."
     },
     {
       "id": "q_45",
@@ -980,15 +1004,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 46 (Phần I). [Câu 46] Câu 46: Điều nào đúng về xung động",
+      "q": "Câu 46 (Phần I). Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức, nhận định nào sau đây ĐÚNG về hành vi xung động (impulsivity)?",
       "options": [
-        "A. Hành động thiếu suy tính, không phù hợp với hoàn cảnh",
-        "B. Ưu tiên phần thưởng tức thì"
+        "A. Hành động nhanh chóng, thiếu suy tính, không phù hợp với hoàn cảnh và ít cân nhắc hậu quả",
+        "B. Có xu hướng ưu tiên phần thưởng nhỏ tức thì hơn phần thưởng lớn nhưng trì hoãn",
+        "C. Hành vi lặp đi lặp lại không thể dừng lại nhằm giảm lo âu dù biết rõ có hại",
+        "D. Cả A và B đều đúng"
       ],
-      "correct_idx": 0,
-      "ans": "A. Hành động thiếu suy tính, không phù hợp với hoàn cảnh",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN), XUNG ĐỘNG (impulsivity) được định nghĩa là xu hướng thực hiện các HÀNH ĐỘNG NHANH CHÓNG, THIẾU SUY TÍNH (không có...",
-      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN), XUNG ĐỘNG (impulsivity) được định nghĩa là xu hướng thực hiện các HÀNH ĐỘNG NHANH CHÓNG, THIẾU SUY TÍNH (không có kế hoạch), KHÔNG PHÙ HỢP VỚI HOÀN CẢNH và không cân nhắc đến hậu quả tiêu cực về sau (về mặt thần kinh học liên quan đến sự mất cân bằng giữa vòng thúc đẩy từ thể vân bụng - nhân nằm và sự kiểm soát ức chế kém từ vỏ não trước trán). Do đó, A là phát biểu chuẩn xác nhất định nghĩa về xung động.\n\n• Phân tích các phương án khác:\n- Phương án B (Ưu tiên phần thưởng tức thì): Trên thực tế tâm lý học thần kinh, 'ưu tiên phần thưởng nhỏ tức thì hơn phần thưởng lớn nhưng trì hoãn' (delay discounting) CŨNG là một khía cạnh biểu hiện của tính xung động (xung động lựa chọn - choice impulsivity). Vì đề gốc bị chép thiếu C, D nên không loại trừ đề gốc có đáp án 'Cả A và B đều đúng'. Nếu buộc chọn 1 phương án định nghĩa bao quát nhất về bản chất hành vi xung động thì chọn A, còn B sẽ ĐÚNG khi hỏi về đặc điểm ra quyết định liên quan phần thưởng của người xung động.\n- Ghi chú phân biệt: Nếu phương án C/D bị khuyết mô tả 'Hành vi lặp đi lặp lại không thể dừng lại dù biết có hại nhằm giảm cảm giác khó chịu/lo âu' thì đó là CƯỠNG BỨC (compulsivity - liên quan vòng thể vân lưng - đồi thị - vỏ não trước ổ mắt).\n\n• Ghi chú hiệu đính:\nĐề gốc bị chép thiếu 2 phương án C, D (thường có thể là một phương án mô tả 'cưỡng bức' để gây nhiễu, hoặc phương án 'Cả A và B đều đúng'). Xét riêng 2 phương án hiện có theo bài giảng Vòng tưởng thưởng - Xung động - Cưỡng bức ĐHYHN: cả A và B đều là đặc điểm của xung động (impulsivity), trong đó A là ĐỊNH NGHĨA CỐT LÕI nhất của hành vi xung động (thiếu suy tính, không cân nhắc hậu quả, không phù hợp hoàn cảnh). Cần ưu tiên A (nhưng nếu đề gốc có phương án 'Cả A và B' thì chọn cả hai)."
+      "correct_idx": 3,
+      "ans": "D. Cả A và B đều đúng",
+      "hint": "Gợi ý: Phân biệt bản chất của hành vi xung động (thiếu suy tính, ưa phần thưởng tức thì) với hành vi cưỡng bức (lặp đi lặp lại để giải tỏa khó chịu).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN, theo Stahl), XUNG ĐỘNG (impulsivity) là khuynh hướng hành động nhanh chóng, thiếu suy tính, không phù hợp hoàn cảnh, ít cân nhắc hậu quả tiêu cực (A), đồng thời thể hiện sự thiếu kiên nhẫn trong ra quyết định — luôn ưu tiên phần thưởng nhỏ tức thì thay vì chờ phần thưởng lớn hơn trong tương lai (B, hiện tượng delay discounting). Về thần kinh học, xung động gắn với mất cân bằng giữa vòng thúc đẩy từ thể vân bụng (nhân nằm) và sự kiểm soát ức chế kém từ vỏ não trước trán. Do đó cả A và B đều đúng (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A và B (nếu chọn riêng lẻ): Mỗi ý đều đúng nhưng chưa đầy đủ vì cả hai cùng mô tả đặc trưng cốt lõi của xung động; A sẽ là đáp án duy nhất nếu đề không có phương án 'Cả A và B'.\n- C sai: Mô tả này là định nghĩa của CƯỠNG BỨC (compulsivity — liên quan đến vòng thể vân lưng - đồi thị - vỏ não trước ổ mắt). C sẽ đúng khi đề hỏi định nghĩa hành vi cưỡng bức.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc chỉ giữ lại 2 ý A và B vốn đều đúng về xung động; đã chuẩn hóa đủ 4 phương án (C = cưỡng bức, D = Cả A và B đều đúng) để đảm bảo chính xác tuyệt đối."
     },
     {
       "id": "q_47",
@@ -996,15 +1024,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 47 (Phần I). [Câu 47] Câu 47: Bệnh nhân nam 43 tuổi, xuất hiện đau tai giữa. Liệt nửa mặt. Ramsey Hunt. Hỏi căn nguyên gây bệnh?",
+      "q": "Câu 47 (Phần I). Bệnh nhân nam 43 tuổi xuất hiện đau tai giữa, mụn nước vùng tai và liệt nửa mặt (hội chứng Ramsay Hunt). Căn nguyên gây bệnh là gì?",
       "options": [
-        "A. Varicella Zoster",
-        "B. H. influenzae",
-        "C. S. pneumoniae",
-        "D. N. meningiïdis"
+        "A. Varicella Zoster Virus (VZV)",
+        "B. Haemophilus influenzae",
+        "C. Streptococcus pneumoniae",
+        "D. Neisseria meningitidis"
       ],
       "correct_idx": 0,
-      "ans": "A. Varicella Zoster",
+      "ans": "A. Varicella Zoster Virus (VZV)",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Hội chứng Ramsay Hunt (Zona hạch gối / Herpes zoster oticus) là bệnh lý do sự tái hoạt động của virus thủy đậu - zona (VARICELLA ZOSTER VIRUS - VZV) khu trú tiềm ẩn tại hạch gối của dây thần...",
       "exp": "Hội chứng Ramsay Hunt (Zona hạch gối / Herpes zoster oticus) là bệnh lý do sự tái hoạt động của virus thủy đậu - zona (VARICELLA ZOSTER VIRUS - VZV) khu trú tiềm ẩn tại hạch gối của dây thần kinh mặt (dây VII). Bệnh biểu hiện đặc trưng bởi tam chứng: đau tai dữ dội (đau tai giữa/ống tai ngoài), nổi mụn nước thành chùm ở vùng da ống tai ngoài - vành tai (vùng Ramsay Hunt) và liệt nửa mặt ngoại biên cùng bên (có thể kèm ù tai, nghe kém, chóng mặt nếu lan sang dây VIII).\n\n• Phân tích các phương án khác:\n- Phương án B (H. influenzae), C (S. pneumoniae) và D (N. meningitidis): Đều SAI vì đây là 3 tác nhân VI KHUẨN hàng đầu gây viêm màng não mủ và nhiễm khuẩn đường hô hấp/tai giữa sinh mủ, KHÔNG phải căn nguyên gây hội chứng Ramsay Hunt. Trong đó:\n  + H. influenzae: Sẽ ĐÚNG nếu hỏi vi khuẩn Gram âm nhỏ đa hình thái gây viêm màng não/viêm tai giữa ở trẻ nhỏ chưa tiêm vắc-xin Hib.\n  + S. pneumoniae: Sẽ ĐÚNG nếu hỏi vi khuẩn phổ biến nhất gây viêm tai giữa cấp, viêm phổi và viêm màng não mủ ở người lớn.\n  + N. meningitidis: Sẽ ĐÚNG nếu hỏi song cầu Gram âm gây viêm màng não mủ thành dịch kèm ban xuất huyết hoại tử hình sao.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 2 lỗi chính tả/OCR: 'Ramsey Hunt' -> sửa thành 'Ramsay Hunt' (Hội chứng Ramsay Hunt); phương án D 'N. meningiïdis' -> sửa thành 'N. meningitidis'. Nội dung và đáp án giữ nguyên là A."
     },
@@ -1127,16 +1155,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 54 (Phần I). [Câu 50 - Ý 50.2] 2. Xét nghiệm ïếp theo",
+      "q": "Câu 54 (Phần I). [Case Câu 50 - Ý 2/3] Xét nghiệm tiếp theo cần chỉ định là gì?",
       "options": [
-        "A. ELISA",
-        "B. Xquang ïm phổi",
-        "C. CLVT"
+        "A. Xét nghiệm miễn dịch ELISA (tìm kháng thể đặc hiệu)",
+        "B. Chụp X-quang tim phổi thẳng",
+        "C. Chụp cắt lớp vi tính (CLVT) sọ não",
+        "D. Siêu âm ổ bụng tổng quát"
       ],
       "correct_idx": 0,
-      "ans": "A. ELISA",
-      "hint": "Gợi ý (Dược lý Thần kinh): - Tiểu câu 1 (B. Công thức bạch cầu): Khi bệnh nhân nhi bị viêm màng não nhưng điều trị kháng sinh không đáp ứng, bước đầu tiên đơn giản và thiết yếu là kiểm tra CÔNG THỨC BẠCH CẦU (máu ngoại...",
-      "exp": "- Tiểu câu 1 (B. Công thức bạch cầu): Khi bệnh nhân nhi bị viêm màng não nhưng điều trị kháng sinh không đáp ứng, bước đầu tiên đơn giản và thiết yếu là kiểm tra CÔNG THỨC BẠCH CẦU (máu ngoại vi và tế bào dịch não tủy) để định hướng nhóm căn nguyên: tăng bạch cầu ái toan (Eosinophil) gợi ý mạnh ký sinh trùng (như giun lươn não Angiostrongylus cantonensis, ấu trùng sán); ưu thế lympho gợi ý virus, lao hoặc nấm; ưu thế bạch cầu đa nhân trung tính gợi ý vi khuẩn kháng thuốc.\n- Tiểu câu 2 (A. ELISA): Sau khi công thức bạch cầu gợi ý căn nguyên không phải vi khuẩn thông thường (đặc biệt ký sinh trùng hoặc virus), xét nghiệm đặc hiệu tiếp theo để xác định tác nhân gây bệnh là huyết thanh chẩn đoán miễn dịch ELISA (tìm kháng thể đặc hiệu IgM/IgG kháng ký sinh trùng hoặc virus trong huyết thanh/dịch não tủy).\n- Tiểu câu 3 (B. Điều trị đặc hiệu nguyên nhân): Khi đã xác định rõ căn nguyên gây bệnh (ký sinh trùng, nấm, virus hay lao màng não), nguyên tắc tối ưu là ĐIỀU TRỊ ĐẶC HIỆU THEO NGUYÊN NHÂN (ví dụ: thuốc diệt ký sinh trùng + corticoid, thuốc kháng nấm, thuốc kháng virus acyclovir, hoặc phác đồ chống lao) thay vì chỉ thay đổi kháng sinh theo kinh nghiệm.\n\n• Phân tích các phương án khác:\n- Tiểu câu 1:\n  + A (Xét nghiệm sinh hóa máu): SAI vì sinh hóa máu (điện giải, chức năng gan thận, glucose) chỉ giúp đánh giá toàn trạng và biến chứng, không đặc hiệu bằng công thức bạch cầu để phân loại định hướng căn nguyên nhiễm trùng (vi khuẩn vs virus vs ký sinh trùng).\n- Tiểu câu 2:\n  + B (X-quang tim phổi): SAI vì không trực tiếp xác định căn nguyên viêm màng não (chỉ hỗ trợ tìm tổn thương lao phổi phối hợp nếu nghi lao màng não).\n  + C (CLVT sọ não): SAI vì CLVT sọ não chủ yếu đánh giá biến chứng cấu trúc (phù não, giãn não thất, áp xe não, xuất huyết), không xác định được căn nguyên vi sinh/ký sinh trùng cụ thể như ELISA. Sẽ ĐÚNG nếu bệnh nhân có dấu hiệu thần kinh khu trú hoặc tăng áp lực nội sọ nặng cần loại trừ khối choán chỗ.\n- Tiểu câu 3:\n  + A (Thay đổi kháng sinh): SAI vì bệnh nhân đã không đáp ứng kháng sinh do căn nguyên có thể là ký sinh trùng, virus hoặc nấm (kháng sinh hoàn toàn vô tác dụng). Chỉ ĐÚNG khi đã cấy ra vi khuẩn đa kháng và có kháng sinh đồ mới.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 2 lỗi OCR ('ïếp theo' -> 'tiếp theo', 'ïm phổi' -> 'tim phổi'), chép thiếu nhiều dữ kiện lâm sàng của ca bệnh nhi (đối chiếu Review K117 Đội Máu trang 5 & SVTN trang 11: trẻ sốt, co giật, viêm màng não điều trị kháng sinh không đáp ứng -> nghi ngờ căn nguyên không phải vi khuẩn thông thường như ký sinh trùng [giun lươn não] hoặc virus/nấm) và thiếu phương án C, D ở tiểu câu 1, 3. Dựa trên các lựa chọn hiện có, đáp án chuẩn là 50.1: B, 50.2: A, 50.3: B.",
+      "ans": "A. Xét nghiệm miễn dịch ELISA (tìm kháng thể đặc hiệu)",
+      "hint": "Gợi ý: Đối chiếu xét nghiệm huyết thanh học/dịch não tủy giúp xác định căn nguyên virus hoặc ký sinh trùng khi viêm màng não không đáp ứng kháng sinh.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ bệnh nhi sốt cao, co giật, hội chứng màng não điều trị kháng sinh không đáp ứng (và công thức bạch cầu gợi ý căn nguyên virus hoặc ký sinh trùng như viêm não Nhật Bản, Angiostrongylus...), xét nghiệm miễn dịch ELISA (phát hiện kháng thể IgM/IgG đặc hiệu trong huyết thanh hoặc dịch não tủy) là chỉ định quan trọng tiếp theo giúp xác định căn nguyên gây bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Chụp X-quang tim phổi thẳng chỉ đánh giá tổn thương nhu mô phổi/bóng tim, không chẩn đoán xác định được căn nguyên viêm não - màng não. B sẽ đúng khi nghi ngờ lao phổi kê kèm lao màng não hoặc viêm phổi.\n- C sai: Chụp CLVT sọ não giúp loại trừ khối choán chỗ, tụ máu hoặc tăng áp lực nội sọ nhưng không xác định được trực tiếp tác nhân virus/ký sinh trùng. C sẽ đúng khi có dấu hiệu thần kinh khu trú hoặc nghi ngờ áp xe/xuất huyết não.\n- D sai: Siêu âm ổ bụng không có giá trị chẩn đoán căn nguyên nhiễm trùng hệ thần kinh trung ương. D chỉ đúng khi cần tìm ổ nhiễm trùng nguyên phát trong ổ bụng.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s1_r53"
     },
     {
@@ -1164,20 +1193,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 56 (Phần I). [Câu 51] Câu 51: Bệnh nhân mạch 45 lần/phút, huyết áp 100/60 mmHg. Cơ chế tam chứng Cushing?",
+      "q": "Câu 56 (Phần I). Bệnh nhân tăng áp lực nội sọ nặng có mạch 45 lần/phút, huyết áp tăng cao (190/100 mmHg) và rối loạn nhịp thở (Tam chứng Cushing). Cơ chế sinh lý bệnh chuẩn của hiện tượng này là gì?",
       "options": [
         "A. Ức chế hệ phó giao cảm làm giảm huyết áp và tăng nhịp tim",
         "B. Kích thích hệ giao cảm làm giảm huyết áp và giảm nhịp tim",
-        "C. Kích thích hệ phó giao cảm làm tăng nhịp tim giảm huyết áp",
-        "D. Ức chế hệ phó giao cảm làm tăng huyết áp giảm nhịp tim",
-        "E. [Hiệu đính ĐHYHN] KHÔNG CÓ ĐÁP ÁN CHUẨN TRONG 4 PHƯƠNG ÁN GỐC"
+        "C. Kích thích hệ phó giao cảm làm tăng nhịp tim và giảm huyết áp",
+        "D. Kích thích hệ giao cảm làm tăng huyết áp, từ đó phản xạ qua áp thụ cảm kích thích hệ phó giao cảm (dây X) làm giảm nhịp tim"
       ],
-      "correct_idx": 4,
-      "ans": "E. [Hiệu đính ĐHYHN] KHÔNG CÓ ĐÁP ÁN CHUẨN TRONG 4 PHƯƠNG ÁN GỐC",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Sinh lý bệnh và Triệu chứng học thần kinh ĐHYHN, Tam chứng Cushing (phản xạ Cushing) là phản xạ bù trừ cuối cùng của cơ thể khi tăng áp lực nội sọ (ICP) nặng đe dọa tụt kẹt...",
-      "exp": "Theo giáo trình Sinh lý bệnh và Triệu chứng học thần kinh ĐHYHN, Tam chứng Cushing (phản xạ Cushing) là phản xạ bù trừ cuối cùng của cơ thể khi tăng áp lực nội sọ (ICP) nặng đe dọa tụt kẹt não, diễn tiến qua 3 bước sinh lý bệnh chặt chẽ:\n1. Tăng áp lực nội sọ (ICP) làm giảm áp lực tưới máu não (CPP = MAP - ICP) -> thiếu máu cục bộ trung tâm vận mạch ở hành não -> KÍCH THÍCH MẠNH HỆ THẦN KINH GIAO CẢM -> giải phóng catecholamin gây co mạch ngoại vi mạnh -> TĂNG HUYẾT ÁP (đặc biệt tăng huyết áp tâm thu, hiệu áp rộng) để cố gắng duy trì tưới máu não.\n2. Huyết áp động mạch tăng vọt kích thích mạnh các thụ thể nhận cảm áp suất (baroreceptor) ở xoang cảnh và quai động mạch chủ -> phát xung về hành não -> KÍCH THÍCH HỆ PHÓ GIAO CẢM (dây thần kinh X) -> GIẢM NHỊP TIM (nhịp tim chậm phản xạ, ví dụ mạch 45 lần/phút).\n3. Chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não -> RỐI LOẠN NHỊP THỞ (thở chậm, không đều, nhịp Cheyne-Stokes hoặc ngừng thở).\n\n• Phân tích các phương án khác:\n- Phương án A (Ức chế hệ phó giao cảm làm giảm huyết áp và tăng nhịp tim): SAI hoàn toàn. Ức chế phó giao cảm làm TĂNG nhịp tim (không làm giảm HA), và Tam chứng Cushing gây tăng HA + giảm nhịp tim chứ không phải giảm HA + tăng nhịp tim. (Giảm HA + tăng nhịp tim là biểu hiện của sốc giảm thể tích/mất máu, không phải Cushing).\n- Phương án B (Kích thích hệ giao cảm làm giảm huyết áp và giảm nhịp tim): SAI hoàn toàn về sinh lý hệ thần kinh tự chủ. Kích thích hệ giao cảm làm co mạch TĂNG huyết áp và TĂNG nhịp tim (chứ không bao giờ làm giảm huyết áp).\n- Phương án C (Kích thích hệ phó giao cảm làm tăng nhịp tim giảm huyết áp): SAI hoàn toàn về sinh lý tự chủ. Kích thích hệ phó giao cảm (dây X) làm GIẢM nhịp tim (chứ không làm tăng nhịp tim).\n- Phương án D (Ức chế hệ phó giao cảm làm tăng huyết áp giảm nhịp tim): SAI ở vế cơ chế (ức chế phó giao cảm phải làm TĂNG nhịp tim, không thể làm giảm nhịp tim và không phải cơ chế gây tăng huyết áp trong phản xạ Cushing). Chỉ có vế kết quả ('tăng huyết áp, giảm nhịp tim') là trùng khớp với 2/3 triệu chứng của Tam chứng Cushing, có thể do sinh viên nhớ nhầm câu chữ khi chép lại đề.\n\n• Ghi chú hiệu đính:\nĐỀ GỐC MẮC 2 LỖI NGHIÊM TRỌNG CẦN HIỆU ĐÍNH: (1) Về thông số lâm sàng: Tam chứng Cushing trong tăng áp lực nội sọ (TALNS) gồm TĂNG huyết áp (huyết áp tâm thu tăng cao, hiệu áp rộng), nhịp tim chậm (mạch 45 lần/phút phù hợp) và rối loạn nhịp thở. Thông số 'huyết áp 100/60 mmHg' là huyết áp bình thường thấp/giảm chứ KHÔNG phải tăng huyết áp (nhiều khả năng sinh viên chép nhầm từ 180/100 hay 200/100 mmHg, hoặc bệnh nhân đã rơi vào giai đoạn muộn suy sụp tuần hoàn). (2) Về cả 4 phương án A, B, C, D: TẤT CẢ 4 PHƯƠNG ÁN ĐỀU MÔ TẢ SAI CƠ CHẾ SINH LÝ BỆNH! Cụ thể: không có chuyện 'ức chế phó giao cảm làm giảm nhịp tim' hay 'kích thích giao cảm làm giảm huyết áp'. Cơ chế chuẩn sinh lý bệnh ĐHYHN là: Thiếu máu thân não do TALNS -> KÍCH THÍCH HỆ GIAO CẢM (co mạch ngoại vi mạnh -> TĂNG HUYẾT ÁP) -> kích thích thụ thể áp suất (baroreceptor) -> KÍCH THÍCH HỆ PHÓ GIAO CẢM (dây X -> GIẢM NHỊP TIM). Trong 4 phương án lỗi của đề gốc, không có đáp án đúng hoàn toàn; nếu xét vế kết quả duy nhất khớp Tam chứng Cushing ('tăng huyết áp, giảm nhịp tim') thì phương án D gần nhất nhưng vế cơ chế ('ức chế phó giao cảm') lại hoàn toàn sai.",
+      "correct_idx": 3,
+      "ans": "D. Kích thích hệ giao cảm làm tăng huyết áp, từ đó phản xạ qua áp thụ cảm kích thích hệ phó giao cảm (dây X) làm giảm nhịp tim",
+      "hint": "Gợi ý: Lần theo trình tự sinh lý bệnh: thiếu máu hành não → kích thích giao cảm co mạch tăng HA → kích thích baroreceptor → phản xạ dây X.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý bệnh và Triệu chứng học Thần kinh ĐHYHN, Tam chứng Cushing (phản xạ Cushing) là phản xạ bù trừ cuối cùng khi tăng áp lực nội sọ (ICP) nặng đe dọa tụt kẹt não:\n1. ICP tăng cao làm giảm áp lực tưới máu não (CPP = MAP − ICP) → thiếu máu cục bộ trung tâm vận mạch ở hành não → KÍCH THÍCH MẠNH HỆ GIAO CẢM → co mạch ngoại vi mạnh → TĂNG HUYẾT ÁP (đặc biệt tăng huyết áp tâm thu, hiệu áp rộng).\n2. Huyết áp tăng vọt kích thích mạnh các áp thụ cảm (baroreceptor) ở xoang cảnh và quai động mạch chủ → phản xạ KÍCH THÍCH HỆ PHÓ GIAO CẢM (dây X) → GIẢM NHỊP TIM (mạch chậm 45 lần/phút).\n3. Chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não → RỐI LOẠN NHỊP THỞ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Ức chế phó giao cảm làm TĂNG nhịp tim (không làm giảm HA), còn giảm HA + tăng nhịp tim là biểu hiện của sốc giảm thể tích/mất máu, ngược hoàn toàn với Cushing.\n- B sai: Kích thích hệ giao cảm luôn gây co mạch TĂNG huyết áp và TĂNG nhịp tim, không bao giờ trực tiếp làm giảm huyết áp.\n- C sai: Kích thích hệ phó giao cảm (dây X) làm GIẢM nhịp tim chứ không bao giờ làm tăng nhịp tim.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Đề review gốc mắc 2 lỗi nghiêm trọng: chép nhầm huyết áp '100/60 mmHg' (Tam chứng Cushing đặc trưng bởi TĂNG huyết áp) và chép sai cơ chế ở phương án D thành 'Ức chế hệ phó giao cảm làm tăng huyết áp giảm nhịp tim'. Đã hiệu đính đúng chuẩn Sinh lý bệnh ĐHYHN.",
       "is_trap": true,
-      "trap_note": "ĐỀ GỐC MẮC 2 LỖI NGHIÊM TRỌNG CẦN HIỆU ĐÍNH: (1) Về thông số lâm sàng: Tam chứng Cushing trong tăng áp lực nội sọ (TALNS) gồm TĂNG huyết áp (huyết áp tâm thu tăng cao, hiệu áp rộng), nhịp tim chậm (mạch 45 lần/phút phù hợp) và rối loạn nhịp thở. Thông số 'huyết áp 100/60..."
+      "trap_note": "Đề review gốc chép sai huyết áp (100/60 mmHg) và sai hoàn toàn cơ chế ở cả 4 phương án A–D; đã chuẩn hóa đúng cơ chế Tam chứng Cushing (kích thích giao cảm tăng HA → phản xạ phó giao cảm dây X giảm nhịp tim)."
     },
     {
       "id": "q_57",
@@ -1185,16 +1213,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 57 (Phần I). [Câu 52 - Ý 52.1] 1: Đường dẫn truyền nào bị tổn thương",
+      "q": "Câu 57 (Phần I). [Case Câu 52 - Ý 1/3] Bệnh nhân liệt vận động nửa người phải kèm Babinski (+) bên phải và mất cảm giác đau - nhiệt bên trái từ mức C4 trở xuống (hội chứng Brown-Séquard bên phải). Đường dẫn truyền vận động nào sau đây bị tổn thương trực tiếp gây triệu chứng liệt nửa người phải?",
       "options": [
-        "A. Bó tủy-đồi thị bên (trái)",
-        "B. Bó vỏ tủy (phải)",
-        "C. Bó tủy-ïểu não sau (phải/trái…)"
+        "A. Bó tủy - đồi thị bên (bên trái)",
+        "B. Bó vỏ - tủy bên (bên phải)",
+        "C. Bó tủy - tiểu não sau (bên phải)",
+        "D. Bó tủy - đồi thị trước (bên phải)"
       ],
       "correct_idx": 1,
-      "ans": "B. Bó vỏ tủy (phải)",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Hiệu đính bệnh cảnh (Hội chứng Brown-Séquard - tổn thương nửa tủy bên PHẢI ngang mức C4): Dưới mức C4, bệnh nhân sẽ có tam chứng kinh điển:   (1) Liệt trung ương nửa người CÙNG BÊN (bên...",
-      "exp": "- Hiệu đính bệnh cảnh (Hội chứng Brown-Séquard - tổn thương nửa tủy bên PHẢI ngang mức C4): Dưới mức C4, bệnh nhân sẽ có tam chứng kinh điển:\n  (1) Liệt trung ương nửa người CÙNG BÊN (bên PHẢI), Babinski phải (+) do tổn thương BÓ VỎ - TỦY BÊN PHẢI (đã bắt chéo ở hành não trên mức tổn thương).\n  (2) Mất cảm giác sâu/bản thể có ý thức CÙNG BÊN (bên PHẢI — sửa lại so với lỗi 'bên trái' của đề gốc) do tổn thương CỘT SAU (bó thon, bó chêm) BÊN PHẢI (chưa bắt chéo).\n  (3) Mất cảm giác đau - nhiệt ĐỐI BÊN (bên TRÁI) do tổn thương BÓ TỦY - ĐỒI THỊ BÊN PHẢI (vì các sợi đau - nhiệt từ nửa trái cơ thể đã bắt chéo ngay tại mép trắng trước tủy sống sang đi lên ở thừng bên PHẢI).\n- Tiểu câu 1 (B. Bó vỏ tủy phải): ĐÚNG vì bó vỏ - tủy bên phải nằm ở thừng bên của nửa tủy phải, tổn thương trực tiếp gây mất vận động nửa người phải và dấu hiệu Babinski phải (+).\n- Tiểu câu 2 (A. Tủy sống): ĐÚNG vì sự phân ly cảm giác - vận động theo kiểu giao bên kèm ranh giới rối loạn cảm giác rõ rệt ngang mức khoanh tủy C4 (kèm không có liệt dây thần kinh sọ) khẳng định định khu tổn thương tại TỦY SỐNG (nửa tủy cổ C4 bên phải).\n- Tiểu câu 3 (A. MRI): ĐÚNG vì Cộng hưởng từ (MRI) cột sống cổ là phương pháp chẩn đoán hình ảnh tiêu chuẩn vàng đánh giá nhu mô tủy sống, xác định nguyên nhân chèn ép nửa tủy (u tủy, thoát vị đĩa đệm, tụ máu, viêm tủy cắt ngang không hoàn toàn).\n\n• Phân tích các phương án khác:\n- Tiểu câu 1:\n  + A (Bó tủy-đồi thị bên trái): SAI về bên giải phẫu! Tổn thương gây mất cảm giác đau - nhiệt nửa người TRÁI phải là tổn thương BÓ TỦY - ĐỒI THỊ BÊN PHẢI (nơi chứa các sợi đã bắt chéo từ nửa trái sang). Sẽ ĐÚNG nếu phương án ghi 'Bó tủy-đồi thị bên (phải)' hoặc bệnh nhân bị mất cảm giác đau - nhiệt bên phải.\n  + C (Bó tủy-tiểu não sau): SAI vì bó tủy - tiểu não sau dẫn truyền cảm giác sâu không ý thức về tiểu não (tổn thương gây thất điều/mất điều hòa), không giải thích được triệu chứng liệt vận động nửa người phải và Babinski (+) của bệnh nhân.\n- Tiểu câu 2:\n  + B (Hành não): SAI vì tổn thương hành não không có ranh giới cảm giác khoanh tủy C4 và sẽ kèm triệu chứng tổn thương các dây thần kinh sọ thấp (IX, X, XI, XII) hoặc hội chứng Wallenberg/Dejerine.\n- Tiểu câu 3:\n  + B (CT) và C (X-quang): SAI vì CT và X-quang chỉ đánh giá tốt cấu trúc xương cột sống (gãy, trượt đốt sống), không quan sát rõ nhu mô tủy sống và rễ thần kinh bằng MRI. Sẽ ĐÚNG nếu ưu tiên đánh giá chấn thương gãy xương cột sống cấp tính.\n\n• Ghi chú hiệu đính:\nĐỀ GỐC CÓ MÂU THUẪN GIẢI PHẪU NGHIÊM TRỌNG Ở PHẦN MÔ TẢ CẢM GIÁC BẢN THỂ! Bệnh nhân có mất vận động nửa người bên PHẢI, Babinski PHẢI (+), mất cảm giác đau - nhiệt bên TRÁI, ranh giới rối loạn cảm giác ở C4 -> đây là bệnh cảnh kinh điển của HỘI CHỨNG BROWN-SÉQUARD (tổn thương nửa tủy sống bên PHẢI ngang mức C4). Tuy nhiên, đề lại chép 'cảm giác bản thể mất bên trái' -> SAI GIẢI PHẪU! Theo đường dẫn truyền tủy sống, cảm giác bản thể (cảm giác sâu có ý thức) đi trong cột sau (bó thon, bó chêm) chạy THẲNG CÙNG BÊN lên tận hành não mới bắt chéo; do đó tổn thương nửa tủy PHẢI bắt buộc gây MẤT CẢM GIÁC BẢN THỂ BÊN PHẢI (cùng bên với liệt vận động), không thể mất bên trái. Ngoài ra tiểu câu 1 có lỗi OCR 'tủy-ïểu não' -> 'tủy-tiểu não' và thiếu phương án D ở tiểu câu 1, 2, 3. Sau khi hiệu đính chuẩn Hội chứng Brown-Séquard nửa tủy phải mức C4, đáp án của 3 tiểu câu là: 52.1: B, 52.2: A, 52.3: A.",
+      "ans": "B. Bó vỏ - tủy bên (bên phải)",
+      "hint": "Gợi ý: Xác định bó vận động chính nằm ở thừng trắng bên tủy sống đã bắt chéo tại hành não.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBó vỏ - tủy bên (bó tháp chéo) đã bắt chéo 85–90% tại phần dưới hành não rồi đi xuống trong thừng trắng bên tủy sống để chi phối vận động chủ động cho nửa người cùng bên. Do đó, tổn thương nửa tủy cổ bên PHẢI (C4) làm tổn thương BÓ VỎ - TỦY BÊN PHẢI gây liệt vận động kiểu trung ương (tăng trương lực cơ, tăng phản xạ, Babinski +) ở nửa người PHẢI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Bó tủy - đồi thị bên (bên phải bị tổn thương, không phải bên trái) dẫn truyền cảm giác đau - nhiệt đối bên (từ bên trái đi sang phải rồi lên não). A sẽ đúng nếu bệnh nhân mất cảm giác đau - nhiệt ở bên phải (do tổn thương nửa tủy trái).\n- C sai: Bó tủy - tiểu não sau dẫn truyền cảm giác sâu không ý thức (trương lực cơ, phối hợp động tác) từ chi dưới về tiểu não cùng bên, không gây liệt vận động tháp có Babinski (+). C sẽ đúng nếu hỏi đường dẫn truyền cảm giác sâu không ý thức đi qua cuống tiểu não dưới.\n- D sai: Bó tủy - đồi thị trước dẫn truyền cảm giác xúc giác thô sơ và áp lực nhẹ, không phải đường vận động chủ động. D sẽ đúng khi đề hỏi đường dẫn truyền xúc giác thô sơ.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s1_r55",
       "is_trap": true,
       "trap_note": "ĐỀ GỐC CÓ MÂU THUẪN GIẢI PHẪU NGHIÊM TRỌNG Ở PHẦN MÔ TẢ CẢM GIÁC BẢN THỂ! Bệnh nhân có mất vận động nửa người bên PHẢI, Babinski PHẢI (+), mất cảm giác đau - nhiệt bên TRÁI, ranh giới rối loạn cảm giác ở C4 -> đây là bệnh cảnh kinh điển của HỘI CHỨNG BROWN-SÉQUARD (tổn thương..."
@@ -1266,17 +1295,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 61 (Phần I). [Câu 53 - Ý 53.2] 2: Bệnh nhân bị tổn thương động mạch nào\n[MÔ TẢ HÌNH ẢNH MRI KÈM THEO]: Phim MRI sọ não lát cắt ngang (Axial FLAIR). Hình ảnh cho thấy vùng TĂNG TÍN HIỆU (trắng sáng) rất rộng ở bán cầu đại não bên trái (bên phải phim), chiếm vùng vỏ và dưới vỏ thùy trán - đỉnh - thái dương - chẩm ngoài (diện cấp máu rộng của ĐM não giữa trái; vùng nhân bèo/bao trong sâu tương đối còn bảo tồn hoặc chỉ sát bờ ngoài, và ghi chú review nói không có chấm tổn thương chất trắng quanh não thất bên phải như ảnh minh họa).",
+      "q": "Câu 61 (Phần I). [Case Câu 53 - Ý 2/2] Trên phim MRI sọ não lát cắt ngang (Axial FLAIR) thấy vùng tăng tín hiệu rộng chiếm toàn bộ vùng vỏ và chất trắng dưới vỏ mặt ngoài thùy trán - đỉnh - thái dương - chẩm ngoài bên trái (vùng nhân bèo và bao trong sâu tương đối còn bảo tồn). Tổn thương này phù hợp nhất với diện cấp máu của động mạch nào?",
       "options": [
         "A. Nhánh nông động mạch não giữa",
-        "B. Nhánh nông và sâu động mạch não giữa",
-        "C. Nhánh sâu động não giữa (câu này đề sai chính tả nên chắc không phải đáp án)",
-        "D. Nhánh nông trên của động mạch não giữa bên trái. (câu này có cả chấm câu nên chắc là đáp án)"
+        "B. Nhánh nông và nhánh sâu động mạch não giữa",
+        "C. Nhánh sâu động mạch não giữa",
+        "D. Nhánh nông trên động mạch não giữa bên trái"
       ],
       "correct_idx": 0,
       "ans": "A. Nhánh nông động mạch não giữa",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Tiểu câu 1 (A. Tăng tín hiệu bán cầu não trái): Trên phim MRI sọ não lát cắt ngang (Axial FLAIR), theo quy ước chuẩn đọc phim y khoa, bên phải của ảnh tương ứng với BÁN CẦU NÃO TRÁI của...",
-      "exp": "- Tiểu câu 1 (A. Tăng tín hiệu bán cầu não trái): Trên phim MRI sọ não lát cắt ngang (Axial FLAIR), theo quy ước chuẩn đọc phim y khoa, bên phải của ảnh tương ứng với BÁN CẦU NÃO TRÁI của bệnh nhân. Vùng tổn thương có màu trắng sáng rõ rệt, trên cộng hưởng từ gọi là TĂNG TÍN HIỆU -> 'Tăng tín hiệu bán cầu não trái'.\n- Tiểu câu 2 (A. Nhánh nông động mạch não giữa): Nhìn trực tiếp trên phim MRI đính kèm, vùng tăng tín hiệu chiếm toàn bộ vùng vỏ và chất trắng dưới vỏ mặt ngoài bán cầu trái (trải dài từ thùy trán, thùy đỉnh, thùy thái dương ra tới sát vùng chẩm ngoài — bao gồm cả diện cấp máu của nhánh nông trên và nhánh nông dưới ĐM não giữa), trong khi cấu trúc sâu ở trung tâm (vùng nhân bèo, bao trong sát thành ngoài não thất bên) vẫn còn xám đậm, tương đối bảo tồn. Do đó mạch máu tổn thương phù hợp nhất với hình ảnh này là NHÁNH NÔNG ĐỘNG MẠCH NÃO GIỮA (A).\n\n• Phân tích các phương án khác:\n- Tiểu câu 1:\n  + B (Giảm tín hiệu bán cầu não trái): SAI vì vùng nhồi máu trên xung FLAIR có màu trắng sáng (tăng tín hiệu). Sẽ ĐÚNG nếu dùng chuỗi xung T1W hoặc bản đồ ADC.\n  + C (Tăng tỉ trọng) và D (Giảm tỉ trọng): SAI hoàn toàn thuật ngữ vì 'tỉ trọng' chỉ dùng cho phim CLVT (CT), không dùng cho MRI (nhồi máu não trên CT sẽ là giảm tỉ trọng).\n- Tiểu câu 2:\n  + B (Nhánh nông và sâu động mạch não giữa): SAI với hình minh họa này vì vùng nhân bèo/nhân đuôi sâu (do các nhánh bèo-vân sâu cấp máu) không bị tăng tín hiệu đồng nhất như vùng vỏ ngoài. Sẽ ĐÚNG khi thấy tăng tín hiệu lan kín vào cả nhân bèo, đầu nhân đuôi và bao trong (tắc đoạn gần M1).\n  + C (Nhánh sâu động mạch não giữa): SAI vì tổn thương nhánh sâu đơn thuần chỉ tạo ổ nhồi máu nhỏ sâu ở nhân bèo, đầu nhân đuôi hoặc bao trong (nhồi máu ổ khuyết/dưới vỏ), không lan rộng ra toàn bộ vỏ não mặt ngoài.\n  + D (Nhánh nông trên của động mạch não giữa bên trái): Không nên dựa vào mẹo 'có dấu chấm câu' của sinh viên; về mặt hình ảnh học, nhánh nông trên ĐM não giữa chỉ cấp máu cho phần vỏ não thùy TRÁN và phần trước thùy ĐỈNH (vùng vận động và vùng Broca), trong khi hình đính kèm tổn thương lan rất rộng ra cả phía sau (thùy thái dương - đỉnh sau). D chỉ ĐÚNG nếu phim thi thật chỉ có vùng tăng tín hiệu khu trú ở nửa trước (thùy trán - hồi trước trung tâm) bán cầu trái.\n\n• Ghi chú hiệu đính:\nCó sự chưa khớp nhẹ giữa triệu chứng chép ngắn gọn ở câu dẫn ('yếu liệt dần chi dưới' — thường gợi ý ĐM não trước hoặc bệnh lý tủy sống) với hình ảnh MRI sọ não đính kèm (vùng nhồi máu cực rộng ở mặt ngoài bán cầu trái thuộc ĐM não giữa trái, lâm sàng thường gây liệt nửa người phải ưu thế tay-mặt và thất ngôn). Ngoài ra, ở tiểu câu 2 sinh viên có ghi chú suy đoán mẹo trắc nghiệm ở C và D. Dựa chặt vào hình MRI Axial FLAIR đính kèm (tăng tín hiệu rộng toàn bộ vùng vỏ - dưới vỏ mặt ngoài thùy trán - đỉnh - thái dương - chẩm ngoài bên trái, nhưng vùng nhân xám sâu/nhân bèo tương đối còn bảo tồn): đáp án chuẩn xác nhất là 53.1: A và 53.2: A (có phân tích rõ điều kiện cho B và D).",
+      "hint": "Gợi ý: Đối chiếu vùng vỏ - dưới vỏ mặt ngoài bán cầu đại não (nhánh nông) với vùng nhân xám sâu/bao trong (nhánh sâu bèo - vân) của động mạch não giữa.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên phim MRI Axial FLAIR, vùng tăng tín hiệu trải rộng toàn bộ vỏ não và chất trắng dưới vỏ mặt ngoài bán cầu trái (từ thùy trán, đỉnh, thái dương ra sát vùng chẩm ngoài — bao gồm cả diện cấp máu của nhánh nông trên và nhánh nông dưới ĐM não giữa), trong khi các cấu trúc nhân xám trung ương sâu (nhân bèo, đầu nhân đuôi, bao trong) còn tương đối bảo tồn. Do đó, mạch máu tổn thương phù hợp nhất là NHÁNH NÔNG ĐỘNG MẠCH NÃO GIỮA (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Vùng nhân bèo và bao trong sâu (do nhánh sâu bèo - vân cấp máu) còn tương đối bảo tồn trên phim. B sẽ đúng nếu vùng tăng tín hiệu lan kín vào cả nhân bèo, nhân đuôi và bao trong (tắc đoạn gốc M1).\n- C sai: Tổn thương nhánh sâu đơn thuần chỉ tạo ổ nhồi máu nhỏ sâu (nhồi máu ổ khuyết) khu trú ở nhân bèo, đầu nhân đuôi hoặc bao trong, không lan rộng ra vỏ não mặt ngoài. C sẽ đúng khi phim chỉ thấy ổ nhỏ tại vùng nhân nền - bao trong.\n- D sai: Nhánh nông trên ĐM não giữa chỉ cấp máu cho phần vỏ não thùy trán và phần trước thùy đỉnh, không lan rộng ra phía sau thùy thái dương - đỉnh sau như mô tả. D chỉ đúng nếu tổn thương khu trú ở nửa trước mặt ngoài bán cầu trái.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s1_r56"
     },
     {
@@ -1303,17 +1332,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 63 (Phần I). [Câu 55 - Ý 55.1] 1: Các bước cần làm",
+      "q": "Câu 63 (Phần I). [Case Câu 55 - Ý 1/3] Khi tiếp nhận một gia đình đưa con đến khám nghi ngờ hội chứng Down, trình tự các bước cần thực hiện trong quy trình khám và tư vấn di truyền là gì?",
       "options": [
-        "A. Hỏi tiền sử, lập phả hệ, khám lâm sàng, xét nghiệm cận lâm sàng (chỉ có đáp án này là xét nghiệm nằm cuối)",
-        "B. Hỏi tiền sử, khám lâm sàng, lập phả hệ, tư vấn",
-        "C. Hỏi tiền sử, lập phả hệ, khám lâm sàng, tư vấn",
-        "D. Hỏi tiền sử, xét nghiệm, lập phả hệ, khám lâm sàng"
+        "A. Hỏi tiền sử, lập phả hệ, khám lâm sàng, chỉ định xét nghiệm cận lâm sàng",
+        "B. Hỏi tiền sử, khám lâm sàng, lập phả hệ, tư vấn ngay không cần xét nghiệm",
+        "C. Hỏi tiền sử, lập phả hệ, khám lâm sàng, tư vấn ngay không cần xét nghiệm",
+        "D. Hỏi tiền sử, chỉ định xét nghiệm, lập phả hệ, khám lâm sàng"
       ],
       "correct_idx": 0,
-      "ans": "A. Hỏi tiền sử, lập phả hệ, khám lâm sàng, xét nghiệm cận lâm sàng (chỉ có đáp án này là xét nghiệm nằm cuối)",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): - Tiểu câu 1 (A): Theo quy trình chuẩn của tư vấn và thăm khám di truyền y học ĐHYHN, thứ tự logic bắt buộc là: (1) Hỏi tiền sử bản thân và gia đình (bệnh sử) -> (2) Lập sơ đồ phả hệ -> (3)...",
-      "exp": "- Tiểu câu 1 (A): Theo quy trình chuẩn của tư vấn và thăm khám di truyền y học ĐHYHN, thứ tự logic bắt buộc là: (1) Hỏi tiền sử bản thân và gia đình (bệnh sử) -> (2) Lập sơ đồ phả hệ -> (3) Khám lâm sàng phát hiện các đặc điểm hình thái/kiểu hình -> (4) Chỉ định xét nghiệm cận lâm sàng phù hợp để khẳng định chẩn đoán (sau đó mới tiến hành bước tư vấn di truyền).\n- Tiểu câu 2 (C. Xét nghiệm Tế bào học): Hội chứng Down là bệnh lý bất thường số lượng hoặc cấu trúc nhiễm sắc thể (thừa 1 NST 21: trisomy 21 thuần, thể khảm hoặc chuyển đoạn Robertson 14/21, 21/21). Xét nghiệm tiêu chuẩn vàng đầu tay là XÉT NGHIỆM DI TRUYỀN TẾ BÀO HỌC (lập công thức nhiễm sắc thể / NST đồ - Karyotype) vì không chỉ chẩn đoán xác định hội chứng Down mà còn phân biệt được thể trisomy 21 tự do (tỷ lệ tái mắc thấp) với thể chuyển đoạn (nguy cơ tái mắc rất cao nếu di truyền từ bố/mẹ).\n- Tiểu câu 3 (B. Bố mẹ đi xét nghiệm): Khi kết quả NST đồ của trẻ là DOWN CHUYỂN ĐOẠN (ví dụ chuyển đoạn Robertson 14/21 hoặc 21/21), khoảng 1/3–1/2 trường hợp là di truyền từ bố hoặc mẹ mang chuyển đoạn cân bằng (kiểu hình hoàn toàn bình thường nhưng sinh con có nguy cơ mắc Down rất cao, từ 10–15% hoặc tới 100% nếu là chuyển đoạn 21/21). Do đó bước bắt buộc tiếp theo là làm xét nghiệm NST đồ cho CẢ BỐ VÀ MẸ để xác định nguồn gốc chuyển đoạn và tư vấn nguy cơ sinh sản/chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- Tiểu câu 1:\n  + B, C: SAI vì thiếu bước xét nghiệm cận lâm sàng khẳng định chẩn đoán di truyền trước khi tư vấn.\n  + D: SAI vì chỉ định xét nghiệm trước khi lập phả hệ và khám lâm sàng là ngược quy trình y khoa.\n- Tiểu câu 2:\n  + A (FISH): SAI làm xét nghiệm đầu tay duy nhất vì kỹ thuật lai huỳnh quang tại chỗ (FISH) đếm nhanh số bản sao NST 21 nhưng KHÔNG phát hiện được cấu trúc chuyển đoạn Robertson (như 14/21) như NST đồ. Sẽ ĐÚNG nếu cần sàng lọc/chẩn đoán nhanh trisomy 21 trước sinh từ dịch ối.\n  + B (Gen-tế bào): Không phải thuật ngữ phân loại chuẩn trong giáo trình ĐHYHN.\n  + D (Xét nghiệm sinh học phân tử): SAI vì Down là bất thường cấp độ NST, không phải đột biến điểm đơn gen cần giải trình tự/PCR làm bước đầu. Sẽ ĐÚNG nếu chẩn đoán bệnh đơn gen (Thalassemia, loạn dưỡng cơ Duchenne, Rett...).\n- Tiểu câu 3:\n  + A (Tư vấn bố mẹ): SAI vì chưa đủ; không thể tính chính xác nguy cơ tái mắc để tư vấn nếu chưa xét nghiệm NST của bố mẹ xem đây là chuyển đoạn mới phát sinh (de novo) hay di truyền từ bố/mẹ.\n  + C (Cả nhà đi xét nghiệm) và D (Cả ba đời đi xét nghiệm): SAI vì quá rộng và không cần thiết ở bước đầu; chỉ mở rộng xét nghiệm sang anh chị em/họ hàng khi đã xác định được bố hoặc mẹ thực sự mang chuyển đoạn cân bằng.\n\n• Ghi chú hiệu đính:\nĐề gốc có ghi chú của sinh viên ở tiểu câu 1. Ở tiểu câu 2, phương án B ghi 'Gen-tế bào' là cách nhớ không chuẩn thuật ngữ (chuẩn giáo trình Di truyền Y học ĐHYHN là 'Xét nghiệm di truyền tế bào học' / 'Nhiễm sắc thể đồ - Karyotype'). Cả 3 tiểu câu đều rõ ý và bám sát bài giảng Di truyền Y học ĐHYHN.",
+      "ans": "A. Hỏi tiền sử, lập phả hệ, khám lâm sàng, chỉ định xét nghiệm cận lâm sàng",
+      "hint": "Gợi ý: Xác định vị trí hợp lý của bước chỉ định xét nghiệm cận lâm sàng trong quy trình khám và tư vấn di truyền lâm sàng.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo quy trình chuẩn của thăm khám và tư vấn di truyền y học ĐHYHN, trình tự logic bắt buộc là: (1) Hỏi tiền sử bản thân và gia đình → (2) Lập sơ đồ phả hệ → (3) Khám lâm sàng phát hiện các đặc điểm hình thái/kiểu hình → (4) Chỉ định xét nghiệm cận lâm sàng phù hợp để khẳng định chẩn đoán (sau khi có kết quả mới tiến hành bước tư vấn di truyền).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B và C sai: Thiếu bước xét nghiệm cận lâm sàng (NST đồ) khẳng định chẩn đoán xác định và phân loại thể bệnh (ba 21 tự do vs chuyển đoạn) trước khi tư vấn nguy cơ tái phát.\n- D sai: Đặt bước chỉ định xét nghiệm lên trước khi lập phả hệ và thăm khám lâm sàng là ngược quy trình y khoa, dễ chỉ định xét nghiệm sai đích hoặc tốn kém không cần thiết.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s1_r58"
     },
     {
@@ -1416,16 +1445,16 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: ISSR K119",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 69 (Phần I). [Câu 58] Câu 58: Khám cảm giác sâu có thể thực hiện bằng cách: (đáp án không hoàn toàn như vậy nhưng ý là có 1 cái đau 1 nhiệt 1 xúc giác 1 rung)",
+      "q": "Câu 69 (Phần I). Khám cảm giác sâu có ý thức (cảm giác rung) trên lâm sàng được thực hiện bằng cách nào sau đây?",
       "options": [
-        "A. Sử dụng âm thoa đặt ở vị trí …",
+        "A. Sử dụng âm thoa (128 Hz) đặt lên các mốc xương lồi (mắt cá chân, mỏm trâm quay, xương bánh chè)",
         "B. Dùng tăm bông quẹt nhẹ vào vùng da người bệnh",
-        "C. Dùng kim đầu tù châm nhẹ",
-        "D. Thử ống đựng nước nóng lạnh lần lượt đặt trên da"
+        "C. Dùng kim đầu tù châm nhẹ vào da",
+        "D. Dùng hai ống nghiệm đựng nước nóng và nước lạnh lần lượt đặt lên da"
       ],
       "correct_idx": 0,
-      "ans": "A. Sử dụng âm thoa đặt ở vị trí …",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Triệu chứng học thần kinh và Sinh lý cảm giác ĐHYHN, cảm giác sâu có ý thức (cảm giác bản thể, dẫn truyền theo cột sau tủy sống - bó thon và bó chêm) gồm: cảm giác vị trí tư...",
+      "ans": "A. Sử dụng âm thoa (128 Hz) đặt lên các mốc xương lồi (mắt cá chân, mỏm trâm quay, xương bánh chè)",
+      "hint": "Gợi ý: Phân biệt dụng cụ khám cảm giác rung xương (cảm giác sâu cột sau) với dụng cụ khám xúc giác nông, đau và nhiệt.",
       "exp": "Theo giáo trình Triệu chứng học thần kinh và Sinh lý cảm giác ĐHYHN, cảm giác sâu có ý thức (cảm giác bản thể, dẫn truyền theo cột sau tủy sống - bó thon và bó chêm) gồm: cảm giác vị trí tư thế khớp trong không gian, cảm giác áp lực sâu và CẢM GIÁC RUNG XƯƠNG. Để khám cảm giác rung, bác sĩ gõ âm thoa (tần số 128 Hz) rồi đặt đế âm thoa lên các mốc xương lồi nằm sát da (mắt cá trong/ngoài, mào chày, mỏm trâm quay, đốt ngón chân cái) và đánh giá khả năng cảm nhận rung cũng như thời gian cảm nhận rung của người bệnh.\n\n• Phân tích các phương án khác:\n- Phương án B (Dùng tăm bông quẹt nhẹ vào vùng da người bệnh): SAI vì đây là cách khám cảm giác XÚC GIÁC NÔNG (sờ thô/sờ tinh bề mặt da), thuộc hệ cảm giác nông. Sẽ ĐÚNG nếu đề hỏi cách khám cảm giác sờ nông.\n- Phương án C (Dùng kim đầu tù châm nhẹ): SAI vì đây là cách khám cảm giác ĐAU NÔNG (dẫn truyền qua bó tủy - đồi thị bên), thuộc cảm giác nông. Sẽ ĐÚNG nếu đề hỏi cách khám cảm giác đau.\n- Phương án D (Thử ống đựng nước nóng lạnh lần lượt đặt trên da): SAI vì đây là cách khám cảm giác NHIỆT (nóng - lạnh, dẫn truyền qua bó tủy - đồi thị bên), thuộc cảm giác nông. Sẽ ĐÚNG nếu đề hỏi cách khám cảm giác nhiệt.\n\n• Ghi chú hiệu đính:\nĐề gốc chép thiếu cụm từ vị trí đặt âm thoa ở phương án A ('đặt ở vị trí…' -> chuẩn là 'đặt ở các mốc xương lồi như mắt cá chân, mỏm trâm quay, xương bánh chè') và có ghi chú ngắn của sinh viên. Đáp án giữ nguyên là A."
     },
     {
@@ -1455,12 +1484,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 71 (Phần II). [STT 1] Phân loại cảm giác nông và cảm giác sâu dựa trên, TRỪ ?",
       "options": [
         "A. Tính đặc hiệu của receptor",
-        "B. Tính chất hóa học(đáp án)",
+        "B. Tính chất hóa học",
         "C. Vị trí receptor",
-        "D. tính chất hệ thống dẫn truyền cảm giác"
+        "D. Tính chất hệ thống dẫn truyền cảm giác"
       ],
       "correct_idx": 1,
-      "ans": "B. Tính chất hóa học(đáp án)",
+      "ans": "B. Tính chất hóa học",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Sinh lý học Đại học Y Hà Nội (bài Sinh lý cảm giác thân thể), cảm giác thân thể (cảm giác nông và cảm giác sâu) được phân loại dựa trên 3 tiêu chí chính: (1) Vị trí giải phẫu...",
       "exp": "Theo giáo trình Sinh lý học Đại học Y Hà Nội (bài Sinh lý cảm giác thân thể), cảm giác thân thể (cảm giác nông và cảm giác sâu) được phân loại dựa trên 3 tiêu chí chính: (1) Vị trí giải phẫu của receptor (receptor nằm nông ở da, niêm mạc cho cảm giác nông; receptor nằm sâu ở cơ, gân, khớp, màng xương cho cảm giác sâu); (2) Tính đặc hiệu của receptor đối với dạng năng lượng kích thích (cơ học, nhiệt, đau); và (3) Tính chất của hệ thống đường dẫn truyền cảm giác về trung ương (hệ thống cột sau - liềm giữa dẫn truyền cảm giác sâu có ý thức và xúc giác tinh tế; hệ thống trước bên / bó tủy - đồi thị dẫn truyền cảm giác đau, nhiệt và xúc giác thô sơ). Tiêu chí 'tính chất hóa học' không dùng để phân loại cảm giác nông và cảm giác sâu.\n\n• Phân tích các phương án khác:\n- A. Tính đặc hiệu của receptor: Sai vì đây là tiêu chí CÓ dùng để phân loại cảm giác nông/sâu (ví dụ receptor cơ học, nhiệt, đau ở da so với thoi cơ, thể Golgi ở cơ gân). Sẽ đúng nếu câu hỏi bỏ chữ 'TRỪ' và hỏi về tiêu chí phân loại cảm giác.\n- C. Vị trí receptor: Sai vì đây là tiêu chí trực tiếp và cơ bản nhất phân chia cảm giác nông (ở da/niêm mạc) và cảm giác sâu (ở cơ, gân, khớp, xương). Sẽ đúng nếu hỏi tiêu chí phân biệt trực tiếp giữa cảm giác nông và sâu.\n- D. Tính chất hệ thống dẫn truyền cảm giác: Sai vì các loại cảm giác nông và sâu đi theo các bó dẫn truyền riêng biệt (cột sau - liềm giữa vs bó tủy - đồi thị trước/bên) có tốc độ dẫn truyền và vị trí bắt chéo khác nhau. Sẽ đúng nếu hỏi cơ sở giải phẫu - sinh lý phân loại cảm giác.\n- Riêng B (Tính chất hóa học) sẽ đúng khi phân loại các cảm giác đặc biệt thuộc nhóm hóa thụ thể (chemoreceptor) như vị giác và khứu giác, hoặc thụ thể hóa học ở thể cảnh/thể động mạch chủ.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án A, B, C, D và có ghi chú sẵn '(đáp án)' ở phương án B. Không có lỗi chuyên môn hay thiếu dữ liệu. Chỉ chuẩn hóa hình thức trình bày (bỏ chữ '(đáp án)' trong nội dung phương án B). Đáp án chuẩn giữ nguyên là B."
     },
@@ -1470,16 +1499,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 72 (Phần II). [STT 2] con sán nào có cơ chế tự nhiễm?",
+      "q": "Câu 72 (Phần II). Loài sán nào sau đây có cơ chế TỰ NHIỄM (người bệnh vừa có thể nhiễm sán trưởng thành ở ruột vừa tự nhiễm ấu trùng tại các cơ quan)?",
       "options": [
-        "A. sán dây lợn",
-        "B. sán lá gan nhỏ",
-        "C. sán lá gan lớn"
+        "A. Sán dây lợn (Taenia solium)",
+        "B. Sán lá gan nhỏ (Clonorchis sinensis)",
+        "C. Sán lá gan lớn (Fasciola spp.)",
+        "D. Sán lá phổi (Paragonimus westermani)"
       ],
       "correct_idx": 0,
-      "ans": "A. sán dây lợn",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Ký sinh trùng Đại học Y Hà Nội, sán dây lợn (Taenia solium) là loài sán có khả năng gây cơ chế tự nhiễm (autoinfection) ở người. Bình thường người ăn thịt lợn gạo chứa nang ấu...",
-      "exp": "Theo giáo trình Ký sinh trùng Đại học Y Hà Nội, sán dây lợn (Taenia solium) là loài sán có khả năng gây cơ chế tự nhiễm (autoinfection) ở người. Bình thường người ăn thịt lợn gạo chứa nang ấu trùng sẽ bị bệnh sán dây lợn trưởng thành ở ruột non. Tuy nhiên, ở người đang nhiễm sán dây lợn trưởng thành, có thể xảy ra tự nhiễm theo 2 cách: (1) Tự nhiễm nội sinh: do phản nhu động ruột (khi nôn mửa) đẩy các đốt sán già chứa hàng vạn trứng từ ruột non trào ngược lên dạ dày; dịch vị làm vỡ đốt sán và tiêu hủy vỏ trứng, giải phóng phôi 6 móc xuyên qua thành ruột vào máu đi khắp cơ thể (cơ vân, mô dưới da, mắt, và đặc biệt là nhu mô não) tạo thành bệnh ấu trùng sán dây lợn ở não (neurocysticercosis); (2) Tự nhiễm ngoại sinh: đốt sán/trứng theo phân ra ngoài dính vào tay người bệnh rồi đưa trở lại miệng.\n\n• Phân tích các phương án khác:\n- B. Sán lá gan nhỏ (Clonorchis sinensis / Opisthorchis viverrini): Sai vì chu kỳ phát triển bắt buộc phải qua 2 vật chủ trung gian dưới nước (ốc và cá nước ngọt), trứng theo phân ra ngoài không thể tự phát triển thành nang ấu trùng ngay trong cơ thể người. Sẽ đúng nếu hỏi loài sán lây qua ăn gỏi cá sống và gây ung thư đường mật.\n- C. Sán lá gan lớn (Fasciola hepatica / F. gigantica): Sai vì trứng sán phải xuống nước nở thành ấu trùng lông, ký sinh ở ốc rồi tạo nang ấu trùng bám vào rau thủy sinh (rau ngổ, cải xoong, rau muống nước), không có cơ chế tự nhiễm trực tiếp. Sẽ đúng nếu hỏi loài sán gây áp xe gan không do amip khi ăn rau thủy sinh sống.\n- D. Sán lá phổi (Paragonimus westermani - phương án phục dựng): Sai vì cần qua 2 vật chủ trung gian là ốc và tôm/cua nước ngọt, lây khi ăn tôm cua nướng/sống chưa chín kỹ. Lưu ý thêm trong nhóm giun, loài có cơ chế tự nhiễm điển hình là giun lươn (Strongyloides stercoralis) và giun kim (Enterobius vermicularis).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và viết thường tên danh pháp. Đã phục dựng bổ sung phương án nhiễu chuẩn ĐHYHN là 'D. Sán lá phổi' (hoặc 'Sán dây bò') để đủ 4 phương án. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Sán dây lợn (Taenia solium)",
+      "hint": "Gợi ý: Ghi nhớ loài sán dây có thể gây bệnh ấu trùng sán (cysticercosis) ở não, cơ, mắt khi trứng trào ngược lên dạ dày hoặc nuốt phải trứng từ chính mình.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ký sinh trùng Y học ĐHYHN, SÁN DÂY LỢN (Taenia solium) có cơ chế tự nhiễm đặc biệt: bệnh nhân mang sán trưởng thành ở ruột khi nôn ọe hoặc nhu động ngược làm đốt sán già/trứng trào ngược lên dạ dày; dịch vị làm vỡ vỏ trứng giải phóng ấu trùng xuyên thành ruột vào máu lên tạo nang ở não, mắt, cơ vân và mô dưới da (hoặc tự nhiễm ngoài do vệ sinh tay kém).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Sán lá gan nhỏ cần qua 2 vật chủ trung gian (ốc và cá nước ngọt) mới tạo nang ấu trùng lây nhiễm; trứng thải ra ngoài không gây tự nhiễm trực tiếp. B sẽ đúng khi hỏi loài sán nhiễm do ăn gỏi cá nước ngọt.\n- C sai: Sán lá gan lớn phát triển qua vật chủ trung gian là ốc và bám vào rau thủy sinh (rau ngổ, cải xoong), không có cơ chế tự nhiễm trực tiếp từ trứng. C sẽ đúng khi hỏi loài sán nhiễm do ăn rau thủy sinh sống.\n- D sai: Sán lá phổi phát triển qua ốc và cua/tôm nước ngọt, không có cơ chế tự nhiễm. D sẽ đúng khi hỏi loài sán nhiễm do ăn cua/tôm nướng chưa chín."
     },
     {
       "id": "q_73",
@@ -1525,16 +1555,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 75 (Phần II). [STT 5 - Ý 5.1] 5.1. xét nghiệm nào nên chỉ định đầu tiên",
+      "q": "Câu 75 (Phần II). [Case STT 5 - Ý 1/3] Bệnh nhân có biểu hiện lâm sàng nghi ngờ viêm màng não (không có chống chỉ định chọc dò). Xét nghiệm nào sau đây nên được chỉ định đầu tiên để chẩn đoán xác định và tìm căn nguyên?",
       "options": [
-        "A. MRI",
-        "B. CT",
-        "C. dịch não tủy"
+        "A. Chụp cộng hưởng từ (MRI) sọ não",
+        "B. Chụp cắt lớp vi tính (CT) sọ não",
+        "C. Chọc dò xét nghiệm dịch não tủy",
+        "D. Tổng phân tích tế bào máu ngoại vi"
       ],
       "correct_idx": 2,
-      "ans": "C. dịch não tủy",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Tiểu câu 5.1 (C. Dịch não tủy): Chọc dò tủy sống lấy dịch não tủy (DNT) xét nghiệm (sinh hóa, tế bào, nhuộm soi Gram, nuôi cấy, PCR, mực tàu) là xét nghiệm có giá trị quyết định (tiêu chuẩn...",
-      "exp": "- Tiểu câu 5.1 (C. Dịch não tủy): Chọc dò tủy sống lấy dịch não tủy (DNT) xét nghiệm (sinh hóa, tế bào, nhuộm soi Gram, nuôi cấy, PCR, mực tàu) là xét nghiệm có giá trị quyết định (tiêu chuẩn vàng) giúp chẩn đoán xác định viêm màng não và tìm căn nguyên vi sinh. (Lưu ý thực hành lâm sàng: nếu bệnh nhân có dấu hiệu cảnh báo tăng áp lực nội sọ/nguy cơ tụt kẹt như dấu hiệu thần kinh khu trú, phù gai thị, rối loạn ý thức nặng, co giật mới khởi phát hoặc suy giảm miễn dịch thì cần chụp CT sọ não trước khi chọc DNT; nhưng trong câu hỏi cơ bản không nêu chống chỉ định, xét nghiệm DNT là chỉ định ưu tiên hàng đầu).\n- Tiểu câu 5.2: Cần phân tích rõ bẫy thuật ngữ của đề:\n  + Cryptococcus neoformans (A) là VI NẤM men có vỏ dày (không phải vi khuẩn), chủ yếu gây viêm màng não mạn tính cơ hội ở người suy giảm miễn dịch nặng (HIV/AIDS có CD4 < 100/mm3), rất hiếm gặp ở người lớn khỏe mạnh.\n  + Trong số các vi khuẩn (B, C, D): Streptococcus pneumoniae (D) là căn nguyên vi khuẩn hàng đầu gây viêm màng não mủ ở người lớn; E. coli (C) là căn nguyên thường gặp ở trẻ sơ sinh, người cao tuổi hoặc người suy giảm miễn dịch; còn Pseudomonas aeruginosa (B) là trực khuẩn Gram âm chủ yếu gây viêm màng não bệnh viện (sau phẫu thuật sọ não, dẫn lưu não thất, chấn thương sọ não hở), rất ít gây viêm màng não cộng đồng.\n  + Do đó, khi đi thi gặp câu gốc bị lỗi dịch/gõ 'vi khuẩn nào ít gây' kèm đáp án Cryptococcus, cần ưu tiên nhận diện A (Cryptococcus) vừa sai bản chất vi khuẩn vừa là nấm cơ hội; nếu câu hỏi sửa thành 'Vi khuẩn nào ít gây VMN cộng đồng' (không có nấm) thì chọn B (Pseudomonas aeruginosa).\n- Tiểu câu 5.3 (A. Màu hồng): Trong viêm màng não do vi sinh vật, DNT hầu như không có màu hồng (trừ các thể xuất huyết tối cấp cực hiếm như do Bacillus anthracis hoặc amip Naegleria fowleri). DNT màu hồng/đỏ là đặc trưng của xuất huyết dưới nhện hoặc tai biến chạm mạch khi chọc dò.\n\n• Phân tích các phương án khác:\n- Tiểu câu 5.1:\n  + A. MRI: Sai vì MRI mất thời gian, chi phí cao, không chẩn đoán xác định được căn nguyên vi sinh. MRI hữu ích khi đánh giá biến chứng viêm não - màng não, áp xe não, huyết khối xoang tĩnh mạch.\n  + B. CT sọ não: Sai vì CT không chẩn đoán được viêm màng não đơn thuần. Chỉ định CT trước chọc DNT khi bệnh nhân có chống chỉ định/nguy cơ tụt kẹt não (dấu thần kinh khu trú, hôn mê, phù gai thị, co giật mới khởi phát).\n  + D. Công thức máu/Cấy máu (phục dựng): Chỉ mang tính hỗ trợ đánh giá tình trạng nhiễm trùng toàn thân và cấy máu khi nghi nhiễm khuẩn huyết kèm theo.\n- Tiểu câu 5.2:\n  + C. E. coli: Sai vì E. coli (đặc biệt chủng mang kháng nguyên K1) là căn nguyên quan trọng hàng đầu gây viêm màng não mủ ở trẻ sơ sinh và thường gặp ở người cao tuổi.\n  + D. Streptococcus (S. pneumoniae, S. agalactiae, S. suis): Sai vì S. pneumoniae là căn nguyên số 1 gây viêm màng não mủ ở người lớn; S. agalactiae (GBS) đứng đầu ở trẻ sơ sinh; S. suis rất thường gặp ở người lớn Việt Nam có ăn tiết canh/tiếp xúc lợn bệnh.\n- Tiểu câu 5.3:\n  + B. Vàng chanh: Sai vì DNT màu vàng chanh (xanthochromia) rất hay gặp trong viêm màng não lao (hoặc tăng protein DNT rất cao, hội chứng Froin).\n  + C. Đục như nước vo gạo: Sai vì đây là màu sắc điển hình nhất của viêm màng não mủ do vi khuẩn (nhiều bạch cầu đa nhân trung tính thoái hóa).\n  + D. Không màu (trong suốt): Sai vì DNT trong không màu gặp rất phổ biến trong viêm màng não do virus, viêm màng não do nấm (Cryptococcus) và viêm màng não lao giai đoạn sớm.\n\n• Ghi chú hiệu đính:\nCâu thân chung gồm 3 tiểu câu (5.1, 5.2, 5.3) có các lỗi và thiếu sót nghiêm trọng cần hiệu đính: (1) Tiểu câu 5.1 thiếu phương án d (bổ sung 'D. Công thức máu / Cấy máu'); (2) Tiểu câu 5.2 MẮC LỖI DÙNG TỪ CHUYÊN MÔN NẶNG: đề hỏi 'vi khuẩn nào sau đây ít gây' nhưng phương án a lại là 'Cryptococcus…' (Cryptococcus neoformans là VI NẤM, không phải vi khuẩn!). Trong ngân hàng đề gốc ĐHYHN (so sánh K118 câu 28: 'Tác nhân nào ít gây viêm màng não ở người lớn?'), từ đúng phải là 'Tác nhân vi sinh vật nào' hoặc nếu giữ chữ 'vi khuẩn nào' thì phải loại trừ Cryptococcus. Sau khi hiệu đính: nếu hỏi 'Tác nhân nào ít gây viêm màng não ở người lớn khỏe mạnh / không phải vi khuẩn' -> chọn A. Cryptococcus neoformans; nếu giới hạn chặt trong nhóm VI KHUẨN gây viêm màng não cộng đồng ở người lớn -> chọn B. Pseudomonas aeruginosa. (3) Tiểu câu 5.3 đầy đủ 4 phương án, đáp án giữ nguyên là A.",
+      "ans": "C. Chọc dò xét nghiệm dịch não tủy",
+      "hint": "Gợi ý: Xác định xét nghiệm tiêu chuẩn vàng giúp chẩn đoán xác định viêm màng não và phân lập căn nguyên vi sinh.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nChọc dò thắt lưng lấy dịch não tủy (DNT) xét nghiệm (sinh hóa, tế bào, nhuộm Gram, nuôi cấy, PCR, soi mực tàu) là tiêu chuẩn vàng quyết định giúp chẩn đoán xác định viêm màng não và tìm căn nguyên vi sinh (khi bệnh nhân không có dấu hiệu cảnh báo tăng áp lực nội sọ/nguy cơ tụt kẹt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: MRI tốn thời gian và không trực tiếp xác định được căn nguyên vi sinh. A sẽ đúng khi cần đánh giá biến chứng viêm não - màng não, áp xe não hoặc huyết khối xoang tĩnh mạch.\n- B sai: CT sọ não không chẩn đoán được viêm màng não đơn thuần. B chỉ định ưu tiên TRƯỚC chọc DNT khi bệnh nhân có dấu hiệu thần kinh khu trú, phù gai thị, hôn mê, co giật mới khởi phát hoặc suy giảm miễn dịch nặng để loại trừ nguy cơ tụt kẹt não.\n- D sai: Công thức máu chỉ hỗ trợ đánh giá phản ứng viêm toàn thân chứ không khẳng định chẩn đoán viêm màng não. D sẽ đúng khi cần sàng lọc mức độ nhiễm trùng toàn thân.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s2_r8"
     },
     {
@@ -1543,19 +1574,20 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 76 (Phần II). [STT 5 - Ý 5.2] 5.2. vi khuẩn nào sau đây ít gây",
+      "q": "Câu 76 (Phần II). [Case STT 5 - Ý 2/3] Trong các tác nhân vi sinh vật sau đây, tác nhân nào ít gây viêm màng não mủ cộng đồng ở người lớn khỏe mạnh nhất (vì bản chất là vi nấm cơ hội)?",
       "options": [
-        "A. a.Cryptococcus…",
-        "B. b.pseudomonas …",
-        "C. c.e.coli",
-        "D. d.streptococcus",
-        "E. 5.3 Dịch não tủy màu gì ít gặp nhất"
+        "A. Cryptococcus neoformans",
+        "B. Pseudomonas aeruginosa",
+        "C. Escherichia coli",
+        "D. Streptococcus pneumoniae"
       ],
       "correct_idx": 0,
-      "ans": "A. a.Cryptococcus…",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Tiểu câu 5.1 (C. Dịch não tủy): Chọc dò tủy sống lấy dịch não tủy (DNT) xét nghiệm (sinh hóa, tế bào, nhuộm soi Gram, nuôi cấy, PCR, mực tàu) là xét nghiệm có giá trị quyết định (tiêu chuẩn...",
-      "exp": "- Tiểu câu 5.1 (C. Dịch não tủy): Chọc dò tủy sống lấy dịch não tủy (DNT) xét nghiệm (sinh hóa, tế bào, nhuộm soi Gram, nuôi cấy, PCR, mực tàu) là xét nghiệm có giá trị quyết định (tiêu chuẩn vàng) giúp chẩn đoán xác định viêm màng não và tìm căn nguyên vi sinh. (Lưu ý thực hành lâm sàng: nếu bệnh nhân có dấu hiệu cảnh báo tăng áp lực nội sọ/nguy cơ tụt kẹt như dấu hiệu thần kinh khu trú, phù gai thị, rối loạn ý thức nặng, co giật mới khởi phát hoặc suy giảm miễn dịch thì cần chụp CT sọ não trước khi chọc DNT; nhưng trong câu hỏi cơ bản không nêu chống chỉ định, xét nghiệm DNT là chỉ định ưu tiên hàng đầu).\n- Tiểu câu 5.2: Cần phân tích rõ bẫy thuật ngữ của đề:\n  + Cryptococcus neoformans (A) là VI NẤM men có vỏ dày (không phải vi khuẩn), chủ yếu gây viêm màng não mạn tính cơ hội ở người suy giảm miễn dịch nặng (HIV/AIDS có CD4 < 100/mm3), rất hiếm gặp ở người lớn khỏe mạnh.\n  + Trong số các vi khuẩn (B, C, D): Streptococcus pneumoniae (D) là căn nguyên vi khuẩn hàng đầu gây viêm màng não mủ ở người lớn; E. coli (C) là căn nguyên thường gặp ở trẻ sơ sinh, người cao tuổi hoặc người suy giảm miễn dịch; còn Pseudomonas aeruginosa (B) là trực khuẩn Gram âm chủ yếu gây viêm màng não bệnh viện (sau phẫu thuật sọ não, dẫn lưu não thất, chấn thương sọ não hở), rất ít gây viêm màng não cộng đồng.\n  + Do đó, khi đi thi gặp câu gốc bị lỗi dịch/gõ 'vi khuẩn nào ít gây' kèm đáp án Cryptococcus, cần ưu tiên nhận diện A (Cryptococcus) vừa sai bản chất vi khuẩn vừa là nấm cơ hội; nếu câu hỏi sửa thành 'Vi khuẩn nào ít gây VMN cộng đồng' (không có nấm) thì chọn B (Pseudomonas aeruginosa).\n- Tiểu câu 5.3 (A. Màu hồng): Trong viêm màng não do vi sinh vật, DNT hầu như không có màu hồng (trừ các thể xuất huyết tối cấp cực hiếm như do Bacillus anthracis hoặc amip Naegleria fowleri). DNT màu hồng/đỏ là đặc trưng của xuất huyết dưới nhện hoặc tai biến chạm mạch khi chọc dò.\n\n• Phân tích các phương án khác:\n- Tiểu câu 5.1:\n  + A. MRI: Sai vì MRI mất thời gian, chi phí cao, không chẩn đoán xác định được căn nguyên vi sinh. MRI hữu ích khi đánh giá biến chứng viêm não - màng não, áp xe não, huyết khối xoang tĩnh mạch.\n  + B. CT sọ não: Sai vì CT không chẩn đoán được viêm màng não đơn thuần. Chỉ định CT trước chọc DNT khi bệnh nhân có chống chỉ định/nguy cơ tụt kẹt não (dấu thần kinh khu trú, hôn mê, phù gai thị, co giật mới khởi phát).\n  + D. Công thức máu/Cấy máu (phục dựng): Chỉ mang tính hỗ trợ đánh giá tình trạng nhiễm trùng toàn thân và cấy máu khi nghi nhiễm khuẩn huyết kèm theo.\n- Tiểu câu 5.2:\n  + C. E. coli: Sai vì E. coli (đặc biệt chủng mang kháng nguyên K1) là căn nguyên quan trọng hàng đầu gây viêm màng não mủ ở trẻ sơ sinh và thường gặp ở người cao tuổi.\n  + D. Streptococcus (S. pneumoniae, S. agalactiae, S. suis): Sai vì S. pneumoniae là căn nguyên số 1 gây viêm màng não mủ ở người lớn; S. agalactiae (GBS) đứng đầu ở trẻ sơ sinh; S. suis rất thường gặp ở người lớn Việt Nam có ăn tiết canh/tiếp xúc lợn bệnh.\n- Tiểu câu 5.3:\n  + B. Vàng chanh: Sai vì DNT màu vàng chanh (xanthochromia) rất hay gặp trong viêm màng não lao (hoặc tăng protein DNT rất cao, hội chứng Froin).\n  + C. Đục như nước vo gạo: Sai vì đây là màu sắc điển hình nhất của viêm màng não mủ do vi khuẩn (nhiều bạch cầu đa nhân trung tính thoái hóa).\n  + D. Không màu (trong suốt): Sai vì DNT trong không màu gặp rất phổ biến trong viêm màng não do virus, viêm màng não do nấm (Cryptococcus) và viêm màng não lao giai đoạn sớm.\n\n• Ghi chú hiệu đính:\nCâu thân chung gồm 3 tiểu câu (5.1, 5.2, 5.3) có các lỗi và thiếu sót nghiêm trọng cần hiệu đính: (1) Tiểu câu 5.1 thiếu phương án d (bổ sung 'D. Công thức máu / Cấy máu'); (2) Tiểu câu 5.2 MẮC LỖI DÙNG TỪ CHUYÊN MÔN NẶNG: đề hỏi 'vi khuẩn nào sau đây ít gây' nhưng phương án a lại là 'Cryptococcus…' (Cryptococcus neoformans là VI NẤM, không phải vi khuẩn!). Trong ngân hàng đề gốc ĐHYHN (so sánh K118 câu 28: 'Tác nhân nào ít gây viêm màng não ở người lớn?'), từ đúng phải là 'Tác nhân vi sinh vật nào' hoặc nếu giữ chữ 'vi khuẩn nào' thì phải loại trừ Cryptococcus. Sau khi hiệu đính: nếu hỏi 'Tác nhân nào ít gây viêm màng não ở người lớn khỏe mạnh / không phải vi khuẩn' -> chọn A. Cryptococcus neoformans; nếu giới hạn chặt trong nhóm VI KHUẨN gây viêm màng não cộng đồng ở người lớn -> chọn B. Pseudomonas aeruginosa. (3) Tiểu câu 5.3 đầy đủ 4 phương án, đáp án giữ nguyên là A.",
-      "stem_id": "case_s28_than_kinh_hanh_vi_s2_r8"
+      "ans": "A. Cryptococcus neoformans",
+      "hint": "Gợi ý: Phân biệt căn nguyên vi nấm cơ hội ở người suy giảm miễn dịch nặng với các vi khuẩn gây viêm màng não mủ.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Vi sinh Y học & Truyền nhiễm ĐHYHN, Cryptococcus neoformans là VI NẤM men có vỏ dày (không phải vi khuẩn), chủ yếu gây viêm màng não mạn tính cơ hội ở bệnh nhân suy giảm miễn dịch nặng (HIV/AIDS có CD4 < 100/mm3), rất ít gặp ở người lớn khỏe mạnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai (so với Cryptococcus trong nhóm có cả vi nấm): Pseudomonas aeruginosa là trực khuẩn Gram âm chủ yếu gây viêm màng não bệnh viện (sau phẫu thuật sọ não, dẫn lưu não thất, chấn thương sọ não hở). B sẽ là đáp án đúng nếu câu hỏi giới hạn chặt trong nhóm VI KHUẨN gây viêm màng não cộng đồng ở người lớn (không có Cryptococcus).\n- C sai: Escherichia coli (đặc biệt chủng mang kháng nguyên vỏ K1) là căn nguyên vi khuẩn quan trọng gây viêm màng não mủ ở trẻ sơ sinh và người cao tuổi.\n- D sai: Streptococcus pneumoniae (phế cầu khuẩn) là căn nguyên vi khuẩn hàng đầu gây viêm màng não mủ cộng đồng ở người lớn.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Loại bỏ câu hỏi 5.3 bị dính vào phương án E, chuẩn hóa tên khoa học 4 phương án và làm rõ bẫy thuật ngữ 'vi khuẩn' vs 'vi nấm Cryptococcus' trong đề review gốc.",
+      "stem_id": "case_s28_than_kinh_hanh_vi_s2_r8",
+      "is_trap": true,
+      "trap_note": "Đề review gốc ghi 'vi khuẩn nào ít gây' nhưng phương án A là vi nấm Cryptococcus neoformans và dính câu 5.3 ở phương án E."
     },
     {
       "id": "q_77",
@@ -1563,16 +1595,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 77 (Phần II). [STT 6] 6. Nhiễm ký sinh trùng tăng?",
+      "q": "Câu 77 (Phần II). Khi cơ thể nhiễm ký sinh trùng (đặc biệt giun sán xâm nhập mô), loại bạch cầu nào sau đây thường tăng cao đặc trưng?",
       "options": [
-        "A. Bc ái toan",
-        "B. Bc ái kiềm",
-        "C. Bc lympho"
+        "A. Bạch cầu ái toan (Eosinophil)",
+        "B. Bạch cầu ái kiềm (Basophil)",
+        "C. Bạch cầu lympho (Lymphocyte)",
+        "D. Bạch cầu đa nhân trung tính (Neutrophil)"
       ],
       "correct_idx": 0,
-      "ans": "A. Bc ái toan",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Miễn dịch - Ký sinh trùng ĐHYHN, khi cơ thể nhiễm ký sinh trùng (đặc biệt là giun sán có giai đoạn di chuyển qua mô hoặc ký sinh trong mô như giun lươn não Angiostrongylus...",
-      "exp": "Theo giáo trình Miễn dịch - Ký sinh trùng ĐHYHN, khi cơ thể nhiễm ký sinh trùng (đặc biệt là giun sán có giai đoạn di chuyển qua mô hoặc ký sinh trong mô như giun lươn não Angiostrongylus cantonensis, ấu trùng sán dây lợn, sán lá gan lớn, giun đũa chó Toxocara), đáp ứng miễn dịch qua trung gian tế bào Th2 được hoạt hóa mạnh, tiết ra các cytokine như IL-4, IL-5 và IL-13. Trong đó, IL-5 kích thích tủy xương tăng sinh, biệt hóa và huy động bạch cầu ái toan (eosinophil) vào máu ngoại vi và mô tổn thương (kể cả dịch não tủy trong viêm màng não tăng bạch cầu ái toan). Bạch cầu ái toan gắn vào ký sinh trùng đã được opsonin hóa bởi IgE thông qua thụ thể FcεRI và giải phóng các protein hạt độc (MBP - Major Basic Protein, ECP) để tiêu diệt ký sinh trùng.\n\n• Phân tích các phương án khác:\n- B. Bạch cầu ái kiềm (Basophil): Sai vì đây không phải dòng bạch cầu tăng đặc trưng hàng đầu trong nhiễm ký sinh trùng (tỷ lệ trong máu rất thấp <1%). Tăng bạch cầu ái kiềm thường gặp trong các bệnh lý tăng sinh tủy mạn (đặc biệt bạch cầu mạn dòng tủy - CML) hoặc phản ứng dị ứng tức thì.\n- C. Bạch cầu lympho (Lymphocyte): Sai vì tăng bạch cầu lympho là đáp ứng đặc trưng trong nhiễm virus (viêm màng não virus, tăng bạch cầu đơn nhân nhiễm khuẩn), nhiễm khuẩn mạn tính (lao, ho gà) hoặc bệnh bạch cầu dòng lympho.\n- D. Bạch cầu đa nhân trung tính (Neutrophil - phương án phục dựng): Sai vì tăng bạch cầu trung tính đặc trưng cho nhiễm vi khuẩn sinh mủ cấp tính (như viêm màng não mủ do phế cầu, não mô cầu) hoặc hoại tử mô cấp.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và viết tắt 'Bc'. Đã chuẩn hóa thành 'Bạch cầu' và bổ sung phương án nhiễu D. Bạch cầu đa nhân trung tính. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Bạch cầu ái toan (Eosinophil)",
+      "hint": "Gợi ý: Xác định dòng bạch cầu hạt tham gia đáp ứng miễn dịch phụ thuộc IgE chống ký sinh trùng đa bào.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ký sinh trùng & Miễn dịch học ĐHYHN, bạch cầu ái toan (Eosinophil) tăng cao đặc trưng trong nhiễm ký sinh trùng đa bào (đặc biệt giai đoạn ấu trùng chu du trong mô/máu hoặc viêm màng não tăng bạch cầu ái toan do Angiostrongylus cantonensis) nhờ cơ chế gây độc tế bào phụ thuộc kháng thể IgE và giải phóng các protein độc (MBP, ECP) tiêu diệt ký sinh trùng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Bạch cầu ái kiềm liên quan chủ yếu đến phản ứng dị ứng tức thì type I (giải phóng histamin) và một số bệnh tăng sinh tủy mạn (CML). B sẽ đúng khi hỏi tế bào lưu hành giải phóng histamin trong phản vệ.\n- C sai: Bạch cầu lympho thường tăng ưu thế trong nhiễm virus, lao hoặc bệnh bạch cầu dòng lympho. C sẽ đúng khi đề hỏi nhiễm virus hoặc viêm màng não lao.\n- D sai: Bạch cầu đa nhân trung tính tăng ưu thế trong nhiễm vi khuẩn cấp tính sinh mủ (viêm màng não mủ, áp xe). D sẽ đúng khi đề hỏi nhiễm vi khuẩn cấp tính."
     },
     {
       "id": "q_78",
@@ -1616,15 +1649,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 80 (Phần II). [STT 9] 9. Bệnh nhân nữ vào viện với biểu hiện đau nửa đẩu (migrane). Bố có tiền\nsử đột quỵ tái phát\nnhiều lần, bà bị tâm thần phân liệt, sa sút trí tuệ (hay gì gì đó). Có tổn\nthương sợi trục lan tỏa +\nnhồi máu. Đáp án đúng TRỪ:",
+      "q": "Câu 80 (Phần II). Bệnh nhân nữ vào viện với biểu hiện đau nửa đầu (migraine); tiền sử gia đình có bố bị đột quỵ tái phát nhiều lần, bà bị rối loạn tâm thần và sa sút trí tuệ; MRI có tổn thương chất trắng/sợi trục lan tỏa và nhồi máu dưới vỏ (nghi ngờ bệnh CADASIL). Các nhận định sau đây đều ĐÚNG, TRỪ:",
       "options": [
-        "A. Có thể kết hôn (kèm tư vấn di truyền)",
-        "B. Không cần loại trừ bệnh lý tự miễn hệ thống",
-        "C. Cần theo dõi bilan để loại trừ đột quỵ do tim",
+        "A. Có thể kết hôn và sinh con kèm tư vấn di truyền",
+        "B. Không cần loại trừ các bệnh lý tự miễn hệ thống",
+        "C. Cần theo dõi bilan tim mạch để loại trừ đột quỵ do nguồn gốc từ tim",
         "D. Xét nghiệm đột biến gen NOTCH3 trên NST 19p13 để chẩn đoán xác định"
       ],
       "correct_idx": 1,
-      "ans": "B. Không cần loại trừ tự miễn hệ thống",
+      "ans": "B. Không cần loại trừ các bệnh lý tự miễn hệ thống",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Ca lâm sàng mô tả đầy đủ tứ chứng kinh điển của hội chứng CADASIL (Cerebral Autosomal Dominant Arteriopathy with Subcortical Infarcts and Leukoencephalopathy - Bệnh lý động mạch não di truyền...",
       "exp": "Ca lâm sàng mô tả đầy đủ tứ chứng kinh điển của hội chứng CADASIL (Cerebral Autosomal Dominant Arteriopathy with Subcortical Infarcts and Leukoencephalopathy - Bệnh lý động mạch não di truyền trội trên NST thường gây nhồi máu dưới vỏ và bệnh chất trắng), do đột biến gen NOTCH3 trên nhánh ngắn NST 19 (19p13). Gen NOTCH3 mã hóa thụ thể xuyên màng biểu hiện chủ yếu ở tế bào cơ trơn mạch máu; đột biến làm tích tụ lắng đọng vật chất ưa osmium dạng hạt (GOM) gây thoái hóa tế bào cơ trơn thành tiểu động mạch não, dẫn đến: (1) Đau nửa đầu (migraine) có tiền triệu khởi phát sớm; (2) Đột quỵ thiếu máu não dưới vỏ tái phát nhiều lần ở người trẻ; (3) Suy giảm nhận thức tiến triển đến sa sút trí tuệ mạch máu; (4) Rối loạn tâm thần (trầm cảm, loạn thần). Tuy nhiên, trên một bệnh nhân nữ trẻ tuổi vào viện vì migraine, tổn thương chất trắng/sợi trục lan tỏa và nhồi máu não, việc KHÔNG loại trừ các bệnh lý tự miễn hệ thống (như Lupus ban đỏ hệ thống - SLE, hội chứng kháng phospholipid - APS, viêm mạch hệ TKTƯ, bệnh đa xơ cứng - MS) là SAI LẦM về mặt chẩn đoán phân biệt. Bác sĩ bắt buộc phải làm bilan loại trừ nguyên nhân tự miễn, huyết khối từ tim và các bệnh mạch máu mắc phải khác song song với xét nghiệm gen NOTCH3.\n\n• Phân tích các phương án khác:\n- A. Có thể kết hôn: Là nhận định ĐÚNG nên bị loại trong câu hỏi 'TRỪ'. Bệnh nhân CADASIL hoàn toàn có thể kết hôn, tuy nhiên cần được tư vấn di truyền kỹ trước khi sinh con vì đây là bệnh di truyền trội trên NST thường (xác suất 50% truyền gen bệnh cho mỗi người con; có thể cân nhắc sàng lọc phôi tiền làm tổ PGT-M hoặc chẩn đoán trước sinh).\n- C. Cần theo dõi bilan để loại trừ đột quỵ do tim: Là nhận định ĐÚNG nên bị loại. Ở mọi bệnh nhân trẻ tuổi có nhồi máu não (kể cả nghi ngờ nguyên nhân di truyền), quy trình tiếp cận đột quỵ chuẩn vẫn yêu cầu tầm soát bilan tim mạch (siêu âm tim, Holter ĐTĐ) để không bỏ sót nguyên nhân huyết khối từ tim (PFO, rung nhĩ, bệnh van tim) có thể điều trị dự phòng đặc hiệu.\n- D. Cần tư vấn di truyền và xét nghiệm gen NOTCH3 (phương án phục dựng): Là nhận định ĐÚNG nên bị loại, vì xét nghiệm giải trình tự gen NOTCH3 là tiêu chuẩn vàng chẩn đoán xác định CADASIL và định hướng quản lý cho cả gia đình.\n\n• Ghi chú hiệu đính:\nĐề gốc bị cắt thiếu phương án d ('d. ...'), có lỗi chính tả ('đau nửa đẩu', 'migrane' -> 'đau nửa đầu', 'migraine') và ghi chú không chắc chắn ('hay gì gì đó'). Dựa trên bức tranh lâm sàng kinh điển (đau nửa đầu migraine + tiền sử gia đình 3 thế hệ: bố đột quỵ tái phát nhiều lần, bà sa sút trí tuệ/rối loạn tâm thần + MRI tổn thương chất trắng/sợi trục lan tỏa và nhồi máu dưới vỏ), đây là ca lâm sàng HỘI CHỨNG CADASIL (đột biến gen NOTCH3 di truyền trội trên NST thường). Đã phục dựng phương án D là 'D. Cần tư vấn di truyền và làm xét nghiệm gen NOTCH3'. Đáp án chuẩn cho câu hỏi 'Đáp án đúng TRỪ' là B."
     },
@@ -1634,16 +1667,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 81 (Phần II). [STT 10] 10. Chấn thương ĐM màng não giữa tổn thương ở?",
+      "q": "Câu 81 (Phần II). Chấn thương sọ não gây rách động mạch màng não giữa thường dẫn đến loại tụ máu nội sọ nào sau đây?",
       "options": [
-        "A. Ngoài màng cứng",
-        "B. Dưới màng cứng",
-        "C. XH dưới nhện"
+        "A. Tụ máu ngoài màng cứng",
+        "B. Tụ máu dưới màng cứng",
+        "C. Xuất huyết dưới nhện",
+        "D. Xuất huyết trong nhu mô não"
       ],
       "correct_idx": 0,
-      "ans": "A. Ngoài màng cứng",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu và Chấn thương thần kinh ĐHYHN, động mạch màng não giữa (nhánh của động mạch hàm, đi vào hộp sọ qua lỗ gai) chạy áp sát mặt trong xương sọ (nhất là vùng thái dương -...",
-      "exp": "Theo giáo trình Giải phẫu và Chấn thương thần kinh ĐHYHN, động mạch màng não giữa (nhánh của động mạch hàm, đi vào hộp sọ qua lỗ gai) chạy áp sát mặt trong xương sọ (nhất là vùng thái dương - điểm Pterion, nơi xương sọ mỏng nhất) nằm trong khoang giữa bản trong xương sọ và lá ngoài của màng cứng. Khi chấn thương sọ não gây vỡ xương thái dương làm rách động mạch màng não giữa, máu động mạch áp lực cao phun ra bóc tách màng cứng khỏi bản trong xương sọ tạo thành khối TỤ MÁU NGOÀI MÀNG CỨNG (epidural hematoma). Trên phim CLVT sọ não, khối máu tụ có hình thấu kính hai mặt lồi (biconvex), tăng tỷ trọng, bị giới hạn bởi các đường khớp sọ. Lâm sàng kinh điển có thể gặp 'khoảng tỉnh' (lucid interval).\n\n• Phân tích các phương án khác:\n- B. Dưới màng cứng (Subdural hematoma): Sai vì tụ máu dưới màng cứng thường do rách các tĩnh mạch cầu nối (bridging veins) nối vỏ não với các xoang tĩnh mạch màng cứng, tạo hình ảnh liềm (crescent) không bị giới hạn bởi đường khớp sọ. Sẽ đúng nếu đề hỏi tổn thương tĩnh mạch cầu nối.\n- C. Xuất huyết dưới nhện (Subarachnoid hemorrhage): Sai vì xuất huyết dưới nhện xảy ra trong khoang dưới nhện (giữa màng nhện và màng mềm), nguyên nhân không do chấn thương thường gặp nhất là vỡ phình động mạch thuộc đa giác Willis (động mạch thông trước, thông sau, não giữa...).\n- D. Trong nhu mô não (phục dựng): Sai vì chảy máu trong nhu mô não thường do vỡ các động mạch xuyên nhỏ (như động mạch đậu vân Charcot-Bouchard ở bệnh nhân tăng huyết áp) hoặc dập não xuất huyết do chấn thương.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c). Đã phục dựng phương án D là 'D. Trong nhu mô não'. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Tụ máu ngoài màng cứng",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu động mạch màng não giữa chạy giữa bản trong xương sọ (vùng thái dương - đỉnh) và màng cứng.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐộng mạch màng não giữa (nhánh của động mạch hàm) chui qua lỗ gai vào hộp sọ và chạy trong rãnh mặt trong xương thái dương - đỉnh, nằm giữa xương sọ và màng cứng. Khi vỡ xương vùng thái dương làm rách động mạch màng não giữa, máu động mạch chảy áp lực cao bóc tách màng cứng khỏi bản trong xương sọ tạo khối TỤ MÁU NGOÀI MÀNG CỨNG (hình thấu kính hai mặt lồi trên CT).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Tụ máu dưới màng cứng thường do đứt các tĩnh mạch cầu nối (bridging veins) đổ vào xoang tĩnh mạch dọc trên, tạo hình liềm ôm theo bán cầu trên CT. B sẽ đúng khi hỏi vỡ tĩnh mạch cầu nối.\n- C sai: Xuất huyết dưới nhện không do chấn thương chủ yếu do vỡ phình động mạch não thuộc đa giác Willis trong khoang dưới nhện. C sẽ đúng khi hỏi vỡ túi phình động mạch đa giác Willis.\n- D sai: Xuất huyết trong nhu mô não thường do vỡ các động mạch xuyên nhỏ (nhánh bèo - vân) ở bệnh nhân tăng huyết áp mạn tính hoặc dị dạng mạch não. D sẽ đúng khi hỏi tai biến vỡ mạch ở bệnh nhân tăng huyết áp."
     },
     {
       "id": "q_82",
@@ -1653,13 +1687,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 82 (Phần II). [STT 11] 11. Xuất huyết dưới nhện không có:",
       "options": [
-        "A. Đau đầu",
-        "B. Động kinh cụ bộ",
-        "C. Cứng gáy",
+        "A. Đau đầu dữ dội đột ngột",
+        "B. Động kinh cục bộ",
+        "C. Cứng gáy (hội chứng màng não)",
         "D. Rối loạn ý thức"
       ],
       "correct_idx": 1,
-      "ans": "B. Động kinh cụ bộ",
+      "ans": "B. Động kinh cục bộ",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo giáo trình Thần kinh học ĐHYHN, xuất huyết dưới nhện (Subarachnoid hemorrhage - SAH) là tình trạng chảy máu vào khoang dưới nhện bao quanh não và tủy sống (chủ yếu do vỡ phình động mạch...",
       "exp": "Theo giáo trình Thần kinh học ĐHYHN, xuất huyết dưới nhện (Subarachnoid hemorrhage - SAH) là tình trạng chảy máu vào khoang dưới nhện bao quanh não và tủy sống (chủ yếu do vỡ phình động mạch não hoặc chấn thương). Máu tràn lan nhanh chóng trong khoang dưới nhện gây tăng áp lực nội sọ đột ngột và kích thích mạnh màng não, biểu hiện điển hình bằng: đau đầu đột ngột dữ dội như 'sét đánh' (thunderclap headache), buồn nôn/nôn, hội chứng màng não rõ (cứng gáy, Kernig, Brudzinski dương tính) và rối loạn ý thức ở các mức độ khác nhau. Do tổn thương nguyên phát nằm ở khoang dưới nhện chứ không phải tổn thương khu trú tại vỏ não nhu mô, xuất huyết dưới nhện đơn thuần KHÔNG có triệu chứng đặc trưng là động kinh cục bộ (hay dấu hiệu thần kinh khu trú ở giai đoạn khởi phát, trừ khi có biến chứng khối máu tụ chèn ép nhu mô hoặc co thắt mạch gây nhồi máu não thứ phát).\n\n• Phân tích các phương án khác:\n- A. Đau đầu: Sai vì đau đầu đột ngột, dữ dội chưa từng có ('đau đầu sét đánh') là triệu chứng kinh điển và thường gặp nhất (>90%) của xuất huyết dưới nhện.\n- C. Cứng gáy: Sai vì máu trong khoang dưới nhện kích thích trực tiếp màng mềm và rễ thần kinh gây phản xạ co cứng cơ gáy (hội chứng màng não), thường xuất hiện rõ sau vài giờ.\n- D. Rối loạn ý thức: Sai vì tăng áp lực nội sọ đột ngột và giảm tưới máu não toàn thể trong xuất huyết dưới nhện thường gây lú lẫn, ngủ gà hoặc hôn mê ngay từ đầu.\n- Riêng B (Động kinh cục bộ) sẽ đúng trong các tổn thương khu trú tại vỏ não như u não vỏ não, áp xe não, dị dạng động tĩnh mạch (AVM) vỏ não, dập não hoặc nhồi máu/xuất huyết vỏ não.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án a, b, c, d nhưng sai chính tả ở phương án b ('Động kinh cụ bộ' -> sửa thành 'Động kinh cục bộ'). Đáp án chuẩn giữ nguyên là B."
     },
@@ -1687,16 +1721,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 84 (Phần II). [STT 13] 13. Cho hình ảnh MRI tổn thương cầu não (Tìm HA MRI có cầu não trong\nlec)",
+      "q": "Câu 84 (Phần II). Trên phim cộng hưởng từ (MRI) sọ não cắt ngang qua hố sau, cấu trúc thân não nằm phía trước não thất IV có bụng phình lớn về phía trước và hai cuống tiểu não giữa nối ra sau với tiểu não là cấu trúc nào?",
       "options": [
-        "A. Cuống não",
+        "A. Cuống não (Trung não)",
         "B. Cầu não",
-        "C. Hành não"
+        "C. Hành não",
+        "D. Tiểu não"
       ],
       "correct_idx": 1,
       "ans": "B. Cầu não",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo bài giảng Chẩn đoán hình ảnh thần kinh ĐHYHN (cộng hưởng từ sọ não - lát cắt đứng dọc giữa sagittal và cắt ngang axial): Cầu não (pons) là phần giữa của thân não, nằm trong hố sọ sau,...",
-      "exp": "Theo bài giảng Chẩn đoán hình ảnh thần kinh ĐHYHN (cộng hưởng từ sọ não - lát cắt đứng dọc giữa sagittal và cắt ngang axial): Cầu não (pons) là phần giữa của thân não, nằm trong hố sọ sau, phía trên là trung não (cuống đại não), phía dưới là hành não, phía trước tựa lên dốc nền xương chẩm (clivus) qua bể trước cầu não (nơi có động mạch thân nền chạy qua), và phía sau giới hạn nên phần trên sàn não thất IV (ngăn cách với tiểu não). Trên phim MRI đứng dọc giữa (T1W hoặc T2W), cầu não có hình ảnh cực kỳ đặc trưng là khối phình tròn lồi rõ ra phía trước (hình 'bụng chim bồ câu' / belly of pons). Trên lát cắt ngang (axial), cầu não rộng, nằm phía trước não thất IV và hai bên nối với tiểu não qua cuống tiểu não giữa rất dày.\n\n• Phân tích các phương án khác:\n- A. Cuống não (Trung não): Sai nếu mũi tên/tổn thương nằm ở khối phình giữa thân não. Trên MRI lát cắt ngang, trung não có hình 'đầu chuột Mickey' đặc trưng (hai cuống đại não ở trước, cống não Sylvius và mái trung não/củ não sinh tư ở sau), nằm ngay phía trên cầu não.\n- C. Hành não: Sai nếu tổn thương nằm ở khối phình lớn của cầu não. Hành não là phần thấp nhất, thon nhỏ dần nằm ngay dưới rãnh hành - cầu và liên tiếp với tủy sống cổ tại lỗ lớn xương chẩm.\n- D. Tiểu não (phục dựng): Sai vì tiểu não nằm ở phía sau thân não và não thất IV, có cấu trúc nhiều nếp lá tiểu não (folia) song song rất đặc trưng trên MRI.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu hình ảnh MRI đính kèm (chỉ ghi chú 'Cho hình ảnh MRI tổn thương cầu não - Tìm HA MRI có cầu não trong lec') và thiếu phương án d (bổ sung 'D. Tiểu não'). Dựa trên mô tả trực tiếp của đề gốc, đáp án là B. Cầu não; đồng thời giải thích chi tiết mốc nhận diện cầu não trên MRI để sinh viên đối chiếu với hình trong bài giảng."
+      "hint": "Gợi ý: Phân biệt hình thái mặt cắt ngang của 3 tầng thân não trên MRI: trung não (hình chuột Mickey), cầu não (bụng tròn rộng nối cuống tiểu não giữa) và hành não (nhỏ thuôn dưới).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên lát cắt ngang MRI qua hố sau, CẦU NÃO (pons) nằm ở tầng giữa thân não, có hình bầu tròn phình rộng ra phía trước (phần nền cầu não chứa nhân cầu và bó vỏ - tủy), mặt sau tạo nửa trên sàn não thất IV và hai bên nối trực tiếp với bán cầu tiểu não qua hai cuống tiểu não giữa rất to.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Trung não (cuống não) nằm ở tầng trên thân não, trên lát cắt ngang có hai cuống đại não nhô ra trước (hình tai chuột Mickey), ở giữa là cống não Sylvius và phía sau là củ não sinh tư. A sẽ đúng khi mô tả hình ảnh cống não và hai cuống đại não.\n- C sai: Hành não nằm ở tầng dưới thân não, kích thước nhỏ hơn cầu não rõ rệt, mặt trước có hai tháp hành và hai trám hành, liên tiếp xuống tủy sống qua lỗ chẩm. C sẽ đúng khi lát cắt đi ngang qua lỗ chẩm/tháp hành.\n- D sai: Tiểu não nằm phía SAU thân não và não thất IV, có bề mặt nhiều rãnh nhỏ song song (lá tiểu não). D sẽ đúng khi mũi tên chỉ khối có các lá cuộn nằm sau não thất IV."
     },
     {
       "id": "q_85",
@@ -1704,16 +1739,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 85 (Phần II). [STT 14] 14. Cho hình CT dựng mạch, hỏi mạch gì",
+      "q": "Câu 85 (Phần II). Trên phim chụp cắt lớp vi tính dựng hình mạch máu não (CTA) đa giác Willis, nhánh động mạch lớn nhất tách từ đầu tận động mạch cảnh trong chạy ngang ra phía ngoài là động mạch nào?",
       "options": [
-        "A. ĐM đốt sống",
-        "B. ĐM thân nền",
-        "C. ĐM não giữa"
+        "A. Động mạch đốt sống",
+        "B. Động mạch thân nền",
+        "C. Động mạch não giữa",
+        "D. Động mạch não trước"
       ],
       "correct_idx": 2,
-      "ans": "C. ĐM não giữa",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo giáo trình Giải phẫu mạch máu não kết hợp Chẩn đoán hình ảnh ĐHYHN (phim CTA/MRA dựng hình 3D vòng động mạch Willis): Động mạch não giữa (Middle Cerebral Artery - MCA) là nhánh tận lớn...",
-      "exp": "Theo giáo trình Giải phẫu mạch máu não kết hợp Chẩn đoán hình ảnh ĐHYHN (phim CTA/MRA dựng hình 3D vòng động mạch Willis): Động mạch não giữa (Middle Cerebral Artery - MCA) là nhánh tận lớn nhất của động mạch cảnh trong. Trên hình dựng mạch nhìn từ trên xuống hoặc từ trước ra sau, đoạn M1 của động mạch não giữa rất dễ nhận diện vì nó tách ra từ đỉnh động mạch cảnh trong, chạy ngang sang hai bên hướng về rãnh bên (Sylvius) rồi chia thành các nhánh nông (M2–M4) tỏa rộng ra mặt ngoài bán cầu đại não. Đây cũng là chi tiết được hỏi lặp lại nhiều nhất trong đề thi S2.8 ĐHYHN.\n\n• Phân tích các phương án khác:\n- A. Động mạch đốt sống (Vertebral artery): Đúng khi mũi tên chỉ vào cặp động mạch đi từ dưới vùng cổ chui qua lỗ lớn xương chẩm lên mặt trước hành não, tiến lại gần nhau ở bờ dưới cầu não để hợp nhất thành động mạch thân nền.\n- B. Động mạch thân nền (Basilar artery): Đúng khi mũi tên chỉ vào thân động mạch duy nhất, kích thước lớn chạy thẳng đứng dọc đường giữa phía trước cầu não (tạo bởi sự hợp lưu của hai động mạch đốt sống) trước khi chia đôi ở bờ trên cầu não thành hai động mạch não sau.\n- D. Động mạch não trước (Anterior cerebral artery - phương án phục dựng): Đúng khi mũi tên chỉ vào nhánh tách từ động mạch cảnh trong chạy vào trong và ra trước (đoạn A1), nối với bên đối diện qua động mạch thông trước rồi chạy dọc khe liên bán cầu (đoạn A2).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu hình ảnh CT dựng mạch (CTA) đính kèm và thiếu phương án d (bổ sung 'D. Động mạch não trước'). Đối chiếu với ngân hàng đề S2.8 ĐHYHN (ISSR K119 câu 29, SVTN câu 5, K117 câu 5), hình dựng mạch đa giác Willis kinh điển nhất trong bài giảng thường đặt mũi tên chỉ vào ĐỘNG MẠCH NÃO GIỮA (đoạn M1) hoặc đôi khi là ĐỘNG MẠCH THÂN NỀN. Do thiếu ảnh gốc, chốt đáp án đại diện phổ biến nhất là C. Động mạch não giữa (đồng thời cung cấp đầy đủ tiêu chuẩn nhận diện cả 3 mạch trên hình CTA/MRA)."
+      "ans": "C. Động mạch não giữa",
+      "hint": "Gợi ý: Phân biệt tuần hoàn sau (đốt sống - thân nền) với nhánh chạy ngang ra ngoài của tuần hoàn trước (động mạch cảnh trong).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên phim CTA dựng hình đa giác Willis, ĐỘNG MẠCH NÃO GIỮA (MCA) là nhánh tận lớn nhất của động mạch cảnh trong (thuộc hệ tuần hoàn não trước), chạy ngang ra phía ngoài hướng về khe Sylvius để cấp máu cho hầu hết mặt ngoài bán cầu đại não.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Hai động mạch đốt sống chạy dọc hai bên mặt trước hành não từ dưới lên rồi hợp lại ở rãnh hành - cầu tạo thành động mạch thân nền. A sẽ đúng khi mũi tên chỉ cặp mạch đi lên từ lỗ chẩm.\n- B sai: Động mạch thân nền là thân mạch đơn chạy thẳng dọc rãnh nền ở mặt trước cầu não, phía trên chia hai nhánh tận là hai động mạch não sau. B sẽ đúng khi mũi tên chỉ thân mạch đơn nằm giữa cầu não.\n- D sai: Động mạch não trước chạy vào trong và ra phía trước vào khe liên bán cầu (nối với bên đối diện qua động mạch thông trước). D sẽ đúng khi mũi tên chỉ nhánh chạy dọc đường giữa ra trước."
     },
     {
       "id": "q_86",
@@ -1759,16 +1795,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 88 (Phần II). [STT 17] 17. Biểu hiện của 47 XYY",
+      "q": "Câu 88 (Phần II). Biểu hiện lâm sàng đặc trưng hay gặp của hội chứng Jacobs (47,XYY) là gì?",
       "options": [
-        "A. Hung hãn và có rối loạn hành vi nhỏ",
-        "B. Có nếp gấp cổ, …",
-        "C. Béo phì, Chậm phát triển tâm thần"
+        "A. Thường có vóc dáng cao, đôi khi tăng tính hung hãn và có rối loạn hành vi nhẹ",
+        "B. Có nếp gấp cổ (cổ màng), vóc dáng lùn, vô kinh nguyên phát",
+        "C. Béo phì nặng, giảm trương lực cơ sơ sinh, chậm phát triển tâm thần",
+        "D. Chậm phát triển trí tuệ nặng, khe mắt xếch, rãnh khỉ lòng bàn tay"
       ],
       "correct_idx": 0,
-      "ans": "A. Hung hãn và có rối loạn hành vi nhỏ",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Di truyền Y học và bài 'Cơ sở di truyền các rối loạn tâm thần' Module S2.8 ĐHYHN, hội chứng 47, XYY (Hội chứng Jacobs - hội chứng siêu nam) là bất thường số lượng nhiễm sắc...",
-      "exp": "Theo giáo trình Di truyền Y học và bài 'Cơ sở di truyền các rối loạn tâm thần' Module S2.8 ĐHYHN, hội chứng 47, XYY (Hội chứng Jacobs - hội chứng siêu nam) là bất thường số lượng nhiễm sắc thể giới tính ở nam giới (thừa 1 NST Y do không phân ly ở giảm phân II của tinh trùng). Đặc điểm kiểu hình điển hình gồm: chiều cao vượt trội so với trung bình, hình thể bình thường, khả năng sinh sản thường bảo tồn, trí tuệ đa số bình thường (hoặc IQ hơi thấp hơn trung bình một chút), nhưng có tỷ lệ cao hơn bình thường các rối loạn học tập, chậm nói, tăng tính xung động, hung hãn và các rối loạn hành vi nhẹ/nhỏ.\n\n• Phân tích các phương án khác:\n- B. Có nếp gấp cổ (cổ màng), tầm vóc thấp, rối loạn phát triển buồng trứng: Sai vì đây là biểu hiện điển hình của HỘI CHỨNG TURNER (45, X) ở nữ giới.\n- C. Béo phì, chậm phát triển tâm thần (kèm giảm trương lực cơ sơ sinh, thèm ăn không kiểm soát): Sai vì đây là biểu hiện đặc trưng của HỘI CHỨNG PRADER - WILLI (mất đoạn 15q11-q13 có nguồn gốc từ bố hoặc disomy đơn nguồn từ mẹ).\n- D. Chậm phát triển trí tuệ nặng, khe mắt xếch, rãnh khỉ (phục dựng): Sai vì đây là biểu hiện kinh điển của HỘI CHỨNG DOWN (Trisomy 21).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và viết lửng ở phương án b ('Có nếp gấp cổ, ...'). Đã phục dựng đầy đủ phương án B là 'Có nếp gấp cổ (cổ màng), lùn, vô kinh' và bổ sung phương án D là 'D. Chậm phát triển trí tuệ nặng, khe mắt xếch, rãnh khỉ'. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Thường có vóc dáng cao, đôi khi tăng tính hung hãn và có rối loạn hành vi nhẹ",
+      "hint": "Gợi ý: Phân biệt kiểu hình của lệch bội thừa NST Y (47,XYY) với Turner (45,X), Prader-Willi và Down (Trisomy 21).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN, hội chứng Jacobs (nam giới có công thức NST 47,XYY) thường có kiểu hình gần bình thường với chiều cao vượt trội, khả năng sinh sản thường bảo tồn, nhưng có nguy cơ cao hơn về khó khăn học tập, chậm nói, tăng động giảm chú ý, xung động/hung hãn và rối loạn hành vi nhẹ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Nếp gấp cổ (cổ màng), vóc dáng lùn và vô kinh nguyên phát là biểu hiện kinh điển của hội chứng TURNER (45,X ở nữ). B sẽ đúng khi đề hỏi hội chứng Turner.\n- C sai: Giảm trương lực cơ sơ sinh sau đó ăn nhiều không kiểm soát gây béo phì nặng và chậm phát triển trí tuệ là đặc trưng của hội chứng PRADER-WILLI (mất đoạn 15q11-q13 nguồn gốc bố). C sẽ đúng khi đề hỏi hội chứng Prader-Willi.\n- D sai: Khe mắt xếch, nếp quạt, rãnh khỉ lòng bàn tay và chậm phát triển trí tuệ là biểu hiện kinh điển của hội chứng DOWN (Trisomy 21). D sẽ đúng khi đề hỏi hội chứng Down."
     },
     {
       "id": "q_89",
@@ -1794,15 +1831,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 90 (Phần II). [STT 19] 19. Bệnh nhân vào viện hội chứng DOWN (giống review)\n19.1 Thứ tự thăm khám là:\na.hỏi tiền sử/ thăm khám lâm sàng/ lập phả hệ/ xét nghiệmb.\nĐảo lại đáp án trên\n19.2 Cho bé làm xét nghiệm gì\na.CT não\nb.Gen\nc.NST đồ\nd.MRI\n19.3 Bố mẹ muốn đẻ thêm thì cần làm sàng lọc gì? (Bn bị DOWN chuyển\nđoạn)\na.Sàng lọc trước sinh\nb.XN NST cả bố mẹ\nc.Xn NST 3 đời",
+      "q": "Câu 90 (Phần II). Một cặp vợ chồng đưa con đến khám nghi ngờ mắc hội chứng Down. Thứ tự quy trình tiếp cận chuẩn, xét nghiệm chẩn đoán xác định cho trẻ và chỉ định tiếp theo khi trẻ mắc Down thể chuyển đoạn muốn sinh thêm con lần lượt là:",
       "options": [
-        "A. 19.1: A. Hỏi tiền sử / Thăm khám lâm sàng / Lập phả hệ / Xét nghiệm (xét nghiệm nằm cuối cùng) | 19.2: C. Nhiễm sắc thể đồ (NST đồ) | 19.3: B. Xét nghiệm NST cả bố mẹ",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hỏi tiền sử → Lập phả hệ & khám lâm sàng → Chỉ định xét nghiệm; làm NST đồ cho trẻ; làm NST đồ cho cả bố và mẹ",
+        "B. Chỉ định xét nghiệm → Hỏi tiền sử → Khám lâm sàng; chụp CT sọ não cho trẻ; làm NST đồ 3 đời ngay lập tức",
+        "C. Hỏi tiền sử → Lập phả hệ & khám lâm sàng → Chỉ định xét nghiệm; giải trình tự đơn gen cho trẻ; không cần xét nghiệm bố mẹ",
+        "D. Khám lâm sàng → Chỉ định xét nghiệm → Hỏi tiền sử; chụp MRI sọ não cho trẻ; chỉ cần sàng lọc trước sinh mà không xét nghiệm bố mẹ"
       ],
       "correct_idx": 0,
-      "ans": "A. 19.1: A. Hỏi tiền sử / Thăm khám lâm sàng / Lập phả hệ / Xét nghiệm (xét nghiệm nằm cuối cùng)",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Tiểu câu 19.1 (A): Quy trình tiếp cận lâm sàng và tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN gồm 4 bước tuần tự: (1) Hỏi bệnh sử, tiền sử bản thân và gia đình; (2) Lập sơ...",
-      "exp": "- Tiểu câu 19.1 (A): Quy trình tiếp cận lâm sàng và tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN gồm 4 bước tuần tự: (1) Hỏi bệnh sử, tiền sử bản thân và gia đình; (2) Lập sơ đồ phả hệ và thăm khám lâm sàng toàn diện để định hướng chẩn đoán hội chứng; (3) Chỉ định xét nghiệm di truyền phù hợp để chẩn đoán xác định (xét nghiệm luôn nằm ở bước cuối sau khi đã có định hướng lâm sàng và phả hệ, không bao giờ làm xét nghiệm trước khi hỏi bệnh và khám).\n- Tiểu câu 19.2 (C. NST đồ): Hội chứng Down do bất thường số lượng (thể tam nhiễm 21 thuần: 47,XX,+21 hoặc 47,XY,+21) hoặc bất thường cấu trúc (chuyển đoạn Robertson, thường gặp t(14;21) hoặc t(21;21)). Xét nghiệm tiêu chuẩn vàng để chẩn đoán xác định và phân loại chính xác thể Down là lập NHIỄM SẮC THỂ ĐỒ (Karyotype / công thức NST tế bào máu ngoại vi).\n- Tiểu câu 19.3 (B. Xét nghiệm NST cả bố mẹ): Khi trẻ được xác định mắc hội chứng Down thể CHUYỂN ĐOẠN (ví dụ 46,XY,der(14;21),+21), khoảng 1/3 trường hợp là di truyền từ bố hoặc mẹ mang chuyển đoạn cân bằng (kiểu hình hoàn toàn bình thường nhưng có 45 NST). Do đó, việc CẦN LÀM TRƯỚC TIÊN cho cặp vợ chồng muốn sinh thêm con là xét nghiệm NST đồ cho cả bố và mẹ để xác định nguy cơ tái phát (nếu mẹ mang chuyển đoạn cân bằng 14;21 nguy cơ sinh con Down ~10–15%; nếu bố mang nguy cơ ~2–5%; đặc biệt nếu bố hoặc mẹ mang chuyển đoạn cân bằng 21;21 thì 100% con sống sẽ mắc Down). Sau đó mới tư vấn kế hoạch mang thai và chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- Tiểu câu 19.1:\n  + B (Các phương án đảo vị trí đưa xét nghiệm lên trước khám/hỏi bệnh): Sai vì vi phạm nguyên tắc thực hành lâm sàng và tư vấn di truyền; chỉ định xét nghiệm tràn lan trước khi khám và lập phả hệ sẽ không trúng đích và tốn kém.\n- Tiểu câu 19.2:\n  + A. CT não & D. MRI: Sai vì chẩn đoán hình ảnh sọ não không thể chẩn đoán xác định hội chứng Down (không nhìn thấy bộ NST).\n  + B. Xét nghiệm gen (giải trình tự gen): Sai vì hội chứng Down là bất thường mức độ nhiễm sắc thể (lớn), không phải đột biến điểm đơn gen; làm giải trình tự gen không phải lựa chọn đầu tay.\n- Tiểu câu 19.3:\n  + A. Sàng lọc trước sinh: Sai vì đây là bước làm SAU KHI đã có thai, chưa trả lời được nguồn gốc chuyển đoạn và nguy cơ tái phát của cặp vợ chồng trước khi quyết định mang thai (chưa kể các xét nghiệm sàng lọc huyết thanh/NIPT chỉ là sàng lọc, trường hợp bố/mẹ mang chuyển đoạn cần chẩn đoán trước sinh xâm lấn như chọc ối/sinh thiết gai rau làm NST đồ).\n  + C. Xét nghiệm NST 3 đời: Sai vì quá tốn kém và không cần thiết bước đầu; chỉ mở rộng xét nghiệm cho người thân khác (anh chị em ruột) NẾU kết quả NST đồ của bố hoặc mẹ dương tính mang chuyển đoạn cân bằng.\n\n• Ghi chú hiệu đính:\nCâu thân chung gồm 3 tiểu câu (19.1, 19.2, 19.3). Tiểu câu 19.1 ghi tóm tắt đáp án b là 'Đảo lại đáp án trên' và thiếu c, d; tiểu câu 19.3 thiếu phương án d (bổ sung 'D. Không cần làm xét nghiệm gì vì Down chỉ xảy ra ngẫu nhiên'). Lưu ý ở 19.1: theo quy trình chuẩn tư vấn di truyền (giáo trình Di truyền Y học ĐHYHN và ISSR K119 câu 55), bước 'Xét nghiệm cận lâm sàng' LUÔN nằm ở vị trí CUỐI CÙNG (Hỏi tiền sử -> Lập phả hệ / Thăm khám lâm sàng -> Chỉ định xét nghiệm). Các đáp án chuẩn: 19.1: A, 19.2: C, 19.3: B."
+      "ans": "A. Hỏi tiền sử → Lập phả hệ & khám lâm sàng → Chỉ định xét nghiệm; làm NST đồ cho trẻ; làm NST đồ cho cả bố và mẹ",
+      "hint": "Gợi ý: Kết hợp 3 nguyên tắc vàng tư vấn di truyền hội chứng Down: xét nghiệm luôn ở bước cuối sau khám & phả hệ, chẩn đoán xác định bằng NST đồ, và Down chuyển đoạn bắt buộc làm NST đồ cả bố mẹ.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Di truyền Y học ĐHYHN:\n1. Thứ tự thăm khám: (1) Hỏi bệnh sử/tiền sử → (2) Lập phả hệ & thăm khám lâm sàng → (3) Chỉ định xét nghiệm di truyền phù hợp (xét nghiệm luôn ở bước cuối cùng sau khi đã có định hướng lâm sàng).\n2. Xét nghiệm chẩn đoán xác định cho trẻ: Lập NHIỄM SẮC THỂ ĐỒ (Karyotype) từ tế bào lympho máu ngoại vi để khẳng định thừa NST 21 và phân biệt thể ba 21 tự do (~95%) với thể chuyển đoạn Robertson (~3–4%) hay thể khảm.\n3. Khi trẻ là Down thể chuyển đoạn (ví dụ t(14;21) hoặc t(21;21)): Bước cần làm ĐẦU TIÊN là xét nghiệm NST đồ cho CẢ BỐ VÀ MẸ để xác định xem bố hoặc mẹ có phải người lành mang chuyển đoạn cân bằng hay không, từ đó tính chính xác nguy cơ tái phát và tư vấn chẩn đoán trước sinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Đưa xét nghiệm lên đầu là ngược quy trình lâm sàng; CT sọ não không chẩn đoán được bất thường NST; không chỉ định xét nghiệm NST đại trà cho cả 3 đời ngay từ đầu (chỉ mở rộng sang họ hàng nếu bố hoặc mẹ mang chuyển đoạn cân bằng).\n- C sai: Giải trình tự đơn gen chỉ phát hiện đột biến điểm đơn gen (như Thalassemia, Rett), không phải xét nghiệm đầu tay cho bất thường số lượng/cấu trúc toàn NST như hội chứng Down; bỏ qua xét nghiệm bố mẹ sẽ bỏ sót người lành mang chuyển đoạn cân bằng.\n- D sai: Đảo ngược thứ tự khám; MRI sọ não không chẩn đoán được bộ NST; chỉ làm sàng lọc trước sinh khi đã có thai mà chưa biết tình trạng chuyển đoạn của bố mẹ không thể tư vấn nguy cơ trước mang thai (chưa kể nếu bố/mẹ mang chuyển đoạn 21;21 thì 100% con sống sẽ mắc Down)."
     },
     {
       "id": "q_91",
@@ -1848,13 +1887,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 93 (Phần II). [STT 22] 22. Cơ chế chính của khứu giác:",
       "options": [
-        "A. Thể dịch vì chất gây mùi phải tan trong niêm mạc",
-        "B. Hóa học vì phải gắn vào receptor gây khử cực",
-        "C. Vật lý vì chất đấy phải phải hơi",
-        "D. Thần kinh vì …"
+        "A. Thể dịch vì phân tử chất mùi phải hòa tan trong lớp dịch nhầy niêm mạc mũi",
+        "B. Hóa học vì phân tử chất mùi phải gắn đặc hiệu vào receptor gây khử cực màng",
+        "C. Vật lý vì chất gây mùi phải bay hơi vào khoang mũi",
+        "D. Thần kinh vì phân tử mùi phải kích thích đầu tận thần kinh truyền về trung tâm"
       ],
       "correct_idx": 1,
-      "ans": "B. Hóa học vì phải gắn vào receptor gây khử cực",
+      "ans": "B. Hóa học vì phân tử chất mùi phải gắn đặc hiệu vào receptor gây khử cực màng",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý khứu giác - khớp với câu 20 ISSR K119), tế bào khứu giác là các hóa thụ thể (chemoreceptor). Cơ chế CHỦ YẾU để kích thích các tế bào khứu giác...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý khứu giác - khớp với câu 20 ISSR K119), tế bào khứu giác là các hóa thụ thể (chemoreceptor). Cơ chế CHỦ YẾU để kích thích các tế bào khứu giác là CƠ CHẾ HÓA HỌC: các phân tử chất mùi sau khi bay hơi vào khoang mũi và hòa tan trong lớp niêm dịch sẽ gắn đặc hiệu với các phân tử protein cảm thụ (receptor gắn G-protein Golf) nằm trên màng lông khứu giác. Sự gắn kết hóa học này hoạt hóa enzym adenylate cyclase làm tăng AMP vòng (cAMP) nội bào -> mở các kênh ion Na+ (và Ca2+) trên màng -> gây khử cực màng tạo điện thế receptor và phát sinh xung động thần kinh truyền theo dây thần kinh khứu giác (dây I) về hành khứu.\n\n• Phân tích các phương án khác:\n- A. Cơ chế thể dịch vì chất gây mùi phải tan trong niêm dịch: Sai vì việc hòa tan trong lớp nhầy (niêm dịch) chỉ là điều kiện tiền đề để phân tử mùi khuếch tán tiếp cận được với lông khứu giác, không phải cơ chế kích thích chủ yếu (và cơ chế thể dịch dùng để chỉ điều hòa qua hormone/chất hòa tan trong máu).\n- C. Cơ chế vật lý vì chất đó phải bay hơi: Sai vì tính bay hơi chỉ là điều kiện vật lý để chất mùi theo luồng khí hít vào đi tới được vùng niêm mạc khứu giác ở trần hốc mũi, không trực tiếp gây khử cực màng.\n- D. Cơ chế thần kinh vì phân tử mùi kích thích receptor rồi truyền về trung tâm: Sai vì đây là mô tả đường dẫn truyền sau khi tế bào khứu giác đã bị kích thích, không giải thích bản chất cơ chế kích thích tại thụ thể.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án a, b, c, d nhưng sai chính tả ở phương án c ('phải phải hơi' -> sửa thành 'phải bay hơi') và bỏ lửng phương án d ('Thần kinh vì ...' -> phục dựng: 'Thần kinh vì phân tử mùi phải kích thích vào receptor rồi truyền về trung tâm'). Đáp án chuẩn giữ nguyên là B."
     },
@@ -1944,7 +1983,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "D. Tổn thương bao trong bán cầu trái"
       ],
       "correct_idx": 1,
-      "ans": "B. Hội chứng Millard-Gubler (tổn thương phần nền cầu não / rãnh hành - cầu trái)",
+      "ans": "B. Hội chứng Millard-Gubler (cầu não thấp / rãnh hành - cầu trái)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân tích ca lâm sàng theo giáo trình Giải phẫu thần kinh và Thần kinh học ĐHYHN: - Bệnh nhân có tam chứng giao bên kinh điển của HỘI CHỨNG MILLARD - GUBLER (tổn thương phần nền cầu não bên...",
       "exp": "Phân tích ca lâm sàng theo giáo trình Giải phẫu thần kinh và Thần kinh học ĐHYHN:\n- Bệnh nhân có tam chứng giao bên kinh điển của HỘI CHỨNG MILLARD - GUBLER (tổn thương phần nền cầu não bên trái / vùng rãnh hành - cầu bên trái):\n  (1) Liệt nửa người bên PHẢI: do tổn thương bó vỏ - tủy (bó tháp) ở cầu não bên TRÁI (trước khi bó tháp bắt chéo ở hành não dưới).\n  (2) Liệt dây VII ngoại biên bên TRÁI: mắt trái nhắm không kín (dấu hiệu Charles Bell dương tính bên trái), mất nếp nhăn trán trái, miệng và nhân trung bị kéo lệch sang bên lành là bên PHẢI.\n  (3) Liệt dây VI bên TRÁI (27.1): tổn thương nhân hoặc sợi dây thần kinh vận nhãn ngoài (dây VI) đi ra ở rãnh hành - cầu bên trái làm liệt cơ thẳng ngoài mắt trái -> khi nhìn thẳng mắt trái bị lác trong, khi bảo liếc sang trái thì nhãn cầu trái không đưa ra ngoài được (trong khi mắt phải liếc trong bình thường).\n- Lưu ý thêm thời điểm khởi phát đột quỵ (nếu hỏi như câu gốc): là 3 giờ sáng (thời điểm cuối cùng bệnh nhân được chứng kiến còn bình thường - Last Known Well). Động mạch thường liên quan là nhánh xuyên cầu não của động mạch thân nền hoặc động mạch tiểu não trước dưới (AICA).\n\n• Phân tích các phương án khác:\n- B. Liệt dây III trái (phục dựng): Sai vì liệt dây III trái sẽ gây sụp mi mắt trái, giãn đồng tử trái, mắt trái lác NGOÀI và xuống dưới (mất vận động cơ thẳng trên, thẳng trong, thẳng dưới, chéo dưới), gặp trong hội chứng Weber (tổn thương cuống đại não/trung não trái kèm liệt nửa người phải).\n- C. Liệt dây IV trái (phục dựng): Sai vì liệt dây IV (ròng rọc) làm liệt cơ chéo trên, gây nhìn đôi khi nhìn xuống dưới và vào trong (khó đi xuống cầu thang), bệnh nhân thường nghiêng đầu về bên lành để bù trừ.\n- D. Liệt dây III phải (phục dựng): Sai cả về bên tổn thương (tổn thương cầu não trái không gây liệt dây sọ bên phải) lẫn biểu hiện vận nhãn.\n\n• Ghi chú hiệu đính:\nĐề gốc là câu thân chung ca lâm sàng đột quỵ thân não nhưng bị thiếu hình ảnh minh họa khám vận nhãn, thiếu các phương án b, c, d của tiểu câu 27.1 và thiếu các tiểu câu còn lại (so sánh với ISSR K119 câu 48 cùng ca bệnh: nam thuận tay phải, 23h ngủ, 3h sáng đi vệ sinh bình thường, 6h sáng liệt nửa người phải, nhân trung lệch phải, mắt trái nhắm không kín, mắt trái không liếc ngoài được). Đã phục dựng đủ 4 phương án cho tiểu câu 27.1: A. Liệt dây VI trái, B. Liệt dây III trái, C. Liệt dây IV trái, D. Liệt dây III phải; đồng thời phân tích đầy đủ định khu tổn thương (Hội chứng Millard-Gubler tại cầu não bên trái). Đáp án chuẩn cho 27.1 là A."
     },
@@ -1954,15 +1993,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 99 (Phần II). [STT 28] 28. Bn vào viện vì có biểu hiện tê bì, rối loạn cơ tròn, yếu cơ chi dưới. MRI\ncó thoát vị đĩa đệm\nL3 L4, ko có babinskia.",
+      "q": "Câu 99 (Phần II). Bệnh nhân vào viện có biểu hiện tê bì vùng yên ngựa, rối loạn cơ tròn, yếu cơ hai chi dưới, không có dấu hiệu Babinski; MRI cột sống thắt lưng thấy thoát vị đĩa đệm tầng L3–L4 chèn ép nặng ống sống. Hội chứng phù hợp nhất là:",
       "options": [
-        "A. Hc đuôi ngựa",
-        "B. Hc thắt lưng cùng",
-        "C. Hc nón tủy",
-        "D. Tổn thương rễ trước"
+        "A. Hội chứng đuôi ngựa",
+        "B. Hội chứng rễ thắt lưng - cùng đơn thuần",
+        "C. Hội chứng nón tủy",
+        "D. Tổn thương đơn thuần rễ trước"
       ],
       "correct_idx": 0,
-      "ans": "A. Hc đuôi ngựa",
+      "ans": "A. Hội chứng đuôi ngựa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo giáo trình Giải phẫu và Ngoại thần kinh ĐHYHN, ở người trưởng thành, tủy sống (đầu tận cùng là nón tủy - conus medullaris) kết thúc ở ngang mức bờ dưới đốt sống thắt lưng L1 đến bờ trên...",
       "exp": "Theo giáo trình Giải phẫu và Ngoại thần kinh ĐHYHN, ở người trưởng thành, tủy sống (đầu tận cùng là nón tủy - conus medullaris) kết thúc ở ngang mức bờ dưới đốt sống thắt lưng L1 đến bờ trên L2. Từ ngang mức L2 trở xuống đến xương cùng, trong ống sống không còn nhu mô tủy sống mà chỉ còn bó các rễ thần kinh thắt lưng - cùng chạy dọc xuống dưới gọi là CHÙM ĐUÔI NGỰA (cauda equina). Bệnh nhân có thoát vị đĩa đệm tầng L3–L4 (nằm dưới mức nón tủy) chèn ép vào các rễ thần kinh chùm đuôi ngựa, gây ra HỘI CHỨNG ĐUÔI NGỰA với các biểu hiện đặc trưng của tổn thương neuron vận động dưới (ngoại biên): yếu/liệt mềm hai chi dưới, giảm/mất phản xạ gân xương, KHÔNG có dấu hiệu Babinski (vì không tổn thương bó tháp tủy sống), tê bì/mất cảm giác chi dưới và vùng yên ngựa, kèm rối loạn cơ tròn (bí tiểu hoặc tiểu không tự chủ).\n\n• Phân tích các phương án khác:\n- B. Hội chứng thắt lưng cùng: Sai vì đây không phải tên hội chứng định khu giải phẫu chuẩn cho tình trạng chèn ép đa rễ trong ống sống dưới mức L2 gây rối loạn cơ tròn; thuật ngữ này dễ nhầm với tổn thương đám rối thắt lưng - cùng ngoài ống sống (thường 1 bên, ít gây rối loạn cơ tròn sớm).\n- C. Hội chứng nón tủy (Conus medullaris syndrome): Sai về vị trí giải phẫu vì nón tủy nằm ở ngang mức đốt sống T12–L1 (chứ không phải L3–L4). Ngoài ra, tổn thương vùng chóp/trên nón tủy thường đối xứng hai bên rõ, rối loạn cơ tròn rất sớm và có thể lẫn dấu hiệu bó tháp (Babinski dương tính nếu lan lên đoạn tủy trên nón).\n- D. Tổn thương rễ trước: Sai vì rễ trước chỉ chứa sợi vận động; bệnh nhân này có cả tê bì (tổn thương cảm giác - rễ sau) và rối loạn cơ tròn (rễ tự chủ cùng S2–S4) chứ không chỉ vận động đơn thuần.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án a, b, c, d nhưng sai chính tả từ 'babinskia' (sửa thành 'Babinski'). Đáp án chuẩn giữ nguyên là A."
     },
@@ -2008,16 +2047,19 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 102 (Phần II). [STT 31] 31. Đáp ứng STRESS thể dịch",
+      "q": "Câu 102 (Phần II). Thành phần nội tiết cốt lõi tham gia vào đáp ứng STRESS THỂ DỊCH (trục HPA) là gì?",
       "options": [
-        "A. Catecholamine",
-        "B. Glucocorticoid và ACH",
-        "C. Glucocorticoid"
+        "A. Catecholamine (Adrenaline và Noradrenaline)",
+        "B. Glucocorticoid (Cortisol) và ACTH",
+        "C. Chỉ đơn thuần Glucocorticoid mà không có vai trò tuyến yên",
+        "D. Dopamine và Serotonin"
       ],
       "correct_idx": 1,
-      "ans": "B. Glucocorticoid và ACH",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng 'Trục dưới đồi - tuyến yên - tuyến thượng thận (HPA) và đáp ứng stress' ĐHYHN, đáp ứng STRESS THỂ DỊCH (phản ứng chậm, duy trì lâu dài nhằm huy động nguồn năng lượng và chống...",
-      "exp": "Theo bài giảng 'Trục dưới đồi - tuyến yên - tuyến thượng thận (HPA) và đáp ứng stress' ĐHYHN, đáp ứng STRESS THỂ DỊCH (phản ứng chậm, duy trì lâu dài nhằm huy động nguồn năng lượng và chống viêm/ổn định nội môi) được thực hiện thông qua trục HPA: vùng dưới đồi tiết CRH -> kích thích thùy trước tuyến yên tiết ACTH (Adrenocorticotropic hormone) vào máu -> ACTH kích thích lớp bó vỏ thượng thận tổng hợp và bài tiết Glucocorticoid (chủ yếu là Cortisol). Do đó, cả ACTH và Glucocorticoid đều là các hormone cốt lõi của đáp ứng stress thể dịch. Việc đề review ghi 'ACH' là lỗi đánh máy rất hay gặp do thiếu chữ 'T' trong 'ACTH'.\n\n• Phân tích các phương án khác:\n- A. Catecholamine: Sai vì catecholamine (adrenaline, noradrenaline) là chất trung gian đặc trưng của đáp ứng stress THẦN KINH (phản ứng nhanh qua hệ giao cảm - tủy thượng thận).\n- C. Glucocorticoid: Chỉ đúng một phần (thiếu ACTH của tuyến yên) nếu phương án B đã ghi đúng là 'Glucocorticoid và ACTH'. Tuy nhiên, C sẽ trở thành đáp án ĐÚNG DUY NHẤT nếu đề thi thực tế thực sự viết 'Glucocorticoid và ACh (Acetylcholine)' như một phương án nhiễu.\n- D. Dopamine và Serotonin (phục dựng): Sai vì đây là các chất dẫn truyền thần kinh monoamin ở hệ TKTƯ điều hòa cảm xúc, tưởng thưởng và khí sắc, không phải hormone của đáp ứng stress thể dịch.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (bổ sung 'D. Dopamine và Serotonin') và ĐẶC BIỆT MẮC LỖI CHÍNH TẢ NGHIÊM TRỌNG ở phương án b: viết 'Glucocorticoid và ACH' (ACH là viết tắt của Acetylcholine, nhưng thực chất sinh viên gõ thiếu chữ T của ACTH - Adrenocorticotropic hormone!). Đã hiệu đính rõ: sau khi sửa 'ACH' thành 'ACTH', đáp án ĐẦY ĐỦ và CHÍNH XÁC nhất cho trục HPA trong đáp ứng stress thể dịch là B. Glucocorticoid và ACTH (lưu ý: nếu trong đề thi thật giữ nguyên chữ 'ACh' là Acetylcholine thì B sai và phải chọn C. Glucocorticoid)."
+      "ans": "B. Glucocorticoid (Cortisol) và ACTH",
+      "hint": "Gợi ý: Phân biệt chất trung gian của đáp ứng stress thần kinh nhanh (trục SAM) với các hormone trục dưới đồi - tuyến yên - vỏ thượng thận (trục HPA).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Trục dưới đồi - tuyến yên - tuyến thượng thận (HPA) và đáp ứng stress ĐHYHN, đáp ứng STRESS THỂ DỊCH (phản hồi chậm, kéo dài) diễn ra theo trục HPA: Vùng dưới đồi tiết CRH → thùy trước tuyến yên tiết ACTH vào máu → kích thích lớp bó vỏ thượng thận bài tiết Glucocorticoid (chủ yếu là Cortisol). Do đó cả ACTH và Glucocorticoid đều là các hormone cốt lõi của đáp ứng stress thể dịch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Catecholamine (Adrenaline, Noradrenaline) do tủy thượng thận và hệ giao cảm giải phóng là đặc trưng của đáp ứng stress THẦN KINH (phản ứng nhanh trục SAM). A sẽ đúng khi đề hỏi đáp ứng stress thần kinh nhanh.\n- C sai: Thiếu vai trò điều hòa thiết yếu của ACTH từ thùy trước tuyến yên (lưu ý: nếu đề thi in sai chữ 'ACTH' thành 'ACh' = Acetylcholine thì chọn phương án chỉ có Glucocorticoid).\n- D sai: Dopamine và Serotonin là các chất dẫn truyền thần kinh monoamine ở hệ TKTƯ liên quan đến tưởng thưởng và khí sắc, không phải hormone đáp ứng stress thể dịch. D sẽ đúng khi hỏi chất dẫn truyền trong vòng tưởng thưởng và bệnh trầm cảm.\n\n🛠️ HIỆU ĐÍNH ĐỀ GỐC: Sửa lỗi thiếu chữ 'T' trong đề review gốc ('ACH' → 'ACTH') và bổ sung phương án D.",
+      "is_trap": true,
+      "trap_note": "Đề review gốc gõ thiếu chữ 'T' thành 'Glucocorticoid và ACH' (dễ nhầm Acetylcholine); chuẩn trục HPA là 'Glucocorticoid và ACTH'."
     },
     {
       "id": "q_103",
@@ -2025,16 +2067,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 103 (Phần II). [STT 32] 32. Sợi thần kinh giao cảm trước hạch đến tủy thượng thận tiết gì:",
+      "q": "Câu 103 (Phần II). Sợi thần kinh giao cảm tiền hạch đi thẳng đến chi phối tủy thượng thận giải phóng chất dẫn truyền thần kinh nào sau đây?",
       "options": [
-        "A. Ach",
-        "B. Epi + Noepi",
-        "C. Dopamin"
+        "A. Acetylcholine (ACh)",
+        "B. Epinephrine và Norepinephrine",
+        "C. Dopamine",
+        "D. Serotonin và GABA"
       ],
       "correct_idx": 0,
-      "ans": "A. Ach",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ), TẤT CẢ các sợi thần kinh tiền hạch (trước hạch) của cả hệ giao cảm lẫn hệ phó giao cảm đều là sợi cholinergic và giải...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ), TẤT CẢ các sợi thần kinh tiền hạch (trước hạch) của cả hệ giao cảm lẫn hệ phó giao cảm đều là sợi cholinergic và giải phóng chất dẫn truyền thần kinh là ACETYLCHOLINE (ACh). Đối với tuyến tủy thượng thận, về mặt phôi thai học (nguồn gốc mào thần kinh) và sinh lý học, các tế bào ưa crom (chromaffin cells) của tủy thượng thận chính là các nơron hậu hạch giao cảm biến đổi không có sợi trục. Do đó, sợi giao cảm trước hạch đi thẳng từ sừng bên tủy sống (đoạn ngực T5–T9 qua dây tạng lớn) tới tiếp xúc trực tiếp với tế bào tủy thượng thận và giải phóng ACETYLCHOLINE; ACh gắn vào thụ thể nicotinic (Nn) trên màng tế bào tủy thượng thận kích thích chúng tiết Epinephrine (~80%) và Norepinephrine (~20%) vào dòng máu.\n\n• Phân tích các phương án khác:\n- B. Epinephrine + Norepinephrine (Adrenaline + Noradrenaline): Sai vì đây là các hormone do TẾ BÀO TỦY THƯỢNG THẬN (tương đương nơron sau hạch) bài tiết vào máu sau khi nhận kích thích, chứ KHÔNG phải chất do sợi giao cảm trước hạch tiết ra. Sẽ đúng nếu câu hỏi hỏi 'Tủy thượng thận tiết ra chất gì khi bị kích thích giao cảm?'.\n- C. Dopamine: Sai vì dopamine chỉ là chất trung gian trong quá trình sinh tổng hợp catecholamine bên trong tế bào tủy thượng thận, không phải chất dẫn truyền của sợi tiền hạch giao cảm.\n- D. Serotonin (phục dựng): Sai vì serotonin không tham gia dẫn truyền tại hạch giao cảm hay tủy thượng thận.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (bổ sung 'D. Serotonin / GABA') và viết tắt 'Ach', 'Epi + Noepi' (sai chính tả 'Noepi' -> 'Norepi' / Noradrenaline). Đã chuẩn hóa thuật ngữ. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Acetylcholine (ACh)",
+      "hint": "Gợi ý: Nhớ quy luật chung: TẤT CẢ các sợi tiền hạch của cả hệ giao cảm lẫn phó giao cảm đều là sợi cholinergic.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý hệ thần kinh tự chủ ĐHYHN, mọi sợi thần kinh TIỀN HẠCH của cả hệ giao cảm và phó giao cảm đều bài tiết ACETYLCHOLINE (ACh). Tủy thượng thận có nguồn gốc phôi thai tương đương một hạch giao cảm biến đổi (các tế bào ưa crom là nơron hậu hạch không có sợi trục), do đó sợi giao cảm tiền hạch đi thẳng đến tủy thượng thận giải phóng ACh gắn lên thụ thể nicotinic kích thích tủy thượng thận tiết catecholamine vào máu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Epinephrine (Adrenaline ~80%) và Norepinephrine (Noradrenaline ~20%) là sản phẩm do chính TẾ BÀO TỦY THƯỢNG THẬN (vai trò hậu hạch) tiết vào máu sau khi được kích thích, không phải chất do sợi tiền hạch tiết ra. B sẽ đúng khi đề hỏi hormone do tủy thượng thận bài tiết vào máu.\n- C sai: Dopamine chỉ là chất trung gian sinh tổng hợp catecholamine, không phải chất dẫn truyền chính của sợi giao cảm tiền hạch. C sẽ đúng khi hỏi chất dẫn truyền con đường liềm đen - thể vân hoặc trung não - hệ viền.\n- D sai: Serotonin và GABA là chất dẫn truyền chủ yếu trong hệ thần kinh trung ương và hệ thần kinh ruột, không phải của sợi giao cảm tiền hạch."
     },
     {
       "id": "q_104",
@@ -2042,16 +2085,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 104 (Phần II). [STT 33] 33. Thần kinh giao cảm với đối giao cảm giống nhau TRỪ:",
+      "q": "Câu 104 (Phần II). Hệ thần kinh giao cảm và hệ thần kinh phó giao cảm có các đặc điểm giống nhau sau đây, TRỪ:",
       "options": [
-        "A. Đều tiết Ach sợi trước hạch",
-        "B. Đều tiết Ach sợi sau hạch",
-        "C. Thân neuron đều ở TKTƯ"
+        "A. Sợi tiền hạch đều bài tiết Acetylcholine (ACh)",
+        "B. Sợi hậu hạch đều bài tiết Acetylcholine (ACh)",
+        "C. Thân nơron tiền hạch đều nằm trong hệ thần kinh trung ương",
+        "D. Đường dẫn truyền ly tâm đều gồm 2 chặng nơron (tiền hạch và hậu hạch)"
       ],
       "correct_idx": 1,
-      "ans": "B. Đều tiết Ach sợi sau hạch",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Sinh lý học và Giải phẫu hệ thần kinh tự chủ ĐHYHN, hệ giao cảm và hệ đối giao cảm (phó giao cảm) có các điểm giống nhau cơ bản: (1) Thân nơron tiền hạch đều nằm trong hệ thần...",
-      "exp": "Theo giáo trình Sinh lý học và Giải phẫu hệ thần kinh tự chủ ĐHYHN, hệ giao cảm và hệ đối giao cảm (phó giao cảm) có các điểm giống nhau cơ bản: (1) Thân nơron tiền hạch đều nằm trong hệ thần kinh trung ương (giao cảm ở sừng bên chất xám tủy sống T1–L2/L3; phó giao cảm ở các nhân sọ III, VII, IX, X tại thân não và sừng bên tủy cùng S2–S4); (2) Đường đi từ TKTƯ đến tạng đích đều qua 2 chặng nơron (tiền hạch và hậu hạch, trừ tủy thượng thận); (3) TẤT CẢ các sợi trước hạch của cả hai hệ đều tiết Acetylcholine (ACh) tác động lên thụ thể nicotinic (Nn) ở hạch tự chủ. Điểm KHÁC BIỆT căn bản nằm ở chất dẫn truyền thần kinh của sợi SAU HẠCH: sợi sau hạch đối giao cảm tiết Acetylcholine (tác động lên thụ thể muscarinic), trong khi ĐA SỐ sợi sau hạch giao cảm tiết NORADRENALINE (tác động lên thụ thể adrenergic α, β; chỉ có ngoại lệ nhỏ là sợi giao cảm sau hạch đến tuyến mồ hôi ngoại tiết và một số mạch máu cơ vân tiết ACh). Vì vậy phát biểu 'Đều tiết ACh ở sợi sau hạch' là SAI.\n\n• Phân tích các phương án khác:\n- A. Đều tiết ACh ở sợi trước hạch: Sai vì đây là điểm GIỐNG NHAU hoàn toàn giữa hệ giao cảm và đối giao cảm (100% sợi tiền hạch tự chủ là cholinergic).\n- C. Thân nơron (tiền hạch) đều ở TKTƯ: Sai vì đây là điểm GIỐNG NHAU giữa hai hệ (đều xuất phát từ chất xám tủy sống hoặc thân não; còn thân nơron hậu hạch nằm ở các hạch ngoại biên).\n- D. Đều gồm 2 chặng nơron tiền hạch và hậu hạch (phục dựng): Sai vì đây cũng là đặc điểm cấu trúc chung của hệ thần kinh tự chủ (khác với hệ thần kinh soma chỉ có 1 chặng nơron vận động từ TKTƯ đi thẳng tới cơ vân).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và viết tắt 'Ach', 'TKTƯ'. Đã phục dựng phương án D là 'D. Đều gồm 2 chặng nơron (tiền hạch và hậu hạch) trên đường dẫn truyền ly tâm'. Đáp án chuẩn giữ nguyên là B."
+      "ans": "B. Sợi hậu hạch đều bài tiết Acetylcholine (ACh)",
+      "hint": "Gợi ý: So sánh chất dẫn truyền thần kinh tại synap hậu hạch (cơ quan đích) giữa hệ giao cảm và phó giao cảm.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý hệ thần kinh tự chủ ĐHYHN, điểm khác biệt cơ bản ở chặng HẬU HẠCH là: hầu hết các sợi hậu hạch giao cảm bài tiết NORADRENALINE (sợi adrenergic, ngoại trừ tuyến mồ hôi và một số mạch máu cơ vân tiết ACh), trong khi toàn bộ sợi hậu hạch phó giao cảm bài tiết ACETYLCHOLINE (sợi cholinergic). Vì vậy phát biểu 'Sợi hậu hạch đều tiết ACh' là SAI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai (vì là đặc điểm giống nhau đúng): Mọi sợi tiền hạch giao cảm và phó giao cảm đều tiết ACh gắn thụ thể nicotinic. A sẽ đúng nếu đề hỏi điểm giống nhau ở chặng tiền hạch.\n- C sai (vì là đặc điểm giống nhau đúng): Thân nơron tiền hạch giao cảm nằm ở sừng bên tủy T1–L2, thân nơron tiền hạch phó giao cảm nằm ở thân não (nhân dây III, VII, IX, X) và tủy cùng S2–S4 — tất cả đều thuộc hệ TKTƯ. C sẽ đúng nếu đề hỏi vị trí thân nơron tiền hạch.\n- D sai (vì là đặc điểm giống nhau đúng): Cả hai phân hệ đều có cung dẫn truyền ly tâm gồm 2 nơron nối tiếp (tiền hạch và hậu hạch, khác với thần kinh vận động bản thể chỉ có 1 nơron). D sẽ đúng nếu đề hỏi đặc điểm chung của đường ly tâm thần kinh tự chủ."
     },
     {
       "id": "q_105",
@@ -2061,13 +2105,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 105 (Phần II). [STT 34] 34. Trí nhớ dài hạn cơ chế hình thành:",
       "options": [
-        "A. Do thay đổi cấu trúc, chức năng synap và tổng hợp protein/peptide nhớ",
+        "A. Do thay đổi cấu trúc, chức năng synap và tổng hợp protein/peptid nhớ",
         "B. Do tăng thời gian dẫn truyền điện thế hoạt động",
         "C. Chỉ do hoạt động của vòng phản hồi điện sinh học tạm thời",
         "D. Do giảm số lượng synap tại vỏ não"
       ],
       "correct_idx": 0,
-      "ans": "A. Do thay đổi cấu trúc, trức năng synapse + peptide nhớ",
+      "ans": "A. Do thay đổi cấu trúc, chức năng synap và tổng hợp protein/peptid nhớ",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập - khớp với K118 câu 47), trí nhớ được phân làm 3 mức: trí nhớ ngắn hạn (tức thời), trí nhớ trung hạn và trí nhớ dài hạn. Cơ...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập - khớp với K118 câu 47), trí nhớ được phân làm 3 mức: trí nhớ ngắn hạn (tức thời), trí nhớ trung hạn và trí nhớ dài hạn. Cơ chế hình thành TRÍ NHỚ DÀI HẠN đòi hỏi quá trình củng cố (consolidation) mang tính bền vững về mặt sinh học phân tử và hình thái học: (1) Thay đổi CẤU TRÚC và CHỨC NĂNG thực thể tại synap (tăng số lượng điểm giải phóng túi synap, tăng số lượng túi synap chứa chất dẫn truyền, tăng số lượng cúc tận cùng và gai đuôi gai tạo thêm các synap mới -> hiện tượng điện thế hóa dài hạn LTP); (2) Hoạt hóa gen và tổng hợp các protein mới / PEPTIDE NHỚ (memory peptides) giúp duy trì bền vững các thay đổi cấu trúc synap này trong nhiều năm hoặc suốt đời.\n\n• Phân tích các phương án khác:\n- B. Do tăng thời gian dẫn truyền (kéo dài thời gian dẫn truyền qua synap): Sai vì đây là cơ chế chính của TRÍ NHỚ TRUNG HẠN (tạm thời) thông qua sự biến đổi hóa học tạm thời tại màng trước/sau synap (ví dụ bất hoạt kênh K+ kéo dài điện thế hoạt động làm tăng dòng Ca2+ vào cúc tận cùng trong vài phút đến vài tuần).\n- C. Do vòng phản hồi tín hiệu điện (phục dựng): Sai vì đây là cơ chế của TRÍ NHỚ NGẮN HẠN (trí nhớ tức thời/làm việc, kéo dài vài giây đến vài phút nhờ các vòng nơron dội lại liên tục).\n- D. Chỉ do tăng ion Ca2+ nhất thời (phục dựng): Sai vì tăng Ca2+ nội bào nhất thời chỉ gây thuận hóa synap ngắn hạn (post-tetanic potentiation), không đủ duy trì trí nhớ dài hạn nếu không có tổng hợp protein mới.\n\n• Ghi chú hiệu đính:\nĐề gốc sai chính tả ở phương án a ('trức năng' -> sửa thành 'chức năng') và thiếu phương án c, d ('c. ...'). Đã phục dựng phương án C là 'C. Do sự lặp lại của vòng phản hồi tín hiệu điện (vòng dội lại)' và phương án D là 'D. Chỉ do sự tăng nồng độ ion Ca2+ nhất thời tại cúc tận cùng'. Đáp án chuẩn giữ nguyên là A.",
       "is_trap": true,
@@ -2097,17 +2141,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 107 (Phần II). [STT 36] 36. Ngộ độc rượu cấp (giai đoạn hôn mê)",
+      "q": "Câu 107 (Phần II). Trong ngộ độc rượu (ethanol) cấp tính ở giai đoạn hôn mê (nồng độ cồn máu rất cao), biến chứng đe dọa tính mạng trực tiếp và là nguyên nhân tử vong hàng đầu là gì?",
       "options": [
         "A. Toan chuyển hóa",
         "B. Kiềm chuyển hóa",
-        "C. Suy hô hấp",
-        "D. Hôn mê"
+        "C. Suy hô hấp (ức chế trung tâm hô hấp hành não)",
+        "D. Rối loạn thăng bằng tư thế nhẹ"
       ],
       "correct_idx": 2,
-      "ans": "C. Suy hô hấp",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý cơ bản của rượu (Module S2.8 ĐHYHN), ngộ độc rượu (ethanol) cấp tính diễn biến qua các giai đoạn theo nồng độ cồn trong máu (giai đoạn kích thích/hưng phấn -> giai đoạn...",
-      "exp": "Theo bài giảng Dược lý cơ bản của rượu (Module S2.8 ĐHYHN), ngộ độc rượu (ethanol) cấp tính diễn biến qua các giai đoạn theo nồng độ cồn trong máu (giai đoạn kích thích/hưng phấn -> giai đoạn rối loạn vận động/ức chế -> giai đoạn hôn mê khi nồng độ cồn >300–400 mg/dL). Ở GIAI ĐOẠN HÔN MÊ, ethanol ức chế sâu toàn bộ hệ thần kinh trung ương, đặc biệt là ức chế trung tâm hô hấp và vận mạch ở hành não -> gây SUY HÔ HẤP (thở chậm, nông, ngừng thở), tụt huyết áp, hạ thân nhiệt, mất phản xạ bảo vệ đường thở -> suy hô hấp là biến chứng nguy hiểm nhất dẫn tới tử vong. Đồng thời về mặt chuyển hóa, chuyển hóa ethanol làm tăng tỷ lệ NADH/NAD+ gây ức chế tân tạo đường (hạ đường huyết), tăng chuyển pyruvate thành lactate gây TOAN CHUYỂN HÓA (toan lactic / toan ceton do rượu) phối hợp với toan hô hấp do giảm thông khí. Do đó, ngộ độc rượu cấp giai đoạn hôn mê hoàn toàn KHÔNG gây kiềm chuyển hóa.\n\n• Phân tích các phương án khác:\n- A. Toan chuyển hóa: Là biến chứng CÓ THẬT trong ngộ độc rượu cấp nặng (do tăng tỷ lệ NADH/NAD+ gây ứ đọng acid lactic và thể ceton). Sẽ sai nếu câu hỏi là 'TRỪ', hoặc không phải nguyên nhân tử vong trực tiếp tức thì như suy hô hấp.\n- B. Kiềm chuyển hóa: Sai hoàn toàn về mặt sinh lý bệnh của ngộ độc rượu cấp (chỉ là đáp án đúng NẾU câu hỏi gốc có chữ 'TRỪ'). Kiềm chuyển hóa thường gặp khi nôn ói mất dịch vị kéo dài (hẹp môn vị), dùng lợi tiểu quai/thiazide.\n- D. Hôn mê: Đã nêu ngay trong thân câu hỏi ('giai đoạn hôn mê'), nên nếu hỏi triệu chứng kèm theo/biến chứng nguy hiểm của giai đoạn hôn mê thì không chọn lặp lại chính tên giai đoạn.\n\n• Ghi chú hiệu đính:\nĐề gốc bị cắt cụt phần câu hỏi dẫn (chỉ ghi '36. Ngộ độc rượu cấp (giai đoạn hôn mê)' mà không có vế hỏi 'gây biến chứng nguy hiểm nhất nào?' hay 'có các biểu hiện sau, TRỪ:'). Đây là lỗi thiếu vế câu hỏi. Phân tích 4 phương án: trong ngộ độc rượu cấp giai đoạn hôn mê (ethanol máu >300–400 mg/dL), người bệnh chắc chắn có Hôn mê (d), Suy hô hấp (c - nguyên nhân tử vong chính do ức chế hành não), và Toan chuyển hóa (a - do tăng acid lactic/cetoacid rượu, kèm toan hô hấp); KHÔNG có Kiềm chuyển hóa (b). Do đó: (1) Nếu câu gốc là câu hỏi 'TRỪ' (tìm ý sai) -> đáp án là B. Kiềm chuyển hóa; (2) Nếu câu gốc hỏi 'biến chứng đe dọa tính mạng / nguyên nhân tử vong hàng đầu ở giai đoạn hôn mê' -> đáp án là C. Suy hô hấp."
+      "ans": "C. Suy hô hấp (ức chế trung tâm hô hấp hành não)",
+      "hint": "Gợi ý: Đối chiếu tác dụng ức chế sâu hành não của nồng độ ethanol rất cao ở giai đoạn hôn mê.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý cơ bản của rượu (Module S2.8 ĐHYHN), ở giai đoạn hôn mê của ngộ độc rượu cấp (ethanol máu >300–400 mg/dL), rượu ức chế sâu trung tâm hô hấp và vận mạch ở hành não gây SUY HÔ HẤP (thở chậm, nông, ngừng thở), tụt huyết áp, hạ thân nhiệt và mất phản xạ bảo vệ đường thở — đây là nguyên nhân tử vong trực tiếp hàng đầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- A sai: Toan chuyển hóa (toan lactic/toan ceton do rượu do tăng tỷ lệ NADH/NAD+) là biến chứng có thật trong ngộ độc rượu nặng, nhưng không phải cơ chế tử vong tức thì hàng đầu như suy hô hấp hành não. A sẽ đúng nếu đề hỏi rối loạn toan - kiềm chuyển hóa gặp trong ngộ độc rượu cấp.\n- B sai: Ngộ độc rượu cấp gây toan chuyển hóa và toan hô hấp, KHÔNG gây kiềm chuyển hóa. B sẽ là đáp án đúng nếu câu hỏi đặt dạng 'TRỪ' (hoặc hỏi biến chứng của nôn kéo dài do hẹp môn vị).\n- D sai: Rối loạn thăng bằng, đi loạng choạng (thất điều tiểu não) là biểu hiện của giai đoạn ức chế nhẹ - trung bình trước khi hôn mê. D sẽ đúng khi đề hỏi giai đoạn rối loạn vận động sớm của say rượu."
     },
     {
       "id": "q_108",
@@ -2115,16 +2159,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 108 (Phần II). [STT 37] 37. Cơ chế nghiện rượu:",
+      "q": "Câu 108 (Phần II). Một trong những cơ chế tác dụng lên hệ thần kinh góp phần gây nghiện rượu (ethanol) tại synap là gì?",
       "options": [
-        "A. Tăng giải phóng GABA thông qua chặn thụ thể GABAb trước synapse",
-        "B. Tăng giải phóng GABA thông qua kích thích thụ thể GABAb trước synapse",
-        "C. Tăng giải phóng glutamate"
+        "A. Tăng giải phóng GABA thông qua chẹn thụ thể GABA-B ở màng trước synap (đồng thời tăng gắn GABA vào thụ thể GABA-A màng sau synap)",
+        "B. Tăng giải phóng GABA thông qua kích thích thụ thể GABA-B ở màng trước synap",
+        "C. Kích thích mạnh thụ thể NMDA làm tăng giải phóng và tác dụng của Glutamate",
+        "D. Ức chế giải phóng Dopamine tại nhân nằm (Nucleus accumbens)"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng giải phóng GABA thông qua chặn thụ thể GABAb trước synapse",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý cơ bản của rượu và các chất gây nghiện ĐHYHN, ethanol (rượu) tác động phức hợp lên hệ thống GABAergic và Glutamatergic để tạo tác dụng ức chế TKTƯ và cơ chế gây nghiện:...",
-      "exp": "Theo bài giảng Dược lý cơ bản của rượu và các chất gây nghiện ĐHYHN, ethanol (rượu) tác động phức hợp lên hệ thống GABAergic và Glutamatergic để tạo tác dụng ức chế TKTƯ và cơ chế gây nghiện: (1) Tại màng SAU synap, rượu gắn vào vị trí điều hòa dị lập thể trên thụ thể GABAA làm tăng ái lực gắn của GABA, tăng mở kênh Cl- gây ưu phân cực màng; (2) Tại màng TRƯỚC synap, bình thường thụ thể tự điều hòa GABAB trước synap đóng vai trò 'phanh hãm' (ức chế ngược âm tính làm giảm giải phóng GABA vào khe synap); rượu CHẶN (ức chế) thụ thể GABAB trước synap này -> làm mất cơ chế ức chế ngược -> TĂNG GIẢI PHÓNG GABA từ cúc tận cùng vào khe synap; (3) Đồng thời rượu ức chế thụ thể NMDA của glutamate (giảm dòng Ca2+ đi vào tế bào). Khi uống rượu mạn tính, não đáp ứng bù trừ bằng cách giảm nhạy cảm thụ thể GABA và tăng điều hòa (up-regulation) thụ thể NMDA -> dẫn đến hiện tượng dung nạp và hội chứng cai rượu nặng khi ngừng đột ngột.\n\n• Phân tích các phương án khác:\n- B. Tăng giải phóng GABA thông qua kích thích thụ thể GABAB trước synap: Sai ngược cơ chế, vì kích thích thụ thể GABAB trước synap (ví dụ bởi baclofen) sẽ làm ỨC CHẾ (giảm) giải phóng GABA chứ không làm tăng giải phóng.\n- C. Tăng giải phóng glutamate: Sai vì trong tác dụng cấp của rượu, rượu ỨC CHẾ dẫn truyền glutamate (chẹn thụ thể NMDA và giảm giải phóng glutamate). Tăng giải phóng và tăng hoạt tính glutamate quá mức chỉ xảy ra trong HỘI CHỨNG CAI RƯỢU (alcohol withdrawal) gây kích động, run, co giật, sảng rượu.\n- D. Ức chế giải phóng dopamine tại nhân nằm (phục dựng): Sai vì rượu (giống mọi chất gây nghiện khác) làm TĂNG giải phóng dopamine tại nhân nằm (nucleus accumbens) trong vòng tưởng thưởng gây khoái cảm.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và viết thường 'GABAb'. Đã chuẩn hóa ký hiệu 'GABAB' và phục dựng phương án D là 'D. Ức chế giải phóng dopamine tại nhân nằm'. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Tăng giải phóng GABA thông qua chẹn thụ thể GABA-B ở màng trước synap (đồng thời tăng gắn GABA vào thụ thể GABA-A màng sau synap)",
+      "hint": "Gợi ý: Lưu ý vai trò tự thụ thể ức chế của GABA-B ở màng trước synap (chẹn thụ thể ức chế sẽ làm TĂNG giải phóng GABA) và tác dụng của rượu lên NMDA/Dopamine.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý cơ bản của rượu (Module S2.8 ĐHYHN), thụ thể GABA-B ở màng trước synap là tự thụ thể ức chế (autoreceptor) có nhiệm vụ hãm bớt việc giải phóng GABA. Rượu (ethanol) chẹn thụ thể GABA-B trước synap làm mất cơ chế hãm này → TĂNG GIẢI PHÓNG GABA vào khe synap, đồng thời làm tăng ái lực gắn GABA vào thụ thể GABA-A ở màng sau synap gây tăng dòng Cl− vào tế bào.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Kích thích thụ thể GABA-B trước synap sẽ ỨC CHẾ (làm giảm) giải phóng GABA chứ không làm tăng. B sẽ đúng với cơ chế giảm giải phóng chất dẫn truyền của thuốc chủ vận GABA-B (Baclofen).\n- C sai: Rượu ỨC CHẾ thụ thể NMDA của Glutamate (ngược lại hoàn toàn); chỉ khi cai rượu đột ngột mới xuất hiện hiện tượng tăng hoạt hóa bù trừ hệ Glutamate/NMDA gây kích thích, run, co giật, sảng rượu. C sẽ đúng khi hỏi cơ chế hội chứng cai rượu cấp.\n- D sai: Rượu (giống mọi chất gây nghiện khác) làm TĂNG giải phóng Dopamine tại nhân nằm (qua con đường VTA - nhân nằm) tạo khoái cảm. D sẽ đúng khi hỏi cơ chế điều trị cắt cơn thèm bằng thuốc đối kháng."
     },
     {
       "id": "q_109",
@@ -2132,15 +2177,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 109 (Phần II). [STT 38] 38. Vẫn là nghiện rượu mà ko nhớ liên quan đến VTA (lec tưởng thưởng",
+      "q": "Câu 109 (Phần II). Trong vòng tưởng thưởng của não, rượu (ethanol) kích thích tăng giải phóng Dopamine từ vùng trần bụng (VTA) đến nhân nằm (NAc) chủ yếu thông qua cơ chế gián tiếp nào sau đây?",
       "options": [
-        "A. Câu phục dựng chuẩn ĐHYHN -> Đáp án: A. Rượu làm tăng giải phóng opioid nội sinh (β-endorphin) gắn vào thụ thể μ-opioid trên nơron trung gian GABA ở VTA -> ức chế nơron GABA ->...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng tiết opioid nội sinh gắn vào thụ thể μ-opioid trên nơron trung gian GABA tại VTA, làm ức chế nơron GABA và giải ức chế nơron dopaminergic",
+        "B. Ức chế trực tiếp bơm tái thu hồi dopamine (DAT) tại nhân nằm",
+        "C. Kích thích trực tiếp nơron trung gian GABA tại VTA làm tăng tiết GABA ức chế nơron dopaminergic",
+        "D. Ức chế không hồi phục enzym MAO-B tại vùng trần bụng VTA"
       ],
       "correct_idx": 0,
-      "ans": "A. Câu phục dựng chuẩn ĐHYHN -> Đáp án: A. Rượu làm tăng giải phóng opioid nội sinh (β-endorphin) gắn vào thụ thể μ-opioid trên nơron trung gian GABA ở VTA -> ức chế nơron GABA ->...",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng 'Vòng tưởng thưởng và cơ chế nghiện chất' Module S2.8 ĐHYHN, con đường tưởng thưởng trung tâm (mesolimbic dopamine pathway) đi từ VÙNG TRẦN BỤNG (VTA - Ventral Tegmental Area ở...",
-      "exp": "Theo bài giảng 'Vòng tưởng thưởng và cơ chế nghiện chất' Module S2.8 ĐHYHN, con đường tưởng thưởng trung tâm (mesolimbic dopamine pathway) đi từ VÙNG TRẦN BỤNG (VTA - Ventral Tegmental Area ở trung não) chiếu lên NHÂN NẰM (Nucleus accumbens - NAc ở thể vân bụng) và vỏ não trước trán. Ở trạng thái bình thường, các nơron dopaminergic tại VTA chịu sự kìm hãm liên tục của các nơron trung gian ức chế tiết GABA nằm ngay tại VTA. Khi sử dụng rượu (ethanol): rượu kích thích giải phóng các peptide opioid nội sinh (β-endorphin, enkephalin), các chất này gắn vào thụ thể μ-opioid trên nơron trung gian GABA ở VTA -> ức chế hoạt động của nơron GABA -> giải phóng 'phanh ức chế' (disinhibition) đối với nơron dopaminergic tại VTA (đồng thời rượu cũng kích thích trực tiếp một phần nơron dopaminergic VTA). Hậu quả là nơron VTA phóng xung mạnh, giải phóng ồ ạt DOPAMINE tại nhân nằm (NAc), tạo cảm giác hưng phấn, khoái cảm và củng cố hành vi nghiện rượu. (Đây cũng là cơ sở dược lý dùng thuốc đối kháng thụ thể opioid là Naltrexone để điều trị giảm thèm rượu).\n\n• Phân tích các phương án khác:\n- B. Ức chế trực tiếp bơm tái thu hồi dopamine (DAT) tại nhân nằm: Sai đối với rượu. Đây là cơ chế gây nghiện kinh điển của COCAIN (chẹn bơm DAT làm dopamine ứ đọng tại khe synap nhân nằm).\n- C. Kích thích trực tiếp nơron trung gian GABA tại VTA làm tăng tiết GABA ức chế nơron dopaminergic: Sai ngược chiều cơ chế vì nếu nơron GABA tại VTA tăng hoạt động sẽ ức chế nơron dopaminergic, làm GIẢM dopamine tại nhân nằm và giảm khoái cảm.\n- D. Phá hủy enzym MAO-B tại vùng trần bụng VTA: Sai vì rượu không phải chất ức chế MAO-B; thuốc ức chế MAO-B (selegiline, rasagiline) được dùng trong điều trị bệnh Parkinson để tăng dopamine ở con đường liềm đen - thể vân.\n\n• Ghi chú hiệu đính:\nMục gốc là GHI CHÚ CHỦ ĐỀ tóm tắt ('38. Vẫn là nghiện rượu mà ko nhớ liên quan đến VTA (lec tưởng thưởng'), chưa có nội dung câu hỏi và phương án. Theo yêu cầu bài làm, đã PHỤC DỰNG thành câu hỏi trắc nghiệm chuẩn ĐHYHN dựa trên bài giảng 'Vòng tưởng thưởng, xung động, cưỡng bức' và 'Dược lý cơ bản của rượu': 'Trong vòng tưởng thưởng của não, rượu (ethanol) kích thích tăng giải phóng Dopamine từ vùng trần bụng (VTA) đến nhân nằm (NAc) chủ yếu thông qua cơ chế gián tiếp nào sau đây? A. Tăng tiết opioid nội sinh gắn vào thụ thể μ-opioid trên nơron trung gian GABA tại VTA, làm ức chế nơron GABA và giải ức chế nơron dopaminergic B. Ức chế trực tiếp bơm tái thu hồi dopamine (DAT) tại nhân nằm C. Kích thích trực tiếp nơron trung gian GABA tại VTA làm tăng tiết GABA ức chế nơron dopaminergic D. Phá hủy enzym MAO-B tại vùng trần bụng VTA'. Đáp án chuẩn là A."
+      "ans": "A. Tăng tiết opioid nội sinh gắn vào thụ thể μ-opioid trên nơron trung gian GABA tại VTA, làm ức chế nơron GABA và giải ức chế nơron dopaminergic",
+      "hint": "Gợi ý: Ghi nhớ cơ chế \"giải ức chế\" (disinhibition) thông qua opioid nội sinh và nơron trung gian GABA tại VTA — cơ sở dùng Naltrexone trong điều trị nghiện rượu.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vòng tưởng thưởng và Dược lý cơ bản của rượu (Module S2.8 ĐHYHN), bình thường các nơron dopaminergic tại vùng trần bụng (VTA) chịu sự kìm hãm của nơron trung gian tiết GABA ngay tại VTA. Rượu kích thích giải phóng opioid nội sinh (β-endorphin) gắn vào thụ thể μ-opioid trên nơron trung gian GABA → ức chế nơron GABA → GIẢI PHÓNG 'PHANH ỨC CHẾ' (disinhibition) cho nơron dopaminergic VTA, khiến chúng tăng phóng xung giải phóng ồ ạt Dopamine tại nhân nằm (NAc) gây khoái cảm (đây cũng là cơ sở dùng Naltrexone đối kháng μ-opioid để giảm thèm rượu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Ức chế trực tiếp bơm tái thu hồi dopamine (DAT) tại nhân nằm là cơ chế gây nghiện kinh điển của COCAIN, không phải rượu. B sẽ đúng khi đề hỏi cơ chế gây nghiện của Cocain.\n- C sai: Kích thích nơron trung gian GABA tại VTA sẽ tăng ức chế nơron dopaminergic, làm GIẢM giải phóng dopamine tại nhân nằm và giảm khoái cảm.\n- D sai: Rượu không phải chất ức chế MAO-B; thuốc ức chế MAO-B (Selegiline, Rasagiline) dùng điều trị bệnh Parkinson nhằm tăng dopamine ở con đường liềm đen - thể vân. D sẽ đúng khi đề hỏi cơ chế của Selegiline/Rasagiline."
     },
     {
       "id": "q_110",
@@ -2166,16 +2213,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 111 (Phần II). [STT 40] 40. Chất dẫn truyền thần kinh phân tử lớn TRỪ:",
+      "q": "Câu 111 (Phần II). Các đặc điểm sau đây đều ĐÚNG với chất dẫn truyền thần kinh phân tử lớn (neuropeptid), TRỪ:",
       "options": [
         "A. Được tổng hợp tại cúc tận cùng",
-        "B. 1 neuron có thể tiết ra 1 hoặc nhiều chất",
-        "C. Tác dụng lên kệnh ion hoặc enzyme"
+        "B. Một nơron có thể tổng hợp và tiết ra một hoặc nhiều loại neuropeptid",
+        "C. Tác dụng gián tiếp qua thụ thể gắn protein G ảnh hưởng lên kênh ion hoặc hệ enzym nội bào",
+        "D. Khởi phát tác dụng chậm nhưng thời gian tác dụng kéo dài hơn chất dẫn truyền phân tử nhỏ"
       ],
       "correct_idx": 0,
       "ans": "A. Được tổng hợp tại cúc tận cùng",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Hóa sinh và Sinh lý học ĐHYHN (bài Các chất dẫn truyền thần kinh), chất dẫn truyền thần kinh phân tử lớn (các neuropeptide như chất P, endorphin, enkephalin, neurotensin, VIP,...",
-      "exp": "Theo giáo trình Hóa sinh và Sinh lý học ĐHYHN (bài Các chất dẫn truyền thần kinh), chất dẫn truyền thần kinh phân tử lớn (các neuropeptide như chất P, endorphin, enkephalin, neurotensin, VIP, somatostatin...) có đặc điểm: (1) Được tổng hợp tại THÂN NƠRON (trên ribosome của lưới nội chất hạt tạo tiền chất prepropeptide, sau đó chế biến và đóng gói thành túi lớn tại bộ máy Golgi rồi vận chuyển dọc theo sợi trục xuống cúc tận cùng nhờ hệ thống vi ống); chúng KHÔNG được tổng hợp tại cúc tận cùng (vì cúc tận cùng không có ribosome); (2) Một nơron có thể tổng hợp và đồng giải phóng một hoặc nhiều loại chất dẫn truyền phân tử lớn cùng lúc (hoặc đồng tiết với 1 chất phân tử nhỏ); (3) Tác dụng thông qua thụ thể gắn G-protein lên kênh ion hoặc hoạt hóa enzym nội bào, tác dụng chậm nhưng kéo dài và mạnh gấp nhiều lần chất phân tử nhỏ; (4) Sau khi giải phóng bị phân hủy bởi enzym peptidase và không được tái thu hồi về cúc tận cùng. Do đó phát biểu 'Được tổng hợp tại cúc tận cùng' là SAI.\n\n• Phân tích các phương án khác:\n- B. 1 nơron có thể tiết ra 1 hoặc nhiều chất: Sai vì đây là đặc điểm ĐÚNG của chất dẫn truyền phân tử lớn (khác với chất phân tử nhỏ tuân theo nguyên lý Dale: mỗi nơron thường chỉ tổng hợp và giải phóng 1 loại chất dẫn truyền phân tử nhỏ duy nhất).\n- C. Tác dụng lên kênh ion hoặc enzym: Sai vì đây là cơ chế tác dụng ĐÚNG của neuropeptide (gắn thụ thể metabotropic GPCR làm đóng/mở kênh ion gián tiếp hoặc thay đổi hoạt tính enzym, biểu hiện gen).\n- D. Tác dụng chậm nhưng kéo dài (phục dựng): Sai vì đây là đặc điểm ĐÚNG của neuropeptide.\n- Riêng A (Được tổng hợp tại cúc tận cùng) sẽ đúng đối với CHẤT DẪN TRUYỀN THẦN KINH PHÂN TỬ NHỎ (như ACh, GABA, glutamate, dopamine...).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và sai chính tả ở phương án c ('kệnh ion' -> sửa thành 'kênh ion'). Đã phục dựng phương án D là 'D. Tác dụng chậm nhưng kéo dài hơn chất dẫn truyền phân tử nhỏ'. Đáp án chuẩn giữ nguyên là A."
+      "hint": "Gợi ý: So sánh vị trí tổng hợp (thân tế bào có ribosom/lưới nội chất hạt vs cúc tận cùng) giữa neuropeptid và chất dẫn truyền phân tử nhỏ.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý & Hóa sinh thần kinh ĐHYHN, chất dẫn truyền thần kinh phân tử lớn (neuropeptid như endorphin, chất P, enkephalin...) có bản chất là chuỗi polypeptid nên BẮT BUỘC phải được tổng hợp tại THÂN NƠRON (nơi có nhân, lưới nội chất hạt chứa ribosom và bộ máy Golgi đóng gói thành túi lớn) rồi vận chuyển dọc sợi trục xuống cúc tận cùng, KHÔNG tổng hợp tại cúc tận cùng. Do đó A là phát biểu SAI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai (vì là phát biểu đúng): Một nơron có thể tổng hợp và đồng giải phóng nhiều neuropeptid khác nhau (hoặc đồng tiết với 1 chất phân tử nhỏ). B sẽ đúng khi hỏi đặc điểm đúng của neuropeptid.\n- C sai (vì là phát biểu đúng): Neuropeptid tác dụng qua thụ thể chuyển hóa gắn G-protein làm đóng/mở kênh ion gián tiếp hoặc hoạt hóa enzym nội bào/biểu hiện gen. C sẽ đúng khi hỏi cơ chế tác dụng của neuropeptid.\n- D sai (vì là phát biểu đúng): Neuropeptid có hoạt lực mạnh (gấp hàng nghìn lần phân tử nhỏ), tác dụng chậm nhưng kéo dài (vài ngày đến vài tuần) và không được tái thu hồi về cúc tận cùng. D sẽ đúng khi so sánh thời gian tác dụng của phân tử lớn với phân tử nhỏ.\n- Lưu ý: Phương án A ('Được tổng hợp tại cúc tận cùng') sẽ ĐÚNG khi đề hỏi về chất dẫn truyền thần kinh PHÂN TỬ NHỎ (ACh, Glutamate, GABA, catecholamine...)."
     },
     {
       "id": "q_112",
@@ -2223,8 +2271,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Biểu mô trụ đơn",
         "B. Biểu mô lát tầng",
-        "C. lát đơn",
-        "D. Lát tầng"
+        "C. Biểu mô lát đơn",
+        "D. Biểu mô vuông đơn"
       ],
       "correct_idx": 0,
       "ans": "A. Biểu mô trụ đơn",
@@ -2237,16 +2285,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 115 (Phần II). [STT 44] 44. Cơ căng màng nhĩ:",
+      "q": "Câu 115 (Phần II). Về mặt mô học, cơ căng màng nhĩ (tensor tympani) có bản chất thuộc loại mô nào sau đây?",
       "options": [
         "A. Cơ vân",
         "B. Cơ trơn",
-        "C. Biểu mô cơ"
+        "C. Tế bào cơ biểu mô",
+        "D. Mô liên kết chun"
       ],
       "correct_idx": 0,
       "ans": "A. Cơ vân",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Mô học và Giải phẫu học ĐHYHN (bài Cơ quan thính giác), trong hòm nhĩ (tai giữa) có 2 cơ xương rất nhỏ giúp điều chỉnh độ căng của màng nhĩ và chuỗi xương con nhằm bảo vệ tai...",
-      "exp": "Theo giáo trình Mô học và Giải phẫu học ĐHYHN (bài Cơ quan thính giác), trong hòm nhĩ (tai giữa) có 2 cơ xương rất nhỏ giúp điều chỉnh độ căng của màng nhĩ và chuỗi xương con nhằm bảo vệ tai trong trước âm thanh có cường độ lớn (phản xạ giảm âm): (1) Cơ căng màng nhĩ (cơ búa - tensor tympani, bám vào cán xương búa, do nhánh của dây thần kinh hàm dưới V3 chi phối); (2) Cơ bàn đạp (stapedius, bám vào cổ xương bàn đạp, do dây thần kinh mặt VII chi phối). Về mặt mô học, cả hai cơ này đều có bản chất là CƠ VÂN (cơ xương có vân ngang, sợi cơ nhiều nhân nằm sát màng, có nguồn gốc từ cung mang thứ nhất và thứ hai).\n\n• Phân tích các phương án khác:\n- B. Cơ trơn: Sai vì cơ trơn gặp ở thành các tạng rỗng (ruột, mạch máu, phế quản, cơ thể mi và cơ mống mắt ở nhãn cầu), không phải cấu trúc của cơ căng màng nhĩ.\n- C. Tế bào biểu mô cơ (myoepithelial cells): Sai vì tế bào biểu mô cơ chỉ gặp bao quanh các nang tuyến ngoại tiết (tuyến nước bọt, tuyến mồ hôi, tuyến vú, tuyến lệ) giúp co bóp đẩy chất tiết ra ngoài.\n- D. Mô liên kết chun (phục dựng): Sai vì mô liên kết chun tạo nên các dây chằng giữ xương con và lớp giữa màng nhĩ, không phải bản chất của cơ căng màng nhĩ.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và ĐẶC BIỆT BỊ LẶP NGUYÊN VĂN với STT 45 (cả STT 44 và STT 45 trong file gốc đều đánh số '44. Cơ căng màng nhĩ'). Đã phục dựng phương án D là 'D. Mô liên kết chun'. Đáp án chuẩn giữ nguyên là A."
+      "hint": "Gợi ý: Đối chiếu bản chất mô cơ của hai cơ nhỏ trong hòm nhĩ (cơ căng màng nhĩ do V3 chi phối và cơ bàn đạp do VII chi phối).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Mô học & Giải phẫu học ĐHYHN (bài Cơ quan thính giác), hai cơ nhỏ nằm trong hòm nhĩ là cơ căng màng nhĩ (do nhánh V3 dây sinh ba chi phối) và cơ bàn đạp (do dây VII chi phối) đều có bản chất là CƠ VÂN (cơ vân phản xạ có các sợi cơ vân nhỏ giúp giảm biên độ rung hệ thống xương con bảo vệ tai trong trước âm thanh lớn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Cơ trơn chỉ hiện diện ở thành mạch máu, ống tiêu hóa, phế quản, cơ mống mắt/thể mi (chi phối bởi thần kinh tự chủ), không phải cấu tạo cơ căng màng nhĩ. B sẽ đúng khi hỏi cơ co/giãn đồng tử hay cơ thể mi.\n- C sai: Tế bào cơ biểu mô nằm quanh nang tuyến ngoại tiết (tuyến nước bọt, tuyến sữa, tuyến mồ hôi) giúp co bóp tống chất tiết. C sẽ đúng khi hỏi tuyến ngoại tiết.\n- D sai: Mô liên kết chun hiện diện ở thành động mạch lớn, dây chằng vàng, dây thanh âm; màng nhĩ có lớp giữa là mô liên kết giàu sợi tạo keo, không phải bản chất của cơ căng màng nhĩ."
     },
     {
       "id": "q_116",
@@ -2254,16 +2303,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 116 (Phần II). [STT 45] 44. Cơ căng màng nhĩ:",
+      "q": "Câu 116 (Phần II). Trong cấu tạo tai giữa, cơ căng màng nhĩ thuộc loại mô cơ nào sau đây?",
       "options": [
         "A. Cơ vân",
         "B. Cơ trơn",
-        "C. Biểu mô cơ"
+        "C. Tế bào cơ biểu mô",
+        "D. Mô liên kết chun"
       ],
       "correct_idx": 0,
       "ans": "A. Cơ vân",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Giống STT 44: Theo giáo trình Mô học và Giải phẫu học ĐHYHN, cơ căng màng nhĩ (tensor tympani, nằm trong bán ống cơ căng màng nhĩ ở xương đá, gân bám vào cán xương búa và chịu sự chi phối vận...",
-      "exp": "Giống STT 44: Theo giáo trình Mô học và Giải phẫu học ĐHYHN, cơ căng màng nhĩ (tensor tympani, nằm trong bán ống cơ căng màng nhĩ ở xương đá, gân bám vào cán xương búa và chịu sự chi phối vận động của nhánh dây thần kinh hàm dưới V3) là một CƠ VÂN kích thước rất nhỏ. Khi co, cơ kéo cán xương búa vào trong làm căng màng nhĩ, giúp hạn chế biên độ rung của màng nhĩ và chuỗi xương con nhằm bảo vệ cơ quan Corti ở tai trong khỏi tổn thương do âm thanh quá lớn.\n\n• Phân tích các phương án khác:\n- B. Cơ trơn: Sai vì cơ trơn không tham gia cấu tạo các cơ xương con tai giữa (cơ trơn có ở thành mạch máu, ống tiêu hóa, cơ co/giãn đồng tử và cơ thể mi ở mắt).\n- C. Biểu mô cơ: Sai vì tế bào cơ - biểu mô chỉ nằm quanh các nang tuyến ngoại tiết (tuyến nước bọt, tuyến vú, tuyến mồ hôi) giúp tống xuất dịch tiết.\n- D. Mô liên kết chun (phục dựng): Sai vì mô liên kết chun tạo nên dây chằng treo các xương con và lớp xơ màng nhĩ, không có khả năng co chủ động như cơ vân.\n\n• Ghi chú hiệu đính:\nLẶP NGUYÊN VĂN câu STT 44 trong file đề gốc (cả STT 44 và STT 45 đều ghi '44. Cơ căng màng nhĩ: a. Cơ vân b. Cơ trơn c. Biểu mô cơ', thiếu phương án d). Vẫn giữ nguyên seq_id = 45 theo đúng cấu trúc 66 mục của đầu vào, phục dựng phương án D là 'D. Mô liên kết chun'. Đáp án chuẩn giữ nguyên là A."
+      "hint": "Gợi ý: Đối chiếu phân loại mô cơ của các cơ bám vào chuỗi xương con trong hòm nhĩ.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Mô học & Giải phẫu học ĐHYHN (bài Cơ quan thính giác), hai cơ nhỏ nằm trong hòm nhĩ là cơ căng màng nhĩ (do nhánh V3 dây sinh ba chi phối) và cơ bàn đạp (do dây VII chi phối) đều có bản chất là CƠ VÂN (cơ vân phản xạ có các sợi cơ vân nhỏ giúp giảm biên độ rung hệ thống xương con bảo vệ tai trong trước âm thanh lớn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Cơ trơn chỉ hiện diện ở thành mạch máu, ống tiêu hóa, phế quản, cơ mống mắt/thể mi (chi phối bởi thần kinh tự chủ), không phải cấu tạo cơ căng màng nhĩ. B sẽ đúng khi hỏi cơ co/giãn đồng tử hay cơ thể mi.\n- C sai: Tế bào cơ biểu mô nằm quanh nang tuyến ngoại tiết (tuyến nước bọt, tuyến sữa, tuyến mồ hôi) giúp co bóp tống chất tiết. C sẽ đúng khi hỏi tuyến ngoại tiết.\n- D sai: Mô liên kết chun hiện diện ở thành động mạch lớn, dây chằng vàng, dây thanh âm; màng nhĩ có lớp giữa là mô liên kết giàu sợi tạo keo, không phải bản chất của cơ căng màng nhĩ."
     },
     {
       "id": "q_117",
@@ -2289,15 +2339,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 118 (Phần II). [STT 47] 47. Cảm ứng dây sống:\na.Nội bì b. Trung bì cận trục c. Trung bì trung gian d. Trung bì tám bên e.\nDây sống\n1. b+e\n2. c+e\n3. d+e\n4. a+?",
+      "q": "Câu 118 (Phần II). Trong quá trình phát triển phôi thai hệ thần kinh (tuần thứ 3), những cấu trúc nào sau đây có vai trò cảm ứng ngoại bì phía trên biệt hóa tạo tấm thần kinh?\n(a) Nội bì   (b) Trung bì cận trục   (c) Trung bì trung gian   (d) Trung bì tấm bên   (e) Dây sống",
       "options": [
-        "A. 1. b + e (Trung bì cận trục và Dây sống)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. (b) và (e) — Trung bì cận trục và Dây sống",
+        "B. (c) và (e) — Trung bì trung gian và Dây sống",
+        "C. (d) và (e) — Trung bì tấm bên và Dây sống",
+        "D. (a) và (e) — Nội bì và Dây sống"
       ],
       "correct_idx": 0,
-      "ans": "A. 1. b + e (Trung bì cận trục và Dây sống)",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Phôi thai học ĐHYHN (bài Sự phát triển hệ thần kinh, tuần thứ 3 của phôi), quá trình tạo ống thần kinh khởi đầu bằng hiện tượng CẢM ỨNG THẦN KINH (neural induction): DÂY SỐNG...",
-      "exp": "Theo giáo trình Phôi thai học ĐHYHN (bài Sự phát triển hệ thần kinh, tuần thứ 3 của phôi), quá trình tạo ống thần kinh khởi đầu bằng hiện tượng CẢM ỨNG THẦN KINH (neural induction): DÂY SỐNG (notochord - e) cùng với tấm trước dây sống và TRUNG BÌ CẬN TRỤC (paraxial mesoderm - b) nằm ngay bên dưới ngoại bì phôi tiết ra các phân tử tín hiệu cảm ứng (chủ yếu là chordin, noggin, follistatin có tác dụng ức chế yếu tố BMP4 của ngoại bì). Sự ức chế BMP4 làm cho vùng ngoại bì lưng nằm dọc đường giữa dày lên, biệt hóa thành ngoại bì thần kinh (tấm thần kinh -> máng thần kinh -> ống thần kinh), trong khi phần ngoại bì còn lại phát triển thành biểu bì da.\n\n• Phân tích các phương án khác:\n- 2. c + e (Trung bì trung gian + Dây sống): Sai vì trung bì trung gian nằm xa đường giữa hơn, là nguồn gốc phát triển của hệ tiết niệu và hệ sinh dục (thận, tuyến sinh dục), không đóng vai trò cảm ứng tấm thần kinh.\n- 3. d + e (Trung bì tấm bên + Dây sống): Sai vì trung bì tấm bên tách thành lá thành và lá tạng tạo nên các màng thanh mạc (màng phổi, màng tim, màng bụng), cơ trơn thành ruột và hệ tim mạch, không cảm ứng tạo tấm thần kinh.\n- 4. a + e (Nội bì + Dây sống): Sai vì nội bì tạo nên biểu mô ống tiêu hóa, đường hô hấp và các tuyến tiêu hóa; không phải cấu trúc phối hợp cùng dây sống để cảm ứng trực tiếp ngoại bì lưng tạo tấm thần kinh.\n\n• Ghi chú hiệu đính:\nĐề gốc có lỗi chính tả ở mục d ('Trung bì tám bên' -> sửa thành 'Trung bì tấm bên'), bỏ sót ký hiệu ở tổ hợp 4 ('4. a+?' -> phục dựng '4. a+e') và diễn đạt ngắn gọn ('47. Cảm ứng dây sống:'). Đã chuẩn hóa câu hỏi theo giáo trình Phôi thai học ĐHYHN (bài Phôi thai học hệ thần kinh): 'Cấu trúc nào có vai trò cảm ứng ngoại bì phía trên biệt hóa tạo tấm thần kinh (cảm ứng thần kinh)?'. Đáp án chuẩn là 1 (b + e)."
+      "ans": "A. (b) và (e) — Trung bì cận trục và Dây sống",
+      "hint": "Gợi ý: Xác định cặp cấu trúc nằm ngay sát đường giữa bên dưới ngoại bì lưng tiết tín hiệu ức chế BMP4 gây cảm ứng thần kinh.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Phôi thai học ĐHYHN (bài Sự phát triển hệ thần kinh, tuần thứ 3), hiện tượng cảm ứng thần kinh được thực hiện bởi DÂY SỐNG (e) cùng tấm trước dây sống và TRUNG BÌ CẬN TRỤC (b) nằm ngay bên dưới ngoại bì lưng. Chúng tiết các yếu tố tín hiệu (chordin, noggin, follistatin) ức chế BMP4 của ngoại bì, cảm ứng ngoại bì lưng biệt hóa thành tấm thần kinh → máng thần kinh → ống thần kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Trung bì trung gian (c) nằm xa đường giữa hơn, là nguồn gốc phát triển của hệ tiết niệu và hệ sinh dục (thận, tuyến sinh dục), không tham gia cảm ứng tấm thần kinh. Trung bì trung gian chỉ đúng khi hỏi nguồn gốc hệ tiết niệu - sinh dục.\n- C sai: Trung bì tấm bên (d) tách thành lá thành và lá tạng tạo các màng thanh mạc (màng phổi, màng tim, màng bụng), cơ trơn thành ruột và hệ tim mạch, không cảm ứng tạo tấm thần kinh.\n- D sai: Nội bì (a) tạo biểu mô ống tiêu hóa, đường hô hấp và các tuyến tiêu hóa; không phối hợp với dây sống để cảm ứng trực tiếp ngoại bì lưng tạo tấm thần kinh."
     },
     {
       "id": "q_119",
@@ -2323,17 +2375,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 120 (Phần II). [STT 49] 49. Cấu trúc giác mạc từ ngoài vào trong:",
+      "q": "Câu 120 (Phần II). Thứ tự đúng của 5 lớp cấu tạo giác mạc từ NGOÀI vào TRONG theo Mô học là:",
       "options": [
-        "A. a.",
-        "B. Biểu mô trước giác mạc → màng bowman → chân bì giác mạc → màng",
-        "C. desciment →",
-        "D. BM sau giác mạc"
+        "A. Biểu mô trước giác mạc → Màng Bowman → Chân bì giác mạc → Màng Descemet → Biểu mô sau giác mạc",
+        "B. Biểu mô trước giác mạc → Màng Descemet → Chân bì giác mạc → Màng Bowman → Biểu mô sau giác mạc",
+        "C. Màng Bowman → Biểu mô trước giác mạc → Chân bì giác mạc → Màng Descemet → Biểu mô sau giác mạc",
+        "D. Biểu mô trước giác mạc → Chân bì giác mạc → Màng Bowman → Biểu mô sau giác mạc → Màng Descemet"
       ],
       "correct_idx": 0,
-      "ans": "A. a.",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Mô học ĐHYHN (bài Cơ quan thị giác), giác mạc là phần trước trong suốt, không có mạch máu của lớp áo xơ nhãn cầu, cấu tạo gồm đúng 5 lớp xếp liên tiếp từ NGOÀI (tiếp xúc phim...",
-      "exp": "Theo giáo trình Mô học ĐHYHN (bài Cơ quan thị giác), giác mạc là phần trước trong suốt, không có mạch máu của lớp áo xơ nhãn cầu, cấu tạo gồm đúng 5 lớp xếp liên tiếp từ NGOÀI (tiếp xúc phim nước mắt) vào TRONG (tiếp xúc thủy dịch tiền phòng):\n1. Biểu mô trước giác mạc: biểu mô lát tầng không sừng hóa (5–6 hàng tế bào), giàu đầu tận cùng thần kinh cảm giác tự do (nhánh V1), khả năng tái tạo rất mạnh.\n2. Màng Bowman (lá giới hạn trước): lớp sợi collagen mảnh đan xen không có tế bào, rất bền vững nhưng không có khả năng tái tạo khi tổn thương (để lại sẹo đục giác mạc).\n3. Chân bì giác mạc (nhu mô giác mạc - stroma): chiếm khoảng 90% bề dày giác mạc, gồm các lá sợi collagen xếp song song đều đặn trong từng lớp và vuông góc giữa các lớp kế tiếp nhau, xen kẽ tế bào giác mạc (keratocytes) giúp giác mạc trong suốt hoàn toàn.\n4. Màng Descemet (lá giới hạn sau): màng đáy dày, đồng nhất của lớp biểu mô sau.\n5. Biểu mô sau giác mạc (nội mô giác mạc): một hàng tế bào biểu mô lát đơn có bơm Na+/K+-ATPase giúp hút nước giữ cho giác mạc luôn ở trạng thái hơi mất nước để duy trì độ trong suốt.\n\n• Phân tích các phương án khác:\n- B. Biểu mô trước → Màng Descemet → Chân bì → Màng Bowman → Biểu mô sau (phục dựng): Sai vì đảo ngược vị trí màng Bowman (ở ngoài, ngay dưới biểu mô trước) và màng Descemet (ở trong, ngay trên biểu mô sau).\n- C. Màng Bowman → Biểu mô trước → Chân bì → Màng Descemet → Biểu mô sau (phục dựng): Sai vì lớp ngoài cùng tiếp xúc không khí/nước mắt phải là biểu mô trước giác mạc, không phải màng Bowman.\n- D. Biểu mô trước → Chân bì → Màng Bowman → Biểu mô sau → Màng Descemet (phục dựng): Sai trật tự vị trí các màng giới hạn so với chân bì và biểu mô.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi lại duy nhất phương án đúng a (thiếu b, c, d là các phương án đảo thứ tự các lớp) và sai chính tả tên riêng 'màng desciment' (sửa thành 'màng Descemet'), viết thường 'bowman' (sửa thành 'Bowman'). Đã phục dựng đầy đủ 4 phương án trắc nghiệm chuẩn ĐHYHN. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Biểu mô trước giác mạc → Màng Bowman → Chân bì giác mạc → Màng Descemet → Biểu mô sau giác mạc",
+      "hint": "Gợi ý: Nhớ thứ tự hai màng giới hạn (Bowman ở ngoài ngay dưới biểu mô trước; Descemet ở trong ngay trên nội mô/biểu mô sau) kẹp lấy lớp chân bì ở giữa.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Mô học ĐHYHN (bài Cơ quan thị giác), giác mạc gồm 5 lớp xếp liên tiếp từ ngoài vào trong:\n1. Biểu mô trước giác mạc (biểu mô lát tầng không sừng hóa, giàu đầu tận thần kinh V1, tái tạo mạnh).\n2. Màng Bowman (lá giới hạn trước, không có tế bào, không tái tạo khi tổn thương → để lại sẹo đục).\n3. Chân bì giác mạc (nhu mô chiếm ~90% bề dày, lá sợi collagen xếp đều đặn tạo độ trong suốt).\n4. Màng Descemet (lá giới hạn sau — màng đáy dày của lớp nội mô).\n5. Biểu mô sau giác mạc (nội mô lát đơn có bơm Na+/K+-ATPase giữ giác mạc trong suốt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Đảo ngược vị trí giữa màng Bowman (phải nằm ở ngoài, sát biểu mô trước) và màng Descemet (phải nằm ở trong, sát biểu mô sau).\n- C sai: Lớp ngoài cùng tiếp xúc phim nước mắt phải là biểu mô trước giác mạc (lát tầng không sừng hóa), không phải màng Bowman.\n- D sai: Đảo sai vị trí hai màng giới hạn ra ngoài lớp chân bì và biểu mô sau giác mạc."
     },
     {
       "id": "q_121",
@@ -2359,15 +2411,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 122 (Phần II). [STT 51] 51. Cho hình mặt cắt mang tủy sống (giống TBL 1): Có 5 câu tất cả, học kĩ",
+      "q": "Câu 122 (Phần II). Trên mặt cắt ngang tủy sống đoạn cổ - ngực, nhận định nào sau đây ĐÚNG về vị trí và quy luật bắt chéo của các đường dẫn truyền khi tổn thương nửa phải tủy sống?",
       "options": [
-        "A. các đường dẫn",
-        "B. truyền tủy sống, phân biệt trái phải chi trên chi dưới, bắt chéo"
+        "A. Mất cảm giác sâu có ý thức cùng bên phải (thừng sau) và mất cảm giác đau - nhiệt đối bên trái (thừng bên)",
+        "B. Mất cảm giác đau - nhiệt cùng bên phải và mất cảm giác sâu có ý thức đối bên trái",
+        "C. Tổn thương bó thon gây mất cảm giác sâu ở chi trên và tổn thương bó chêm gây mất cảm giác sâu ở chi dưới",
+        "D. Tổn thương thừng trắng trước gây mất cảm giác rung và cảm giác phân biệt hai điểm"
       ],
       "correct_idx": 0,
-      "ans": "A. các đường dẫn",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN và TBL 1 Module S2.8, khi đọc mặt cắt ngang chất trắng tủy sống cần nắm chắc vị trí, phân bố thân thể (chi trên/chi dưới) và điểm bắt chéo của các bó...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN và TBL 1 Module S2.8, khi đọc mặt cắt ngang chất trắng tủy sống cần nắm chắc vị trí, phân bố thân thể (chi trên/chi dưới) và điểm bắt chéo của các bó chính:\n1. Thừng sau (cảm giác sâu có ý thức - rung, vị trí khớp, xúc giác tinh tế phân biệt 2 điểm): gồm BÓ THON ở phía trong (dẫn truyền chi dưới và nửa dưới thân mình, có từ tủy cùng lên) và BÓ CHÊM ở phía ngoài (dẫn truyền chi trên và nửa trên thân mình, chỉ có từ đoạn T6 trở lên). Cả hai đi thẳng CÙNG BÊN lên hành não mới bắt chéo tại liềm giữa -> tổn thương tủy sống gây mất cảm giác sâu CÙNG BÊN.\n2. Thừng bên:\n   - Dải vỏ - tủy bên (bó tháp chéo): nằm sâu ở phần sau thừng bên, đã bắt chéo 85–90% ở hành não dưới -> tổn thương tủy sống gây liệt vận động trung ương (tăng trương lực cơ, tăng phản xạ, Babinski dương tính) CÙNG BÊN.\n   - Dải tủy - đồi thị bên (cảm giác đau - nhiệt): sợi trục bắt chéo ngay tại mép trắng trước của tủy sống (trước khi đi lên 1–2 khoanh tủy) -> tổn thương thừng bên phải gây mất cảm giác đau - nhiệt ĐỐI BÊN (bên trái) từ dưới mức tổn thương 1–2 khoanh tủy.\n   - Dải tủy - tiểu não sau (ngoài sau thừng bên, không bắt chéo) và trước (ngoài trước thừng bên, bắt chéo 2 lần): dẫn truyền cảm giác sâu không ý thức về tiểu não cùng bên.\n3. Thừng trước: chứa dải tủy - đồi thị trước (xúc giác thô, áp lực - bắt chéo tại tủy), dải vỏ - tủy trước và dải tiền đình - tủy.\n\n• Phân tích các phương án khác:\n- B. Mất cảm giác đau - nhiệt cùng bên phải và mất cảm giác sâu có ý thức đối bên trái (phục dựng): Sai vì đảo ngược hoàn toàn quy luật bắt chéo của dải tủy - đồi thị bên (bắt chéo ngay ở tủy) và cột sau bó thon/chêm (bắt chéo cao ở hành não).\n- C. Mất cảm giác sâu ở chi trên do tổn thương bó thon và chi dưới do tổn thương bó chêm (phục dựng): Sai vì ngược vị trí giải phẫu (bó thon ở trong dẫn truyền CHI DƯỚI, bó chêm ở ngoài dẫn truyền CHI TRÊN).\n- D. Tổn thương thừng trước gây mất cảm giác rung và phân biệt hai điểm (phục dựng): Sai vì cảm giác rung và xúc giác phân biệt 2 điểm đi ở THỪNG SAU (bó thon, bó chêm); thừng trước chỉ dẫn truyền xúc giác thô sơ (dải tủy - đồi thị trước).\n\n• Ghi chú hiệu đính:\nMục gốc là GHI CHÚ CHỦ ĐỀ tóm tắt ('51. Cho hình mặt cắt mang tủy sống (giống TBL 1): Có 5 câu tất cả, học kĩ các đường dẫn truyền tủy sống, phân biệt trái phải chi trên chi dưới, bắt chéo') và sai chính tả 'mặt cắt mang' -> 'mặt cắt ngang'. Theo yêu cầu bài làm, đã PHỤC DỰNG thành bộ câu hỏi trắc nghiệm chuẩn ĐHYHN (tương ứng TBL 1 và SVTN câu 30–31) kiểm tra nhận diện và quy luật bắt chéo của 4 bó dẫn truyền cốt lõi trên mặt cắt ngang tủy sống, chốt đáp án chuẩn rõ ràng."
+      "ans": "A. Mất cảm giác sâu có ý thức cùng bên phải (thừng sau) và mất cảm giác đau - nhiệt đối bên trái (thừng bên)",
+      "hint": "Gợi ý: Đối chiếu vị trí bắt chéo của dải tủy - đồi thị bên (bắt chéo ngay tại tủy sống) với cột sau bó thon/bó chêm (chỉ bắt chéo lên tới hành não).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học ĐHYHN & TBL 1 Module S2.8:\n- Thừng sau (bó thon ở trong cho chi dưới, bó chêm ở ngoài cho chi trên) dẫn truyền cảm giác sâu có ý thức (rung, vị trí khớp) và xúc giác tinh tế đi thẳng CÙNG BÊN lên hành não mới bắt chéo → tổn thương nửa tủy phải gây mất cảm giác sâu CÙNG BÊN PHẢI.\n- Dải tủy - đồi thị bên (thừng bên) dẫn truyền cảm giác đau - nhiệt đã bắt chéo ngay tại mép trắng trước của tủy sống → tổn thương nửa tủy phải gây mất cảm giác đau - nhiệt ĐỐI BÊN TRÁI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Đảo ngược hoàn toàn quy luật bắt chéo của hai hệ thống cảm giác. B sẽ đúng nếu bệnh nhân tổn thương nửa TRÁI tủy sống.\n- C sai: Đảo ngược phân bố thân thể trong thừng sau: bó thon (ở trong) dẫn truyền CHI DƯỚI, còn bó chêm (ở ngoài, từ T6 trở lên) dẫn truyền CHI TRÊN.\n- D sai: Cảm giác rung và xúc giác tinh tế phân biệt hai điểm đi trong THỪNG SAU (bó thon, bó chêm); thừng trước chứa dải tủy - đồi thị trước chỉ dẫn truyền xúc giác thô sơ và áp lực nhẹ. D sẽ đúng nếu thay 'thừng trắng trước' bằng 'thừng trắng sau'."
     },
     {
       "id": "q_123",
@@ -2380,10 +2434,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Vòm não (Fornix)",
         "B. Hồi đai",
         "C. Dải xám",
-        "D. Thể chai"
+        "D. Bó vú - đồi thị"
       ],
       "correct_idx": 0,
-      "ans": "A. Vòm",
+      "ans": "A. Vòm não (Fornix)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Giải phẫu học ĐHYHN (bài Hệ viền / Limbic system), VÒM NÃO (fornix) là bó chất trắng hình cung lớn nhất và là đường dẫn truyền LY TÂM chủ yếu nhất của hồi hải mã. Các sợi trục...",
       "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Hệ viền / Limbic system), VÒM NÃO (fornix) là bó chất trắng hình cung lớn nhất và là đường dẫn truyền LY TÂM chủ yếu nhất của hồi hải mã. Các sợi trục từ tế bào tháp của hồi hải mã và chân hải mã tập hợp thành máng hải mã -> tua hải mã -> trụ vòm -> thân vòm -> cột vòm, chạy vòng cung trên đồi thị rồi đi xuống phía trước (sau mép trước) để tận hết chủ yếu tại THỂ VÚ (mammillary bodies) của vùng dưới đồi. Đây là chặng đầu tiên trong vòng thần kinh Papez kinh điển liên quan đến cảm xúc và củng cố trí nhớ (Hải mã -> Vòm não -> Thể vú -> Bó vú - đồi thị -> Nhân trước đồi thị -> Hồi đai -> Hải mã).\n\n• Phân tích các phương án khác:\n- B. Hồi đai (Cingulate gyrus): Sai vì hồi đai thuộc vành đai vỏ não ngoài của hệ viền nằm ngay trên thể chai; trong vòng Papez, hồi đai nhận sợi từ nhân trước đồi thị và chiếu ngược về hồi cạnh hải mã/hải mã (qua bó đai - cingulum), không nối trực tiếp hải mã đến thể vú.\n- C. Dải xám (Indusium griseum): Sai vì dải xám là một lớp chất xám rất mỏng nằm phủ trên mặt lưng thể chai (di tích của hồi hải mã nguyên thủy), không phải bó sợi trục chính nối hải mã đến thể vú.\n- D. Bó vú - đồi thị (Mammillothalamic tract - phục dựng): Sai vì đây là chặng tiếp theo của vòng Papez, dẫn truyền sợi trục từ THỂ VÚ lên NHÂN TRƯỚC ĐỒI THỊ, không phải từ hải mã đến thể vú.\n\n• Ghi chú hiệu đính:\nĐề gốc sai chính tả ở phương án b ('Hồi dải' -> sửa thành 'Hồi đai') và thiếu phương án d ('d. ...' -> phục dựng 'D. Bó vú - đồi thị'). Đáp án chuẩn giữ nguyên là A.",
       "is_trap": true,
@@ -2397,10 +2451,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 124 (Phần II). [STT 53] 53. Quên ngược chiều do tổn thương",
       "options": [
-        "A. Hải mã",
+        "A. Hồi hải mã",
         "B. Đồi thị",
         "C. Hồi răng",
-        "D. Tiểu não"
+        "D. Phức hợp hạnh nhân"
       ],
       "correct_idx": 1,
       "ans": "B. Đồi thị",
@@ -2415,15 +2469,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 125 (Phần II). [STT 54] 54. Đồi thị:",
+      "q": "Câu 125 (Phần II). Nhận định nào sau đây ĐÚNG và ĐẦY ĐỦ nhất về chức năng của đồi thị (thalamus)?",
       "options": [
-        "A. Là trung tâm các cảm giác, giác quan, các nhân dưới vỏ và liên quan đến cảm xúc",
-        "B. Cắt lẻ lẻ từ câu trên"
+        "A. Là trung tâm trạm chuyển tiếp của các cảm giác, giác quan (trừ khứu giác), các nhân dưới vỏ và có liên quan đến cảm xúc",
+        "B. Chỉ là trung tâm tiếp nhận đơn thuần các cảm giác nông và sâu thân thể",
+        "C. Chỉ là trạm trung chuyển vận động của các nhân nền và tiểu não",
+        "D. Là trung tâm chính điều hòa thân nhiệt, ăn uống và chức năng nội tiết của cơ thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Là trung tâm các cảm giác, giác quan, các nhân dưới vỏ và liên quan đến cảm xúc",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Giải phẫu học và Sinh lý học ĐHYHN (bài Gian não - Đồi thị), ĐỒI THỊ (thalamus) là khối chất xám lớn nhất của gian não, đóng vai trò là 'cửa ngõ' và trung tâm tích hợp - trạm...",
-      "exp": "Theo giáo trình Giải phẫu học và Sinh lý học ĐHYHN (bài Gian não - Đồi thị), ĐỒI THỊ (thalamus) là khối chất xám lớn nhất của gian não, đóng vai trò là 'cửa ngõ' và trung tâm tích hợp - trạm trung chuyển (relay station) quan trọng bậc nhất dưới vỏ não:\n1. Trung tâm các cảm giác và giác quan: Hầu hết mọi đường dẫn truyền cảm giác thân thể (nhân bụng sau bên VPL cho thân/tứ chi, nhân bụng sau giữa VPM cho vùng đầu mặt) và các giác quan (thể gối ngoài cho thị giác, thể gối trong cho thính giác, nhân VPM cho vị giác) đều dừng lại tạo synap ở đồi thị trước khi chiếu lên vỏ não (chỉ có duy nhất khứu giác đi thẳng lên vỏ não khứu sơ cấp mà không qua đồi thị trước).\n2. Trạm trung chuyển vận động các nhân dưới vỏ: Nhân bụng trước (VA) và nhân bụng bên (VL) nhận tín hiệu điều hòa từ các nhân nền (hạch nền) và tiểu não rồi chiếu lên vỏ não vận động.\n3. Liên quan đến cảm xúc, trí nhớ và nhận thức: Nhân trước đồi thị (thuộc vòng Papez) và nhân lưng giữa (kết nối hệ viền và vỏ não trước trán) tham gia sâu vào điều hòa cảm xúc, hành vi và truy xuất trí nhớ.\n\n• Phân tích các phương án khác:\n- B. Chỉ là trung tâm tiếp nhận các cảm giác nông và sâu thân thể (phục dựng từ ghi chú 'cắt lẻ'): Sai vì thiếu vai trò trạm dừng của các giác quan (thị giác, thính giác, vị giác), vòng vận động nhân nền - tiểu não và hệ viền cảm xúc.\n- C. Chỉ là trạm trung chuyển của các nhân nền và tiểu não trong điều hòa vận động (phục dựng): Sai vì chỉ nêu đúng một phần (nhân VA, VL) mà bỏ sót chức năng cảm giác, giác quan và cảm xúc.\n- D. Là trung tâm điều hòa thân nhiệt, ăn uống và nội tiết của cơ thể (phục dựng): Sai vì đây là chức năng của VÙNG HẠ ĐỒI (hypothalamus), không phải đồi thị.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi đầy đủ phương án đúng a và ghi chú ở phương án b ('Cắt lẻ lẻ từ câu trên'), thiếu phương án c và d. Đã phục dựng đầy đủ 4 phương án theo giáo trình Giải phẫu - Sinh lý học ĐHYHN. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Là trung tâm trạm chuyển tiếp của các cảm giác, giác quan (trừ khứu giác), các nhân dưới vỏ và có liên quan đến cảm xúc",
+      "hint": "Gợi ý: Tổng hợp cả 3 nhóm chức năng của các nhóm nhân đồi thị: cảm giác/giác quan (VPL/VPM/thể gối), vận động (VA/VL) và hệ viền/cảm xúc (nhân trước, nhân lưng giữa).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học và Sinh lý học ĐHYHN, đồi thị là khối chất xám lớn nhất của gian não, đóng vai trò trạm trung chuyển (relay station) và tích hợp quan trọng bậc nhất dưới vỏ:\n1. Cảm giác & giác quan: Nhân VPL/VPM nhận cảm giác thân thể & vị giác; thể gối ngoài nhận thị giác; thể gối trong nhận thính giác (duy nhất khứu giác đi thẳng lên vỏ khứu không qua đồi thị trước).\n2. Nhân dưới vỏ vận động: Nhân bụng trước (VA) và bụng bên (VL) nối nhân nền và tiểu não với vỏ não vận động.\n3. Cảm xúc & trí nhớ: Nhân trước đồi thị (vòng Papez) và nhân lưng giữa kết nối hệ viền với vỏ não trước trán.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Thiếu chức năng trạm dừng của các giác quan (thị giác, thính giác, vị giác), vòng vận động và cảm xúc. B chỉ đúng khi hỏi riêng chức năng của nhân bụng sau (VPL/VPM).\n- C sai: Chỉ đề cập riêng chức năng của nhân VA/VL mà bỏ sót vai trò cảm giác, giác quan và cảm xúc. C chỉ đúng khi hỏi riêng nhóm nhân vận động của đồi thị.\n- D sai: Điều hòa thân nhiệt, ăn uống, cân bằng nước và nội tiết (trục dưới đồi - tuyến yên) là chức năng đặc trưng của VÙNG DƯỚI ĐỒI (Hypothalamus), không phải đồi thị. D sẽ đúng khi đề hỏi chức năng của vùng dưới đồi."
     },
     {
       "id": "q_126",
@@ -2431,16 +2487,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 126 (Phần II). [STT 55] 55. Thành bên não thất ba không có cấu trúc:",
+      "q": "Câu 126 (Phần II). Thành bên của não thất ba KHÔNG CÓ cấu trúc giải phẫu nào sau đây?",
       "options": [
         "A. Mảnh tận cùng",
-        "B. Đồi thị",
-        "C. Rãnh hạ đồi"
+        "B. Mặt trong đồi thị",
+        "C. Rãnh hạ đồi",
+        "D. Vùng hạ đồi"
       ],
       "correct_idx": 0,
       "ans": "A. Mảnh tận cùng",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Gian não - Não thất ba), não thất III là một khe hẹp nằm dọc đường giữa gian não, có 6 thành (trên, dưới, trước, sau và hai thành bên). Trong đó: -...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Gian não - Não thất ba), não thất III là một khe hẹp nằm dọc đường giữa gian não, có 6 thành (trên, dưới, trước, sau và hai thành bên). Trong đó:\n- THÀNH BÊN não thất III được cấu tạo bởi 3 chi tiết giải phẫu kinh điển: (1) Mặt trong ĐỒI THỊ ở 2/3 trên (hai đồi thị thường nối nhau qua mép dính gian đồi thị); (2) VÙNG HẠ ĐỒI (hypothalamus) ở 1/3 dưới; và (3) RÃNH HẠ ĐỒI (hypothalamic sulcus) chạy chếch từ lỗ gian não thất Monro đến cống não ngăn cách giữa đồi thị và vùng hạ đồi.\n- MẢNH TẬN CÙNG (lamina terminalis - một lá chất xám mỏng đi từ giao thoa thị giác lên mép trước) là cấu trúc tạo nên THÀNH TRƯỚC của não thất III (cùng với cột vòm và mép trước), hoàn toàn KHÔNG thuộc thành bên.\n\n• Phân tích các phương án khác:\n- B. Đồi thị: Sai vì mặt trong đồi thị tạo nên phần trên (lớn nhất) của thành bên não thất III.\n- C. Rãnh hạ đồi: Sai vì rãnh hạ đồi nằm ngay trên thành bên não thất III, là mốc ranh giới phân chia đồi thị ở trên và vùng hạ đồi ở dưới.\n- D. Vùng hạ đồi (phục dựng): Sai vì vùng hạ đồi tạo nên phần dưới của thành bên (và một phần sàn) não thất III.\n- Riêng A (Mảnh tận cùng) sẽ đúng nếu câu hỏi hỏi 'Cấu trúc nào tạo nên THÀNH TRƯỚC não thất III?'.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và ĐẶC BIỆT BỊ LẶP NGUYÊN VĂN với STT 56 (cả STT 55 và STT 56 đều ghi '55. Thành bên não thất ba không có cấu trúc:'). Đã phục dựng phương án D là 'D. Vùng hạ đồi'. Đáp án chuẩn giữ nguyên là A."
+      "hint": "Gợi ý: Phân biệt các cấu trúc tạo nên thành trước (mảnh tận cùng, mép trước, cột vòm) với thành bên (đồi thị, rãnh hạ đồi, vùng hạ đồi) của não thất III.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học ĐHYHN (bài Gian não - Não thất III), MẢNH TẬN CÙNG (lamina terminalis) là cấu trúc thuộc THÀNH TRƯỚC của não thất III (cùng với cột vòm não và mép trước), KHÔNG thuộc thành bên.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai (vì thuộc thành bên): Mặt trong của hai đồi thị tạo nên 2/3 trên thành bên não thất III (có mép dính gian đồi thị nối qua). B sẽ đúng khi hỏi cấu trúc chiếm phần lớn thành bên não thất III.\n- C sai (vì thuộc thành bên): Rãnh hạ đồi chạy vòng cung trên thành bên não thất III từ lỗ gian não thất Monro đến cống não, ngăn cách đồi thị ở trên và vùng hạ đồi ở dưới. C sẽ đúng khi hỏi ranh giới chia thành bên não thất III.\n- D sai (vì thuộc thành bên): Vùng hạ đồi tạo nên phần trước - dưới của thành bên (và một phần sàn) não thất III. D sẽ đúng khi hỏi cấu trúc nằm dưới rãnh hạ đồi ở thành bên não thất III."
     },
     {
       "id": "q_127",
@@ -2448,16 +2505,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 127 (Phần II). [STT 56] 55. Thành bên não thất ba không có cấu trúc:",
+      "q": "Câu 127 (Phần II). Cấu trúc nào sau đây KHÔNG nằm ở thành bên của não thất ba?",
       "options": [
         "A. Mảnh tận cùng",
-        "B. Đồi thị",
-        "C. Rãnh hạ đồi"
+        "B. Mặt trong đồi thị",
+        "C. Rãnh hạ đồi",
+        "D. Vùng hạ đồi"
       ],
       "correct_idx": 0,
       "ans": "A. Mảnh tận cùng",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Giống STT 55: Theo giáo trình Giải phẫu học ĐHYHN, hai thành bên của não thất III được tạo thành bởi mặt trong đồi thị (phía trên), vùng hạ đồi (phía dưới) và rãnh hạ đồi nằm ở giữa ngăn cách...",
-      "exp": "Giống STT 55: Theo giáo trình Giải phẫu học ĐHYHN, hai thành bên của não thất III được tạo thành bởi mặt trong đồi thị (phía trên), vùng hạ đồi (phía dưới) và rãnh hạ đồi nằm ở giữa ngăn cách hai vùng này. Mảnh tận cùng (lamina terminalis) cùng với mép trước và cột vòm tạo nên THÀNH TRƯỚC của não thất III, không tham gia cấu tạo thành bên.\n\n• Phân tích các phương án khác:\n- B. Đồi thị: Sai vì tạo nên phần trên thành bên não thất III.\n- C. Rãnh hạ đồi: Sai vì chạy dọc thành bên não thất III ngăn cách đồi thị và vùng hạ đồi.\n- D. Vùng hạ đồi (phục dựng): Sai vì tạo nên phần dưới thành bên não thất III.\n\n• Ghi chú hiệu đính:\nLẶP NGUYÊN VĂN câu STT 55 trong file đề gốc (cả STT 55 và STT 56 đều đánh số '55. Thành bên não thất ba không có cấu trúc:', thiếu phương án d). Vẫn giữ nguyên seq_id = 56 để đảm bảo đủ 66 mục khớp đầu vào, bổ sung phương án D là 'D. Vùng hạ đồi'. Đáp án chuẩn giữ nguyên là A."
+      "hint": "Gợi ý: Đối chiếu ranh giới giải phẫu thành trước và thành bên của não thất III.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu học ĐHYHN (bài Gian não - Não thất III), MẢNH TẬN CÙNG (lamina terminalis) là cấu trúc thuộc THÀNH TRƯỚC của não thất III (cùng với cột vòm não và mép trước), KHÔNG thuộc thành bên.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai (vì thuộc thành bên): Mặt trong của hai đồi thị tạo nên 2/3 trên thành bên não thất III (có mép dính gian đồi thị nối qua). B sẽ đúng khi hỏi cấu trúc chiếm phần lớn thành bên não thất III.\n- C sai (vì thuộc thành bên): Rãnh hạ đồi chạy vòng cung trên thành bên não thất III từ lỗ gian não thất Monro đến cống não, ngăn cách đồi thị ở trên và vùng hạ đồi ở dưới. C sẽ đúng khi hỏi ranh giới chia thành bên não thất III.\n- D sai (vì thuộc thành bên): Vùng hạ đồi tạo nên phần trước - dưới của thành bên (và một phần sàn) não thất III. D sẽ đúng khi hỏi cấu trúc nằm dưới rãnh hạ đồi ở thành bên não thất III."
     },
     {
       "id": "q_128",
@@ -2501,16 +2559,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 130 (Phần II). [STT 59] 59. MRI mạch máu:",
+      "q": "Câu 130 (Phần II). Nhận định nào sau đây ĐÚNG về ưu điểm nổi bật của kỹ thuật chụp cộng hưởng từ mạch máu não (MRA/MRV)?",
       "options": [
-        "A. Chụp được cả ĐM, TM maf ko cần tiêm thuốc",
-        "B. Chụp được ĐM, TM thif cần thuốc",
-        "C. Chụp ngon hơn CT"
+        "A. Có thể khảo sát cả động mạch và tĩnh mạch não mà không nhất thiết phải tiêm thuốc đối quang từ (kỹ thuật TOF / Phase-contrast)",
+        "B. Bắt buộc phải tiêm thuốc cản quang chứa iod trong mọi trường hợp mới chụp được mạch máu não",
+        "C. Luôn có độ phân giải không gian cao hơn chụp mạch số hóa xóa nền (DSA) trong mọi trường hợp",
+        "D. Chỉ chụp được hệ thống động mạch não, không thể chụp được hệ thống tĩnh mạch não"
       ],
       "correct_idx": 0,
-      "ans": "A. Chụp được cả ĐM, TM maf ko cần tiêm thuốc",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo bài giảng Chẩn đoán hình ảnh thần kinh ĐHYHN (bài Cộng hưởng từ mạch máu não - MRA/MRV), một ưu điểm vượt trội của chụp cộng hưởng từ mạch máu so với chụp cắt lớp vi tính mạch máu (CTA)...",
-      "exp": "Theo bài giảng Chẩn đoán hình ảnh thần kinh ĐHYHN (bài Cộng hưởng từ mạch máu não - MRA/MRV), một ưu điểm vượt trội của chụp cộng hưởng từ mạch máu so với chụp cắt lớp vi tính mạch máu (CTA) và chụp mạch xóa nền (DSA) là có thể khai thác hiệu ứng dòng chảy vật lý của dòng máu (kỹ thuật Time-of-Flight [TOF] hoặc Phase Contrast [PC]) để tái tạo hình ảnh rõ nét của CẢ HỆ ĐỘNG MẠCH NÃO (MRA) LẪN HỆ XOANG TĨNH MẠCH NÃO (MRV) MÀ KHÔNG CẦN TIÊM THUỐC ĐỐI QUANG TỪ. Điều này đặc biệt an toàn và hữu ích cho bệnh nhân suy thận, dị ứng thuốc cản quang hoặc phụ nữ có thai (cũng không nhiễm tia X).\n\n• Phân tích các phương án khác:\n- B. Chụp được động mạch, tĩnh mạch thì cần thuốc: Sai vì không bắt buộc phải tiêm thuốc đối quang từ (dù có thể tiêm gadolinium trong kỹ thuật CE-MRA để tăng độ phân giải với mạch ngoại sọ/động mạch cảnh, nhưng bản chất MRA/MRV nội sọ hoàn toàn chụp được không cần tiêm thuốc). Phương án này sẽ đúng đối với chụp cắt lớp vi tính mạch máu (CTA).\n- C. Chụp tốt hơn CT (trong mọi trường hợp): Sai vì mỗi phương pháp có ưu nhược điểm riêng; CTA nhanh hơn rất nhiều (ưu thế trong cấp cứu đột quỵ tối cấp), ít nhiễu ảnh dòng chảy và đánh giá vôi hóa thành mạch, phình mạch nhỏ chính xác hơn TOF-MRA.\n- D. Chỉ chụp được động mạch, không chụp được tĩnh mạch (phục dựng): Sai vì MRI có chuỗi xung MRV (Magnetic Resonance Venography) khảo sát rất tốt huyết khối xoang tĩnh mạch não.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (bổ sung 'D. Chỉ chụp được động mạch, không chụp được tĩnh mạch'), mắc lỗi chính tả đánh máy ('maf' -> 'mà', 'thif' -> 'thì') và dùng từ khẩu ngữ ở phương án c ('ngon hơn' -> sửa thành 'tốt hơn/ưu thế hơn trong mọi trường hợp'). Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Có thể khảo sát cả động mạch và tĩnh mạch não mà không nhất thiết phải tiêm thuốc đối quang từ (kỹ thuật TOF / Phase-contrast)",
+      "hint": "Gợi ý: Đối chiếu nguyên lý tạo hình mạch máu không cần tiêm thuốc của MRI (TOF-MRA, PC-MRV) so với CTA và DSA.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Chẩn đoán hình ảnh ĐHYHN, một ưu điểm rất lớn của cộng hưởng từ mạch máu (MRA/MRV) là sử dụng các chuỗi xung nhạy dòng chảy như Time-of-Flight (TOF) hoặc Phase-Contrast (PC) cho phép dựng hình cả hệ động mạch lẫn tĩnh mạch não mà KHÔNG cần tiêm thuốc đối quang từ (rất an toàn ở bệnh nhân suy thận, dị ứng thuốc cản quang, phụ nữ mang thai) và không nhiễm tia X.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Thuốc cản quang chứa iod dùng cho CT (CTA) và DSA, không dùng cho MRI; hơn nữa MRA không bắt buộc tiêm thuốc trong kỹ thuật TOF. B sẽ đúng khi đề hỏi về chụp cắt lớp vi tính mạch máu (CTA).\n- C sai: MRA không có độ phân giải không gian và thời gian cao bằng chụp mạch số hóa xóa nền (DSA — tiêu chuẩn vàng đánh giá dị dạng mạch và túi phình nhỏ). C sẽ đúng khi nói về ưu thế độ phân giải của DSA.\n- D sai: MRI chụp rất tốt cả hệ tĩnh mạch não (MRV) giúp chẩn đoán huyết khối xoang tĩnh mạch não mà không cần tiêm thuốc. D sẽ sai hoàn toàn về mặt kỹ thuật."
     },
     {
       "id": "q_131",
@@ -2518,15 +2577,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 131 (Phần II). [STT 60] 60. 3-4 câu STRESS rất giống TBL 5 của K117",
+      "q": "Câu 131 (Phần II). Trong cơ chế đáp ứng của cơ thể với stress, nhận định nào sau đây ĐÚNG về tương tác giữa trục thần kinh (SAM), trục thể dịch (HPA) và tác động của stress mạn tính?",
       "options": [
-        "A. Câu phục dựng chuẩn ĐHYHN (TBL 5 - Stress): 'Trong cơ chế đáp ứng của cơ thể với stress, nhận định nào sau đây ĐÚNG về mối quan hệ giữa đáp ứng thần kinh (trục SAM) và đáp ứng...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Trục giao cảm - tủy thượng thận (SAM) tạo phản ứng nhanh tức thì, trục HPA (Cortisol) tạo phản ứng chậm kéo dài; stress mạn tính làm tăng cortisol kéo dài gây ức chế miễn dịch và tổn thương hồi hải mã",
+        "B. Stress cấp chỉ ảnh hưởng đến tâm thần, còn stress mạn tính chỉ ảnh hưởng đến thể chất",
+        "C. Trong đáp ứng stress cấp, hệ phó giao cảm chiếm ưu thế làm co đồng tử và chậm nhịp tim",
+        "D. Tăng cortisol kéo dài trong stress mạn tính giúp kích thích mạnh hệ miễn dịch và cải thiện trí nhớ dài hạn"
       ],
       "correct_idx": 0,
-      "ans": "A. Câu phục dựng chuẩn ĐHYHN (TBL 5 - Stress): 'Trong cơ chế đáp ứng của cơ thể với stress, nhận định nào sau đây ĐÚNG về mối quan hệ giữa đáp ứng thần kinh (trục SAM) và đáp ứng...",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo tài liệu giảng dạy Module S2.8 (bài Stress và các tác động của stress lên cơ thể - TBL 5 ĐHYHN), đáp ứng stress sinh lý bao gồm 2 giai đoạn phối hợp chặt chẽ: 1. Phản ứng nhanh (thần...",
-      "exp": "Theo tài liệu giảng dạy Module S2.8 (bài Stress và các tác động của stress lên cơ thể - TBL 5 ĐHYHN), đáp ứng stress sinh lý bao gồm 2 giai đoạn phối hợp chặt chẽ:\n1. Phản ứng nhanh (thần kinh - trục SAM): Vùng dưới đồi kích hoạt hệ thần kinh giao cảm và tủy thượng thận giải phóng ồ ạt Adrenaline và Noradrenaline trong vài giây, tạo đáp ứng 'chiến đấu hay bỏ chạy' (tăng nhịp tim, tăng huyết áp, giãn phế quản, giãn đồng tử, tăng đường huyết nhanh, giảm lưu lượng máu tới tiêu hóa/da).\n2. Phản ứng chậm (thể dịch - trục HPA): Vùng dưới đồi tiết CRH -> tuyến yên trước tiết ACTH -> vỏ thượng thận tiết Glucocorticoid (Cortisol) nhằm bổ sung cho phản ứng nhanh bằng cách tăng tân tạo đường, phân giải lipid/protein cung cấp năng lượng kéo dài và kiểm soát phản ứng viêm. Khi stress trở thành MẠN TÍNH kéo dài, nồng độ cortisol tăng cao liên tục gây mất điều hòa ngược âm tính, dẫn đến: ức chế hệ miễn dịch (dễ nhiễm trùng), tăng đường huyết/kháng insulin, tăng huyết áp, loét dạ dày - tá tràng, rối loạn giấc ngủ, lo âu/trầm cảm và đặc biệt gây ĐỘC TÍNH THẦN KINH làm giảm nhánh đuôi gai và teo hồi hải mã (suy giảm trí nhớ).\n\n• Phân tích các phương án khác:\n- B. Stress cấp chỉ ảnh hưởng đến tâm thần, còn stress mạn chỉ ảnh hưởng đến thể chất (phục dựng): Sai vì cả stress cấp và stress mạn đều tác động đồng thời lên cả thể chất lẫn tinh thần (khớp câu 44 ISSR K119).\n- C. Trong đáp ứng stress, hệ phó giao cảm chiếm ưu thế làm co đồng tử và chậm nhịp tim (phục dựng): Sai vì trong phản ứng stress ('chiến đấu hay bỏ chạy'), hệ GIAO CẢM chiếm ưu thế làm giãn đồng tử, tăng nhịp tim và tăng huyết áp.\n- D. Tăng cortisol kéo dài trong stress mạn tính giúp kích thích mạnh hệ miễn dịch và tăng cường trí nhớ dài hạn (phục dựng): Sai ngược cơ chế vì cortisol tăng mạn tính gây ỨC CHẾ miễn dịch và tổn thương hồi hải mã làm suy giảm trí nhớ.\n\n• Ghi chú hiệu đính:\nMục gốc là GHI CHÚ CHỦ ĐỀ tóm tắt ('60. 3-4 câu STRESS rất giống TBL 5 của K117'), không có đề bài cụ thể. Theo yêu cầu bài làm, đã PHỤC DỰNG thành câu hỏi trắc nghiệm chuẩn ĐHYHN bao quát nội dung trọng tâm TBL 5 (Stress cấp/mạn tính, tương tác trục SAM - HPA và hậu quả lên cơ thể) kèm đáp án chuẩn."
+      "ans": "A. Trục giao cảm - tủy thượng thận (SAM) tạo phản ứng nhanh tức thì, trục HPA (Cortisol) tạo phản ứng chậm kéo dài; stress mạn tính làm tăng cortisol kéo dài gây ức chế miễn dịch và tổn thương hồi hải mã",
+      "hint": "Gợi ý: Phân biệt tốc độ đáp ứng của SAM vs HPA và hậu quả bệnh lý của tăng cortisol kéo dài lên hệ miễn dịch cũng như hồi hải mã.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Stress và tác động lên cơ thể (TBL 5 Module S2.8 ĐHYHN): Đáp ứng stress gồm 2 giai đoạn phối hợp: (1) Phản ứng nhanh thần kinh (trục SAM) giải phóng adrenaline/noradrenaline trong vài giây tạo đáp ứng 'chiến đấu hay bỏ chạy'; (2) Phản ứng chậm thể dịch (trục HPA: CRH → ACTH → Cortisol) giúp duy trì năng lượng kéo dài. Khi stress kéo dài mạn tính, cortisol tăng cao liên tục gây ức chế miễn dịch, tăng đường huyết/kháng insulin, tăng huyết áp, loét dạ dày và độc tính thần kinh làm teo nhánh đuôi gai vùng hồi hải mã (suy giảm trí nhớ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Cả stress cấp và stress mạn đều tác động đồng thời lên cả thể chất lẫn tinh thần.\n- C sai: Trong phản ứng stress cấp, hệ GIAO CẢM chiếm ưu thế gây giãn đồng tử, tăng nhịp tim, tăng huyết áp và giãn phế quản. C sẽ đúng khi cơ thể ở trạng thái nghỉ ngơi - tiêu hóa (rest and digest) do hệ phó giao cảm chi phối.\n- D sai: Tăng cortisol kéo dài gây ỨC CHẾ miễn dịch (dễ nhiễm trùng) và tổn thương hồi hải mã gây SUY GIẢM trí nhớ, ngược hoàn toàn với phát biểu D."
     },
     {
       "id": "q_132",
@@ -2534,15 +2595,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 132 (Phần II). [STT 61] 61. Cho hình MRI não có vùng sáng\n61.1 Tổn thương trên hình là\na.Tăng tỉ trọng\nb.Giảm tỉ trọng\nc.tăng tín hiệu\nd.giảm tín hiệu\n61.2 Tổn thương ĐM nào\na.Nhánh nông trước của ĐM não giữa\nb.Nhánh nông + sâu của ĐM não giữa\nc.…",
+      "q": "Câu 132 (Phần II). Trên phim chụp cộng hưởng từ (MRI) sọ não lát cắt ngang chuỗi xung DWI/FLAIR của bệnh nhân đột quỵ cấp có vùng màu trắng sáng rộng chiếm cả vỏ não mặt ngoài bán cầu đại não lẫn vùng nhân nền - bao trong cùng bên. Mô tả hình ảnh và động mạch tổn thương phù hợp nhất lần lượt là:",
       "options": [
-        "A. 61.1: C. Tăng tín hiệu | 61.2: B. Nhánh nông + sâu của động mạch não giữa (LƯU Ý: nếu trên hình ảnh thi cụ thể vùng nhân nền/bao trong KHÔNG bị tăng tín hiệu mà chỉ sáng ở vỏ...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng tín hiệu — Tổn thương cả nhánh nông và nhánh sâu động mạch não giữa",
+        "B. Tăng tỷ trọng — Tổn thương nhánh nông động mạch não giữa",
+        "C. Giảm tín hiệu — Tổn thương nhánh sâu động mạch não giữa",
+        "D. Giảm tỷ trọng — Tổn thương động mạch não trước"
       ],
       "correct_idx": 0,
-      "ans": "A. 61.1: C. Tăng tín hiệu",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): - Tiểu câu 61.1 (C. Tăng tín hiệu): Trong Chẩn đoán hình ảnh ĐHYHN, quy ước thuật ngữ bắt buộc là: trên phim CỘNG HƯỞNG TỪ (MRI) dùng từ 'TÍN HIỆU' (tăng tín hiệu = màu trắng/sáng; giảm tín...",
-      "exp": "- Tiểu câu 61.1 (C. Tăng tín hiệu): Trong Chẩn đoán hình ảnh ĐHYHN, quy ước thuật ngữ bắt buộc là: trên phim CỘNG HƯỞNG TỪ (MRI) dùng từ 'TÍN HIỆU' (tăng tín hiệu = màu trắng/sáng; giảm tín hiệu = màu đen/tối), còn trên phim CẮT LỚP VI TÍNH (CT) mới dùng từ 'TỶ TRỌNG' (tăng/giảm tỷ trọng). Vì đề bài cho phim MRI não có vùng sáng (điển hình là ổ nhồi máu não cấp tăng tín hiệu trên chuỗi xung khuếch tán DWI hoặc FLAIR/T2W), mô tả chuẩn xác duy nhất là TĂNG TÍN HIỆU.\n- Tiểu câu 61.2 (B. Nhánh nông + sâu của ĐM não giữa): Động mạch não giữa (MCA) cấp máu cho phần lớn mặt ngoài bán cầu đại não (thùy trán, đỉnh, thái dương) thông qua các NHÁNH NÔNG (vỏ não) và cấp máu cho nhân bèo, phần lớn bao trong, nhân đuôi thông qua các NHÁNH SÂU (động mạch bèo vân). Trên hình MRI nhồi máu diện rộng ĐM não giữa kinh điển của bộ đề ĐHYHN (SVTN câu 38 / K117 câu 38), ổ tăng tín hiệu chiếm cả vỏ não - chất trắng dưới vỏ mặt ngoài bán cầu LẪN vùng nhân nền/bao trong -> tắc đoạn gốc M1 ảnh hưởng cả NHÁNH NÔNG + SÂU của ĐM não giữa.\n\n• Phân tích các phương án khác:\n- Tiểu câu 61.1:\n  + A. Tăng tỷ trọng & B. Giảm tỷ trọng: Sai về thuật ngữ CĐHA vì 'tỷ trọng' (đơn vị Hounsfield - HU) chỉ dùng cho phim cắt lớp vi tính (CT) hoặc X-quang, tuyệt đối không dùng cho MRI.\n  + D. Giảm tín hiệu: Sai vì đề bài mô tả rõ 'có vùng sáng' (màu trắng trên phim MRI là tăng tín hiệu; giảm tín hiệu có màu tối/đen, ví dụ ổ nhồi máu cấp trên bản đồ ADC hoặc T1W).\n- Tiểu câu 61.2:\n  + A. Nhánh nông (trước) của ĐM não giữa: Chỉ đúng nếu ổ tăng tín hiệu giới hạn hoàn toàn ở vỏ não và chất trắng dưới vỏ mặt ngoài bán cầu, KHÔNG lan vào nhân bèo/nhân đuôi/bao trong (như trường hợp ghi chú riêng ở ISSR K119 câu 34).\n  + C. Nhánh sâu của ĐM não giữa (phục dựng): Sai nếu có tổn thương vỏ não mặt ngoài; chỉ đúng khi ổ nhồi máu khu trú nhỏ (ổ khuyết) nằm sâu trong vùng nhân bèo - bao trong.\n  + D. Động mạch não trước (phục dựng): Sai vì ĐM não trước cấp máu cho mặt trong bán cầu đại não (dọc khe liên bán cầu vùng trán - đỉnh).\n\n• Ghi chú hiệu đính:\nCâu thân chung gồm 2 tiểu câu (61.1 và 61.2) nhưng THIẾU HÌNH ẢNH MRI NÃO minh họa đính kèm và tiểu câu 61.2 thiếu phương án c, d ('c. ...'). Đối chiếu với ngân hàng đề S2.8 ĐHYHN (ISSR K119 câu 33, 34, 53 và SVTN câu 38), hình ảnh MRI não DWI/FLAIR nhồi máu não kinh điển có vùng tăng sáng rộng bao trùm mặt ngoài bán cầu đại não (vùng cấp máu nhánh nông ĐM não giữa) và thường lan vào nhân nền/bao trong (nhánh sâu ĐM não giữa). Đã phục dựng đủ 4 phương án cho 61.2: A. Nhánh nông trước của ĐM não giữa, B. Nhánh nông + sâu của ĐM não giữa, C. Nhánh sâu của ĐM não giữa, D. ĐM não trước. Chốt đáp án 61.1: C; 61.2: B (kèm lưu ý phân biệt A vs B theo ảnh cụ thể)."
+      "ans": "A. Tăng tín hiệu — Tổn thương cả nhánh nông và nhánh sâu động mạch não giữa",
+      "hint": "Gợi ý: Kết hợp quy ước thuật ngữ MRI (tăng/giảm tín hiệu, không dùng tỷ trọng) và diện cấp máu toàn bộ đoạn gốc M1 của động mạch não giữa.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1. Thuật ngữ hình ảnh MRI: Trên phim cộng hưởng từ (MRI) dùng khái niệm 'TÍN HIỆU' (vùng màu trắng sáng gọi là TĂNG TÍN HIỆU; màu đen/tối là giảm tín hiệu).\n2. Diện cấp máu động mạch: Vùng vỏ - dưới vỏ mặt ngoài bán cầu đại não do các NHÁNH NÔNG động mạch não giữa cấp máu, còn vùng nhân bèo, đầu nhân đuôi và bao trong do các NHÁNH SÂU (bèo - vân) động mạch não giữa cấp máu. Tổn thương đồng thời cả hai vùng tương ứng tắc đoạn gốc M1 ảnh hưởng cả nhánh nông và nhánh sâu ĐM não giữa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: 'Tỷ trọng' chỉ dùng cho phim cắt lớp vi tính (CT/CLVT), không dùng cho MRI; hơn nữa nếu chỉ nhánh nông bị tắc thì vùng nhân nền - bao trong sâu sẽ được bảo tồn.\n- C sai: Vùng màu trắng sáng trên DWI/FLAIR là TĂNG tín hiệu (giảm tín hiệu là màu tối, gặp trên bản đồ ADC hoặc T1W); nhánh sâu đơn thuần chỉ gây ổ nhỏ khu trú nhân nền - bao trong.\n- D sai: 'Giảm tỷ trọng' là mô tả ổ nhồi máu não trên phim CT (không phải MRI); động mạch não trước chỉ cấp máu mặt TRONG bán cầu dọc khe liên bán cầu."
     },
     {
       "id": "q_133",
@@ -2604,16 +2667,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 136 (Phần II). [STT 65] 65. Người có dấu hiệu đột quỵ ở ngoài cộng đồng xử trí:",
+      "q": "Câu 136 (Phần II). Khi phát hiện một người có dấu hiệu nghi ngờ đột quỵ cấp (FAST: méo miệng, yếu tay chân, nói khó) ở ngoài cộng đồng, biện pháp xử trí ban đầu ĐÚNG nhất là gì?",
       "options": [
-        "A. Đến trung tâm xử lí được",
-        "B. Cho uống thuốc hạ áp nếu h.a trên 160/90",
-        "C. Gọi người nhà đến đưa đến trung tâm"
+        "A. Gọi cấp cứu 115 và đưa ngay người bệnh đến trung tâm y tế có khả năng cấp cứu/điều trị đột quỵ gần nhất",
+        "B. Cho người bệnh uống ngay thuốc hạ huyết áp dưới lưỡi nếu huyết áp trên 160/90 mmHg",
+        "C. Cho người bệnh nằm nghỉ chờ người nhà về rồi tự đánh giá thêm vài giờ",
+        "D. Chích máu đầu ngón tay và cho uống thuốc không rõ nguồn gốc trước khi đi viện"
       ],
       "correct_idx": 0,
-      "ans": "A. Đến trung tâm xử lí được",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo hướng dẫn xử trí đột quỵ cấp của Bộ Y tế và bài giảng Đột quỵ não Module S2.8 ĐHYHN ('Thời gian là não' - Time is Brain), khi phát hiện người có dấu hiệu nghi ngờ đột quỵ ngoài cộng đồng...",
-      "exp": "Theo hướng dẫn xử trí đột quỵ cấp của Bộ Y tế và bài giảng Đột quỵ não Module S2.8 ĐHYHN ('Thời gian là não' - Time is Brain), khi phát hiện người có dấu hiệu nghi ngờ đột quỵ ngoài cộng đồng (theo quy tắc F.A.S.T: méo miệng/lệch mặt, yếu liệt tay chân một bên, nói ngọng/khó nói), xử trí quan trọng nhất và đúng đắn nhất là gọi cấp cứu (115) để vận chuyển bệnh nhân NHANH NHẤT ĐẾN TRUNG TÂM Y TẾ CÓ KHẢ NĂNG ĐIỀU TRỊ ĐỘT QUỴ (có máy chụp CLVT/MRI 24/7 và đơn vị đột quỵ có thể tiêu sợi huyết đường tĩnh mạch rt-PA trong cửa sổ <4,5 giờ hoặc lấy huyết khối cơ học), tránh đưa vào cơ sở không có năng lực chẩn đoán hình ảnh/điều trị đột quỵ gây mất thời gian vàng khi phải chuyển tuyến lòng vòng.\n\n• Phân tích các phương án khác:\n- B. Cho uống thuốc hạ áp nếu huyết áp trên 160/90 mmHg: Sai NGUY HIỂM. Trong đột quỵ cấp chưa phân biệt được nhồi máu hay xuất huyết (đặc biệt nhồi máu não cấp), phản xạ tăng huyết áp giúp duy trì áp lực tưới máu cho vùng nhu mô não 'tranh sáng tranh tối' (penumbra). Tự ý hạ huyết áp đột ngột ngoài cộng đồng làm tụt tưới máu não khiến vùng hoại tử lan rộng (trong nhồi máu não chỉ hạ áp khi HA >220/120 mmHg hoặc >185/110 mmHg nếu tiêu sợi huyết), hơn nữa cho bệnh nhân đột quỵ uống thuốc/nước dễ gây sặc vào phổi do rối loạn nuốt.\n- C. Gọi người nhà đến đưa đến trung tâm: Sai vì chờ đợi người nhà làm kéo dài thời gian trì hoãn trước viện, đánh mất 'cửa sổ vàng' tái thông mạch máu não và không đảm bảo hồi sức/an toàn đường thở trên đường vận chuyển như xe cấp cứu chuyên dụng.\n- D. Cho uống aspirin ngay tại nhà (phục dựng): Sai nguy hiểm vì chưa chụp CT/MRI loại trừ xuất huyết não; nếu là xuất huyết não thì aspirin làm chảy máu nặng hơn và nguy cơ sặc cao.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án d (chỉ có a, b, c) và diễn đạt ngắn gọn ở phương án a ('Đến trung tâm xử lí được'). Đã chuẩn hóa phương án A thành 'A. Đưa ngay bệnh nhân đến trung tâm y tế có khả năng xử trí/điều trị đột quỵ (gọi cấp cứu 115)' và bổ sung phương án D là 'D. Cho uống aspirin ngay tại nhà và nằm nghỉ theo dõi'. Đáp án chuẩn giữ nguyên là A."
+      "ans": "A. Gọi cấp cứu 115 và đưa ngay người bệnh đến trung tâm y tế có khả năng cấp cứu/điều trị đột quỵ gần nhất",
+      "hint": "Gợi ý: Áp dụng nguyên tắc \"Thời gian là não\" trong cấp cứu đột quỵ ngoài bệnh viện theo khuyến cáo Bộ Y tế và ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Hướng dẫn cấp cứu đột quỵ của Bộ Y tế và ĐHYHN, mỗi phút tắc mạch não làm chết khoảng 1,9 triệu nơron ('Thời gian là não'). Khi phát hiện dấu hiệu đột quỵ ngoài cộng đồng, việc quan trọng nhất là ghi nhớ thời điểm khởi phát, gọi ngay cấp cứu 115 và chuyển khẩn cấp người bệnh tới cơ sở y tế có đơn vị đột quỵ (chụp CT/MRI và tiêu sợi huyết/lấy huyết khối trong cửa sổ vàng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Tự ý hạ huyết áp đột ngột ngoài bệnh viện (đặc biệt khi huyết áp chỉ 160/90 mmHg) rất nguy hiểm vì làm tụt áp lực tưới máu vùng tranh sáng tranh tối, khiến ổ nhồi máu não lan rộng hơn (trong nhồi máu não cấp chưa tiêu sợi huyết chỉ hạ áp khi HA ≥ 220/120 mmHg).\n- C sai: Chờ đợi làm mất 'cửa sổ vàng' điều trị tái thông (tiêu sợi huyết đường tĩnh mạch trong 4,5 giờ đầu).\n- D sai: Chích máu đầu ngón tay không có cơ sở khoa học, còn cho uống nước/thuốc khi người bệnh có thể bị rối loạn nuốt rất dễ gây sặc vào đường thở (viêm phổi hít, ngạt thở)."
     },
     {
       "id": "q_137",
@@ -2621,15 +2685,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: RV PHÂN HIỆU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 137 (Phần II). [STT 66] 66. Sửa câu tính mềm dẻo thần kinh (là tăng số lượng synapse chứ k phải\nneuron)",
+      "q": "Câu 137 (Phần II). Đặc điểm nào sau đây thể hiện ĐÚNG nhất bản chất của tính mềm dẻo thần kinh (neuroplasticity) trong học tập và trí nhớ ở não người trưởng thành?",
       "options": [
-        "A. Câu phục dựng chuẩn ĐHYHN: 'Đặc điểm nào sau đây thể hiện đúng nhất bản chất của tính mềm dẻo thần kinh (neuroplasticity) trong học tập và trí nhớ?' -> Đáp án: A. Có sự tăng số...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng số lượng synap, tăng hiệu quả dẫn truyền qua synap và tái tổ chức kết nối mạng lưới thần kinh",
+        "B. Tăng sinh ồ ạt số lượng nơron mới trên toàn bộ vỏ đại não",
+        "C. Các kết nối thần kinh sau giai đoạn sơ sinh cố định vĩnh viễn và không thể tái tổ chức khi tổn thương",
+        "D. Chỉ xảy ra ở hệ thần kinh ngoại biên nhờ sự tái sinh của tế bào Schwann"
       ],
       "correct_idx": 0,
-      "ans": "A. Câu phục dựng chuẩn ĐHYHN: 'Đặc điểm nào sau đây thể hiện đúng nhất bản chất của tính mềm dẻo thần kinh (neuroplasticity) trong học tập và trí nhớ?' -> Đáp án: A. Có sự tăng số...",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ, học tập và tính mềm dẻo thần kinh - Neuroplasticity), tính mềm dẻo thần kinh là khả năng của hệ thần kinh thay đổi cấu trúc và chức...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ, học tập và tính mềm dẻo thần kinh - Neuroplasticity), tính mềm dẻo thần kinh là khả năng của hệ thần kinh thay đổi cấu trúc và chức năng của mạng lưới nơron để đáp ứng với kinh nghiệm, học tập, môi trường hoặc bù trừ sau tổn thương. Bản chất sinh học chủ yếu của tính mềm dẻo thần kinh ở não người trưởng thành KHÔNG phải là sự phân chia tăng sinh ồ ạt số lượng nơron mới (vì đa số nơron trưởng thành đã biệt hóa hoàn toàn và không phân chia, ngoại trừ sự sinh nơron hạn chế ở hồi răng hải mã và vùng dưới não thất), mà là sự TĂNG SỐ LƯỢNG SYNAP (synaptogenesis), tăng kích thước và mật độ gai đuôi gai, tăng hiệu quả dẫn truyền qua synap (điện thế hóa dài hạn LTP) và tái tổ chức bản đồ vỏ não.\n\n• Phân tích các phương án khác:\n- B. Có sự tăng số lượng nơron mới ồ ạt trên toàn bộ vỏ não đại não khi học tập (phục dựng): Sai (đây chính là bẫy mà ghi chú gốc lưu ý cần sửa). Nơron trưởng thành hầu như không phân chia nhân đôi; quá trình học tập và hình thành trí nhớ làm tăng số lượng SYNAP và thay đổi hiệu lực synap, không làm tăng số lượng nơron vỏ não.\n- C. Các kết nối thần kinh sau giai đoạn sơ sinh là cố định vĩnh viễn và không thể tái tổ chức khi có tổn thương (phục dựng): Sai vì não người vẫn duy trì tính mềm dẻo thần kinh suốt đời (dù mạnh nhất ở giai đoạn cửa sổ phát triển trẻ nhỏ), cho phép phục hồi chức năng sau đột quỵ hoặc chấn thương sọ não.\n- D. Chỉ xảy ra ở hệ thần kinh ngoại biên thông qua sự tái sinh của tế bào Schwann (phục dựng): Sai vì tính mềm dẻo thần kinh (tái tổ chức synap và bản đồ chức năng) diễn ra mạnh mẽ ngay trong hệ thần kinh trung ương (vỏ não, hồi hải mã, tiểu não).\n\n• Ghi chú hiệu đính:\nMục gốc là GHI CHÚ ĐÍNH CHÍNH đáp án ('66. Sửa câu tính mềm dẻo thần kinh (là tăng số lượng synapse chứ k phải neuron)'), đối chiếu với ISSR K117 câu 50 ('Chức năng nào thể hiện tính mềm dẻo của thần kinh'). Theo yêu cầu bài làm, đã PHỤC DỰNG thành câu hỏi trắc nghiệm chuẩn ĐHYHN đầy đủ 4 phương án và chốt đáp án chuẩn nhấn mạnh cơ chế tăng số lượng synap (chứ không phải tăng sinh nơron).",
+      "ans": "A. Tăng số lượng synap, tăng hiệu quả dẫn truyền qua synap và tái tổ chức kết nối mạng lưới thần kinh",
+      "hint": "Gợi ý: Phân biệt sự thay đổi số lượng/cường độ synap với khả năng phân chia tạo nơron mới ở vỏ não trưởng thành.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Sinh lý học ĐHYHN, bản chất chủ yếu của tính mềm dẻo thần kinh ở não trưởng thành là khả năng TĂNG SỐ LƯỢNG SYNAP (synaptogenesis), biến đổi mật độ gai đuôi gai, tăng hiệu lực dẫn truyền synap (LTP) và tái tổ chức bản đồ chức năng vỏ não để học tập, ghi nhớ hoặc bù trừ sau tổn thương — chứ KHÔNG phải tăng sinh ồ ạt số lượng nơron vỏ não.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- B sai: Đa số nơron trưởng thành đã biệt hóa cao và không phân chia; sự sinh nơron mới ở người trưởng thành chỉ diễn ra rất hạn chế tại hồi răng hải mã và vùng dưới não thất, không tăng sinh ồ ạt trên toàn vỏ não.\n- C sai: Não người duy trì tính mềm dẻo thần kinh suốt cuộc đời (dù mạnh nhất ở tuổi nhỏ), là cơ sở của phục hồi chức năng thần kinh sau đột quỵ hoặc chấn thương.\n- D sai: Tính mềm dẻo thần kinh (tái tổ chức synap và bản đồ vỏ não) diễn ra rất mạnh mẽ ngay trong hệ thần kinh trung ương (vỏ não, hồi hải mã, tiểu não), không chỉ ở thần kinh ngoại biên.",
       "is_trap": true,
       "trap_note": "Mục gốc là GHI CHÚ ĐÍNH CHÍNH đáp án ('66. Sửa câu tính mềm dẻo thần kinh (là tăng số lượng synapse chứ k phải neuron)'), đối chiếu với ISSR K117 câu 50 ('Chức năng nào thể hiện tính mềm dẻo của thần kinh'). Theo yêu cầu bài làm, đã PHỤC DỰNG thành câu hỏi trắc nghiệm chuẩn..."
     },
@@ -2639,17 +2705,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 138 (Phần III). [Mục 1] Về nơron, chọn câu sai\n1. Khi bị kích thích, nhu cầu năng lượng nơron tăng cao\n2. Khi bị kích thích, nơron sử dụng nhiều oxi\n3. Hoạt tính của nơron cao thể hiện ở ngưỡng kích thích cao\n4. …",
+      "q": "Câu 138 (Phần III). Về tính hưng phấn của nơron, chọn câu SAI:",
       "options": [
         "A. Khi bị kích thích, nhu cầu năng lượng của nơron tăng cao.",
         "B. Khi bị kích thích, nơron sử dụng nhiều oxy.",
         "C. Hoạt tính (tính hưng phấn) của nơron cao thể hiện ở ngưỡng kích thích cao.",
-        "D. Thời gian trơ của nơron ngắn, thể hiện hoạt tính chức năng cao.\" Đề gốc chưa chốt đáp án; sau hiệu đính chốt đáp án C."
+        "D. Thời gian trơ của nơron ngắn, thể hiện hoạt tính chức năng cao."
       ],
       "correct_idx": 2,
       "ans": "C. Hoạt tính (tính hưng phấn) của nơron cao thể hiện ở ngưỡng kích thích cao.",
-      "hint": "Gợi ý (Sinh lý Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý nơron), nơron là tế bào có tính hưng phấn rất cao, được thể hiện ở NGƯỠNG KÍCH THÍCH THẤP (chỉ cần kích thích có cường độ nhỏ đã đủ gây khử cực...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý nơron), nơron là tế bào có tính hưng phấn rất cao, được thể hiện ở NGƯỠNG KÍCH THÍCH THẤP (chỉ cần kích thích có cường độ nhỏ đã đủ gây khử cực đạt ngưỡng và phát sinh điện thế hoạt động), chứ không phải ngưỡng kích thích cao. Ngược lại, ngưỡng kích thích cao chứng tỏ tế bào khó bị kích thích (tính hưng phấn thấp). Do đó, nhận định 'ngưỡng kích thích cao' là SAI.\n\n• Phân tích các phương án khác:\n- Phương án A (Đúng về mặt sinh lý nên không chọn): Khi bị kích thích và phát sinh điện thế hoạt động, bơm Na+-K+-ATPase phải hoạt động mạnh để tái lập gradient ion, khiến nhu cầu năng lượng (ATP, glucose) của nơron tăng cao; phương án này sẽ đúng nếu đề hỏi 'chọn câu đúng'.\n- Phương án B (Đúng về mặt sinh lý nên không chọn): Chuyển hóa năng lượng của nơron chủ yếu là chuyển hóa ái khí glucose, do đó khi hưng phấn nơron tiêu thụ rất nhiều O2 (tăng sản xuất NH3 và tổng hợp chất dẫn truyền thần kinh); sẽ đúng nếu đề hỏi 'chọn câu đúng'.\n- Phương án D (Đúng về mặt sinh lý nên không chọn): Nơron có thời gian trơ rất ngắn, cho phép tiếp nhận và đáp ứng với các kích thích có tần số cao — đây là biểu hiện của hoạt tính chức năng cao; sẽ đúng nếu đề hỏi đặc điểm hoạt tính chức năng của nơron.\n\n• Ghi chú hiệu đính:\nĐề gốc là câu hỏi dạng chọn câu sai về đặc điểm hưng phấn của nơron nhưng bị khuyết phương án thứ 4 ('4. …'). Đối chiếu với đề thi S2.8 ĐHYHN K117, đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Về tính hưng phấn của nơron, chọn câu SAI:\nA. Khi bị kích thích, nhu cầu năng lượng của nơron tăng cao.\nB. Khi bị kích thích, nơron sử dụng nhiều oxy.\nC. Hoạt tính (tính hưng phấn) của nơron cao thể hiện ở ngưỡng kích thích cao.\nD. Thời gian trơ của nơron ngắn, thể hiện hoạt tính chức năng cao.\"\nĐề gốc chưa chốt đáp án; sau hiệu đính chốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân tích cơ chế sinh lý nơron, điện thế màng, cung phản xạ tủy sống và điều hòa hệ thần kinh tự chủ theo Giáo trình Sinh lý học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh lý học ĐHYHN (bài Sinh lý nơron), nơron là tế bào có tính hưng phấn rất cao, được thể hiện ở NGƯỠNG KÍCH THÍCH THẤP (chỉ cần kích thích có cường độ nhỏ đã đủ gây khử cực đạt ngưỡng và phát sinh điện thế hoạt động), chứ không phải ngưỡng kích thích cao. Ngược lại, ngưỡng kích thích cao chứng tỏ tế bào khó bị kích thích (tính hưng phấn thấp). Do đó, nhận định 'ngưỡng kích thích cao' là SAI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Đúng về mặt sinh lý nên không chọn): Khi bị kích thích và phát sinh điện thế hoạt động, bơm Na+-K+-ATPase phải hoạt động mạnh để tái lập gradient ion, khiến nhu cầu năng lượng (ATP, glucose) của nơron tăng cao; phương án này sẽ đúng nếu đề hỏi 'chọn câu đúng'.\n- Phương án B (Đúng về mặt sinh lý nên không chọn): Chuyển hóa năng lượng của nơron chủ yếu là chuyển hóa ái khí glucose, do đó khi hưng phấn nơron tiêu thụ rất nhiều O2 (tăng sản xuất NH3 và tổng hợp chất dẫn truyền thần kinh); sẽ đúng nếu đề hỏi 'chọn câu đúng'.\n- Phương án D (Đúng về mặt sinh lý nên không chọn): Nơron có thời gian trơ rất ngắn, cho phép tiếp nhận và đáp ứng với các kích thích có tần số cao — đây là biểu hiện của hoạt tính chức năng cao; sẽ đúng nếu đề hỏi đặc điểm hoạt tính chức năng của nơron."
     },
     {
       "id": "q_139",
@@ -2657,17 +2723,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 139 (Phần III). [Mục 2] Tế bào sao và mạch máu\n1. Làm tăng tính thấm thành mạch\n2. Làm giảm tính thấm thành mạch\n3. …",
+      "q": "Câu 139 (Phần III). Đặc điểm nổi bật về mối liên hệ giữa tế bào hình sao (astrocyte) và mạch máu não khi nơron hoạt động là gì?",
       "options": [
         "A. Làm tăng tính thấm thành mạch máu não.",
         "B. Làm giảm tính thấm thành mạch máu não.",
         "C. Tiết các chất gây giãn mạch để điều hòa lưu lượng máu não tại chỗ.",
-        "D. Nằm tách biệt, ở xa thành mạch máu não.\" Chốt đáp án C theo bài giảng Sinh lý nơron và tế bào thần kinh đệm ĐHYHN (đồng thời phân tích sắc thái với phương án B)."
+        "D. Nằm tách biệt, ở xa thành mạch máu não."
       ],
       "correct_idx": 2,
       "ans": "C. Tiết các chất gây giãn mạch để điều hòa lưu lượng máu não tại chỗ.",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo bài giảng Sinh lý nơron và các tế bào thần kinh đệm (Module S2.8 ĐHYHN), tế bào hình sao (astrocyte) có các chân bám bao quanh thành mao mạch não và tiếp xúc với các synap (khớp nối thần...",
-      "exp": "Theo bài giảng Sinh lý nơron và các tế bào thần kinh đệm (Module S2.8 ĐHYHN), tế bào hình sao (astrocyte) có các chân bám bao quanh thành mao mạch não và tiếp xúc với các synap (khớp nối thần kinh - mạch máu / neurovascular coupling). Khi nơron tăng cường hoạt động, tế bào hình sao tiếp nhận tín hiệu (như glutamate, K+) và giải phóng các chất trung gian vận mạch (prostaglandin, EETs, NO, K+) làm GIÃN MẠCH tại chỗ, tăng lưu lượng máu và cung cấp oxy, glucose kịp thời cho vùng não đang hoạt động.\n\n• Phân tích các phương án khác:\n- Phương án A sai: Tế bào hình sao bình thường KHÔNG làm tăng tính thấm thành mạch; tăng tính thấm hàng rào máu não xảy ra trong tình trạng bệnh lý (viêm, thiếu máu cục bộ, u não, đa xơ cứng rải rác).\n- Phương án B chưa phải đáp án tối ưu nhất trong câu hỏi K117 này: Tế bào hình sao có vai trò cảm ứng và duy trì liên kết chặt (tight junction) của tế bào nội mô để bảo toàn tính ít thấm của hàng rào máu não, nhưng bản thân cấu trúc quyết định trực tiếp tính ít thấm là liên kết chặt giữa các tế bào nội mô mao mạch; phương án B sẽ được chọn nếu đề hỏi riêng về vai trò của tế bào hình sao trong cấu tạo/duy trì hàng rào máu não mà không có phương án 'giãn mạch'.\n- Phương án D sai: Tế bào hình sao có các chân giả (end-feet) ôm sát thành mao mạch chứ không nằm xa mạch máu; sẽ chỉ đúng với các tế bào không tham gia trực tiếp cấu tạo hàng rào máu não như một số tế bào ít nhánh ở vùng chất trắng.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi ngắn gọn chủ đề 'Tế bào sao và mạch máu' với 2 ý đầu và khuyết ý 3, 4. Đối chiếu với ngân hàng câu hỏi S2.8 ĐHYHN K117, đã phục dựng đầy đủ 4 phương án:\n\"Đặc điểm nổi bật về mối liên hệ giữa tế bào hình sao (astrocyte) và mạch máu não khi nơron hoạt động là gì?\nA. Làm tăng tính thấm thành mạch máu não.\nB. Làm giảm tính thấm thành mạch máu não.\nC. Tiết các chất gây giãn mạch để điều hòa lưu lượng máu não tại chỗ.\nD. Nằm tách biệt, ở xa thành mạch máu não.\"\nChốt đáp án C theo bài giảng Sinh lý nơron và tế bào thần kinh đệm ĐHYHN (đồng thời phân tích sắc thái với phương án B).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu cấu tạo mô học cơ quan giác quan, tế bào thần kinh đệm và nguồn gốc phôi thai lá phôi theo Giáo trình Mô - Phôi học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Sinh lý nơron và các tế bào thần kinh đệm (Module S2.8 ĐHYHN), tế bào hình sao (astrocyte) có các chân bám bao quanh thành mao mạch não và tiếp xúc với các synap (khớp nối thần kinh - mạch máu / neurovascular coupling). Khi nơron tăng cường hoạt động, tế bào hình sao tiếp nhận tín hiệu (như glutamate, K+) và giải phóng các chất trung gian vận mạch (prostaglandin, EETs, NO, K+) làm GIÃN MẠCH tại chỗ, tăng lưu lượng máu và cung cấp oxy, glucose kịp thời cho vùng não đang hoạt động.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A sai: Tế bào hình sao bình thường KHÔNG làm tăng tính thấm thành mạch; tăng tính thấm hàng rào máu não xảy ra trong tình trạng bệnh lý (viêm, thiếu máu cục bộ, u não, đa xơ cứng rải rác).\n- Phương án B chưa phải đáp án tối ưu nhất trong câu hỏi K117 này: Tế bào hình sao có vai trò cảm ứng và duy trì liên kết chặt (tight junction) của tế bào nội mô để bảo toàn tính ít thấm của hàng rào máu não, nhưng bản thân cấu trúc quyết định trực tiếp tính ít thấm là liên kết chặt giữa các tế bào nội mô mao mạch; phương án B sẽ được chọn nếu đề hỏi riêng về vai trò của tế bào hình sao trong cấu tạo/duy trì hàng rào máu não mà không có phương án 'giãn mạch'.\n- Phương án D sai: Tế bào hình sao có các chân giả (end-feet) ôm sát thành mao mạch chứ không nằm xa mạch máu; sẽ chỉ đúng với các tế bào không tham gia trực tiếp cấu tạo hàng rào máu não như một số tế bào ít nhánh ở vùng chất trắng."
     },
     {
       "id": "q_140",
@@ -2675,17 +2741,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 140 (Phần III). [Mục 3] Câu thân chung cho sơ đồ lát cắt tủy, hỏi về các dải (cái này rất\nkhó nhớ chi tiết nên nhớ học chắc nha, vd: bị giảm cảm giác đau\nthì tổn thương dải gì? Bị mất chức năng các cơ duỗi thì tổn thương\ngì? Đường nào dẫn truyền cảm giác sâu không ý thức ở chi dưới\n…)\nSinh lý cảm giác",
+      "q": "Câu 140 (Phần III). Trên lát cắt ngang tủy sống, đường dẫn truyền cảm giác sâu không ý thức (trương lực cơ, thoi cơ) từ chi dưới đi lên tiểu não qua cuống tiểu não dưới là dải nào?",
       "options": [
         "A. Dải tủy - đồi thị bên.",
         "B. Dải tiền đình - tủy.",
         "C. Dải tủy - tiểu não sau.",
-        "D. Dải tủy - tiểu não trước.\" Chốt đáp án C."
+        "D. Dải tủy - tiểu não trước."
       ],
       "correct_idx": 2,
       "ans": "C. Dải tủy - tiểu não sau.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống và các đường dẫn truyền thần kinh): Dải tủy - tiểu não sau (bó Flechsig) nằm ở phần sau ngoài của thừng trắng bên. Nó xuất phát từ nhân ngực...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống và các đường dẫn truyền thần kinh): Dải tủy - tiểu não sau (bó Flechsig) nằm ở phần sau ngoài của thừng trắng bên. Nó xuất phát từ nhân ngực sau (nhân Clarke ở đốt tủy C8–L2), KHÔNG bắt chéo (đi thẳng cùng bên) và vào tiểu não qua CUỐNG TIỂU NÃO DƯỚI để dẫn truyền cảm giác sâu không ý thức (từ thoi cơ, thể Golgi) của chi dưới và phần dưới thân mình. Liên hệ 2 dải còn lại được nhắc trong đề gốc: (1) Giảm/mất cảm giác đau - nhiệt là tổn thương dải tủy - đồi thị bên (bắt chéo ở tủy sống, nằm ở thừng bên); (2) Mất chức năng các cơ duỗi (chống trọng lực) là tổn thương dải tiền đình - tủy (nằm ở thừng trước).\n\n• Phân tích các phương án khác:\n- Phương án A (Dải tủy - đồi thị bên) sai: Nằm ở thừng bên nhưng dẫn truyền cảm giác ĐAU và NHIỆT có ý thức (đã bắt chéo ở mép trắng trước của tủy sống). Sẽ đúng khi đề hỏi 'bệnh nhân giảm/mất cảm giác đau - nhiệt đối bên tổn thương dải nào?'.\n- Phương án B (Dải tiền đình - tủy) sai: Đây là đường vận động ngoại tháp đi xuống ở thừng trắng trước, có chức năng kích thích các cơ duỗi (chống trọng lực) và giữ thăng bằng. Sẽ đúng khi đề hỏi 'tổn thương dải nào gây mất chức năng các cơ duỗi?'.\n- Phương án D (Dải tủy - tiểu não trước / bó Gowers) sai: Cũng dẫn truyền cảm giác sâu không ý thức chi dưới, nhưng bắt chéo 2 lần (một lần ở tủy sống, một lần ở tiểu não) và đi vào tiểu não qua CUỐNG TIỂU NÃO TRÊN chứ không phải cuống tiểu não dưới. Sẽ đúng nếu đề hỏi dải tủy - tiểu não đi qua cuống tiểu não trên.\n\n• Ghi chú hiệu đính:\nĐề gốc là ghi chú tổng hợp dạng thân chung về sơ đồ lát cắt ngang tủy sống với 3 ý hỏi tiêu biểu (cảm giác đau, cơ duỗi, cảm giác sâu không ý thức chi dưới) nhưng chưa có câu hỏi và 4 đáp án cụ thể. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN về đường dẫn truyền cảm giác sâu không ý thức chi dưới (và giải thích bao quát cả 3 dải trong phần giải thích):\n\"Trên lát cắt ngang tủy sống, đường dẫn truyền cảm giác sâu không ý thức (trương lực cơ, thoi cơ) từ chi dưới đi lên tiểu não qua cuống tiểu não dưới là dải nào?\nA. Dải tủy - đồi thị bên.\nB. Dải tiền đình - tủy.\nC. Dải tủy - tiểu não sau.\nD. Dải tủy - tiểu não trước.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống và các đường dẫn truyền thần kinh): Dải tủy - tiểu não sau (bó Flechsig) nằm ở phần sau ngoài của thừng trắng bên. Nó xuất phát từ nhân ngực sau (nhân Clarke ở đốt tủy C8–L2), KHÔNG bắt chéo (đi thẳng cùng bên) và vào tiểu não qua CUỐNG TIỂU NÃO DƯỚI để dẫn truyền cảm giác sâu không ý thức (từ thoi cơ, thể Golgi) của chi dưới và phần dưới thân mình. Liên hệ 2 dải còn lại được nhắc trong đề gốc: (1) Giảm/mất cảm giác đau - nhiệt là tổn thương dải tủy - đồi thị bên (bắt chéo ở tủy sống, nằm ở thừng bên); (2) Mất chức năng các cơ duỗi (chống trọng lực) là tổn thương dải tiền đình - tủy (nằm ở thừng trước).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Dải tủy - đồi thị bên) sai: Nằm ở thừng bên nhưng dẫn truyền cảm giác ĐAU và NHIỆT có ý thức (đã bắt chéo ở mép trắng trước của tủy sống). Sẽ đúng khi đề hỏi 'bệnh nhân giảm/mất cảm giác đau - nhiệt đối bên tổn thương dải nào?'.\n- Phương án B (Dải tiền đình - tủy) sai: Đây là đường vận động ngoại tháp đi xuống ở thừng trắng trước, có chức năng kích thích các cơ duỗi (chống trọng lực) và giữ thăng bằng. Sẽ đúng khi đề hỏi 'tổn thương dải nào gây mất chức năng các cơ duỗi?'.\n- Phương án D (Dải tủy - tiểu não trước / bó Gowers) sai: Cũng dẫn truyền cảm giác sâu không ý thức chi dưới, nhưng bắt chéo 2 lần (một lần ở tủy sống, một lần ở tiểu não) và đi vào tiểu não qua CUỐNG TIỂU NÃO TRÊN chứ không phải cuống tiểu não dưới. Sẽ đúng nếu đề hỏi dải tủy - tiểu não đi qua cuống tiểu não trên."
     },
     {
       "id": "q_141",
@@ -2693,17 +2759,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 141 (Phần III). [Mục 4] Lồng ghép vào thân chung, có các câu hỏi như khám cảm giác\nrung thì khám thế nào, mất cảm giác sâu thì tổn thương bó gì ở\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội\ntuỷ, hội chứng Brown Séquard thì các triệu chứng liên quan đến\ncảm giác như thế nào.",
+      "q": "Câu 141 (Phần III). Một bệnh nhân bị tổn thương cắt ngang nửa phải tủy sống ở đoạn ngực T6 (hội chứng Brown-Séquard). Khi khám cảm giác dưới mức tổn thương (từ T6 trở xuống), triệu chứng nào sau đây phù hợp nhất?",
       "options": [
         "A. Mất cảm giác sâu có ý thức bên phải (khám bằng âm thoa) và mất cảm giác đau - nhiệt bên trái.",
         "B. Mất cảm giác sâu có ý thức bên trái và mất cảm giác đau - nhiệt bên phải.",
         "C. Mất cả cảm giác sâu có ý thức và cảm giác đau - nhiệt ở cùng bên phải.",
-        "D. Mất cả cảm giác sâu có ý thức và cảm giác đau - nhiệt ở bên trái.\" Chốt đáp án A."
+        "D. Mất cả cảm giác sâu có ý thức và cảm giác đau - nhiệt ở bên trái."
       ],
       "correct_idx": 0,
       "ans": "A. Mất cảm giác sâu có ý thức bên phải (khám bằng âm thoa) và mất cảm giác đau - nhiệt bên trái.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo sinh lý cảm giác và giải phẫu đường dẫn truyền tủy sống ĐHYHN, trong hội chứng tổn thương nửa tủy (Brown-Séquard) bên phải ở T6: 1. Cảm giác sâu có ý thức (cảm giác rung — khám bằng đặt...",
-      "exp": "Theo sinh lý cảm giác và giải phẫu đường dẫn truyền tủy sống ĐHYHN, trong hội chứng tổn thương nửa tủy (Brown-Séquard) bên phải ở T6:\n1. Cảm giác sâu có ý thức (cảm giác rung — khám bằng đặt âm thoa đang rung lên các mốc xương lồi như mắt cá chân, xương bánh chè; cảm giác vị trí khớp) và xúc giác tinh tế được dẫn truyền qua THỪNG SAU (bó thon cho chi dưới, bó chêm cho chi trên). Đường này KHÔNG bắt chéo ở tủy sống (chỉ bắt chéo lên hành não tại liềm giữa), nên tổn thương nửa tủy phải gây mất cảm giác sâu có ý thức CÙNG BÊN PHẢI.\n2. Cảm giác đau và nhiệt được dẫn truyền qua dải tủy - đồi thị bên (thừng bên). Sợi trục nơron chặng 2 bắt chéo ngay tại tủy sống (cao hơn 1–2 khoanh tủy), nên tổn thương nửa tủy phải gây mất cảm giác đau - nhiệt ĐỐI BÊN TRÁI.\n3. Ngoài ra về vận động, bó vỏ - tủy bên đã bắt chéo ở hành não nên bệnh nhân liệt cứng nửa dưới CÙNG BÊN PHẢI (Babinski phải dương tính).\n\n• Phân tích các phương án khác:\n- Phương án B sai: Ngược hoàn toàn về bên tổn thương; sẽ đúng nếu bệnh nhân bị tổn thương nửa TRÁI tủy sống (Brown-Séquard bên trái).\n- Phương án C sai: Không có sự phân ly cảm giác chéo; tổn thương cả 2 loại cảm giác cùng một bên dưới mức tổn thương chỉ gặp khi tổn thương rễ/dây thần kinh ngoại biên cùng bên hoặc tổn thương từ thân não cao/đồi thị/vỏ não đối bên.\n- Phương án D sai: Mất đồng thời cả cảm giác nông (đau-nhiệt) và cảm giác sâu ở toàn bộ nửa người bên trái gặp trong tổn thương ĐỒI THỊ phải hoặc bao trong/vỏ não cảm giác bán cầu phải (vì trên hành não cả hai hệ thống đã đều bắt chéo).\n\n• Ghi chú hiệu đính:\nĐề gốc liệt kê 3 nội dung sinh lý cảm giác lồng ghép vào thân chung (khám cảm giác rung, tổn thương bó dẫn truyền cảm giác sâu ở tủy, triệu chứng cảm giác trong hội chứng Brown-Séquard) nhưng chưa có câu hỏi và đáp án. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN tích hợp hội chứng Brown-Séquard:\n\"Một bệnh nhân bị tổn thương cắt ngang nửa phải tủy sống ở đoạn ngực T6 (hội chứng Brown-Séquard). Khi khám cảm giác dưới mức tổn thương (từ T6 trở xuống), triệu chứng nào sau đây phù hợp nhất?\nA. Mất cảm giác sâu có ý thức bên phải (khám bằng âm thoa) và mất cảm giác đau - nhiệt bên trái.\nB. Mất cảm giác sâu có ý thức bên trái và mất cảm giác đau - nhiệt bên phải.\nC. Mất cả cảm giác sâu có ý thức và cảm giác đau - nhiệt ở cùng bên phải.\nD. Mất cả cảm giác sâu có ý thức và cảm giác đau - nhiệt ở bên trái.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo sinh lý cảm giác và giải phẫu đường dẫn truyền tủy sống ĐHYHN, trong hội chứng tổn thương nửa tủy (Brown-Séquard) bên phải ở T6:\n1. Cảm giác sâu có ý thức (cảm giác rung — khám bằng đặt âm thoa đang rung lên các mốc xương lồi như mắt cá chân, xương bánh chè; cảm giác vị trí khớp) và xúc giác tinh tế được dẫn truyền qua THỪNG SAU (bó thon cho chi dưới, bó chêm cho chi trên). Đường này KHÔNG bắt chéo ở tủy sống (chỉ bắt chéo lên hành não tại liềm giữa), nên tổn thương nửa tủy phải gây mất cảm giác sâu có ý thức CÙNG BÊN PHẢI.\n2. Cảm giác đau và nhiệt được dẫn truyền qua dải tủy - đồi thị bên (thừng bên). Sợi trục nơron chặng 2 bắt chéo ngay tại tủy sống (cao hơn 1–2 khoanh tủy), nên tổn thương nửa tủy phải gây mất cảm giác đau - nhiệt ĐỐI BÊN TRÁI.\n3. Ngoài ra về vận động, bó vỏ - tủy bên đã bắt chéo ở hành não nên bệnh nhân liệt cứng nửa dưới CÙNG BÊN PHẢI (Babinski phải dương tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B sai: Ngược hoàn toàn về bên tổn thương; sẽ đúng nếu bệnh nhân bị tổn thương nửa TRÁI tủy sống (Brown-Séquard bên trái).\n- Phương án C sai: Không có sự phân ly cảm giác chéo; tổn thương cả 2 loại cảm giác cùng một bên dưới mức tổn thương chỉ gặp khi tổn thương rễ/dây thần kinh ngoại biên cùng bên hoặc tổn thương từ thân não cao/đồi thị/vỏ não đối bên.\n- Phương án D sai: Mất đồng thời cả cảm giác nông (đau-nhiệt) và cảm giác sâu ở toàn bộ nửa người bên trái gặp trong tổn thương ĐỒI THỊ phải hoặc bao trong/vỏ não cảm giác bán cầu phải (vì trên hành não cả hai hệ thống đã đều bắt chéo)."
     },
     {
       "id": "q_142",
@@ -2711,17 +2777,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 142 (Phần III). [Mục 5] Có một câu rất hay về việc người bệnh bị tăng đau ở đâu đó mà\nmình định hướng đó là tổn thương đồi thị, nhưng mà câu này hỏi\nmạch máu nên mình đã chọn động mạch não sau (vì động mạch\nnão sau cấp máu cho đồi thị)",
+      "q": "Câu 142 (Phần III). Một bệnh nhân sau đột quỵ xuất hiện giảm cảm giác nửa người bên phải, sau vài tuần tiến triển thành chứng tăng đau dữ dội (đau tự phát và tăng đau khi kích thích nhẹ) ở nửa người bên phải. Động mạch nào sau đây nhiều khả năng bị tổn thương nhất?",
       "options": [
         "A. Động mạch não trước trái.",
         "B. Động mạch não giữa trái.",
         "C. Động mạch não sau trái.",
-        "D. Động mạch tiểu não sau dưới trái.\" Chốt đáp án C."
+        "D. Động mạch tiểu não sau dưới trái."
       ],
       "correct_idx": 2,
       "ans": "C. Động mạch não sau trái.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Triệu chứng giảm cảm giác nửa người đối bên kèm theo hiện tượng TĂNG ĐAU (hyperpathia / đau trung ương sau đột quỵ - hội chứng đồi thị Dejerine-Roussy) là biểu hiện kinh điển của tổn thương...",
-      "exp": "Triệu chứng giảm cảm giác nửa người đối bên kèm theo hiện tượng TĂNG ĐAU (hyperpathia / đau trung ương sau đột quỵ - hội chứng đồi thị Dejerine-Roussy) là biểu hiện kinh điển của tổn thương ĐỒI THỊ (cụ thể là nhân bụng sau bên - VPL/VPM). Về giải phẫu mạch máu não (ĐHYHN), đồi thị được cấp máu chủ yếu bởi các nhánh sâu (nhánh đồi thị - gối và nhánh đồi thị - xuyên) tách ra từ ĐỘNG MẠCH NÃO SAU (PCA). Vì triệu chứng biểu hiện ở nửa người phải, tổn thương nằm ở đồi thị trái do tắc nhánh của động mạch não sau trái.\n\n• Phân tích các phương án khác:\n- Phương án A (Động mạch não trước trái) sai: Cấp máu cho mặt trong thùy trán - đỉnh (chi phối vận động và cảm giác chủ yếu ở chi dưới đối bên), không cấp máu cho đồi thị. Sẽ đúng nếu bệnh nhân liệt và mất cảm giác ưu thế chân phải.\n- Phương án B (Động mạch não giữa trái) sai: Cấp máu cho mặt ngoài bán cầu đại não (vận động/cảm giác mặt và tay phải, vùng Broca/Wernicke) và nhân bèo/bao trong (qua nhánh bèo vân), không phải nguồn cấp máu chính của đồi thị. Sẽ đúng nếu bệnh nhân liệt nửa người phải ưu thế tay-mặt kèm thất ngôn.\n- Phương án D (Động mạch tiểu não sau dưới trái - PICA) sai: Cấp máu cho mặt bên hành não và phần dưới tiểu não. Sẽ đúng trong hội chứng Wallenberg (mất cảm giác đau-nhiệt mặt cùng bên và thân mình đối bên, chóng mặt, nuốt khó, khàn tiếng, hội chứng Horner).\n\n• Ghi chú hiệu đính:\nĐề gốc là tường thuật tình huống của sinh viên ('người bệnh bị tăng đau... định hướng tổn thương đồi thị... hỏi mạch máu nên chọn động mạch não sau'). Đã kiểm chứng: suy luận định khu (hội chứng đau đồi thị Dejerine-Roussy) và mạch máu cấp máu (động mạch não sau) của sinh viên là CHÍNH XÁC. Phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN:\n\"Một bệnh nhân sau đột quỵ xuất hiện giảm cảm giác nửa người bên phải, sau vài tuần tiến triển thành chứng tăng đau dữ dội (đau tự phát và tăng đau khi kích thích nhẹ) ở nửa người bên phải. Động mạch nào sau đây nhiều khả năng bị tổn thương nhất?\nA. Động mạch não trước trái.\nB. Động mạch não giữa trái.\nC. Động mạch não sau trái.\nD. Động mạch tiểu não sau dưới trái.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTriệu chứng giảm cảm giác nửa người đối bên kèm theo hiện tượng TĂNG ĐAU (hyperpathia / đau trung ương sau đột quỵ - hội chứng đồi thị Dejerine-Roussy) là biểu hiện kinh điển của tổn thương ĐỒI THỊ (cụ thể là nhân bụng sau bên - VPL/VPM). Về giải phẫu mạch máu não (ĐHYHN), đồi thị được cấp máu chủ yếu bởi các nhánh sâu (nhánh đồi thị - gối và nhánh đồi thị - xuyên) tách ra từ ĐỘNG MẠCH NÃO SAU (PCA). Vì triệu chứng biểu hiện ở nửa người phải, tổn thương nằm ở đồi thị trái do tắc nhánh của động mạch não sau trái.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Động mạch não trước trái) sai: Cấp máu cho mặt trong thùy trán - đỉnh (chi phối vận động và cảm giác chủ yếu ở chi dưới đối bên), không cấp máu cho đồi thị. Sẽ đúng nếu bệnh nhân liệt và mất cảm giác ưu thế chân phải.\n- Phương án B (Động mạch não giữa trái) sai: Cấp máu cho mặt ngoài bán cầu đại não (vận động/cảm giác mặt và tay phải, vùng Broca/Wernicke) và nhân bèo/bao trong (qua nhánh bèo vân), không phải nguồn cấp máu chính của đồi thị. Sẽ đúng nếu bệnh nhân liệt nửa người phải ưu thế tay-mặt kèm thất ngôn.\n- Phương án D (Động mạch tiểu não sau dưới trái - PICA) sai: Cấp máu cho mặt bên hành não và phần dưới tiểu não. Sẽ đúng trong hội chứng Wallenberg (mất cảm giác đau-nhiệt mặt cùng bên và thân mình đối bên, chóng mặt, nuốt khó, khàn tiếng, hội chứng Horner)."
     },
     {
       "id": "q_143",
@@ -2729,17 +2795,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 143 (Phần III). [Mục 6] Ý nào sau đây sai về vùng Broca\n1. Tương ứng với Brodmann 44, 45\n2. Nằm trước hồi trước trung tâm\n3. Nằm ở thuỳ thái dương\n4. …",
+      "q": "Câu 143 (Phần III). Ý nào sau đây SAI về vùng Broca?",
       "options": [
         "A. Tương ứng với vùng Brodmann 44, 45.",
         "B. Nằm ngay trước hồi trước trung tâm (vùng vận động sơ cấp).",
         "C. Nằm ở thùy thái dương.",
-        "D. Thường chỉ phát triển ưu thế ở bán cầu não trội.\" Chốt đáp án C."
+        "D. Thường chỉ phát triển ưu thế ở bán cầu não trội."
       ],
       "correct_idx": 2,
       "ans": "C. Nằm ở thùy thái dương.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Đại não), vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của HỒI TRÁN DƯỚI thuộc THÙY TRÁN (tương ứng vùng Brodmann 44 và 45),...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Đại não), vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của HỒI TRÁN DƯỚI thuộc THÙY TRÁN (tương ứng vùng Brodmann 44 và 45), ngay phía trước phần dưới của hồi trước trung tâm (nơi chi phối cơ mặt, lưỡi, thanh quản). Vì vậy, nhận định vùng Broca 'nằm ở thùy thái dương' là SAI. Tổn thương vùng Broca gây thất ngôn vận động (hiểu được lời nói nhưng không nói lưu loát được).\n\n• Phân tích các phương án khác:\n- Phương án A (Đúng nên không chọn): Vùng Broca chính xác tương ứng với vùng Brodmann 44 và 45; sẽ đúng nếu đề hỏi chọn ý đúng về vùng Broca.\n- Phương án B (Đúng nên không chọn): Vùng Broca nằm ngay trước hồi trước trung tâm (vùng vận động sơ cấp B4) để thuận tiện cho việc truyền chương trình vận động lời nói sang vùng chi phối cơ phát âm; sẽ đúng nếu đề hỏi vị trí liên quan của vùng Broca.\n- Phương án D (Đúng nên không chọn): Vùng Broca nằm ở bán cầu ưu thế (bán cầu trái ở >95% người thuận tay phải); sẽ đúng nếu đề hỏi đặc điểm ưu thế bán cầu của ngôn ngữ. Lưu ý: Vùng ngôn ngữ nằm ở thùy thái dương là vùng WERNICKE (Brodmann 22 - hiểu ngôn ngữ).\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết phương án 4 ('4. …'). Đối chiếu với đề thi S2.8 K117/K119 ĐHYHN, đã phục dựng đầy đủ 4 phương án:\n\"Ý nào sau đây SAI về vùng Broca?\nA. Tương ứng với vùng Brodmann 44, 45.\nB. Nằm ngay trước hồi trước trung tâm (vùng vận động sơ cấp).\nC. Nằm ở thùy thái dương.\nD. Thường chỉ phát triển ưu thế ở bán cầu não trội.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Giải phẫu học ĐHYHN (bài Đại não), vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của HỒI TRÁN DƯỚI thuộc THÙY TRÁN (tương ứng vùng Brodmann 44 và 45), ngay phía trước phần dưới của hồi trước trung tâm (nơi chi phối cơ mặt, lưỡi, thanh quản). Vì vậy, nhận định vùng Broca 'nằm ở thùy thái dương' là SAI. Tổn thương vùng Broca gây thất ngôn vận động (hiểu được lời nói nhưng không nói lưu loát được).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Đúng nên không chọn): Vùng Broca chính xác tương ứng với vùng Brodmann 44 và 45; sẽ đúng nếu đề hỏi chọn ý đúng về vùng Broca.\n- Phương án B (Đúng nên không chọn): Vùng Broca nằm ngay trước hồi trước trung tâm (vùng vận động sơ cấp B4) để thuận tiện cho việc truyền chương trình vận động lời nói sang vùng chi phối cơ phát âm; sẽ đúng nếu đề hỏi vị trí liên quan của vùng Broca.\n- Phương án D (Đúng nên không chọn): Vùng Broca nằm ở bán cầu ưu thế (bán cầu trái ở >95% người thuận tay phải); sẽ đúng nếu đề hỏi đặc điểm ưu thế bán cầu của ngôn ngữ. Lưu ý: Vùng ngôn ngữ nằm ở thùy thái dương là vùng WERNICKE (Brodmann 22 - hiểu ngôn ngữ)."
     },
     {
       "id": "q_144",
@@ -2747,17 +2813,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 144 (Phần III). [Mục 7] Hỏi về hồi sau trung tâm (chọn ý sai)",
+      "q": "Câu 144 (Phần III). Nhận định nào sau đây SAI khi nói về hồi sau trung tâm?",
       "options": [
         "A. Nằm ở thùy đỉnh, ngay phía sau rãnh trung tâm.",
         "B. Là vùng cảm giác thân thể sơ cấp, tương ứng với vùng Brodmann 3, 1, 2.",
         "C. Tiếp nhận cảm giác thân thể của nửa người đối bên theo bản đồ hình nhân lộn ngược.",
-        "D. Tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp.\" Chốt đáp án D."
+        "D. Tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp."
       ],
       "correct_idx": 3,
-      "ans": "D. Tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp.\" Chốt đáp án D.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Hồi sau trung tâm (gyrus postcentralis) nằm ở THÙY ĐỈNH, giới hạn phía trước bởi rãnh trung tâm (rãnh Rolando) và phía sau bởi rãnh sau trung tâm. Đây là vùng cảm giác thân thể sơ cấp (S1),...",
-      "exp": "Hồi sau trung tâm (gyrus postcentralis) nằm ở THÙY ĐỈNH, giới hạn phía trước bởi rãnh trung tâm (rãnh Rolando) và phía sau bởi rãnh sau trung tâm. Đây là vùng cảm giác thân thể sơ cấp (S1), tương ứng với vùng BRODMANN 3, 1, 2 (nhận sợi từ nhân VPL, VPM của đồi thị). Do đó, nhận định 'tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp' là SAI (đó là đặc điểm của hồi TRƯỚC trung tâm).\n\n• Phân tích các phương án khác:\n- Phương án A (Đúng nên không chọn): Hồi sau trung tâm nằm ở thùy đỉnh ngay sau rãnh trung tâm; sẽ đúng nếu đề hỏi vị trí giải phẫu của vùng cảm giác sơ cấp.\n- Phương án B (Đúng nên không chọn): Vùng cảm giác thân thể sơ cấp chính là Brodmann 3, 1, 2 (cụ thể 3a, 3b, 1, 2); sẽ đúng nếu đề hỏi mã Brodmann của hồi sau trung tâm.\n- Phương án C (Đúng nên không chọn): Hồi sau trung tâm có bản đồ cảm giác (sensory homunculus) đối bên và lộn ngược (vùng chân ở mặt trong tiểu thùy cạnh trung tâm, vùng tay và mặt chiếm diện tích lớn ở mặt trên-ngoài); sẽ đúng nếu đề hỏi tổ chức chức năng của S1.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về HỒI TRƯỚC TRUNG TÂM (thùy trán, Brodmann 4, vận động sơ cấp).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi ngắn gọn 'Hỏi về hồi sau trung tâm (chọn ý sai)', không có 4 phương án. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN dựa trên trọng tâm Giải phẫu đại não:\n\"Nhận định nào sau đây SAI khi nói về hồi sau trung tâm?\nA. Nằm ở thùy đỉnh, ngay phía sau rãnh trung tâm.\nB. Là vùng cảm giác thân thể sơ cấp, tương ứng với vùng Brodmann 3, 1, 2.\nC. Tiếp nhận cảm giác thân thể của nửa người đối bên theo bản đồ hình nhân lộn ngược.\nD. Tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp.\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp.",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHồi sau trung tâm (gyrus postcentralis) nằm ở THÙY ĐỈNH, giới hạn phía trước bởi rãnh trung tâm (rãnh Rolando) và phía sau bởi rãnh sau trung tâm. Đây là vùng cảm giác thân thể sơ cấp (S1), tương ứng với vùng BRODMANN 3, 1, 2 (nhận sợi từ nhân VPL, VPM của đồi thị). Do đó, nhận định 'tương ứng với vùng Brodmann 4, đảm nhiệm chức năng vận động sơ cấp' là SAI (đó là đặc điểm của hồi TRƯỚC trung tâm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Đúng nên không chọn): Hồi sau trung tâm nằm ở thùy đỉnh ngay sau rãnh trung tâm; sẽ đúng nếu đề hỏi vị trí giải phẫu của vùng cảm giác sơ cấp.\n- Phương án B (Đúng nên không chọn): Vùng cảm giác thân thể sơ cấp chính là Brodmann 3, 1, 2 (cụ thể 3a, 3b, 1, 2); sẽ đúng nếu đề hỏi mã Brodmann của hồi sau trung tâm.\n- Phương án C (Đúng nên không chọn): Hồi sau trung tâm có bản đồ cảm giác (sensory homunculus) đối bên và lộn ngược (vùng chân ở mặt trong tiểu thùy cạnh trung tâm, vùng tay và mặt chiếm diện tích lớn ở mặt trên-ngoài); sẽ đúng nếu đề hỏi tổ chức chức năng của S1.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về HỒI TRƯỚC TRUNG TÂM (thùy trán, Brodmann 4, vận động sơ cấp)."
     },
     {
       "id": "q_145",
@@ -2765,17 +2831,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 145 (Phần III). [Mục 8] Hỏi về não thất bốn",
+      "q": "Câu 145 (Phần III). Nhận định nào sau đây ĐÚNG về cấu trúc giải phẫu của não thất bốn?",
       "options": [
         "A. Nằm ở phía trước cầu não và hành não, thông với não thất ba qua lỗ gian não thất Monro.",
         "B. Sàn não thất bốn là hố trám (mặt sau cầu não và hành não), mái có lỗ giữa Magendie và hai lỗ bên Luschka thông với khoang dưới nhện.",
         "C. Không có đám rối mạch mạc và không tham gia sản xuất dịch não tủy.",
-        "D. Thông trực tiếp với hai não thất bên qua cống não Sylvius.\" Chốt đáp án B."
+        "D. Thông trực tiếp với hai não thất bên qua cống não Sylvius."
       ],
       "correct_idx": 1,
       "ans": "B. Sàn não thất bốn là hố trám (mặt sau cầu não và hành não), mái có lỗ giữa Magendie và hai lỗ bên Luschka thông với khoang dưới nhện.",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Giải phẫu học ĐHYHN (bài Thân não và Tiểu não): Não thất IV là khoang hình trám nằm giữa CẦU NÃO - HÀNH NÃO ở phía trước và TIỂU NÃO ở phía sau. Sàn (thành trước) là hố trám...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Thân não và Tiểu não): Não thất IV là khoang hình trám nằm giữa CẦU NÃO - HÀNH NÃO ở phía trước và TIỂU NÃO ở phía sau. Sàn (thành trước) là hố trám (nửa trên thuộc mặt sau cầu não, nửa dưới thuộc mặt sau hành não). Mái (thành sau) do màn tủy trên, màn tủy dưới và tấm mạch mạc tạo nên, có 3 lỗ thông trực tiếp với khoang dưới nhện là 1 lỗ giữa (Magendie) và 2 lỗ bên (Luschka) để dịch não tủy thoát ra ngoài bao quanh não và tủy sống.\n\n• Phân tích các phương án khác:\n- Phương án A sai: Não thất IV nằm phía SAU cầu não và hành não (không phải phía trước) và thông với não thất III qua CỐNG NÃO (cống Sylvius); lỗ gian não thất Monro nối não thất bên với não thất III.\n- Phương án C sai: Mái não thất IV có đám rối mạch mạc (tạo hình chữ T) tham gia bài tiết dịch não tủy; cấu trúc KHÔNG có đám rối mạch mạc trong đề thi ĐHYHN thường là SỪNG TRÁN (và sừng chẩm) của não thất bên.\n- Phương án D sai: Cống não Sylvius nối não thất III với não thất IV, không nối trực tiếp não thất bên với não thất IV.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về não thất bốn' dưới mục Giải phẫu thân não và tiểu não, thiếu câu hỏi và 4 phương án. Đã phục dựng thành câu hỏi trắc nghiệm kinh điển của ĐHYHN về giải phẫu não thất IV:\n\"Nhận định nào sau đây ĐÚNG về cấu trúc giải phẫu của não thất bốn?\nA. Nằm ở phía trước cầu não và hành não, thông với não thất ba qua lỗ gian não thất Monro.\nB. Sàn não thất bốn là hố trám (mặt sau cầu não và hành não), mái có lỗ giữa Magendie và hai lỗ bên Luschka thông với khoang dưới nhện.\nC. Không có đám rối mạch mạc và không tham gia sản xuất dịch não tủy.\nD. Thông trực tiếp với hai não thất bên qua cống não Sylvius.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu căn nguyên vi sinh/ký sinh trùng theo đường lây - lứa tuổi, thành phần dịch não tủy và chuyển hóa hóa sinh thần kinh theo Giáo trình ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Giải phẫu học ĐHYHN (bài Thân não và Tiểu não): Não thất IV là khoang hình trám nằm giữa CẦU NÃO - HÀNH NÃO ở phía trước và TIỂU NÃO ở phía sau. Sàn (thành trước) là hố trám (nửa trên thuộc mặt sau cầu não, nửa dưới thuộc mặt sau hành não). Mái (thành sau) do màn tủy trên, màn tủy dưới và tấm mạch mạc tạo nên, có 3 lỗ thông trực tiếp với khoang dưới nhện là 1 lỗ giữa (Magendie) và 2 lỗ bên (Luschka) để dịch não tủy thoát ra ngoài bao quanh não và tủy sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A sai: Não thất IV nằm phía SAU cầu não và hành não (không phải phía trước) và thông với não thất III qua CỐNG NÃO (cống Sylvius); lỗ gian não thất Monro nối não thất bên với não thất III.\n- Phương án C sai: Mái não thất IV có đám rối mạch mạc (tạo hình chữ T) tham gia bài tiết dịch não tủy; cấu trúc KHÔNG có đám rối mạch mạc trong đề thi ĐHYHN thường là SỪNG TRÁN (và sừng chẩm) của não thất bên.\n- Phương án D sai: Cống não Sylvius nối não thất III với não thất IV, không nối trực tiếp não thất bên với não thất IV."
     },
     {
       "id": "q_146",
@@ -2783,17 +2849,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 146 (Phần III). [Mục 9] Cho hình ảnh vòng willis và mũi tên chỉ vào động mạch não giữa",
+      "q": "Câu 146 (Phần III). Trên phim chụp cộng hưởng từ mạch máu não (MRA) dựng hình đa giác Willis, mũi tên chỉ vào nhánh động mạch lớn tách từ đầu tận động mạch cảnh trong và chạy ngang ra phía ngoài vào rãnh bên (Sylvius). Đây là động mạch nào?",
       "options": [
         "A. Động mạch não trước.",
         "B. Động mạch não giữa.",
         "C. Động mạch não sau.",
-        "D. Động mạch thông sau.\" Chốt đáp án B."
+        "D. Động mạch thông sau."
       ],
       "correct_idx": 1,
       "ans": "B. Động mạch não giữa.",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên hình ảnh MRA đa giác Willis (góc nhìn từ dưới lên hoặc từ trên xuống), ĐỘNG MẠCH NÃO GIỮA (MCA) là nhánh tận lớn nhất của động mạch cảnh trong, chạy ngang ra phía ngoài (đoạn M1) hướng...",
-      "exp": "Trên hình ảnh MRA đa giác Willis (góc nhìn từ dưới lên hoặc từ trên xuống), ĐỘNG MẠCH NÃO GIỮA (MCA) là nhánh tận lớn nhất của động mạch cảnh trong, chạy ngang ra phía ngoài (đoạn M1) hướng về rãnh bên (Sylvius) trước khi chia các nhánh vỏ não (M2–M4) cấp máu cho hầu hết mặt ngoài bán cầu đại não và các nhánh bèo vân (nhánh sâu) cấp máu cho nhân bèo, nhân đuôi, bao trong.\n\n• Phân tích các phương án khác:\n- Phương án A (Động mạch não trước - ACA) sai: Là nhánh chạy vào trong và ra phía trước (về phía khe liên bán cầu), hai bên nối với nhau qua động mạch thông trước; sẽ đúng nếu mũi tên chỉ vào nhánh chạy thẳng lên phía trước dọc đường giữa.\n- Phương án C (Động mạch não sau - PCA) sai: Là 2 nhánh tận tách ra từ đỉnh động mạch thân nền ở phía sau, vòng quanh cuống não ra thùy chẩm; sẽ đúng nếu mũi tên chỉ vào 2 nhánh chia chữ Y ở phía sau từ thân nền.\n- Phương án D (Động mạch thông sau - PComA) sai: Là nhánh nhỏ chạy dọc từ trước ra sau nối động mạch cảnh trong với động mạch não sau để khép kín vòng Willis ở hai bên.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ mô tả dạng câu hỏi hình ảnh ('Cho hình ảnh vòng willis và mũi tên chỉ vào động mạch não giữa'). Đối chiếu với hình chụp MRA vòng đa giác Willis trong đề thi S2.8 K117/K119 ĐHYHN, đã phục dựng thành câu hỏi trắc nghiệm đầy đủ 4 phương án:\n\"Trên phim chụp cộng hưởng từ mạch máu não (MRA) dựng hình đa giác Willis, mũi tên chỉ vào nhánh động mạch lớn tách từ đầu tận động mạch cảnh trong và chạy ngang ra phía ngoài vào rãnh bên (Sylvius). Đây là động mạch nào?\nA. Động mạch não trước.\nB. Động mạch não giữa.\nC. Động mạch não sau.\nD. Động mạch thông sau.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên hình ảnh MRA đa giác Willis (góc nhìn từ dưới lên hoặc từ trên xuống), ĐỘNG MẠCH NÃO GIỮA (MCA) là nhánh tận lớn nhất của động mạch cảnh trong, chạy ngang ra phía ngoài (đoạn M1) hướng về rãnh bên (Sylvius) trước khi chia các nhánh vỏ não (M2–M4) cấp máu cho hầu hết mặt ngoài bán cầu đại não và các nhánh bèo vân (nhánh sâu) cấp máu cho nhân bèo, nhân đuôi, bao trong.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Động mạch não trước - ACA) sai: Là nhánh chạy vào trong và ra phía trước (về phía khe liên bán cầu), hai bên nối với nhau qua động mạch thông trước; sẽ đúng nếu mũi tên chỉ vào nhánh chạy thẳng lên phía trước dọc đường giữa.\n- Phương án C (Động mạch não sau - PCA) sai: Là 2 nhánh tận tách ra từ đỉnh động mạch thân nền ở phía sau, vòng quanh cuống não ra thùy chẩm; sẽ đúng nếu mũi tên chỉ vào 2 nhánh chia chữ Y ở phía sau từ thân nền.\n- Phương án D (Động mạch thông sau - PComA) sai: Là nhánh nhỏ chạy dọc từ trước ra sau nối động mạch cảnh trong với động mạch não sau để khép kín vòng Willis ở hai bên."
     },
     {
       "id": "q_147",
@@ -2801,17 +2867,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 147 (Phần III). [Mục 10] Cho hình ảnh cộng hưởng từ não có một vùng tăng tín hiệu, hỏi\nđộng mạch não cấp máu cho vùng đó",
+      "q": "Câu 147 (Phần III). Trên phim chụp cộng hưởng từ (MRI) sọ não lát cắt ngang chuỗi xung DWI/FLAIR thấy một vùng tăng tín hiệu rộng chiếm toàn bộ mặt ngoài thùy trán - đỉnh - thái dương kèm theo vùng nhân bèo và bao trong bên trái. Tổn thương này thuộc diện cấp máu của động mạch nào?",
       "options": [
         "A. Nhánh nông động mạch não giữa.",
         "B. Nhánh sâu động mạch não giữa.",
         "C. Nhánh nông và nhánh sâu động mạch não giữa.",
-        "D. Động mạch não trước.\" Chốt đáp án C."
+        "D. Động mạch não trước."
       ],
       "correct_idx": 2,
       "ans": "C. Nhánh nông và nhánh sâu động mạch não giữa.",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Động mạch não giữa (MCA) chia hai hệ nhánh chính: (1) Các NHÁNH SÂU (động mạch bèo vân) tách sớm từ đoạn M1 cấp máu cho nhân bèo, đầu nhân đuôi và cánh tay sau/gối bao trong; (2) Các NHÁNH...",
-      "exp": "Động mạch não giữa (MCA) chia hai hệ nhánh chính: (1) Các NHÁNH SÂU (động mạch bèo vân) tách sớm từ đoạn M1 cấp máu cho nhân bèo, đầu nhân đuôi và cánh tay sau/gối bao trong; (2) Các NHÁNH NÔNG (nhánh vỏ não) cấp máu cho gần như toàn bộ mặt trên - ngoài bán cầu đại não (thùy trán, thùy đỉnh, thùy thái dương và thùy đảo). Khi tắc đoạn gốc M1 của MCA, trên MRI (DWI/FLAIR) sẽ xuất hiện vùng nhồi máu tăng tín hiệu đồng thời ở cả vỏ não mặt ngoài lẫn nhân xám trung ương -> tổn thương cả nhánh nông và nhánh sâu động mạch não giữa.\n\n• Phân tích các phương án khác:\n- Phương án A (Nhánh nông ĐM não giữa) sai vì vùng tổn thương lan cả vào nhân bèo/bao trong; sẽ đúng nếu vùng tăng tín hiệu trên MRI CHỈ khu trú ở vỏ não và chất trắng dưới vỏ mặt ngoài bán cầu (bảo tồn hoàn toàn nhân xám trung ương, ví dụ tắc đoạn M2 trở đi).\n- Phương án B (Nhánh sâu ĐM não giữa) sai vì có tổn thương vỏ não rộng; sẽ đúng nếu tổn thương chỉ là ổ nhồi máu lỗ khuyết/sâu khu trú tại nhân bèo và bao trong.\n- Phương án D (Động mạch não trước) sai: Vùng cấp máu của ACA là mặt TRONG bán cầu đại não (thùy trán - đỉnh dọc theo liềm đại não); sẽ đúng nếu vùng tăng tín hiệu nằm sát đường giữa dọc khe liên bán cầu.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi khái quát 'Cho hình ảnh cộng hưởng từ não có một vùng tăng tín hiệu, hỏi động mạch não cấp máu cho vùng đó'. Đối chiếu với hình MRI não nhồi máu kinh điển trong đề S2.8 K117/K119 (vùng tăng tín hiệu trên DWI/FLAIR chiếm toàn bộ mặt ngoài bán cầu trái kèm nhân bèo/bao trong), đã phục dựng thành câu hỏi hoàn chỉnh:\n\"Trên phim chụp cộng hưởng từ (MRI) sọ não lát cắt ngang chuỗi xung DWI/FLAIR thấy một vùng tăng tín hiệu rộng chiếm toàn bộ mặt ngoài thùy trán - đỉnh - thái dương kèm theo vùng nhân bèo và bao trong bên trái. Tổn thương này thuộc diện cấp máu của động mạch nào?\nA. Nhánh nông động mạch não giữa.\nB. Nhánh sâu động mạch não giữa.\nC. Nhánh nông và nhánh sâu động mạch não giữa.\nD. Động mạch não trước.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐộng mạch não giữa (MCA) chia hai hệ nhánh chính: (1) Các NHÁNH SÂU (động mạch bèo vân) tách sớm từ đoạn M1 cấp máu cho nhân bèo, đầu nhân đuôi và cánh tay sau/gối bao trong; (2) Các NHÁNH NÔNG (nhánh vỏ não) cấp máu cho gần như toàn bộ mặt trên - ngoài bán cầu đại não (thùy trán, thùy đỉnh, thùy thái dương và thùy đảo). Khi tắc đoạn gốc M1 của MCA, trên MRI (DWI/FLAIR) sẽ xuất hiện vùng nhồi máu tăng tín hiệu đồng thời ở cả vỏ não mặt ngoài lẫn nhân xám trung ương -> tổn thương cả nhánh nông và nhánh sâu động mạch não giữa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Nhánh nông ĐM não giữa) sai vì vùng tổn thương lan cả vào nhân bèo/bao trong; sẽ đúng nếu vùng tăng tín hiệu trên MRI CHỈ khu trú ở vỏ não và chất trắng dưới vỏ mặt ngoài bán cầu (bảo tồn hoàn toàn nhân xám trung ương, ví dụ tắc đoạn M2 trở đi).\n- Phương án B (Nhánh sâu ĐM não giữa) sai vì có tổn thương vỏ não rộng; sẽ đúng nếu tổn thương chỉ là ổ nhồi máu lỗ khuyết/sâu khu trú tại nhân bèo và bao trong.\n- Phương án D (Động mạch não trước) sai: Vùng cấp máu của ACA là mặt TRONG bán cầu đại não (thùy trán - đỉnh dọc theo liềm đại não); sẽ đúng nếu vùng tăng tín hiệu nằm sát đường giữa dọc khe liên bán cầu."
     },
     {
       "id": "q_148",
@@ -2819,17 +2885,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 148 (Phần III). [Mục 11] Ngoài ra phần chẩn đoán hình ảnh này cũng có phần về tuỷ sống,\nchủ yếu là đưa hình ảnh sau đó có mũi tên chỉ vào, hỏi chi tiết đó\nlà gì, các chi tiết khá dễ, ví dụ như đĩa đệm, thân đốt sống, …",
+      "q": "Câu 148 (Phần III). Trên phim chụp cộng hưởng từ (MRI) cột sống thắt lưng mặt phẳng đứng dọc (sagittal) chuỗi xung T2W, mũi tên chỉ vào cấu trúc hình thấu kính nằm xen giữa hai khối xương hình chữ nhật, bình thường có phần lõi tăng tín hiệu (màu trắng/xám sáng) bao quanh bởi vòng xơ giảm tín hiệu. Cấu trúc này là gì?",
       "options": [
         "A. Đĩa đệm gian đốt sống.",
         "B. Thân đốt sống.",
         "C. Ống sống chứa dịch não tủy.",
-        "D. Dây chằng dọc sau.\" Chốt đáp án A."
+        "D. Dây chằng dọc sau."
       ],
       "correct_idx": 0,
       "ans": "A. Đĩa đệm gian đốt sống.",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI cột sống đứng dọc (sagittal) chuỗi xung T2W: ĐĨA ĐỆM GIAN ĐỐT SỐNG nằm xen giữa các thân đốt sống kế tiếp nhau, gồm nhân nhầy giàu nước ở trung tâm (tăng tín hiệu sáng trên T2W...",
-      "exp": "Trên phim MRI cột sống đứng dọc (sagittal) chuỗi xung T2W: ĐĨA ĐỆM GIAN ĐỐT SỐNG nằm xen giữa các thân đốt sống kế tiếp nhau, gồm nhân nhầy giàu nước ở trung tâm (tăng tín hiệu sáng trên T2W nếu chưa thoái hóa, giảm tín hiệu đen dần khi thoái hóa mất nước) và vòng xơ bao quanh (giảm tín hiệu tối màu). Nhận diện đĩa đệm giúp đánh giá thoát vị đĩa đệm chèn ép rễ thần kinh hoặc chùm đuôi ngựa.\n\n• Phân tích các phương án khác:\n- Phương án B (Thân đốt sống) sai: Thân đốt sống là các khối xương hình chữ nhật xếp chồng lên nhau ở phía trước ống sống, có tín hiệu trung gian của tủy xương; sẽ đúng khi mũi tên chỉ vào chính khối xương chữ nhật đó.\n- Phương án C (Ống sống chứa dịch não tủy) sai: Nằm ngay phía sau các thân đốt sống và đĩa đệm, trên T2W dịch não tủy tăng tín hiệu trắng sáng đồng nhất, bên trong có nón tủy (tận cùng ngang L1–L2) và các rễ thần kinh chùm đuôi ngựa.\n- Phương án D (Dây chằng dọc sau) sai: Là dải mảnh giảm tín hiệu (màu đen) chạy dọc ngay sát mặt sau các thân đốt sống và đĩa đệm.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi nhận xét về dạng câu hỏi CĐHA tủy sống ('đưa hình ảnh có mũi tên chỉ vào đĩa đệm, thân đốt sống...'). Đối chiếu với đề thi S2.8 K117/K119 ĐHYHN (câu chỉ mũi tên trên phim MRI cột sống thắt lưng cắt dọc chuỗi xung T2), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Trên phim chụp cộng hưởng từ (MRI) cột sống thắt lưng mặt phẳng đứng dọc (sagittal) chuỗi xung T2W, mũi tên chỉ vào cấu trúc hình thấu kính nằm xen giữa hai khối xương hình chữ nhật, bình thường có phần lõi tăng tín hiệu (màu trắng/xám sáng) bao quanh bởi vòng xơ giảm tín hiệu. Cấu trúc này là gì?\nA. Đĩa đệm gian đốt sống.\nB. Thân đốt sống.\nC. Ống sống chứa dịch não tủy.\nD. Dây chằng dọc sau.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên phim MRI cột sống đứng dọc (sagittal) chuỗi xung T2W: ĐĨA ĐỆM GIAN ĐỐT SỐNG nằm xen giữa các thân đốt sống kế tiếp nhau, gồm nhân nhầy giàu nước ở trung tâm (tăng tín hiệu sáng trên T2W nếu chưa thoái hóa, giảm tín hiệu đen dần khi thoái hóa mất nước) và vòng xơ bao quanh (giảm tín hiệu tối màu). Nhận diện đĩa đệm giúp đánh giá thoát vị đĩa đệm chèn ép rễ thần kinh hoặc chùm đuôi ngựa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Thân đốt sống) sai: Thân đốt sống là các khối xương hình chữ nhật xếp chồng lên nhau ở phía trước ống sống, có tín hiệu trung gian của tủy xương; sẽ đúng khi mũi tên chỉ vào chính khối xương chữ nhật đó.\n- Phương án C (Ống sống chứa dịch não tủy) sai: Nằm ngay phía sau các thân đốt sống và đĩa đệm, trên T2W dịch não tủy tăng tín hiệu trắng sáng đồng nhất, bên trong có nón tủy (tận cùng ngang L1–L2) và các rễ thần kinh chùm đuôi ngựa.\n- Phương án D (Dây chằng dọc sau) sai: Là dải mảnh giảm tín hiệu (màu đen) chạy dọc ngay sát mặt sau các thân đốt sống và đĩa đệm."
     },
     {
       "id": "q_149",
@@ -2837,17 +2903,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 149 (Phần III). [Mục 12] Cho hình ảnh của hệ tĩnh mạch não, chỉ vào một tĩnh mạch và hỏi\nđó là tĩnh mạch gì\n1. Tĩnh mạch gallen\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội\n2. Xoang thẳng\n3. Xoang dọc dưới\n4. …\nSinh lý tuần hoàn não",
+      "q": "Câu 149 (Phần III). Trên phim chụp cộng hưởng từ tĩnh mạch não (MRV) dựng hình 3D nhìn nghiêng, mũi tên chỉ vào cấu trúc xoang tĩnh mạch chạy thẳng chếch xuống dưới và ra sau dọc theo đường giao giữa liềm đại não và lều tiểu não, nhận máu từ tĩnh mạch não lớn (Galen) và xoang dọc dưới để đổ về hội lưu xoang. Đây là cấu trúc nào?",
       "options": [
         "A. Tĩnh mạch Galen (tĩnh mạch não lớn).",
         "B. Xoang thẳng.",
         "C. Xoang tĩnh mạch dọc dưới.",
-        "D. Xoang sigma.\" Chốt đáp án B."
+        "D. Xoang sigma."
       ],
       "correct_idx": 1,
       "ans": "B. Xoang thẳng.",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên hệ thống tĩnh mạch nội sọ (Giải phẫu ĐHYHN), XOANG THẲNG (straight sinus) nằm ở bờ dính giữa liềm đại não và lều tiểu não, chạy chếch xuống dưới và ra sau. Nó được hợp thành từ sự hội tụ...",
-      "exp": "Trên hệ thống tĩnh mạch nội sọ (Giải phẫu ĐHYHN), XOANG THẲNG (straight sinus) nằm ở bờ dính giữa liềm đại não và lều tiểu não, chạy chếch xuống dưới và ra sau. Nó được hợp thành từ sự hội tụ của xoang tĩnh mạch dọc dưới và tĩnh mạch não lớn (tĩnh mạch Galen), sau đó đổ máu trực tiếp vào hội lưu các xoang (Torcular Herophili) ở vùng ụ chẩm trong.\n\n• Phân tích các phương án khác:\n- Phương án A (Tĩnh mạch Galen) sai: Là đoạn tĩnh mạch rất ngắn, cong nhẹ đi vòng dưới lồi thể chai, hợp bởi hai tĩnh mạch não trong để đổ vào đầu trước của xoang thẳng; sẽ đúng nếu mũi tên chỉ ngay phía trước-dưới điểm hợp lưu vào xoang thẳng.\n- Phương án C (Xoang tĩnh mạch dọc dưới) sai: Chạy dọc theo bờ tự do (bờ dưới) hình vòng cung của liềm đại não ở phía trên thể chai; sẽ đúng nếu mũi tên chỉ vào vòng cung mảnh ở sâu phía trên xoang thẳng.\n- Phương án D (Xoang sigma) sai: Là đoạn tiếp nối của xoang ngang, uốn cong hình chữ S ở vùng xương chũm để đổ xuống tĩnh mạch cảnh trong tại lỗ tĩnh mạch cảnh.\n\n• Ghi chú hiệu đính:\nĐề gốc bị lỗi chính tả ('Tĩnh mạch gallen') và khuyết phương án 4 ('4. …'). Đối chiếu với hình chụp CTV/MRV hệ tĩnh mạch não 3D nhìn nghiêng trong đề thi S2.8 K117 ĐHYHN (câu 6 ISSR K117), đã hiệu đính chính tả và phục dựng đầy đủ:\n\"Trên phim chụp cộng hưởng từ tĩnh mạch não (MRV) dựng hình 3D nhìn nghiêng, mũi tên chỉ vào cấu trúc xoang tĩnh mạch chạy thẳng chếch xuống dưới và ra sau dọc theo đường giao giữa liềm đại não và lều tiểu não, nhận máu từ tĩnh mạch não lớn (Galen) và xoang dọc dưới để đổ về hội lưu xoang. Đây là cấu trúc nào?\nA. Tĩnh mạch Galen (tĩnh mạch não lớn).\nB. Xoang thẳng.\nC. Xoang tĩnh mạch dọc dưới.\nD. Xoang sigma.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn.",
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrên hệ thống tĩnh mạch nội sọ (Giải phẫu ĐHYHN), XOANG THẲNG (straight sinus) nằm ở bờ dính giữa liềm đại não và lều tiểu não, chạy chếch xuống dưới và ra sau. Nó được hợp thành từ sự hội tụ của xoang tĩnh mạch dọc dưới và tĩnh mạch não lớn (tĩnh mạch Galen), sau đó đổ máu trực tiếp vào hội lưu các xoang (Torcular Herophili) ở vùng ụ chẩm trong.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Tĩnh mạch Galen) sai: Là đoạn tĩnh mạch rất ngắn, cong nhẹ đi vòng dưới lồi thể chai, hợp bởi hai tĩnh mạch não trong để đổ vào đầu trước của xoang thẳng; sẽ đúng nếu mũi tên chỉ ngay phía trước-dưới điểm hợp lưu vào xoang thẳng.\n- Phương án C (Xoang tĩnh mạch dọc dưới) sai: Chạy dọc theo bờ tự do (bờ dưới) hình vòng cung của liềm đại não ở phía trên thể chai; sẽ đúng nếu mũi tên chỉ vào vòng cung mảnh ở sâu phía trên xoang thẳng.\n- Phương án D (Xoang sigma) sai: Là đoạn tiếp nối của xoang ngang, uốn cong hình chữ S ở vùng xương chũm để đổ xuống tĩnh mạch cảnh trong tại lỗ tĩnh mạch cảnh.",
       "is_trap": true,
       "trap_note": "Đề gốc bị lỗi chính tả ('Tĩnh mạch gallen') và khuyết phương án 4 ('4. …'). Đối chiếu với hình chụp CTV/MRV hệ tĩnh mạch não 3D nhìn nghiêng trong đề thi S2.8 K117 ĐHYHN (câu 6 ISSR K117), đã hiệu đính chính tả và phục dựng đầy đủ:\n\"Trên phim chụp cộng hưởng từ tĩnh mạch não..."
     },
@@ -2857,17 +2923,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 150 (Phần III). [Mục 13] Rất là nhiều ca, đặc biệt hỏi bệnh MS (đa xơ cứng rải rác – phối\nhợp với lec vai trò của tự miễn trong bệnh lý thần kinh nha – tầm\nba bốn câu về bệnh này luôn, cơ chế bệnh sinh, tổn thương chủ\nyếu phần nào, đa xơ cứng rải rác thì không tổn thương sợi trục\nnơron ở đâu, ở mắt, ở cơ, ở não hay ở tuỷ sống)",
+      "q": "Câu 150 (Phần III). Bệnh đa xơ cứng rải rác (Multiple Sclerosis - MS) là bệnh lý tự miễn gây khử myelin. Bệnh KHÔNG gây tổn thương trực tiếp sợi trục nơron/myelin tại vị trí nào sau đây?",
       "options": [
         "A. Não.",
         "B. Cơ (dây thần kinh ngoại biên chi phối cơ).",
         "C. Tủy sống.",
-        "D. Mắt (dây thần kinh thị giác).\" Chốt đáp án B."
+        "D. Mắt (dây thần kinh thị giác)."
       ],
       "correct_idx": 1,
       "ans": "B. Cơ (dây thần kinh ngoại biên chi phối cơ).",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN), Đa xơ cứng rải rác (MS) là bệnh lý tự miễn qua trung gian tế bào lympho T tấn công đặc hiệu vào bao myelin của...",
-      "exp": "Theo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN), Đa xơ cứng rải rác (MS) là bệnh lý tự miễn qua trung gian tế bào lympho T tấn công đặc hiệu vào bao myelin của HỆ THẦN KINH TRUNG ƯƠNG (do tế bào ít nhánh - oligodendrocyte tạo ra). Các cấu trúc thuộc hệ thần kinh trung ương bị tổn thương kinh điển trong MS gồm: chất trắng NÃO, TỦY SỐNG và DÂY THẦN KINH THỊ GIÁC (dây II bản chất là một đường dẫn truyền của não trung gian, có myelin do tế bào ít nhánh tạo ra). MS KHÔNG tấn công trực tiếp mô CƠ hay dây thần kinh ngoại biên (nơi myelin do tế bào Schwann tạo ra).\n\n• Phân tích các phương án khác:\n- Phương án A (Não) sai: Tổn thương chất trắng quanh não thất, thể chai, thân não và tiểu não là hình ảnh kinh điển trên MRI của MS.\n- Phương án C (Tủy sống) sai: Viêm tủy cắt ngang không hoàn toàn do khử myelin ở tủy sống cổ/ngực rất thường gặp trong MS (gây dấu hiệu Lhermitte, liệt cứng, rối loạn cảm giác).\n- Phương án D (Mắt - dây thần kinh thị giác) sai: Viêm dây thần kinh thị giác hậu nhãn cầu (nhìn mờ, đau khi liếc mắt, mất thị lực màu) thường là triệu chứng khởi phát điển hình nhất của MS. Lưu ý: Nếu câu hỏi về bệnh NHƯỢC CƠ (Myasthenia Gravis), tổn thương nằm tại synap thần kinh - cơ; nếu về hội chứng GUILLAIN-BARRÉ (GBS), tổn thương khử myelin xảy ra ở dây thần kinh ngoại biên.\n\n• Ghi chú hiệu đính:\nĐề gốc nêu rõ câu hỏi trọng tâm về bệnh đa xơ cứng rải rác (MS): 'đa xơ cứng rải rác thì không tổn thương sợi trục nơron ở đâu, ở mắt, ở cơ, ở não hay ở tủy sống'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 15 ISSR K117), đã phục dựng thành câu hỏi trắc nghiệm chuẩn 4 đáp án:\n\"Bệnh đa xơ cứng rải rác (Multiple Sclerosis - MS) là bệnh lý tự miễn gây khử myelin. Bệnh KHÔNG gây tổn thương trực tiếp sợi trục nơron/myelin tại vị trí nào sau đây?\nA. Não.\nB. Cơ (dây thần kinh ngoại biên chi phối cơ).\nC. Tủy sống.\nD. Mắt (dây thần kinh thị giác).\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu cấu tạo mô học cơ quan giác quan, tế bào thần kinh đệm và nguồn gốc phôi thai lá phôi theo Giáo trình Mô - Phôi học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN), Đa xơ cứng rải rác (MS) là bệnh lý tự miễn qua trung gian tế bào lympho T tấn công đặc hiệu vào bao myelin của HỆ THẦN KINH TRUNG ƯƠNG (do tế bào ít nhánh - oligodendrocyte tạo ra). Các cấu trúc thuộc hệ thần kinh trung ương bị tổn thương kinh điển trong MS gồm: chất trắng NÃO, TỦY SỐNG và DÂY THẦN KINH THỊ GIÁC (dây II bản chất là một đường dẫn truyền của não trung gian, có myelin do tế bào ít nhánh tạo ra). MS KHÔNG tấn công trực tiếp mô CƠ hay dây thần kinh ngoại biên (nơi myelin do tế bào Schwann tạo ra).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Não) sai: Tổn thương chất trắng quanh não thất, thể chai, thân não và tiểu não là hình ảnh kinh điển trên MRI của MS.\n- Phương án C (Tủy sống) sai: Viêm tủy cắt ngang không hoàn toàn do khử myelin ở tủy sống cổ/ngực rất thường gặp trong MS (gây dấu hiệu Lhermitte, liệt cứng, rối loạn cảm giác).\n- Phương án D (Mắt - dây thần kinh thị giác) sai: Viêm dây thần kinh thị giác hậu nhãn cầu (nhìn mờ, đau khi liếc mắt, mất thị lực màu) thường là triệu chứng khởi phát điển hình nhất của MS. Lưu ý: Nếu câu hỏi về bệnh NHƯỢC CƠ (Myasthenia Gravis), tổn thương nằm tại synap thần kinh - cơ; nếu về hội chứng GUILLAIN-BARRÉ (GBS), tổn thương khử myelin xảy ra ở dây thần kinh ngoại biên."
     },
     {
       "id": "q_151",
@@ -2875,17 +2941,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 151 (Phần III). [Mục 14] Có một anh này, 9h tối ngày 20/11 anh ý vẫn bình thường, 3h sáng\nngày 21 anh dậy đi vệ sinh vẫn bình thường, nhưng sáu giờ sáng\nhôm sau dậy thì thấy đột quỵ + một vài triệu chứng của đột quỵ\nnhưng mình không nhớ chính xác => hỏi về thời điểm đột quỵ, hỏi\nvề các triệu chứng",
+      "q": "Câu 151 (Phần III). Một bệnh nhân nam thuận tay phải đi ngủ lúc 21 giờ ngày 20/11 vẫn hoàn toàn bình thường. Lúc 3 giờ sáng ngày 21/11, người nhà thấy bệnh nhân thức dậy đi vệ sinh bình thường. Đến 6 giờ sáng thức dậy, bệnh nhân xuất hiện liệt nửa người phải và méo miệng, được đưa vào viện lúc 9 giờ sáng. Theo quy tắc cấp cứu đột quỵ, thời điểm nào được tính là thời điểm khởi phát đột quỵ của bệnh nhân?",
       "options": [
         "A. 21 giờ ngày 20/11.",
         "B. 3 giờ sáng ngày 21/11.",
         "C. 6 giờ sáng ngày 21/11.",
-        "D. 9 giờ sáng ngày 21/11.\" Chốt đáp án B."
+        "D. 9 giờ sáng ngày 21/11."
       ],
       "correct_idx": 1,
       "ans": "B. 3 giờ sáng ngày 21/11.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo phác đồ chẩn đoán và xử trí đột quỵ não (ĐHYHN & AHA/ASA), khi không chứng kiến trực tiếp khoảnh khắc triệu chứng xuất hiện (đột quỵ khi ngủ - wake-up stroke), thời điểm khởi phát đột...",
-      "exp": "Theo phác đồ chẩn đoán và xử trí đột quỵ não (ĐHYHN & AHA/ASA), khi không chứng kiến trực tiếp khoảnh khắc triệu chứng xuất hiện (đột quỵ khi ngủ - wake-up stroke), thời điểm khởi phát đột quỵ được quy ước là THỜI ĐIỂM CUỐI CÙNG NGƯỜI BỆNH ĐƯỢC NHÌN THẤY HOÀN TOÀN BÌNH THƯỜNG (Last Known Well - LKW). Ở ca bệnh này, lúc 3 giờ sáng bệnh nhân vẫn tự dậy đi vệ sinh bình thường, nên 3 giờ sáng là mốc LKW để tính cửa sổ điều trị tái tưới máu (tiêu sợi huyết đường tĩnh mạch r-tPA ≤ 4,5 giờ hoặc lấy huyết khối cơ học).\n\n• Phân tích các phương án khác:\n- Phương án A (21 giờ ngày 20/11) sai: Sẽ chỉ đúng nếu bệnh nhân ngủ một mạch từ 21 giờ đến sáng mà không có ai chứng kiến bệnh nhân bình thường vào lúc 3 giờ sáng.\n- Phương án C (6 giờ sáng ngày 21/11) sai: Đây chỉ là thời điểm phát hiện triệu chứng (discovery time), không phải thời điểm khởi phát thật sự (cục máu đông có thể đã tắc từ sau 3 giờ sáng); dùng mốc 6 giờ sẽ làm sai lệch cửa sổ an toàn của thuốc tiêu sợi huyết và tăng nguy cơ xuất huyết não.\n- Phương án D (9 giờ sáng ngày 21/11) sai: Đây là thời điểm nhập viện (door time), không dùng làm mốc khởi phát đột quỵ.\n\n• Ghi chú hiệu đính:\nĐề gốc mô tả ca lâm sàng đột quỵ khi ngủ (wake-up stroke) và hỏi về thời điểm khởi phát đột quỵ nhưng thiếu 4 phương án. Đối chiếu với đề thi S2.8 K117/K119 ĐHYHN (câu 32 ISSR K117, câu 48.1 K119), đã phục dựng đầy đủ:\n\"Một bệnh nhân nam thuận tay phải đi ngủ lúc 21 giờ ngày 20/11 vẫn hoàn toàn bình thường. Lúc 3 giờ sáng ngày 21/11, người nhà thấy bệnh nhân thức dậy đi vệ sinh bình thường. Đến 6 giờ sáng thức dậy, bệnh nhân xuất hiện liệt nửa người phải và méo miệng, được đưa vào viện lúc 9 giờ sáng. Theo quy tắc cấp cứu đột quỵ, thời điểm nào được tính là thời điểm khởi phát đột quỵ của bệnh nhân?\nA. 21 giờ ngày 20/11.\nB. 3 giờ sáng ngày 21/11.\nC. 6 giờ sáng ngày 21/11.\nD. 9 giờ sáng ngày 21/11.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo phác đồ chẩn đoán và xử trí đột quỵ não (ĐHYHN & AHA/ASA), khi không chứng kiến trực tiếp khoảnh khắc triệu chứng xuất hiện (đột quỵ khi ngủ - wake-up stroke), thời điểm khởi phát đột quỵ được quy ước là THỜI ĐIỂM CUỐI CÙNG NGƯỜI BỆNH ĐƯỢC NHÌN THẤY HOÀN TOÀN BÌNH THƯỜNG (Last Known Well - LKW). Ở ca bệnh này, lúc 3 giờ sáng bệnh nhân vẫn tự dậy đi vệ sinh bình thường, nên 3 giờ sáng là mốc LKW để tính cửa sổ điều trị tái tưới máu (tiêu sợi huyết đường tĩnh mạch r-tPA ≤ 4,5 giờ hoặc lấy huyết khối cơ học).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (21 giờ ngày 20/11) sai: Sẽ chỉ đúng nếu bệnh nhân ngủ một mạch từ 21 giờ đến sáng mà không có ai chứng kiến bệnh nhân bình thường vào lúc 3 giờ sáng.\n- Phương án C (6 giờ sáng ngày 21/11) sai: Đây chỉ là thời điểm phát hiện triệu chứng (discovery time), không phải thời điểm khởi phát thật sự (cục máu đông có thể đã tắc từ sau 3 giờ sáng); dùng mốc 6 giờ sẽ làm sai lệch cửa sổ an toàn của thuốc tiêu sợi huyết và tăng nguy cơ xuất huyết não.\n- Phương án D (9 giờ sáng ngày 21/11) sai: Đây là thời điểm nhập viện (door time), không dùng làm mốc khởi phát đột quỵ."
     },
     {
       "id": "q_152",
@@ -2893,17 +2959,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 152 (Phần III). [Mục 15] Bệnh nhân liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái) và liệt mặt ngoại biên trái (dây VII trái). Vị trí tổn thương định khu ở đâu?",
+      "q": "Câu 152 (Phần III). Một bệnh nhân nam thuận tay phải đi ngủ lúc 21 giờ, lúc 3 giờ sáng thức dậy đi vệ sinh bình thường, đến 6 giờ sáng xuất hiện liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái) và liệt mặt ngoại biên trái (liệt dây VII trái). Vị trí tổn thương định khu ở đâu?",
       "options": [
-        "A. Cuống não (trung não)",
-        "B. Rãnh hành - cầu (cầu não thấp)",
-        "C. Rãnh cầu - cuống",
-        "D. Hành não"
+        "A. Cuống não (trung não).",
+        "B. Rãnh hành - cầu (cầu não thấp).",
+        "C. Rãnh cầu - cuống.",
+        "D. Hành não."
       ],
       "correct_idx": 1,
-      "ans": "B. Rãnh hành - cầu (cầu não thấp)",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu thân não ĐHYHN, cả dây thần kinh VI (vận nhãn ngoài) và dây thần kinh VII (thần kinh mặt) đều có nhân nằm ở phần dưới CẦU NÃO và cùng có nguyên ủy hư thoát ra ở RÃNH HÀNH - CẦU...",
-      "exp": "Theo giải phẫu thân não ĐHYHN, cả dây thần kinh VI (vận nhãn ngoài) và dây thần kinh VII (thần kinh mặt) đều có nhân nằm ở phần dưới CẦU NÃO và cùng có nguyên ủy hư thoát ra ở RÃNH HÀNH - CẦU (dây VI thoát ra ở phần trong rãnh hành-cầu ngay trên tháp hành, dây VII thoát ra ở phía ngoài dây VI). Tổn thương vùng bụng cầu não thấp / rãnh hành - cầu bên trái làm tổn thương đồng thời rễ dây VI trái, rễ dây VII trái và bó tháp (chưa bắt chéo) gây HỘI CHỨNG GIAO BÊN MILLARD-GUBLER: liệt dây VI và VII ngoại biên cùng bên trái + liệt nửa người đối bên phải.\n\n• Phân tích các phương án khác:\n- Phương án A (Cuống não / trung não) sai đối với liệt dây VI + VII ngoại biên: Cuống não là nơi thoát ra của dây III (hố gian cuống); tổn thương cuống não gây HỘI CHỨNG WEBER (liệt dây III cùng bên + liệt nửa người và liệt VII trung ương đối bên), KHÔNG gây liệt VII ngoại biên hay liệt VI. Sẽ đúng nếu bệnh nhân thực sự có sụp mi, giãn đồng tử, lác ngoài cùng bên (dây III) + liệt nửa người đối bên (nhưng khi đó không có liệt VII ngoại biên).\n- Phương án C (Rãnh cầu - cuống) sai: Là ranh giới giữa trung não và cầu não, không phải nguyên ủy hư của dây VI hay dây VII (dây IV thoát ra ở mặt sau dưới củ não sinh tư dưới).\n- Phương án D (Hành não) sai: Hành não chứa nhân và nguyên ủy hư của các dây IX, X, XI, XII; tổn thương hành não trước gây hội chứng Dejerine (liệt dây XII cùng bên + liệt nửa người đối bên), hành não bên gây hội chứng Wallenberg.\n\n• Ghi chú hiệu đính:\nLƯU Ý HIỆU ĐÍNH CHUYÊN MÔN QUAN TRỌNG: Đề gốc của sinh viên ghi 'người bệnh có triệu chứng liệt dây 3 và dây 7' rồi suy luận tổn thương 'Cuống não'. Tuy nhiên, đối chiếu giải phẫu thần kinh chuẩn ĐHYHN và ca lâm sàng thực tế trong đề thi S2.8 (K117/K119 ISSR câu 48, Review SVTN trang 9-10): (1) Nhân và nguyên ủy hư dây III nằm ở TRUNG NÃO (cuống não), còn nhân và nguyên ủy hư dây VII nằm ở CẦU NÃO DƯỚI / RÃNH HÀNH-CẦU — không có một ổ tổn thương khu trú đơn độc nào ở cuống não lại gây liệt ngoại biên đồng thời cả dây III và dây VII; (2) Trong ca thi thực tế (hình khám vận nhãn mắt trái không liếc ra ngoài được + mắt trái nhắm không kín + liệt nửa người phải), bệnh nhân bị liệt dây VI TRÁI (không phải dây III!) kèm liệt dây VII ngoại biên trái và liệt nửa người phải — đây là HỘI CHỨNG MILLARD-GUBLER do tổn thương CẦU NÃO THẤP / RÃNH HÀNH-CẦU bên trái! Sinh viên K117 đã nhìn hình vận nhãn nhầm dây VI thành dây III.\nĐã phục dựng đề theo đúng giải phẫu ca thi thực tế và bổ sung phương án 4 ('Hành não'):\n\"Trong ca đột quỵ trên, bệnh nhân liệt nửa người phải kèm liệt vận nhãn ngoài mắt trái (liệt dây VI trái — đề gốc ghi nhầm dây III) và liệt mặt ngoại biên trái (dây VII trái). Vị trí tổn thương định khu ở đâu?\nA. Cuống não (trung não).\nB. Rãnh hành - cầu (cầu não thấp).\nC. Rãnh cầu - cuống.\nD. Hành não.\"\nĐáp án thay đổi: Bác bỏ đáp án 'Cuống não' của sinh viên -> chốt đáp án chuẩn B. Rãnh hành - cầu (cầu não thấp).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "B. Rãnh hành - cầu (cầu não thấp).",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giải phẫu thân não ĐHYHN, cả dây thần kinh VI (vận nhãn ngoài) và dây thần kinh VII (thần kinh mặt) đều có nhân nằm ở phần dưới CẦU NÃO và cùng có nguyên ủy hư thoát ra ở RÃNH HÀNH - CẦU (dây VI thoát ra ở phần trong rãnh hành-cầu ngay trên tháp hành, dây VII thoát ra ở phía ngoài dây VI). Tổn thương vùng bụng cầu não thấp / rãnh hành - cầu bên trái làm tổn thương đồng thời rễ dây VI trái, rễ dây VII trái và bó tháp (chưa bắt chéo) gây HỘI CHỨNG GIAO BÊN MILLARD-GUBLER: liệt dây VI và VII ngoại biên cùng bên trái + liệt nửa người đối bên phải.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Cuống não / trung não) sai đối với liệt dây VI + VII ngoại biên: Cuống não là nơi thoát ra của dây III (hố gian cuống); tổn thương cuống não gây HỘI CHỨNG WEBER (liệt dây III cùng bên + liệt nửa người và liệt VII trung ương đối bên), KHÔNG gây liệt VII ngoại biên hay liệt VI. Sẽ đúng nếu bệnh nhân thực sự có sụp mi, giãn đồng tử, lác ngoài cùng bên (dây III) + liệt nửa người đối bên (nhưng khi đó không có liệt VII ngoại biên).\n- Phương án C (Rãnh cầu - cuống) sai: Là ranh giới giữa trung não và cầu não, không phải nguyên ủy hư của dây VI hay dây VII (dây IV thoát ra ở mặt sau dưới củ não sinh tư dưới).\n- Phương án D (Hành não) sai: Hành não chứa nhân và nguyên ủy hư của các dây IX, X, XI, XII; tổn thương hành não trước gây hội chứng Dejerine (liệt dây XII cùng bên + liệt nửa người đối bên), hành não bên gây hội chứng Wallenberg."
     },
     {
       "id": "q_153",
@@ -2911,17 +2977,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 153 (Phần III). [Mục 16] Trong ca bệnh liệt dây VI, VII ngoại biên trái kèm liệt nửa người phải, động mạch não bị tổn thương là:",
+      "q": "Câu 153 (Phần III). Một bệnh nhân đột quỵ thân não có hội chứng Millard-Gubler (tổn thương vùng cầu não thấp / rãnh hành - cầu gây liệt dây VI, dây VII ngoại biên cùng bên và liệt nửa người đối bên). Động mạch nào sau đây nhiều khả năng bị tổn thương nhất?",
       "options": [
-        "A. Động mạch thân nền (các nhánh xuyên cầu não)",
-        "B. Động mạch tiểu não trên",
-        "C. Động mạch tiểu não sau dưới",
-        "D. Động mạch tiểu não trước dưới"
+        "A. Động mạch thân nền (các nhánh xuyên cầu não).",
+        "B. Động mạch tiểu não trên.",
+        "C. Động mạch tiểu não sau dưới.",
+        "D. Động mạch tiểu não trước dưới."
       ],
       "correct_idx": 0,
-      "ans": "A. Động mạch thân nền (các nhánh xuyên cầu não)",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu mạch máu não ĐHYHN, ĐỘNG MẠCH THÂN NỀN (basilar artery) chạy dọc rãnh nền ở mặt trước cầu não, tách ra các nhánh cạnh đường giữa (paramedian) và nhánh vòng ngắn cấp máu trực...",
-      "exp": "Theo giải phẫu mạch máu não ĐHYHN, ĐỘNG MẠCH THÂN NỀN (basilar artery) chạy dọc rãnh nền ở mặt trước cầu não, tách ra các nhánh cạnh đường giữa (paramedian) và nhánh vòng ngắn cấp máu trực tiếp cho phần bụng CẦU NÃO và vùng RÃNH HÀNH - CẦU (nơi chứa bó vỏ-tủy và các sợi dây VI, dây VII đi qua). Do đó, tắc động mạch thân nền (hoặc các nhánh xuyên cầu não của nó) gây nhồi máu cầu não bụng thấp với hội chứng Millard-Gubler (liệt VI, VII ngoại biên cùng bên + liệt nửa người đối bên).\n\n• Phân tích các phương án khác:\n- Phương án B (Động mạch tiểu não trên - SCA) sai: Cấp máu cho mặt trên tiểu não, cuống tiểu não trên và phần lưng-bên cầu não trên; tắc SCA gây thất điều tiểu não cùng bên, mất cảm giác đau-nhiệt đối bên và hội chứng Horner — KHÔNG cấp máu cho vùng bụng cuống não (dây III) hay rãnh hành-cầu (dây VI, VII).\n- Phương án C (Động mạch tiểu não sau dưới - PICA) sai: Tách từ động mạch đốt sống, cấp máu cho mặt bên hành não và mặt dưới tiểu não; sẽ đúng trong hội chứng hành não bên (Wallenberg: mất cảm giác mặt cùng bên, thân đối bên, nuốt khó, khàn tiếng, chóng mặt).\n- Phương án D (Động mạch tiểu não trước dưới - AICA) sai cho hội chứng Millard-Gubler có liệt nửa người (bó tháp nằm ở bụng cầu não do nhánh cạnh đường giữa của ĐM thân nền cấp máu): AICA cấp máu cho phần bên cầu não dưới, góc cầu - tiểu não và tai trong; sẽ đúng trong hội chứng cầu não bên dưới (Marie-Foix/AICA: điếc tai cùng bên, chóng mặt, liệt mặt ngoại biên cùng bên, thất điều cùng bên, mất đau-nhiệt đối bên, KHÔNG có liệt nửa người rõ).\n\n• Ghi chú hiệu đính:\nĐề gốc đã đủ 4 phương án cho ca bệnh ở Mục 15, nhưng cần hiệu đính đáp án do ở Mục 15–17 sinh viên định khu nhầm sang cuống não và chọn 'Động mạch tiểu não trên'. Phục dựng nguyên vẹn câu hỏi tiếp nối ca bệnh Mục 15:\n\"Vẫn ở ca bệnh đột quỵ thân não trên (tổn thương vùng cầu não thấp / rãnh hành - cầu gây hội chứng Millard-Gubler), động mạch nào sau đây bị tổn thương?\nA. Động mạch thân nền (các nhánh xuyên cầu não).\nB. Động mạch tiểu não trên.\nC. Động mạch tiểu não sau dưới.\nD. Động mạch tiểu não trước dưới.\"\nĐáp án thay đổi: Bác bỏ đáp án B ('Động mạch tiểu não trên') của sinh viên -> chốt đáp án chuẩn A. Động mạch thân nền.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "A. Động mạch thân nền (các nhánh xuyên cầu não).",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giải phẫu mạch máu não ĐHYHN, ĐỘNG MẠCH THÂN NỀN (basilar artery) chạy dọc rãnh nền ở mặt trước cầu não, tách ra các nhánh cạnh đường giữa (paramedian) và nhánh vòng ngắn cấp máu trực tiếp cho phần bụng CẦU NÃO và vùng RÃNH HÀNH - CẦU (nơi chứa bó vỏ-tủy và các sợi dây VI, dây VII đi qua). Do đó, tắc động mạch thân nền (hoặc các nhánh xuyên cầu não của nó) gây nhồi máu cầu não bụng thấp với hội chứng Millard-Gubler (liệt VI, VII ngoại biên cùng bên + liệt nửa người đối bên).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Động mạch tiểu não trên - SCA) sai: Cấp máu cho mặt trên tiểu não, cuống tiểu não trên và phần lưng-bên cầu não trên; tắc SCA gây thất điều tiểu não cùng bên, mất cảm giác đau-nhiệt đối bên và hội chứng Horner — KHÔNG cấp máu cho vùng bụng cuống não (dây III) hay rãnh hành-cầu (dây VI, VII).\n- Phương án C (Động mạch tiểu não sau dưới - PICA) sai: Tách từ động mạch đốt sống, cấp máu cho mặt bên hành não và mặt dưới tiểu não; sẽ đúng trong hội chứng hành não bên (Wallenberg: mất cảm giác mặt cùng bên, thân đối bên, nuốt khó, khàn tiếng, chóng mặt).\n- Phương án D (Động mạch tiểu não trước dưới - AICA) sai cho hội chứng Millard-Gubler có liệt nửa người (bó tháp nằm ở bụng cầu não do nhánh cạnh đường giữa của ĐM thân nền cấp máu): AICA cấp máu cho phần bên cầu não dưới, góc cầu - tiểu não và tai trong; sẽ đúng trong hội chứng cầu não bên dưới (Marie-Foix/AICA: điếc tai cùng bên, chóng mặt, liệt mặt ngoại biên cùng bên, thất điều cùng bên, mất đau-nhiệt đối bên, KHÔNG có liệt nửa người rõ)."
     },
     {
       "id": "q_154",
@@ -2929,17 +2995,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 154 (Phần III). [Mục 17] Câu này mình định hướng là tổn thương cuống não nên mình chọn\nđộng mạch tiểu não trên cấp máu cho phần trên cuống não.\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "q": "Câu 154 (Phần III). Nếu một bệnh nhân thực sự bị nhồi máu phần bụng cuống não (hội chứng Weber: liệt dây thần kinh III cùng bên và liệt nửa người đối bên), động mạch nào sau đây chịu trách nhiệm cấp máu trực tiếp cho vùng tổn thương này?",
       "options": [
         "A. Các nhánh xuyên từ động mạch não sau (đoạn P1) và đỉnh động mạch thân nền.",
         "B. Động mạch tiểu não trên (SCA).",
         "C. Động mạch tiểu não trước dưới (AICA).",
-        "D. Động mạch tiểu não sau dưới (PICA).\" Chốt đáp án A (bác bỏ hoàn toàn nhận định sai về động mạch tiểu não trên trong đề gốc)."
+        "D. Động mạch tiểu não sau dưới (PICA)."
       ],
       "correct_idx": 0,
       "ans": "A. Các nhánh xuyên từ động mạch não sau (đoạn P1) và đỉnh động mạch thân nền.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Về giải phẫu cấp máu thân não (ĐHYHN): Phần bụng TRUNG NÃO (cuống đại não - crus cerebri, nơi chứa bó vỏ-tủy và các sợi dây thần kinh III đi qua để thoát ra hố gian cuống) được cấp máu bởi...",
-      "exp": "Về giải phẫu cấp máu thân não (ĐHYHN): Phần bụng TRUNG NÃO (cuống đại não - crus cerebri, nơi chứa bó vỏ-tủy và các sợi dây thần kinh III đi qua để thoát ra hố gian cuống) được cấp máu bởi các nhánh xuyên cạnh đường giữa (nhánh gian cuống) tách ra từ đoạn gần (P1) của ĐỘNG MẠCH NÃO SAU và phần đỉnh ĐỘNG MẠCH THÂN NỀN. Nhận định 'động mạch tiểu não trên cấp máu cho phần trên cuống não gây liệt dây III' là một ngộ nhận giải phẫu.\n\n• Phân tích các phương án khác:\n- Phương án B (Động mạch tiểu não trên - SCA) sai: SCA vòng quanh mặt bên trung não/cầu não trên để cấp máu cho mặt trên tiểu não, nhân răng, cuống tiểu não trên và phần lưng-bên cầu não trên; sẽ đúng nếu bệnh nhân có hội chứng tiểu não trên (thất điều tiểu não cùng bên, rung giật nhãn cầu, hội chứng Horner cùng bên, mất đau-nhiệt đối bên).\n- Phương án C (Động mạch tiểu não trước dưới - AICA) sai: Cấp máu cho vùng bên cầu não dưới và góc cầu - tiểu não (dây VII, VIII); sẽ đúng trong đột quỵ gây điếc đột ngột, chóng mặt, liệt VII ngoại biên cùng bên.\n- Phương án D (Động mạch tiểu não sau dưới - PICA) sai: Cấp máu cho hành não bên và mặt dưới tiểu não; sẽ đúng trong hội chứng Wallenberg.\n\n• Ghi chú hiệu đính:\nĐề gốc ở Mục 17 là đoạn bình luận/giải thích sai của sinh viên nối tiếp Mục 15–16 ('Câu này mình định hướng là tổn thương cuống não nên mình chọn động mạch tiểu não trên cấp máu cho phần trên cuống não'). LƯU Ý HIỆU ĐÍNH KÉP: Suy luận này sai cả 2 vế: (1) Nếu tổn thương cuống não thật (hội chứng Weber: liệt dây III cùng bên + liệt nửa người đối bên) thì mạch máu cấp máu cho phần bụng cuống não là các nhánh xuyên từ ĐỘNG MẠCH NÃO SAU (PCA) hoặc đỉnh động mạch thân nền, KHÔNG phải động mạch tiểu não trên (SCA); (2) Thực tế ca thi gốc là liệt dây VI + VII ở cầu não thấp / rãnh hành-cầu do ĐỘNG MẠCH THÂN NỀN.\nĐể kiểm tra chính xác kiến thức mạch máu cấp máu cuống não mà sinh viên bị nhầm, đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN:\n\"Nếu một bệnh nhân thực sự bị nhồi máu phần bụng cuống não (hội chứng Weber: liệt dây thần kinh III cùng bên và liệt nửa người đối bên), động mạch nào sau đây chịu trách nhiệm cấp máu trực tiếp cho vùng tổn thương này?\nA. Các nhánh xuyên từ động mạch não sau (đoạn P1) và đỉnh động mạch thân nền.\nB. Động mạch tiểu não trên (SCA).\nC. Động mạch tiểu não trước dưới (AICA).\nD. Động mạch tiểu não sau dưới (PICA).\"\nChốt đáp án A (bác bỏ hoàn toàn nhận định sai về động mạch tiểu não trên trong đề gốc).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVề giải phẫu cấp máu thân não (ĐHYHN): Phần bụng TRUNG NÃO (cuống đại não - crus cerebri, nơi chứa bó vỏ-tủy và các sợi dây thần kinh III đi qua để thoát ra hố gian cuống) được cấp máu bởi các nhánh xuyên cạnh đường giữa (nhánh gian cuống) tách ra từ đoạn gần (P1) của ĐỘNG MẠCH NÃO SAU và phần đỉnh ĐỘNG MẠCH THÂN NỀN. Nhận định 'động mạch tiểu não trên cấp máu cho phần trên cuống não gây liệt dây III' là một ngộ nhận giải phẫu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Động mạch tiểu não trên - SCA) sai: SCA vòng quanh mặt bên trung não/cầu não trên để cấp máu cho mặt trên tiểu não, nhân răng, cuống tiểu não trên và phần lưng-bên cầu não trên; sẽ đúng nếu bệnh nhân có hội chứng tiểu não trên (thất điều tiểu não cùng bên, rung giật nhãn cầu, hội chứng Horner cùng bên, mất đau-nhiệt đối bên).\n- Phương án C (Động mạch tiểu não trước dưới - AICA) sai: Cấp máu cho vùng bên cầu não dưới và góc cầu - tiểu não (dây VII, VIII); sẽ đúng trong đột quỵ gây điếc đột ngột, chóng mặt, liệt VII ngoại biên cùng bên.\n- Phương án D (Động mạch tiểu não sau dưới - PICA) sai: Cấp máu cho hành não bên và mặt dưới tiểu não; sẽ đúng trong hội chứng Wallenberg."
     },
     {
       "id": "q_155",
@@ -2947,17 +3013,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 155 (Phần III). [Mục 18] Có case về liệt bảy trung ương, hỏi về dấu hiệu charles bell",
+      "q": "Câu 155 (Phần III). Một bệnh nhân đột quỵ bán cầu não phải có biểu hiện liệt nửa người trái kèm liệt mặt 1/4 dưới bên trái (nhân trung lệch phải, mờ rãnh mũi má trái) nhưng vẫn nhăn trán và nhắm kín mắt trái được. Nhận định nào sau đây ĐÚNG về dấu hiệu Charles Bell ở bệnh nhân này?",
       "options": [
         "A. Dấu hiệu Charles Bell dương tính ở mắt trái.",
         "B. Dấu hiệu Charles Bell âm tính vì đây là liệt dây VII trung ương.",
         "C. Dấu hiệu Charles Bell dương tính ở mắt phải.",
-        "D. Dấu hiệu Charles Bell dương tính ở cả hai mắt.\" Chốt đáp án B."
+        "D. Dấu hiệu Charles Bell dương tính ở cả hai mắt."
       ],
       "correct_idx": 1,
       "ans": "B. Dấu hiệu Charles Bell âm tính vì đây là liệt dây VII trung ương.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu - thần kinh học ĐHYHN: Phần trên của nhân vận động dây VII (chi phối cơ trán và cơ vòng mi ở 1/4 trên mặt) nhận sợi vỏ - nhân từ CẢ HAI BÁN CẦU ĐẠI NÃO, còn phần dưới của nhân...",
-      "exp": "Theo giải phẫu - thần kinh học ĐHYHN: Phần trên của nhân vận động dây VII (chi phối cơ trán và cơ vòng mi ở 1/4 trên mặt) nhận sợi vỏ - nhân từ CẢ HAI BÁN CẦU ĐẠI NÃO, còn phần dưới của nhân (chi phối 1/4 dưới mặt) chỉ nhận sợi từ bán cầu ĐỐI BÊN. Do đó, trong LIỆT DÂY VII TRUNG ƯƠNG (tổn thương trên nhân dây VII), 1/4 trên mặt được bù trừ bởi bán cầu lành nên bệnh nhân vẫn nhăn trán và nhắm kín mắt được -> dấu hiệu Charles Bell ÂM TÍNH (-). Dấu hiệu Charles Bell dương tính (nhắm mắt không kín, nhãn cầu xoay lên trên và ra ngoài lộ củng mạc trắng) CHỈ gặp trong liệt dây VII NGOẠI BIÊN.\n\n• Phân tích các phương án khác:\n- Phương án A (Charles Bell dương tính mắt trái) sai: Sẽ đúng nếu bệnh nhân bị LIỆT DÂY VII NGOẠI BIÊN bên trái (tổn thương tại nhân cầu não hoặc dọc đường đi dây VII trái, gây liệt toàn bộ nửa mặt trái, mất nếp nhăn trán trái).\n- Phương án C (Charles Bell dương tính mắt phải) sai: Sẽ đúng nếu bệnh nhân bị liệt dây VII ngoại biên bên phải (ví dụ liệt mặt lạnh Bell's palsy bên phải hoặc hội chứng Millard-Gubler phải).\n- Phương án D (Charles Bell dương tính hai mắt) sai: Chỉ có thể gặp trong liệt dây VII ngoại biên hai bên (ví dụ hội chứng Guillain-Barré thể liệt mặt hai bên, bệnh Lyme, sarcoidosis).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Có case về liệt bảy trung ương, hỏi về dấu hiệu charles bell', thiếu câu hỏi và 4 đáp án. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 25, 29 ISSR K117 và ca lâm sàng SVTN trang 11), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Một bệnh nhân đột quỵ bán cầu não phải có biểu hiện liệt nửa người trái kèm liệt mặt 1/4 dưới bên trái (nhân trung lệch phải, mờ rãnh mũi má trái) nhưng vẫn nhăn trán và nhắm kín mắt trái được. Nhận định nào sau đây ĐÚNG về dấu hiệu Charles Bell ở bệnh nhân này?\nA. Dấu hiệu Charles Bell dương tính ở mắt trái.\nB. Dấu hiệu Charles Bell âm tính vì đây là liệt dây VII trung ương.\nC. Dấu hiệu Charles Bell dương tính ở mắt phải.\nD. Dấu hiệu Charles Bell dương tính ở cả hai mắt.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giải phẫu - thần kinh học ĐHYHN: Phần trên của nhân vận động dây VII (chi phối cơ trán và cơ vòng mi ở 1/4 trên mặt) nhận sợi vỏ - nhân từ CẢ HAI BÁN CẦU ĐẠI NÃO, còn phần dưới của nhân (chi phối 1/4 dưới mặt) chỉ nhận sợi từ bán cầu ĐỐI BÊN. Do đó, trong LIỆT DÂY VII TRUNG ƯƠNG (tổn thương trên nhân dây VII), 1/4 trên mặt được bù trừ bởi bán cầu lành nên bệnh nhân vẫn nhăn trán và nhắm kín mắt được -> dấu hiệu Charles Bell ÂM TÍNH (-). Dấu hiệu Charles Bell dương tính (nhắm mắt không kín, nhãn cầu xoay lên trên và ra ngoài lộ củng mạc trắng) CHỈ gặp trong liệt dây VII NGOẠI BIÊN.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Charles Bell dương tính mắt trái) sai: Sẽ đúng nếu bệnh nhân bị LIỆT DÂY VII NGOẠI BIÊN bên trái (tổn thương tại nhân cầu não hoặc dọc đường đi dây VII trái, gây liệt toàn bộ nửa mặt trái, mất nếp nhăn trán trái).\n- Phương án C (Charles Bell dương tính mắt phải) sai: Sẽ đúng nếu bệnh nhân bị liệt dây VII ngoại biên bên phải (ví dụ liệt mặt lạnh Bell's palsy bên phải hoặc hội chứng Millard-Gubler phải).\n- Phương án D (Charles Bell dương tính hai mắt) sai: Chỉ có thể gặp trong liệt dây VII ngoại biên hai bên (ví dụ hội chứng Guillain-Barré thể liệt mặt hai bên, bệnh Lyme, sarcoidosis)."
     },
     {
       "id": "q_156",
@@ -2965,17 +3031,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 156 (Phần III). [Mục 19] Có nhiều case lâm sàng trình bày một hồi thì hỏi cơ bàn đạp do\nthần kinh nào chi phối\n1. VI\n2. VII\n3. V\n4. VIII",
+      "q": "Câu 156 (Phần III). Trong các ca lâm sàng tổn thương dây thần kinh sọ kèm triệu chứng tăng thính lực đau (nghe âm thanh bình thường thấy chói tai), cơ bàn đạp bị liệt do tổn thương dây thần kinh sọ nào sau đây?",
       "options": [
         "A. Dây thần kinh VI.",
         "B. Dây thần kinh VII.",
         "C. Dây thần kinh V.",
-        "D. Dây thần kinh VIII.\" Chốt đáp án B."
+        "D. Dây thần kinh VIII."
       ],
       "correct_idx": 1,
       "ans": "B. Dây thần kinh VII.",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Các dây thần kinh sọ), trên đường đi trong ống thần kinh mặt (cống Fallope) ở xương đá, dây thần kinh VII (thần kinh mặt) tách ra nhánh vận động cho...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Các dây thần kinh sọ), trên đường đi trong ống thần kinh mặt (cống Fallope) ở xương đá, dây thần kinh VII (thần kinh mặt) tách ra nhánh vận động cho CƠ BÀN ĐẠP (stapedius muscle) trong hòm nhĩ. Cơ bàn đạp co lại giúp giảm biên độ rung của xương bàn đạp để bảo vệ tai trong khỏi âm thanh lớn. Khi liệt dây VII ngoại biên ở đoạn trên chỗ tách nhánh cơ bàn đạp, bệnh nhân có dấu hiệu tăng thính lực đau (hyperacusis).\n\n• Phân tích các phương án khác:\n- Phương án A (Dây VI) sai: Dây VI chỉ vận động đơn thuần cho cơ thẳng ngoài của nhãn cầu; sẽ đúng khi đề hỏi liệt vận nhãn ngoài (lác trong).\n- Phương án C (Dây V) sai: Nhánh hàm dưới (V3) của dây V chi phối CƠ CĂNG MÀNG NHĨ (tensor tympani) và các cơ nhai — rất hay bị nhầm với cơ bàn đạp! Sẽ đúng nếu đề hỏi 'cơ căng màng nhĩ do dây thần kinh nào chi phối?'.\n- Phương án D (Dây VIII) sai: Dây tiền đình - ốc tai là dây giác quan thuần túy dẫn truyền thính giác và thăng bằng, không vận động cơ; sẽ đúng khi đề hỏi tổn thương gây điếc tiếp nhận và chóng mặt.\n\n• Ghi chú hiệu đính:\nĐề gốc đã có đủ 4 phương án (1. VI, 2. VII, 3. V, 4. VIII) cho câu hỏi về thần kinh chi phối cơ bàn đạp. Đã chuẩn hóa sang định dạng A, B, C, D theo đúng đề thi S2.8 K117 ĐHYHN (câu 24 ISSR K117):\n\"Trong các ca lâm sàng tổn thương dây thần kinh sọ kèm triệu chứng tăng thính lực đau (nghe âm thanh bình thường thấy chói tai), cơ bàn đạp bị liệt do tổn thương dây thần kinh sọ nào sau đây?\nA. Dây thần kinh VI.\nB. Dây thần kinh VII.\nC. Dây thần kinh V.\nD. Dây thần kinh VIII.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu cấu tạo mô học cơ quan giác quan, tế bào thần kinh đệm và nguồn gốc phôi thai lá phôi theo Giáo trình Mô - Phôi học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Giải phẫu học ĐHYHN (bài Các dây thần kinh sọ), trên đường đi trong ống thần kinh mặt (cống Fallope) ở xương đá, dây thần kinh VII (thần kinh mặt) tách ra nhánh vận động cho CƠ BÀN ĐẠP (stapedius muscle) trong hòm nhĩ. Cơ bàn đạp co lại giúp giảm biên độ rung của xương bàn đạp để bảo vệ tai trong khỏi âm thanh lớn. Khi liệt dây VII ngoại biên ở đoạn trên chỗ tách nhánh cơ bàn đạp, bệnh nhân có dấu hiệu tăng thính lực đau (hyperacusis).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Dây VI) sai: Dây VI chỉ vận động đơn thuần cho cơ thẳng ngoài của nhãn cầu; sẽ đúng khi đề hỏi liệt vận nhãn ngoài (lác trong).\n- Phương án C (Dây V) sai: Nhánh hàm dưới (V3) của dây V chi phối CƠ CĂNG MÀNG NHĨ (tensor tympani) và các cơ nhai — rất hay bị nhầm với cơ bàn đạp! Sẽ đúng nếu đề hỏi 'cơ căng màng nhĩ do dây thần kinh nào chi phối?'.\n- Phương án D (Dây VIII) sai: Dây tiền đình - ốc tai là dây giác quan thuần túy dẫn truyền thính giác và thăng bằng, không vận động cơ; sẽ đúng khi đề hỏi tổn thương gây điếc tiếp nhận và chóng mặt."
     },
     {
       "id": "q_157",
@@ -2983,17 +3049,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 157 (Phần III). [Mục 20] Một người phẫu thuật tuyến giáp xong thì không nói được, hỏi tổn\nthương nhánh của thần kinh nào\n1. X\n2. IX\n3. VIII\n4. …",
+      "q": "Câu 157 (Phần III). Một người bệnh sau phẫu thuật cắt tuyến giáp xuất hiện biến chứng khàn tiếng hoặc không nói được (mất tiếng). Nhiều khả năng phẫu thuật đã làm tổn thương nhánh của dây thần kinh sọ nào sau đây?",
       "options": [
         "A. Dây thần kinh X.",
         "B. Dây thần kinh IX.",
         "C. Dây thần kinh VIII.",
-        "D. Dây thần kinh XII.\" Chốt đáp án A."
+        "D. Dây thần kinh XII."
       ],
       "correct_idx": 0,
       "ans": "A. Dây thần kinh X.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu vùng cổ - đầu mặt cổ ĐHYHN, DÂY THẦN KINH THANH QUẢN QUẶT NGƯỢC (nhánh của DÂY THẦN KINH X - dây lang thang) chạy sát mặt sau thùy bên tuyến giáp trong rãnh khí - thực quản và...",
-      "exp": "Theo giải phẫu vùng cổ - đầu mặt cổ ĐHYHN, DÂY THẦN KINH THANH QUẢN QUẶT NGƯỢC (nhánh của DÂY THẦN KINH X - dây lang thang) chạy sát mặt sau thùy bên tuyến giáp trong rãnh khí - thực quản và bắt chéo rất gần động mạch giáp dưới. Dây này chi phối vận động tất cả các cơ nội tại thanh quản (trừ cơ nhẫn-giáp do nhánh ngoài dây thanh quản trên, cũng thuộc dây X). Do đó, tổn thương dây thanh quản quặt ngược khi phẫu thuật tuyến giáp gây liệt dây thanh âm (1 bên gây khàn tiếng, 2 bên gây mất tiếng và khó thở thanh quản cấp).\n\n• Phân tích các phương án khác:\n- Phương án B (Dây IX - thiệt hầu) sai: Chi phối cảm giác 1/3 sau lưỡi, vùng hầu và vận động cơ trâm-hầu (tham gia phản xạ nôn); sẽ đúng nếu đề hỏi mất phản xạ nôn hoặc mất cảm giác vùng hầu.\n- Phương án C (Dây VIII - tiền đình ốc tai) sai: Đảm nhiệm thính giác và thăng bằng, không liên quan vùng cổ hay phát âm.\n- Phương án D (Dây XII - hạ thiệt) sai: Vận động các cơ lưỡi; sẽ đúng nếu sau phẫu thuật vùng dưới hàm/cổ cao bệnh nhân bị teo và lệch lưỡi sang bên tổn thương khi thè lưỡi.\n\n• Ghi chú hiệu đính:\nĐề gốc khuyết phương án 4 ('4. …'). Đã phục dựng hoàn chỉnh thành câu hỏi trắc nghiệm chuẩn ĐHYHN:\n\"Một người bệnh sau phẫu thuật cắt tuyến giáp xuất hiện biến chứng khàn tiếng hoặc không nói được (mất tiếng). Nhiều khả năng phẫu thuật đã làm tổn thương nhánh của dây thần kinh sọ nào sau đây?\nA. Dây thần kinh X.\nB. Dây thần kinh IX.\nC. Dây thần kinh VIII.\nD. Dây thần kinh XII.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giải phẫu vùng cổ - đầu mặt cổ ĐHYHN, DÂY THẦN KINH THANH QUẢN QUẶT NGƯỢC (nhánh của DÂY THẦN KINH X - dây lang thang) chạy sát mặt sau thùy bên tuyến giáp trong rãnh khí - thực quản và bắt chéo rất gần động mạch giáp dưới. Dây này chi phối vận động tất cả các cơ nội tại thanh quản (trừ cơ nhẫn-giáp do nhánh ngoài dây thanh quản trên, cũng thuộc dây X). Do đó, tổn thương dây thanh quản quặt ngược khi phẫu thuật tuyến giáp gây liệt dây thanh âm (1 bên gây khàn tiếng, 2 bên gây mất tiếng và khó thở thanh quản cấp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Dây IX - thiệt hầu) sai: Chi phối cảm giác 1/3 sau lưỡi, vùng hầu và vận động cơ trâm-hầu (tham gia phản xạ nôn); sẽ đúng nếu đề hỏi mất phản xạ nôn hoặc mất cảm giác vùng hầu.\n- Phương án C (Dây VIII - tiền đình ốc tai) sai: Đảm nhiệm thính giác và thăng bằng, không liên quan vùng cổ hay phát âm.\n- Phương án D (Dây XII - hạ thiệt) sai: Vận động các cơ lưỡi; sẽ đúng nếu sau phẫu thuật vùng dưới hàm/cổ cao bệnh nhân bị teo và lệch lưỡi sang bên tổn thương khi thè lưỡi."
     },
     {
       "id": "q_158",
@@ -3001,17 +3067,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 158 (Phần III). [Mục 21] Có case lâm sàng có một câu là một người bị lác ngoài bên trái,\nhỏi tổn tổn thương dây nào\n1. VI\n2. III\n3. IV\n4. …\nVai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh",
+      "q": "Câu 158 (Phần III). Trong một ca lâm sàng thần kinh, bệnh nhân có biểu hiện lác ngoài (nhãn cầu lệch ra phía ngoài, không đưa được vào trong) ở mắt trái. Bệnh nhân bị tổn thương dây thần kinh sọ nào sau đây?",
       "options": [
         "A. Dây thần kinh VI trái.",
         "B. Dây thần kinh III trái.",
         "C. Dây thần kinh IV trái.",
-        "D. Dây thần kinh II trái.\" Chốt đáp án B."
+        "D. Dây thần kinh II trái."
       ],
       "correct_idx": 1,
       "ans": "B. Dây thần kinh III trái.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giải phẫu các cơ vận nhãn (ĐHYHN), DÂY THẦN KINH III (vận nhãn chung) chi phối cơ thẳng trong (đưa mắt vào trong), cơ thẳng trên, cơ thẳng dưới, cơ chéo dưới, cơ nâng mi trên và sợi phó...",
-      "exp": "Theo giải phẫu các cơ vận nhãn (ĐHYHN), DÂY THẦN KINH III (vận nhãn chung) chi phối cơ thẳng trong (đưa mắt vào trong), cơ thẳng trên, cơ thẳng dưới, cơ chéo dưới, cơ nâng mi trên và sợi phó giao cảm co đồng tử. Khi liệt dây III trái, cơ thẳng trong bị liệt hoàn toàn nên cơ thẳng ngoài (vẫn còn nguyên vẹn do dây VI chi phối) kéo nhãn cầu lệch hẳn ra ngoài -> gây LÁC NGOÀI (thường kèm sụp mi và giãn đồng tử).\n\n• Phân tích các phương án khác:\n- Phương án A (Dây VI trái) sai — rất dễ nhầm: Dây VI chi phối cơ thẳng ngoài (đưa mắt ra ngoài). Khi liệt dây VI, mắt không liếc ra ngoài được và bị cơ thẳng trong kéo vào trong -> gây LÁC TRONG (esotropia). Sẽ đúng nếu đề mô tả 'lác trong bên trái' hoặc 'không liếc được mắt trái ra ngoài'.\n- Phương án C (Dây IV trái - ròng rọc) sai: Chi phối cơ chéo trên (đưa mắt xuống dưới và vào trong); tổn thương gây nhìn đôi khi nhìn xuống (đi cầu thang, đọc sách), bệnh nhân thường nghiêng đầu sang bên lành để bù trừ.\n- Phương án D (Dây II trái - thị giác) sai: Là dây dẫn truyền thị lực, tổn thương gây giảm/mất thị lực mắt trái và mất phản xạ đồng tử trực tiếp, không gây liệt cơ vận nhãn.\n\n• Ghi chú hiệu đính:\nĐề gốc khuyết phương án 4 ('4. …') và cần chú ý phân biệt chính xác giữa 'lác ngoài' và 'lác trong'. Đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Trong một ca lâm sàng thần kinh, bệnh nhân có biểu hiện lác ngoài (nhãn cầu lệch ra phía ngoài, không đưa được vào trong) ở mắt trái. Bệnh nhân bị tổn thương dây thần kinh sọ nào sau đây?\nA. Dây thần kinh VI trái.\nB. Dây thần kinh III trái.\nC. Dây thần kinh IV trái.\nD. Dây thần kinh II trái.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giải phẫu các cơ vận nhãn (ĐHYHN), DÂY THẦN KINH III (vận nhãn chung) chi phối cơ thẳng trong (đưa mắt vào trong), cơ thẳng trên, cơ thẳng dưới, cơ chéo dưới, cơ nâng mi trên và sợi phó giao cảm co đồng tử. Khi liệt dây III trái, cơ thẳng trong bị liệt hoàn toàn nên cơ thẳng ngoài (vẫn còn nguyên vẹn do dây VI chi phối) kéo nhãn cầu lệch hẳn ra ngoài -> gây LÁC NGOÀI (thường kèm sụp mi và giãn đồng tử).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Dây VI trái) sai — rất dễ nhầm: Dây VI chi phối cơ thẳng ngoài (đưa mắt ra ngoài). Khi liệt dây VI, mắt không liếc ra ngoài được và bị cơ thẳng trong kéo vào trong -> gây LÁC TRONG (esotropia). Sẽ đúng nếu đề mô tả 'lác trong bên trái' hoặc 'không liếc được mắt trái ra ngoài'.\n- Phương án C (Dây IV trái - ròng rọc) sai: Chi phối cơ chéo trên (đưa mắt xuống dưới và vào trong); tổn thương gây nhìn đôi khi nhìn xuống (đi cầu thang, đọc sách), bệnh nhân thường nghiêng đầu sang bên lành để bù trừ.\n- Phương án D (Dây II trái - thị giác) sai: Là dây dẫn truyền thị lực, tổn thương gây giảm/mất thị lực mắt trái và mất phản xạ đồng tử trực tiếp, không gây liệt cơ vận nhãn."
     },
     {
       "id": "q_159",
@@ -3019,17 +3085,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 159 (Phần III). [Mục 22] Hỏi về MS nha\nHàng rào máu não, máu – dịch não tuỷ và sinh lý dịch não tuỷ",
+      "q": "Câu 159 (Phần III). Cơ chế bệnh sinh miễn dịch của bệnh đa xơ cứng rải rác (MS) bao gồm các quá trình sau đây, TRỪ:",
       "options": [
         "A. Tăng tính thấm hàng rào máu não, cho phép tế bào miễn dịch xâm nhập vào hệ thần kinh trung ương.",
         "B. Hoạt hóa tế bào lympho T tự phản ứng và sản xuất các cytokine, chemokine gây viêm.",
         "C. Phá hủy một phần hoặc hoàn toàn các bao myelin bao quanh sợi trục trong hệ thần kinh trung ương.",
-        "D. Tạo tự kháng thể gắn cạnh tranh trực tiếp với thụ thể Acetylcholine tại bản vận động cơ.\" Chốt đáp án D."
+        "D. Tạo tự kháng thể gắn cạnh tranh trực tiếp với thụ thể Acetylcholine tại bản vận động cơ."
       ],
       "correct_idx": 3,
-      "ans": "D. Tạo tự kháng thể gắn cạnh tranh trực tiếp với thụ thể Acetylcholine tại bản vận động cơ.\" Chốt đáp án D.",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN): Bệnh đa xơ cứng rải rác (MS) là bệnh tự miễn qua trung gian tế bào (chủ yếu lympho T CD4+ Th1/Th17 và CD8+)....",
-      "exp": "Theo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN): Bệnh đa xơ cứng rải rác (MS) là bệnh tự miễn qua trung gian tế bào (chủ yếu lympho T CD4+ Th1/Th17 và CD8+). Các tế bào T hoạt hóa vượt qua hàng rào máu não bị tăng tính thấm, tiết cytokine/chemokine viêm huy động đại thực bào và vi bào đệm tấn công phá hủy bao myelin (một phần hoặc hoàn toàn) của tế bào ít nhánh trong hệ thần kinh trung ương. Cơ chế 'tạo tự kháng thể kháng thụ thể Acetylcholine tại bản vận động cơ' KHÔNG thuộc bệnh MS mà là cơ chế của bệnh NHƯỢC CƠ (Myasthenia Gravis).\n\n• Phân tích các phương án khác:\n- Phương án A (Đúng về MS nên không chọn): Phá vỡ/tăng tính thấm hàng rào máu não là bước khởi đầu quan trọng giúp lympho T và đại thực bào xâm nhập tạo mảng mất myelin; sẽ đúng nếu đề hỏi chọn ý đúng về cơ chế MS.\n- Phương án B (Đúng về MS nên không chọn): Hoạt hóa lympho T và giải phóng cytokine tiền viêm (IFN-gamma, TNF-alpha, IL-17) là trục trung tâm của đáp ứng miễn dịch trong MS.\n- Phương án C (Đúng về MS nên không chọn): Hậu quả mô bệnh học đặc trưng của MS là các mảng khử myelin (mất một phần hoặc hoàn toàn) rải rác theo không gian và thời gian trong chất trắng TKTƯ.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về cơ chế bệnh sinh của bệnh NHƯỢC CƠ (Myasthenia Gravis).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về MS nha' dưới mục Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 40 ISSR K117 & SVTN trang 12 về cơ chế bệnh sinh miễn dịch của MS), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Cơ chế bệnh sinh miễn dịch của bệnh đa xơ cứng rải rác (MS) bao gồm các quá trình sau đây, TRỪ:\nA. Tăng tính thấm hàng rào máu não, cho phép tế bào miễn dịch xâm nhập vào hệ thần kinh trung ương.\nB. Hoạt hóa tế bào lympho T tự phản ứng và sản xuất các cytokine, chemokine gây viêm.\nC. Phá hủy một phần hoặc hoàn toàn các bao myelin bao quanh sợi trục trong hệ thần kinh trung ương.\nD. Tạo tự kháng thể gắn cạnh tranh trực tiếp với thụ thể Acetylcholine tại bản vận động cơ.\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Tạo tự kháng thể gắn cạnh tranh trực tiếp với thụ thể Acetylcholine tại bản vận động cơ.",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh (ĐHYHN): Bệnh đa xơ cứng rải rác (MS) là bệnh tự miễn qua trung gian tế bào (chủ yếu lympho T CD4+ Th1/Th17 và CD8+). Các tế bào T hoạt hóa vượt qua hàng rào máu não bị tăng tính thấm, tiết cytokine/chemokine viêm huy động đại thực bào và vi bào đệm tấn công phá hủy bao myelin (một phần hoặc hoàn toàn) của tế bào ít nhánh trong hệ thần kinh trung ương. Cơ chế 'tạo tự kháng thể kháng thụ thể Acetylcholine tại bản vận động cơ' KHÔNG thuộc bệnh MS mà là cơ chế của bệnh NHƯỢC CƠ (Myasthenia Gravis).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Đúng về MS nên không chọn): Phá vỡ/tăng tính thấm hàng rào máu não là bước khởi đầu quan trọng giúp lympho T và đại thực bào xâm nhập tạo mảng mất myelin; sẽ đúng nếu đề hỏi chọn ý đúng về cơ chế MS.\n- Phương án B (Đúng về MS nên không chọn): Hoạt hóa lympho T và giải phóng cytokine tiền viêm (IFN-gamma, TNF-alpha, IL-17) là trục trung tâm của đáp ứng miễn dịch trong MS.\n- Phương án C (Đúng về MS nên không chọn): Hậu quả mô bệnh học đặc trưng của MS là các mảng khử myelin (mất một phần hoặc hoàn toàn) rải rác theo không gian và thời gian trong chất trắng TKTƯ.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về cơ chế bệnh sinh của bệnh NHƯỢC CƠ (Myasthenia Gravis)."
     },
     {
       "id": "q_160",
@@ -3037,17 +3103,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 160 (Phần III). [Mục 23] Hỏi về thành phần của dịch não tuỷ\n1. Có protein cao hơn huyết tương, chọn ý đúng\n2. Có glucose cao hơn huyết tương\n3. …",
+      "q": "Câu 160 (Phần III). So với huyết tương bình thường, nhận định nào sau đây ĐÚNG về thành phần của dịch não tủy?",
       "options": [
         "A. Có nồng độ protein cao hơn huyết tương.",
         "B. Có nồng độ glucose cao hơn huyết tương.",
         "C. Có nồng độ protein thấp hơn rất nhiều và nồng độ glucose thấp hơn huyết tương (bằng khoảng 50–70% huyết tương).",
-        "D. Có nồng độ ion K+ và Ca2+ cao hơn huyết tương.\" Chốt đáp án C."
+        "D. Có nồng độ ion K+ và Ca2+ cao hơn huyết tương."
       ],
       "correct_idx": 2,
       "ans": "C. Có nồng độ protein thấp hơn rất nhiều và nồng độ glucose thấp hơn huyết tương (bằng khoảng 50–70% huyết tương).",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Sinh lý học ĐHYHN (bài Hàng rào máu não và sinh lý dịch não tủy): Dịch não tủy được bài tiết chủ yếu bởi đám rối mạch mạc (qua vận chuyển tích cực) nên có thành phần ổn định...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Hàng rào máu não và sinh lý dịch não tủy): Dịch não tủy được bài tiết chủ yếu bởi đám rối mạch mạc (qua vận chuyển tích cực) nên có thành phần ổn định khác biệt rõ rệt với huyết tương: Protein rất thấp (~15–45 mg/dL, chưa tới 1% so với huyết tương do hàng rào máu - dịch não tủy ngăn đại phân tử), Glucose thấp hơn huyết tương (~50–70%, khoảng 50–80 mg/dL). Về điện giải: nồng độ Cl- cao hơn (~15%) và Mg2+ cao hơn huyết tương, Na+ xấp xỉ/hơi cao hơn, còn K+ (~40% thấp hơn) và Ca2+ (~50% thấp hơn) thấp hơn huyết tương; áp suất thẩm thấu tương đương huyết tương.\n\n• Phân tích các phương án khác:\n- Phương án A sai: Protein trong dịch não tủy cực kỳ thấp (0,15–0,45 g/L so với 60–80 g/L ở huyết tương); protein dịch não tủy chỉ tăng trong bệnh lý (viêm màng não, hội chứng Guillain-Barré, u tủy) nhưng vẫn hiếm khi vượt protein huyết tương.\n- Phương án B sai: Glucose dịch não tủy luôn thấp hơn glucose máu (tỷ lệ DNT/máu bình thường ~0,6); nếu giảm sâu (<40% đường máu) gợi ý viêm màng não mủ hoặc lao.\n- Phương án D sai: Nồng độ K+ và Ca2+ trong dịch não tủy THẤP hơn huyết tương để duy trì ngưỡng kích thích ổn định của nơron; sẽ đúng nếu đổi thành 'nồng độ Cl- và Mg2+ cao hơn huyết tương'.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết phương án 3, 4 và ghi lẫn cụm 'chọn ý đúng' vào cuối ý 1. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn Sinh lý dịch não tủy ĐHYHN:\n\"So với huyết tương bình thường, nhận định nào sau đây ĐÚNG về thành phần của dịch não tủy?\nA. Có nồng độ protein cao hơn huyết tương.\nB. Có nồng độ glucose cao hơn huyết tương.\nC. Có nồng độ protein thấp hơn rất nhiều và nồng độ glucose thấp hơn huyết tương (bằng khoảng 50–70% huyết tương).\nD. Có nồng độ ion K+ và Ca2+ cao hơn huyết tương.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu căn nguyên vi sinh/ký sinh trùng theo đường lây - lứa tuổi, thành phần dịch não tủy và chuyển hóa hóa sinh thần kinh theo Giáo trình ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh lý học ĐHYHN (bài Hàng rào máu não và sinh lý dịch não tủy): Dịch não tủy được bài tiết chủ yếu bởi đám rối mạch mạc (qua vận chuyển tích cực) nên có thành phần ổn định khác biệt rõ rệt với huyết tương: Protein rất thấp (~15–45 mg/dL, chưa tới 1% so với huyết tương do hàng rào máu - dịch não tủy ngăn đại phân tử), Glucose thấp hơn huyết tương (~50–70%, khoảng 50–80 mg/dL). Về điện giải: nồng độ Cl- cao hơn (~15%) và Mg2+ cao hơn huyết tương, Na+ xấp xỉ/hơi cao hơn, còn K+ (~40% thấp hơn) và Ca2+ (~50% thấp hơn) thấp hơn huyết tương; áp suất thẩm thấu tương đương huyết tương.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A sai: Protein trong dịch não tủy cực kỳ thấp (0,15–0,45 g/L so với 60–80 g/L ở huyết tương); protein dịch não tủy chỉ tăng trong bệnh lý (viêm màng não, hội chứng Guillain-Barré, u tủy) nhưng vẫn hiếm khi vượt protein huyết tương.\n- Phương án B sai: Glucose dịch não tủy luôn thấp hơn glucose máu (tỷ lệ DNT/máu bình thường ~0,6); nếu giảm sâu (<40% đường máu) gợi ý viêm màng não mủ hoặc lao.\n- Phương án D sai: Nồng độ K+ và Ca2+ trong dịch não tủy THẤP hơn huyết tương để duy trì ngưỡng kích thích ổn định của nơron; sẽ đúng nếu đổi thành 'nồng độ Cl- và Mg2+ cao hơn huyết tương'."
     },
     {
       "id": "q_161",
@@ -3055,17 +3121,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 161 (Phần III). [Mục 24] Hỏi về phù não thì truyền thuốc gì để điều trị\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội\n1. Mannitol\n2. Glucose\n3. …\nCác VSV gây nhiễm trùng hệ thần kinh trung ương (vi khuẩn, virus, vi\nnấm, ký sinh trùng)",
+      "q": "Câu 161 (Phần III). Trong cấp cứu phù não và tăng áp lực nội sọ cấp tính, thuốc nào sau đây thường được truyền tĩnh mạch để làm giảm nhanh thể tích nước trong nhu mô não?",
       "options": [
         "A. Dung dịch Mannitol ưu trương (20%).",
         "B. Dung dịch Glucose đẳng trương (5%).",
         "C. Dung dịch Ringer Lactate.",
-        "D. Dung dịch Natri clorua nhược trương (0,45%).\" Chốt đáp án A."
+        "D. Dung dịch Natri clorua nhược trương (0,45%)."
       ],
       "correct_idx": 0,
       "ans": "A. Dung dịch Mannitol ưu trương (20%).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Hàng rào máu não - Dịch não tủy và Hồi sức thần kinh ĐHYHN: MANNITOL (dung dịch ưu trương 20%) là thuốc lợi niệu thẩm thấu đầu tay trong điều trị phù não cấp. Do phân tử...",
-      "exp": "Theo bài giảng Hàng rào máu não - Dịch não tủy và Hồi sức thần kinh ĐHYHN: MANNITOL (dung dịch ưu trương 20%) là thuốc lợi niệu thẩm thấu đầu tay trong điều trị phù não cấp. Do phân tử Mannitol không qua được hàng rào máu não nguyên vẹn, việc truyền tĩnh mạch làm tăng nhanh áp suất thẩm thấu huyết tương, tạo gradient thẩm thấu kéo nước từ mô kẽ não vào lòng mạch, qua đó làm giảm nhanh thể tích não và hạ áp lực nội sọ (bên cạnh đó có thể dùng NaCl ưu trương 3%).\n\n• Phân tích các phương án khác:\n- Phương án B (Glucose 5%) sai: CHỐNG CHỈ ĐỊNH trong phù não vì sau khi glucose được tế bào chuyển hóa, lượng nước tự do còn lại làm giảm áp suất thẩm thấu máu, khiến nước khuếch tán ngược vào nhu mô não và làm nặng thêm tình trạng phù não.\n- Phương án C (Ringer Lactate) sai: Có áp suất thẩm thấu hơi nhược trương (~273 mOsm/L so với huyết tương ~290 mOsm/L), không có tác dụng kéo nước khỏi nhu mô não và có thể làm tăng phù não nếu truyền nhiều.\n- Phương án D (NaCl 0,45% nhược trương) sai: Làm giảm mạnh áp suất thẩm thấu huyết tương, gây phù não nặng thêm; chỉ có dung dịch NaCl ƯU TRƯƠNG (3% hoặc 10%) mới dùng để chống phù não.\n\n• Ghi chú hiệu đính:\nĐề gốc khuyết phương án 3, 4 ('3. …'). Đã phục dựng đầy đủ 4 phương án chuẩn ĐHYHN về điều trị phù não:\n\"Trong cấp cứu phù não và tăng áp lực nội sọ cấp tính, thuốc nào sau đây thường được truyền tĩnh mạch để làm giảm nhanh thể tích nước trong nhu mô não?\nA. Dung dịch Mannitol ưu trương (20%).\nB. Dung dịch Glucose đẳng trương (5%).\nC. Dung dịch Ringer Lactate.\nD. Dung dịch Natri clorua nhược trương (0,45%).\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Hàng rào máu não - Dịch não tủy và Hồi sức thần kinh ĐHYHN: MANNITOL (dung dịch ưu trương 20%) là thuốc lợi niệu thẩm thấu đầu tay trong điều trị phù não cấp. Do phân tử Mannitol không qua được hàng rào máu não nguyên vẹn, việc truyền tĩnh mạch làm tăng nhanh áp suất thẩm thấu huyết tương, tạo gradient thẩm thấu kéo nước từ mô kẽ não vào lòng mạch, qua đó làm giảm nhanh thể tích não và hạ áp lực nội sọ (bên cạnh đó có thể dùng NaCl ưu trương 3%).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Glucose 5%) sai: CHỐNG CHỈ ĐỊNH trong phù não vì sau khi glucose được tế bào chuyển hóa, lượng nước tự do còn lại làm giảm áp suất thẩm thấu máu, khiến nước khuếch tán ngược vào nhu mô não và làm nặng thêm tình trạng phù não.\n- Phương án C (Ringer Lactate) sai: Có áp suất thẩm thấu hơi nhược trương (~273 mOsm/L so với huyết tương ~290 mOsm/L), không có tác dụng kéo nước khỏi nhu mô não và có thể làm tăng phù não nếu truyền nhiều.\n- Phương án D (NaCl 0,45% nhược trương) sai: Làm giảm mạnh áp suất thẩm thấu huyết tương, gây phù não nặng thêm; chỉ có dung dịch NaCl ƯU TRƯƠNG (3% hoặc 10%) mới dùng để chống phù não."
     },
     {
       "id": "q_162",
@@ -3073,17 +3139,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 162 (Phần III). [Mục 25] Một case lâm sàng hỏi về viêm não màng não do viêm tai giữa rồi\nlây lan lên, hỏi tác nhân\n1. Haemophilus influenzae\n2. Varicella zoster\n3. …",
+      "q": "Câu 162 (Phần III). Một bệnh nhân bị viêm tai giữa mủ cấp tính không điều trị triệt để, sau đó biến chứng lây lan kế cận lên gây viêm màng não mủ. Căn nguyên vi sinh vật nào sau đây thường gặp nhất?",
       "options": [
         "A. Haemophilus influenzae.",
         "B. Varicella zoster virus.",
         "C. Streptococcus pneumoniae.",
-        "D. Neisseria meningitidis.\" Chốt đáp án C (đồng thời giải thích tường tận khi nào chọn A hoặc B)."
+        "D. Neisseria meningitidis."
       ],
       "correct_idx": 2,
       "ans": "C. Streptococcus pneumoniae.",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Vi sinh y học & Truyền nhiễm ĐHYHN: STREPTOCOCCUS PNEUMONIAE (phế cầu khuẩn) là căn nguyên vi khuẩn hàng đầu gây viêm tai giữa cấp, viêm xoang và là tác nhân phổ biến nhất gây...",
-      "exp": "Theo giáo trình Vi sinh y học & Truyền nhiễm ĐHYHN: STREPTOCOCCUS PNEUMONIAE (phế cầu khuẩn) là căn nguyên vi khuẩn hàng đầu gây viêm tai giữa cấp, viêm xoang và là tác nhân phổ biến nhất gây VIÊM MÀNG NÃO MỦ thứ phát do lây lan trực tiếp theo đường kế cận từ ổ nhiễm trùng tai giữa/xương chũm/xoang cạnh mũi lên màng não (ở cả người lớn và trẻ em sau khi tiêm vaccine Hib rộng rãi).\n\n• Phân tích các phương án khác:\n- Phương án A (Haemophilus influenzae) sai (ít gặp hơn phế cầu ở quần thể chung hiện nay): Cũng có thể gây viêm tai giữa và viêm màng não kế cận, đặc biệt ở TRẺ NHỎ < 5 tuổi chưa tiêm phòng vaccine Hib; sẽ là đáp án đúng nếu đề không có S. pneumoniae hoặc nhấn mạnh trẻ nhỏ chưa tiêm phòng Hib có trực khuẩn Gram âm nhỏ đa hình thái.\n- Phương án B (Varicella zoster virus) sai cho viêm màng não mủ từ viêm tai giữa: VZV là căn nguyên gây HỘI CHỨNG RAMSAY HUNT (đau tai dữ dội, mụn nước ở vành tai/ống tai ngoài, liệt VII ngoại biên, đôi khi kèm viêm màng não nước trong); sẽ đúng nếu ca bệnh mô tả hội chứng Ramsay Hunt (như câu 47 đề K119).\n- Phương án D (Neisseria meningitidis - não mô cầu) sai: Lây chủ yếu qua đường hô hấp/máu gây dịch viêm màng não mủ kèm ban xuất huyết hoại tử hình sao, hiếm khi thứ phát sau viêm tai giữa.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết phương án 3, 4 và cần phân biệt rõ 2 bệnh cảnh liên quan đến tai giữa trong ngân hàng đề S2.8 ĐHYHN: (1) Viêm màng não mủ lây lan kế cận từ viêm tai giữa -> căn nguyên hàng đầu là Streptococcus pneumoniae (tiếp theo là H. influenzae); (2) Hội chứng Ramsay Hunt (đau tai + mụn nước ống tai + liệt mặt ngoại biên, như câu 47 K119 ISSR) -> Varicella Zoster Virus. Bám sát đúng đề gốc ('viêm não màng não do viêm tai giữa rồi lây lan lên'), đã phục dựng đầy đủ 4 phương án:\n\"Một bệnh nhân bị viêm tai giữa mủ cấp tính không điều trị triệt để, sau đó biến chứng lây lan kế cận lên gây viêm màng não mủ. Căn nguyên vi sinh vật nào sau đây thường gặp nhất?\nA. Haemophilus influenzae.\nB. Varicella zoster virus.\nC. Streptococcus pneumoniae.\nD. Neisseria meningitidis.\"\nChốt đáp án C (đồng thời giải thích tường tận khi nào chọn A hoặc B).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu căn nguyên vi sinh/ký sinh trùng theo đường lây - lứa tuổi, thành phần dịch não tủy và chuyển hóa hóa sinh thần kinh theo Giáo trình ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Vi sinh y học & Truyền nhiễm ĐHYHN: STREPTOCOCCUS PNEUMONIAE (phế cầu khuẩn) là căn nguyên vi khuẩn hàng đầu gây viêm tai giữa cấp, viêm xoang và là tác nhân phổ biến nhất gây VIÊM MÀNG NÃO MỦ thứ phát do lây lan trực tiếp theo đường kế cận từ ổ nhiễm trùng tai giữa/xương chũm/xoang cạnh mũi lên màng não (ở cả người lớn và trẻ em sau khi tiêm vaccine Hib rộng rãi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Haemophilus influenzae) sai (ít gặp hơn phế cầu ở quần thể chung hiện nay): Cũng có thể gây viêm tai giữa và viêm màng não kế cận, đặc biệt ở TRẺ NHỎ < 5 tuổi chưa tiêm phòng vaccine Hib; sẽ là đáp án đúng nếu đề không có S. pneumoniae hoặc nhấn mạnh trẻ nhỏ chưa tiêm phòng Hib có trực khuẩn Gram âm nhỏ đa hình thái.\n- Phương án B (Varicella zoster virus) sai cho viêm màng não mủ từ viêm tai giữa: VZV là căn nguyên gây HỘI CHỨNG RAMSAY HUNT (đau tai dữ dội, mụn nước ở vành tai/ống tai ngoài, liệt VII ngoại biên, đôi khi kèm viêm màng não nước trong); sẽ đúng nếu ca bệnh mô tả hội chứng Ramsay Hunt (như câu 47 đề K119).\n- Phương án D (Neisseria meningitidis - não mô cầu) sai: Lây chủ yếu qua đường hô hấp/máu gây dịch viêm màng não mủ kèm ban xuất huyết hoại tử hình sao, hiếm khi thứ phát sau viêm tai giữa."
     },
     {
       "id": "q_163",
@@ -3091,17 +3157,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 163 (Phần III). [Mục 26] Một em bé bị sốt co giật, điều trị kháng sinh không đáp ứng, xét\nnghiệm cần làm với em này là gì\n1. Công thức bạch cầu\n2. …",
+      "q": "Câu 163 (Phần III). Một bệnh nhi vào viện vì sốt cao kéo dài 5 ngày kèm co giật và dấu hiệu màng não, đã được điều trị kháng sinh nhưng không đáp ứng. Trong các xét nghiệm máu ban đầu sau đây, xét nghiệm nào cần làm ĐẦU TIÊN để định hướng căn nguyên?",
       "options": [
         "A. Công thức bạch cầu (tổng phân tích tế bào máu ngoại vi).",
         "B. Xét nghiệm sinh hóa máu thường quy (ure, creatinin, men gan).",
         "C. Điện giải đồ máu.",
-        "D. Định lượng đường máu tĩnh mạch.\" Chốt đáp án A."
+        "D. Định lượng đường máu tĩnh mạch."
       ],
       "correct_idx": 0,
       "ans": "A. Công thức bạch cầu (tổng phân tích tế bào máu ngoại vi).",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Khi bệnh nhi có hội chứng màng não/viêm não nhưng KHÔNG ĐÁP ỨNG VỚI KHÁNG SINH, cần nghĩ ngay đến các căn nguyên không phải vi khuẩn thông thường như KÝ SINH TRÙNG (ấu trùng giun lươn não...",
-      "exp": "Khi bệnh nhi có hội chứng màng não/viêm não nhưng KHÔNG ĐÁP ỨNG VỚI KHÁNG SINH, cần nghĩ ngay đến các căn nguyên không phải vi khuẩn thông thường như KÝ SINH TRÙNG (ấu trùng giun lươn não Angiostrongylus cantonensis, giun đũa chó Toxocara, sán dây lợn) hoặc VIRUS (viêm não Nhật Bản, HSV). Làm CÔNG THỨC BẠCH CẦU đầu tiên là xét nghiệm cơ bản, nhanh chóng giúp phát hiện dấu hiệu định hướng cực kỳ quan trọng: tăng tỷ lệ bạch cầu ái toan (gợi ý mạnh ký sinh trùng) hoặc tăng bạch cầu lympho/bạch cầu không tăng cao (gợi ý virus), khác với tăng bạch cầu đa nhân trung tính trong nhiễm vi khuẩn sinh mủ.\n\n• Phân tích các phương án khác:\n- Phương án B (Sinh hóa máu thường quy) sai: Chỉ giúp đánh giá chức năng gan, thận hỗ trợ theo dõi điều trị, không giúp phân biệt trực tiếp nhóm căn nguyên vi khuẩn, virus hay ký sinh trùng.\n- Phương án C (Điện giải đồ) sai: Giúp tầm soát hạ natri máu hoặc rối loạn điện giải gây co giật, nhưng không định hướng căn nguyên nhiễm trùng thần kinh trung ương.\n- Phương án D (Đường máu tĩnh mạch) sai: Cần làm song song khi chọc dịch não tủy để so sánh tỷ lệ glucose DNT/máu, nhưng đơn độc đường máu không định hướng được căn nguyên không đáp ứng kháng sinh.\n\n• Ghi chú hiệu đính:\nĐề gốc là câu 1 trong chùm ca bệnh trẻ sốt co giật không đáp ứng kháng sinh, bị khuyết phương án 2, 3, 4. Đối chiếu với đề thi S2.8 K117/K119 ĐHYHN (câu 50.1 K119 ISSR và SVTN trang 11), đã phục dựng đầy đủ 4 phương án:\n\"Một bệnh nhi vào viện vì sốt cao kéo dài 5 ngày kèm co giật và dấu hiệu màng não, đã được điều trị kháng sinh nhưng không đáp ứng. Trong các xét nghiệm máu ban đầu sau đây, xét nghiệm nào cần làm ĐẦU TIÊN để định hướng căn nguyên?\nA. Công thức bạch cầu (tổng phân tích tế bào máu ngoại vi).\nB. Xét nghiệm sinh hóa máu thường quy (ure, creatinin, men gan).\nC. Điện giải đồ máu.\nD. Định lượng đường máu tĩnh mạch.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu căn nguyên vi sinh/ký sinh trùng theo đường lây - lứa tuổi, thành phần dịch não tủy và chuyển hóa hóa sinh thần kinh theo Giáo trình ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi bệnh nhi có hội chứng màng não/viêm não nhưng KHÔNG ĐÁP ỨNG VỚI KHÁNG SINH, cần nghĩ ngay đến các căn nguyên không phải vi khuẩn thông thường như KÝ SINH TRÙNG (ấu trùng giun lươn não Angiostrongylus cantonensis, giun đũa chó Toxocara, sán dây lợn) hoặc VIRUS (viêm não Nhật Bản, HSV). Làm CÔNG THỨC BẠCH CẦU đầu tiên là xét nghiệm cơ bản, nhanh chóng giúp phát hiện dấu hiệu định hướng cực kỳ quan trọng: tăng tỷ lệ bạch cầu ái toan (gợi ý mạnh ký sinh trùng) hoặc tăng bạch cầu lympho/bạch cầu không tăng cao (gợi ý virus), khác với tăng bạch cầu đa nhân trung tính trong nhiễm vi khuẩn sinh mủ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Sinh hóa máu thường quy) sai: Chỉ giúp đánh giá chức năng gan, thận hỗ trợ theo dõi điều trị, không giúp phân biệt trực tiếp nhóm căn nguyên vi khuẩn, virus hay ký sinh trùng.\n- Phương án C (Điện giải đồ) sai: Giúp tầm soát hạ natri máu hoặc rối loạn điện giải gây co giật, nhưng không định hướng căn nguyên nhiễm trùng thần kinh trung ương.\n- Phương án D (Đường máu tĩnh mạch) sai: Cần làm song song khi chọc dịch não tủy để so sánh tỷ lệ glucose DNT/máu, nhưng đơn độc đường máu không định hướng được căn nguyên không đáp ứng kháng sinh."
     },
     {
       "id": "q_164",
@@ -3109,17 +3175,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 164 (Phần III). [Mục 27] Vẫn em bé này, xét nghiệm nào cần làm để chẩn đoán bệnh\n1. ELISA\n2. Xét nghiệm kháng thể gì đó\n3. Chẩn đoán hình ảnh",
+      "q": "Câu 164 (Phần III). Một bệnh nhi sốt cao 5 ngày kèm co giật và hội chứng màng não, điều trị kháng sinh không đáp ứng, công thức máu gợi ý căn nguyên virus hoặc ký sinh trùng. Xét nghiệm nào sau đây cần làm tiếp theo để chẩn đoán xác định căn nguyên gây bệnh?",
       "options": [
         "A. Xét nghiệm ELISA (phát hiện kháng thể đặc hiệu IgM/IgG trong huyết thanh/dịch não tủy).",
         "B. Chụp X-quang tim phổi thẳng.",
         "C. Chụp cắt lớp vi tính (CLVT) sọ não không tiêm thuốc.",
-        "D. Siêu âm ổ bụng.\" Chốt đáp án A."
+        "D. Siêu âm ổ bụng."
       ],
       "correct_idx": 0,
       "ans": "A. Xét nghiệm ELISA (phát hiện kháng thể đặc hiệu IgM/IgG trong huyết thanh/dịch não tủy).",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo bài giảng Vi sinh - Ký sinh trùng gây nhiễm trùng TKTƯ (ĐHYHN): Đối với các căn nguyên gây viêm não - màng não không đáp ứng kháng sinh như virus viêm não Nhật Bản hoặc ký sinh trùng lạc...",
-      "exp": "Theo bài giảng Vi sinh - Ký sinh trùng gây nhiễm trùng TKTƯ (ĐHYHN): Đối với các căn nguyên gây viêm não - màng não không đáp ứng kháng sinh như virus viêm não Nhật Bản hoặc ký sinh trùng lạc chủ lên hệ thần kinh trung ương (giun lươn não, giun đũa chó, ấu trùng sán dây lợn — thường không tìm thấy trứng trong phân hay soi thấy trực tiếp), kỹ thuật miễn dịch gắn enzym ELISA phát hiện kháng thể đặc hiệu (đặc biệt IgM trong dịch não tủy/huyết thanh) là xét nghiệm chủ lực để chẩn đoán xác định căn nguyên.\n\n• Phân tích các phương án khác:\n- Phương án B (X-quang tim phổi) sai: Chỉ có giá trị tìm tổn thương lao phổi phối hợp (nếu nghi viêm màng não lao) hoặc viêm phổi hít, không chẩn đoán xác định căn nguyên viêm não-màng não.\n- Phương án C (CLVT sọ não) sai: Có giá trị loại trừ khối choán chỗ/tăng áp lực nội sọ trước chọc dịch não tủy hoặc phát hiện nang sán vôi hóa/áp xe, nhưng không xác định được trực tiếp tác nhân virus hay loài ký sinh trùng (trừ hình ảnh nang sán có đầu sán điển hình trên MRI).\n- Phương án D (Siêu âm ổ bụng) sai: Không phải xét nghiệm chẩn đoán bệnh lý nhiễm trùng hệ thần kinh trung ương.\n\n• Ghi chú hiệu đính:\nĐề gốc nối tiếp ca bệnh Mục 26, có 3 ý rời rạc và thiếu ý 4. Đối chiếu với đề thi S2.8 K119 ISSR (câu 50.2), đã phục dựng đầy đủ 4 phương án:\n\"Vẫn ở bệnh nhi trên (sốt co giật, viêm màng não không đáp ứng kháng sinh, công thức máu gợi ý căn nguyên virus hoặc ký sinh trùng), xét nghiệm nào sau đây cần làm tiếp theo để chẩn đoán xác định căn nguyên gây bệnh?\nA. Xét nghiệm ELISA (phát hiện kháng thể đặc hiệu IgM/IgG trong huyết thanh/dịch não tủy).\nB. Chụp X-quang tim phổi thẳng.\nC. Chụp cắt lớp vi tính (CLVT) sọ não không tiêm thuốc.\nD. Siêu âm ổ bụng.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vi sinh - Ký sinh trùng gây nhiễm trùng TKTƯ (ĐHYHN): Đối với các căn nguyên gây viêm não - màng não không đáp ứng kháng sinh như virus viêm não Nhật Bản hoặc ký sinh trùng lạc chủ lên hệ thần kinh trung ương (giun lươn não, giun đũa chó, ấu trùng sán dây lợn — thường không tìm thấy trứng trong phân hay soi thấy trực tiếp), kỹ thuật miễn dịch gắn enzym ELISA phát hiện kháng thể đặc hiệu (đặc biệt IgM trong dịch não tủy/huyết thanh) là xét nghiệm chủ lực để chẩn đoán xác định căn nguyên.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (X-quang tim phổi) sai: Chỉ có giá trị tìm tổn thương lao phổi phối hợp (nếu nghi viêm màng não lao) hoặc viêm phổi hít, không chẩn đoán xác định căn nguyên viêm não-màng não.\n- Phương án C (CLVT sọ não) sai: Có giá trị loại trừ khối choán chỗ/tăng áp lực nội sọ trước chọc dịch não tủy hoặc phát hiện nang sán vôi hóa/áp xe, nhưng không xác định được trực tiếp tác nhân virus hay loài ký sinh trùng (trừ hình ảnh nang sán có đầu sán điển hình trên MRI).\n- Phương án D (Siêu âm ổ bụng) sai: Không phải xét nghiệm chẩn đoán bệnh lý nhiễm trùng hệ thần kinh trung ương."
     },
     {
       "id": "q_165",
@@ -3127,17 +3193,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 165 (Phần III). [Mục 28] Vẫn em bé này, điều trị như thế nào\n1. Thay kháng sinh khác\n2. Điều trị thuốc đặc hiệu nguyên nhân\n3. …",
+      "q": "Câu 165 (Phần III). Sau khi đã có kết quả xét nghiệm chẩn đoán xác định căn nguyên gây viêm não - màng não ở bệnh nhi sốt cao co giật không đáp ứng kháng sinh ban đầu, hướng xử trí phù hợp nhất là gì?",
       "options": [
         "A. Tiếp tục thay đổi sang nhóm kháng sinh phổ rộng khác.",
         "B. Điều trị bằng thuốc đặc hiệu theo đúng căn nguyên đã xác định (kết hợp điều trị triệu chứng và hỗ trợ).",
         "C. Ngừng toàn bộ thuốc và chỉ theo dõi tại nhà.",
-        "D. Chỉ truyền dịch bù nước điện giải, không cần dùng thuốc đặc hiệu.\" Chốt đáp án B."
+        "D. Chỉ truyền dịch bù nước điện giải, không cần dùng thuốc đặc hiệu."
       ],
       "correct_idx": 1,
       "ans": "B. Điều trị bằng thuốc đặc hiệu theo đúng căn nguyên đã xác định (kết hợp điều trị triệu chứng và hỗ trợ).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Nguyên tắc điều trị nhiễm trùng hệ thần kinh trung ương (ĐHYHN): Khi đã xác định rõ căn nguyên (ví dụ ký sinh trùng -> dùng thuốc diệt ký sinh trùng như Albendazole/Praziquantel phối hợp...",
-      "exp": "Nguyên tắc điều trị nhiễm trùng hệ thần kinh trung ương (ĐHYHN): Khi đã xác định rõ căn nguyên (ví dụ ký sinh trùng -> dùng thuốc diệt ký sinh trùng như Albendazole/Praziquantel phối hợp Corticoid chống viêm phù não; hoặc virus Herpes simplex -> Acyclovir tĩnh mạch; hoặc nấm Cryptococcus -> Amphotericin B + Flucytosine), cần lập tức điều trị ĐẶC HIỆU THEO NGUYÊN NHÂN kết hợp chống co giật, hạ sốt và chống phù não. Lưu ý: Nếu căn nguyên là virus chưa có thuốc kháng virus đặc hiệu (như viêm não Nhật Bản), điều trị chủ yếu là hồi sức và điều trị triệu chứng.\n\n• Phân tích các phương án khác:\n- Phương án A (Thay kháng sinh khác) sai: Kháng sinh chỉ có tác dụng với vi khuẩn; tiếp tục đổi kháng sinh khi đã xác định nguyên nhân là ký sinh trùng, nấm hoặc virus sẽ gây chậm trễ điều trị đặc hiệu và tăng độc tính/kháng thuốc. Sẽ đúng nếu cấy dịch não tủy ra vi khuẩn kháng kháng sinh đang dùng.\n- Phương án C (Ngừng thuốc, theo dõi tại nhà) sai: Viêm não - màng não là bệnh lý cấp cứu nguy hiểm tính mạng, bắt buộc điều trị nội trú.\n- Phương án D (Chỉ bù dịch) sai: Bỏ qua thuốc điều trị đặc hiệu (khi có) và thuốc chống phù não/chống co giật sẽ dẫn đến di chứng thần kinh nặng hoặc tử vong.\n\n• Ghi chú hiệu đính:\nĐề gốc nối tiếp ca bệnh Mục 26–27, khuyết phương án 3, 4. Đối chiếu với đề thi S2.8 K119 ISSR (câu 50.3), đã phục dựng đầy đủ 4 phương án:\n\"Sau khi đã có kết quả xét nghiệm chẩn đoán xác định căn nguyên gây viêm não - màng não ở bệnh nhi trên, hướng xử trí phù hợp nhất là gì?\nA. Tiếp tục thay đổi sang nhóm kháng sinh phổ rộng khác.\nB. Điều trị bằng thuốc đặc hiệu theo đúng căn nguyên đã xác định (kết hợp điều trị triệu chứng và hỗ trợ).\nC. Ngừng toàn bộ thuốc và chỉ theo dõi tại nhà.\nD. Chỉ truyền dịch bù nước điện giải, không cần dùng thuốc đặc hiệu.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nNguyên tắc điều trị nhiễm trùng hệ thần kinh trung ương (ĐHYHN): Khi đã xác định rõ căn nguyên (ví dụ ký sinh trùng -> dùng thuốc diệt ký sinh trùng như Albendazole/Praziquantel phối hợp Corticoid chống viêm phù não; hoặc virus Herpes simplex -> Acyclovir tĩnh mạch; hoặc nấm Cryptococcus -> Amphotericin B + Flucytosine), cần lập tức điều trị ĐẶC HIỆU THEO NGUYÊN NHÂN kết hợp chống co giật, hạ sốt và chống phù não. Lưu ý: Nếu căn nguyên là virus chưa có thuốc kháng virus đặc hiệu (như viêm não Nhật Bản), điều trị chủ yếu là hồi sức và điều trị triệu chứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Thay kháng sinh khác) sai: Kháng sinh chỉ có tác dụng với vi khuẩn; tiếp tục đổi kháng sinh khi đã xác định nguyên nhân là ký sinh trùng, nấm hoặc virus sẽ gây chậm trễ điều trị đặc hiệu và tăng độc tính/kháng thuốc. Sẽ đúng nếu cấy dịch não tủy ra vi khuẩn kháng kháng sinh đang dùng.\n- Phương án C (Ngừng thuốc, theo dõi tại nhà) sai: Viêm não - màng não là bệnh lý cấp cứu nguy hiểm tính mạng, bắt buộc điều trị nội trú.\n- Phương án D (Chỉ bù dịch) sai: Bỏ qua thuốc điều trị đặc hiệu (khi có) và thuốc chống phù não/chống co giật sẽ dẫn đến di chứng thần kinh nặng hoặc tử vong."
     },
     {
       "id": "q_166",
@@ -3145,17 +3211,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 166 (Phần III). [Mục 29] Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?",
+      "q": "Câu 166 (Phần III). Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?",
       "options": [
-        "A. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám",
-        "B. Có sừng bên chứa các nơron giao cảm tiền hạch",
-        "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ",
-        "D. Không có bó chêm ở thừng trắng sau"
+        "A. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám.",
+        "B. Có sừng bên chứa các nơron giao cảm tiền hạch.",
+        "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.",
+        "D. Không có bó chêm ở thừng trắng sau."
       ],
       "correct_idx": 2,
-      "ans": "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống): Đốt tủy C7 nằm trong vùng PHÌNH CỔ (C4–T1, nơi chất xám sừng trước rất phát triển để chi phối vận động chi trên). Trên hình thể ngoài và...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống): Đốt tủy C7 nằm trong vùng PHÌNH CỔ (C4–T1, nơi chất xám sừng trước rất phát triển để chi phối vận động chi trên). Trên hình thể ngoài và lát cắt ngang, đốt tủy C7 có đầy đủ KHE GIỮA TRƯỚC sâu và RÃNH BÊN TRƯỚC (nơi các sợi rễ trước vận động thoát ra), cùng cả bó thon và bó chêm ở thừng trắng sau.\n\n• Phân tích các phương án khác:\n- Phương án A sai ở cả hai chi tiết: Nhân dây thần kinh hoành nằm ở SỪNG TRƯỚC (không phải sừng sau) của các đốt tủy C3–C5 (chủ yếu C4), không phải ở C7.\n- Phương án B sai: Sừng bên (chứa nhân trung gian bên của hệ giao cảm) chỉ xuất hiện từ đốt tủy C8/T1 đến L2 (đoạn ngực - thắt lưng trên), KHÔNG có ở đốt tủy C7; sẽ đúng nếu đề hỏi về các đốt tủy ngực (T1–T12) hoặc L1–L2.\n- Phương án D sai: Bó chêm xuất hiện ở thừng sau từ đốt tủy T6 trở lên (dẫn truyền cảm giác sâu có ý thức chi trên), nên ở C7 bó chêm rất rõ; sẽ đúng nếu đề hỏi về các đốt tủy dưới T6 (như tủy thắt lưng L1–L5).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH QUAN TRỌNG: Đề gốc ghi 'Hỏi về đốt sống cổ bảy, ý nào đúng', nhưng đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 52 ISSR K117), câu hỏi gốc hỏi về ĐỐT TỦY C7 (đoạn tủy cổ 7, không phải đốt sống cổ 7!). Đề gốc cũng thiếu phương án 2, 3, 4. Đã hiệu đính thuật ngữ và phục dựng đầy đủ 4 phương án chuẩn ĐHYHN:\n\"Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu của đốt tủy cổ C7?\nA. Có nhân dây thần kinh hoành nằm ở sừng sau chất xám.\nB. Có sừng bên chứa các nơron giao cảm tiền hạch.\nC. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.\nD. Không có bó chêm ở thừng trắng sau.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "C. Có khe giữa trước và rãnh bên trước (nơi thoát ra các rễ trước vận động), thuộc vùng phình cổ.",
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Giải phẫu học ĐHYHN (bài Tủy sống): Đốt tủy C7 nằm trong vùng PHÌNH CỔ (C4–T1, nơi chất xám sừng trước rất phát triển để chi phối vận động chi trên). Trên hình thể ngoài và lát cắt ngang, đốt tủy C7 có đầy đủ KHE GIỮA TRƯỚC sâu và RÃNH BÊN TRƯỚC (nơi các sợi rễ trước vận động thoát ra), cùng cả bó thon và bó chêm ở thừng trắng sau.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A sai ở cả hai chi tiết: Nhân dây thần kinh hoành nằm ở SỪNG TRƯỚC (không phải sừng sau) của các đốt tủy C3–C5 (chủ yếu C4), không phải ở C7.\n- Phương án B sai: Sừng bên (chứa nhân trung gian bên của hệ giao cảm) chỉ xuất hiện từ đốt tủy C8/T1 đến L2 (đoạn ngực - thắt lưng trên), KHÔNG có ở đốt tủy C7; sẽ đúng nếu đề hỏi về các đốt tủy ngực (T1–T12) hoặc L1–L2.\n- Phương án D sai: Bó chêm xuất hiện ở thừng sau từ đốt tủy T6 trở lên (dẫn truyền cảm giác sâu có ý thức chi trên), nên ở C7 bó chêm rất rõ; sẽ đúng nếu đề hỏi về các đốt tủy dưới T6 (như tủy thắt lưng L1–L5)."
     },
     {
       "id": "q_167",
@@ -3163,17 +3229,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 167 (Phần III). [Mục 30] HIỆU ĐÍNH QUAN TRỌNG: Đề gốc sinh viên ghi 'Cơ chế của rối loạn vận động' với phương án 1 là 'Mất cân bằng hệ thống glutamate/GABA', phương án 2 là 'Cường dopaminergic', phương án 3 là 'Cường nicotinergic'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 28 ISSR K117: 'Động kinh là do mất cân bằng chất dẫn truyền thần kinh nào? -> A. GABA/Glutamat'), sinh viên đã nhớ nhầm bệnh ĐỘNG KINH thành 'rối loạn vận động'! Về mặt bệnh học thần kinh: (1) ĐỘNG KINH là do mất cân bằng Glutamate (tăng kích thích) / GABA (giảm ức chế); (2) Còn RỐI LOẠN VẬN ĐỘNG hệ ngoại tháp (như bệnh Parkinson) là do suy giảm Dopamine và cường Cholinergic (muscarinic) tương đối ở thể vân (riêng rối loạn tăng động/múa giật mới có cường Dopaminergic tương đối). Đã hiệu đính câu hỏi về đúng đề gốc K117 (bệnh động kinh) và bổ sung phương án 4:\n\"Cơ chế bệnh sinh chính về mặt chất dẫn truyền thần kinh của cơn động kinh (co giật — đề gốc ghi nhầm 'rối loạn vận động') là gì?",
+      "q": "Câu 167 (Phần III). Cơ chế bệnh sinh chính về mặt chất dẫn truyền thần kinh của cơn động kinh (co giật) là gì?",
       "options": [
         "A. Mất cân bằng giữa hệ thống kích thích Glutamate và hệ thống ức chế GABA (tăng Glutamate, giảm GABA).",
         "B. Cường hệ thống dopaminergic.",
         "C. Cường hệ thống nicotinergic.",
-        "D. Giảm hoạt động hệ thống cholinergic.\" Chốt đáp án A."
+        "D. Giảm hoạt động hệ thống cholinergic."
       ],
       "correct_idx": 0,
       "ans": "A. Mất cân bằng giữa hệ thống kích thích Glutamate và hệ thống ức chế GABA (tăng Glutamate, giảm GABA).",
-      "hint": "Gợi ý (Giải phẫu Thần kinh): Theo bài giảng Các chất dẫn truyền thần kinh và Sinh lý bệnh Động kinh (Module S2.8 ĐHYHN): Trạng thái cân bằng kích thích - ức chế của vỏ não được duy trì chủ yếu bởi GLUTAMATE (chất dẫn...",
-      "exp": "Theo bài giảng Các chất dẫn truyền thần kinh và Sinh lý bệnh Động kinh (Module S2.8 ĐHYHN): Trạng thái cân bằng kích thích - ức chế của vỏ não được duy trì chủ yếu bởi GLUTAMATE (chất dẫn truyền kích thích chính, tác động lên thụ thể AMPA, NMDA) và GABA (chất dẫn truyền ức chế chính, mở kênh Cl- qua thụ thể GABA-A). Khi xảy ra mất cân bằng theo hướng TĂNG dẫn truyền Glutamate và/hoặc GIẢM dẫn truyền GABA, các quần thể nơron vỏ não sẽ phóng điện kịch phát, đồng bộ quá mức, gây nên cơn động kinh.\n\n• Phân tích các phương án khác:\n- Phương án B (Cường dopaminergic) sai đối với động kinh và Parkinson: Sẽ đúng trong cơ chế triệu chứng dương tính của TÂM THẦN PHÂN LIỆT (tăng dopamine đường trung não - hệ viền) hoặc rối loạn vận động kiểu tăng động (múa giật Huntington, loạn động do quá liều L-Dopa).\n- Phương án C (Cường nicotinergic) sai: Thụ thể nicotinic liên quan đến dẫn truyền synap thần kinh - cơ, hạch tự chủ và cơ chế nghiện thuốc lá (nicotin), không phải cơ chế chung của động kinh hay Parkinson.\n- Phương án D (Giảm hoạt động cholinergic) sai: Giảm acetylcholine là cơ chế chính của bệnh ALZHEIMER (sa sút trí tuệ); ngược lại, bệnh Parkinson có tình trạng giảm Dopamine dẫn đến cường cholinergic (muscarinic) tương đối tại thể vân.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH QUAN TRỌNG: Đề gốc sinh viên ghi 'Cơ chế của rối loạn vận động' với phương án 1 là 'Mất cân bằng hệ thống glutamate/GABA', phương án 2 là 'Cường dopaminergic', phương án 3 là 'Cường nicotinergic'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 28 ISSR K117: 'Động kinh là do mất cân bằng chất dẫn truyền thần kinh nào? -> A. GABA/Glutamat'), sinh viên đã nhớ nhầm bệnh ĐỘNG KINH thành 'rối loạn vận động'! Về mặt bệnh học thần kinh: (1) ĐỘNG KINH là do mất cân bằng Glutamate (tăng kích thích) / GABA (giảm ức chế); (2) Còn RỐI LOẠN VẬN ĐỘNG hệ ngoại tháp (như bệnh Parkinson) là do suy giảm Dopamine và cường Cholinergic (muscarinic) tương đối ở thể vân (riêng rối loạn tăng động/múa giật mới có cường Dopaminergic tương đối). Đã hiệu đính câu hỏi về đúng đề gốc K117 (bệnh động kinh) và bổ sung phương án 4:\n\"Cơ chế bệnh sinh chính về mặt chất dẫn truyền thần kinh của cơn động kinh (co giật — đề gốc ghi nhầm 'rối loạn vận động') là gì?\nA. Mất cân bằng giữa hệ thống kích thích Glutamate và hệ thống ức chế GABA (tăng Glutamate, giảm GABA).\nB. Cường hệ thống dopaminergic.\nC. Cường hệ thống nicotinergic.\nD. Giảm hoạt động hệ thống cholinergic.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu vị trí giải phẫu, đường đi, vị trí bắt chéo các bó dẫn truyền và vùng cấp máu động mạch não theo Giáo trình Giải phẫu học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Các chất dẫn truyền thần kinh và Sinh lý bệnh Động kinh (Module S2.8 ĐHYHN): Trạng thái cân bằng kích thích - ức chế của vỏ não được duy trì chủ yếu bởi GLUTAMATE (chất dẫn truyền kích thích chính, tác động lên thụ thể AMPA, NMDA) và GABA (chất dẫn truyền ức chế chính, mở kênh Cl- qua thụ thể GABA-A). Khi xảy ra mất cân bằng theo hướng TĂNG dẫn truyền Glutamate và/hoặc GIẢM dẫn truyền GABA, các quần thể nơron vỏ não sẽ phóng điện kịch phát, đồng bộ quá mức, gây nên cơn động kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Cường dopaminergic) sai đối với động kinh và Parkinson: Sẽ đúng trong cơ chế triệu chứng dương tính của TÂM THẦN PHÂN LIỆT (tăng dopamine đường trung não - hệ viền) hoặc rối loạn vận động kiểu tăng động (múa giật Huntington, loạn động do quá liều L-Dopa).\n- Phương án C (Cường nicotinergic) sai: Thụ thể nicotinic liên quan đến dẫn truyền synap thần kinh - cơ, hạch tự chủ và cơ chế nghiện thuốc lá (nicotin), không phải cơ chế chung của động kinh hay Parkinson.\n- Phương án D (Giảm hoạt động cholinergic) sai: Giảm acetylcholine là cơ chế chính của bệnh ALZHEIMER (sa sút trí tuệ); ngược lại, bệnh Parkinson có tình trạng giảm Dopamine dẫn đến cường cholinergic (muscarinic) tương đối tại thể vân."
     },
     {
       "id": "q_168",
@@ -3181,17 +3247,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 168 (Phần III). [Mục 31] Hỏi về sóng não",
+      "q": "Câu 168 (Phần III). Trên điện não đồ (EEG) của người trưởng thành khỏe mạnh trong trạng thái đang thức, nhắm mắt và thư giãn yên tĩnh, loại sóng nào chiếm ưu thế nhất (đặc biệt ở vùng chẩm)?",
       "options": [
         "A. Sóng Alpha (8–13 Hz).",
         "B. Sóng Beta (>13–30 Hz).",
         "C. Sóng Theta (4–7 Hz).",
-        "D. Sóng Delta (<4 Hz).\" Chốt đáp án A."
+        "D. Sóng Delta (<4 Hz)."
       ],
       "correct_idx": 0,
       "ans": "A. Sóng Alpha (8–13 Hz).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Kỹ thuật ghi điện não và Sinh lý giấc ngủ (ĐHYHN): SÓNG ALPHA có tần số 8–13 Hz, biên độ trung bình (khoảng 50 µV), xuất hiện rõ nhất ở vùng chẩm - đỉnh khi người trưởng thành...",
-      "exp": "Theo bài giảng Kỹ thuật ghi điện não và Sinh lý giấc ngủ (ĐHYHN): SÓNG ALPHA có tần số 8–13 Hz, biên độ trung bình (khoảng 50 µV), xuất hiện rõ nhất ở vùng chẩm - đỉnh khi người trưởng thành khỏe mạnh ĐANG THỨC, NHẮM MẮT VÀ THƯ GIÃN YÊN TĨNH. Khi bệnh nhân mở mắt hoặc tập trung tư duy, sóng Alpha lập tức biến mất và chuyển sang sóng Beta (hiện tượng phản ứng dừng - alpha block).\n\n• Phân tích các phương án khác:\n- Phương án B (Sóng Beta, >13–30 Hz) sai: Có tần số nhanh, biên độ thấp; sẽ đúng khi người bệnh đang thức, MỞ MẮT, tập trung suy nghĩ, căng thẳng hoặc trong giấc ngủ REM.\n- Phương án C (Sóng Theta, 4–7 Hz) sai: Sẽ đúng ở trẻ em bình thường, ở người lớn trong giai đoạn buồn ngủ/ngủ nông (N1, N2) hoặc khi căng thẳng cảm xúc mạnh.\n- Phương án D (Sóng Delta, <4 Hz) sai: Có tần số rất chậm, biên độ cao; sẽ đúng ở người lớn trong giai đoạn NGỦ SÂU (giấc ngủ sóng chậm N3) hoặc là dấu hiệu bệnh lý tổn thương não cấu trúc/hôn mê nếu xuất hiện khi đang thức.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về sóng não' dưới mục Kỹ thuật ghi điện não và đa ký giấc ngủ, thiếu câu hỏi và 4 phương án. Đối chiếu với câu hỏi kinh điển lặp lại ở cả 3 khóa K117, K118, K119 ĐHYHN (câu 26 Review-S2.8, câu 58 K118), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Trên điện não đồ (EEG) của người trưởng thành khỏe mạnh trong trạng thái đang thức, nhắm mắt và thư giãn yên tĩnh, loại sóng nào chiếm ưu thế nhất (đặc biệt ở vùng chẩm)?\nA. Sóng Alpha (8–13 Hz).\nB. Sóng Beta (>13–30 Hz).\nC. Sóng Theta (4–7 Hz).\nD. Sóng Delta (<4 Hz).\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Kỹ thuật ghi điện não và Sinh lý giấc ngủ (ĐHYHN): SÓNG ALPHA có tần số 8–13 Hz, biên độ trung bình (khoảng 50 µV), xuất hiện rõ nhất ở vùng chẩm - đỉnh khi người trưởng thành khỏe mạnh ĐANG THỨC, NHẮM MẮT VÀ THƯ GIÃN YÊN TĨNH. Khi bệnh nhân mở mắt hoặc tập trung tư duy, sóng Alpha lập tức biến mất và chuyển sang sóng Beta (hiện tượng phản ứng dừng - alpha block).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Sóng Beta, >13–30 Hz) sai: Có tần số nhanh, biên độ thấp; sẽ đúng khi người bệnh đang thức, MỞ MẮT, tập trung suy nghĩ, căng thẳng hoặc trong giấc ngủ REM.\n- Phương án C (Sóng Theta, 4–7 Hz) sai: Sẽ đúng ở trẻ em bình thường, ở người lớn trong giai đoạn buồn ngủ/ngủ nông (N1, N2) hoặc khi căng thẳng cảm xúc mạnh.\n- Phương án D (Sóng Delta, <4 Hz) sai: Có tần số rất chậm, biên độ cao; sẽ đúng ở người lớn trong giai đoạn NGỦ SÂU (giấc ngủ sóng chậm N3) hoặc là dấu hiệu bệnh lý tổn thương não cấu trúc/hôn mê nếu xuất hiện khi đang thức."
     },
     {
       "id": "q_169",
@@ -3199,17 +3265,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 169 (Phần III). [Mục 32] Các nguyên nhân của xuất huyết não mạn, trừ\n1. Uống rượu\n2. Dùng thuốc chống đông\n3. Bị bệnh tiểu đường\n4. …",
+      "q": "Câu 169 (Phần III). Các yếu tố nguy cơ và nguyên nhân thường gặp gây tụ máu dưới màng cứng mạn tính bao gồm các yếu tố sau, TRỪ:",
       "options": [
         "A. Nghiện rượu / uống rượu mạn tính.",
         "B. Sử dụng thuốc chống đông máu hoặc chống ngưng tập tiểu cầu.",
         "C. Bệnh đái tháo đường (tiểu đường).",
-        "D. Tuổi cao kèm teo não và tiền sử chấn thương đầu nhẹ.\" Chốt đáp án C."
+        "D. Tuổi cao kèm teo não và tiền sử chấn thương đầu nhẹ."
       ],
       "correct_idx": 2,
       "ans": "C. Bệnh đái tháo đường (tiểu đường).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Chấn thương sọ não (ĐHYHN): Tụ máu dưới màng cứng mạn tính (CSDH) hình thành do rách các tĩnh mạch cầu nối (bridging veins) từ vỏ não đổ vào xoang tĩnh mạch dọc trên. Các yếu...",
-      "exp": "Theo bài giảng Chấn thương sọ não (ĐHYHN): Tụ máu dưới màng cứng mạn tính (CSDH) hình thành do rách các tĩnh mạch cầu nối (bridging veins) từ vỏ não đổ vào xoang tĩnh mạch dọc trên. Các yếu tố nguy cơ kinh điển gồm: tuổi cao (teo não làm rộng khoang dưới màng cứng và căng giãn tĩnh mạch cầu nối), chấn thương đầu nhẹ, nghiện rượu (gây teo não, rối loạn đông máu, dễ ngã) và dùng thuốc chống đông/chống kết tập tiểu cầu. Bệnh ĐÁI THÁO ĐƯỜNG KHÔNG phải là nguyên nhân trực tiếp gây tụ máu dưới màng cứng mạn tính (đái tháo đường là yếu tố nguy cơ mạch máu của xơ vữa động mạch và nhồi máu não).\n\n• Phân tích các phương án khác:\n- Phương án A (Uống rượu mạn tính) sai vì đây là yếu tố nguy cơ rất điển hình của tụ máu dưới màng cứng mạn tính; sẽ đúng nếu đề hỏi yếu tố nguy cơ thường gặp.\n- Phương án B (Dùng thuốc chống đông) sai vì thuốc chống đông (warfarin, DOACs) làm tăng mạnh nguy cơ chảy máu rỉ rả kéo dài vào khoang dưới màng cứng sau va chạm nhẹ.\n- Phương án D (Tuổi cao kèm teo não, chấn thương đầu nhẹ) sai vì đây là cơ địa kinh điển nhất của tụ máu dưới màng cứng mạn tính.\n- Lưu ý: Phương án C (Đái tháo đường) sẽ đúng nếu đề hỏi các yếu tố nguy cơ của ĐỘT QUỴ NHỒI MÁU NÃO hoặc bệnh lý đa dây thần kinh ngoại biên.\n\n• Ghi chú hiệu đính:\nĐề gốc ghi 'Các nguyên nhân của xuất huyết não mạn, trừ' dưới bài Chấn thương thần kinh và khuyết phương án 4. Hiệu đính thuật ngữ cho đúng bệnh học chấn thương sọ não ĐHYHN: 'xuất huyết não mạn' trong bối cảnh chấn thương và các yếu tố nguy cơ (uống rượu, dùng thuốc chống đông) chính là TỤ MÁU DƯỚI MÀNG CỨNG MẠN TÍNH (CSDH). Đã phục dựng đầy đủ 4 phương án:\n\"Các yếu tố nguy cơ và nguyên nhân thường gặp gây tụ máu dưới màng cứng mạn tính (đề gốc gọi 'xuất huyết não mạn') bao gồm các yếu tố sau, TRỪ:\nA. Nghiện rượu / uống rượu mạn tính.\nB. Sử dụng thuốc chống đông máu hoặc chống ngưng tập tiểu cầu.\nC. Bệnh đái tháo đường (tiểu đường).\nD. Tuổi cao kèm teo não và tiền sử chấn thương đầu nhẹ.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Chấn thương sọ não (ĐHYHN): Tụ máu dưới màng cứng mạn tính (CSDH) hình thành do rách các tĩnh mạch cầu nối (bridging veins) từ vỏ não đổ vào xoang tĩnh mạch dọc trên. Các yếu tố nguy cơ kinh điển gồm: tuổi cao (teo não làm rộng khoang dưới màng cứng và căng giãn tĩnh mạch cầu nối), chấn thương đầu nhẹ, nghiện rượu (gây teo não, rối loạn đông máu, dễ ngã) và dùng thuốc chống đông/chống kết tập tiểu cầu. Bệnh ĐÁI THÁO ĐƯỜNG KHÔNG phải là nguyên nhân trực tiếp gây tụ máu dưới màng cứng mạn tính (đái tháo đường là yếu tố nguy cơ mạch máu của xơ vữa động mạch và nhồi máu não).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Uống rượu mạn tính) sai vì đây là yếu tố nguy cơ rất điển hình của tụ máu dưới màng cứng mạn tính; sẽ đúng nếu đề hỏi yếu tố nguy cơ thường gặp.\n- Phương án B (Dùng thuốc chống đông) sai vì thuốc chống đông (warfarin, DOACs) làm tăng mạnh nguy cơ chảy máu rỉ rả kéo dài vào khoang dưới màng cứng sau va chạm nhẹ.\n- Phương án D (Tuổi cao kèm teo não, chấn thương đầu nhẹ) sai vì đây là cơ địa kinh điển nhất của tụ máu dưới màng cứng mạn tính.\n- Lưu ý: Phương án C (Đái tháo đường) sẽ đúng nếu đề hỏi các yếu tố nguy cơ của ĐỘT QUỴ NHỒI MÁU NÃO hoặc bệnh lý đa dây thần kinh ngoại biên."
     },
     {
       "id": "q_170",
@@ -3217,17 +3283,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 170 (Phần III). [Mục 33] Có hỏi về mềm dẻo thần kinh nhưng do mình không học phần này\nnên không nhớ",
+      "q": "Câu 170 (Phần III). Nhận định nào sau đây ĐÚNG nhất về bản chất và biểu hiện của tính mềm dẻo thần kinh (neuroplasticity)?",
       "options": [
         "A. Là khả năng hệ thần kinh tăng sinh ồ ạt số lượng tế bào nơron mới trên toàn bộ vỏ não ở người trưởng thành.",
         "B. Là khả năng thay đổi số lượng synap, cường độ dẫn truyền synap và tái tổ chức kết nối thần kinh tại các vùng liên quan đến học tập, trí nhớ hoặc thích nghi sau tổn thương.",
         "C. Chỉ xảy ra trong giai đoạn bào thai và mất hoàn toàn sau khi trẻ ra đời.",
-        "D. Chỉ biểu hiện ở hệ thần kinh ngoại biên mà không có ở hệ thần kinh trung ương.\" Chốt đáp án B."
+        "D. Chỉ biểu hiện ở hệ thần kinh ngoại biên mà không có ở hệ thần kinh trung ương."
       ],
       "correct_idx": 1,
       "ans": "B. Là khả năng thay đổi số lượng synap, cường độ dẫn truyền synap và tái tổ chức kết nối thần kinh tại các vùng liên quan đến học tập, trí nhớ hoặc thích nghi sau tổn thương.",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Sinh lý trí nhớ, học tập và tính mềm dẻo thần kinh (ĐHYHN): Tính mềm dẻo thần kinh (neuroplasticity) là khả năng não bộ tự thay đổi cấu trúc và chức năng để đáp ứng với trải...",
-      "exp": "Theo bài giảng Sinh lý trí nhớ, học tập và tính mềm dẻo thần kinh (ĐHYHN): Tính mềm dẻo thần kinh (neuroplasticity) là khả năng não bộ tự thay đổi cấu trúc và chức năng để đáp ứng với trải nghiệm, học tập, môi trường đa dạng hoặc phục hồi sau tổn thương. Cơ chế cốt lõi của tính mềm dẻo thần kinh ở người trưởng thành là TĂNG SỐ LƯỢNG SYNAP, thay đổi hiệu quả dẫn truyền qua synap (tăng cường dài hạn LTP / ức chế dài hạn LTD) và tái tổ chức bản đồ vỏ não (chứ không phải tăng sinh ồ ạt số lượng nơron).\n\n• Phân tích các phương án khác:\n- Phương án A sai: Đây chính là bẫy kinh điển trong đề S2.8 ĐHYHN (tính mềm dẻo thần kinh là tăng số lượng SYNAP chứ không phải tăng số lượng nơron hàng loạt; sự sinh nơron mới ở người lớn rất hạn chế, chỉ có ở một vài vùng nhỏ như hồi răng của hải mã).\n- Phương án C sai: Tính mềm dẻo thần kinh mạnh nhất ở giai đoạn cửa sổ phát triển thời thơ ấu nhưng vẫn duy trì suốt đời (giúp học tập và phục hồi chức năng sau đột quỵ).\n- Phương án D sai: Tính mềm dẻo thần kinh là đặc tính nổi bật của hệ thần kinh trung ương (vỏ não, hải mã, tiểu não).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Có hỏi về mềm dẻo thần kinh nhưng do mình không học phần này nên không nhớ'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 50 ISSR K117 và câu 66 Review-S2.8), đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN kiểm tra bản chất của tính mềm dẻo thần kinh:\n\"Nhận định nào sau đây ĐÚNG nhất về bản chất và biểu hiện của tính mềm dẻo thần kinh (neuroplasticity)?\nA. Là khả năng hệ thần kinh tăng sinh ồ ạt số lượng tế bào nơron mới trên toàn bộ vỏ não ở người trưởng thành.\nB. Là khả năng thay đổi số lượng synap, cường độ dẫn truyền synap và tái tổ chức kết nối thần kinh tại các vùng liên quan đến học tập, trí nhớ hoặc thích nghi sau tổn thương.\nC. Chỉ xảy ra trong giai đoạn bào thai và mất hoàn toàn sau khi trẻ ra đời.\nD. Chỉ biểu hiện ở hệ thần kinh ngoại biên mà không có ở hệ thần kinh trung ương.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Sinh lý trí nhớ, học tập và tính mềm dẻo thần kinh (ĐHYHN): Tính mềm dẻo thần kinh (neuroplasticity) là khả năng não bộ tự thay đổi cấu trúc và chức năng để đáp ứng với trải nghiệm, học tập, môi trường đa dạng hoặc phục hồi sau tổn thương. Cơ chế cốt lõi của tính mềm dẻo thần kinh ở người trưởng thành là TĂNG SỐ LƯỢNG SYNAP, thay đổi hiệu quả dẫn truyền qua synap (tăng cường dài hạn LTP / ức chế dài hạn LTD) và tái tổ chức bản đồ vỏ não (chứ không phải tăng sinh ồ ạt số lượng nơron).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A sai: Đây chính là bẫy kinh điển trong đề S2.8 ĐHYHN (tính mềm dẻo thần kinh là tăng số lượng SYNAP chứ không phải tăng số lượng nơron hàng loạt; sự sinh nơron mới ở người lớn rất hạn chế, chỉ có ở một vài vùng nhỏ như hồi răng của hải mã).\n- Phương án C sai: Tính mềm dẻo thần kinh mạnh nhất ở giai đoạn cửa sổ phát triển thời thơ ấu nhưng vẫn duy trì suốt đời (giúp học tập và phục hồi chức năng sau đột quỵ).\n- Phương án D sai: Tính mềm dẻo thần kinh là đặc tính nổi bật của hệ thần kinh trung ương (vỏ não, hải mã, tiểu não)."
     },
     {
       "id": "q_171",
@@ -3235,17 +3301,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 171 (Phần III). [Mục 34] Hỏi về cơ chế của trí nhớ tạm thời",
+      "q": "Câu 171 (Phần III). Theo sinh lý học thần kinh, cơ chế chủ yếu hình thành trí nhớ tạm thời (trí nhớ ngắn hạn / tức thời) là gì?",
       "options": [
         "A. Hình thành các peptid nhớ mới và biến đổi cấu trúc giải phẫu của synap.",
         "B. Hoạt động của vòng nơron dội lại (reverberating circuit) và kéo dài thời gian dẫn truyền qua synap (tích tụ Ca2+ ở cúc tận cùng).",
         "C. Tăng sinh số lượng tế bào thần kinh đệm hình sao tại hồi hải mã.",
-        "D. Phá hủy các bao myelin ở vỏ não trước trán.\" Chốt đáp án B."
+        "D. Phá hủy các bao myelin ở vỏ não trước trán."
       ],
       "correct_idx": 1,
       "ans": "B. Hoạt động của vòng nơron dội lại (reverberating circuit) và kéo dài thời gian dẫn truyền qua synap (tích tụ Ca2+ ở cúc tận cùng).",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập): Trí nhớ tạm thời (ngắn hạn, kéo dài từ vài giây đến vài phút hoặc vài giờ) dựa trên các biến đổi CHỨC NĂNG tạm thời chưa...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập): Trí nhớ tạm thời (ngắn hạn, kéo dài từ vài giây đến vài phút hoặc vài giờ) dựa trên các biến đổi CHỨC NĂNG tạm thời chưa làm thay đổi cấu trúc thực thể của synap, gồm: (1) Vòng nơron dội lại (tín hiệu quay vòng liên tục trong mạng nơron); (2) Kéo dài thời gian dẫn truyền / tạo thuận trước synap (do tích tụ ion Ca2+ ở cúc tận cùng làm tăng giải phóng chất dẫn truyền thần kinh tạm thời).\n\n• Phân tích các phương án khác:\n- Phương án A (Hình thành peptid nhớ và biến đổi cấu trúc synap) sai đối với trí nhớ tạm thời: Đây là cơ chế của TRÍ NHỚ DÀI HẠN (tăng số lượng cúc tận cùng, tăng diện tích màng sau synap, tăng túi synap và tổng hợp protein/peptid nhớ mới); sẽ đúng khi đề hỏi 'cơ chế hình thành trí nhớ dài hạn' (câu 47 đề K118).\n- Phương án C sai: Tăng sinh tế bào hình sao (gliosis) là đáp ứng tạo sẹo sau tổn thương nhu mô não, không phải cơ chế sinh lý của trí nhớ ngắn hạn.\n- Phương án D sai: Phá hủy myelin là quá trình bệnh lý (như trong bệnh MS) gây rối loạn dẫn truyền và suy giảm nhận thức.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về cơ chế của trí nhớ tạm thời'. Đối chiếu với giáo trình Sinh lý học ĐHYHN và đề thi S2.8 K117 (SVTN trang 11), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Theo sinh lý học thần kinh, cơ chế chủ yếu hình thành trí nhớ tạm thời (trí nhớ ngắn hạn / tức thời) là gì?\nA. Hình thành các peptid nhớ mới và biến đổi cấu trúc giải phẫu của synap.\nB. Hoạt động của vòng nơron dội lại (reverberating circuit) và kéo dài thời gian dẫn truyền qua synap (tích tụ Ca2+ ở cúc tận cùng).\nC. Tăng sinh số lượng tế bào thần kinh đệm hình sao tại hồi hải mã.\nD. Phá hủy các bao myelin ở vỏ não trước trán.\"\nChốt đáp án B.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập): Trí nhớ tạm thời (ngắn hạn, kéo dài từ vài giây đến vài phút hoặc vài giờ) dựa trên các biến đổi CHỨC NĂNG tạm thời chưa làm thay đổi cấu trúc thực thể của synap, gồm: (1) Vòng nơron dội lại (tín hiệu quay vòng liên tục trong mạng nơron); (2) Kéo dài thời gian dẫn truyền / tạo thuận trước synap (do tích tụ ion Ca2+ ở cúc tận cùng làm tăng giải phóng chất dẫn truyền thần kinh tạm thời).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Hình thành peptid nhớ và biến đổi cấu trúc synap) sai đối với trí nhớ tạm thời: Đây là cơ chế của TRÍ NHỚ DÀI HẠN (tăng số lượng cúc tận cùng, tăng diện tích màng sau synap, tăng túi synap và tổng hợp protein/peptid nhớ mới); sẽ đúng khi đề hỏi 'cơ chế hình thành trí nhớ dài hạn' (câu 47 đề K118).\n- Phương án C sai: Tăng sinh tế bào hình sao (gliosis) là đáp ứng tạo sẹo sau tổn thương nhu mô não, không phải cơ chế sinh lý của trí nhớ ngắn hạn.\n- Phương án D sai: Phá hủy myelin là quá trình bệnh lý (như trong bệnh MS) gây rối loạn dẫn truyền và suy giảm nhận thức."
     },
     {
       "id": "q_172",
@@ -3253,17 +3319,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 172 (Phần III). [Mục 35] Có một câu hỏi về cộng hưởng từ gì đó không đánh giá được cái\ngì\n1. Xuất huyết não\n2. U não\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội\n3. Áp xe não\n4. Đột quỵ não\nSinh lý giác quan",
+      "q": "Câu 172 (Phần III). Chuỗi xung cộng hưởng từ khuếch tán (DWI - đánh giá mức độ khuếch tán của phân tử nước) KHÔNG phải là phương pháp áp dụng chính để đánh giá bệnh lý nào sau đây?",
       "options": [
         "A. Xuất huyết não (tụ máu não).",
         "B. U não.",
         "C. Áp xe não.",
-        "D. Đột quỵ nhồi máu não cấp.\" Chốt đáp án A."
+        "D. Đột quỵ nhồi máu não cấp."
       ],
       "correct_idx": 0,
       "ans": "A. Xuất huyết não (tụ máu não).",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo bài giảng Chẩn đoán hình ảnh thần kinh (Module S2.8 ĐHYHN): Cộng hưởng từ khuếch tán (DWI) đánh giá sự chuyển động tự do (chuyển động Brown) của phân tử nước (nguyên tử H). DWI cực kỳ...",
-      "exp": "Theo bài giảng Chẩn đoán hình ảnh thần kinh (Module S2.8 ĐHYHN): Cộng hưởng từ khuếch tán (DWI) đánh giá sự chuyển động tự do (chuyển động Brown) của phân tử nước (nguyên tử H). DWI cực kỳ nhạy với các tổn thương hạn chế khuếch tán như nhồi máu não tối cấp (phù độc tế bào), áp xe não (mủ đặc) và đánh giá mật độ tế bào u não. Trong khi đó, đối với XUẤT HUYẾT NÃO / TỤ MÁU NÃO, các sản phẩm thoái giáng của hemoglobin gây nhiễu từ mạnh (susceptibility artifact) làm biến dạng tín hiệu trên DWI; do đó xuất huyết não được đánh giá tốt nhất bằng CLVT không tiêm thuốc (cấp cứu) hoặc chuỗi xung MRI T2*/SWI, không phải DWI.\n\n• Phân tích các phương án khác:\n- Phương án B (U não) sai vì DWI có giá trị đánh giá mật độ tế bào u (u bậc cao, u lympho, u biểu bì có hạn chế khuếch tán) và phân biệt u hoại tử với áp xe não.\n- Phương án C (Áp xe não) sai vì dịch mủ đặc trong ổ áp xe giàu xác bạch cầu và protein gây hạn chế khuếch tán rất mạnh (tăng tín hiệu sáng rực trên DWI, giảm trên bản đồ ADC) — là dấu hiệu vàng phân biệt áp xe não với u não hoại tử trung tâm.\n- Phương án D (Đột quỵ nhồi máu não cấp) sai vì DWI là tiêu chuẩn vàng phát hiện nhồi máu não rất sớm (chỉ sau vài phút khởi phát) nhờ hiện tượng phù độc tế bào làm giảm khuếch tán nước.\n\n• Ghi chú hiệu đính:\nĐề gốc ghi 'Có một câu hỏi về cộng hưởng từ gì đó không đánh giá được cái gì' kèm 4 phương án (1. Xuất huyết não, 2. U não, 3. Áp xe não, 4. Đột quỵ não). Đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 20 ISSR K117 & SVTN trang 4): đó là chuỗi xung CỘNG HƯỞNG TỪ KHUẾCH TÁN (DWI - Diffusion-Weighted Imaging). Đã phục dựng đầy đủ câu hỏi:\n\"Chuỗi xung cộng hưởng từ khuếch tán (DWI - đánh giá mức độ khuếch tán của phân tử nước) KHÔNG phải là phương pháp áp dụng chính để đánh giá bệnh lý nào sau đây?\nA. Xuất huyết não (tụ máu não).\nB. U não.\nC. Áp xe não.\nD. Đột quỵ nhồi máu não cấp.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt quy ước thuật ngữ MRI (tín hiệu) vs CLVT (tỷ trọng), giá trị từng chuỗi xung và định khu tổn thương mạch máu - cột sống theo Giáo trình CĐHA ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Chẩn đoán hình ảnh thần kinh (Module S2.8 ĐHYHN): Cộng hưởng từ khuếch tán (DWI) đánh giá sự chuyển động tự do (chuyển động Brown) của phân tử nước (nguyên tử H). DWI cực kỳ nhạy với các tổn thương hạn chế khuếch tán như nhồi máu não tối cấp (phù độc tế bào), áp xe não (mủ đặc) và đánh giá mật độ tế bào u não. Trong khi đó, đối với XUẤT HUYẾT NÃO / TỤ MÁU NÃO, các sản phẩm thoái giáng của hemoglobin gây nhiễu từ mạnh (susceptibility artifact) làm biến dạng tín hiệu trên DWI; do đó xuất huyết não được đánh giá tốt nhất bằng CLVT không tiêm thuốc (cấp cứu) hoặc chuỗi xung MRI T2*/SWI, không phải DWI.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (U não) sai vì DWI có giá trị đánh giá mật độ tế bào u (u bậc cao, u lympho, u biểu bì có hạn chế khuếch tán) và phân biệt u hoại tử với áp xe não.\n- Phương án C (Áp xe não) sai vì dịch mủ đặc trong ổ áp xe giàu xác bạch cầu và protein gây hạn chế khuếch tán rất mạnh (tăng tín hiệu sáng rực trên DWI, giảm trên bản đồ ADC) — là dấu hiệu vàng phân biệt áp xe não với u não hoại tử trung tâm.\n- Phương án D (Đột quỵ nhồi máu não cấp) sai vì DWI là tiêu chuẩn vàng phát hiện nhồi máu não rất sớm (chỉ sau vài phút khởi phát) nhờ hiện tượng phù độc tế bào làm giảm khuếch tán nước."
     },
     {
       "id": "q_173",
@@ -3271,17 +3337,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 173 (Phần III). [Mục 36] Hỏi về bốn yếu tố ảnh hướng trong phát triển tâm thần vận động\ntrẻ em: gen, dinh dưỡng, bệnh tật, môi trường?",
+      "q": "Câu 173 (Phần III). Theo bài giảng Phát triển tâm thần vận động của trẻ em, bốn nhóm yếu tố chính ảnh hưởng đến quá trình phát triển tâm thần vận động ở trẻ là gì?",
       "options": [
         "A. Di truyền (gen), dinh dưỡng, bệnh tật, môi trường.",
         "B. Di truyền, kinh tế, học tập, giới tính.",
         "C. Dinh dưỡng, thể thao, khí hậu, chủng tộc.",
-        "D. Bệnh tật, thuốc men, tuổi của mẹ, địa lý.\" Chốt đáp án A."
+        "D. Bệnh tật, thuốc men, tuổi của mẹ, địa lý."
       ],
       "correct_idx": 0,
       "ans": "A. Di truyền (gen), dinh dưỡng, bệnh tật, môi trường.",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Phát triển tâm thần vận động của trẻ em (Module S2.8 ĐHYHN), sự phát triển tâm thần vận động của trẻ chịu chi phối đồng thời bởi 4 nhóm yếu tố cốt lõi: (1) DI TRUYỀN (GEN): quy...",
-      "exp": "Theo bài giảng Phát triển tâm thần vận động của trẻ em (Module S2.8 ĐHYHN), sự phát triển tâm thần vận động của trẻ chịu chi phối đồng thời bởi 4 nhóm yếu tố cốt lõi: (1) DI TRUYỀN (GEN): quy định tiềm năng phát triển thần kinh, các bất thường gen/NST như Down, Fragile X gây chậm phát triển; (2) DINH DƯỠNG: cung cấp năng lượng và vi chất (sắt, iod, acid béo thiết yếu, protein) cho quá trình myelin hóa và tạo synap; (3) BỆNH TẬT: các bệnh lý chu sinh (ngạt, vàng da nhân), nhiễm trùng TKTƯ, suy giáp bẩm sinh làm gián đoạn phát triển; (4) MÔI TRƯỜNG: chăm sóc gia đình, tương tác xã hội, kích thích giáo dục sớm và điều kiện sống.\n\n• Phân tích các phương án khác:\n- Phương án B sai: Kinh tế và học tập chỉ là các yếu tố nhỏ nằm trong nhóm 'Môi trường', bỏ sót 2 nhóm cốt lõi là 'Dinh dưỡng' và 'Bệnh tật'.\n- Phương án C sai: Thiếu nhóm 'Di truyền' và 'Bệnh tật'; thể thao hay khí hậu không phải 4 trụ cột phân loại chuẩn trong giáo trình.\n- Phương án D sai: Bỏ sót 'Di truyền', 'Dinh dưỡng' và 'Môi trường' tổng thể.\n\n• Ghi chú hiệu đính:\nĐề gốc đã nhắc đủ 4 nhóm yếu tố ('gen, dinh dưỡng, bệnh tật, môi trường?') nhưng chưa có thân câu hỏi và 4 phương án trắc nghiệm. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 41 ISSR K117), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Theo bài giảng Phát triển tâm thần vận động của trẻ em, bốn nhóm yếu tố chính ảnh hưởng đến quá trình phát triển tâm thần vận động ở trẻ là gì?\nA. Di truyền (gen), dinh dưỡng, bệnh tật, môi trường.\nB. Di truyền, kinh tế, học tập, giới tính.\nC. Dinh dưỡng, thể thao, khí hậu, chủng tộc.\nD. Bệnh tật, thuốc men, tuổi của mẹ, địa lý.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Phát triển tâm thần vận động của trẻ em (Module S2.8 ĐHYHN), sự phát triển tâm thần vận động của trẻ chịu chi phối đồng thời bởi 4 nhóm yếu tố cốt lõi: (1) DI TRUYỀN (GEN): quy định tiềm năng phát triển thần kinh, các bất thường gen/NST như Down, Fragile X gây chậm phát triển; (2) DINH DƯỠNG: cung cấp năng lượng và vi chất (sắt, iod, acid béo thiết yếu, protein) cho quá trình myelin hóa và tạo synap; (3) BỆNH TẬT: các bệnh lý chu sinh (ngạt, vàng da nhân), nhiễm trùng TKTƯ, suy giáp bẩm sinh làm gián đoạn phát triển; (4) MÔI TRƯỜNG: chăm sóc gia đình, tương tác xã hội, kích thích giáo dục sớm và điều kiện sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B sai: Kinh tế và học tập chỉ là các yếu tố nhỏ nằm trong nhóm 'Môi trường', bỏ sót 2 nhóm cốt lõi là 'Dinh dưỡng' và 'Bệnh tật'.\n- Phương án C sai: Thiếu nhóm 'Di truyền' và 'Bệnh tật'; thể thao hay khí hậu không phải 4 trụ cột phân loại chuẩn trong giáo trình.\n- Phương án D sai: Bỏ sót 'Di truyền', 'Dinh dưỡng' và 'Môi trường' tổng thể."
     },
     {
       "id": "q_174",
@@ -3289,17 +3355,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 174 (Phần III). [Mục 37] Hỏi về hội chứng nào là hội chứng có bất thường cấu trúc nhiễm\nsắc thể\n1. Rett\n2. Jacobs\n3. Rối loạn lưỡng cực\n4. …",
+      "q": "Câu 174 (Phần III). Hội chứng/bệnh lý tâm thần nào sau đây có nguyên nhân do BẤT THƯỜNG CẤU TRÚC nhiễm sắc thể?",
       "options": [
         "A. Hội chứng Rett.",
         "B. Hội chứng Jacobs (47,XYY).",
         "C. Rối loạn lưỡng cực.",
-        "D. Hội chứng DiGeorge (mất đoạn 22q11.2).\" Chốt đáp án D."
+        "D. Hội chứng DiGeorge (mất đoạn 22q11.2)."
       ],
       "correct_idx": 3,
-      "ans": "D. Hội chứng DiGeorge (mất đoạn 22q11.2).\" Chốt đáp án D.",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): HỘI CHỨNG DIGEORGE (hội chứng mất đoạn 22q11.2 - del(22)(q11.2)) là điển hình của BẤT THƯỜNG CẤU TRÚC NHIỄM SẮC THỂ (vi mất đoạn...",
-      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): HỘI CHỨNG DIGEORGE (hội chứng mất đoạn 22q11.2 - del(22)(q11.2)) là điển hình của BẤT THƯỜNG CẤU TRÚC NHIỄM SẮC THỂ (vi mất đoạn nhánh dài NST số 22). Hội chứng này gây dị tật tim bẩm sinh, thiểu sản tuyến ức, hạ calci máu và là yếu tố nguy cơ di truyền mạnh nhất của tâm thần phân liệt (khoảng 25–30% bệnh nhân phát triển tâm thần phân liệt).\n\n• Phân tích các phương án khác:\n- Phương án A (Hội chứng Rett) sai: Là bệnh DI TRUYỀN ĐƠN GEN (đột biến gen MECP2 trên NST X, trội liên kết X, thường gặp ở bé gái với thoái triển kỹ năng, động tác xoắn tay); sẽ đúng nếu đề hỏi rối loạn tâm thần/tự kỷ do di truyền đơn gen.\n- Phương án B (Hội chứng Jacobs - 47,XYY) sai: Là BẤT THƯỜNG SỐ LƯỢNG NST (thừa 1 NST giới tính Y), không phải bất thường cấu trúc NST; sẽ đúng nếu đề hỏi hội chứng do bất thường số lượng NST.\n- Phương án C (Rối loạn lưỡng cực) sai: Là bệnh lý di truyền ĐA GEN / ĐA NHÂN TỐ; sẽ đúng nếu đề hỏi rối loạn khí sắc có cơ sở di truyền đa nhân tố.\n\n• Ghi chú hiệu đính:\nĐề gốc hỏi 'hội chứng nào là hội chứng có bất thường cấu trúc nhiễm sắc thể' nhưng bị khuyết phương án 4 ('4. …') — vốn chính là đáp án đúng! Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 23 & trang 11 SVTN), đáp án bị khuyết là HỘI CHỨNG DIGEORGE (mất đoạn 22q11.2). Đã phục dựng hoàn chỉnh:\n\"Hội chứng/bệnh lý tâm thần nào sau đây có nguyên nhân do BẤT THƯỜNG CẤU TRÚC nhiễm sắc thể?\nA. Hội chứng Rett.\nB. Hội chứng Jacobs (47,XYY).\nC. Rối loạn lưỡng cực.\nD. Hội chứng DiGeorge (mất đoạn 22q11.2).\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Hội chứng DiGeorge (mất đoạn 22q11.2).",
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): HỘI CHỨNG DIGEORGE (hội chứng mất đoạn 22q11.2 - del(22)(q11.2)) là điển hình của BẤT THƯỜNG CẤU TRÚC NHIỄM SẮC THỂ (vi mất đoạn nhánh dài NST số 22). Hội chứng này gây dị tật tim bẩm sinh, thiểu sản tuyến ức, hạ calci máu và là yếu tố nguy cơ di truyền mạnh nhất của tâm thần phân liệt (khoảng 25–30% bệnh nhân phát triển tâm thần phân liệt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Hội chứng Rett) sai: Là bệnh DI TRUYỀN ĐƠN GEN (đột biến gen MECP2 trên NST X, trội liên kết X, thường gặp ở bé gái với thoái triển kỹ năng, động tác xoắn tay); sẽ đúng nếu đề hỏi rối loạn tâm thần/tự kỷ do di truyền đơn gen.\n- Phương án B (Hội chứng Jacobs - 47,XYY) sai: Là BẤT THƯỜNG SỐ LƯỢNG NST (thừa 1 NST giới tính Y), không phải bất thường cấu trúc NST; sẽ đúng nếu đề hỏi hội chứng do bất thường số lượng NST.\n- Phương án C (Rối loạn lưỡng cực) sai: Là bệnh lý di truyền ĐA GEN / ĐA NHÂN TỐ; sẽ đúng nếu đề hỏi rối loạn khí sắc có cơ sở di truyền đa nhân tố."
     },
     {
       "id": "q_175",
@@ -3307,17 +3373,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 175 (Phần III). [Mục 38] Hỏi về rối loạn phổ tự kỷ\n1. Bệnh di truyền đơn gen\n2. Bệnh di truyền đa gen\n3. Bệnh đa nhân tố\n4. …",
+      "q": "Câu 175 (Phần III). Xét về mặt di truyền học đại cương, rối loạn phổ tự kỷ (ASD) chủ yếu thuộc nhóm bệnh lý nào sau đây?",
       "options": [
         "A. Bệnh di truyền đơn gen.",
         "B. Bệnh di truyền đa gen thuần túy (không có vai trò môi trường).",
         "C. Bệnh di truyền đa nhân tố (tương tác giữa nhiều gen và yếu tố môi trường).",
-        "D. Bệnh di truyền ty thể.\" Chốt đáp án C."
+        "D. Bệnh di truyền ty thể."
       ],
       "correct_idx": 2,
       "ans": "C. Bệnh di truyền đa nhân tố (tương tác giữa nhiều gen và yếu tố môi trường).",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): Rối loạn phổ tự kỷ (ASD) — cũng như phần lớn các rối loạn tâm thần phổ biến khác — có bản chất là BỆNH DI TRUYỀN ĐA NHÂN TỐ, phát...",
-      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): Rối loạn phổ tự kỷ (ASD) — cũng như phần lớn các rối loạn tâm thần phổ biến khác — có bản chất là BỆNH DI TRUYỀN ĐA NHÂN TỐ, phát sinh từ sự tương tác phức tạp giữa nhiều gen nhạy cảm (đa gen) và các yếu tố môi trường (tuổi bố mẹ cao, biến chứng thai kỳ/chu sinh, nhiễm trùng mẹ khi mang thai...). Dù một tỷ lệ nhỏ (~10–20%) tự kỷ thứ phát nằm trong các hội chứng đơn gen (Fragile X, Rett) hoặc bất thường NST, bản chất chung của rối loạn phổ tự kỷ vẫn là đa nhân tố.\n\n• Phân tích các phương án khác:\n- Phương án A (Di truyền đơn gen) sai cho ASD nói chung: Chỉ đúng với các hội chứng tự kỷ thứ phát cụ thể như hội chứng Rett (gen MECP2) hoặc hội chứng NST X dễ gãy Fragile X (gen FMR1).\n- Phương án B (Di truyền đa gen thuần túy) sai vì bỏ qua vai trò đã được chứng minh của các yếu tố môi trường (bằng chứng là cặp sinh đôi cùng trứng không có tỷ lệ đồng mắc 100%).\n- Phương án D (Di truyền ty thể) sai: Di truyền hoàn toàn theo dòng mẹ với các bệnh cơ - não ty thể (MELAS, MERRF), không phải cơ chế chung của ASD.\n\n• Ghi chú hiệu đính:\nĐề gốc khuyết phương án 4 ('4. …'). Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 26 ISSR K117 & SVTN trang 4), đã phục dựng đầy đủ 4 phương án:\n\"Xét về mặt di truyền học đại cương, rối loạn phổ tự kỷ (ASD) chủ yếu thuộc nhóm bệnh lý nào sau đây?\nA. Bệnh di truyền đơn gen.\nB. Bệnh di truyền đa gen thuần túy (không có vai trò môi trường).\nC. Bệnh di truyền đa nhân tố (tương tác giữa nhiều gen và yếu tố môi trường).\nD. Bệnh di truyền ty thể.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): Rối loạn phổ tự kỷ (ASD) — cũng như phần lớn các rối loạn tâm thần phổ biến khác — có bản chất là BỆNH DI TRUYỀN ĐA NHÂN TỐ, phát sinh từ sự tương tác phức tạp giữa nhiều gen nhạy cảm (đa gen) và các yếu tố môi trường (tuổi bố mẹ cao, biến chứng thai kỳ/chu sinh, nhiễm trùng mẹ khi mang thai...). Dù một tỷ lệ nhỏ (~10–20%) tự kỷ thứ phát nằm trong các hội chứng đơn gen (Fragile X, Rett) hoặc bất thường NST, bản chất chung của rối loạn phổ tự kỷ vẫn là đa nhân tố.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Di truyền đơn gen) sai cho ASD nói chung: Chỉ đúng với các hội chứng tự kỷ thứ phát cụ thể như hội chứng Rett (gen MECP2) hoặc hội chứng NST X dễ gãy Fragile X (gen FMR1).\n- Phương án B (Di truyền đa gen thuần túy) sai vì bỏ qua vai trò đã được chứng minh của các yếu tố môi trường (bằng chứng là cặp sinh đôi cùng trứng không có tỷ lệ đồng mắc 100%).\n- Phương án D (Di truyền ty thể) sai: Di truyền hoàn toàn theo dòng mẹ với các bệnh cơ - não ty thể (MELAS, MERRF), không phải cơ chế chung của ASD."
     },
     {
       "id": "q_176",
@@ -3325,17 +3391,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 176 (Phần III). [Mục 39] Về cấu trúc chi phối trên cả của hệ viền\n1. Hồi hải mã\n2. Phức hợp hạnh nhân\n3. Vùng vách\n4. …\nĐặc điểm tâm lý người bệnh tâm thần",
+      "q": "Câu 176 (Phần III). Cấu trúc nào sau đây được xem là trung tâm kiểm soát chính (chi phối đầu ra thần kinh tự chủ, nội tiết và hành vi) của hệ viền?",
       "options": [
         "A. Hồi hải mã.",
         "B. Phức hợp hạnh nhân.",
         "C. Vùng vách.",
-        "D. Vùng dưới đồi (Hypothalamus).\" Chốt đáp án D."
+        "D. Vùng dưới đồi (Hypothalamus)."
       ],
       "correct_idx": 3,
-      "ans": "D. Vùng dưới đồi (Hypothalamus).\" Chốt đáp án D.",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN và Guyton (bài Hệ viền và vùng dưới đồi): Mặc dù hệ viền bao gồm nhiều cấu trúc vỏ và dưới vỏ, VÙNG DƯỚI ĐỒI (Hypothalamus) nằm ở vị trí trung tâm và là...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN và Guyton (bài Hệ viền và vùng dưới đồi): Mặc dù hệ viền bao gồm nhiều cấu trúc vỏ và dưới vỏ, VÙNG DƯỚI ĐỒI (Hypothalamus) nằm ở vị trí trung tâm và là 'trung tâm điều hành/đầu ra chính' chi phối trên cả của hệ viền. Nó nhận thông tin từ hồi hải mã (qua vòm), hạnh nhân, vùng vách và vỏ não viền để điều khiển đồng bộ hệ thần kinh tự chủ (giao cảm, phó giao cảm), hệ nội tiết (trục dưới đồi - tuyến yên) và các hành vi bản năng (đói, khát, tình dục, giận dữ, sợ hãi).\n\n• Phân tích các phương án khác:\n- Phương án A (Hồi hải mã) sai: Hồi hải mã là trung tâm củng cố trí nhớ dài hạn (chuyển trí nhớ ngắn hạn thành dài hạn) và định hướng không gian; sẽ đúng nếu đề hỏi tổn thương cấu trúc nào gây chứng quên thuận chiều/ngược chiều.\n- Phương án B (Phức hợp hạnh nhân - Amygdala) sai: Chuyên biệt về xử lý cảm xúc sợ hãi, hung hãn và gắn ý nghĩa cảm xúc cho kích thích; sẽ đúng nếu đề hỏi cấu trúc xử lý cảm xúc sợ hãi hoặc hội chứng Klüver-Bucy.\n- Phương án C (Vùng vách - Septal area) sai: Liên quan đến trung tâm khoái cảm/tưởng thưởng và điều hòa hành vi cảm xúc, không phải trung tâm điều hành chung toàn bộ hệ viền.\n\n• Ghi chú hiệu đính:\nĐề gốc hỏi 'Về cấu trúc chi phối trên cả của hệ viền' và khuyết phương án 4 ('4. …') — vốn chính là đáp án đúng! Đối chiếu với đề thi S2.8 K117 ĐHYHN (SVTN trang 11-12: 'Trung tâm của hệ viền -> Dưới đồi') và giáo trình Sinh lý học Guyton/ĐHYHN, đã phục dựng đầy đủ 4 phương án:\n\"Cấu trúc nào sau đây được xem là trung tâm kiểm soát chính (chi phối đầu ra thần kinh tự chủ, nội tiết và hành vi) của hệ viền?\nA. Hồi hải mã.\nB. Phức hợp hạnh nhân.\nC. Vùng vách.\nD. Vùng dưới đồi (Hypothalamus).\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Vùng dưới đồi (Hypothalamus).",
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh lý học ĐHYHN và Guyton (bài Hệ viền và vùng dưới đồi): Mặc dù hệ viền bao gồm nhiều cấu trúc vỏ và dưới vỏ, VÙNG DƯỚI ĐỒI (Hypothalamus) nằm ở vị trí trung tâm và là 'trung tâm điều hành/đầu ra chính' chi phối trên cả của hệ viền. Nó nhận thông tin từ hồi hải mã (qua vòm), hạnh nhân, vùng vách và vỏ não viền để điều khiển đồng bộ hệ thần kinh tự chủ (giao cảm, phó giao cảm), hệ nội tiết (trục dưới đồi - tuyến yên) và các hành vi bản năng (đói, khát, tình dục, giận dữ, sợ hãi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Hồi hải mã) sai: Hồi hải mã là trung tâm củng cố trí nhớ dài hạn (chuyển trí nhớ ngắn hạn thành dài hạn) và định hướng không gian; sẽ đúng nếu đề hỏi tổn thương cấu trúc nào gây chứng quên thuận chiều/ngược chiều.\n- Phương án B (Phức hợp hạnh nhân - Amygdala) sai: Chuyên biệt về xử lý cảm xúc sợ hãi, hung hãn và gắn ý nghĩa cảm xúc cho kích thích; sẽ đúng nếu đề hỏi cấu trúc xử lý cảm xúc sợ hãi hoặc hội chứng Klüver-Bucy.\n- Phương án C (Vùng vách - Septal area) sai: Liên quan đến trung tâm khoái cảm/tưởng thưởng và điều hòa hành vi cảm xúc, không phải trung tâm điều hành chung toàn bộ hệ viền."
     },
     {
       "id": "q_177",
@@ -3343,17 +3409,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 177 (Phần III). [Mục 40] Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?",
+      "q": "Câu 177 (Phần III). Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?",
       "options": [
-        "A. Tăng huyết áp và co mạch ngoại vi",
-        "B. Giảm nhịp tim",
-        "C. Giãn mạch ngoại vi",
-        "D. Cả B và C đều đúng"
+        "A. Tăng huyết áp và co mạch ngoại vi.",
+        "B. Giảm nhịp tim.",
+        "C. Giãn mạch ngoại vi.",
+        "D. Cả B và C đều đúng."
       ],
       "correct_idx": 3,
-      "ans": "D. Cả B và C đều đúng",
-      "hint": "Gợi ý (Sinh lý Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ và vùng dưới đồi): Vùng dưới đồi là trung tâm cao cấp điều hòa hệ thần kinh tự chủ với sự phân khu rõ rệt: - Phần TRƯỚC...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ và vùng dưới đồi): Vùng dưới đồi là trung tâm cao cấp điều hòa hệ thần kinh tự chủ với sự phân khu rõ rệt:\n- Phần TRƯỚC (vùng trước thị và vùng trên chéo thị giác / supraoptic - anterior hypothalamus): là trung tâm PHÓ GIAO CẢM. Kích thích vùng này gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp, tăng nhu động tiêu hóa, co đồng tử và tản nhiệt.\n- Phần SAU và BÊN (posterior & lateral hypothalamus): là trung tâm GIAO CẢM. Kích thích vùng này gây tăng huyết áp, tăng nhịp tim, co mạch ngoại vi, giãn đồng tử và sinh nhiệt.\n\n• Phân tích các phương án khác:\n- Phương án A (Tăng huyết áp và co mạch ngoại vi) sai: Đây là đáp ứng GIAO CẢM; chỉ đúng khi kích thích phần SAU (hoặc phần bên) của vùng dưới đồi.\n- Phương án B (Giảm nhịp tim) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giãn mạch (C); sẽ là đáp án duy nhất nếu các phương án nhiễu khác đều là tác dụng giao cảm (tăng HA, co mạch, giãn đồng tử).\n- Phương án C (Giãn mạch ngoại vi) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giảm nhịp tim (B); sẽ là đáp án duy nhất nếu đề không kèm phương án B.\n\n• Ghi chú hiệu đính:\nLƯU Ý HIỆU ĐÍNH CHUYÊN MÔN RẤT QUAN TRỌNG: Đề gốc hỏi 'Kích thích phần trên chéo thị giác của vùng dưới đồi gây: 1. Tăng huyết áp, 2. Giảm nhịp tim, 3. Giãn mạch, 4. …'. Lưu ý hai điểm cốt lõi: (1) Phần TRƯỚC vùng dưới đồi (gồm vùng trước thị và vùng TRÊN CHÉO THỊ GIÁC) là trung tâm PHÓ GIAO CẢM -> kích thích gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp; ngược lại, phần SAU và BÊN vùng dưới đồi mới là trung tâm GIAO CẢM (tăng huyết áp, tăng nhịp tim, co mạch). Trong một số tài liệu review SVTN/ISSR K117 sinh viên đã khoanh nhầm 'Tăng huyết áp' là HOÀN TOÀN SAI! (2) Đề gốc liệt kê cả '2. Giảm nhịp tim' và '3. Giãn mạch' đều là tác dụng đúng của kích thích phần trước vùng dưới đồi, nên đã phục dựng phương án D là 'Cả B và C đều đúng' để đảm bảo tính chặt chẽ tuyệt đối:\n\"Kích thích vào phần trước (vùng trên chéo thị giác) của vùng dưới đồi sẽ gây ra đáp ứng nào sau đây?\nA. Tăng huyết áp và co mạch ngoại vi.\nB. Giảm nhịp tim.\nC. Giãn mạch ngoại vi.\nD. Cả B và C đều đúng.\"\nChốt đáp án D (bác bỏ hoàn toàn đáp án sai 'Tăng huyết áp' ở một số bản review sinh viên).\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Cả B và C đều đúng.",
+      "hint": "Gợi ý: Phân tích cơ chế sinh lý nơron, điện thế màng, cung phản xạ tủy sống và điều hòa hệ thần kinh tự chủ theo Giáo trình Sinh lý học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ và vùng dưới đồi): Vùng dưới đồi là trung tâm cao cấp điều hòa hệ thần kinh tự chủ với sự phân khu rõ rệt:\n- Phần TRƯỚC (vùng trước thị và vùng trên chéo thị giác / supraoptic - anterior hypothalamus): là trung tâm PHÓ GIAO CẢM. Kích thích vùng này gây GIẢM NHỊP TIM, GIÃN MẠCH, hạ huyết áp, tăng nhu động tiêu hóa, co đồng tử và tản nhiệt.\n- Phần SAU và BÊN (posterior & lateral hypothalamus): là trung tâm GIAO CẢM. Kích thích vùng này gây tăng huyết áp, tăng nhịp tim, co mạch ngoại vi, giãn đồng tử và sinh nhiệt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Tăng huyết áp và co mạch ngoại vi) sai: Đây là đáp ứng GIAO CẢM; chỉ đúng khi kích thích phần SAU (hoặc phần bên) của vùng dưới đồi.\n- Phương án B (Giảm nhịp tim) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giãn mạch (C); sẽ là đáp án duy nhất nếu các phương án nhiễu khác đều là tác dụng giao cảm (tăng HA, co mạch, giãn đồng tử).\n- Phương án C (Giãn mạch ngoại vi) đúng nhưng chưa đầy đủ vì bỏ sót tác dụng giảm nhịp tim (B); sẽ là đáp án duy nhất nếu đề không kèm phương án B."
     },
     {
       "id": "q_178",
@@ -3361,17 +3427,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 178 (Phần III). [Mục 41] Hỏi về phản xạ fight or flight, đồng tử sẽ như thế nào",
+      "q": "Câu 178 (Phần III). Trong phản xạ 'chiến đấu hay bỏ chạy' (fight-or-flight) khi cơ thể đối mặt với stress cấp tính, kích thước đồng tử sẽ thay đổi như thế nào và theo cơ chế nào?",
       "options": [
         "A. Giãn đồng tử do kích thích hệ giao cảm làm co cơ tia mống mắt.",
         "B. Co đồng tử do kích thích hệ phó giao cảm làm co cơ vòng mống mắt.",
         "C. Giãn đồng tử do kích thích hệ phó giao cảm làm giãn cơ vòng mống mắt.",
-        "D. Không thay đổi kích thước vì đồng tử chỉ phụ thuộc cường độ ánh sáng.\" Chốt đáp án A."
+        "D. Không thay đổi kích thước vì đồng tử chỉ phụ thuộc cường độ ánh sáng."
       ],
       "correct_idx": 0,
       "ans": "A. Giãn đồng tử do kích thích hệ giao cảm làm co cơ tia mống mắt.",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Phản xạ 'chiến đấu hay bỏ chạy' (fight-or-flight) là đáp ứng CƯỜNG GIAO CẢM cấp tính (hoạt hóa hệ thần kinh giao cảm và tủy thượng thận tiết Adrenalin/Noradrenalin). Noradrenalin gắn lên thụ...",
-      "exp": "Phản xạ 'chiến đấu hay bỏ chạy' (fight-or-flight) là đáp ứng CƯỜNG GIAO CẢM cấp tính (hoạt hóa hệ thần kinh giao cảm và tủy thượng thận tiết Adrenalin/Noradrenalin). Noradrenalin gắn lên thụ thể alpha-1 adrenergic trên CƠ TIA (cơ giãn) MỐNG MẮT làm cơ này co lại, kéo bờ đồng tử ra ngoài gây GIÃN ĐỒNG TỬ (mydriasis), giúp tăng lượng ánh sáng vào võng mạc và mở rộng trường nhìn để phát hiện mối nguy hiểm.\n\n• Phân tích các phương án khác:\n- Phương án B (Co đồng tử - phó giao cảm) sai: Đây là đáp ứng của trạng thái 'nghỉ ngơi và tiêu hóa' (rest-and-digest) khi kích thích hệ phó giao cảm (dây III, thụ thể M3 làm co cơ vòng mống mắt); sẽ đúng khi hỏi phản xạ ánh sáng hoặc trạng thái cường phó giao cảm.\n- Phương án C sai về cơ chế: Giãn đồng tử do hoạt hóa giao cảm (hoặc do ức chế phó giao cảm như nhỏ thuốc Atropin), không phải do 'kích thích phó giao cảm'.\n- Phương án D sai: Đồng tử chịu sự chi phối kép của cả phản xạ ánh sáng lẫn hệ thần kinh tự chủ (cảm xúc, đau, stress).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về phản xạ fight or flight, đồng tử sẽ như thế nào', thiếu 4 phương án. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN về đáp ứng giao cảm trong stress:\n\"Trong phản xạ 'chiến đấu hay bỏ chạy' (fight-or-flight) khi cơ thể đối mặt với stress cấp tính, kích thước đồng tử sẽ thay đổi như thế nào và theo cơ chế nào?\nA. Giãn đồng tử do kích thích hệ giao cảm làm co cơ tia mống mắt.\nB. Co đồng tử do kích thích hệ phó giao cảm làm co cơ vòng mống mắt.\nC. Giãn đồng tử do kích thích hệ phó giao cảm làm giãn cơ vòng mống mắt.\nD. Không thay đổi kích thước vì đồng tử chỉ phụ thuộc cường độ ánh sáng.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu căn nguyên vi sinh/ký sinh trùng theo đường lây - lứa tuổi, thành phần dịch não tủy và chuyển hóa hóa sinh thần kinh theo Giáo trình ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản xạ 'chiến đấu hay bỏ chạy' (fight-or-flight) là đáp ứng CƯỜNG GIAO CẢM cấp tính (hoạt hóa hệ thần kinh giao cảm và tủy thượng thận tiết Adrenalin/Noradrenalin). Noradrenalin gắn lên thụ thể alpha-1 adrenergic trên CƠ TIA (cơ giãn) MỐNG MẮT làm cơ này co lại, kéo bờ đồng tử ra ngoài gây GIÃN ĐỒNG TỬ (mydriasis), giúp tăng lượng ánh sáng vào võng mạc và mở rộng trường nhìn để phát hiện mối nguy hiểm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Co đồng tử - phó giao cảm) sai: Đây là đáp ứng của trạng thái 'nghỉ ngơi và tiêu hóa' (rest-and-digest) khi kích thích hệ phó giao cảm (dây III, thụ thể M3 làm co cơ vòng mống mắt); sẽ đúng khi hỏi phản xạ ánh sáng hoặc trạng thái cường phó giao cảm.\n- Phương án C sai về cơ chế: Giãn đồng tử do hoạt hóa giao cảm (hoặc do ức chế phó giao cảm như nhỏ thuốc Atropin), không phải do 'kích thích phó giao cảm'.\n- Phương án D sai: Đồng tử chịu sự chi phối kép của cả phản xạ ánh sáng lẫn hệ thần kinh tự chủ (cảm xúc, đau, stress)."
     },
     {
       "id": "q_179",
@@ -3379,17 +3445,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 179 (Phần III). [Mục 42] Hỏi về Alzheimer và thuốc điều trị",
+      "q": "Câu 179 (Phần III). Nhóm thuốc điều trị triệu chứng hàng đầu trong bệnh Alzheimer (như Donepezil, Rivastigmine, Galantamine) có tác dụng chính dựa trên cơ chế nào sau đây?",
       "options": [
         "A. Tăng nồng độ Acetylcholine (ACh) tại khe synap trong hệ thần kinh trung ương.",
         "B. Tăng nồng độ GABA tại khe synap.",
         "C. Tăng cường kích thích thụ thể Glutamate (NMDA).",
-        "D. Ức chế giải phóng Dopamine tại thể vân.\" Chốt đáp án A."
+        "D. Ức chế giải phóng Dopamine tại thể vân."
       ],
       "correct_idx": 0,
       "ans": "A. Tăng nồng độ Acetylcholine (ACh) tại khe synap trong hệ thần kinh trung ương.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Bệnh Alzheimer đặc trưng bởi sự lắng đọng mảng beta-amyloid, đám rối sợi thần kinh protein Tau và đặc biệt là sự thoái hóa nặng nề...",
-      "exp": "Theo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Bệnh Alzheimer đặc trưng bởi sự lắng đọng mảng beta-amyloid, đám rối sợi thần kinh protein Tau và đặc biệt là sự thoái hóa nặng nề các nơron cholinergic ở nhân đáy Meynert dẫn đến thiếu hụt Acetylcholine (ACh) ở vỏ não và hồi hải mã — gây suy giảm trí nhớ và nhận thức. Vì vậy, nhóm thuốc nền tảng (ức chế enzym acetylcholinesterase: Donepezil, Rivastigmine, Galantamine) nhằm TĂNG nồng độ ACh tại khe synap (ngoài ra giai đoạn trung bình-nặng phối hợp Memantine đối kháng thụ thể NMDA của Glutamate).\n\n• Phân tích các phương án khác:\n- Phương án B (Tăng GABA) sai: Là cơ chế của thuốc an thần gây ngủ (Benzodiazepin, Barbiturat) và một số thuốc chống động kinh, không điều trị sa sút trí tuệ Alzheimer (thậm chí thuốc tăng GABA làm nặng thêm suy giảm trí nhớ).\n- Phương án C (Tăng kích thích Glutamate/NMDA) sai: Ngược hoàn toàn! Trong bệnh Alzheimer, kích thích quá mức thụ thể NMDA gây độc tế bào thần kinh do dòng Ca2+ vào ồ ạt, nên thuốc Memantine có cơ chế ĐỐI KHÁNG (ức chế) thụ thể NMDA.\n- Phương án D (Ức chế Dopamine) sai: Là cơ chế của thuốc an thần kinh (chống loạn thần), không dùng để cải thiện nhận thức trong Alzheimer.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về Alzheimer và thuốc điều trị'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 9 ISSR K117), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Nhóm thuốc điều trị triệu chứng hàng đầu trong bệnh Alzheimer (như Donepezil, Rivastigmine, Galantamine) có tác dụng chính dựa trên cơ chế nào sau đây?\nA. Tăng nồng độ Acetylcholine (ACh) tại khe synap trong hệ thần kinh trung ương.\nB. Tăng nồng độ GABA tại khe synap.\nC. Tăng cường kích thích thụ thể Glutamate (NMDA).\nD. Ức chế giải phóng Dopamine tại thể vân.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Bệnh Alzheimer đặc trưng bởi sự lắng đọng mảng beta-amyloid, đám rối sợi thần kinh protein Tau và đặc biệt là sự thoái hóa nặng nề các nơron cholinergic ở nhân đáy Meynert dẫn đến thiếu hụt Acetylcholine (ACh) ở vỏ não và hồi hải mã — gây suy giảm trí nhớ và nhận thức. Vì vậy, nhóm thuốc nền tảng (ức chế enzym acetylcholinesterase: Donepezil, Rivastigmine, Galantamine) nhằm TĂNG nồng độ ACh tại khe synap (ngoài ra giai đoạn trung bình-nặng phối hợp Memantine đối kháng thụ thể NMDA của Glutamate).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Tăng GABA) sai: Là cơ chế của thuốc an thần gây ngủ (Benzodiazepin, Barbiturat) và một số thuốc chống động kinh, không điều trị sa sút trí tuệ Alzheimer (thậm chí thuốc tăng GABA làm nặng thêm suy giảm trí nhớ).\n- Phương án C (Tăng kích thích Glutamate/NMDA) sai: Ngược hoàn toàn! Trong bệnh Alzheimer, kích thích quá mức thụ thể NMDA gây độc tế bào thần kinh do dòng Ca2+ vào ồ ạt, nên thuốc Memantine có cơ chế ĐỐI KHÁNG (ức chế) thụ thể NMDA.\n- Phương án D (Ức chế Dopamine) sai: Là cơ chế của thuốc an thần kinh (chống loạn thần), không dùng để cải thiện nhận thức trong Alzheimer."
     },
     {
       "id": "q_180",
@@ -3397,17 +3463,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 180 (Phần III). [Mục 43] Hỏi về cơ chế của thuốc điều trị trầm cảm",
+      "q": "Câu 180 (Phần III). Cơ chế tác dụng chung của các nhóm thuốc chống trầm cảm kinh điển (SSRI, SNRI, TCA, MAOI) là làm tăng nồng độ chất dẫn truyền thần kinh nào tại khe synap (thông qua ức chế tái thu hồi hoặc ức chế enzym thoái hóa MAO)?",
       "options": [
         "A. Noradrenalin (NE) và Serotonin (5-HT).",
         "B. Acetylcholine (ACh) và Glycine.",
         "C. GABA và Glutamate.",
-        "D. Histamine và Adenosine.\" Chốt đáp án A."
+        "D. Histamine và Adenosine."
       ],
       "correct_idx": 0,
       "ans": "A. Noradrenalin (NE) và Serotonin (5-HT).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý thuốc chống trầm cảm (ĐHYHN): Giả thuyết sinh học nền tảng của trầm cảm là sự thiếu hụt các monoamine — chủ yếu là SEROTONIN (5-HT) và NORADRENALIN (NE) tại khe synap...",
-      "exp": "Theo bài giảng Dược lý thuốc chống trầm cảm (ĐHYHN): Giả thuyết sinh học nền tảng của trầm cảm là sự thiếu hụt các monoamine — chủ yếu là SEROTONIN (5-HT) và NORADRENALIN (NE) tại khe synap TKTƯ. Các thuốc chống trầm cảm tác động theo hai hướng chính: (1) Ức chế tái thu hồi ở màng trước synap (SSRI chọn lọc 5-HT như Fluoxetine, Sertraline; SNRI và TCA ức chế tái thu hồi cả 5-HT và NE); (2) Ức chế enzym MAO-A (nhóm MAOI) ngăn cản sự thoái hóa của NE và 5-HT. Tất cả đều nhằm tăng nồng độ NE và 5-HT tại khe synap.\n\n• Phân tích các phương án khác:\n- Phương án B (ACh và Glycine) sai: Tăng ACh là mục tiêu điều trị bệnh Alzheimer; ngược lại thuốc chống trầm cảm 3 vòng (TCA) thường gây tác dụng phụ kháng cholinergic (khô miệng, táo bón, bí tiểu).\n- Phương án C (GABA và Glutamate) sai: Mất cân bằng GABA/Glutamate là cơ chế chính của động kinh và thuốc gây ngủ/giải lo âu (tuy Ketamine tác động lên NMDA được dùng cho trầm cảm kháng trị nhưng không phải cơ chế chung của các nhóm kinh điển).\n- Phương án D (Histamine và Adenosine) sai: Ức chế thụ thể H1 là tác dụng không mong muốn gây buồn ngủ, tăng cân của TCA và thuốc an thần kinh.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về cơ chế của thuốc điều trị trầm cảm'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 10 ISSR K117), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Cơ chế tác dụng chung của các nhóm thuốc chống trầm cảm kinh điển (SSRI, SNRI, TCA, MAOI) là làm tăng nồng độ chất dẫn truyền thần kinh nào tại khe synap (thông qua ức chế tái thu hồi hoặc ức chế enzym thoái hóa MAO)?\nA. Noradrenalin (NE) và Serotonin (5-HT).\nB. Acetylcholine (ACh) và Glycine.\nC. GABA và Glutamate.\nD. Histamine và Adenosine.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý thuốc chống trầm cảm (ĐHYHN): Giả thuyết sinh học nền tảng của trầm cảm là sự thiếu hụt các monoamine — chủ yếu là SEROTONIN (5-HT) và NORADRENALIN (NE) tại khe synap TKTƯ. Các thuốc chống trầm cảm tác động theo hai hướng chính: (1) Ức chế tái thu hồi ở màng trước synap (SSRI chọn lọc 5-HT như Fluoxetine, Sertraline; SNRI và TCA ức chế tái thu hồi cả 5-HT và NE); (2) Ức chế enzym MAO-A (nhóm MAOI) ngăn cản sự thoái hóa của NE và 5-HT. Tất cả đều nhằm tăng nồng độ NE và 5-HT tại khe synap.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (ACh và Glycine) sai: Tăng ACh là mục tiêu điều trị bệnh Alzheimer; ngược lại thuốc chống trầm cảm 3 vòng (TCA) thường gây tác dụng phụ kháng cholinergic (khô miệng, táo bón, bí tiểu).\n- Phương án C (GABA và Glutamate) sai: Mất cân bằng GABA/Glutamate là cơ chế chính của động kinh và thuốc gây ngủ/giải lo âu (tuy Ketamine tác động lên NMDA được dùng cho trầm cảm kháng trị nhưng không phải cơ chế chung của các nhóm kinh điển).\n- Phương án D (Histamine và Adenosine) sai: Ức chế thụ thể H1 là tác dụng không mong muốn gây buồn ngủ, tăng cân của TCA và thuốc an thần kinh."
     },
     {
       "id": "q_181",
@@ -3415,17 +3481,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 181 (Phần III). [Mục 44] Hỏi về cơ chế của Donepezil",
+      "q": "Câu 181 (Phần III). Cơ chế tác dụng dược lý của thuốc Donepezil trong điều trị bệnh Alzheimer là gì?",
       "options": [
         "A. Ức chế có hồi phục enzym acetylcholinesterase (AChE).",
         "B. Chất chủ vận trực tiếp thụ thể Nicotinic.",
         "C. Chất đối kháng thụ thể Muscarinic.",
-        "D. Chất đối kháng thụ thể NMDA của Glutamate.\" Chốt đáp án A."
+        "D. Chất đối kháng thụ thể NMDA của Glutamate."
       ],
       "correct_idx": 0,
       "ans": "A. Ức chế có hồi phục enzym acetylcholinesterase (AChE).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo giáo trình Dược lý học ĐHYHN: DONEPEZIL là thuốc hàng đầu điều trị sa sút trí tuệ Alzheimer (từ nhẹ đến nặng), tác động theo cơ chế ỨC CHẾ CÓ HỒI PHỤC ENZYM ACETYLCHOLINESTERASE (AChE)...",
-      "exp": "Theo giáo trình Dược lý học ĐHYHN: DONEPEZIL là thuốc hàng đầu điều trị sa sút trí tuệ Alzheimer (từ nhẹ đến nặng), tác động theo cơ chế ỨC CHẾ CÓ HỒI PHỤC ENZYM ACETYLCHOLINESTERASE (AChE) chọn lọc trên hệ thần kinh trung ương. Nhờ ngăn cản sự thủy phân Acetylcholine ở khe synap, Donepezil làm tăng nồng độ và kéo dài thời gian tác dụng của ACh, giúp cải thiện trí nhớ và chức năng nhận thức.\n\n• Phân tích các phương án khác:\n- Phương án B (Chủ vận thụ thể Nicotinic) sai: Donepezil không gắn trực tiếp làm chủ vận thụ thể nicotinic mà tác động gián tiếp qua ức chế enzym phân hủy ACh (cơ chế chủ vận nicotinic là của Nicotin hoặc Varenicline).\n- Phương án C (Đối kháng thụ thể Muscarinic) sai: Thuốc kháng muscarinic (như Atropin, Trihexyphenidyl) làm giảm dẫn truyền cholinergic và gây lú lẫn, suy giảm trí nhớ — chống chỉ định/cần tránh ở bệnh nhân Alzheimer.\n- Phương án D (Đối kháng thụ thể NMDA) sai: Đây là cơ chế của thuốc MEMANTINE (dùng trong bệnh Alzheimer mức độ trung bình - nặng), không phải Donepezil.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về cơ chế của Donepezil'. Đối chiếu với đề thi S2.8 K117 ĐHYHN (câu 2 ISSR K117 & SVTN trang 9), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Cơ chế tác dụng dược lý của thuốc Donepezil trong điều trị bệnh Alzheimer là gì?\nA. Ức chế có hồi phục enzym acetylcholinesterase (AChE).\nB. Chất chủ vận trực tiếp thụ thể Nicotinic.\nC. Chất đối kháng thụ thể Muscarinic.\nD. Chất đối kháng thụ thể NMDA của Glutamate.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Dược lý học ĐHYHN: DONEPEZIL là thuốc hàng đầu điều trị sa sút trí tuệ Alzheimer (từ nhẹ đến nặng), tác động theo cơ chế ỨC CHẾ CÓ HỒI PHỤC ENZYM ACETYLCHOLINESTERASE (AChE) chọn lọc trên hệ thần kinh trung ương. Nhờ ngăn cản sự thủy phân Acetylcholine ở khe synap, Donepezil làm tăng nồng độ và kéo dài thời gian tác dụng của ACh, giúp cải thiện trí nhớ và chức năng nhận thức.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Chủ vận thụ thể Nicotinic) sai: Donepezil không gắn trực tiếp làm chủ vận thụ thể nicotinic mà tác động gián tiếp qua ức chế enzym phân hủy ACh (cơ chế chủ vận nicotinic là của Nicotin hoặc Varenicline).\n- Phương án C (Đối kháng thụ thể Muscarinic) sai: Thuốc kháng muscarinic (như Atropin, Trihexyphenidyl) làm giảm dẫn truyền cholinergic và gây lú lẫn, suy giảm trí nhớ — chống chỉ định/cần tránh ở bệnh nhân Alzheimer.\n- Phương án D (Đối kháng thụ thể NMDA) sai: Đây là cơ chế của thuốc MEMANTINE (dùng trong bệnh Alzheimer mức độ trung bình - nặng), không phải Donepezil."
     },
     {
       "id": "q_182",
@@ -3433,17 +3499,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 182 (Phần III). [Mục 45] …",
+      "q": "Câu 182 (Phần III). Các tác dụng không mong muốn (TDKMM) chủ yếu của thuốc an thần kinh (chống loạn thần) điển hình phát sinh do thuốc ức chế các thụ thể sau đây, TRỪ:",
       "options": [
         "A. Ức chế thụ thể Histamine H1 ở trung ương và ngoại vi (gây buồn ngủ, tăng cân).",
         "B. Ức chế thụ thể alpha-1 adrenergic (gây hạ huyết áp tư thế đứng).",
         "C. Ức chế thụ thể M-cholinergic (gây khô miệng, táo bón, bí tiểu, nhìn mờ).",
-        "D. Ức chế trực tiếp kênh Ca2+ ở màng sau synap.\" Chốt đáp án D."
+        "D. Ức chế trực tiếp kênh Ca2+ ở màng sau synap."
       ],
       "correct_idx": 3,
-      "ans": "D. Ức chế trực tiếp kênh Ca2+ ở màng sau synap.\" Chốt đáp án D.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Thuốc an thần kinh (chống loạn thần, như Haloperidol, Chlorpromazine) có cơ chế điều trị chính là đối kháng thụ thể Dopamine D2...",
-      "exp": "Theo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Thuốc an thần kinh (chống loạn thần, như Haloperidol, Chlorpromazine) có cơ chế điều trị chính là đối kháng thụ thể Dopamine D2 (cũng gây TDKMM ngoại tháp và tăng prolactin). Ngoài ra, chúng còn chẹn không chọn lọc nhiều thụ thể khác gây TDKMM đặc trưng: chẹn H1 (buồn ngủ, tăng cân), chẹn alpha-1 adrenergic (hạ huyết áp tư thế), chẹn M-cholinergic (hội chứng kháng cholinergic). Chúng KHÔNG có cơ chế 'ức chế trực tiếp kênh Ca2+ ở màng sau synap'.\n\n• Phân tích các phương án khác:\n- Phương án A (Ức chế thụ thể H1) sai vì đây là cơ chế TDKMM có thật (gây an thần, buồn ngủ, thèm ăn tăng cân); sẽ đúng nếu đề hỏi cơ chế gây buồn ngủ của thuốc chống loạn thần.\n- Phương án B (Ức chế thụ thể alpha-1) sai vì đây là cơ chế gây hạ huyết áp tư thế đứng kinh điển của Chlorpromazine/Clozapine.\n- Phương án C (Ức chế thụ thể M-cholinergic) sai vì đây là cơ chế gây khô miệng, táo bón, bí tiểu, giảm tiết mồ hôi của thuốc an thần kinh và thuốc chống trầm cảm 3 vòng (TCA).\n- Lưu ý: Cơ chế chẹn kênh Ca2+ (như kênh Ca2+ typ T) thường gặp ở thuốc CHỐNG ĐỘNG KINH (Ethosuximide) hoặc thuốc chẹn kênh calci tim mạch.\n\n• Ghi chú hiệu đính:\nĐề gốc ở Mục 45 chỉ là dấu ba chấm '…' để trống dưới chuyên đề 'TUẦN 7: Dược lý cơ bản nhóm thuốc hướng thần'. Để đảm bảo 100% mục đều có giá trị ôn tập chuẩn xác, đã phục dựng câu hỏi trọng tâm còn thiếu của chính bài giảng này theo ngân hàng đề S2.8 ĐHYHN (câu 44 đề K118 Đội Máu — cơ chế tác dụng không mong muốn của thuốc an thần kinh):\n\"Các tác dụng không mong muốn (TDKMM) chủ yếu của thuốc an thần kinh (chống loạn thần) điển hình phát sinh do thuốc ức chế các thụ thể sau đây, TRỪ:\nA. Ức chế thụ thể Histamine H1 ở trung ương và ngoại vi (gây buồn ngủ, tăng cân).\nB. Ức chế thụ thể alpha-1 adrenergic (gây hạ huyết áp tư thế đứng).\nC. Ức chế thụ thể M-cholinergic (gây khô miệng, táo bón, bí tiểu, nhìn mờ).\nD. Ức chế trực tiếp kênh Ca2+ ở màng sau synap.\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Ức chế trực tiếp kênh Ca2+ ở màng sau synap.",
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý cơ bản nhóm thuốc hướng thần (ĐHYHN): Thuốc an thần kinh (chống loạn thần, như Haloperidol, Chlorpromazine) có cơ chế điều trị chính là đối kháng thụ thể Dopamine D2 (cũng gây TDKMM ngoại tháp và tăng prolactin). Ngoài ra, chúng còn chẹn không chọn lọc nhiều thụ thể khác gây TDKMM đặc trưng: chẹn H1 (buồn ngủ, tăng cân), chẹn alpha-1 adrenergic (hạ huyết áp tư thế), chẹn M-cholinergic (hội chứng kháng cholinergic). Chúng KHÔNG có cơ chế 'ức chế trực tiếp kênh Ca2+ ở màng sau synap'.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Ức chế thụ thể H1) sai vì đây là cơ chế TDKMM có thật (gây an thần, buồn ngủ, thèm ăn tăng cân); sẽ đúng nếu đề hỏi cơ chế gây buồn ngủ của thuốc chống loạn thần.\n- Phương án B (Ức chế thụ thể alpha-1) sai vì đây là cơ chế gây hạ huyết áp tư thế đứng kinh điển của Chlorpromazine/Clozapine.\n- Phương án C (Ức chế thụ thể M-cholinergic) sai vì đây là cơ chế gây khô miệng, táo bón, bí tiểu, giảm tiết mồ hôi của thuốc an thần kinh và thuốc chống trầm cảm 3 vòng (TCA).\n- Lưu ý: Cơ chế chẹn kênh Ca2+ (như kênh Ca2+ typ T) thường gặp ở thuốc CHỐNG ĐỘNG KINH (Ethosuximide) hoặc thuốc chẹn kênh calci tim mạch."
     },
     {
       "id": "q_183",
@@ -3451,17 +3517,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 183 (Phần III). [Mục 46] Hỏi về cơ chế tác dụng của benzodiazepin\nCLBTNTNVậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "q": "Câu 183 (Phần III). Cơ chế tác dụng chính của nhóm thuốc ngủ - giải lo âu Benzodiazepin (như Diazepam, Lorazepam) tại thụ thể GABA-A là gì?",
       "options": [
         "A. Gắn vào vị trí dị lập thể trên thụ thể GABA-A làm tăng tần số mở kênh Cl- (chỉ có tác dụng khi có mặt GABA).",
         "B. Gắn vào thụ thể GABA-A làm tăng thời gian mở kênh Cl- và ở liều cao có thể tự mở kênh không cần GABA.",
         "C. Đối kháng trực tiếp thụ thể GABA-A làm giảm dòng Cl- đi vào tế bào.",
-        "D. Kích thích mở kênh Na+ và Ca2+ gây khử cực màng sau synap.\" Chốt đáp án A."
+        "D. Kích thích mở kênh Na+ và Ca2+ gây khử cực màng sau synap."
       ],
       "correct_idx": 0,
       "ans": "A. Gắn vào vị trí dị lập thể trên thụ thể GABA-A làm tăng tần số mở kênh Cl- (chỉ có tác dụng khi có mặt GABA).",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo giáo trình Dược lý học ĐHYHN (bài Thuốc ngủ, rượu và chất gây nghiện): BENZODIAZEPIN là chất điều biến dị lập thể dương (positive allosteric modulator) của thụ thể GABA-A (gắn vào khe...",
-      "exp": "Theo giáo trình Dược lý học ĐHYHN (bài Thuốc ngủ, rượu và chất gây nghiện): BENZODIAZEPIN là chất điều biến dị lập thể dương (positive allosteric modulator) của thụ thể GABA-A (gắn vào khe giữa tiểu đơn vị alpha và gamma). Khi gắn, thuốc làm tăng ái lực của GABA với thụ thể và TĂNG TẦN SỐ MỞ KÊNH Cl-, khiến ion Cl- đi vào trong nơron nhiều hơn gây ưu phân cực màng sau synap (ức chế TKTƯ). Vì Benzodiazepin phụ thuộc vào sự có mặt của GABA nội sinh nên có giới hạn an toàn rộng hơn Barbiturat.\n\n• Phân tích các phương án khác:\n- Phương án B (Tăng thời gian mở kênh Cl-, tự mở kênh ở liều cao) sai: Đây là cơ chế của nhóm BARBITURAT (Phenobarbital, Pentobarbital) — lý do Barbiturat dễ gây ức chế hô hấp và tử vong khi quá liều hơn Benzodiazepin; sẽ đúng nếu đề hỏi cơ chế của Barbiturat.\n- Phương án C (Đối kháng thụ thể GABA-A) sai: Làm giảm ức chế, có thể gây co giật; thuốc đối kháng cạnh tranh tại vị trí gắn Benzodiazepin để giải độc quá liều Benzodiazepin là FLUMAZENIL.\n- Phương án D (Mở kênh Na+, Ca2+) sai: Gây hưng phấn/khử cực màng (giống Glutamate), trái ngược hoàn toàn với tác dụng ức chế TKTƯ của thuốc ngủ.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về cơ chế tác dụng của benzodiazepin' dưới mục Dược lý rượu, thuốc ngủ và chất gây nghiện. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN phân biệt chính xác cơ chế Benzodiazepin với Barbiturat:\n\"Cơ chế tác dụng chính của nhóm thuốc ngủ - giải lo âu Benzodiazepin (như Diazepam, Lorazepam) tại thụ thể GABA-A là gì?\nA. Gắn vào vị trí dị lập thể trên thụ thể GABA-A làm tăng tần số mở kênh Cl- (chỉ có tác dụng khi có mặt GABA).\nB. Gắn vào thụ thể GABA-A làm tăng thời gian mở kênh Cl- và ở liều cao có thể tự mở kênh không cần GABA.\nC. Đối kháng trực tiếp thụ thể GABA-A làm giảm dòng Cl- đi vào tế bào.\nD. Kích thích mở kênh Na+ và Ca2+ gây khử cực màng sau synap.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Dược lý học ĐHYHN (bài Thuốc ngủ, rượu và chất gây nghiện): BENZODIAZEPIN là chất điều biến dị lập thể dương (positive allosteric modulator) của thụ thể GABA-A (gắn vào khe giữa tiểu đơn vị alpha và gamma). Khi gắn, thuốc làm tăng ái lực của GABA với thụ thể và TĂNG TẦN SỐ MỞ KÊNH Cl-, khiến ion Cl- đi vào trong nơron nhiều hơn gây ưu phân cực màng sau synap (ức chế TKTƯ). Vì Benzodiazepin phụ thuộc vào sự có mặt của GABA nội sinh nên có giới hạn an toàn rộng hơn Barbiturat.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Tăng thời gian mở kênh Cl-, tự mở kênh ở liều cao) sai: Đây là cơ chế của nhóm BARBITURAT (Phenobarbital, Pentobarbital) — lý do Barbiturat dễ gây ức chế hô hấp và tử vong khi quá liều hơn Benzodiazepin; sẽ đúng nếu đề hỏi cơ chế của Barbiturat.\n- Phương án C (Đối kháng thụ thể GABA-A) sai: Làm giảm ức chế, có thể gây co giật; thuốc đối kháng cạnh tranh tại vị trí gắn Benzodiazepin để giải độc quá liều Benzodiazepin là FLUMAZENIL.\n- Phương án D (Mở kênh Na+, Ca2+) sai: Gây hưng phấn/khử cực màng (giống Glutamate), trái ngược hoàn toàn với tác dụng ức chế TKTƯ của thuốc ngủ."
     },
     {
       "id": "q_184",
@@ -3469,17 +3535,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 184 (Phần III). [Mục 47] Hỏi về MDMA",
+      "q": "Câu 184 (Phần III). Cơ chế tác dụng chủ yếu và biến chứng cấp tính nguy hiểm đặc trưng của MDMA (3,4-methylenedioxymethamphetamine - 'thuốc lắc') là gì?",
       "options": [
         "A. Tăng giải phóng mạnh Serotonin (5-HT) và các monoamine vào khe synap; gây tăng thân nhiệt ác tính, mất nước, hội chứng Serotonin và hạ natri máu.",
         "B. Kích thích trực tiếp thụ thể Opioid nguy cơ gây suy hô hấp nặng và co đồng tử hình đầu đinh.",
         "C. Tăng tần số mở kênh Cl- qua thụ thể GABA-A gây an thần sâu và hạ thân nhiệt.",
-        "D. Ức chế enzym acetylcholinesterase gây hội chứng cường cholinergic cấp.\" Chốt đáp án A."
+        "D. Ức chế enzym acetylcholinesterase gây hội chứng cường cholinergic cấp."
       ],
       "correct_idx": 0,
       "ans": "A. Tăng giải phóng mạnh Serotonin (5-HT) và các monoamine vào khe synap; gây tăng thân nhiệt ác tính, mất nước, hội chứng Serotonin và hạ natri máu.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý các chất gây nghiện (Module S2.8 ĐHYHN): MDMA là dẫn xuất của amphetamine có tác dụng kích thích TKTƯ kèm gây ảo giác/đồng cảm (entactogen). Cơ chế chính là đảo ngược...",
-      "exp": "Theo bài giảng Dược lý các chất gây nghiện (Module S2.8 ĐHYHN): MDMA là dẫn xuất của amphetamine có tác dụng kích thích TKTƯ kèm gây ảo giác/đồng cảm (entactogen). Cơ chế chính là đảo ngược chiều chất vận chuyển Serotonin (SERT) và ức chế tái thu hồi, làm TĂNG GIẢI PHÓNG Ồ ẠT SEROTONIN (5-HT) (và một phần Dopamine, Noradrenalin) vào khe synap. Độc tính cấp nguy hiểm nhất gồm: TĂNG THÂN NHIỆT ÁC TÍNH (có thể dẫn đến tiêu cơ vân, suy thận cấp, DIC), hội chứng Serotonin, tăng nhịp tim - huyết áp, nghiến răng và HẠ NATRI MÁU (do tăng tiết ADH kết hợp uống quá nhiều nước).\n\n• Phân tích các phương án khác:\n- Phương án B (Thụ thể Opioid, suy hô hấp, co đồng tử đầu đinh) sai: Đây là cơ chế và tam chứng ngộ độc cấp của các chất dạng thuốc phiện (HEROIN, MORPHIN, FENTANYL); sẽ đúng nếu đề hỏi về ngộ độc Opioid.\n- Phương án C (Mở kênh Cl-, an thần, hạ thân nhiệt) sai: Đây là cơ chế của thuốc ức chế TKTƯ như Benzodiazepin, Barbiturat hoặc rượu.\n- Phương án D (Ức chế AChE, cường cholinergic) sai: Là cơ chế ngộ độc thuốc trừ sâu phospho hữu cơ hoặc thuốc điều trị Alzheimer quá liều.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về MDMA' dưới mục Dược lý rượu, thuốc ngủ và một số chất gây nghiện. Đã phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN về cơ chế tác dụng và độc tính đặc trưng của MDMA:\n\"Cơ chế tác dụng chủ yếu và biến chứng cấp tính nguy hiểm đặc trưng của MDMA (3,4-methylenedioxymethamphetamine - 'thuốc lắc') là gì?\nA. Tăng giải phóng mạnh Serotonin (5-HT) và các monoamine vào khe synap; gây tăng thân nhiệt ác tính, mất nước, hội chứng Serotonin và hạ natri máu.\nB. Kích thích trực tiếp thụ thể Opioid nguy cơ gây suy hô hấp nặng và co đồng tử hình đầu đinh.\nC. Tăng tần số mở kênh Cl- qua thụ thể GABA-A gây an thần sâu và hạ thân nhiệt.\nD. Ức chế enzym acetylcholinesterase gây hội chứng cường cholinergic cấp.\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt đích tác dụng (thụ thể, enzym, bơm tái thu hồi) và cơ chế gây tác dụng không mong muốn của từng nhóm thuốc thần kinh - tâm thần theo Giáo trình Dược lý ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Dược lý các chất gây nghiện (Module S2.8 ĐHYHN): MDMA là dẫn xuất của amphetamine có tác dụng kích thích TKTƯ kèm gây ảo giác/đồng cảm (entactogen). Cơ chế chính là đảo ngược chiều chất vận chuyển Serotonin (SERT) và ức chế tái thu hồi, làm TĂNG GIẢI PHÓNG Ồ ẠT SEROTONIN (5-HT) (và một phần Dopamine, Noradrenalin) vào khe synap. Độc tính cấp nguy hiểm nhất gồm: TĂNG THÂN NHIỆT ÁC TÍNH (có thể dẫn đến tiêu cơ vân, suy thận cấp, DIC), hội chứng Serotonin, tăng nhịp tim - huyết áp, nghiến răng và HẠ NATRI MÁU (do tăng tiết ADH kết hợp uống quá nhiều nước).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Thụ thể Opioid, suy hô hấp, co đồng tử đầu đinh) sai: Đây là cơ chế và tam chứng ngộ độc cấp của các chất dạng thuốc phiện (HEROIN, MORPHIN, FENTANYL); sẽ đúng nếu đề hỏi về ngộ độc Opioid.\n- Phương án C (Mở kênh Cl-, an thần, hạ thân nhiệt) sai: Đây là cơ chế của thuốc ức chế TKTƯ như Benzodiazepin, Barbiturat hoặc rượu.\n- Phương án D (Ức chế AChE, cường cholinergic) sai: Là cơ chế ngộ độc thuốc trừ sâu phospho hữu cơ hoặc thuốc điều trị Alzheimer quá liều."
     },
     {
       "id": "q_185",
@@ -3487,17 +3553,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 185 (Phần III). [Mục 48] Hỏi về tế bào Muller",
+      "q": "Câu 185 (Phần III). Nhận định nào sau đây SAI khi nói về tế bào thần kinh đệm Müller của võng mạc thị giác?",
       "options": [
         "A. Tham gia giới hạn nên đường (màng) ranh giới trong.",
         "B. Tham gia giới hạn nên đường (màng) ranh giới ngoài.",
         "C. Tạo thành hệ thống khung lưới nâng đỡ, bao bọc các tế bào thần kinh của võng mạc.",
-        "D. Trực tiếp tạo ra các sợi trục hợp thành dây thần kinh thị giác.\" Chốt đáp án D."
+        "D. Trực tiếp tạo ra các sợi trục hợp thành dây thần kinh thị giác."
       ],
       "correct_idx": 3,
-      "ans": "D. Trực tiếp tạo ra các sợi trục hợp thành dây thần kinh thị giác.\" Chốt đáp án D.",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Mô - Phôi học ĐHYHN (bài Cơ quan thị giác): Tế bào Müller là tế bào thần kinh đệm lớn nhất và đặc trưng của võng mạc thị giác. Thân tế bào nằm ở lớp hạt trong, các nhánh bào...",
-      "exp": "Theo giáo trình Mô - Phôi học ĐHYHN (bài Cơ quan thị giác): Tế bào Müller là tế bào thần kinh đệm lớn nhất và đặc trưng của võng mạc thị giác. Thân tế bào nằm ở lớp hạt trong, các nhánh bào tương dài vươn ra hai cực tạo khung nâng đỡ vững chắc cho võng mạc; đầu trong tạo MÀNG RANH GIỚI TRONG, đầu ngoài liên kết với tế bào nón/que tạo MÀNG RANH GIỚI NGOÀI. Tế bào Müller KHÔNG tạo ra sợi thần kinh thị giác — các sợi trục hợp nên lớp sợi thần kinh thị giác và dây thần kinh thị giác (dây II) xuất phát từ TẾ BÀO ĐA CỰC (tế bào hạch võng mạc).\n\n• Phân tích các phương án khác:\n- Phương án A (Giới hạn đường ranh giới trong) sai vì đây là đặc điểm ĐÚNG của tế bào Müller (chân trong phình rộng tạo màng ranh giới trong ngăn cách võng mạc với dịch kính).\n- Phương án B (Giới hạn đường ranh giới ngoài) sai vì đây là đặc điểm ĐÚNG của tế bào Müller (nhánh ngoài tạo vòng nối với tế bào thị giác tạo màng ranh giới ngoài).\n- Phương án C (Hệ thống lưới sợi bao bọc nâng đỡ) sai vì đây là chức năng mô học cốt lõi của tế bào Müller.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về TẾ BÀO ĐA CỰC (tế bào hạch) của võng mạc.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về tế bào Muller' dưới mục Mô học cơ quan thị giác. Đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 51 ISSR K117 & SVTN trang 12), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Nhận định nào sau đây SAI khi nói về tế bào thần kinh đệm Müller của võng mạc thị giác?\nA. Tham gia giới hạn nên đường (màng) ranh giới trong.\nB. Tham gia giới hạn nên đường (màng) ranh giới ngoài.\nC. Tạo thành hệ thống khung lưới nâng đỡ, bao bọc các tế bào thần kinh của võng mạc.\nD. Trực tiếp tạo ra các sợi trục hợp thành dây thần kinh thị giác.\"\nChốt đáp án D.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "ans": "D. Trực tiếp tạo ra các sợi trục hợp thành dây thần kinh thị giác.",
+      "hint": "Gợi ý: Đối chiếu cấu tạo mô học cơ quan giác quan, tế bào thần kinh đệm và nguồn gốc phôi thai lá phôi theo Giáo trình Mô - Phôi học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Mô - Phôi học ĐHYHN (bài Cơ quan thị giác): Tế bào Müller là tế bào thần kinh đệm lớn nhất và đặc trưng của võng mạc thị giác. Thân tế bào nằm ở lớp hạt trong, các nhánh bào tương dài vươn ra hai cực tạo khung nâng đỡ vững chắc cho võng mạc; đầu trong tạo MÀNG RANH GIỚI TRONG, đầu ngoài liên kết với tế bào nón/que tạo MÀNG RANH GIỚI NGOÀI. Tế bào Müller KHÔNG tạo ra sợi thần kinh thị giác — các sợi trục hợp nên lớp sợi thần kinh thị giác và dây thần kinh thị giác (dây II) xuất phát từ TẾ BÀO ĐA CỰC (tế bào hạch võng mạc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Giới hạn đường ranh giới trong) sai vì đây là đặc điểm ĐÚNG của tế bào Müller (chân trong phình rộng tạo màng ranh giới trong ngăn cách võng mạc với dịch kính).\n- Phương án B (Giới hạn đường ranh giới ngoài) sai vì đây là đặc điểm ĐÚNG của tế bào Müller (nhánh ngoài tạo vòng nối với tế bào thị giác tạo màng ranh giới ngoài).\n- Phương án C (Hệ thống lưới sợi bao bọc nâng đỡ) sai vì đây là chức năng mô học cốt lõi của tế bào Müller.\n- Lưu ý: Phương án D sẽ đúng nếu đề hỏi về TẾ BÀO ĐA CỰC (tế bào hạch) của võng mạc."
     },
     {
       "id": "q_186",
@@ -3505,17 +3571,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 186 (Phần III). [Mục 49] Hỏi về các lớp của màng nhĩ",
+      "q": "Câu 186 (Phần III). Trong cấu tạo mô học của màng nhĩ (gồm 3 lớp), các sợi tạo keo (collagen) ở lớp mô liên kết giữa được sắp xếp như thế nào?",
       "options": [
         "A. Lớp trong xếp theo hướng nan hoa, lớp ngoài xếp theo hướng vòng.",
         "B. Xếp đan xen hỗn độn không theo hướng nhất định.",
         "C. Lớp trong xếp theo hướng vòng, lớp ngoài xếp theo hướng nan hoa bánh xe.",
-        "D. Xếp hoàn toàn song song theo chiều dọc.\" Chốt đáp án C."
+        "D. Xếp hoàn toàn song song theo chiều dọc."
       ],
       "correct_idx": 2,
       "ans": "C. Lớp trong xếp theo hướng vòng, lớp ngoài xếp theo hướng nan hoa bánh xe.",
-      "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo giáo trình Mô học ĐHYHN (bài Cơ quan thính giác): Màng nhĩ gồm 3 lớp từ ngoài vào trong: (1) Lớp ngoài là biểu mô lát tầng không sừng hóa liên tiếp với da ống tai ngoài; (2) Lớp giữa là...",
-      "exp": "Theo giáo trình Mô học ĐHYHN (bài Cơ quan thính giác): Màng nhĩ gồm 3 lớp từ ngoài vào trong: (1) Lớp ngoài là biểu mô lát tầng không sừng hóa liên tiếp với da ống tai ngoài; (2) Lớp giữa là lớp xơ (mô liên kết giàu sợi tạo keo giúp màng nhĩ căng và rung tốt), chia làm 2 lá: LÁ NGOÀI có các sợi xếp theo hướng NAN HOA bánh xe (hướng tâm từ cán xương búa ra chu vi), LÁ TRONG có các sợi xếp theo hướng VÒNG đồng tâm (mẹo nhớ: 'Trong vòng, ngoài nan hoa'); (3) Lớp trong là biểu mô vuông đơn hoặc lát đơn liên tiếp với niêm mạc hòm nhĩ.\n\n• Phân tích các phương án khác:\n- Phương án A (Trong nan hoa, ngoài vòng) sai: Đảo ngược hoàn toàn vị trí hai lá sợi của lớp giữa màng nhĩ — đây là phương án nhiễu kinh điển nhất trong đề thi ĐHYHN.\n- Phương án B (Đan xen hỗn độn) sai: Sợi collagen màng nhĩ sắp xếp cực kỳ có trật tự (nan hoa và vòng) để đảm bảo độ bền và truyền dao động âm thanh chính xác tới cán xương búa.\n- Phương án D (Song song theo chiều dọc) sai: Cấu trúc sợi song song một chiều chỉ gặp ở gân cơ, không có ở màng nhĩ.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về các lớp của màng nhĩ' dưới mục Mô học cơ quan thính giác. Đối chiếu chính xác với đề thi S2.8 K117 ĐHYHN (câu 16 ISSR K117 & SVTN trang 3, 9), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Trong cấu tạo mô học của màng nhĩ (gồm 3 lớp), các sợi tạo keo (collagen) ở lớp mô liên kết giữa được sắp xếp như thế nào?\nA. Lớp trong xếp theo hướng nan hoa, lớp ngoài xếp theo hướng vòng.\nB. Xếp đan xen hỗn độn không theo hướng nhất định.\nC. Lớp trong xếp theo hướng vòng, lớp ngoài xếp theo hướng nan hoa bánh xe.\nD. Xếp hoàn toàn song song theo chiều dọc.\"\nChốt đáp án C.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Đối chiếu cấu tạo mô học cơ quan giác quan, tế bào thần kinh đệm và nguồn gốc phôi thai lá phôi theo Giáo trình Mô - Phôi học ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Mô học ĐHYHN (bài Cơ quan thính giác): Màng nhĩ gồm 3 lớp từ ngoài vào trong: (1) Lớp ngoài là biểu mô lát tầng không sừng hóa liên tiếp với da ống tai ngoài; (2) Lớp giữa là lớp xơ (mô liên kết giàu sợi tạo keo giúp màng nhĩ căng và rung tốt), chia làm 2 lá: LÁ NGOÀI có các sợi xếp theo hướng NAN HOA bánh xe (hướng tâm từ cán xương búa ra chu vi), LÁ TRONG có các sợi xếp theo hướng VÒNG đồng tâm (mẹo nhớ: 'Trong vòng, ngoài nan hoa'); (3) Lớp trong là biểu mô vuông đơn hoặc lát đơn liên tiếp với niêm mạc hòm nhĩ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án A (Trong nan hoa, ngoài vòng) sai: Đảo ngược hoàn toàn vị trí hai lá sợi của lớp giữa màng nhĩ — đây là phương án nhiễu kinh điển nhất trong đề thi ĐHYHN.\n- Phương án B (Đan xen hỗn độn) sai: Sợi collagen màng nhĩ sắp xếp cực kỳ có trật tự (nan hoa và vòng) để đảm bảo độ bền và truyền dao động âm thanh chính xác tới cán xương búa.\n- Phương án D (Song song theo chiều dọc) sai: Cấu trúc sợi song song một chiều chỉ gặp ở gân cơ, không có ở màng nhĩ."
     },
     {
       "id": "q_187",
@@ -3523,17 +3589,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: K117 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 187 (Phần III). [Mục 50] Hỏi về cơ chế ức chế của vòng cưỡng bức (các thể loại vỏ não =)))",
+      "q": "Câu 187 (Phần III). Trong cơ chế thần kinh của hành vi nghiện và rối loạn ám ảnh - cưỡng bức, vòng cưỡng bức (compulsivity loop) đi từ thể vân lưng qua đồi thị và chịu sự điều hòa ức chế từ trên xuống (top-down) chủ yếu bởi vùng vỏ não nào sau đây?",
       "options": [
         "A. Vỏ não trước ổ mắt (Orbitofrontal cortex - OFC).",
         "B. Vỏ não vận động sơ cấp (hồi trước trung tâm).",
         "C. Vỏ não thị giác sơ cấp (thùy chẩm).",
-        "D. Vỏ não thính giác sơ cấp (thùy thái dương).\" Chốt đáp án A."
+        "D. Vỏ não thính giác sơ cấp (thùy thái dương)."
       ],
       "correct_idx": 0,
       "ans": "A. Vỏ não trước ổ mắt (Orbitofrontal cortex - OFC).",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (Module S2.8 ĐHYHN, dựa theo Stahl's Essential Psychopharmacology): Hệ thống điều khiển hành vi gồm 2 vòng vỏ não - thể vân - đồi thị -...",
-      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (Module S2.8 ĐHYHN, dựa theo Stahl's Essential Psychopharmacology): Hệ thống điều khiển hành vi gồm 2 vòng vỏ não - thể vân - đồi thị - vỏ não (CSTC) song song:\n- Vòng XUNG ĐỘNG (Impulsivity): Thể vân bụng (nhân nằm NAc) -> Đồi thị -> Vỏ não trước trán bụng trong (vmPFC) / vỏ não đai trước (chịu sự ức chế từ trên xuống của vỏ não trước trán - PFC).\n- Vòng CƯỠNG BỨC (Compulsivity): THỂ VÂN LƯNG (dorsal striatum) -> Đồi thị -> VỎ NÃO TRƯỚC Ổ MẮT (OFC). Vỏ não trước ổ mắt (OFC) đóng vai trò kiểm soát, ức chế từ trên xuống để dừng các hành vi cưỡng bức lặp đi lặp lại; khi chức năng ức chế của OFC suy yếu (và thói quen chuyển dịch từ thể vân bụng sang thể vân lưng), hành vi cưỡng bức/nghiện sẽ mất kiểm soát.\n\n• Phân tích các phương án khác:\n- Phương án B (Vỏ não vận động sơ cấp) sai: Đảm nhiệm thực hiện các cử động hữu ý của cơ xương đối bên, không phải trung tâm ức chế hành vi cưỡng bức.\n- Phương án C (Vỏ não thị giác sơ cấp - Brodmann 17) sai: Đảm nhiệm tiếp nhận và xử lý tín hiệu thị giác ở quanh rãnh cựa thùy chẩm.\n- Phương án D (Vỏ não thính giác sơ cấp - Brodmann 41, 42) sai: Đảm nhiệm tiếp nhận âm thanh ở hồi thái dương ngang (Heschl). Lưu ý thêm: Nếu đề hỏi vùng vỏ não điều hòa ức chế VÒNG XUNG ĐỘNG, đáp án là vỏ não trước trán bụng trong (vmPFC) kết nối với thể vân bụng.\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi 'Hỏi về cơ chế ức chế của vòng cưỡng bức (các thể loại vỏ não =)))'. Đối chiếu với bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (Module S2.8 ĐHYHN - theo giáo trình Stephen Stahl) và đề thi S2.8 K117 (câu 44 ISSR K117 & SVTN trang 11), đã phục dựng thành câu hỏi trắc nghiệm hoàn chỉnh:\n\"Trong cơ chế thần kinh của hành vi nghiện và rối loạn ám ảnh - cưỡng bức, vòng cưỡng bức (compulsivity loop) đi từ thể vân lưng qua đồi thị và chịu sự điều hòa ức chế từ trên xuống (top-down) chủ yếu bởi vùng vỏ não nào sau đây?\nA. Vỏ não trước ổ mắt (Orbitofrontal cortex - OFC).\nB. Vỏ não vận động sơ cấp (hồi trước trung tâm).\nC. Vỏ não thị giác sơ cấp (thùy chẩm).\nD. Vỏ não thính giác sơ cấp (thùy thái dương).\"\nChốt đáp án A.\n\n• Ghi chú tài liệu gốc: Tài liệu review dạng gạch đầu dòng (K117 Đội Máu), không có bảng đáp án chốt sẵn."
+      "hint": "Gợi ý: Phân biệt các loại bất thường NST (số lượng vs cấu trúc), bệnh đơn gen/đa nhân tố, vòng xung động - cưỡng bức và quy trình tư vấn di truyền theo ĐHYHN.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (Module S2.8 ĐHYHN, dựa theo Stahl's Essential Psychopharmacology): Hệ thống điều khiển hành vi gồm 2 vòng vỏ não - thể vân - đồi thị - vỏ não (CSTC) song song:\n- Vòng XUNG ĐỘNG (Impulsivity): Thể vân bụng (nhân nằm NAc) -> Đồi thị -> Vỏ não trước trán bụng trong (vmPFC) / vỏ não đai trước (chịu sự ức chế từ trên xuống của vỏ não trước trán - PFC).\n- Vòng CƯỠNG BỨC (Compulsivity): THỂ VÂN LƯNG (dorsal striatum) -> Đồi thị -> VỎ NÃO TRƯỚC Ổ MẮT (OFC). Vỏ não trước ổ mắt (OFC) đóng vai trò kiểm soát, ức chế từ trên xuống để dừng các hành vi cưỡng bức lặp đi lặp lại; khi chức năng ức chế của OFC suy yếu (và thói quen chuyển dịch từ thể vân bụng sang thể vân lưng), hành vi cưỡng bức/nghiện sẽ mất kiểm soát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ĐÚNG:\n- Phương án B (Vỏ não vận động sơ cấp) sai: Đảm nhiệm thực hiện các cử động hữu ý của cơ xương đối bên, không phải trung tâm ức chế hành vi cưỡng bức.\n- Phương án C (Vỏ não thị giác sơ cấp - Brodmann 17) sai: Đảm nhiệm tiếp nhận và xử lý tín hiệu thị giác ở quanh rãnh cựa thùy chẩm.\n- Phương án D (Vỏ não thính giác sơ cấp - Brodmann 41, 42) sai: Đảm nhiệm tiếp nhận âm thanh ở hồi thái dương ngang (Heschl). Lưu ý thêm: Nếu đề hỏi vùng vỏ não điều hòa ức chế VÒNG XUNG ĐỘNG, đáp án là vỏ não trước trán bụng trong (vmPFC) kết nối với thể vân bụng."
     },
     {
       "id": "q_188",
@@ -3564,7 +3630,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Ngoại bì",
         "B. Não trung gian",
         "C. Trung bì",
-        "D. Nội bì GP tủy sống & các đường dẫn truyền TK: Cho các case mô tả triệu chứng RL vận động vùng nào, RL cảm giác vùng nào. Hỏi định khu tổn thương ở đâu, ở bó nào → học kỹ lý thuyết với làm tbl là làm được"
+        "D. Nội bì"
       ],
       "correct_idx": 0,
       "ans": "A. Ngoại bì",
@@ -3600,7 +3666,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Bí đại tiểu tiện",
         "B. Chỉ bí đại tiện",
         "C. Chỉ bí tiểu tiện",
-        "D. Đại tiểu tiện không tự chủ Sinh lý chức năng tủy sống:"
+        "D. Đại tiểu tiện không tự chủ"
       ],
       "correct_idx": 0,
       "ans": "A. Bí đại tiểu tiện",
@@ -3615,13 +3681,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 192 (Phần IV). [Câu 5] 5. Cảm giác về trương lực cơ được nhận biết khi:",
       "options": [
-        "A. Cơ bị kéo giãn CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+        "A. Cơ bị kéo giãn",
         "B. Hai đầu sợi nội suốt bị kéo giãn",
         "C. Cơ bị co",
         "D. Cơ bị căng cứng"
       ],
       "correct_idx": 0,
-      "ans": "A. Cơ bị kéo giãn CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "ans": "A. Cơ bị kéo giãn",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Sinh lý chức năng tủy sống ĐHYHN, cảm giác về chiều dài cơ và trương lực cơ được tiếp nhận bởi thụ thể thoi cơ (suốt cơ). Phần trung tâm của sợi nội suốt không có tơ cơ (không co được)...",
       "exp": "Theo Sinh lý chức năng tủy sống ĐHYHN, cảm giác về chiều dài cơ và trương lực cơ được tiếp nhận bởi thụ thể thoi cơ (suốt cơ). Phần trung tâm của sợi nội suốt không có tơ cơ (không co được) là nơi cuốn quanh của đầu tận cùng sợi cảm giác Ia và II. Khi toàn bộ cơ bị kéo giãn, phần trung tâm sợi nội suốt bị kéo căng, mở kênh ion cơ học gây khử cực và phát xung về tủy sống để duy trì trương lực cơ.\n\n• Phân tích các phương án khác:\n- B. Hai đầu sợi nội suốt bị kéo giãn: Sai cơ chế. Thực chất, hai đầu sợi nội suốt CO LẠI (do kích thích nơron vận động gamma) mới làm kéo giãn phần trung tâm sợi nội suốt và phát xung cảm giác. Nếu sửa thành 'Hai đầu sợi nội suốt co lại' thì sẽ đúng.\n- C. Cơ bị co: Sai. Khi cơ co ngắn lại (không có đồng hoạt hóa gamma), thoi cơ bị chùng xuống làm giảm tần số phát xung. Tuy nhiên, cơ co mạnh làm tăng sức căng gân sẽ kích thích thể gân Golgi.\n- D. Cơ bị căng cứng: Sai. Căng cứng quá mức kích thích chủ yếu thể gân Golgi (qua sợi Ib) gây phản xạ ức chế làm giãn cơ để bảo vệ gân cơ khỏi đứt rách.\n\n• Ghi chú hiệu đính:\nĐề gốc đủ 4 phương án (chỉ dính watermark CLB ở giữa A và B). Không cần sửa nội dung, giữ nguyên đáp án A."
     },
@@ -3631,16 +3697,16 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 193 (Phần IV). [Câu 6] 6. Để đánh giá mất hoàn toàn phản xạ gân xương cần khám thế nào:\na. Ý gì đó chắc chắn đúng\nb. Gõ đúng vào gân\nc. Kích thích tất cả thụ thể golgi\nd. BN hoàn toàn thả lỏng\ne. Cho BN làm nghiệm pháp Jendrassik",
+      "q": "Câu 193 (Phần IV). [Câu 6] 6. Để đánh giá mất hoàn toàn phản xạ gân xương cần khám như thế nào?\na. Gõ đủ lực, đúng kỹ thuật và so sánh đối xứng hai bên\nb. Gõ đúng vào gân\nc. Kích thích tất cả thụ thể Golgi\nd. BN hoàn toàn thả lỏng\ne. Cho BN làm nghiệm pháp Jendrassik",
       "options": [
         "A. a, b, c, d, e",
         "B. a, b, d, e",
         "C. a, d, e",
-        "D. a, c, d, e\nBài này học kĩ sợi gì chi phối gì, cung phản xạ tủy như nào, tính chất của các\nsợi chi phối từng thành phần (suốt cơ, thể golgi…) để phân tích làm case chứ\ncase nhiều triệu chứng quá không nhớ nổi.\nSinh lý cảm giác:"
+        "D. a, c, d, e"
       ],
       "correct_idx": 1,
       "ans": "B. a, b, d, e",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Để kết luận chắc chắn mất hoàn toàn phản xạ gân xương (phản xạ căng cơ), người khám phải đảm bảo: (a) gõ đủ lực, đặt chi đúng tư thế trung gian và so sánh hai bên; (b) gõ chính xác vào gân cơ...",
+      "hint": "Xác định đúng thụ thể của phản xạ gân xương (thoi cơ hay thể Golgi) và các bước chuẩn hóa kỹ thuật khám.",
       "exp": "Để kết luận chắc chắn mất hoàn toàn phản xạ gân xương (phản xạ căng cơ), người khám phải đảm bảo: (a) gõ đủ lực, đặt chi đúng tư thế trung gian và so sánh hai bên; (b) gõ chính xác vào gân cơ để kéo giãn đột ngột thoi cơ; (d) bệnh nhân hoàn toàn thả lỏng cơ (nếu gồng cơ sẽ ức chế hoặc che lấp phản xạ); và (e) thực hiện nghiệm pháp Jendrassik (bệnh nhân móc hai tay kéo mạnh hoặc nghiến răng để phân tán chú ý và tăng hoạt hóa hệ gamma) trước khi kết luận mất phản xạ hoàn toàn.\n\n• Phân tích các phương án khác:\n- A. a, b, c, d, e và D. a, c, d, e: Sai vì chứa ý c ('Kích thích tất cả thụ thể Golgi'). Thụ thể của phản xạ gân xương là THOI CƠ (suốt cơ - sợi Ia), còn thể gân Golgi (sợi Ib) gây phản xạ ức chế/giãn cơ khi sức căng cơ quá lớn. Ý c chỉ đúng khi hỏi về phản xạ ức chế tự sinh (phản xạ kéo giãn ngược / dao nhíp).\n- C. a, d, e: Sai vì thiếu ý b ('Gõ đúng vào gân'). Gõ lệch sang thân cơ chỉ tạo phản xạ cơ trực tiếp (co bó cơ tại chỗ), không đánh giá được cung phản xạ gân xương.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu nội dung ý nhỏ 'a' (ghi 'Ý gì đó chắc chắn đúng'). Bổ sung ý a chuẩn theo kỹ năng khám thần kinh ĐHYHN: 'a. Gõ đủ lực, đúng kỹ thuật và so sánh đối xứng hai bên' (hoặc 'đặt chi ở tư thế chùng cơ phù hợp'). Do ý 'c' (kích thích thụ thể Golgi) chắc chắn sai nên đáp án không thay đổi, giữ nguyên B."
     },
     {
@@ -3690,7 +3756,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Dẫn truyền chậm nhất",
         "B. Có myelin",
         "C. Đường kính lớn",
-        "D. Dẫn truyền thông tin từ thoi cơ về tủy sống CĐHA: CĐHA module này nói chung cũng dễ"
+        "D. Dẫn truyền thông tin từ thoi cơ về tủy sống"
       ],
       "correct_idx": 0,
       "ans": "A. Dẫn truyền chậm nhất",
@@ -3703,15 +3769,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 197 (Phần IV). [Câu 10] 10. Cho hình MRI cột sống nghiêng, mũi tên chỉ vào hình hỏi cấu trúc gì (dễ\nlắm)\nCLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "q": "Câu 197 (Phần IV). [Câu 10] 10. Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), cấu trúc hình thấu kính dẹt nằm kẹp giữa hai thân đốt sống, có nhân nhầy ở trung tâm tăng tín hiệu sáng và vòng xơ ngoại vi giảm tín hiệu đen là:",
       "options": [
-        "A. Phụ thuộc vị trí mũi tên trên ảnh MRI T2W cắt dọc: Đĩa đệm (hình thấu kính kẹp giữa hai thân đốt sống, nhân nhầy tăng tín hiệu trắng), Thân đốt sống (khối hình chữ nhật tín...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đĩa đệm gian đốt sống",
+        "B. Thân đốt sống",
+        "C. Ống sống chứa dịch não tủy",
+        "D. Dây chằng dọc sau"
       ],
       "correct_idx": 0,
-      "ans": "A. Phụ thuộc vị trí mũi tên trên ảnh MRI T2W cắt dọc: Đĩa đệm (hình thấu kính kẹp giữa hai thân đốt sống, nhân nhầy tăng tín hiệu trắng), Thân đốt sống (khối hình chữ nhật tín...",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim Cộng hưởng từ (MRI) cột sống thắt lưng lát cắt đứng dọc (sagittal) chuỗi xung T2W (chuỗi xung hay thi nhất trong S2.8 ĐHYHN): dịch não tủy có màu trắng sáng (tăng tín hiệu mạnh)....",
-      "exp": "Trên phim Cộng hưởng từ (MRI) cột sống thắt lưng lát cắt đứng dọc (sagittal) chuỗi xung T2W (chuỗi xung hay thi nhất trong S2.8 ĐHYHN): dịch não tủy có màu trắng sáng (tăng tín hiệu mạnh). Dựa vào mối tương quan từ trước ra sau: phía trước nhất là các khối hình chữ nhật (thân đốt sống), xen giữa hai thân đốt sống là đĩa đệm (nhân nhầy giàu nước tăng tín hiệu trắng, vòng xơ ngoại vi giảm tín hiệu đen; nếu thoái hóa đĩa đệm sẽ giảm tín hiệu đen); ngay phía sau thân đốt sống là ống sống chứa dịch não tủy trắng sáng bao quanh tủy sống (kết thúc ở nón tủy ngang mức L1-L2) và các rễ thần kinh chùm đuôi ngựa (màu xám đen chạy dọc xuống dưới).\n\n• Phân tích các phương án khác:\n- Nếu mũi tên chỉ vào khối hình chữ nhật xếp chồng phía trước -> Chọn Thân đốt sống (sai nếu chọn Đĩa đệm/Tủy sống).\n- Nếu mũi tên chỉ vào khe kẹp giữa 2 thân đốt sống -> Chọn Đĩa đệm (thường hay hỏi nhất trong các đề K117, K119).\n- Nếu mũi tên chỉ vào dải trắng sáng chứa các sợi xám phía sau thân đốt sống -> Chọn Ống sống / Rễ thần kinh / Tủy sống tùy đầu mũi tên chạm chính xác vào dịch hay sợi thần kinh.\n- Nếu mũi tên chỉ vào dải mảnh màu đen chạy sát bờ sau thân đốt sống hoặc cung sau -> Chọn Dây chằng (dây chằng dọc sau / dây chằng vàng).\n\n• Ghi chú hiệu đính:\nĐề gốc là ghi chú tóm tắt không có hình ảnh MRI đi kèm và thiếu 4 phương án A, B, C, D. Bổ sung chuẩn hóa câu hỏi theo bộ đề thi CĐHA cột sống S2.8 ĐHYHN (cùng nguồn K117/K119/SVTN): hình MRI cột sống thắt lưng cắt dọc (sagittal T2W) thường chỉ mũi tên vào một trong 4 mốc giải phẫu kinh điển: (A) Thân đốt sống, (B) Đĩa đệm, (C) Ống sống / dịch não tủy, (D) Tủy sống / chùm đuôi ngựa. Do thiếu ảnh gốc nên không chốt 1 chữ cái cố định mà cung cấp chuẩn nhận diện CĐHA cho cả 4 cấu trúc."
+      "ans": "A. Đĩa đệm gian đốt sống",
+      "hint": "Quan sát tương quan giải phẫu từ trước ra sau trên MRI Sagittal T2W: thân đốt sống – đĩa đệm – dây chằng dọc sau – ống sống.",
+      "exp": "Trên phim Cộng hưởng từ (MRI) cột sống thắt lưng lát cắt đứng dọc (Sagittal) chuỗi xung T2W: dịch não tủy có màu trắng sáng (tăng tín hiệu mạnh). Cấu trúc hình thấu kính dẹt nằm kẹp trong khe gian đốt sống giữa hai thân đốt sống là ĐĨA ĐỆM GIAN ĐỐT SỐNG (nhân nhầy giàu nước ở trung tâm tăng tín hiệu trắng sáng, vòng xơ bao quanh giảm tín hiệu đen; khi thoái hóa mất nước đĩa đệm sẽ giảm tín hiệu tối trên T2W).\n\n• Phân tích các phương án khác:\n- B. Thân đốt sống: Sai. Trên MRI Sagittal T2W, thân đốt sống là các khối hình chữ nhật xếp chồng lên nhau dọc trục cột sống (tín hiệu tủy xương trung gian, viền vỏ xương đen). Sẽ đúng nếu mũi tên chỉ vào chính giữa khối xương chữ nhật.\n- C. Ống sống chứa dịch não tủy: Sai. Ống sống nằm ngay phía sau thân đốt sống, biểu hiện là dải dịch trắng sáng rộng chạy dọc chứa tủy sống (tận cùng ở nón tủy ngang L1–L2) và chùm đuôi ngựa. Sẽ đúng nếu mũi tên chỉ vào khoang trắng sáng phía sau thân đốt sống.\n- D. Dây chằng dọc sau: Sai. Là dải sợi mảnh giảm tín hiệu (màu đen) chạy dọc sát bờ sau thân đốt sống và đĩa đệm trên cả T1W và T2W. Sẽ đúng nếu mũi tên chỉ vào dải đen mảnh bám sát bờ sau thân đốt sống."
     },
     {
       "id": "q_198",
@@ -3741,12 +3809,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Đo độ chênh lệch tín hiệu giữa các tổ chức",
         "B. Các vùng tổn thương có tỷ trọng khác nhau",
-        "C. 2 tính chất của MRI"
+        "C. Đánh giá tính chất ngấm thuốc đối quang từ của tổn thương",
+        "D. Đánh giá hình thái, ranh giới và mức độ khuếch tán trên đa mặt cắt"
       ],
       "correct_idx": 1,
       "ans": "B. Các vùng tổn thương có tỷ trọng khác nhau",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trong Chẩn đoán hình ảnh ĐHYHN, thuật ngữ mô tả hình ảnh của Cộng hưởng từ (MRI) là TÍN HIỆU (signal intensity: tăng tín hiệu, giảm tín hiệu, đồng tín hiệu) dựa trên mật độ proton H+ và thời...",
-      "exp": "Trong Chẩn đoán hình ảnh ĐHYHN, thuật ngữ mô tả hình ảnh của Cộng hưởng từ (MRI) là TÍN HIỆU (signal intensity: tăng tín hiệu, giảm tín hiệu, đồng tín hiệu) dựa trên mật độ proton H+ và thời gian thư giãn T1, T2. Thuật ngữ TỶ TRỌNG (density, đo bằng đơn vị Hounsfield - HU) chỉ dùng cho phim Cắt lớp vi tính (CLVT/CT) và X-quang (dựa trên mức độ hấp thụ tia X). Do đó, nói MRI đánh giá nhờ 'tỷ trọng khác nhau' là SAI.\n\n• Phân tích các phương án khác:\n- A. Đo độ chênh lệch tín hiệu giữa các tổ chức: Đúng với MRI (nên không chọn vì đề hỏi TRỪ). Nhờ sự khác biệt tín hiệu trên T1W, T2W, FLAIR, DWI mà MRI phân biệt rõ bản chất dịch, mỡ, máu, u, viêm.\n- C. Đánh giá tính chất ngấm thuốc đối quang từ (bổ sung): Đúng với MRI (tiêm Gadolinium giúp đánh giá phá vỡ hàng rào máu não, u, áp xe).\n- D. Đánh giá hình thái và khuếch tán trên đa mặt cắt (bổ sung): Đúng với MRI.\n- Lưu ý: Phương án B sẽ đúng nếu câu hỏi đổi thành 'Trên phim Cắt lớp vi tính (CLVT) có thể đánh giá tổn thương nhờ yếu tố nào?'.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án C và D (ghi 'C. D. 2 tính chất của MRI'). Bổ sung C và D chuẩn CĐHA ĐHYHN: 'C. Đánh giá tính chất ngấm thuốc đối quang từ của tổn thương' và 'D. Đánh giá sự thay đổi hình thái, ranh giới và mức độ khuếch tán trên đa mặt cắt'. Phương án sai (TRỪ) chắc chắn là B vì dùng sai thuật ngữ 'tỷ trọng' của CT. Đáp án giữ nguyên B."
+      "hint": "Phân biệt rạch ròi hai thuật ngữ CĐHA kinh điển: MRI dùng 'tín hiệu', còn CLVT (CT) dùng 'tỷ trọng'.",
+      "exp": "Trong Chẩn đoán hình ảnh ĐHYHN, thuật ngữ mô tả hình ảnh Cộng hưởng từ (MRI) là TÍN HIỆU (signal intensity: tăng tín hiệu, giảm tín hiệu, đồng tín hiệu) dựa trên mật độ proton H+ và thời gian thư giãn T1, T2. Thuật ngữ TỶ TRỌNG (density, đo bằng đơn vị Hounsfield - HU) chỉ dùng cho Cắt lớp vi tính (CLVT/CT) và X-quang dựa trên mức độ hấp thụ tia X. Do đó, nói MRI đánh giá nhờ 'tỷ trọng khác nhau' là SAI (đáp án cần chọn cho câu hỏi TRỪ).\n\n• Phân tích các phương án khác:\n- A. Đo độ chênh lệch tín hiệu giữa các tổ chức: Đúng với MRI (nên không chọn). Sự khác biệt tín hiệu trên T1W, T2W, FLAIR giúp phân biệt rõ dịch, mỡ, máu, u, viêm.\n- C. Đánh giá tính chất ngấm thuốc đối quang từ của tổn thương: Đúng với MRI (nên không chọn). Tiêm thuốc đối quang từ Gadolinium giúp đánh giá tình trạng phá vỡ hàng rào máu - não trong u, viêm, áp xe.\n- D. Đánh giá hình thái, ranh giới và mức độ khuếch tán trên đa mặt cắt: Đúng với MRI (nên không chọn). MRI cho phép chụp đa mặt phẳng trực tiếp và dùng chuỗi xung khuếch tán (DWI) phát hiện nhồi máu cấp, áp xe não.\n- Lưu ý: Phương án B sẽ đúng nếu đề hỏi 'Trên phim Cắt lớp vi tính (CLVT) đánh giá tổn thương dựa vào yếu tố nào?'."
     },
     {
       "id": "q_200",
@@ -3754,17 +3823,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 200 (Phần IV). [Câu 13] 13. Tích hợp trong case, phân tích triệu chứng ra tổn thương tủy, chọn thăm",
+      "q": "Câu 200 (Phần IV). [Câu 13] 13. Một bệnh nhân vào viện có triệu chứng lâm sàng định khu tổn thương tại tủy sống (liệt hai chi dưới, rối loạn cảm giác có khoanh mức, rối loạn cơ tròn). Phương tiện chẩn đoán hình ảnh được lựa chọn hàng đầu để thăm khám nhu mô tủy sống là:",
       "options": [
-        "A. khám gì → MRI",
-        "B. GP đại não, gian não, thân não, tiểu não: chủ yếu là tích hợp trong case xong",
-        "C. hỏi tổn thương vùng nào. Học các vùng não chi phối cái gì, các bó đi qua cấu",
-        "D. trúc gì để làm."
+        "A. X-quang cột sống",
+        "B. CLVT (CT) cột sống",
+        "C. Cộng hưởng từ (MRI) cột sống - tủy sống",
+        "D. Siêu âm cột sống"
       ],
       "correct_idx": 2,
-      "ans": "C. hỏi tổn thương vùng nào. Học các vùng não chi phối cái gì, các bó đi qua cấu",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Khi thăm khám lâm sàng định khu tổn thương tại tủy sống (như hội chứng cắt ngang tủy, hội chứng Brown-Séquard, chèn ép tủy, viêm tủy, u tủy, thoát vị đĩa đệm chèn ép tủy/đuôi ngựa), Cộng...",
-      "exp": "Khi thăm khám lâm sàng định khu tổn thương tại tủy sống (như hội chứng cắt ngang tủy, hội chứng Brown-Séquard, chèn ép tủy, viêm tủy, u tủy, thoát vị đĩa đệm chèn ép tủy/đuôi ngựa), Cộng hưởng từ (MRI) là phương tiện chẩn đoán hình ảnh lựa chọn hàng đầu (tiêu chuẩn vàng) vì nhìn rõ trực tiếp nhu mô tủy, phù tủy, chảy máu tủy, khối choán chỗ ngoài màng cứng/dưới màng cứng/nội tủy và rễ thần kinh mà không gây nhiễm xạ.\n\n• Phân tích các phương án khác:\n- A. X-quang cột sống: Sai vì không thấy nhu mô tủy sống và đĩa đệm. Chỉ dùng bước đầu khảo sát trượt đốt sống, xẹp thân đốt sống hoặc vẹo cột sống.\n- B. CLVT (CT) cột sống: Sai vì đánh giá nhu mô tủy kém. Chỉ ưu tiên hơn MRI khi nghi ngờ vỡ phức tạp cung sau/thân đốt sống cần mổ kết hợp xương cấp cứu hoặc bệnh nhân có chống chỉ định chụp MRI (máy tạo nhịp tim không tương thích, dị vật kim loại từ tính).\n- D. Siêu âm cột sống: Sai ở người lớn vì sóng siêu âm không xuyên qua được xương cột sống. Chỉ áp dụng được ở trẻ sơ sinh nhỏ (< 3-6 tháng) khi cung sau chưa cốt hóa hoàn toàn.\n\n• Ghi chú hiệu đính:\nĐề gốc là ghi chú tóm tắt ca lâm sàng tổn thương tủy sống không có 4 phương án A, B, C, D. Bổ sung chuẩn hóa thành 4 lựa chọn CĐHA kinh điển: A. X-quang cột sống; B. CLVT (CT) cột sống; C. Cộng hưởng từ (MRI) cột sống - tủy sống; D. Siêu âm cột sống. Đáp án chuẩn giữ nguyên là MRI (C)."
+      "ans": "C. Cộng hưởng từ (MRI) cột sống - tủy sống",
+      "hint": "Nghĩ tới phương tiện CĐHA không tia X có độ tương phản mô mềm vượt trội để thấy trực tiếp nhu mô tủy sống.",
+      "exp": "Khi thăm khám lâm sàng định khu tổn thương tại tủy sống (hội chứng cắt ngang tủy, hội chứng Brown-Séquard, chèn ép tủy, viêm tủy, u tủy, thoát vị đĩa đệm chèn ép tủy/đuôi ngựa), Cộng hưởng từ (MRI) là phương tiện chẩn đoán hình ảnh lựa chọn hàng đầu (tiêu chuẩn vàng) vì quan sát trực tiếp nhu mô tủy, phù tủy, chảy máu tủy, đĩa đệm, dây chằng và khối choán chỗ trong ống sống mà không gây nhiễm xạ ion hóa.\n\n• Phân tích các phương án khác:\n- A. X-quang cột sống: Sai vì không nhìn thấy nhu mô tủy sống và đĩa đệm. Chỉ dùng bước đầu khảo sát trục cột sống, trượt đốt sống hoặc xẹp thân đốt sống do chấn thương/loãng xương.\n- B. CLVT (CT) cột sống: Sai vì đánh giá nhu mô tủy kém do nhiễu ảnh xương ống sống và có tia X. Sẽ ưu tiên khi nghi ngờ vỡ phức tạp thân/cung sau đốt sống cần phẫu thuật cố định xương cấp cứu hoặc bệnh nhân có chống chỉ định chụp MRI.\n- D. Siêu âm cột sống: Sai ở người lớn vì sóng siêu âm bị cản hoàn toàn bởi xương cột sống. Chỉ áp dụng được ở trẻ sơ sinh nhỏ (< 3–6 tháng) khi cung sau chưa cốt hóa hoàn toàn để tầm soát dị tật ống sống."
     },
     {
       "id": "q_201",
@@ -3795,7 +3864,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Vách không định hình",
         "B. Thể vú",
         "C. Thể tùng",
-        "D. Thể gối trên GP mạch máu não tủy:"
+        "D. Thể gối trên"
       ],
       "correct_idx": 1,
       "ans": "B. Thể vú",
@@ -3808,17 +3877,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 203 (Phần IV). [Câu 16] 16. BN bị rối loạn cảm giác từ cẳng chân trở xuống. Mạch máu nào bị tổn\nthương:",
+      "q": "Câu 203 (Phần IV). [Câu 16] 16. BN bị rối loạn cảm giác từ cẳng chân trở xuống. Mạch máu nào bị tổn thương:",
       "options": [
         "A. ĐM thái dương nông",
         "B. ĐM viền chai",
         "C. ĐM chẩm trong",
-        "D. ĐM gì đó chắc chắn sai Sinh lý tuần hoàn não: không nhớ gì GP TK sọ: CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội"
+        "D. ĐM tiểu não dưới sau (PICA)"
       ],
       "correct_idx": 1,
       "ans": "B. ĐM viền chai",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Trên bản đồ phân bố cơ thể (homunculus) của vỏ não cảm giác (hồi sau trung tâm) và vận động (hồi trước trung tâm), vùng chi phối cho chi dưới (đặc biệt từ cẳng chân, bàn chân trở xuống) nằm ở...",
-      "exp": "Trên bản đồ phân bố cơ thể (homunculus) của vỏ não cảm giác (hồi sau trung tâm) và vận động (hồi trước trung tâm), vùng chi phối cho chi dưới (đặc biệt từ cẳng chân, bàn chân trở xuống) nằm ở tiểu thùy cạnh trung tâm thuộc mặt trong bán cầu đại não. Vùng mặt trong bán cầu đại não từ thùy trán đến rãnh đỉnh - chẩm được cấp máu bởi ĐM não trước, cụ thể là nhánh tận/nhánh lớn ĐM viền chai (callosomarginal artery) và ĐM quanh chai (pericallosal artery).\n\n• Phân tích các phương án khác:\n- A. ĐM thái dương nông: Sai. Đây là nhánh tận của ĐM cảnh ngoài, cấp máu cho da đầu và vùng thái dương ngoài hộp sọ, không cấp máu cho nhu mô não.\n- C. ĐM chẩm trong: Sai. Là nhánh của ĐM não sau, cấp máu cho thùy chẩm (vùng thị giác quanh rãnh cựa). Tổn thương gây bán manh đồng danh đối bên.\n- D. ĐM tiểu não dưới sau (bổ sung): Sai. Cấp máu cho mặt dưới tiểu não và phần bên hành não (gây hội chứng Wallenberg), không gây rối loạn cảm giác đơn thuần từ cẳng chân trở xuống.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án D (ghi 'ĐM gì đó chắc chắn sai'). Bổ sung D chuẩn Giải phẫu mạch não: 'D. ĐM tiểu não dưới sau (PICA)'. Đáp án giữ nguyên là B."
+      "exp": "Trên bản đồ phân bố cơ thể (homunculus) của vỏ não cảm giác (hồi sau trung tâm) và vận động (hồi trước trung tâm), vùng chi phối chi dưới (từ cẳng chân, bàn chân trở xuống) nằm ở tiểu thùy cạnh trung tâm thuộc mặt trong bán cầu đại não. Vùng mặt trong bán cầu từ thùy trán đến rãnh đỉnh - chẩm được cấp máu bởi động mạch não trước, cụ thể qua các nhánh lớn là ĐM viền chai (callosomarginal artery) và ĐM quanh chai (pericallosal artery).\n\n• Phân tích các phương án khác:\n- A. ĐM thái dương nông: Sai. Đây là nhánh tận của ĐM cảnh ngoài, cấp máu cho da đầu và vùng thái dương ngoài hộp sọ, không cấp máu cho nhu mô não. Sẽ đúng khi hỏi mạch máu ngoài sọ hay viêm động mạch thái dương (Horton).\n- C. ĐM chẩm trong: Sai. Là nhánh tận của ĐM não sau, cấp máu cho thùy chẩm (vùng thị giác quanh rãnh cựa). Sẽ đúng nếu bệnh nhân có bán manh đồng danh đối bên.\n- D. ĐM tiểu não dưới sau (PICA): Sai. Cấp máu cho mặt dưới tiểu não và phần bên hành não. Sẽ đúng nếu bệnh nhân có hội chứng hành não bên Wallenberg (chóng mặt, nuốt nghẹn, khàn tiếng, mất đau - nhiệt mặt cùng bên và thân đối bên)."
     },
     {
       "id": "q_204",
@@ -3862,12 +3931,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 206 (Phần IV). [Câu 19] 19. BN bị yếu quanh cổ, không nâng vai được, vai xệ xuống. Hỏi tổn thương\ndây gì:",
+      "q": "Câu 206 (Phần IV). [Câu 19] 19. BN bị yếu quanh cổ, không nâng vai được, vai xệ xuống. Hỏi tổn thương dây gì:",
       "options": [
         "A. I",
         "B. XII",
         "C. XI",
-        "D. X Mô học thị giác & thính giác:"
+        "D. X"
       ],
       "correct_idx": 2,
       "ans": "C. XI",
@@ -3902,7 +3971,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Noron 1 cực",
         "B. Noron 2 cực",
-        "C. Không nhớ",
+        "C. Noron đa cực",
         "D. Tế bào biểu mô biệt hóa"
       ],
       "correct_idx": 3,
@@ -3937,12 +4006,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 210 (Phần IV). [Câu 23] 23. Cơ quan cảm thụ thăng bằng không có ở:",
       "options": [
         "A. Bóng ống bán khuyên",
-        "B. Ống ốc tai CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+        "B. Ống ốc tai",
         "C. Túi nhỏ",
-        "D. Túi bầu dục Sinh lý giác quan: không có câu nào Bệnh tự miễn hệ TK:"
+        "D. Túi bầu dục"
       ],
       "correct_idx": 1,
-      "ans": "B. Ống ốc tai CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "ans": "B. Ống ốc tai",
       "hint": "Gợi ý (Sinh lý Thần kinh): Tai trong (mê đạo màng) gồm 2 hệ thống chức năng riêng biệt: (1) Hệ thống tiền đình cảm thụ thăng bằng gồm bóng ống bán khuyên (chứa mào thính giác/mào bóng cảm nhận gia tốc góc), túi bầu...",
       "exp": "Tai trong (mê đạo màng) gồm 2 hệ thống chức năng riêng biệt: (1) Hệ thống tiền đình cảm thụ thăng bằng gồm bóng ống bán khuyên (chứa mào thính giác/mào bóng cảm nhận gia tốc góc), túi bầu dục/soan nang và túi nhỏ/cầu nang (chứa vết thính giác/vết tiền đình cảm nhận trọng lực và gia tốc thẳng); (2) Hệ thống ốc tai gồm ống ốc tai chứa cơ quan Corti chuyên cảm thụ THÍNH GIÁC (sóng âm), không có cơ quan cảm thụ thăng bằng.\n\n• Phân tích các phương án khác:\n- A. Bóng ống bán khuyên: Sai vì có mào bóng (mào thính giác) là cơ quan cảm thụ thăng bằng động (chuyển động quay/gia tốc góc).\n- C. Túi nhỏ (cầu nang - saccule): Sai vì có vết cầu nang cảm thụ thăng bằng tĩnh và gia tốc thẳng đứng.\n- D. Túi bầu dục (soan nang - utricle): Sai vì có vết soan nang cảm thụ thăng bằng tĩnh và gia tốc nằm ngang.\n- Cả A, C, D sẽ là đáp án đúng nếu đề hỏi 'Cơ quan cảm thụ thăng bằng nằm ở cấu trúc nào?'.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án (chỉ dính watermark và ghi chú chuyển mục). Không cần sửa, giữ nguyên đáp án B."
     },
@@ -3957,7 +4026,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Ach",
         "B. GM1",
         "C. Lympho T",
-        "D. Không nhớ Vi sinh + KST:"
+        "D. Protein cơ bản myelin (MBP)"
       ],
       "correct_idx": 1,
       "ans": "B. GM1",
@@ -4006,15 +4075,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 214 (Phần IV). [Câu 27] 27. Em bé bị viêm màng não, cho triệu chứng… Tác nhân nào có khả năng",
+      "q": "Câu 214 (Phần IV). [Câu 27] 27. Một trẻ sơ sinh (< 1 tháng tuổi) vào viện vì sốt, bỏ bú, thóp phồng, co giật, chẩn đoán viêm màng não mủ. Tác nhân vi sinh nào sau đây có khả năng gây bệnh cao nhất?",
       "options": [
-        "A. nhất? → chị chọn con agalactiae thường gây bệnh ở trẻ em, còn mấy đáp án",
-        "B. khác không nhớ"
+        "A. Streptococcus agalactiae",
+        "B. Streptococcus pneumoniae",
+        "C. Neisseria meningitidis",
+        "D. Cryptococcus neoformans"
       ],
       "correct_idx": 0,
-      "ans": "A. nhất? → chị chọn con agalactiae thường gây bệnh ở trẻ em, còn mấy đáp án",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Vi sinh vật y học ĐHYHN, Streptococcus agalactiae (liên cầu tan máu beta nhóm B - GBS) thường cư trú bình thường ở đường âm đạo - trực tràng của phụ nữ mang thai và lây truyền...",
-      "exp": "Theo giáo trình Vi sinh vật y học ĐHYHN, Streptococcus agalactiae (liên cầu tan máu beta nhóm B - GBS) thường cư trú bình thường ở đường âm đạo - trực tràng của phụ nữ mang thai và lây truyền sang trẻ trong quá trình sinh nở. Đây là căn nguyên hàng đầu gây nhiễm khuẩn huyết và viêm màng não mủ ở trẻ sơ sinh (dưới 1 tháng tuổi), bên cạnh E. coli (typ K1) và Listeria monocytogenes.\n\n• Phân tích các phương án khác:\n- B. Streptococcus pneumoniae (bổ sung): Sai với lứa tuổi sơ sinh. Phế cầu là căn nguyên hàng đầu gây viêm màng não mủ ở trẻ lớn (> 1 tháng tuổi) và người trưởng thành.\n- C. Neisseria meningitidis (bổ sung): Sai với trẻ sơ sinh. Não mô cầu thường gây viêm màng não thành dịch ở trẻ em lớn, thanh thiếu niên và người trẻ tuổi sống tập thể.\n- D. Cryptococcus neoformans (bổ sung): Sai. Là vi nấm gây viêm màng não mạn tính chủ yếu ở người lớn suy giảm miễn dịch nặng (HIV/AIDS).\n\n• Ghi chú hiệu đính:\nĐề gốc là ghi chú tóm tắt không nêu rõ lứa tuổi (trẻ sơ sinh vs trẻ lớn) và thiếu 4 phương án A, B, C, D. Chuẩn hóa đề gốc theo ca lâm sàng Vi sinh ĐHYHN (trẻ sơ sinh < 1 tháng tuổi bị viêm màng não mủ) với 4 phương án: A. Streptococcus agalactiae; B. Streptococcus pneumoniae; C. Neisseria meningitidis; D. Cryptococcus neoformans. Đáp án chuẩn giữ nguyên theo định hướng gốc là A (Streptococcus agalactiae)."
+      "ans": "A. Streptococcus agalactiae",
+      "hint": "Nhớ bộ ba tác nhân viêm màng não mủ hàng đầu ở trẻ sơ sinh (< 1 tháng tuổi), đứng đầu là liên cầu nhóm B (GBS).",
+      "exp": "Theo giáo trình Vi sinh vật y học ĐHYHN, Streptococcus agalactiae (liên cầu tan máu beta nhóm B - GBS) thường cư trú ở đường âm đạo - trực tràng của phụ nữ mang thai và lây truyền sang trẻ khi sinh. Đây là căn nguyên hàng đầu gây nhiễm khuẩn huyết và viêm màng não mủ ở trẻ sơ sinh (dưới 1 tháng tuổi), bên cạnh E. coli (typ K1) và Listeria monocytogenes.\n\n• Phân tích các phương án khác:\n- B. Streptococcus pneumoniae: Sai với lứa tuổi sơ sinh. Phế cầu là căn nguyên hàng đầu gây viêm màng não mủ ở trẻ lớn (> 1 tháng tuổi) và người trưởng thành. Sẽ đúng nếu bệnh nhân là trẻ lớn hoặc người lớn.\n- C. Neisseria meningitidis: Sai với trẻ sơ sinh. Não mô cầu thường gây viêm màng não thành dịch ở trẻ em lớn, thanh thiếu niên và người trẻ tuổi sống tập thể. Sẽ đúng nếu bệnh nhân là thanh thiếu niên có ban xuất huyết hoại tử hình bản đồ.\n- D. Cryptococcus neoformans: Sai. Là vi nấm men có vỏ dày gây viêm màng não mạn tính (dịch não tủy trong) chủ yếu ở người lớn suy giảm miễn dịch nặng (HIV/AIDS). Sẽ đúng ở bệnh nhân HIV/AIDS có CD4 < 100 tế bào/mm³."
     },
     {
       "id": "q_215",
@@ -4024,15 +4095,16 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 215 (Phần IV). [Câu 28] 28. Tác nhân nào ít gây viêm màng não ở người lớn?",
       "options": [
-        "A. E. Coli",
+        "A. E. coli",
         "B. Pseudomonas aeruginosa",
         "C. Streptococcus pneumoniae",
-        "D. Streptococcus neoformans"
+        "D. Cryptococcus neoformans"
       ],
       "correct_idx": 3,
-      "ans": "D. Streptococcus neoformans",
+      "ans": "D. Cryptococcus neoformans",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Cryptococcus neoformans là một loài vi nấm men có vỏ dày (không phải vi khuẩn). Nấm xâm nhập qua đường hô hấp rồi theo máu lên hệ thần kinh trung ương, nhưng hầu như chỉ gây viêm màng não mạn...",
-      "exp": "Cryptococcus neoformans là một loài vi nấm men có vỏ dày (không phải vi khuẩn). Nấm xâm nhập qua đường hô hấp rồi theo máu lên hệ thần kinh trung ương, nhưng hầu như chỉ gây viêm màng não mạn tính ở bệnh nhân suy giảm miễn dịch nặng (như HIV/AIDS có CD4 < 100 tế bào/mm3, ghép tạng, dùng corticoid kéo dài), rất ít gặp gây viêm màng não ở người lớn có miễn dịch bình thường. Ngoài ra, nếu câu hỏi gốc hỏi 'Vi khuẩn nào ít gây viêm màng não ở người lớn' thì Cryptococcus càng bị loại trừ vì là vi nấm.\n\n• Phân tích các phương án khác:\n- A. E. coli: Thường gây viêm màng não ở trẻ sơ sinh, tuy nhiên ở người lớn vẫn có thể gặp ở người cao tuổi, xơ gan, đái tháo đường hoặc sau chấn thương/phẫu thuật thần kinh.\n- B. Pseudomonas aeruginosa: Ít gây viêm màng não cộng đồng nhưng là tác nhân vi khuẩn quan trọng gây viêm màng não bệnh viện (sau phẫu thuật sọ não, dẫn lưu não thất - ổ bụng). Sẽ là đáp án đúng nếu đề hỏi 'Vi khuẩn nào ít gây viêm màng não cộng đồng ở người lớn khỏe mạnh' và cả 4 đáp án đều là vi khuẩn.\n- C. Streptococcus pneumoniae: Sai hoàn toàn vì phế cầu là căn nguyên HÀNG ĐẦU gây viêm màng não mủ ở người lớn.\n\n• Ghi chú hiệu đính:\nĐề gốc có LỖI ĐÁNH MÁY nghiêm trọng ở phương án D: ghi 'Streptococcus neoformans' (không tồn tại loài này) -> Sửa lại chuẩn xác là 'Cryptococcus neoformans' (trùng với câu 5.2 bộ đề Review Phân hiệu ĐHYHN: 'vi khuẩn nào sau đây ít gây: a. Cryptococcus... b. Pseudomonas... c. E. coli d. Streptococcus'). Sau khi sửa thành 'Cryptococcus neoformans', đáp án chuẩn nhất là D (vì đây là vi nấm cơ hội hiếm gây bệnh ở người lớn miễn dịch bình thường, đồng thời hoàn toàn không phải vi khuẩn nếu câu gốc hỏi về vi khuẩn)."
+      "exp": "Cryptococcus neoformans là một loài vi nấm men có vỏ dày (không phải vi khuẩn). Nấm xâm nhập qua đường hô hấp rồi theo máu lên hệ thần kinh trung ương, nhưng hầu như chỉ gây viêm màng não mạn tính ở bệnh nhân suy giảm miễn dịch nặng (như HIV/AIDS có CD4 < 100 tế bào/mm3, ghép tạng, dùng corticoid kéo dài), rất ít gặp gây viêm màng não ở người lớn có miễn dịch bình thường. Ngoài ra, nếu câu hỏi gốc hỏi 'Vi khuẩn nào ít gây viêm màng não ở người lớn' thì Cryptococcus càng bị loại trừ vì là vi nấm.\n\n• Phân tích các phương án khác:\n- A. E. coli: Thường gây viêm màng não ở trẻ sơ sinh, tuy nhiên ở người lớn vẫn có thể gặp ở người cao tuổi, xơ gan, đái tháo đường hoặc sau chấn thương/phẫu thuật thần kinh.\n- B. Pseudomonas aeruginosa: Ít gây viêm màng não cộng đồng nhưng là tác nhân vi khuẩn quan trọng gây viêm màng não bệnh viện (sau phẫu thuật sọ não, dẫn lưu não thất - ổ bụng). Sẽ là đáp án đúng nếu đề hỏi 'Vi khuẩn nào ít gây viêm màng não cộng đồng ở người lớn khỏe mạnh' và cả 4 đáp án đều là vi khuẩn.\n- C. Streptococcus pneumoniae: Sai hoàn toàn vì phế cầu là căn nguyên HÀNG ĐẦU gây viêm màng não mủ ở người lớn.\n\n• Ghi chú hiệu đính:\nĐề gốc có LỖI ĐÁNH MÁY nghiêm trọng ở phương án D: ghi 'Streptococcus neoformans' (không tồn tại loài này) -> Sửa lại chuẩn xác là 'Cryptococcus neoformans' (trùng với câu 5.2 bộ đề Review Phân hiệu ĐHYHN: 'vi khuẩn nào sau đây ít gây: a. Cryptococcus... b. Pseudomonas... c. E. coli d. Streptococcus'). Sau khi sửa thành 'Cryptococcus neoformans', đáp án chuẩn nhất là D (vì đây là vi nấm cơ hội hiếm gây bệnh ở người lớn miễn dịch bình thường, đồng thời hoàn toàn không phải vi khuẩn nếu câu gốc hỏi về vi khuẩn).",
+      "is_trap": true
     },
     {
       "id": "q_216",
@@ -4058,12 +4130,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 217 (Phần IV). [Câu 30] 30. Dịch não tủy nhiễm VSV ít có màu nào sau đây?\nCLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "q": "Câu 217 (Phần IV). [Câu 30] 30. Dịch não tủy nhiễm VSV ít có màu nào sau đây?",
       "options": [
         "A. Đục như nước dừa non",
         "B. Vàng chanh",
         "C. Hồng",
-        "D. Trong vắt Triệu chứng học chấn thương TK:"
+        "D. Trong vắt"
       ],
       "correct_idx": 2,
       "ans": "C. Hồng",
@@ -4076,7 +4148,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 218 (Phần IV). [Câu 31] 31. BN nhập viện sau chấn thương. Khám thấy gọi mở mắt, cấu gạt đúng, trả lời\nkhông đúng. Hỏi Glassgow bao nhiêu điểm?",
+      "q": "Câu 218 (Phần IV). [Câu 31] 31. BN nhập viện sau chấn thương. Khám thấy gọi mở mắt, cấu gạt đúng, trả lời từ không phù hợp/rời rạc. Hỏi Glasgow bao nhiêu điểm?",
       "options": [
         "A. 11",
         "B. 13",
@@ -4117,10 +4189,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. 2",
         "B. 3",
         "C. 4",
-        "D. 5 Sinh lý noron:"
+        "D. 5"
       ],
       "correct_idx": 3,
-      "ans": "D. 5 Sinh lý noron:",
+      "ans": "D. 5",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Ngoại thần kinh ĐHYHN, phân loại tổn thương tủy sống trong chấn thương cột sống của Frankel (tiền thân của thang điểm ASIA) chia thành 5 loại (mức độ) từ nặng nhất đến bình...",
       "exp": "Theo giáo trình Ngoại thần kinh ĐHYHN, phân loại tổn thương tủy sống trong chấn thương cột sống của Frankel (tiền thân của thang điểm ASIA) chia thành 5 loại (mức độ) từ nặng nhất đến bình thường:\n- Frankel A: Liệt hoàn toàn cả vận động và cảm giác dưới mức tổn thương.\n- Frankel B: Liệt hoàn toàn vận động, còn một phần cảm giác.\n- Frankel C: Còn một phần vận động nhưng không có giá trị sử dụng (cơ lực < 3/5).\n- Frankel D: Vận động còn có giá trị sử dụng (cơ lực >= 3/5, có thể đi lại có hoặc không có dụng cụ hỗ trợ).\n- Frankel E: Chức năng vận động và cảm giác hoàn toàn bình thường.\n\n• Phân tích các phương án khác:\n- A. 2: Sai. Phân loại 2 nhóm chỉ dùng khi chia sơ bộ liệt hoàn toàn vs liệt không hoàn toàn.\n- B. 3: Sai. Con số 3 thường liên quan đến phân loại 3 cột cột sống của Denis (cột trước, cột giữa, cột sau) để đánh giá mất vững cột sống, không phải phân loại Frankel.\n- C. 4: Sai. Không khớp 5 mức độ A, B, C, D, E của Frankel.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án, chuẩn Ngoại thần kinh ĐHYHN. Không cần sửa, giữ nguyên đáp án D."
     },
@@ -4166,7 +4238,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 223 (Phần IV). [Câu 36] 36. Điện thế hoạt động sẽ xuất hiện ở màng sau synap khi:\nCLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "q": "Câu 223 (Phần IV). [Câu 36] 36. Điện thế hoạt động sẽ xuất hiện ở màng sau synap khi:",
       "options": [
         "A. Chất dẫn truyền thần kinh kết hợp với phần tử cảm thụ ức chế ở màng sau synap, dẫn đến hiện tượng ưu phân cực màng.",
         "B. Chất dẫn truyền thần kinh gắn với phần tử cảm thụ kích thích ở màng sau synap dẫn đến khử cực màng sau synap.",
@@ -4186,14 +4258,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 224 (Phần IV). [Câu 37] 37. Ý nào sau đây không đúng về tính hưng phấn của noron:",
       "options": [
-        "A. Khi cơ thể thiếu O2 thì noron tăng hưng phấn",
-        "B. Khi nhiễm kiềm thì noron tăng hưng phấn",
-        "C. Không nhớ"
+        "A. Khi cơ thể thiếu O2 thì nơron tăng hưng phấn",
+        "B. Khi nhiễm kiềm thì nơron tăng hưng phấn",
+        "C. Khi nhiễm toan thì nơron giảm hưng phấn",
+        "D. Nơron có ngưỡng kích thích thấp, hoạt tính chức năng cao"
       ],
       "correct_idx": 0,
-      "ans": "A. Khi cơ thể thiếu O2 thì noron tăng hưng phấn",
+      "ans": "A. Khi cơ thể thiếu O2 thì nơron tăng hưng phấn",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Sinh lý nơron ĐHYHN, nơron có nhu cầu chuyển hóa năng lượng và tiêu thụ oxy cực kỳ cao, hầu như không có dự trữ oxy. Khi cơ thể thiếu O2 (thiếu máu não, ngừng tuần hoàn), tính hưng phấn...",
-      "exp": "Theo Sinh lý nơron ĐHYHN, nơron có nhu cầu chuyển hóa năng lượng và tiêu thụ oxy cực kỳ cao, hầu như không có dự trữ oxy. Khi cơ thể thiếu O2 (thiếu máu não, ngừng tuần hoàn), tính hưng phấn của nơron GIẢM mạnh và mất hưng phấn rất nhanh (ngừng cấp máu não 3-5 giây đã gây mất ý thức), hoàn toàn KHÔNG làm tăng hưng phấn. Do đó, phát biểu A là sai (đáp án cần chọn).\n\n• Phân tích các phương án khác:\n- B. Khi nhiễm kiềm thì noron tăng hưng phấn: Là phát biểu ĐÚNG về sinh lý (nên không chọn vì đề hỏi ý không đúng). Nhiễm kiềm làm giảm Ca2+ ion hóa, tăng tính thấm màng với Na+ nên nơron tăng hưng phấn (dễ gây co giật, cơn tetany).\n- C. Khi nhiễm toan thì noron giảm hưng phấn (bổ sung): Là phát biểu ĐÚNG. Nhiễm toan (pH máu < 7,35, vd hôn mê toan ceton do đái tháo đường) làm giảm mạnh tính hưng phấn của nơron, có thể dẫn đến lơ mơ, hôn mê.\n- D. Nơron có ngưỡng kích thích thấp, hoạt tính chức năng cao (bổ sung): Là phát biểu ĐÚNG về đặc điểm hưng phấn của nơron.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án C và D (ghi 'C. D. Không nhớ'). Bổ sung C và D chuẩn Sinh lý nơron ĐHYHN: 'C. Khi nhiễm toan thì nơron giảm hưng phấn' và 'D. Nơron có ngưỡng kích thích thấp, hoạt tính chức năng cao'. Phương án KHÔNG ĐÚNG chắc chắn là A. Giữ nguyên đáp án A."
+      "exp": "Theo Sinh lý nơron ĐHYHN, nơron có nhu cầu chuyển hóa năng lượng và tiêu thụ oxy rất cao, hầu như không có dự trữ oxy. Khi cơ thể thiếu O2 (thiếu máu não, ngừng tuần hoàn), tính hưng phấn của nơron GIẢM mạnh và mất hưng phấn rất nhanh (ngừng cấp máu não 3–5 giây đã gây mất ý thức), hoàn toàn KHÔNG làm tăng hưng phấn. Do đó phát biểu A là KHÔNG ĐÚNG (đáp án cần chọn).\n\n• Phân tích các phương án khác:\n- B. Khi nhiễm kiềm thì nơron tăng hưng phấn: Đúng về sinh lý (nên không chọn). Nhiễm kiềm làm giảm Ca2+ ion hóa, tăng tính thấm màng với Na+ nên nơron tăng hưng phấn (dễ co giật, cơn tetany). Sẽ đúng nếu đề hỏi yếu tố làm tăng hưng phấn nơron.\n- C. Khi nhiễm toan thì nơron giảm hưng phấn: Đúng về sinh lý (nên không chọn). Nhiễm toan (pH máu < 7,35) ức chế mạnh hoạt động nơron, có thể gây lơ mơ, hôn mê. Sẽ đúng nếu đề hỏi tác động của nhiễm toan lên nơron.\n- D. Nơron có ngưỡng kích thích thấp, hoạt tính chức năng cao: Đúng về sinh lý (nên không chọn). Nơron có ngưỡng kích thích thấp và thời gian trơ rất ngắn. Sẽ đúng nếu đề hỏi đặc điểm sinh lý của nơron."
     },
     {
       "id": "q_225",
@@ -4241,11 +4314,11 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Glutamat và fumarat",
         "B. Glutamat và succinat",
-        "C. alpha-oxeloglutarat và succinat",
-        "D. fumarat và succinat"
+        "C. Alpha-oxoglutarat (alpha-ketoglutarat) và succinat",
+        "D. Fumarat và succinat"
       ],
       "correct_idx": 2,
-      "ans": "C. alpha-oxeloglutarat và succinat",
+      "ans": "C. Alpha-oxoglutarat (alpha-ketoglutarat) và succinat",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Hóa sinh thần kinh ĐHYHN, vòng nối GABA (GABA shunt) là con đường chuyển hóa đi tắt song song với một đoạn của chu trình acid citric (Krebs) tại não, nối trực tiếp giữa α-oxoglutarat...",
       "exp": "Theo Hóa sinh thần kinh ĐHYHN, vòng nối GABA (GABA shunt) là con đường chuyển hóa đi tắt song song với một đoạn của chu trình acid citric (Krebs) tại não, nối trực tiếp giữa α-oxoglutarat (α-ketoglutarat) và succinat: α-oxoglutarat nhận nhóm amin tạo Glutamat -> Glutamat khử carboxyl (enzym GAD, coenzym vitamin B6) tạo GABA -> GABA chuyển amin (enzym GABA-transaminase) tạo succinic semialdehyd -> oxy hóa tạo Succinat quay trở lại chu trình Krebs.\n\n• Phân tích các phương án khác:\n- A. Glutamat và fumarat: Sai vì vòng nối GABA không đi tới fumarat mà quay lại chu trình Krebs tại succinat.\n- B. Glutamat và succinat: Chưa chính xác bằng C vì Glutamat là chất trung gian nằm TRONG vòng nối (được tạo ra từ α-oxoglutarat của chu trình Krebs), còn hai đầu nối của vòng shunt với chu trình Krebs là α-oxoglutarat và succinat.\n- D. Fumarat và succinat: Sai vì bước succinat -> fumarat nằm ngay trong chu trình Krebs, không phải đoạn bị vòng nối GABA đi tắt qua.\n\n• Ghi chú hiệu đính:\nĐề gốc có lỗi chính tả nhẹ ở phương án C ('alpha-oxeloglutarat' -> chuẩn là 'alpha-oxoglutarat' hay 'alpha-ketoglutarat'). Sửa lỗi chính tả, đáp án giữ nguyên là C."
     },
@@ -4273,15 +4346,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 229 (Phần IV). [Câu 42] 42. Chất nào là tiền chất tổng hợp dopamine:",
+      "q": "Câu 229 (Phần IV). [Câu 42] 42. Acid amin tiền chất khởi đầu để tổng hợp dopamine là:",
       "options": [
-        "A. Tyrosine CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+        "A. Tyrosine",
         "B. Tryptophan",
-        "C. L-dihydroxyphenylalanin",
-        "D. Tryptophan hydroxyl"
+        "C. L-dihydroxyphenylalanin (L-DOPA)",
+        "D. 5-hydroxytryptophan"
       ],
       "correct_idx": 0,
-      "ans": "A. Tyrosine CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+      "ans": "A. Tyrosine",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Hóa sinh chất dẫn truyền thần kinh ĐHYHN, quá trình sinh tổng hợp các catecholamin (Dopamin, Noradrenalin, Adrenalin) đều xuất phát từ acid amin tiền chất là Tyrosine (có thể lấy từ thức...",
       "exp": "Theo Hóa sinh chất dẫn truyền thần kinh ĐHYHN, quá trình sinh tổng hợp các catecholamin (Dopamin, Noradrenalin, Adrenalin) đều xuất phát từ acid amin tiền chất là Tyrosine (có thể lấy từ thức ăn hoặc tổng hợp từ Phenylalanin). Tyrosine được hydroxyl hóa bởi enzym Tyrosine hydroxylase (bước giới hạn tốc độ) tạo thành L-DOPA, sau đó L-DOPA bị khử carboxyl bởi DOPA decarboxylase tạo thành Dopamin.\n\n• Phân tích các phương án khác:\n- B. Tryptophan: Sai. Tryptophan là acid amin tiền chất để tổng hợp Serotonin (5-HT) và Melatonin. Sẽ đúng nếu đề hỏi 'Chất nào là tiền chất tổng hợp Serotonin?'.\n- C. L-dihydroxyphenylalanin (L-DOPA): Là chất trung gian trên con đường từ Tyrosine tạo Dopamin. Sẽ là đáp án đúng nhất nếu câu hỏi nêu rõ 'Chất nào là tiền chất TRỰC TIẾP tổng hợp Dopamin?' hoặc 'Thuốc nào là tiền chất của Dopamin có thể qua được hàng rào máu não để điều trị Parkinson?'.\n- D. Tryptophan hydroxyl: Sai tên chất và sai con đường (gõ nhầm từ 5-hydroxytryptophan, chất trung gian của con đường tổng hợp Serotonin).\n\n• Ghi chú hiệu đính:\nĐề gốc có điểm dễ gây tranh cãi khi đặt cả A (Tyrosine - acid amin tiền chất khởi đầu) và C (L-dihydroxyphenylalanin / L-DOPA - chất trung gian/tiền chất trực tiếp) vào cùng một câu hỏi mà không ghi rõ 'acid amin tiền chất' hay 'tiền chất trực tiếp'. Theo cấu trúc bài giảng Hóa sinh ĐHYHN (câu 42 nối tiếp trực tiếp câu 43 hỏi enzym Tyrosine hydroxylase), câu hỏi kiểm tra acid amin tiền chất khởi đầu của đường tổng hợp Dopamin -> chốt đáp án A (Tyrosine). Lưu ý: nếu đề sửa thêm chữ 'trực tiếp' ('tiền chất trực tiếp tổng hợp dopamin') thì đáp án sẽ đổi sang C (L-DOPA)."
     },
@@ -4294,12 +4367,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 230 (Phần IV). [Câu 43] 43. Loại enzyme nào dưới đây tham gia quá trình sinh tổng hợp Dopamine ?",
       "options": [
         "A. Phenylethanolamine-N-methyltransferase",
-        "B. Tryptophan hydroxylase.",
-        "C. Dopamine β-hydroxylase.",
-        "D. Tyrosine hydroxylase. Dược lý:"
+        "B. Tryptophan hydroxylase",
+        "C. Dopamine β-hydroxylase",
+        "D. Tyrosine hydroxylase"
       ],
       "correct_idx": 3,
-      "ans": "D. Tyrosine hydroxylase. Dược lý:",
+      "ans": "D. Tyrosine hydroxylase",
       "hint": "Gợi ý (Dược lý Thần kinh): Quá trình sinh tổng hợp Dopamin gồm 2 bước enzym chính: (1) Tyrosine -> L-DOPA nhờ enzym Tyrosine hydroxylase (đây là enzym quan trọng nhất, quyết định tốc độ toàn bộ con đường tổng hợp...",
       "exp": "Quá trình sinh tổng hợp Dopamin gồm 2 bước enzym chính: (1) Tyrosine -> L-DOPA nhờ enzym Tyrosine hydroxylase (đây là enzym quan trọng nhất, quyết định tốc độ toàn bộ con đường tổng hợp catecholamin, cần coenzym tetrahydrobiopterin - BH4); (2) L-DOPA -> Dopamin nhờ enzym DOPA decarboxylase (cần vitamin B6).\n\n• Phân tích các phương án khác:\n- A. Phenylethanolamine-N-methyltransferase (PNMT): Sai. Enzym này xúc tác chuyển Noradrenalin thành Adrenalin (chủ yếu ở tủy thượng thận). Sẽ đúng nếu đề hỏi enzym tổng hợp Adrenalin.\n- B. Tryptophan hydroxylase: Sai. Enzym này xúc tác bước đầu tiên (Tryptophan -> 5-hydroxytryptophan) trong quá trình tổng hợp Serotonin. Sẽ đúng nếu hỏi enzym tổng hợp Serotonin.\n- C. Dopamine β-hydroxylase: Sai. Enzym này xúc tác chuyển hóa TIẾP Dopamin thành Noradrenalin (không phải tổng hợp ra Dopamin). Sẽ đúng nếu đề hỏi enzym chuyển Dopamin thành Noradrenalin.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án, chuẩn Hóa sinh ĐHYHN. Không cần sửa, giữ nguyên đáp án D."
     },
@@ -4329,15 +4402,16 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 232 (Phần IV). [Câu 45] 45. Cơ chế gây nghiện của rượu:",
       "options": [
-        "A. Ức chế GABA làm tăng sự gắn của GABA vào RC GABAa ở màng trước synap",
-        "B. Kích thích GABA làm tăng sự gắn của GABA vào RC GABAa ở màng trước synap",
-        "C. Kích thích mở kênh Ca2+ gây hưng phấn",
-        "D. Không nhớ"
+        "A. Ức chế GABA làm giảm sự gắn của GABA vào thụ thể GABA-A ở màng sau synap",
+        "B. Tăng cường GABA làm tăng sự gắn của GABA vào thụ thể GABA-A ở màng sau synap",
+        "C. Kích thích mở kênh Ca2+ qua thụ thể NMDA gây hưng phấn",
+        "D. Ức chế giải phóng dopamine tại nhân nằm"
       ],
       "correct_idx": 1,
-      "ans": "B. Kích thích GABA làm tăng sự gắn của GABA vào RC GABAa ở màng trước synap",
+      "ans": "B. Tăng cường GABA làm tăng sự gắn của GABA vào thụ thể GABA-A ở màng sau synap",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo Dược lý ĐHYHN (bài Dược lý cơ bản của rượu và chất gây nghiện), cơ chế tác dụng chính của rượu (ethanol) lên hệ thần kinh trung ương gồm: (1) Tăng cường hệ ức chế GABA bằng cách làm tăng...",
-      "exp": "Theo Dược lý ĐHYHN (bài Dược lý cơ bản của rượu và chất gây nghiện), cơ chế tác dụng chính của rượu (ethanol) lên hệ thần kinh trung ương gồm: (1) Tăng cường hệ ức chế GABA bằng cách làm tăng sự gắn của GABA vào thụ thể GABA-A ở MÀNG SAU SYNAP (mở kênh Cl- gây ưu phân cực) và chẹn thụ thể GABA-B ở màng trước synap làm tăng giải phóng GABA; (2) Ức chế thụ thể NMDA của Glutamat (làm giảm mở kênh Ca2+); (3) Kích thích giải phóng dopamin ở con đường trung não - hệ viền (VTA -> nhân nằm) và hệ opioid nội sinh gây khoái cảm, dẫn tới nghiện.\n\n• Phân tích các phương án khác:\n- A. Ức chế GABA làm tăng sự gắn của GABA vào RC GABAa ở màng trước synap: Sai cả hai vế — rượu tăng cường chứ không ức chế GABA, và thụ thể GABA-A nằm ở màng sau synap.\n- C. Kích thích mở kênh Ca2+ gây hưng phấn: Sai hoàn toàn. Rượu ỨC CHẾ thụ thể NMDA của glutamat làm giảm mở kênh Ca2+ (gây ức chế thần kinh trung ương; khi cai rượu đột ngột mới xảy ra hiện tượng dội ngược tăng hoạt hóa NMDA/Ca2+ gây kích thích, co giật, sảng rượu).\n- D. Ức chế giải phóng dopamin tại nhân nằm (bổ sung): Sai vì mọi chất gây nghiện (kể cả rượu) đều làm TĂNG giải phóng dopamin tại nhân nằm (nucleus accumbens).\n\n• Ghi chú hiệu đính:\nĐề gốc có LỖI KIẾN THỨC NGHIÊM TRỌNG ở cả A và B: viết sai 'ở màng trước synap' (thụ thể GABA-A nằm ở MÀNG SAU SYNAP, còn thụ thể ở màng trước synap là GABA-B), đồng thời thiếu phương án D (ghi 'Không nhớ'). SỬA B thành: 'Kích thích GABA làm tăng sự gắn của GABA vào RC GABAa ở màng SAU synap' và bổ sung D: 'Ức chế giải phóng dopamin tại nhân nằm'. Sau khi sửa, đáp án chuẩn là B."
+      "exp": "Theo Dược lý ĐHYHN (bài Dược lý cơ bản của rượu và chất gây nghiện), cơ chế tác dụng chính của rượu (ethanol) lên hệ thần kinh trung ương gồm: (1) Tăng cường hệ ức chế GABA bằng cách làm tăng sự gắn của GABA vào thụ thể GABA-A ở MÀNG SAU SYNAP (mở kênh Cl- gây ưu phân cực) và chẹn thụ thể GABA-B tự ức chế ở màng trước synap làm tăng giải phóng GABA; (2) Ức chế thụ thể NMDA của Glutamat (làm giảm mở kênh Ca2+); (3) Kích thích giải phóng dopamine ở con đường trung não - hệ viền (VTA → nhân nằm) gây khoái cảm, dẫn tới nghiện.\n\n• Phân tích các phương án khác:\n- A. Ức chế GABA làm giảm sự gắn vào thụ thể GABA-A: Sai vì rượu tăng cường chứ không ức chế hệ GABA (cơ chế đối kháng GABA-A là của các chất gây co giật như bicucullin, picrotoxin).\n- C. Kích thích mở kênh Ca2+ qua thụ thể NMDA gây hưng phấn: Sai hoàn toàn. Rượu ỨC CHẾ thụ thể NMDA làm giảm dòng Ca2+ vào tế bào. Hiện tượng tăng hoạt hóa NMDA/Ca2+ chỉ xảy ra dội ngược trong hội chứng CAI RƯỢU cấp (gây kích thích, co giật, sảng rượu).\n- D. Ức chế giải phóng dopamine tại nhân nằm: Sai vì mọi chất gây nghiện (kể cả rượu) đều làm TĂNG giải phóng dopamine tại nhân nằm (nucleus accumbens). Tác dụng ức chế/chẹn thụ thể dopamine D2 là của thuốc an thần kinh (chống loạn thần).",
+      "is_trap": true
     },
     {
       "id": "q_233",
@@ -4345,17 +4419,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 233 (Phần IV). [Câu 46] 46. Ý nào đúng: (kết hợp lec vòng tưởng thưởng)",
+      "q": "Câu 233 (Phần IV). [Câu 46] 46. Phát biểu nào sau đây ĐÚNG về vòng tưởng thưởng, xung động và cưỡng bức?",
       "options": [
-        "A. Lặp đi lặp lại hành động cưỡng bức sẽ tạo ra sự chuyển đổi vòng nối ở não",
-        "B. Tín hiệu “up-fall” được kiểm soát bởi tín hiệu từ “down-rise” của vỏ não trước trán",
+        "A. Lặp đi lặp lại hành động cưỡng bức sẽ tạo ra sự chuyển đổi vòng nối thần kinh ở não",
+        "B. Tín hiệu từ trên xuống (top-down) của vỏ não trước trán bị kiểm soát bởi tín hiệu từ dưới lên (bottom-up)",
         "C. Cocain làm tăng giải phóng dopamine vào khe synap gây khoái cảm",
-        "D. Ý gì đó về rượu Sinh lý trí nhớ:"
+        "D. Rượu chỉ tác động lên hệ GABA mà không ảnh hưởng đến hệ dopamine"
       ],
       "correct_idx": 0,
-      "ans": "A. Lặp đi lặp lại hành động cưỡng bức sẽ tạo ra sự chuyển đổi vòng nối ở não",
+      "ans": "A. Lặp đi lặp lại hành động cưỡng bức sẽ tạo ra sự chuyển đổi vòng nối thần kinh ở não",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN), quá trình hình thành nghiện và hành vi cưỡng bức diễn ra qua sự chuyển dịch (chuyển đổi) vòng nối thần kinh trong...",
-      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN), quá trình hình thành nghiện và hành vi cưỡng bức diễn ra qua sự chuyển dịch (chuyển đổi) vòng nối thần kinh trong não: ban đầu hành vi tìm kiếm phần thưởng mang tính xung động do vòng thể vân bụng (nhân nằm) chi phối; khi lặp đi lặp lại lâu dài, quyền kiểm soát dịch chuyển dần sang vòng thể vân lưng - đồi thị - vỏ não trước ổ mắt (OFC), biến hành vi thành thói quen cưỡng bức khó kiểm soát.\n\n• Phân tích các phương án khác:\n- B. Tín hiệu 'up-fall' được kiểm soát bởi tín hiệu từ 'down-rise' của vỏ não trước trán: Sai thuật ngữ trên đề gốc. Thuật ngữ chuẩn là tín hiệu thúc đẩy từ dưới lên ('bottom-up' - từ thể vân bụng/hạch hạnh nhân) được kiểm soát bởi tín hiệu ức chế từ trên xuống ('top-down' - từ vỏ não trước trán). Nếu sửa đúng thuật ngữ thì B cũng là mệnh đề đúng.\n- C. Cocain làm tăng giải phóng dopamine vào khe synap gây khoái cảm: Sai cơ chế dược lý. Cocain làm tăng nồng độ dopamin tại khe synap bằng cách ỨC CHẾ TÁI THU HỒI dopamin (chẹn bơm vận chuyển DAT), KHÔNG phải kích thích giải phóng dopamin. Sẽ đúng nếu đổi 'Cocain' thành 'Amphetamin'.\n- D. Rượu chỉ tác động lên hệ GABA mà không ảnh hưởng đến hệ dopamin (bổ sung): Sai vì rượu làm tăng giải phóng dopamin tại nhân nằm thông qua ức chế các nơron trung gian GABA tại VTA.\n\n• Ghi chú hiệu đính:\nĐề gốc có 2 lỗi: (1) Phương án B viết sai thuật ngữ tiếng Anh thành 'up-fall' và 'down-rise' -> Sửa chuẩn theo bài giảng Vòng tưởng thưởng ĐHYHN (Stahl) thành tín hiệu từ dưới lên ('bottom-up') và từ trên xuống ('top-down'); (2) Phương án D thiếu nội dung (ghi 'Ý gì đó về rượu') -> Bổ sung D: 'Rượu chỉ tác động lên hệ GABA mà không ảnh hưởng đến hệ dopamin'. Phân tích thay đổi đáp án: Theo đề gốc chưa sửa (B sai thuật ngữ), chỉ có A đúng; sau khi sửa B thành đúng 'bottom-up / top-down', cả A và B đều đúng về chuyên môn (trong đề thi thật ĐHYHN, ý B thường cố tình đảo ngược 'top-down bị kiểm soát bởi bottom-up' để làm nhiễu). Do đó, giữ nguyên A là đáp án đúng ổn định nhất.",
+      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN), quá trình hình thành nghiện và hành vi cưỡng bức diễn ra qua sự chuyển đổi vòng nối thần kinh trong não: ban đầu hành vi tìm kiếm phần thưởng mang tính xung động do vòng thể vân bụng (nhân nằm) chi phối; khi lặp đi lặp lại kéo dài, quyền kiểm soát dịch chuyển sang vòng thể vân lưng – đồi thị – vỏ não trước ổ mắt (OFC), biến hành vi thành thói quen cưỡng bức khó kiểm soát.\n\n• Phân tích các phương án khác:\n- B. Tín hiệu top-down bị kiểm soát bởi bottom-up: Sai vì bị đảo ngược chiều điều hòa. Theo sinh lý chuẩn, tín hiệu thúc đẩy từ dưới lên (bottom-up từ thể vân bụng/hạch hạnh nhân) được kiểm soát/ức chế bởi tín hiệu từ trên xuống (top-down) của vỏ não trước trán. Sẽ đúng nếu đảo lại là 'Tín hiệu bottom-up được kiểm soát bởi tín hiệu top-down của vỏ não trước trán'.\n- C. Cocain làm tăng giải phóng dopamine vào khe synap: Sai cơ chế dược lý. Cocain làm tăng nồng độ dopamine tại khe synap bằng cách ỨC CHẾ TÁI THU HỒI dopamine (chẹn bơm vận chuyển DAT), không phải kích thích giải phóng. Sẽ đúng nếu đổi 'Cocain' thành 'Amphetamine'.\n- D. Rượu chỉ tác động lên hệ GABA mà không ảnh hưởng đến hệ dopamine: Sai vì rượu làm tăng giải phóng dopamine tại nhân nằm thông qua ức chế các nơron trung gian GABA tại vùng trần bụng (VTA).",
       "is_trap": true,
       "trap_note": "Đề gốc có 2 lỗi: (1) Phương án B viết sai thuật ngữ tiếng Anh thành 'up-fall' và 'down-rise' -> Sửa chuẩn theo bài giảng Vòng tưởng thưởng ĐHYHN (Stahl) thành tín hiệu từ dưới lên ('bottom-up') và từ trên xuống ('top-down'); (2) Phương án D thiếu nội dung (ghi 'Ý gì đó về..."
     },
@@ -4370,10 +4444,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Hình thành peptid nhớ và kéo dài thời gian dẫn truyền qua synap",
         "B. Hình thành peptid nhớ, kéo dài thời gian dẫn truyền qua synap và làm biến đổi cấu trúc thần kinh",
         "C. Biến đổi cấu trúc thần kinh làm kéo dài thời gian dẫn truyền qua synap",
-        "D. Hình thành peptid nhớ và biến đổi cấu trúc thần kinh CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội Di truyền:"
+        "D. Hình thành peptid nhớ và biến đổi cấu trúc thần kinh"
       ],
       "correct_idx": 3,
-      "ans": "D. Hình thành peptid nhớ và biến đổi cấu trúc thần kinh CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội Di truyền:",
+      "ans": "D. Hình thành peptid nhớ và biến đổi cấu trúc thần kinh",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), cơ chế hình thành trí nhớ DÀI HẠN dựa trên 2 cơ chế bền vững: (1) Cơ chế cấu trúc (biến đổi cấu trúc thực thể của...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), cơ chế hình thành trí nhớ DÀI HẠN dựa trên 2 cơ chế bền vững: (1) Cơ chế cấu trúc (biến đổi cấu trúc thực thể của synap/thần kinh: tăng số lượng và kích thước cúc tận cùng, tăng diện tích màng sau synap, tăng số lượng túi synap và hình thành các nhánh sợi trục mới); (2) Cơ chế phân tử/hóa học: tổng hợp các protein và peptid nhớ mới.\n\n• Phân tích các phương án khác:\n- A. Hình thành peptid nhớ và kéo dài thời gian dẫn truyền qua synap: Sai vì 'kéo dài thời gian dẫn truyền qua synap' (cơ chế vòng phản xạ dội lại, hoạt hóa trước synap tạm thời) là cơ chế của TRÍ NHỚ NGẮN HẠN (tạm thời), không phải trí nhớ dài hạn.\n- B. Hình thành peptid nhớ, kéo dài thời gian dẫn truyền qua synap và làm biến đổi cấu trúc thần kinh: Sai vì gộp nhầm cơ chế của trí nhớ ngắn hạn ('kéo dài thời gian dẫn truyền qua synap') vào trí nhớ dài hạn.\n- C. Biến đổi cấu trúc thần kinh làm kéo dài thời gian dẫn truyền qua synap: Sai cơ chế và thiếu yếu tố hình thành peptid nhớ.\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án, chuẩn Sinh lý trí nhớ ĐHYHN (khớp câu 24 ISSR K119 và câu 34 Review Phân hiệu). Không cần sửa đề, giữ nguyên đáp án D."
     },
@@ -4383,15 +4457,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 235 (Phần IV). [Câu 48] 48. Bất thường NST nào có liên quan tâm thần phân liệt:",
+      "q": "Câu 235 (Phần IV). [Câu 48] 48. Nhóm bất thường cấu trúc nhiễm sắc thể (biến thể số lượng bản sao - CNVs) nào sau đây có liên quan nguy cơ cao với bệnh Tâm thần phân liệt?",
       "options": [
-        "A. Mất đoạn -22q11, thêm đoạn +16p, +15p (kí hiệu đại khái thế)",
-        "B. Các ý tương tự trên, vẫn là NST 22, 16, 15 nhưng thay đổi mấy cái kí hiệu + - p q các kiểu (không hiểu nên không nhớ được)"
+        "A. Mất đoạn 22q11.2, nhân đoạn 16p11.2, mất đoạn 15q13.3",
+        "B. Nhân đoạn 22q11.2, mất đoạn 16p11.2, nhân đoạn 15q13.3",
+        "C. Mất đoạn 22p11.2, nhân đoạn 16q11.2, mất đoạn 15p13.3",
+        "D. Nhân đoạn 22p11.2, mất đoạn 16q11.2, nhân đoạn 15p13.3"
       ],
       "correct_idx": 0,
-      "ans": "A. Mất đoạn -22q11, thêm đoạn +16p, +15p (kí hiệu đại khái thế)",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo Di truyền học các rối loạn tâm thần ĐHYHN, Tâm thần phân liệt (Schizophrenia) là bệnh di truyền đa nhân tố, trong đó các biến thể số lượng bản sao (CNVs - vi mất đoạn/vi nhân đoạn NST)...",
-      "exp": "Theo Di truyền học các rối loạn tâm thần ĐHYHN, Tâm thần phân liệt (Schizophrenia) là bệnh di truyền đa nhân tố, trong đó các biến thể số lượng bản sao (CNVs - vi mất đoạn/vi nhân đoạn NST) có nguy cơ rất cao gồm: Mất đoạn 22q11.2 (hội chứng DiGeorge - yếu tố nguy cơ mạnh nhất, 25-30% mắc TTPL), Mất đoạn 15q13.3, Mất đoạn 1q21.1, Mất đoạn 3q29 và Nhân đoạn (thêm đoạn) 16p11.2 (lưu ý: nhánh ngắn là p, nhánh dài là q; NST 22 và 15 là NST tâm đầu nên mất đoạn gây bệnh nằm trên nhánh dài q).\n\n• Phân tích các phương án khác:\n- B. Nhân đoạn 22q11.2, mất đoạn 16p11.2, nhân đoạn 15q13.3 (bổ sung): Sai vì đảo ngược chiều mất/thêm đoạn (mất đoạn 16p11.2 liên quan mạnh đến tự kỷ và béo phì hơn, trong khi nhân đoạn 16p11.2 liên quan mạnh đến tâm thần phân liệt).\n- C và D (bổ sung): Sai nhánh NST (p vs q). NST 22 và NST 15 là các NST tâm đầu (nhánh ngắn p chủ yếu chứa ADN vệ tinh/rARN, không chứa các vùng gen thần kinh gây bệnh TTPL ở 22p hay 15p).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ ghi nhớ sơ lược bất thường NST (viết sai '+15p', thực tế là MẤT ĐOẠN 15q13.3) và thiếu hoàn toàn phương án B, C, D. Chuẩn hóa đầy đủ 4 phương án theo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN: A. Mất đoạn 22q11.2, nhân đoạn 16p11.2, mất đoạn 15q13.3 (và mất đoạn 1q21.1); B. Nhân đoạn 22q11.2, mất đoạn 16p11.2, nhân đoạn 15q13.3; C. Mất đoạn 22p11.2, nhân đoạn 16q11.2, mất đoạn 15p13.3; D. Nhân đoạn 22p11.2, mất đoạn 16q11.2, nhân đoạn 15p13.3. Sau khi sửa ký hiệu chuẩn (+15p -> mất đoạn 15q13.3), đáp án chuẩn là A."
+      "ans": "A. Mất đoạn 22q11.2, nhân đoạn 16p11.2, mất đoạn 15q13.3",
+      "hint": "Nhớ NST 22 và 15 là NST tâm đầu nên tổn thương nằm trên nhánh dài q (mất đoạn 22q11.2, 15q13.3), còn NST 16 là nhân đoạn 16p11.2.",
+      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN, Tâm thần phân liệt (Schizophrenia) là bệnh di truyền đa nhân tố, trong đó các biến thể số lượng bản sao (CNVs - vi mất đoạn/vi nhân đoạn NST) có nguy cơ rất cao gồm: Mất đoạn 22q11.2 (hội chứng DiGeorge - yếu tố nguy cơ mạnh nhất, 25–30% mắc TTPL), Nhân đoạn 16p11.2, Mất đoạn 15q13.3, Mất đoạn 1q21.1 và Mất đoạn 3q29.\n\n• Phân tích các phương án khác:\n- B. Nhân đoạn 22q11.2, mất đoạn 16p11.2, nhân đoạn 15q13.3: Sai vì đảo ngược chiều mất/thêm đoạn (mất đoạn 16p11.2 liên quan mạnh đến rối loạn phổ tự kỷ và béo phì hơn là tâm thần phân liệt; trong khi nhân đoạn 16p11.2 liên quan mạnh đến tâm thần phân liệt).\n- C và D: Sai vị trí nhánh NST (nhầm p và q). NST 22 và NST 15 đều là NST tâm đầu nên nhánh ngắn p chủ yếu chứa DNA vệ tinh/rRNA, không chứa các vùng gen thần kinh gây bệnh tâm thần phân liệt như nhánh dài q."
     },
     {
       "id": "q_236",
@@ -4417,16 +4493,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: K118 ĐỘI MÁU",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 237 (Phần IV). [Câu 50] Case:Một cặp vợ chồng đưa con đến khám. Bé mấy tháng tuổi ấy, có các triệu\nchứng chậm phát triển trí tuệ, nghi ngờ down.\n50. Các bước thực hiện:",
+      "q": "Câu 237 (Phần IV). [Câu 50] Case: Một cặp vợ chồng đưa con nhỏ (vài tháng tuổi) đến khám vì chậm phát triển tâm thần vận động, nghi ngờ mắc hội chứng Down.\n50. Thứ tự các bước thực hiện đúng trong quy trình tư vấn di truyền là:",
       "options": [
         "A. Hỏi bệnh, thăm khám, lập phả hệ, chỉ định xét nghiệm",
-        "B. Lập phả hệ, thăm khám, chỉ định xét nghiệm, lập phả hệ",
-        "C. Đảo các thứ tự trên, nhưng mà chỉ có ý A là chỉ định xét nghiệm ở cuối thôi."
+        "B. Lập phả hệ, thăm khám, chỉ định xét nghiệm, hỏi bệnh",
+        "C. Hỏi bệnh, chỉ định xét nghiệm, lập phả hệ, thăm khám",
+        "D. Chỉ định xét nghiệm, hỏi bệnh, thăm khám, lập phả hệ"
       ],
       "correct_idx": 0,
       "ans": "A. Hỏi bệnh, thăm khám, lập phả hệ, chỉ định xét nghiệm",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo quy trình khám và tư vấn di truyền lâm sàng ĐHYHN, bác sĩ phải thực hiện lần lượt theo trình tự logic: (1) Hỏi bệnh (khai thác tiền sử sản khoa, tuổi bố mẹ, phát triển tâm thần vận động...",
-      "exp": "Theo quy trình khám và tư vấn di truyền lâm sàng ĐHYHN, bác sĩ phải thực hiện lần lượt theo trình tự logic: (1) Hỏi bệnh (khai thác tiền sử sản khoa, tuổi bố mẹ, phát triển tâm thần vận động của trẻ); (2) Thăm khám lâm sàng (phát hiện các dấu hiệu hình thái đặc trưng của hội chứng Down như mắt xếch, nếp quạt, rãnh khỉ, giảm trương lực cơ...) kết hợp (3) Lập phả hệ (ít nhất 3 thế hệ để phát hiện yếu tố gia đình/sảy thai liên tiếp); sau cùng mới (4) Chỉ định xét nghiệm di truyền phù hợp để chẩn đoán xác định.\n\n• Phân tích các phương án khác:\n- B, C, D: Đều sai vì đảo lộn quy trình lâm sàng, đặt bước 'chỉ định xét nghiệm' lên trước khi hoàn tất thăm khám lâm sàng và khai thác bệnh sử/phả hệ. Trong thực hành y khoa, không bao giờ chỉ định xét nghiệm di truyền đại trà trước khi khám lâm sàng và định hướng chẩn đoán.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu chi tiết phương án C, D (và phương án B ghi lặp chữ 'lập phả hệ' 2 lần). Chuẩn hóa 4 phương án theo quy trình tư vấn di truyền lâm sàng ĐHYHN: A. Hỏi bệnh, thăm khám, lập phả hệ, chỉ định xét nghiệm; B. Lập phả hệ, thăm khám, chỉ định xét nghiệm, hỏi bệnh; C. Hỏi bệnh, chỉ định xét nghiệm, lập phả hệ, thăm khám; D. Chỉ định xét nghiệm, hỏi bệnh, thăm khám, lập phả hệ. Đáp án giữ nguyên là A."
+      "exp": "Theo quy trình khám và tư vấn di truyền lâm sàng ĐHYHN, bác sĩ phải thực hiện lần lượt theo trình tự logic: (1) Hỏi bệnh (khai thác tiền sử sản khoa, tuổi bố mẹ, phát triển tâm thần vận động của trẻ); (2) Thăm khám lâm sàng (phát hiện các dấu hiệu hình thái đặc trưng của hội chứng Down như mắt xếch, nếp quạt, rãnh khỉ, giảm trương lực cơ...) kết hợp (3) Lập phả hệ (ít nhất 3 thế hệ để phát hiện yếu tố gia đình/sảy thai liên tiếp); sau cùng mới (4) Chỉ định xét nghiệm di truyền phù hợp để chẩn đoán xác định.\n\n• Phân tích các phương án khác:\n- B. Lập phả hệ, thăm khám, chỉ định xét nghiệm, hỏi bệnh: Sai vì bỏ bước hỏi bệnh ra sau cùng và chỉ định xét nghiệm trước khi khai thác đầy đủ bệnh sử.\n- C. Hỏi bệnh, chỉ định xét nghiệm, lập phả hệ, thăm khám: Sai vì chỉ định xét nghiệm trước khi thăm khám lâm sàng và lập phả hệ.\n- D. Chỉ định xét nghiệm, hỏi bệnh, thăm khám, lập phả hệ: Sai hoàn toàn quy trình lâm sàng; không bao giờ chỉ định xét nghiệm di truyền đại trà trước khi hỏi bệnh và thăm khám định hướng chẩn đoán."
     },
     {
       "id": "q_238",
@@ -4438,12 +4515,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. CT sọ não",
         "B. Hóa sinh máu",
-        "C. Không nhớ (nhưng không có làm NST đồ như rv K117 đâu)"
+        "C. Xét nghiệm di truyền tế bào học (lập công thức NST)",
+        "D. Xét nghiệm sinh học phân tử (giải trình tự gen)"
       ],
       "correct_idx": 2,
-      "ans": "C. Không nhớ (nhưng không có làm NST đồ như rv K117 đâu)",
+      "ans": "C. Xét nghiệm di truyền tế bào học (lập công thức NST)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Để chẩn đoán xác định hội chứng Down và ĐẶC BIỆT là phân biệt thể Down thuần (trisomy 21 tự do - 95%), thể khảm hay thể Down chuyển đoạn (như kết quả ở câu 52 tiếp theo), xét nghiệm tiêu...",
-      "exp": "Để chẩn đoán xác định hội chứng Down và ĐẶC BIỆT là phân biệt thể Down thuần (trisomy 21 tự do - 95%), thể khảm hay thể Down chuyển đoạn (như kết quả ở câu 52 tiếp theo), xét nghiệm tiêu chuẩn vàng bắt buộc là Xét nghiệm di truyền tế bào (xét nghiệm tế bào học - lập công thức NST / Karyotype từ tế bào lympho máu ngoại vi). Chỉ có lập công thức NST mới quan sát trực tiếp được hình thái chuyển đoạn Robertson (vd 14;21 hoặc 21;21).\n\n• Phân tích các phương án khác:\n- A. CT sọ não: Sai. Chụp CT sọ não không chẩn đoán được bất thường NST hội chứng Down và gây nhiễm xạ không cần thiết cho trẻ nhỏ.\n- B. Hóa sinh máu: Sai. Xét nghiệm hóa sinh máu không xác định được bất thường NST ở trẻ sau sinh (chỉ dùng trong sàng lọc trước sinh Double test/Triple test ở máu mẹ).\n- D. Xét nghiệm sinh học phân tử / giải trình tự gen (bổ sung): Sai. Giải trình tự gen phát hiện đột biến điểm ở mức độ gen đơn lẻ, không phải xét nghiệm đầu tay cho bất thường số lượng/chuyển đoạn toàn bộ NST như hội chứng Down (và kể cả FISH chỉ đếm số bản sao NST 21 chứ không phát hiện được chuyển đoạn cân bằng/Robertson).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án C và D (sinh viên ghi 'không có làm NST đồ như rv K117 đâu'). Đối chiếu ngân hàng đề S2.8 ĐHYHN (câu 55.2 ISSR K119 cùng case Down: 'A. FISH; B. Gen-tế bào; C. Xét nghiệm Tế bào học; D. Xét nghiệm sinh học phân tử'), khi không dùng cụm từ 'NST đồ', đáp án đúng là 'Xét nghiệm tế bào học / di truyền tế bào (lập công thức NST)'. Bổ sung C: 'Xét nghiệm di truyền tế bào (xét nghiệm tế bào học / lập công thức NST)' và D: 'Xét nghiệm sinh học phân tử (giải trình tự gen)'. Chốt đáp án C."
+      "exp": "Để chẩn đoán xác định hội chứng Down và ĐẶC BIỆT là phân biệt thể Down thuần (trisomy 21 tự do - 95%), thể khảm hay thể Down chuyển đoạn Robertson (như t(14;21) hoặc t(21;21)), xét nghiệm tiêu chuẩn vàng bắt buộc là Xét nghiệm di truyền tế bào học (lập công thức NST / Karyotype từ tế bào lympho máu ngoại vi).\n\n• Phân tích các phương án khác:\n- A. CT sọ não: Sai. Không chẩn đoán được bất thường NST hội chứng Down và gây nhiễm xạ không cần thiết cho trẻ nhỏ. Sẽ đúng khi nghi ngờ xuất huyết nội sọ hoặc chấn thương sọ não cấp.\n- B. Hóa sinh máu: Sai. Không chẩn đoán xác định bất thường NST ở trẻ sau sinh. Chỉ dùng trong sàng lọc trước sinh (Double test, Triple test ở máu mẹ) hoặc đánh giá bệnh lý chuyển hóa.\n- D. Xét nghiệm sinh học phân tử (giải trình tự gen): Sai. Giải trình tự gen phát hiện đột biến điểm ở mức độ đơn gen, không phát hiện được bất thường số lượng hay chuyển đoạn cân bằng toàn bộ NST. Sẽ đúng khi chẩn đoán bệnh di truyền đơn gen (như hội chứng Rett - gen MECP2, bệnh Huntington - gen HTT)."
     },
     {
       "id": "q_239",
@@ -4456,7 +4534,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Xét nghiệm NST cho cả gia đình vợ",
         "B. Xét nghiệm NST cho 2 vợ chồng",
         "C. Xét nghiệm NST cho cả 2 bên gia đình",
-        "D. Xét nghiệm NST cho cả gia đình chồng Dịch tễ:"
+        "D. Xét nghiệm NST cho cả gia đình chồng"
       ],
       "correct_idx": 1,
       "ans": "B. Xét nghiệm NST cho 2 vợ chồng",
@@ -4473,7 +4551,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Là một trường hợp KHÔNG mang bệnh nhưng sàng lọc sàng tuyển cho kết quả dương tính",
         "B. Là một trường hợp KHÔNG mang bệnh nhưng sàng lọc sàng tuyển cho kết quả âm tính",
-        "C. Là một trường hợp mang bệnh nhưng sàng lọc sàng tuyển cho kết quả dương tính CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội",
+        "C. Là một trường hợp mang bệnh nhưng sàng lọc sàng tuyển cho kết quả dương tính",
         "D. Là một trường hợp mang bệnh nhưng sàng lọc sàng tuyển cho kết quả âm tính"
       ],
       "correct_idx": 0,
@@ -4510,7 +4588,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Số người được chẩn đoán và điều trị sớm",
         "B. Số người được điều trị",
         "C. Số người được sàng tuyển",
-        "D. Số người được xét nghiệm dương tính Trục HPA:"
+        "D. Số người được xét nghiệm dương tính"
       ],
       "correct_idx": 0,
       "ans": "A. Số người được chẩn đoán và điều trị sớm",
@@ -4527,12 +4605,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Là cơ chế phản hồi chậm, bổ sung cho phản hồi nhanh của hệ thần kinh tạo ra đáp ứng “chiến đấu hay bỏ chạy”",
         "B. Không có vai trò gì, chủ yếu là vai trò của hệ thần kinh",
-        "C. Không nhớ"
+        "C. Là cơ chế phản hồi nhanh tức thì diễn ra trước khi hệ thần kinh giao cảm hoạt hóa",
+        "D. Chỉ hoạt động trong trạng thái nghỉ ngơi để ức chế chuyển hóa năng lượng"
       ],
       "correct_idx": 0,
       "ans": "A. Là cơ chế phản hồi chậm, bổ sung cho phản hồi nhanh của hệ thần kinh tạo ra đáp ứng “chiến đấu hay bỏ chạy”",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Khi cơ thể đối mặt với stress, hai hệ thống phối hợp đáp ứng: (1) Hệ thần kinh giao cảm - tủy thượng thận (SAM) giải phóng Adrenalin/Noradrenalin tạo phản ứng NHANH tức thì (vài giây) cho đáp...",
-      "exp": "Khi cơ thể đối mặt với stress, hai hệ thống phối hợp đáp ứng: (1) Hệ thần kinh giao cảm - tủy thượng thận (SAM) giải phóng Adrenalin/Noradrenalin tạo phản ứng NHANH tức thì (vài giây) cho đáp ứng 'chiến đấu hay bỏ chạy'; (2) Trục Dưới đồi - Tuyến yên - Vỏ thượng thận (HPA: CRH -> ACTH -> Cortisol) là cơ chế thể dịch phản hồi CHẬM hơn (vài phút đến hàng giờ) nhưng kéo dài, giúp huy động năng lượng (tăng đường huyết, phân giải lipid/protein), duy trì huyết áp và bổ sung, kéo dài đáp ứng thích nghi với stress.\n\n• Phân tích các phương án khác:\n- B. Không có vai trò gì, chủ yếu là vai trò của hệ thần kinh: Sai hoàn toàn vì trục HPA giữ vai trò cốt lõi trong đáp ứng stress thể dịch và thích nghi với stress kéo dài.\n- C. Là cơ chế phản hồi nhanh tức thì trước khi hệ thần kinh giao cảm hoạt hóa (bổ sung): Sai vì trục HPA là cơ chế nội tiết (thể dịch) nên đáp ứng chậm hơn nhiều so với dẫn truyền xung thần kinh của hệ giao cảm.\n- D. Chỉ hoạt động trong trạng thái nghỉ ngơi để ức chế chuyển hóa năng lượng (bổ sung): Sai vì trục HPA hoạt hóa mạnh khi stress để TĂNG huy động năng lượng (tân tạo đường, ly giải mỡ).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án C và D (ghi 'C. D. Không nhớ'). Bổ sung C và D chuẩn Sinh lý trục HPA ĐHYHN: 'C. Là cơ chế phản hồi nhanh tức thì diễn ra trước khi hệ thần kinh giao cảm hoạt hóa' và 'D. Chỉ hoạt động trong trạng thái nghỉ ngơi để ức chế chuyển hóa năng lượng'. Đáp án chuẩn giữ nguyên là A."
+      "exp": "Khi cơ thể đối mặt với stress, hai hệ thống phối hợp đáp ứng: (1) Hệ thần kinh giao cảm – tủy thượng thận (SAM) giải phóng Adrenalin/Noradrenalin tạo phản ứng NHANH tức thì (vài giây) cho đáp ứng 'chiến đấu hay bỏ chạy'; (2) Trục Dưới đồi – Tuyến yên – Vỏ thượng thận (HPA: CRH → ACTH → Cortisol) là cơ chế thể dịch phản hồi CHẬM hơn (vài phút đến hàng giờ) nhưng kéo dài, giúp huy động năng lượng (tăng đường huyết, phân giải lipid/protein), duy trì huyết áp và bổ sung cho đáp ứng stress.\n\n• Phân tích các phương án khác:\n- B. Không có vai trò gì, chủ yếu là vai trò của hệ thần kinh: Sai hoàn toàn vì trục HPA giữ vai trò cốt lõi trong đáp ứng stress thể dịch và thích nghi với stress kéo dài.\n- C. Là cơ chế phản hồi nhanh tức thì diễn ra trước khi hệ thần kinh giao cảm hoạt hóa: Sai vì trục HPA là cơ chế nội tiết (thể dịch) nên đáp ứng chậm hơn nhiều; mô tả 'phản hồi nhanh tức thì' sẽ đúng với trục giao cảm – tủy thượng thận (SAM).\n- D. Chỉ hoạt động trong trạng thái nghỉ ngơi để ức chế chuyển hóa năng lượng: Sai vì trục HPA hoạt hóa mạnh khi stress để tăng huy động năng lượng; trạng thái nghỉ ngơi – tiêu hóa và tích trữ năng lượng thuộc chi phối của hệ phó giao cảm."
     },
     {
       "id": "q_244",
@@ -4545,7 +4624,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Hải mã",
         "B. Móc",
         "C. Hạnh nhân",
-        "D. Dải xám Sinh lý giấc ngủ:"
+        "D. Dải xám"
       ],
       "correct_idx": 1,
       "ans": "B. Móc",
@@ -4560,13 +4639,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Sinh lý Thần kinh",
       "q": "Câu 245 (Phần IV). [Câu 58] 58. Sóng não nào để xác định một người đang thức, nhắm mắt và yên tĩnh:",
       "options": [
-        "A. alpha",
-        "B. beta",
-        "C. delta",
-        "D. Sóng bất thường khác Sinh lý hệ TK tự chủ: CLBTNTNvậnđộngHMNĐTrườngĐạihọcYHàNội"
+        "A. Alpha",
+        "B. Beta",
+        "C. Delta",
+        "D. Sóng bất thường khác"
       ],
       "correct_idx": 0,
-      "ans": "A. alpha",
+      "ans": "A. Alpha",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý điện não đồ ĐHYHN, sóng Alpha (tần số 8-13 Hz, biên độ 20-50 µV, rõ nhất ở vùng chẩm và đỉnh) là nhịp sóng đặc trưng của người trưởng thành khỏe mạnh trong trạng thái ĐANG THỨC,...",
       "exp": "Theo Sinh lý điện não đồ ĐHYHN, sóng Alpha (tần số 8-13 Hz, biên độ 20-50 µV, rõ nhất ở vùng chẩm và đỉnh) là nhịp sóng đặc trưng của người trưởng thành khỏe mạnh trong trạng thái ĐANG THỨC, NHẮM MẮT VÀ NGHỈ NGƠI YÊN TĨNH (tinh thần thư giãn, không tập trung suy nghĩ). Khi mở mắt hoặc tập trung tư duy, sóng alpha sẽ biến mất và chuyển sang sóng beta (phản ứng ngừng alpha).\n\n• Phân tích các phương án khác:\n- B. beta: Sai. Sóng Beta (14-30 Hz, biên độ thấp) xuất hiện khi người bệnh đang thức, MỞ MẮT, tỉnh táo, tập trung suy nghĩ hoặc căng thẳng (và trong giấc ngủ REM). Sẽ đúng nếu đề hỏi người đang thức, mở mắt, tập trung làm toán.\n- C. delta: Sai. Sóng Delta (< 4 Hz, biên độ cao) xuất hiện bình thường ở người lớn trong GIẤC NGỦ SÂU (giai đoạn N3 - ngủ sóng chậm) và ở trẻ sơ sinh; nếu xuất hiện khi người lớn đang thức là dấu hiệu bệnh lý tổn thương não nặng.\n- D. Sóng bất thường khác: Sai vì trạng thái thức, nhắm mắt yên tĩnh là trạng thái sinh lý bình thường (sóng alpha).\n\n• Ghi chú hiệu đính:\nĐề gốc đầy đủ 4 phương án, chuẩn Sinh lý điện não đồ và giấc ngủ ĐHYHN. Không cần sửa, giữ nguyên đáp án A."
     },
@@ -4581,7 +4660,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Tiết nước bọt khi ăn chanh",
         "B. Nhận ra giọng nói người bạn cũ",
         "C. Tiết mồ hôi khi trời nóng",
-        "D. Rụt tay lại khi chạm vào lửa GP hệ TK tự chủ:"
+        "D. Rụt tay lại khi chạm vào lửa"
       ],
       "correct_idx": 1,
       "ans": "B. Nhận ra giọng nói người bạn cũ",
@@ -4596,14 +4675,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Mô học & Phôi thai Thần kinh",
       "q": "Câu 247 (Phần IV). [Câu 60] 60. Cấu tạo của đám rối ruột:",
       "options": [
-        "A. Gồm đám rối cơ chi phối các chức năng co bóp; đám rối niêm mạc điều hòa lưu lượng máu đến, tiết dịch; biểu mô bề mặt gồm các TB biệt hóa noron vận động, noron cảm giác, noron liên hợp",
-        "B. Là cấu trúc đặc biệt của hệ tự chủ gồm các sợi cholinergic tiền hạch và hậu hạch đến chi phối",
-        "C. Không nhớ"
+        "A. Gồm đám rối cơ ruột (Auerbach) chi phối co bóp và đám rối dưới niêm mạc (Meissner) điều hòa tiết dịch, lưu lượng máu; có đầy đủ nơron cảm giác, nơron liên hợp và nơron vận động",
+        "B. Là cấu trúc đặc biệt của hệ tự chủ chỉ gồm các sợi cholinergic tiền hạch và hậu hạch từ ngoài đến chi phối",
+        "C. Chỉ gồm duy nhất một đám rối thần kinh cơ nằm ở lớp thanh mạc của ống tiêu hóa",
+        "D. Hoàn toàn không có nơron cảm giác và nơron liên hợp nội tại nên phụ thuộc hoàn toàn vào tủy sống"
       ],
       "correct_idx": 0,
-      "ans": "A. Gồm đám rối cơ chi phối các chức năng co bóp; đám rối niêm mạc điều hòa lưu lượng máu đến, tiết dịch; biểu mô bề mặt gồm các TB biệt hóa noron vận động, noron cảm giác, noron liên hợp",
+      "ans": "A. Gồm đám rối cơ ruột (Auerbach) chi phối co bóp và đám rối dưới niêm mạc (Meissner) điều hòa tiết dịch, lưu lượng máu; có đầy đủ nơron cảm giác, nơron liên hợp và nơron vận động",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo Giải phẫu và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (đám rối ruột - ENS) được ví như 'bộ não thứ hai' có khả năng hoạt động bán tự chủ gồm 2 đám rối chính nằm trong thành...",
-      "exp": "Theo Giải phẫu và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (đám rối ruột - ENS) được ví như 'bộ não thứ hai' có khả năng hoạt động bán tự chủ gồm 2 đám rối chính nằm trong thành ống tiêu hóa:\n1. Đám rối cơ ruột (đám rối Auerbach, nằm giữa lớp cơ vòng và cơ dọc): chi phối chủ yếu chức năng vận động, co bóp, nhu động ống tiêu hóa.\n2. Đám rối dưới niêm mạc (đám rối Meissner, nằm ở tầng dưới niêm mạc): điều hòa bài tiết dịch tiêu hóa, hấp thu và lưu lượng máu tại chỗ.\nMạng lưới này có đầy đủ cung phản xạ nội tại gồm nơron cảm giác (nhận tín hiệu từ tế bào biểu mô/cơ học), nơron liên hợp và nơron vận động.\n\n• Phân tích các phương án khác:\n- B. Là cấu trúc đặc biệt của hệ tự chủ gồm các sợi cholinergic tiền hạch và hậu hạch đến chi phối: Sai vì mô tả này chưa đầy đủ và sai bản chất (đám rối ruột không chỉ là nơi nhận sợi cholinergic mà còn nhận sợi adrenergic giao cảm, đồng thời tự nó có hệ thống nơron nội tại phong phú với nhiều chất DTTK như serotonin, VIP, NO, chất P, ACh).\n- C và D (bổ sung): Sai vì hệ thần kinh ruột gồm 2 đám rối (Auerbach và Meissner) và có đầy đủ nơron cảm giác, liên hợp, vận động để tự thực hiện phản xạ tại chỗ.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu phương án C và D (ghi 'C. D. Không nhớ'), đồng thời ý A diễn đạt hơi rút gọn ('đám rối niêm mạc' -> chuẩn Giải phẫu/Mô học là 'đám rối dưới niêm mạc Meissner', và các nơron nằm trong thành ống tiêu hóa kết nối với tế bào biểu mô cảm thụ). Hiệu chỉnh diễn đạt ý A và bổ sung C ('Chỉ gồm duy nhất một đám rối thần kinh cơ nằm ở lớp thanh mạc') và D ('Hoàn toàn không có nơron cảm giác và nơron liên hợp'). Đáp án chuẩn giữ nguyên là A."
+      "exp": "Theo Giải phẫu và Sinh lý hệ thần kinh tự chủ ĐHYHN, hệ thần kinh ruột (đám rối ruột - ENS) có khả năng hoạt động bán tự chủ gồm 2 đám rối chính nằm trong thành ống tiêu hóa: (1) Đám rối cơ ruột (Auerbach, giữa lớp cơ vòng và cơ dọc) chi phối vận động, co bóp, nhu động; (2) Đám rối dưới niêm mạc (Meissner, ở tầng dưới niêm mạc) điều hòa bài tiết dịch tiêu hóa, hấp thu và lưu lượng máu tại chỗ. Mạng lưới này có đầy đủ cung phản xạ nội tại gồm nơron cảm giác, nơron liên hợp và nơron vận động.\n\n• Phân tích các phương án khác:\n- B. Chỉ gồm các sợi cholinergic tiền hạch và hậu hạch: Sai vì đám rối ruột nhận cả sợi giao cảm (adrenergic) lẫn phó giao cảm (cholinergic) đến điều biến, đồng thời tự nó có hệ nơron nội tại phong phú (ACh, serotonin, VIP, NO, chất P).\n- C. Chỉ gồm duy nhất một đám rối ở lớp thanh mạc: Sai cả về số lượng (có 2 đám rối chính) lẫn vị trí giải phẫu (nằm ở lớp cơ và tầng dưới niêm mạc, không phải thanh mạc).\n- D. Không có nơron cảm giác và nơron liên hợp nội tại: Sai vì hệ thần kinh ruột tự tổ chức được các cung phản xạ tại chỗ ngay cả khi cắt đứt dây X và sợi giao cảm."
     },
     {
       "id": "q_248",
@@ -4616,7 +4696,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Thần kinh tạng lớn",
         "B. Thần kinh tạng chậu hông",
         "C. Đám rối cùng",
-        "D. Đám rối cụt Các LEC tâm thần, stress: hỏi dễ lắm, đọc là biết"
+        "D. Đám rối cụt"
       ],
       "correct_idx": 1,
       "ans": "B. Thần kinh tạng chậu hông",
@@ -4647,15 +4727,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 250 (Phần V). [Phần 1 - Câu 2] Câu 2: cơ chế của doneperil",
+      "q": "Câu 250 (Phần V). [Phần 1 - Câu 2] Câu 2: Cơ chế tác dụng của thuốc Donepezil trong điều trị bệnh Alzheimer là:",
       "options": [
-        "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) tại hệ thần kinh trung ương -> làm giảm giáng hóa và tăng nồng độ Acetylcholin (ACh) tại khe synap.",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) tại hệ thần kinh trung ương",
+        "B. Đối kháng thụ thể NMDA của Glutamat tại hệ thần kinh trung ương",
+        "C. Chủ vận trực tiếp thụ thể Dopamine D2 tại thể vân",
+        "D. Tăng cường sự gắn của GABA lên thụ thể GABA-A mở kênh Cl-"
       ],
       "correct_idx": 0,
-      "ans": "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) tại hệ thần kinh trung ương -> làm giảm giáng hóa và tăng nồng độ Acetylcholin (ACh) tại khe synap.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Trong bệnh Alzheimer, có sự thoái hóa tiến triển các nơron cholinergic (đặc biệt ở nhân nền Meynert phóng chiếu lên vỏ não và hồi hải mã), dẫn đến thiếu hụt nghiêm trọng Acetylcholin (ACh) và...",
-      "exp": "Trong bệnh Alzheimer, có sự thoái hóa tiến triển các nơron cholinergic (đặc biệt ở nhân nền Meynert phóng chiếu lên vỏ não và hồi hải mã), dẫn đến thiếu hụt nghiêm trọng Acetylcholin (ACh) và suy giảm trí nhớ, nhận thức. Donepezil là thuốc ức chế chọn lọc và có hồi phục enzym Acetylcholinesterase (AChE) ở thần kinh trung ương, giúp ngăn cản thủy phân ACh tại khe synap, tăng nồng độ và kéo dài tác dụng dẫn truyền cholinergic, từ đó cải thiện triệu chứng nhận thức ở bệnh nhân Alzheimer mức độ nhẹ đến nặng.\n\n• Phân tích các phương án khác:\n- Nếu đề có các phương án gây nhiễu như 'Đối kháng thụ thể NMDA của Glutamat': đó là cơ chế của Memantine (dùng cho Alzheimer trung bình đến nặng).\n- Nếu đề có 'Chủ vận trực tiếp thụ thể Muscarinic/Nicotinic': không phải cơ chế của Donepezil (Donepezil là thuốc cường cholinergic gián tiếp qua ức chế AChE, cùng nhóm với Rivastigmine và Galantamine).\n\n• Ghi chú hiệu đính:\nĐính chính chính tả tên thuốc từ 'doneperil' thành 'Donepezil'. Xác nhận chú thích của SVTN ('Alzheimer, ức chế AChE') là ĐÚNG và bổ sung đầy đủ cơ chế dược lý theo bài giảng Dược lý ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "ans": "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) tại hệ thần kinh trung ương",
+      "hint": "Donepezil làm tăng nồng độ Acetylcholine tại khe synap theo cơ chế gián tiếp qua enzym phân hủy.",
+      "exp": "Trong bệnh Alzheimer có sự thoái hóa tiến triển các nơron cholinergic (đặc biệt ở nhân nền Meynert phóng chiếu lên vỏ não và hồi hải mã), gây thiếu hụt Acetylcholine (ACh) và suy giảm trí nhớ, nhận thức. Donepezil (cùng nhóm với Rivastigmine và Galantamine) là thuốc ức chế chọn lọc và có hồi phục enzym Acetylcholinesterase (AChE) ở hệ thần kinh trung ương, ngăn thủy phân ACh tại khe synap, làm tăng nồng độ và kéo dài tác dụng dẫn truyền cholinergic.\n\n• Phân tích các phương án khác:\n- B. Đối kháng thụ thể NMDA của Glutamat: Sai với Donepezil. Đây là cơ chế của Memantine (dùng trong bệnh Alzheimer mức độ trung bình đến nặng nhằm giảm độc tính kích thích thần kinh do Ca2+ vào tế bào quá mức). Sẽ đúng nếu đề hỏi cơ chế của Memantine.\n- C. Chủ vận trực tiếp thụ thể Dopamine D2 tại thể vân: Sai. Đây là cơ chế của nhóm thuốc chủ vận dopamine (Pramipexole, Ropinirole, Bromocriptine) điều trị bệnh Parkinson. Sẽ đúng nếu đề hỏi thuốc điều trị Parkinson.\n- D. Tăng cường sự gắn của GABA lên thụ thể GABA-A: Sai. Đây là cơ chế của nhóm Benzodiazepine (thuốc an thần gây ngủ, chống co giật). Sẽ đúng nếu đề hỏi cơ chế của Diazepam hoặc nhóm Benzodiazepine.",
       "is_trap": true,
       "trap_note": "Đính chính chính tả tên thuốc từ 'doneperil' thành 'Donepezil'. Xác nhận chú thích của SVTN ('Alzheimer, ức chế AChE') là ĐÚNG và bổ sung đầy đủ cơ chế dược lý theo bài giảng Dược lý ĐHYHN."
     },
@@ -4668,13 +4750,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 251 (Phần V). [Phần 1 - Câu 3] Câu 3: cấu trúc đầu mũi tên trên phim MRI\n[MÔ TẢ HÌNH ẢNH MRI KÈM THEO]: Phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W). Mũi tên xanh chỉ thẳng vào khe gian đốt sống chứa ĐĨA ĐỆM giữa hai thân đốt sống thắt lưng.",
       "options": [
         "A. Đĩa đệm",
-        "B. Đốt sống",
-        "C. Dây chằng"
+        "B. Thân đốt sống",
+        "C. Dây chằng",
+        "D. Tủy sống"
       ],
       "correct_idx": 0,
       "ans": "A. Đĩa đệm",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal) xung T2W, mũi tên xanh chỉ thẳng vào cấu trúc nằm ở khe gian đốt sống giữa hai thân đốt sống kế tiếp nhau. Đĩa đệm bình thường có...",
-      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal) xung T2W, mũi tên xanh chỉ thẳng vào cấu trúc nằm ở khe gian đốt sống giữa hai thân đốt sống kế tiếp nhau. Đĩa đệm bình thường có nhân nhầy giàu nước ở trung tâm (tăng tín hiệu sáng trên T2W) và vòng xơ bao quanh (giảm tín hiệu tối), nằm ngăn cách giữa các thân đốt sống.\n\n• Phân tích các phương án khác:\n- B. Đốt sống: Là các khối xương hình chữ nhật xếp chồng lên nhau dọc trục cột sống (sẽ đúng ở Câu 4 khi mũi tên chỉ vào chính giữa khối xương thân đốt sống).\n- C. Dây chằng: Dây chằng dọc trước, dây chằng dọc sau chạy dọc bờ trước/sau thân đốt sống và đĩa đệm; dây chằng vàng nằm ở thành sau ống sống, biểu hiện là dải giảm tín hiệu (màu đen) trên cả T1W và T2W.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG dựa trên đối chiếu hình ảnh MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal) xung T2W, mũi tên xanh chỉ thẳng vào cấu trúc nằm ở khe gian đốt sống giữa hai thân đốt sống kế tiếp nhau. Đĩa đệm bình thường có nhân nhầy giàu nước ở trung tâm (tăng tín hiệu sáng trên T2W) và vòng xơ bao quanh (giảm tín hiệu tối), nằm ngăn cách giữa các thân đốt sống.\n\n• Phân tích các phương án khác:\n- B. Thân đốt sống: Sai. Là các khối xương hình chữ nhật xếp chồng lên nhau dọc trục cột sống (sẽ đúng khi mũi tên chỉ vào chính giữa khối xương thân đốt sống).\n- C. Dây chằng: Sai. Dây chằng dọc trước, dọc sau và dây chằng vàng là các dải mảnh giảm tín hiệu (màu đen) bám sát bờ trước/sau thân đốt sống hoặc cung sau (sẽ đúng khi mũi tên chỉ vào dải đen mảnh dọc bờ xương).\n- D. Tủy sống: Sai. Tủy sống nằm trong ống sống phía sau thân đốt sống, tín hiệu xám bao quanh bởi dịch não tủy trắng sáng trên T2W và tận cùng ở ngang mức L1–L2 (sẽ đúng khi mũi tên chỉ vào nhu mô tủy trong ống sống đoạn trên L1–L2)."
     },
     {
       "id": "q_252",
@@ -4684,14 +4767,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
       "q": "Câu 252 (Phần V). [Phần 1 - Câu 4] Câu 4: cấu trúc mũi tên trên phim MRI\n[MÔ TẢ HÌNH ẢNH MRI KÈM THEO]: Phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W). Mũi tên xanh chỉ thẳng vào khối xương hình chữ nhật là THÂN ĐỐT SỐNG thắt lưng.",
       "options": [
-        "A. Đốt sống",
+        "A. Thân đốt sống",
         "B. Đĩa đệm",
-        "C. Dây chằng"
+        "C. Dây chằng",
+        "D. Ống sống chứa dịch não tủy"
       ],
       "correct_idx": 0,
-      "ans": "A. Đốt sống",
+      "ans": "A. Thân đốt sống",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), mũi tên xanh chỉ trực tiếp vào trung tâm khối xương hình chữ nhật (tín hiệu trung gian của tủy xương bao quanh bởi viền vỏ...",
-      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), mũi tên xanh chỉ trực tiếp vào trung tâm khối xương hình chữ nhật (tín hiệu trung gian của tủy xương bao quanh bởi viền vỏ xương màu đen) — đây là thân đốt sống thắt lưng.\n\n• Phân tích các phương án khác:\n- B. Đĩa đệm: Là cấu trúc dẹt nằm xen kẽ giữa hai thân đốt sống (đúng ở Câu 3).\n- C. Dây chằng: Là các dải sợi mỏng màu đen (giảm tín hiệu mạnh) bám dọc phía trước/sau thân đốt sống hoặc giữa các cung sau (dây chằng vàng, dây chằng liên gai).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG dựa trên đối chiếu hình ảnh MRI cột sống thắt lưng Sagittal T2W.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), mũi tên xanh chỉ trực tiếp vào trung tâm khối xương hình chữ nhật (tín hiệu trung gian của tủy xương bao quanh bởi viền vỏ xương màu đen) — đây là thân đốt sống thắt lưng.\n\n• Phân tích các phương án khác:\n- B. Đĩa đệm: Sai. Là cấu trúc hình thấu kính dẹt nằm xen kẽ giữa hai thân đốt sống, nhân nhầy sáng trên T2W (sẽ đúng khi mũi tên chỉ vào khe gian đốt sống).\n- C. Dây chằng: Sai. Là các dải sợi mỏng màu đen giảm tín hiệu mạnh bám dọc bờ trước/sau thân đốt sống hoặc giữa các mảnh cung sau (sẽ đúng khi mũi tên chỉ vào dải đen mỏng).\n- D. Ống sống chứa dịch não tủy: Sai. Là khoang dọc phía sau thân đốt sống có dịch não tủy tăng tín hiệu trắng sáng trên T2W (sẽ đúng khi mũi tên chỉ vào dải trắng sáng phía sau thân đốt sống)."
     },
     {
       "id": "q_253",
@@ -4702,12 +4786,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 253 (Phần V). [Phần 1 - Câu 5] Câu 5: mũi tên mô tả động mạch nào?\n[MÔ TẢ HÌNH ẢNH MRA KÈM THEO]: Phim MRA đa giác Willis. Mũi tên xanh chỉ thẳng vào đoạn M1 của ĐỘNG MẠCH NÃO GIỮA (nhánh lớn chạy ngang ra ngoài).",
       "options": [
         "A. Động mạch não trước",
-        "B. Đông mạch não giữa",
-        "C. Động mạch não sao",
+        "B. Động mạch não giữa",
+        "C. Động mạch não sau",
         "D. Động mạch thông sau"
       ],
       "correct_idx": 1,
-      "ans": "B. Đông mạch não giữa",
+      "ans": "B. Động mạch não giữa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên hình chụp cộng hưởng từ mạch máu não (MRA) khảo sát đa giác Willis, mũi tên xanh chỉ vào nhánh động mạch lớn nhất tách từ động mạch cảnh trong chạy ngang ra phía ngoài về phía rãnh bên...",
       "exp": "Trên hình chụp cộng hưởng từ mạch máu não (MRA) khảo sát đa giác Willis, mũi tên xanh chỉ vào nhánh động mạch lớn nhất tách từ động mạch cảnh trong chạy ngang ra phía ngoài về phía rãnh bên (Sylvius) — đây là đoạn M1 của động mạch não giữa (MCA).\n\n• Phân tích các phương án khác:\n- A. Động mạch não trước (ACA): Tách từ ĐM cảnh trong nhưng chạy vào trong và ra trước hướng về khe liên bán cầu (nối với nhau qua ĐM thông trước).\n- C. Động mạch não sau (PCA): Tách từ đỉnh động mạch thân nền ở phía sau, chạy vòng ra sau ôm quanh cuống não để cấp máu cho thùy chẩm và mặt dưới thùy thái dương.\n- D. Động mạch thông sau (PComA): Nhánh nhỏ chạy theo chiều trước - sau nối ĐM cảnh trong (hệ tuần hoàn trước) với ĐM não sau (hệ tuần hoàn sau).\n\n• Ghi chú hiệu đính:\nĐính chính chính tả của SVTN ('Đông mạch não giữa' -> 'Động mạch não giữa', 'Động mạch não sao' -> 'Động mạch não sau'). Xác nhận đáp án bôi màu B là ĐÚNG dựa trên phim MRA đa giác Willis.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
       "is_trap": true,
@@ -4737,17 +4821,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 255 (Phần V). [Phần 1 - Câu 7] Câu 7: phản xạ cushing trong tăng áp lực nội sọ",
+      "q": "Câu 255 (Phần V). [Phần 1 - Câu 7] Câu 7: Phản xạ Cushing (tam chứng Cushing) trong tăng áp lực nội sọ gồm các biểu hiện nào?",
       "options": [
         "A. Tăng huyết áp",
         "B. Giảm nhịp tim",
-        "C. Tăng nhịp thở",
+        "C. Rối loạn nhịp thở",
         "D. Tất cả các đặc điểm trên"
       ],
       "correct_idx": 3,
       "ans": "D. Tất cả các đặc điểm trên",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Phản xạ Cushing (Tam chứng Cushing) là phản xạ bù trừ cuối cùng của hệ thần kinh trung ương khi áp lực nội sọ (ICP) tăng cao đe dọa tụt kẹt/thoát vị não, gồm 3 dấu hiệu kinh điển: 1. Tăng...",
-      "exp": "Phản xạ Cushing (Tam chứng Cushing) là phản xạ bù trừ cuối cùng của hệ thần kinh trung ương khi áp lực nội sọ (ICP) tăng cao đe dọa tụt kẹt/thoát vị não, gồm 3 dấu hiệu kinh điển:\n1. Tăng huyết áp (đặc biệt tăng huyết áp tâm thu, hiệu áp rộng): Do thiếu máu nuôi trung tâm vận mạch ở hành não -> kích hoạt mạnh hệ giao cảm gây co mạch ngoại vi để cố gắng duy trì áp lực tưới máu não (CPP = MAP - ICP).\n2. Giảm nhịp tim (mạch chậm): Do tăng huyết áp mạnh kích thích các thụ thể áp suất (baroreceptor) ở quai động mạch chủ và xoang cảnh -> phản xạ dây X (phó giao cảm) làm chậm nhịp tim.\n3. Rối loạn nhịp thở (thở chậm, thở không đều, cơn ngừng thở): Do chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não.\n\n• Phân tích các phương án khác:\n- A (Tăng huyết áp) và B (Giảm nhịp tim) đều là hai thành phần chính xác của tam chứng Cushing.\n- C ('Tăng nhịp thở'): Sai về mặt sinh lý bệnh vì chèn ép trung tâm hô hấp ở thân não gây rối loạn nhịp thở/giảm thông khí (thở chậm, không đều). Chỉ chọn D khi C được sửa đúng thành 'Rối loạn nhịp thở' (giống ghi chú giải thích trong ISSR K117 và ghi chú xanh của SVTN).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI CHÉP ĐỀ QUAN TRỌNG: Bản SVTN không bôi màu đáp án và ghi phương án C là 'Tăng nhịp thở' (mặc dù ghi chú chữ xanh bên cạnh của chính SVTN đã viết đúng là 'Rối loạn hô hấp'). Theo Sinh lý bệnh & Thần kinh ĐHYHN, thành phần thứ 3 của tam chứng Cushing là RỐI LOẠN NHỊP THỞ (thở chậm, không đều, kiểu Cheyne-Stokes hoặc Biot), KHÔNG phải 'Tăng nhịp thở'. Nếu đề thi gốc viết đúng là 'Rối loạn nhịp thở' thì chọn D; nếu đề in nguyên văn 'Tăng nhịp thở' thì C sai và chỉ A, B đúng.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Phản xạ Cushing (Tam chứng Cushing) là phản xạ bù trừ cuối cùng của hệ thần kinh trung ương khi áp lực nội sọ (ICP) tăng cao đe dọa tụt kẹt/thoát vị não, gồm đủ 3 dấu hiệu kinh điển:\n1. Tăng huyết áp (đặc biệt tăng huyết áp tâm thu, hiệu áp rộng): Do thiếu máu nuôi trung tâm vận mạch ở hành não kích hoạt mạnh hệ giao cảm gây co mạch ngoại vi để duy trì áp lực tưới máu não (CPP = MAP − ICP).\n2. Giảm nhịp tim (mạch chậm): Do tăng huyết áp mạnh kích thích thụ thể áp suất (baroreceptor) ở quai ĐMC và xoang cảnh gây phản xạ dây X làm chậm nhịp tim.\n3. Rối loạn nhịp thở (thở chậm, thở không đều, kiểu Cheyne-Stokes hoặc Biot, cơn ngừng thở): Do chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não.\n\n• Phân tích các phương án khác:\n- A (Tăng huyết áp), B (Giảm nhịp tim) và C (Rối loạn nhịp thở): Đều đúng nhưng mỗi phương án chỉ nêu 1 trong 3 thành phần của tam chứng Cushing, nên chọn D (Tất cả các đặc điểm trên).\n- Lưu ý bẫy đề thi ĐHYHN: Đừng nhầm 'Rối loạn nhịp thở' với 'Tăng nhịp thở' — chèn ép trung tâm hô hấp ở thân não gây rối loạn/giảm thông khí chứ không phải tăng nhịp thở đều.",
       "is_trap": true,
       "trap_note": "HIỆU ĐÍNH LỖI CHÉP ĐỀ QUAN TRỌNG: Bản SVTN không bôi màu đáp án và ghi phương án C là 'Tăng nhịp thở' (mặc dù ghi chú chữ xanh bên cạnh của chính SVTN đã viết đúng là 'Rối loạn hô hấp'). Theo Sinh lý bệnh & Thần kinh ĐHYHN, thành phần thứ 3 của tam chứng Cushing là RỐI LOẠN..."
     },
@@ -4757,15 +4841,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 256 (Phần V). [Phần 1 - Câu 8] Câu 8: Sự khác nhau khi nói thể Golgi với nội suốt cơ.",
+      "q": "Câu 256 (Phần V). [Phần 1 - Câu 8] Câu 8: Điểm khác biệt cốt lõi giữa cơ quan gân Golgi (thể Golgi) và thoi cơ (nội suốt cơ) là:",
       "options": [
-        "A. Khác biệt cốt lõi: Thể Golgi gân cảm nhận SỨC CĂNG cơ (mắc nối tiếp với sợi cơ), dẫn truyền qua sợi Ib tới neuron trung gian ỨC CHẾ -> ức chế neuron vận động alpha (gây giãn...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thể Golgi mắc nối tiếp với sợi cơ, cảm nhận sức căng cơ, qua sợi Ib và nơron trung gian ức chế làm giãn chính cơ nó chi phối",
+        "B. Thể Golgi mắc song song với sợi cơ, cảm nhận sự thay đổi chiều dài cơ và kích thích trực tiếp nơron vận động alpha",
+        "C. Thoi cơ mắc nối tiếp với sợi cơ, cảm nhận sức căng gân qua sợi Ib và ức chế chính cơ nó chi phối",
+        "D. Thể Golgi truyền xung theo sợi Ia tạo cung phản xạ đơn synap gây co mạnh chính nhóm cơ bị kéo giãn"
       ],
       "correct_idx": 0,
-      "ans": "A. Khác biệt cốt lõi: Thể Golgi gân cảm nhận SỨC CĂNG cơ (mắc nối tiếp với sợi cơ), dẫn truyền qua sợi Ib tới neuron trung gian ỨC CHẾ -> ức chế neuron vận động alpha (gây giãn...",
-      "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): So sánh chuẩn theo giáo trình Sinh lý học ĐHYHN: 1. Vị trí & cách mắc: Thoi cơ nằm trong bụng cơ, mắc SONG SONG với các sợi cơ ngoại suốt; Thể Golgi nằm ở vùng gân cơ, mắc NỐI TIẾP với các...",
-      "exp": "So sánh chuẩn theo giáo trình Sinh lý học ĐHYHN:\n1. Vị trí & cách mắc: Thoi cơ nằm trong bụng cơ, mắc SONG SONG với các sợi cơ ngoại suốt; Thể Golgi nằm ở vùng gân cơ, mắc NỐI TIẾP với các sợi cơ.\n2. Tác nhân kích thích: Thoi cơ nhạy cảm với sự thay đổi CHIỀU DÀI cơ (khi cơ bị kéo giãn); Thể Golgi nhạy cảm với SỨC CĂNG của cơ (cả khi co cơ chủ động mạnh lẫn khi kéo giãn quá mức).\n3. Sợi hướng tâm: Thoi cơ dùng sợi Ia (đầu tận cùng sơ cấp) và sợi II (thứ cấp); Thể Golgi dùng sợi Ib.\n4. Cung phản xạ & tác dụng: Thoi cơ tạo synap TRỰC TIẾP (đơn synap) kích thích neuron vận động alpha -> gây CO cơ bị kéo giãn (phản xạ căng cơ / phản xạ gân xương). Thể Golgi tạo synap qua 1 NEURON TRUNG GIAN ỨC CHẾ -> ức chế neuron vận động alpha -> gây GIÃN cơ (phản xạ ngược căng cơ / bảo vệ cơ và gân khỏi bị đứt rách khi căng quá mức).\n\n• Phân tích các phương án khác:\n- Bẫy hay gặp trong đề thi S2.8: 'Tín hiệu từ thể Golgi tác động trực tiếp lên neuron alpha' -> SAI (phải qua neuron trung gian ức chế; chỉ thoi cơ/sợi Ia mới tác động trực tiếp đơn synap lên neuron alpha).\n- 'Tín hiệu từ suốt cơ ức chế nhóm cơ nó chi phối' -> SAI (suốt cơ kích thích cơ cùng vận và ức chế cơ đối vận; thể Golgi mới ức chế chính nhóm cơ nó chi phối).\n\n• Ghi chú hiệu đính:\nCâu dạng ghi chú mở (không có đáp án trắc nghiệm trong Phần 1; trùng nội dung với Phần 2 - Mục 1). Phục dựng bảng so sánh chuẩn Sinh lý học ĐHYHN giữa thể Golgi gân và thoi cơ (nội suốt cơ).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "ans": "A. Thể Golgi mắc nối tiếp với sợi cơ, cảm nhận sức căng cơ, qua sợi Ib và nơron trung gian ức chế làm giãn chính cơ nó chi phối",
+      "hint": "So sánh 4 tiêu chí: vị trí mắc (nối tiếp vs song song), kích thích (sức căng vs chiều dài), sợi (Ib vs Ia), và tác dụng (ức chế đa synap vs kích thích đơn synap).",
+      "exp": "So sánh chuẩn theo giáo trình Sinh lý học ĐHYHN:\n- Thể gân Golgi: nằm ở vùng gân cơ, mắc NỐI TIẾP với sợi cơ; nhạy cảm với SỨC CĂNG cơ; dẫn truyền theo sợi hướng tâm Ib vào tủy sống, qua 1 NƠRON TRUNG GIAN ỨC CHẾ để ức chế nơron vận động alpha → gây GIÃN (ức chế) chính cơ đó nhằm bảo vệ cơ và gân khỏi đứt rách (phản xạ ngược căng cơ).\n- Thoi cơ (nội suốt cơ): nằm trong bụng cơ, mắc SONG SONG với sợi cơ ngoại suốt; nhạy cảm với sự thay đổi CHIỀU DÀI cơ khi cơ bị kéo giãn; dẫn truyền theo sợi Ia (và II) tạo synap TRỰC TIẾP (đơn synap) kích thích nơron vận động alpha → gây CO chính cơ bị kéo giãn (phản xạ căng cơ / gân xương).\n\n• Phân tích các phương án khác:\n- B. Mắc song song, cảm nhận chiều dài, kích thích trực tiếp nơron alpha: Sai với thể Golgi; đây là đặc điểm của THOI CƠ (sẽ đúng nếu đổi chủ ngữ thành 'Thoi cơ').\n- C. Thoi cơ mắc nối tiếp, sợi Ib, ức chế chính cơ đó: Sai vì đánh tráo hoàn toàn đặc điểm của thể Golgi sang thoi cơ.\n- D. Thể Golgi truyền theo sợi Ia, cung phản xạ đơn synap gây co cơ: Sai hoàn toàn; đây là mô tả của cung phản xạ căng cơ do thoi cơ (sợi Ia) khởi phát."
     },
     {
       "id": "q_257",
@@ -4775,14 +4861,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 257 (Phần V). [Phần 1 - Câu 9] Câu 9: cơ chế tác dụng của Thuốc Alzheimer",
       "options": [
-        "A. Tăng Ach",
+        "A. Tăng Acetylcholin (ACh)",
         "B. Tăng GABA",
-        "C. Tăng glutamat"
+        "C. Tăng Glutamat",
+        "D. Tăng Dopamin tại thể vân"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng Ach",
+      "ans": "A. Tăng Acetylcholin (ACh)",
       "hint": "Gợi ý (Dược lý Thần kinh): Nhóm thuốc điều trị triệu chứng phổ biến và nền tảng nhất trong bệnh Alzheimer là các thuốc ức chế enzym acetylcholinesterase (Donepezil, Rivastigmine, Galantamine), có cơ chế tác dụng là làm...",
-      "exp": "Nhóm thuốc điều trị triệu chứng phổ biến và nền tảng nhất trong bệnh Alzheimer là các thuốc ức chế enzym acetylcholinesterase (Donepezil, Rivastigmine, Galantamine), có cơ chế tác dụng là làm TĂNG nồng độ Acetylcholin (ACh) tại khe synap ở vỏ não và hồi hải mã nhằm bù đắp sự suy giảm dẫn truyền cholinergic trong bệnh lý này.\n\n• Phân tích các phương án khác:\n- B. Tăng GABA: Là cơ chế chính của nhóm thuốc an thần gây ngủ (Benzodiazepin, Barbiturat) và nhiều thuốc chống động kinh, không phải cơ chế thuốc điều trị Alzheimer.\n- C. Tăng glutamat: Sai hoàn toàn. Trong bệnh Alzheimer, tình trạng kích thích quá mức do Glutamat gây độc tế bào thần kinh (excitotoxicity); do đó thuốc điều trị Alzheimer nhóm còn lại (Memantine) có cơ chế ĐỐI KHÁNG (ức chế) thụ thể NMDA của Glutamat chứ không phải làm tăng Glutamat.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG theo bài giảng Dược lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Nhóm thuốc điều trị triệu chứng nền tảng trong bệnh Alzheimer là các thuốc ức chế enzym acetylcholinesterase (Donepezil, Rivastigmine, Galantamine), có cơ chế tác dụng làm TĂNG nồng độ Acetylcholine (ACh) tại khe synap ở vỏ não và hồi hải mã nhằm bù đắp sự suy giảm dẫn truyền cholinergic trong bệnh lý này.\n\n• Phân tích các phương án khác:\n- B. Tăng GABA: Sai. Là cơ chế của nhóm thuốc an thần gây ngủ (Benzodiazepine, Barbiturate) và nhiều thuốc chống động kinh; tăng GABA thậm chí làm an thần và suy giảm nhận thức hơn. Sẽ đúng nếu hỏi cơ chế thuốc ngủ/chống co giật.\n- C. Tăng Glutamat: Sai hoàn toàn. Trong bệnh Alzheimer có tình trạng kích thích quá mức qua Glutamat gây độc tế bào thần kinh; thuốc điều trị nhóm còn lại (Memantine) có cơ chế ĐỐI KHÁNG thụ thể NMDA của Glutamat chứ không làm tăng Glutamat.\n- D. Tăng Dopamin tại thể vân: Sai. Đây là cơ chế của thuốc điều trị bệnh Parkinson (như Levodopa, thuốc ức chế MAO-B, chủ vận dopamine). Sẽ đúng nếu đề hỏi cơ chế thuốc điều trị bệnh Parkinson."
     },
     {
       "id": "q_258",
@@ -4792,14 +4879,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 258 (Phần V). [Phần 1 - Câu 10] Câu 10: Cơ chế td của thuốc chống trầm cảm",
       "options": [
-        "A. ức chế thoái hoá Noradrenalin và Serotonin",
-        "B. tăng tác dụng của NE",
-        "C. tăng tác dụng của 5HT"
+        "A. Ức chế thoái hóa Noradrenalin và Serotonin",
+        "B. Tăng tác dụng đơn độc của Noradrenalin",
+        "C. Tăng tác dụng đơn độc của Serotonin",
+        "D. Phong bế thụ thể Dopamin D2 tại con đường trung não - hệ viền"
       ],
       "correct_idx": 0,
-      "ans": "A. ức chế thoái hoá Noradrenalin và Serotonin",
+      "ans": "A. Ức chế thoái hóa Noradrenalin và Serotonin",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý nhóm thuốc hướng thần (ĐHYHN), giả thuyết monoamin cho rằng trầm cảm liên quan đến sự thiếu hụt Noradrenalin (NE) và Serotonin (5-HT) tại khe synap ở hệ thần kinh trung...",
-      "exp": "Theo bài giảng Dược lý nhóm thuốc hướng thần (ĐHYHN), giả thuyết monoamin cho rằng trầm cảm liên quan đến sự thiếu hụt Noradrenalin (NE) và Serotonin (5-HT) tại khe synap ở hệ thần kinh trung ương. Thuốc chống trầm cảm làm tăng nồng độ các chất này qua 2 nhóm cơ chế chính:\n1. Ức chế enzym thoái hóa Monoamin Oxidase (nhóm MAOI, đặc biệt ức chế MAO-A như Moclobemide, Phenelzine, Tranylcypromine) -> ngăn giáng hóa NE và 5-HT tại cúc tận cùng (chính là phương án A).\n2. Ức chế tái thu hồi tại màng trước synap (chiếm đa số trên lâm sàng): Ức chế tái thu hồi chọn lọc Serotonin (SSRI: Fluoxetine, Sertraline, Paroxetine, Citalopram, Escitalopram), ức chế tái thu hồi cả 5-HT và NE (SNRI: Venlafaxine, Duloxetine; và thuốc chống trầm cảm 3 vòng TCA: Amitriptyline, Imipramine, Clomipramine).\n\n• Phân tích các phương án khác:\n- B. Tăng tác dụng của NE và C. Tăng tác dụng của 5-HT: Mỗi phương án chỉ nêu một vế riêng lẻ và diễn đạt chung chung (hậu quả cuối cùng) chứ không mô tả cơ chế tác dụng trực tiếp bao quát cả hai hệ dẫn truyền monoamin như A. (B sẽ phù hợp hơn nếu đề hỏi riêng nhóm NRI như Reboxetine; C phù hợp nếu đề hỏi riêng nhóm SSRI).\n\n• Ghi chú hiệu đính:\nPHÂN TÍCH & HIỆU ĐÍNH CHUYÊN MÔN: SVTN khoanh A ('ức chế thoái hóa Noradrenalin và Serotonin', chú thích MAOI). Cần làm rõ theo bài giảng Dược lý ĐHYHN: Cơ chế ức chế thoái hóa chỉ đặc trưng cho nhóm MAOI (ức chế MAO-A), trong khi ĐA SỐ thuốc chống trầm cảm trên lâm sàng hiện nay (SSRI, SNRI, TCA) tác động theo cơ chế ỨC CHẾ TÁI THU HỒI NE và/hoặc 5-HT ở màng trước synap. Tuy nhiên, trong 3 lựa chọn A, B, C của câu hỏi hồi tưởng này, B và C chỉ nêu đơn lẻ một chất (hoặc không nêu cơ chế phân tử trực tiếp), nên A là phương án đúng trực tiếp nhất về mặt cơ chế dược lý (thuộc nhóm MAOI).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo bài giảng Dược lý nhóm thuốc hướng thần (ĐHYHN), giả thuyết monoamin cho rằng trầm cảm liên quan đến sự thiếu hụt Noradrenalin (NE) và Serotonin (5-HT) tại khe synap ở hệ thần kinh trung ương. Thuốc chống trầm cảm làm tăng nồng độ các chất này qua 2 cơ chế chính: (1) Ức chế enzym thoái hóa Monoamin Oxidase (nhóm MAOI, đặc biệt MAO-A như Moclobemide, Phenelzine) ngăn giáng hóa cả NE và 5-HT (phương án A); và (2) Ức chế tái thu hồi tại màng trước synap (SSRI, SNRI, TCA).\n\n• Phân tích các phương án khác:\n- B. Tăng tác dụng đơn độc của Noradrenalin: Chưa bao quát cả hai hệ dẫn truyền cốt lõi (NE và 5-HT) và không nêu rõ cơ chế phân tử trực tiếp; chỉ phù hợp nếu hỏi riêng nhóm ức chế tái thu hồi chọn lọc NE (NRI như Reboxetine).\n- C. Tăng tác dụng đơn độc của Serotonin: Chưa bao quát hệ NE; chỉ đúng nếu đề hỏi riêng cơ chế của nhóm SSRI (Fluoxetine, Sertraline, Paroxetine...).\n- D. Phong bế thụ thể Dopamin D2 tại con đường trung não - hệ viền: Sai. Đây là cơ chế của nhóm thuốc AN THẦN KINH (chống loạn thần như Haloperidol, Risperidone) điều trị tâm thần phân liệt. Sẽ đúng nếu đề hỏi cơ chế thuốc chống loạn thần."
     },
     {
       "id": "q_259",
@@ -4807,15 +4895,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 259 (Phần V). [Phần 1 - Câu 11] câu 11 : Độc tố quan trọng nhất của S.Pneumonie ?",
+      "q": "Câu 259 (Phần V). [Phần 1 - Câu 11] Câu 11: Yếu tố độc lực quan trọng nhất quyết định khả năng gây bệnh của Streptococcus pneumoniae là gì?",
       "options": [
-        "A. vỏ",
-        "B. pneumoielysin"
+        "A. Vỏ polysaccharide",
+        "B. Pneumolysin",
+        "C. Nội độc tố LPS (Lipopolysaccharide)",
+        "D. Ngoại độc tố thần kinh tetanospasmin"
       ],
       "correct_idx": 0,
-      "ans": "A. vỏ",
+      "ans": "A. Vỏ polysaccharide",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Vi sinh y học ĐHYHN, yếu tố độc lực quan trọng nhất của phế cầu khuẩn (Streptococcus pneumoniae) là VỎ POLYSACCHARIDE. Vỏ có tác dụng chống lại sự thực bào của bạch cầu đa...",
-      "exp": "Theo giáo trình Vi sinh y học ĐHYHN, yếu tố độc lực quan trọng nhất của phế cầu khuẩn (Streptococcus pneumoniae) là VỎ POLYSACCHARIDE. Vỏ có tác dụng chống lại sự thực bào của bạch cầu đa nhân trung tính và đại thực bào; những chủng phế cầu không có vỏ (dạng R) gần như không còn khả năng gây bệnh.\n\n• Phân tích các phương án khác:\n- B. Pneumolysin: Là một ngoại độc tố (độc tố gây tan máu / đục thủng màng tế bào chủ bằng cách gắn vào cholesterol màng, hoạt hóa bổ thể và gây phản ứng viêm mạnh). Nếu câu hỏi dùng chặt chẽ khái niệm 'Độc tố gây đục thủng màng tế bào của phế cầu là gì?' thì B mới là đáp án đúng; còn khi hỏi 'Yếu tố độc lực quan trọng nhất' (sinh viên nhớ nhầm thành 'độc tố quan trọng nhất') thì đáp án luôn là A. Vỏ.\n\n• Ghi chú hiệu đính:\nĐính chính chính tả từ 'S.Pneumonie' thành 'Streptococcus pneumoniae' và 'pneumoielysin' thành 'pneumolysin'. Xác nhận đáp án bôi màu A của SVTN là ĐÚNG về mặt yếu tố độc lực quan trọng nhất (nhưng lưu ý thuật ngữ chính xác trong Vi sinh ĐHYHN là 'Yếu tố độc lực quan trọng nhất' chứ không gọi vỏ là 'độc tố').\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Theo giáo trình Vi sinh vật y học ĐHYHN, yếu tố độc lực quan trọng nhất của phế cầu khuẩn (Streptococcus pneumoniae) là VỎ POLYSACCHARIDE. Vỏ có tác dụng bảo vệ vi khuẩn chống lại hiện tượng thực bào của bạch cầu đa nhân trung tính và đại thực bào; các chủng phế cầu mất vỏ (dạng R) gần như không còn khả năng gây bệnh.\n\n• Phân tích các phương án khác:\n- B. Pneumolysin: Sai với yêu cầu 'yếu tố độc lực quan trọng nhất'. Pneumolysin là độc tố tan bào (cytolysin) đục thủng màng tế bào chủ bằng cách gắn cholesterol màng, gây hoạt hóa bổ thể và phản ứng viêm. Sẽ đúng nếu đề hỏi 'độc tố đục thủng màng tế bào của phế cầu là gì?'.\n- C. Nội độc tố LPS (Lipopolysaccharide): Sai vì phế cầu là vi khuẩn Gram DƯƠNG, không có màng ngoài chứa LPS. Sẽ đúng nếu đề hỏi yếu tố gây sốc nội độc tố của vi khuẩn Gram âm (như Neisseria meningitidis, E. coli).\n- D. Ngoại độc tố thần kinh tetanospasmin: Sai vì đây là ngoại độc tố đặc hiệu của trực khuẩn uốn ván (Clostridium tetani), ngăn giải phóng GABA và Glycin gây co cứng cơ. Sẽ đúng nếu đề hỏi độc tố của vi khuẩn uốn ván.",
       "is_trap": true,
       "trap_note": "Đính chính chính tả từ 'S.Pneumonie' thành 'Streptococcus pneumoniae' và 'pneumoielysin' thành 'pneumolysin'. Xác nhận đáp án bôi màu A của SVTN là ĐÚNG về mặt yếu tố độc lực quan trọng nhất (nhưng lưu ý thuật ngữ chính xác trong Vi sinh ĐHYHN là 'Yếu tố độc lực quan trọng..."
     },
@@ -4827,10 +4917,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Sinh lý Thần kinh",
       "q": "Câu 260 (Phần V). [Phần 1 - Câu 12] câu 12: thụ thể áp suất trên da?",
       "options": [
-        "A. Makel",
+        "A. Merkel",
         "B. Pacini",
         "C. Ruffini",
-        "D. Messiner"
+        "D. Meissner"
       ],
       "correct_idx": 2,
       "ans": "C. Ruffini",
@@ -4847,14 +4937,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 261 (Phần V). [Phần 1 - Câu 13] Câu 13: Sán lá phổi đi vào cơ thể theo đường nào?",
       "options": [
-        "A. Tiêu hóa",
-        "B. Hô hấp",
-        "C. Qua da, niêm mạc"
+        "A. Đường tiêu hóa",
+        "B. Đường hô hấp",
+        "C. Qua da, niêm mạc",
+        "D. Qua côn trùng tiết túc truyền bệnh"
       ],
       "correct_idx": 0,
-      "ans": "A. Tiêu hóa",
+      "ans": "A. Đường tiêu hóa",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Sán lá phổi (Paragonimus westermani) xâm nhập vào cơ thể người qua ĐƯỜNG TIÊU HÓA do thói quen ăn cua, tôm nước ngọt (vật chủ trung gian thứ 2) nấu chưa chín (như cua nướng, gỏi tôm cua, mắm...",
-      "exp": "Sán lá phổi (Paragonimus westermani) xâm nhập vào cơ thể người qua ĐƯỜNG TIÊU HÓA do thói quen ăn cua, tôm nước ngọt (vật chủ trung gian thứ 2) nấu chưa chín (như cua nướng, gỏi tôm cua, mắm cua) có chứa nang ấu trùng (metacercaria). Sau khi vào ruột, ấu trùng thoát nang xuyên qua thành ruột vào ổ bụng, xuyên qua cơ hoành lên phổi ký sinh (và có thể lạc chỗ lên não gây tổn thương thần kinh trung ương).\n\n• Phân tích các phương án khác:\n- B. Hô hấp: Sai, dù sán trưởng thành ký sinh ở phổi nhưng KHÔNG lây qua đường hít thở (đường hô hấp/qua hít là đường lây của nấm Cryptococcus neoformans gây viêm màng não).\n- C. Qua da, niêm mạc: Sai, đường xuyên qua da là đặc trưng của ấu trùng giun móc/giun mỏ, giun lươn ruột (Strongyloides stercoralis) hoặc sán máng.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG theo giáo trình Ký sinh trùng Y học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Sán lá phổi (Paragonimus westermani, P. heterotremus) xâm nhập vào cơ thể người qua ĐƯỜNG TIÊU HÓA do thói quen ăn cua, tôm nước ngọt (vật chủ trung gian thứ 2) nấu chưa chín (cua nướng, gỏi tôm cua, mắm cua sống) có chứa nang ấu trùng (metacercaria). Sau khi vào ruột, ấu trùng thoát nang xuyên qua thành ruột vào ổ bụng, xuyên cơ hoành lên phổi ký sinh (và có thể lạc chỗ lên não).\n\n• Phân tích các phương án khác:\n- B. Đường hô hấp: Sai, dù sán trưởng thành ký sinh ở phổi nhưng không lây qua đường hít thở. Đường hô hấp là đường xâm nhập của vi nấm gây viêm màng não như Cryptococcus neoformans hay Aspergillus.\n- C. Qua da, niêm mạc: Sai. Đây là đường xâm nhập của ấu trùng giun móc/giun mỏ, giun lươn ruột (Strongyloides stercoralis) hoặc sán máng (Schistosoma).\n- D. Qua côn trùng tiết túc truyền bệnh: Sai. Đây là đường lây truyền của ký sinh trùng sốt rét (muỗi Anopheles), giun chỉ bạch huyết (muỗi Culex/Mansonia) hoặc virus viêm não Nhật Bản (muỗi Culex)."
     },
     {
       "id": "q_262",
@@ -4862,16 +4953,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 262 (Phần V). [Phần 1 - Câu 14] Câu 14: Bị nhiễm giun lươn khi ăn gì",
+      "q": "Câu 262 (Phần V). [Phần 1 - Câu 14] Câu 14: Người bị nhiễm giun lươn não (Angiostrongylus cantonensis) gây viêm màng não tăng bạch cầu ái toan chủ yếu khi ăn gì nấu chưa chín?",
       "options": [
         "A. Rau sống",
-        "B. Cá",
-        "C. ốc"
+        "B. Cá nước ngọt",
+        "C. Ốc, ốc sên",
+        "D. Thịt bò tái"
       ],
       "correct_idx": 2,
-      "ans": "C. ốc",
+      "ans": "C. Ốc, ốc sên",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Trong chương trình Ký sinh trùng tích hợp Module S2.8 ĐHYHN, 'giun lươn' gây bệnh lý hệ thần kinh trung ương (viêm màng não tăng bạch cầu ái toan) là Angiostrongylus cantonensis (giun mạch...",
-      "exp": "Trong chương trình Ký sinh trùng tích hợp Module S2.8 ĐHYHN, 'giun lươn' gây bệnh lý hệ thần kinh trung ương (viêm màng não tăng bạch cầu ái toan) là Angiostrongylus cantonensis (giun mạch chuột / giun lươn não). Ốc và ốc sên là vật chủ trung gian bắt buộc chứa ấu trùng giai đoạn 3 (L3) có khả năng gây nhiễm. Người mắc bệnh chủ yếu do ăn ốc, ốc sên nấu chưa chín (hoặc ăn tôm, cua, ếch là vật chủ chờ thời, hoặc ăn rau sống không rửa sạch có dính chất nhầy của ốc chứa ấu trùng).\n\n• Phân tích các phương án khác:\n- A. Rau sống: Là nguồn lây thứ phát nếu rau bị nhiễm chất nhầy của ốc chứa ấu trùng A. cantonensis (hoặc đúng hơn với sán lá gan lớn qua rau thủy sinh như rau ngổ, cải xoong, và trứng giun đũa/giun tóc/sán dây lợn).\n- B. Cá: Cá nước ngọt nấu chưa chín (gỏi cá) là nguồn lây kinh điển của sán lá gan nhỏ (Clonorchis sinensis, Opisthorchis viverrini) và sán lá ruột nhỏ, không phải vật chủ trung gian chính của giun lươn não.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & LÀM RÕ: SVTN bôi màu cả A (Rau sống), B (Cá) và C (Ốc) do gộp chung các nguồn lây. Trong Module S2.8 (Thần kinh), tác nhân gây viêm màng não tăng bạch cầu ái toan là GIUN LƯƠN NÃO / giun mạch (Angiostrongylus cantonensis), có vật chủ trung gian chính là ỐC/ỐC SÊN (đáp án chuẩn nhất là C. Ốc; ngoài ra có thể nhiễm khi ăn rau sống dính chất nhầy ốc có ấu trùng L3). Ghi chú của SVTN cho rằng giun lươn ruột (Strongyloides stercoralis) lây qua ăn rau là chưa chuẩn vì đường lây chính của giun lươn ruột là ấu trùng xuyên qua da.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trong chương trình Ký sinh trùng tích hợp Module S2.8 ĐHYHN, tác nhân gây viêm màng não tăng bạch cầu ái toan là giun mạch chuột / giun lươn não (Angiostrongylus cantonensis). Ốc và ốc sên là VẬT CHỦ TRUNG GIAN BẮT BUỘC chứa ấu trùng giai đoạn 3 (L3) có khả năng gây nhiễm; do đó ăn ốc, ốc sên nấu chưa chín là nguồn lây trực tiếp và kinh điển nhất.\n\n• Phân tích các phương án khác:\n- A. Rau sống: Chỉ là nguồn lây thứ phát nếu rau sống bị dính chất nhầy của ốc chứa ấu trùng L3. Sẽ là nguồn lây kinh điển khi hỏi về sán lá gan lớn (rau thủy sinh: rau ngổ, cải xoong) hoặc trứng giun đũa/giun tóc/sán dây lợn.\n- B. Cá nước ngọt: Chỉ có thể là vật chủ chờ thời không bắt buộc. Cá nước ngọt nấu chưa chín (gỏi cá) là nguồn lây kinh điển của sán lá gan nhỏ (Clonorchis sinensis, Opisthorchis viverrini) và sán lá ruột nhỏ.\n- D. Thịt bò tái: Sai. Thịt bò tái chứa nang ấu trùng sán dây bò (Taenia saginata) hoặc kén mô Toxoplasma gondii, không phải vật chủ trung gian của A. cantonensis."
     },
     {
       "id": "q_263",
@@ -4879,14 +4971,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 263 (Phần V). [Phần 1 - Câu 15] câu 15: Bệnh MS k làm tổn tương dây tk ở đâu",
+      "q": "Câu 263 (Phần V). [Phần 1 - Câu 15] Câu 15: Bệnh đa xơ cứng rải rác (MS) KHÔNG làm tổn thương cấu trúc nào sau đây?",
       "options": [
-        "A. Não.",
-        "B. Cơ.",
-        "C. Tủy sống. D.Mắt"
+        "A. Não",
+        "B. Cơ",
+        "C. Tủy sống",
+        "D. Mắt (dây thần kinh thị giác)"
       ],
       "correct_idx": 1,
-      "ans": "B. Cơ.",
+      "ans": "B. Cơ",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Bệnh đa xơ cứng rải rác (Multiple Sclerosis - MS) là bệnh lý viêm tự miễn gây phá hủy bao myelin (khử myelin) ĐẶC HIỆU CỦA HỆ THẦN KINH TRUNG ƯƠNG (do tế bào ít nhánh - oligodendrocyte tạo...",
       "exp": "Bệnh đa xơ cứng rải rác (Multiple Sclerosis - MS) là bệnh lý viêm tự miễn gây phá hủy bao myelin (khử myelin) ĐẶC HIỆU CỦA HỆ THẦN KINH TRUNG ƯƠNG (do tế bào ít nhánh - oligodendrocyte tạo myelin). Các vị trí tổn thương kinh điển của MS gồm: chất trắng của NÃO, TỦY SỐNG và DÂY THẦN KINH THỊ GIÁC (mắt - vốn là một phần kéo dài của hệ thần kinh trung ương). Bệnh KHÔNG làm tổn thương trực tiếp dây thần kinh ngoại biên hay cơ vân.\n\n• Phân tích các phương án khác:\n- A. Não, C. Tủy sống, D. Mắt (dây thần kinh thị giác): Đều là các cấu trúc thuộc hệ thần kinh trung ương, có bao myelin do tế bào ít nhánh tạo thành nên đều là đích tổn thương điển hình của bệnh MS (viêm thần kinh thị giác hậu nhãn cầu, tổn thương chất trắng quanh não thất, tổn thương tủy sống).\n- Lưu ý: Bệnh tự miễn tác động vào khớp nối thần kinh - cơ là bệnh Nhược cơ (Myasthenia gravis), không phải MS.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu B của SVTN là ĐÚNG theo bài giảng Bệnh lý tự miễn hệ thần kinh (ĐHYHN).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -4934,13 +5027,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Sinh lý Thần kinh",
       "q": "Câu 266 (Phần V). [Phần 1 - Câu 18] Câu 18: BN bị giảm trương lực cơ, nguyên nhân là do tổn thương?",
       "options": [
-        "A. A, vỏ tủy",
-        "B. B, đỏ tủy",
-        "C. C, lưới tủy",
-        "D. D, tiền đình tủy"
+        "A. Vỏ tủy",
+        "B. Đỏ tủy",
+        "C. Lưới tủy",
+        "D. Tiền đình tủy"
       ],
       "correct_idx": 3,
-      "ans": "D. D, tiền đình tủy",
+      "ans": "D. Tiền đình tủy",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý kiểm soát vận động của thân não (ĐHYHN & Guyton): - Nhân tiền đình ngoài (Deiters) phát ra BÓ TIỀN ĐÌNH - TỦY đi xuống kích thích mạnh các neuron vận động chi phối các cơ duỗi...",
       "exp": "Theo Sinh lý kiểm soát vận động của thân não (ĐHYHN & Guyton):\n- Nhân tiền đình ngoài (Deiters) phát ra BÓ TIỀN ĐÌNH - TỦY đi xuống kích thích mạnh các neuron vận động chi phối các cơ duỗi (cơ chống trọng lực ở thân mình và gốc chi), giúp duy trì và làm TĂNG trương lực cơ tư thế.\n- Khi tổn thương bó tiền đình - tủy, mất luồng xung kích thích cơ duỗi -> gây GIẢM TRƯƠNG LỰC CƠ (và mất phản xạ duỗi/giữ thăng bằng).\n\n• Phân tích các phương án khác:\n- A. Vỏ tủy: Bó vỏ - tủy (bó tháp) có tác dụng ức chế lên các phản xạ tủy/nhân dưới vỏ; do đó tổn thương bó vỏ - tủy (tổn thương neuron vận động trên) gây TĂNG TRƯƠNG LỰC CƠ kiểu tháp (co cứng), tăng phản xạ gân xương, Babinski (+).\n- B. Đỏ tủy: Nhân đỏ và bó đỏ - tủy chủ yếu kích thích các cơ gấp (đặc biệt cơ gấp chi trên) và ức chế cơ duỗi, hỗ trợ vận động tinh tế ngọn chi.\n- C. Lưới tủy: Gồm 2 bó có tác dụng TRÁI NGƯỢC nhau: bó lưới - tủy cầu não kích thích cơ duỗi (tăng trương lực cơ, tổn thương gây giảm TLC), trong khi bó lưới - tủy hành não ức chế cơ duỗi (giảm trương lực cơ, tổn thương gây tăng TLC). Vì phương án C chỉ ghi chung 'lưới tủy' không phân biệt cầu não hay hành não nên không chính xác bằng D. Tiền đình tủy.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI SAI CỦA SVTN: SVTN bôi màu C (lưới tủy) dù chính ghi chú lề trái của SVTN đã chỉ ra lưới tủy có 2 phần đối lập (lưới tủy cầu não hoạt hóa/tăng TLC, lưới tủy hành não ức chế/giảm TLC). Theo Sinh lý vận động ĐHYHN/Guyton, BÓ TIỀN ĐÌNH - TỦY (D) có chức năng thuần túy kích thích các cơ duỗi chống trọng lực (làm tăng trương lực cơ), nên tổn thương bó tiền đình - tủy chắc chắn gây GIẢM TRƯƠNG LỰC CƠ (mất duỗi) — đây là đáp án chính xác và không gây mơ hồ nhất (trùng với Review S2.8 câu 42).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -4952,13 +5045,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 267 (Phần V). [Phần 1 - Câu 19] Câu 19: Cảm giác bản thể có ý thức và xúc giác phân biệt được dẫn truyền trong",
       "options": [
-        "A. A, thừng trước tủy sống",
-        "B. B, thừng sau",
-        "C. C, thừng bên",
-        "D. D, sừng sau"
+        "A. Thừng trước tủy sống",
+        "B. Thừng sau",
+        "C. Thừng bên",
+        "D. Sừng sau"
       ],
       "correct_idx": 1,
-      "ans": "B. B, thừng sau",
+      "ans": "B. Thừng sau",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cảm giác sâu có ý thức (cảm giác bản thể về vị trí khớp, tư thế chi, cảm giác rung) và cảm giác xúc giác tinh tế (xúc giác phân biệt hai điểm, nhận biết vật bằng sờ mó) được dẫn truyền lên...",
       "exp": "Cảm giác sâu có ý thức (cảm giác bản thể về vị trí khớp, tư thế chi, cảm giác rung) và cảm giác xúc giác tinh tế (xúc giác phân biệt hai điểm, nhận biết vật bằng sờ mó) được dẫn truyền lên não qua hệ thống cột sau - liềm giữa. Tại tủy sống, đường này đi lên trong THỪNG SAU (cột trắng sau) thông qua hai bó: bó thon (ở trong, chi dưới và nửa dưới thân) và bó chêm (ở ngoài, chi trên và nửa trên thân), không bắt chéo ở tủy sống mà đi thẳng lên bắt chéo ở hành não.\n\n• Phân tích các phương án khác:\n- A. Thừng trước tủy sống: Chứa dải tủy - đồi thị trước (dẫn truyền xúc giác thô sơ, áp lực nhẹ), dải vỏ - tủy trước, dải tiền đình - tủy...\n- C. Thừng bên: Chứa dải tủy - đồi thị bên (dẫn truyền cảm giác đau và nhiệt nông), các dải tủy - tiểu não trước và sau (cảm giác sâu KHÔNG ý thức), dải vỏ - tủy bên, dải đỏ - tủy...\n- D. Sừng sau: Là chất xám của tủy sống (chứa thân các neuron chặng 2 của đường đau - nhiệt và các neuron trung gian), không phải bó chất trắng dẫn truyền lên não.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu B của SVTN là ĐÚNG theo giáo trình Giải phẫu và Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -4970,15 +5063,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
       "q": "Câu 268 (Phần V). [Phần 1 - Câu 20] Câu 20: Cộng hưởng từ mức độ khuếch tán không áp dụng trong thăm khám nào?",
       "options": [
-        "A. A, chảy máu não",
-        "B. B, tụ máu não",
-        "C. C, u não",
-        "D. D, Áp xe não"
+        "A. Nhồi máu não cấp (đột quỵ thiếu máu não)",
+        "B. Tụ máu não / Xuất huyết não",
+        "C. U não",
+        "D. Áp xe não"
       ],
       "correct_idx": 1,
-      "ans": "B. B, tụ máu não",
+      "ans": "B. Tụ máu não / Xuất huyết não",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Cộng hưởng từ khuếch tán (DWI - Diffusion Weighted Imaging) đánh giá mức độ chuyển động Brownian (khuếch tán) của các phân tử nước trong mô. Các ứng dụng kinh điển của DWI trong Chẩn đoán...",
-      "exp": "Cộng hưởng từ khuếch tán (DWI - Diffusion Weighted Imaging) đánh giá mức độ chuyển động Brownian (khuếch tán) của các phân tử nước trong mô. Các ứng dụng kinh điển của DWI trong Chẩn đoán hình ảnh ĐHYHN gồm:\n- Nhồi máu não tối cấp/cấp (phù độc tế bào làm hạn chế khuếch tán mạnh -> tăng tín hiệu sớm nhất trên DWI).\n- Áp xe não (dịch mủ đặc giàu tế bào và protein hạn chế khuếch tán mạnh, giúp phân biệt với u hoại tử).\n- U não (đánh giá mật độ tế bào u, phân biệt u biểu bì với nang màng nhện).\nNgược lại, với CHẢY MÁU NÃO / TỤ MÁU NÃO, chẩn đoán hàng đầu là CLVT (CT) không tiêm thuốc cản quang hoặc MRI chuỗi xung nhạy từ (T2*, SWI) kết hợp T1W/T2W; DWI không được dùng làm chuỗi xung chẩn đoán chính vì sản phẩm thoái hóa hemoglobin gây nhiễu ảnh từ tính (susceptibility artifact) làm sai lệch tín hiệu khuếch tán.\n\n• Phân tích các phương án khác:\n- C. U não và D. Áp xe não: Đều là những chỉ định rất có giá trị của CHT khuếch tán (DWI), giúp đánh giá mật độ tế bào u và chẩn đoán xác định ổ áp xe não (tăng tín hiệu mạnh trên DWI, giảm trên bản đồ ADC).\n\n• Ghi chú hiệu đính:\nPHÂN TÍCH & LÀM RÕ LỖI CHÉP ĐỀ: SVTN bôi màu cả A (chảy máu não) và B (tụ máu não), trong khi ISSR K117 khoanh B (tụ máu não), còn Review Đội Máu K117 ghi 4 phương án gốc là 'Xuất huyết não, U não, Áp xe não, Đột quỵ não' (chọn Xuất huyết não). Như vậy A và B thực chất là hai cách chép lại của cùng một nhóm bệnh lý xuất huyết/tụ máu nội sọ (không phải chỉ định đặc hiệu của DWI).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Cộng hưởng từ khuếch tán (DWI - Diffusion Weighted Imaging) đánh giá chuyển động khuếch tán Brownian của các phân tử nước trong mô. Trong TỤ MÁU NÃO / XUẤT HUYẾT NÃO, phương tiện chẩn đoán hàng đầu là CLVT (CT) không tiêm thuốc cản quang hoặc MRI chuỗi xung nhạy từ (T2*, SWI) kết hợp T1W/T2W; DWI không phải phương pháp chẩn đoán chính vì sản phẩm thoái hóa hemoglobin gây nhiễu ảnh từ tính (susceptibility artifact) làm sai lệch tín hiệu khuếch tán.\n\n• Phân tích các phương án khác:\n- A. Nhồi máu não cấp (đột quỵ thiếu máu não): Là chỉ định QUAN TRỌNG NHẤT của DWI (phát hiện ổ nhồi máu sớm nhất chỉ sau vài phút do phù độc tế bào hạn chế khuếch tán → tăng tín hiệu mạnh trên DWI, giảm trên ADC) nên không chọn.\n- C. U não: Là chỉ định có giá trị của DWI để đánh giá mật độ tế bào u (u giàu tế bào hạn chế khuếch tán mạnh) và phân biệt u biểu bì với nang màng nhện → không chọn.\n- D. Áp xe não: Là chỉ định kinh điển của DWI (dịch mủ đặc trong ổ áp xe hạn chế khuếch tán mạnh trên DWI, giúp phân biệt với u não hoại tử trung tâm) → không chọn."
     },
     {
       "id": "q_269",
@@ -5014,7 +5107,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "correct_idx": 0,
       "ans": "A. Bó thon",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cảm giác rung (cảm giác sâu có ý thức) và cảm giác xúc giác tinh tế của CHI DƯỚI và nửa dưới thân mình (từ đốt tủy T6 trở xuống) được dẫn truyền theo BÓ THON (bó Goll), nằm ở phần TRONG của...",
-      "exp": "Cảm giác rung (cảm giác sâu có ý thức) và cảm giác xúc giác tinh tế của CHI DƯỚI và nửa dưới thân mình (từ đốt tủy T6 trở xuống) được dẫn truyền theo BÓ THON (bó Goll), nằm ở phần TRONG của thừng trắng sau tủy sống, đi thẳng lên tạo synap ở nhân thon tại hành não rồi bắt chéo tạo liềm giữa lên đồi thị và vỏ não hồi sau trung tâm.\n\n• Phân tích các phương án khác:\n- C. Bó chêm (bó Burdach): Nằm ở phần NGOÀI của thừng sau, dẫn truyền cảm giác rung và xúc giác tinh tế của CHI TRÊN và nửa trên thân mình (từ T6 trở lên; đúng nếu đề hỏi chi trên như Phần 2 - Mục 15).\n- D. Dải tủy - đồi thị trước: Dẫn truyền cảm giác xúc giác thô sơ (xúc giác không phân biệt) và áp lực nhẹ.\n- E. Dải tủy - đồi thị bên: Dẫn truyền cảm giác đau và nhiệt nông.\n\n• Ghi chú hiệu đính:\nĐính chính lỗi đánh nhãn phương án của SVTN (nhảy từ B, C, D, E thay vì A, B, C, D). Xác nhận đáp án bôi màu B (Bó thon) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Cảm giác rung (cảm giác sâu có ý thức) và cảm giác xúc giác tinh tế của CHI DƯỚI và nửa dưới thân mình (từ đốt tủy T6 trở xuống) được dẫn truyền theo BÓ THON (bó Goll), nằm ở phần TRONG của thừng trắng sau tủy sống, đi thẳng lên tạo synap ở nhân thon tại hành não rồi bắt chéo tạo liềm giữa lên đồi thị và vỏ não hồi sau trung tâm.\n\n• Phân tích các phương án khác:\n- B. Bó chêm (bó Burdach): Sai với chi dưới. Nằm ở phần NGOÀI của thừng sau, dẫn truyền cảm giác rung và xúc giác tinh tế của CHI TRÊN và nửa trên thân mình (từ T6 trở lên). Sẽ đúng nếu đề hỏi của chi trên.\n- C. Dải tủy - đồi thị trước: Sai. Nằm ở thừng trước, dẫn truyền cảm giác xúc giác thô sơ (không phân biệt) và áp lực nhẹ. Sẽ đúng nếu đề hỏi xúc giác thô sơ.\n- D. Dải tủy - đồi thị bên: Sai. Nằm ở thừng bên, dẫn truyền cảm giác đau và nhiệt nông. Sẽ đúng nếu đề hỏi cảm giác đau - nhiệt.",
       "is_trap": true,
       "trap_note": "Đính chính lỗi đánh nhãn phương án của SVTN (nhảy từ B, C, D, E thay vì A, B, C, D). Xác nhận đáp án bôi màu B (Bó thon) là ĐÚNG."
     },
@@ -5024,16 +5117,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 271 (Phần V). [Phần 1 - Câu 23] Câu 23: loại bệnh tâm thần nào do đột biến NST",
+      "q": "Câu 271 (Phần V). [Phần 1 - Câu 23] Câu 23: Bệnh lý có biểu hiện rối loạn tâm thần nào sau đây do đột biến CẤU TRÚC nhiễm sắc thể?",
       "options": [
         "A. Trầm cảm",
-        "B. Bệnh digeorge",
-        "C. Jacobs"
+        "B. Hội chứng DiGeorge",
+        "C. Hội chứng Jacobs (47, XYY)",
+        "D. Hội chứng Fragile X (X dễ gãy)"
       ],
       "correct_idx": 1,
-      "ans": "B. Bệnh digeorge",
+      "ans": "B. Hội chứng DiGeorge",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Trong bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN): - Hội chứng DiGeorge (hội chứng mất đoạn 22q11.2): Là bất thường CẤU TRÚC NST, bệnh nhân có nguy cơ rất cao (~25–30%) phát triển...",
-      "exp": "Trong bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN):\n- Hội chứng DiGeorge (hội chứng mất đoạn 22q11.2): Là bất thường CẤU TRÚC NST, bệnh nhân có nguy cơ rất cao (~25–30%) phát triển tâm thần phân liệt và các rối loạn tâm thần khác.\n- Hội chứng Jacobs (47, XYY): Là bất thường SỐ LƯỢNG NST giới tính, thường gặp tăng nguy cơ rối loạn hành vi nhẹ, tăng động, khó khăn học tập.\nCả hai đều là bệnh lý liên quan đến đột biến nhiễm sắc thể (khác với Trầm cảm là đa nhân tố).\n\n• Phân tích các phương án khác:\n- A. Trầm cảm: Không phải do đột biến NST; đây là rối loạn tâm thần di truyền ĐA NHÂN TỐ (sự tương tác giữa nhiều gen nhạy cảm và các yếu tố stress môi trường).\n- Lưu ý khi làm bài: Nếu trong cùng 1 câu hỏi chỉ có DiGeorge đi kèm các bệnh đơn gen (Rett, Fragile X) và đa nhân tố (Trầm cảm, Rối loạn lưỡng cực) thì chọn chắc chắn DiGeorge; nếu câu hỏi chỉ định rõ 'bất thường số lượng NST' thì chọn Jacobs (hoặc Down, Klinefelter).\n\n• Ghi chú hiệu đính:\nPHÂN TÍCH & LÀM RÕ: SVTN chỉ bôi màu chữ 'Câu 23' và không chọn đáp án cụ thể vì cả B (DiGeorge) và C (Jacobs) đều là đột biến NST! Theo Di truyền Y học ĐHYHN, cả B (đột biến cấu trúc NST: vi mất đoạn 22q11.2) và C (đột biến số lượng NST: 47, XYY) đều là bất thường NST có biểu hiện rối loạn tâm thần/hành vi. Trong đề thi ĐHYHN, nếu hỏi cụ thể 'đột biến CẤU TRÚC NST' chọn B. DiGeorge; nếu hỏi 'đột biến SỐ LƯỢNG NST' chọn C. Jacobs.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần (ĐHYHN), Hội chứng DiGeorge do vi mất đoạn trên nhánh dài NST 22 (del(22)(q11.2)) là đột biến CẤU TRÚC nhiễm sắc thể điển hình, có nguy cơ rất cao (25–30%) tiến triển thành tâm thần phân liệt và các rối loạn tâm thần khác.\n\n• Phân tích các phương án khác:\n- A. Trầm cảm: Sai. Là rối loạn tâm thần di truyền ĐA NHÂN TỐ (nhiều gen nhạy cảm kết hợp yếu tố stress môi trường), không do đột biến NST. Sẽ đúng nếu đề hỏi bệnh di truyền đa nhân tố.\n- C. Hội chứng Jacobs (47, XYY): Sai với yêu cầu 'cấu trúc NST'. Đây là đột biến SỐ LƯỢNG nhiễm sắc thể giới tính (lệch bội thể ba). Sẽ đúng nếu đề hỏi bất thường SỐ LƯỢNG NST.\n- D. Hội chứng Fragile X (X dễ gãy): Sai với yêu cầu 'đột biến cấu trúc NST'. Đây là bệnh di truyền ĐƠN GEN liên kết NST X do lặp đoạn bộ ba CGG trên gen FMR1. Sẽ đúng nếu đề hỏi rối loạn phát triển thần kinh di truyền đơn gen."
     },
     {
       "id": "q_272",
@@ -5062,13 +5156,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 273 (Phần V). [Phần 1 - Câu 25] Câu 25: bệnh nhân nhắm mắt chủ động, mắt bên liệt nhắm không kín, nhãn cầu vận động\nlên trên và ra ngoài. Đây là dấu hiệu gì?",
       "options": [
         "A. Charles Bell",
-        "B. Brown sequard",
-        "C. Tổn thương hệ ngoại tháp"
+        "B. Brown-Séquard",
+        "C. Tổn thương hệ ngoại tháp",
+        "D. Hội chứng Claude Bernard-Horner"
       ],
       "correct_idx": 0,
       "ans": "A. Charles Bell",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Khi bệnh nhân bị liệt dây thần kinh VII ngoại biên, cơ vòng mắt (orbicularis oculi) bên liệt mất trương lực và không thể khép kín khe mi khi bệnh nhân cố nhắm mắt chủ động. Lúc này, phản xạ...",
-      "exp": "Khi bệnh nhân bị liệt dây thần kinh VII ngoại biên, cơ vòng mắt (orbicularis oculi) bên liệt mất trương lực và không thể khép kín khe mi khi bệnh nhân cố nhắm mắt chủ động. Lúc này, phản xạ sinh lý bảo vệ giác mạc (hiện tượng Bell: nhãn cầu tự động xoay lên trên và ra ngoài để giấu giác mạc dưới mi trên) bị bộc lộ rõ qua khe mi hở — đây chính là dấu hiệu Charles Bell (+), dấu hiệu kinh điển giúp phân biệt liệt mặt ngoại biên với liệt mặt trung ương.\n\n• Phân tích các phương án khác:\n- B. Brown-Séquard: Là hội chứng tổn thương nửa tủy sống (liệt vận động và mất cảm giác sâu cùng bên, mất cảm giác đau - nhiệt đối bên).\n- C. Tổn thương hệ ngoại tháp: Gây rối loạn trương lực cơ (cứng đờ kiểu ống chì/bánh xe răng cưa) và các cử động bất thường (run khi nghỉ, múa giật, múa vờn, loạn trương lực), không gây dấu hiệu Charles Bell.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG. HIỆU ĐÍNH GHI CHÚ LỀ PHẢI CỦA SVTN: SVTN ghi chú băn khoăn 'Liệt IV: nhãn cầu vận động lên trên ra ngoài??' là nhầm lẫn — dấu hiệu Charles Bell xảy ra trong liệt dây VII ngoại biên do cơ vòng mắt không nhắm kín được nên để lộ hiện tượng sinh lý bình thường (nhãn cầu tự động xoay lên trên và ra ngoài khi cố nhắm mắt), hoàn toàn KHÔNG phải do liệt dây IV.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Khi bệnh nhân bị liệt dây thần kinh VII ngoại biên, cơ vòng mắt (orbicularis oculi) bên liệt mất trương lực và không thể khép kín khe mi khi nhắm mắt chủ động. Lúc này, phản xạ sinh lý bảo vệ giác mạc (hiện tượng Bell: nhãn cầu tự động xoay lên trên và ra ngoài để giấu giác mạc dưới mi trên) bị bộc lộ rõ qua khe mi hở — đó chính là dấu hiệu Charles Bell (+), giúp phân biệt liệt mặt ngoại biên với liệt mặt trung ương.\n\n• Phân tích các phương án khác:\n- B. Brown-Séquard: Sai. Là hội chứng tổn thương nửa tủy sống (liệt vận động trung ương và mất cảm giác sâu cùng bên; mất cảm giác đau - nhiệt đối bên). Sẽ đúng nếu đề mô tả phân ly cảm giác - vận động kiểu nửa tủy.\n- C. Tổn thương hệ ngoại tháp: Sai. Gây rối loạn trương lực cơ (cứng đờ kiểu ống chì/bánh xe răng cưa) và các cử động bất thường (run khi nghỉ, múa giật, múa vờn). Sẽ đúng nếu đề mô tả hội chứng Parkinson hoặc múa giật.\n- D. Hội chứng Claude Bernard-Horner: Sai. Do tổn thương chuỗi giao cảm cổ gây tam chứng sụp mi nhẹ, co đồng tử, giảm tiết mồ hôi nửa mặt cùng bên (mắt vẫn nhắm kín bình thường). Sẽ đúng nếu đề mô tả sụp mi kèm co đồng tử và giảm tiết mồ hôi nửa mặt.",
       "is_trap": true,
       "trap_note": "Xác nhận đáp án bôi màu A của SVTN là ĐÚNG. HIỆU ĐÍNH GHI CHÚ LỀ PHẢI CỦA SVTN: SVTN ghi chú băn khoăn 'Liệt IV: nhãn cầu vận động lên trên ra ngoài??' là nhầm lẫn — dấu hiệu Charles Bell xảy ra trong liệt dây VII ngoại biên do cơ vòng mắt không nhắm kín được nên để lộ hiện..."
     },
@@ -5082,12 +5177,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Di truyền đa gen",
         "B. Di truyền đa nhân tố",
-        "C. Di truyền đơn gen"
+        "C. Di truyền đơn gen",
+        "D. Di truyền ty thể"
       ],
       "correct_idx": 1,
       "ans": "B. Di truyền đa nhân tố",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Di truyền Y học & bài giảng Module S2.8 ĐHYHN, phần lớn các bệnh rối loạn tâm thần thường gặp (trầm cảm, tâm thần phân liệt, rối loạn cảm xúc lưỡng cực, rối loạn lo âu, đa số...",
-      "exp": "Theo giáo trình Di truyền Y học & bài giảng Module S2.8 ĐHYHN, phần lớn các bệnh rối loạn tâm thần thường gặp (trầm cảm, tâm thần phân liệt, rối loạn cảm xúc lưỡng cực, rối loạn lo âu, đa số ca rối loạn phổ tự kỷ) không tuân theo quy luật Mendel đơn thuần mà thuộc nhóm BỆNH DI TRUYỀN ĐA NHÂN TỐ — nghĩa là khởi phát do sự phối hợp của nhiều gen nhạy cảm (đa gen) cùng tác động của các yếu tố môi trường (stress, sang chấn tâm lý, nhiễm trùng bào thai, sử dụng chất...).\n\n• Phân tích các phương án khác:\n- A. Di truyền đa gen: Chỉ nhấn mạnh vai trò của nhiều gen mà chưa bao hàm đầy đủ vai trò quyết định của yếu tố môi trường như 'đa nhân tố' (một số câu hỏi hẹp có thể dùng 'đa gen' khi so sánh Tâm thần phân liệt với Down/Jacobs/Rett như câu 18 ở Review-S2.8.pdf).\n- C. Di truyền đơn gen: Chỉ gặp ở một số hội chứng di truyền đặc hiệu hiếm gặp có kèm biểu hiện tâm thần/chậm phát triển trí tuệ như Hội chứng Rett (gen MECP2), Hội chứng X dễ gãy (gen FMR1), bệnh Huntington (gen HTT).\n\n• Ghi chú hiệu đính:\nSVTN chưa bôi màu đáp án (chỉ chú thích bên lề về phổ tự kỷ). Theo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN, đa số các rối loạn tâm thần phổ biến (tâm thần phân liệt, trầm cảm, rối loạn lưỡng cực, phổ tự kỷ...) có bản chất là bệnh DI TRUYỀN ĐA NHÂN TỐ (tương tác giữa nhiều gen và môi trường).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo giáo trình Di truyền Y học & bài giảng Module S2.8 ĐHYHN, phần lớn các bệnh rối loạn tâm thần thường gặp (trầm cảm, tâm thần phân liệt, rối loạn cảm xúc lưỡng cực, rối loạn lo âu, đa số ca rối loạn phổ tự kỷ) không tuân theo quy luật Mendel đơn thuần mà thuộc nhóm BỆNH DI TRUYỀN ĐA NHÂN TỐ — khởi phát do sự tương tác giữa nhiều gen nhạy cảm và các yếu tố môi trường (stress, sang chấn tâm lý, nhiễm trùng bào thai, sử dụng chất...).\n\n• Phân tích các phương án khác:\n- A. Di truyền đa gen: Chưa đầy đủ bằng 'đa nhân tố' vì chỉ đề cập đến sự phối hợp nhiều gen mà bỏ qua vai trò quyết định của yếu tố môi trường.\n- C. Di truyền đơn gen: Sai với đa số rối loạn tâm thần phổ biến. Chỉ đúng với một số hội chứng đặc hiệu hiếm gặp có kèm biểu hiện tâm thần/chậm phát triển trí tuệ như Hội chứng Rett (MECP2), Fragile X (FMR1), bệnh Huntington (HTT).\n- D. Di truyền ty thể: Sai. Bệnh ty thể (như MELAS, bệnh thần kinh thị giác di truyền Leber - LHON) di truyền theo dòng mẹ qua DNA ty thể, chủ yếu gây bệnh cơ - não ty thể chứ không phải cơ chế di truyền chung của các rối loạn tâm thần."
     },
     {
       "id": "q_275",
@@ -5131,7 +5227,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 277 (Phần V). [Phần 1 - Câu 29] Câu 29: BN bị mất nếp nhăn trán lên phải, tổn thương ở?",
+      "q": "Câu 277 (Phần V). [Phần 1 - Câu 29] Câu 29: BN bị mất nếp nhăn trán bên phải, tổn thương ở đâu?",
       "options": [
         "A. VII trung ương",
         "B. VII ngoại biên",
@@ -5151,15 +5247,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 278 (Phần V). [Phần 1 - Câu 30] Câu 30: cảm giác bản thể và cảm giác tinh tế, phân biệt 2 điểm được dẫn về ở vị trí nào?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Sơ đồ lát cắt ngang tủy sống có đánh dấu các chữ cái: J = Bó thon (phía trong thừng sau), A = Bó chêm (phía ngoài thừng sau), B = Dải vỏ tủy bên, C = Dải đỏ tủy, D = Hệ thống trước bên (tủy - đồi thị), E = Dải tiền đình tủy, F = Dải vỏ tủy trước, G = Dải tủy - tiểu não trước, H = Dải tủy - tiểu não sau, I = Sừng sau, K = Sừng sau/sừng trước (trên bản chú thích SVTN ghi A. Bó chêm, B. Dải vỏ tủy, C. Đỏ tủy, D. Hệ thống trước bên, E. Tiền đình tủy, F. Vỏ tủy trước, G. Tủy tiểu não trước, H. Tủy tiểu não sau, I. Sừng sau, K. Sừng trước).",
+      "q": "Câu 278 (Phần V). [Phần 1 - Câu 30] Câu 30: Cảm giác bản thể có ý thức và cảm giác xúc giác tinh tế, phân biệt 2 điểm của CHI TRÊN được dẫn truyền ở vị trí nào trên lát cắt ngang tủy sống?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Sơ đồ lát cắt ngang tủy sống đánh dấu các chữ cái: J = Bó thon (phía trong thừng sau), A = Bó chêm (phía ngoài thừng sau), B = Dải vỏ tủy bên, C = Dải đỏ tủy, D = Hệ thống trước bên (tủy - đồi thị), E = Dải tiền đình tủy, F = Dải vỏ tủy trước, G = Dải tủy - tiểu não trước, H = Dải tủy - tiểu não sau, I = Sừng sau, K = Sừng trước.",
       "options": [
-        "A. A",
-        "B. J",
-        "C. C",
-        "D. D"
+        "A. Vị trí A (Bó chêm)",
+        "B. Vị trí J (Bó thon)",
+        "C. Vị trí C (Dải đỏ - tủy)",
+        "D. Vị trí D (Hệ thống trước - bên)"
       ],
       "correct_idx": 0,
-      "ans": "A. A",
+      "ans": "A. Vị trí A (Bó chêm)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Dựa vào sơ đồ lát cắt ngang tủy sống chuẩn của Module S2.8 ĐHYHN: - Thừng trắng sau (cột sau) là nơi dẫn truyền cảm giác bản thể có ý thức (vị trí khớp, rung) và xúc giác tinh tế (phân biệt...",
       "exp": "Dựa vào sơ đồ lát cắt ngang tủy sống chuẩn của Module S2.8 ĐHYHN:\n- Thừng trắng sau (cột sau) là nơi dẫn truyền cảm giác bản thể có ý thức (vị trí khớp, rung) và xúc giác tinh tế (phân biệt hai điểm), gồm 2 bó:\n  + J = Bó thon (nằm sát rãnh giữa sau, phía trong): dẫn truyền cho CHI DƯỚI và nửa dưới thân mình (từ T6 trở xuống).\n  + A = Bó chêm (nằm phía ngoài bó thon): dẫn truyền cho CHI TRÊN và nửa trên thân mình (từ T6 trở lên).\nDo câu hỏi gốc chắc chắn có chỉ rõ vị trí chi (thường gắn với ca lâm sàng tay hoặc chân), cần đối chiếu trực tiếp: chi trên chọn A (Bó chêm), chi dưới chọn B (J - Bó thon).\n\n• Phân tích các phương án khác:\n- C. C (Dải đỏ - tủy): Đường vận động ngoại tháp từ nhân đỏ xuống tủy sống, kiểm soát trương lực cơ gấp.\n- D. D (Hệ thống trước bên / Dải tủy - đồi thị): Dẫn truyền cảm giác đau, nhiệt và xúc giác thô sơ (đúng nếu đề hỏi cảm giác đau - nhiệt).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & PHỤC DỰNG: Trên sơ đồ lát cắt tủy sống kèm theo, A = Bó chêm (chi trên) và J = Bó thon (chi dưới). SVTN bôi màu A (A - Bó chêm), còn ISSR K117 lại bôi xanh B (J - Bó thon) vì đề hồi tưởng bị thiếu cụm từ 'ở chi trên' hay 'ở chi dưới'! Cả A (Bó chêm) và J (Bó thon) đều thuộc thừng sau dẫn truyền cảm giác bản thể có ý thức và xúc giác tinh tế, phân biệt 2 điểm.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -5169,7 +5265,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 279 (Phần V). [Phần 1 - Câu 31] Câu 31: dẫn truyền cảm giác trương lực chi dưới về cuối tiểu não dưới ở vị trí nào?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Cùng sơ đồ lát cắt ngang tủy sống như Câu 30: H = Dải tủy - tiểu não sau (nằm ở phần sau ngoài của thừng bên, đi qua cuống tiểu não dưới), G = Dải tủy - tiểu não trước (nằm ở phần trước ngoài của thừng bên, đi qua cuống tiểu não trên), C = Dải đỏ tủy, E = Dải tiền đình tủy.",
+      "q": "Câu 279 (Phần V). [Phần 1 - Câu 31] Câu 31: Đường dẫn truyền cảm giác trương lực cơ chi dưới đi về cuống tiểu não dưới nằm ở vị trí nào?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Cùng sơ đồ lát cắt ngang tủy sống như Câu 30: H = Dải tủy - tiểu não sau (nằm ở phần sau ngoài của thừng bên, đi qua cuống tiểu não dưới), G = Dải tủy - tiểu não trước (nằm ở phần trước ngoài của thừng bên, đi qua cuống tiểu não trên), C = Dải đỏ tủy, E = Dải tiền đình tủy.",
       "options": [
         "A. H",
         "B. G",
@@ -5228,8 +5324,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 282 (Phần V). [Phần 1 - Câu 34] Câu 34: động mạch nào cấp máu cho vị trí trên?",
       "options": [
         "A. Động mạch thân nền",
-        "B. Động mạch tiểu não trước",
-        "C. Động mạch tiểu não sao",
+        "B. Động mạch tiểu não dưới trước (AICA)",
+        "C. Động mạch tiểu não dưới sau (PICA)",
         "D. Động mạch mạch mạc trước"
       ],
       "correct_idx": 3,
@@ -5246,13 +5342,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 283 (Phần V). [Phần 1 - Câu 35] Câu 35: Lời khuyên dành cho bệnh nhân bị động kinh",
       "options": [
         "A. Bắt buộc ngủ trưa",
-        "B. F. Ngủ nhiều hơn người bt",
-        "C. G. Ngủ đủ giấc, đúng giờ"
+        "B. Ngủ nhiều hơn người bình thường",
+        "C. Ngủ đủ giấc, đúng giờ",
+        "D. Thức khuya làm việc rồi ngủ bù vào cuối tuần"
       ],
       "correct_idx": 2,
-      "ans": "C. G. Ngủ đủ giấc, đúng giờ",
+      "ans": "C. Ngủ đủ giấc, đúng giờ",
       "hint": "Gợi ý (Dược lý Thần kinh): Thiếu ngủ, thức khuya và rối loạn nhịp thức - ngủ là một trong những yếu tố khởi phát (trigger) cơn động kinh phổ biến và mạnh nhất do làm hạ ngưỡng co giật của vỏ não. Vì vậy, lời khuyên...",
-      "exp": "Thiếu ngủ, thức khuya và rối loạn nhịp thức - ngủ là một trong những yếu tố khởi phát (trigger) cơn động kinh phổ biến và mạnh nhất do làm hạ ngưỡng co giật của vỏ não. Vì vậy, lời khuyên sinh hoạt quan trọng hàng đầu cho người bệnh động kinh là duy trì nhịp sinh học ổn định: NGỦ ĐỦ GIẤC VÀ ĐÚNG GIỜ mỗi ngày (kết hợp tuân thủ thuốc chống động kinh, tránh rượu bia, không lái xe/bơi lội một mình khi chưa kiểm soát tốt cơn).\n\n• Phân tích các phương án khác:\n- E. Bắt buộc ngủ trưa: Không bắt buộc đối với tất cả bệnh nhân động kinh; ngủ trưa quá dài đôi khi còn làm khó ngủ ban đêm.\n- F. Ngủ nhiều hơn người bình thường: Không cần thiết; điều cốt lõi là ngủ đủ theo nhu cầu sinh lý và đúng giờ giấc, không phải ngủ quá nhiều.\n\n• Ghi chú hiệu đính:\nĐính chính lỗi đánh nhãn tự động E, F, G (thực chất là A, B, C). Xác nhận đáp án bôi màu G ('Ngủ đủ giấc, đúng giờ') của SVTN là ĐÚNG theo bài giảng Động kinh ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Thiếu ngủ, thức khuya và rối loạn nhịp thức - ngủ là một trong những yếu tố khởi phát (trigger) cơn động kinh phổ biến và mạnh nhất do làm hạ ngưỡng co giật của vỏ não. Vì vậy, lời khuyên sinh hoạt quan trọng hàng đầu cho người bệnh động kinh là duy trì nhịp sinh học ổn định: NGỦ ĐỦ GIẤC VÀ ĐÚNG GIỜ mỗi ngày (kết hợp tuân thủ thuốc chống động kinh, tránh rượu bia).\n\n• Phân tích các phương án khác:\n- A. Bắt buộc ngủ trưa: Sai. Không bắt buộc đối với tất cả bệnh nhân động kinh; ngủ trưa quá dài có thể gây khó ngủ ban đêm làm rối loạn nhịp sinh học.\n- B. Ngủ nhiều hơn người bình thường: Sai. Không cần thiết và không có bằng chứng giảm cơn tốt hơn việc ngủ đủ theo nhu cầu sinh lý và đúng giờ.\n- D. Thức khuya làm việc rồi ngủ bù vào cuối tuần: Sai và rất nguy hiểm. Thiếu ngủ cấp tính là yếu tố kích phát trực tiếp cơn động kinh co giật toàn thể, đặc biệt trong động kinh giật cơ thiếu niên (JME).",
       "is_trap": true,
       "trap_note": "Đính chính lỗi đánh nhãn tự động E, F, G (thực chất là A, B, C). Xác nhận đáp án bôi màu G ('Ngủ đủ giấc, đúng giờ') của SVTN là ĐÚNG theo bài giảng Động kinh ĐHYHN."
     },
@@ -5284,12 +5381,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Sau rãnh trung tâm",
         "B. Trên rãnh bên",
-        "C. Gần rãnh cựa"
+        "C. Gần rãnh cựa",
+        "D. Trước rãnh trung tâm"
       ],
       "correct_idx": 0,
       "ans": "A. Sau rãnh trung tâm",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Vùng cảm giác thân thể sơ cấp (S1, tương ứng các vùng Brodmann 3, 1, 2) nằm ở hồi sau trung tâm thuộc thùy đỉnh, vị trí ngay phía SAU RÃNH TRUNG TÂM (rãnh Rolando).",
-      "exp": "Vùng cảm giác thân thể sơ cấp (S1, tương ứng các vùng Brodmann 3, 1, 2) nằm ở hồi sau trung tâm thuộc thùy đỉnh, vị trí ngay phía SAU RÃNH TRUNG TÂM (rãnh Rolando).\n\n• Phân tích các phương án khác:\n- B. Trên rãnh bên: Không chính xác đặc hiệu (vùng quanh rãnh bên liên quan đến vùng thính giác sơ cấp ở bờ dưới rãnh bên - hồi Heschl thùy thái dương, hoặc phần nắp trán - đỉnh).\n- C. Gần rãnh cựa: Là vị trí của vùng THỊ GIÁC SƠ CẤP (vùng Brodmann 17 ở hai bờ rãnh cựa thuộc mặt trong thùy chẩm) — sẽ đúng nếu đề hỏi vùng thị giác sơ cấp.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG theo giáo trình Giải phẫu và Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Vùng cảm giác thân thể sơ cấp (S1, diện Brodmann 3, 1, 2) nằm ở hồi sau trung tâm thuộc thùy đỉnh, vị trí ngay phía SAU RÃNH TRUNG TÂM (rãnh Rolando).\n\n• Phân tích các phương án khác:\n- B. Trên rãnh bên: Sai. Vùng trên rãnh bên là phần nắp trán - đỉnh (hồi trán dưới chứa vùng Broca ở phía trước), còn vùng thính giác sơ cấp (Brodmann 41, 42) nằm ở bờ dưới rãnh bên (hồi thái dương ngang Heschl).\n- C. Gần rãnh cựa: Sai. Đây là vị trí của vùng THỊ GIÁC SƠ CẤP (diện Brodmann 17 ở hai bờ rãnh cựa mặt trong thùy chẩm). Sẽ đúng nếu đề hỏi vị trí vùng thị giác sơ cấp.\n- D. Trước rãnh trung tâm: Sai. Đây là vị trí của hồi trước trung tâm — vùng VẬN ĐỘNG SƠ CẤP (diện Brodmann 4 thuộc thùy trán). Sẽ đúng nếu đề hỏi vị trí vùng vận động sơ cấp."
     },
     {
       "id": "q_286",
@@ -5301,11 +5399,11 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Nhánh nông động mạch não giữa",
         "B. Nhánh sâu động mạch não giữa",
-        "C. Nhánh nong và nhánh sâu động mạch não giữa",
+        "C. Nhánh nông và nhánh sâu động mạch não giữa",
         "D. Động mạch não trước"
       ],
       "correct_idx": 2,
-      "ans": "C. Nhánh nong và nhánh sâu động mạch não giữa",
+      "ans": "C. Nhánh nông và nhánh sâu động mạch não giữa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI sọ não lát cắt ngang (Axial DWI), có ổ tăng tín hiệu rất rộng (nhồi máu não cấp) chiếm toàn bộ lãnh thổ cấp máu của động mạch não giữa (MCA) bên trái (nằm bên phải hình ảnh theo...",
       "exp": "Trên phim MRI sọ não lát cắt ngang (Axial DWI), có ổ tăng tín hiệu rất rộng (nhồi máu não cấp) chiếm toàn bộ lãnh thổ cấp máu của động mạch não giữa (MCA) bên trái (nằm bên phải hình ảnh theo quy ước giải phẫu hình ảnh), bao gồm CẢ vùng vỏ - dưới vỏ mặt ngoài bán cầu (do NHÁNH NÔNG ĐM não giữa cấp máu) LẪN vùng nhân xám trung ương — nhân bèo, nhân đuôi, bao trong (do NHÁNH SÂU / các ĐM bèo - vân của ĐM não giữa cấp máu). Điều này chứng tỏ tắc đoạn gần (đoạn M1) của ĐM não giữa.\n\n• Phân tích các phương án khác:\n- A. Nhánh nông động mạch não giữa: Chỉ gây nhồi máu vùng vỏ - dưới vỏ mặt ngoài bán cầu, bảo tồn hoàn toàn nhân bèo, nhân đuôi và bao trong (đúng nếu vùng nhân xám trung ương vẫn tối bình thường).\n- B. Nhánh sâu động mạch não giữa: Chỉ gây nhồi máu khu trú vùng nhân bèo - bao trong (nhồi máu lỗ khuyết hoặc nhồi máu thể vân - bao trong), vỏ não bình thường.\n- D. Động mạch não trước: Cấp máu cho mặt trong bán cầu thùy trán - đỉnh (dải sát khe liên bán cầu), không phải vùng mặt ngoài rộng như trên phim.\n\n• Ghi chú hiệu đính:\nĐính chính lỗi đánh máy 'Nhánh nong' thành 'Nhánh nông'. Xác nhận đáp án bôi màu C của SVTN là ĐÚNG dựa trên phân tích phim MRI DWI sọ não kèm theo.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
       "is_trap": true,
@@ -5317,15 +5415,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 287 (Phần V). [Phần 1 - Câu 39] Câu 39: câu nào sau đâu đúng",
+      "q": "Câu 287 (Phần V). [Phần 1 - Câu 39] Câu 39: Câu nào sau đây ĐÚNG về sự trao đổi khí O2 và CO2 qua hàng rào máu - não?",
       "options": [
-        "A. O2 khếch tán từ huyết tương vào dịch kẽ, CO2 ngược lại",
-        "B. O2 khếch tán từ dịch kẽ vào huyết tương, O2 ngược lại",
-        "C. Cả CO2,O2 đều khuếch tán từ huyết tương vào dich kẽ",
-        "D. Cả CO2,O2 đều khuếch tán từ dịch kẽ vào huyết tương"
+        "A. O2 khuếch tán từ huyết tương vào dịch kẽ, CO2 khuếch tán ngược lại",
+        "B. O2 khuếch tán từ dịch kẽ vào huyết tương, CO2 khuếch tán ngược lại",
+        "C. Cả CO2 và O2 đều khuếch tán từ huyết tương vào dịch kẽ",
+        "D. Cả CO2 và O2 đều khuếch tán từ dịch kẽ vào huyết tương"
       ],
       "correct_idx": 0,
-      "ans": "A. O2 khếch tán từ huyết tương vào dịch kẽ, CO2 ngược lại",
+      "ans": "A. O2 khuếch tán từ huyết tương vào dịch kẽ, CO2 khuếch tán ngược lại",
       "hint": "Gợi ý (Sinh lý Thần kinh): O2 và CO2 là các phân tử khí nhỏ, tan mạnh trong lipid nên đi qua hàng rào máu - não rất dễ dàng theo cơ chế khuếch tán thụ động tuân theo bậc thang phân áp (gradient nồng độ): phân áp O2...",
       "exp": "O2 và CO2 là các phân tử khí nhỏ, tan mạnh trong lipid nên đi qua hàng rào máu - não rất dễ dàng theo cơ chế khuếch tán thụ động tuân theo bậc thang phân áp (gradient nồng độ): phân áp O2 trong máu mao mạch não cao hơn trong dịch kẽ mô não nên O2 khuếch tán từ HUYẾT TƯƠNG VÀO DỊCH KẼ để cung cấp cho nơron chuyển hóa; ngược lại, CO2 sinh ra từ chuyển hóa tế bào thần kinh có phân áp cao trong dịch kẽ nên khuếch tán từ DỊCH KẼ VÀO HUYẾT TƯƠNG để đào thải qua phổi.\n\n• Phân tích các phương án khác:\n- B: Ngược hoàn toàn chiều gradient phân áp sinh lý (và gõ nhầm O2 hai lần).\n- C và D: Sai vì O2 và CO2 luôn khuếch tán theo hai chiều ngược nhau giữa mao mạch và mô não.\n\n• Ghi chú hiệu đính:\nĐính chính lỗi đánh máy 'khếch tán' -> 'khuếch tán'. Xác nhận đáp án bôi màu A của SVTN là ĐÚNG theo Sinh lý hàng rào máu - não ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
       "is_trap": true,
@@ -5373,15 +5471,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 290 (Phần V). [Phần 1 - Câu 42] Câu 42 phản xạ có điều kiện có đặc điểm nào sau đây",
+      "q": "Câu 290 (Phần V). [Phần 1 - Câu 42] Câu 42: Phản xạ có điều kiện có đặc điểm nào sau đây?",
       "options": [
-        "A. Bẩm sinh",
-        "B. Là liên hệ tạm thời trên vỏ não"
+        "A. Có tính bẩm sinh và di truyền",
+        "B. Là đường liên hệ thần kinh tạm thời trên vỏ não",
+        "C. Có cung phản xạ cố định nằm hoàn toàn dưới vỏ não",
+        "D. Tồn tại bền vững suốt đời không cần củng cố"
       ],
       "correct_idx": 1,
-      "ans": "B. Là liên hệ tạm thời trên vỏ não",
+      "ans": "B. Là đường liên hệ thần kinh tạm thời trên vỏ não",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo học thuyết Pavlov trong giáo trình Sinh lý học ĐHYHN, phản xạ có điều kiện là phản xạ được hình thành trong đời sống cá thể trên cơ sở củng cố nhiều lần giữa tín hiệu có điều kiện và...",
-      "exp": "Theo học thuyết Pavlov trong giáo trình Sinh lý học ĐHYHN, phản xạ có điều kiện là phản xạ được hình thành trong đời sống cá thể trên cơ sở củng cố nhiều lần giữa tín hiệu có điều kiện và phản xạ không điều kiện, tạo nên ĐƯỜNG LIÊN HỆ THẦN KINH TẠM THỜI TRÊN VỎ NÃO. Nếu không được củng cố thường xuyên, đường liên hệ này có thể bị ức chế tắt dần và mất đi.\n\n• Phân tích các phương án khác:\n- A. Bẩm sinh: Là đặc điểm của PHẢN XẠ KHÔNG ĐIỀU KIỆN (có sẵn từ khi sinh ra, bền vững suốt đời, mang tính chất loài, cung phản xạ cố định nằm ở dưới vỏ/tủy sống/thân não) — sẽ đúng nếu đề hỏi đặc điểm phản xạ không điều kiện.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu B của SVTN là ĐÚNG theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hoạt động thần kinh cấp cao).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo học thuyết Pavlov trong giáo trình Sinh lý học ĐHYHN, phản xạ có điều kiện là phản xạ được hình thành trong đời sống cá thể trên cơ sở củng cố nhiều lần giữa tín hiệu có điều kiện và phản xạ không điều kiện, tạo nên ĐƯỜNG LIÊN HỆ THẦN KINH TẠM THỜI TRÊN VỎ NÃO. Nếu không được củng cố thường xuyên, đường liên hệ này có thể bị ức chế tắt dần và mất đi.\n\n• Phân tích các phương án khác:\n- A. Có tính bẩm sinh và di truyền: Sai. Đây là đặc điểm của PHẢN XẠ KHÔNG ĐIỀU KIỆN (có sẵn từ khi sinh ra, mang tính chất loài). Sẽ đúng nếu đề hỏi đặc điểm phản xạ không điều kiện.\n- C. Có cung phản xạ cố định nằm hoàn toàn dưới vỏ não: Sai. Trung khu của phản xạ có điều kiện nằm ở VỎ NÃO (đường liên hệ tạm thời); cung phản xạ cố định ở tủy sống/thân não là đặc điểm của phản xạ không điều kiện.\n- D. Tồn tại bền vững suốt đời không cần củng cố: Sai. Phản xạ có điều kiện dễ bị tắt dần (ức chế tắt) khi không được củng cố; tồn tại bền vững suốt đời là đặc điểm của phản xạ không điều kiện."
     },
     {
       "id": "q_291",
@@ -5392,13 +5492,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 291 (Phần V). [Phần 1 - Câu 43] Câu 43: Tác động của GABA",
       "options": [
         "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào",
-        "B. Đóng kệnh K+",
-        "C. Mở kệnh Na+"
+        "B. Đóng kênh K+",
+        "C. Mở kênh Na+",
+        "D. Mở kênh Ca2+ ở màng sau synap"
       ],
       "correct_idx": 0,
       "ans": "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào",
       "hint": "Gợi ý (Sinh lý Thần kinh): GABA (Gamma-Aminobutyric Acid) là chất dẫn truyền thần kinh ức chế chủ yếu ở não bộ, tác động qua 2 loại thụ thể chính: - Thụ thể GABA-A (kênh ion trực tiếp): làm MỞ KÊNH Cl-, tăng vận chuyển...",
-      "exp": "GABA (Gamma-Aminobutyric Acid) là chất dẫn truyền thần kinh ức chế chủ yếu ở não bộ, tác động qua 2 loại thụ thể chính:\n- Thụ thể GABA-A (kênh ion trực tiếp): làm MỞ KÊNH Cl-, tăng vận chuyển ion Cl- đi VÀO trong tế bào.\n- Thụ thể GABA-B (gắn protein G ức chế Gi/o): làm MỞ KÊNH K+ (cho K+ đi RA khỏi tế bào) và ức chế kênh Ca2+.\nCả hai cơ chế đều làm điện thế màng sau synap âm hơn (ƯU PHÂN CỰC màng, tạo điện thế ức chế sau synap - IPSP), làm giảm khả năng phát sinh điện thế hoạt động.\n\n• Phân tích các phương án khác:\n- B. Đóng kênh K+: Giữ điện tích dương trong tế bào -> gây khử cực (kích thích), ngược với tác dụng của GABA.\n- C. Mở kênh Na+: Cho Na+ ồ ạt vào tế bào gây khử cực mạnh (tạo điện thế kích thích sau synap - EPSP) — là cơ chế của chất dẫn truyền KÍCH THÍCH như Glutamat (qua thụ thể AMPA/NMDA) hoặc Acetylcholin (qua thụ thể Nicotinic).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG (lưu ý thuật ngữ chính xác: mở kênh K+ và tăng Cl- đi vào gây ƯU PHÂN CỰC màng sau synap — ghi chú 'tái phân cực' ở ISSR là chưa thật chặt chẽ bằng 'ưu phân cực').\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "GABA (Gamma-Aminobutyric Acid) là chất dẫn truyền thần kinh ức chế chủ yếu ở não bộ, tác động qua 2 loại thụ thể chính: (1) Thụ thể GABA-A (kênh ion) mở kênh Cl-, tăng vận chuyển Cl- đi VÀO trong tế bào; (2) Thụ thể GABA-B (gắn protein G ức chế Gi/o) mở kênh K+ cho K+ đi RA khỏi tế bào và ức chế kênh Ca2+. Cả hai cơ chế đều làm điện thế màng sau synap âm hơn (ƯU PHÂN CỰC màng, tạo IPSP), ức chế phát sinh điện thế hoạt động.\n\n• Phân tích các phương án khác:\n- B. Đóng kênh K+: Sai. Giữ K+ dương trong tế bào làm màng dễ khử cực hơn (tăng hưng phấn), ngược với tác dụng ức chế của GABA.\n- C. Mở kênh Na+: Sai. Cho Na+ đi ồ ạt vào tế bào gây khử cực mạnh (tạo EPSP) — là cơ chế của chất dẫn truyền KÍCH THÍCH như Glutamat (thụ thể AMPA/NMDA) hoặc Acetylcholine (thụ thể Nicotinic). Sẽ đúng nếu đề hỏi tác động của Glutamat hoặc ACh.\n- D. Mở kênh Ca2+ ở màng sau synap: Sai. Dòng Ca2+ đi vào tế bào gây khử cực và hoạt hóa các enzym nội bào (đặc trưng của thụ thể NMDA khi gắn Glutamat); GABA-B ngược lại làm ĐÓNG kênh Ca2+."
     },
     {
       "id": "q_292",
@@ -5406,16 +5507,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 292 (Phần V). [Phần 1 - Câu 44] Câu 44: hệ thống cưỡng bức, ý nào sau đây đúng",
+      "q": "Câu 292 (Phần V). [Phần 1 - Câu 44] Câu 44: Về hệ thống cưỡng bức và cơ chế nghiện chất, ý nào sau đây ĐÚNG?",
       "options": [
-        "A. Điều hòa từ vỏ não trước trán",
-        "B. Từ vân bụng đến đồi thị",
-        "C. Mức độ phụ thuốc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế của DNT (45-46)một cặp vợ chồng đến khám, có đứa con mắt hội chứng Down, có rối loạn tâm thần"
+        "A. Điều hòa từ vỏ não trước trán (PFC)",
+        "B. Đi từ thể vân bụng đến đồi thị",
+        "C. Mức độ phụ thuộc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế chất vận chuyển tái thu hồi dopamine (DAT)",
+        "D. Không có sự chuyển dịch vòng nối thần kinh khi hành vi nghiện lặp đi lặp lại"
       ],
       "correct_idx": 2,
-      "ans": "C. Mức độ phụ thuốc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế của DNT (45-46)một cặp vợ chồng đến khám, có đứa con mắt hội chứng Down, có rối loạn tâm thần",
+      "ans": "C. Mức độ phụ thuộc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế chất vận chuyển tái thu hồi dopamine (DAT)",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Sinh lý thần kinh nghiện chất (Vòng tưởng thưởng - Xung động - Cưỡng bức) ĐHYHN: - Tiềm năng gây nghiện / mức độ phụ thuộc chất tỷ lệ thuận với tốc độ và mức độ làm tăng giải...",
-      "exp": "Theo bài giảng Sinh lý thần kinh nghiện chất (Vòng tưởng thưởng - Xung động - Cưỡng bức) ĐHYHN:\n- Tiềm năng gây nghiện / mức độ phụ thuộc chất tỷ lệ thuận với tốc độ và mức độ làm tăng giải phóng Dopamine (DA) tại nhân nằm (Nucleus Accumbens) và/hoặc mức độ ức chế chất vận chuyển tái thu hồi Dopamine (DAT - như cơ chế của Cocain, Amphetamine), dẫn đến sự chuyển dịch dần dần kiểm soát hành vi từ vòng xung động (tìm kiếm khoái cảm) sang vòng cưỡng bức (thói quen khó kiểm soát).\n\n• Phân tích các phương án khác:\n- A. Điều hòa từ vỏ não trước trán (PFC): Sai đối với hệ thống cưỡng bức; Vỏ não trước trán (PFC) kiểm soát vòng XUNG ĐỘNG, còn vòng CƯỠNG BỨC chịu sự điều hòa của VỎ NÃO TRƯỚC Ổ MẮT (Orbitofrontal Cortex - OFC).\n- B. Từ vân bụng đến đồi thị: Sai đối với hệ thống cưỡng bức; Vòng xung động đi từ THỂ VÂN BỤNG (nhân nằm) -> Đồi thị -> Vỏ não trước trán; còn vòng cưỡng bức đi từ THỂ VÂN LƯNG (nhân đuôi, bèo sẫm) -> Đồi thị -> Vỏ não trước ổ mắt.\n\n• Ghi chú hiệu đính:\nĐính chính lỗi gõ 'DNT' thành 'DAT' (Dopamine Transporter - chất vận chuyển tái thu hồi dopamine) như chú thích sửa màu xanh của SVTN. Xác nhận đáp án bôi màu C là ĐÚNG theo bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (ĐHYHN).\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (ĐHYHN), tiềm năng gây nghiện và mức độ phụ thuộc chất tỷ lệ thuận với tốc độ và mức độ làm tăng giải phóng Dopamine (DA) tại nhân nằm (Nucleus Accumbens) và/hoặc mức độ ức chế chất vận chuyển tái thu hồi Dopamine (DAT — như cơ chế của Cocain, Amphetamine), dần thúc đẩy sự chuyển dịch kiểm soát hành vi từ vòng xung động sang vòng cưỡng bức.\n\n• Phân tích các phương án khác:\n- A. Điều hòa từ vỏ não trước trán (PFC): Sai với hệ thống cưỡng bức. Vỏ não trước trán bụng trong (VMPFC) kiểm soát vòng XUNG ĐỘNG, còn vòng CƯỠNG BỨC chịu điều hòa từ vỏ não trước ổ mắt (OFC). Sẽ đúng nếu đề hỏi hệ thống xung động.\n- B. Đi từ thể vân bụng đến đồi thị: Sai với hệ thống cưỡng bức. Vòng xung động đi từ thể vân bụng (nhân nằm) → đồi thị → PFC; còn vòng cưỡng bức đi từ THỂ VÂN LƯNG → đồi thị → OFC. Sẽ đúng nếu đề hỏi vòng xung động.\n- D. Không có sự chuyển dịch vòng nối thần kinh: Sai hoàn toàn vì bản chất của nghiện mạn tính là sự chuyển đổi kiểm soát từ vòng thể vân bụng (xung động) sang vòng thể vân lưng (thói quen cưỡng bức).",
       "is_trap": true,
       "trap_note": "Đính chính lỗi gõ 'DNT' thành 'DAT' (Dopamine Transporter - chất vận chuyển tái thu hồi dopamine) như chú thích sửa màu xanh của SVTN. Xác nhận đáp án bôi màu C là ĐÚNG theo bài giảng Vòng tưởng thưởng, xung động, cưỡng bức (ĐHYHN)."
     },
@@ -5425,15 +5527,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 293 (Phần V). [Phần 1 - Câu 45] Câu 45: cần làm xét nghiệm gì đầu tiên vs BN?",
+      "q": "Câu 293 (Phần V). [Phần 1 - Câu 45] Tình huống (Câu 45–46): Một cặp vợ chồng đến khám vì con nhỏ có biểu hiện nghi ngờ mắc hội chứng Down kèm rối loạn tâm thần.\nCâu 45: Cần chỉ định xét nghiệm nào đầu tiên để chẩn đoán xác định cho bệnh nhi?",
       "options": [
         "A. Xét nghiệm tổng phân tích tế bào máu",
-        "B. Làm NST đồ"
+        "B. Lập công thức nhiễm sắc thể (làm NST đồ / Karyotype)",
+        "C. Chụp cắt lớp vi tính (CLVT) sọ não",
+        "D. Định lượng sinh hóa máu thường quy"
       ],
       "correct_idx": 1,
-      "ans": "B. Làm NST đồ",
+      "ans": "B. Lập công thức nhiễm sắc thể (làm NST đồ / Karyotype)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Hội chứng Down là bệnh lý bất thường nhiễm sắc thể (thừa 1 NST số 21: thể ba 21 tự do, thể chuyển đoạn Robertsonian hoặc thể khảm). Do đó, xét nghiệm chẩn đoán xác định ĐẦU TIÊN và bắt buộc...",
-      "exp": "Hội chứng Down là bệnh lý bất thường nhiễm sắc thể (thừa 1 NST số 21: thể ba 21 tự do, thể chuyển đoạn Robertsonian hoặc thể khảm). Do đó, xét nghiệm chẩn đoán xác định ĐẦU TIÊN và bắt buộc đối với trẻ có kiểu hình nghi ngờ hội chứng Down là LẬP CÔNG THỨC NHIỄM SẮC THỂ (NST đồ / Karyotype) từ tế bào lympho máu ngoại vi. Xét nghiệm này không chỉ khẳng định chẩn đoán mà còn phân biệt được thể ba 21 tự do với thể chuyển đoạn để tư vấn di truyền chính xác cho bố mẹ.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm tổng phân tích tế bào máu: Không chẩn đoán được bất thường nhiễm sắc thể gây hội chứng Down (chỉ dùng đánh giá bệnh lý huyết học kèm theo như nguy cơ bạch cầu cấp ở trẻ Down).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu B của SVTN là ĐÚNG theo giáo trình Di truyền Y học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Hội chứng Down là bệnh lý bất thường nhiễm sắc thể (thừa 1 NST số 21: thể ba 21 tự do ~95%, thể chuyển đoạn Robertsonian ~3–4% hoặc thể khảm ~1–2%). Do đó, xét nghiệm chẩn đoán xác định ĐẦU TIÊN và là tiêu chuẩn vàng bắt buộc là LẬP CÔNG THỨC NHIỄM SẮC THỂ (NST đồ / Karyotype) từ tế bào lympho máu ngoại vi. Xét nghiệm này vừa khẳng định chẩn đoán vừa phân biệt thể ba 21 tự do với thể chuyển đoạn để tư vấn di truyền cho bố mẹ.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm tổng phân tích tế bào máu: Sai. Không chẩn đoán được bất thường NST (chỉ dùng tầm soát biến chứng huyết học như bệnh bạch cầu cấp ở trẻ Down).\n- C. Chụp cắt lớp vi tính (CLVT) sọ não: Sai. Không chẩn đoán được hội chứng Down và gây nhiễm xạ không cần thiết cho trẻ nhỏ. Sẽ đúng khi nghi ngờ xuất huyết nội sọ hay chấn thương sọ não.\n- D. Định lượng sinh hóa máu thường quy: Sai. Không xác định được bất thường NST ở trẻ sau sinh (xét nghiệm sinh hóa máu mẹ như Double/Triple test chỉ dùng sàng lọc trước sinh)."
     },
     {
       "id": "q_294",
@@ -5441,16 +5545,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 294 (Phần V). [Phần 1 - Câu 46] Câu 46: sau khi làm xn thấy do RL chuyển đoạn 21-14? gia đình này muốn sinh thêm đứa\ncon nữa thì làm gì?",
+      "q": "Câu 294 (Phần V). [Phần 1 - Câu 46] Câu 46: Sau khi làm NST đồ thấy trẻ mắc hội chứng Down do chuyển đoạn t(14;21), gia đình muốn sinh thêm con thì tư vấn phù hợp nhất trong các lựa chọn sau là:",
       "options": [
-        "A. Xn NST 3 đời",
-        "B. Cần lên kế hoạch và sàng lọc trước sinh cho lần sau",
-        "C. Giải trình tự gen cho cả 2 vợ chồng"
+        "A. Xét nghiệm NST đồ ngay cho cả 3 đời trong dòng họ",
+        "B. Cần lên kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh cho lần sau (sau khi kiểm tra NST đồ bố mẹ)",
+        "C. Giải trình tự gen cho cả 2 vợ chồng",
+        "D. Tuyệt đối không được sinh thêm con vì nguy cơ tái phát là 100%"
       ],
       "correct_idx": 1,
-      "ans": "B. Cần lên kế hoạch và sàng lọc trước sinh cho lần sau",
+      "ans": "B. Cần lên kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh cho lần sau (sau khi kiểm tra NST đồ bố mẹ)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Khi trẻ mắc hội chứng Down thể chuyển đoạn Robertsonian t(14;21), khoảng 25–50% trường hợp là di truyền từ bố hoặc mẹ là NGƯỜI LÀNH MANG CHUYỂN ĐOẠN CÂN BẰNG (45,XX hoặc 45,XY, der(14;21)),...",
-      "exp": "Khi trẻ mắc hội chứng Down thể chuyển đoạn Robertsonian t(14;21), khoảng 25–50% trường hợp là di truyền từ bố hoặc mẹ là NGƯỜI LÀNH MANG CHUYỂN ĐOẠN CÂN BẰNG (45,XX hoặc 45,XY, der(14;21)), làm tăng rất cao nguy cơ sinh con mắc Down ở các lần mang thai sau (khoảng 10–15% nếu mẹ mang, 2–5% nếu bố mang).\n- Về mặt kỹ thuật di truyền: Phải làm NST ĐỒ (Karyotype) cho cả 2 vợ chồng — KHÔNG dùng giải trình tự gen (sequencing) vì giải trình tự gen đọc trình tự nucleotide của từng gen đơn lẻ, không phát hiện được chuyển đoạn cân bằng toàn bộ nhánh dài NST.\n- Sau khi đánh giá nguy cơ tái phát từ NST đồ bố mẹ, gia đình cần được tư vấn di truyền, lên kế hoạch sinh sản (có thể chẩn đoán di truyền tiền làm tổ PGT-SR) và thực hiện sàng lọc/chẩn đoán trước sinh (sinh thiết gai rau/chọc ối làm NST đồ thai) ở lần mang thai sau.\n\n• Phân tích các phương án khác:\n- C. Giải trình tự gen cho cả 2 vợ chồng (SVTN khoanh sai): Sai về bản chất xét nghiệm di truyền vì không phát hiện được chuyển đoạn Robertsonian 14;21 (chỉ dùng giải trình tự gen khi trẻ mắc bệnh di truyền đơn gen do đột biến điểm như Rett, Thalassemia, Duchenne...).\n- A. Xét nghiệm NST 3 đời: Không cần thiết làm ngay hàng loạt cả 3 đời; trước tiên chỉ xét nghiệm NST đồ cho 2 vợ chồng, chỉ mở rộng xét nghiệm cho họ hàng (anh chị em ruột của người mang gen) nếu phát hiện bố hoặc mẹ thực sự mang chuyển đoạn cân bằng.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI SAI NGHIÊM TRỌNG CỦA SVTN: SVTN bôi màu C ('Giải trình tự gen cho cả 2 vợ chồng') là SAI HOÀN TOÀN VỀ CHUYÊN MÔN DI TRUYỀN! Down chuyển đoạn 21-14 (chuyển đoạn Robertsonian) là bất thường CẤU TRÚC NHIỄM SẮC THỂ, KHÔNG phát hiện bằng 'giải trình tự gen' (vốn chỉ dùng cho đột biến điểm/đơn gen) mà bắt buộc phải làm XÉT NGHIỆM NST ĐỒ (KARYOTYPE) CHO CẢ 2 VỢ CHỒNG (đối chiếu Review Đội Máu K118 câu 52 và SVTN Phần 2 Mục 41 đều ghi 'Xét nghiệm NST cho 2 vợ chồng'). Do SVTN nhớ nhầm chữ 'NST đồ' thành 'Giải trình tự gen' ở đáp án C: nếu giữ nguyên văn 3 đáp án thì C SAI và B ('Cần lên kế hoạch và sàng lọc trước sinh cho lần sau') là phương án đúng duy nhất; còn nếu phục dựng đúng đề gốc ĐHYHN thì bước đầu tiên là 'Xét nghiệm NST đồ cho cả 2 vợ chồng', tiếp theo mới lập kế hoạch và chẩn đoán trước sinh.\n\n• Ghi chú tài liệu gốc: Bản SVTN có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Khi trẻ mắc hội chứng Down thể chuyển đoạn Robertsonian t(14;21), khoảng 25–50% là di truyền từ bố hoặc mẹ là người lành mang chuyển đoạn cân bằng 45,XX/XY,rob(14;21) (nguy cơ tái phát ~10–15% nếu mẹ mang, ~2–5% nếu bố mang; còn nếu đột biến mới de novo thì nguy cơ thấp ~1%). Vì vậy bước chuẩn là làm NST đồ (Karyotype) cho cả 2 vợ chồng, sau đó lên kế hoạch sinh sản (có thể PGT-SR) và thực hiện sàng lọc/chẩn đoán trước sinh (sinh thiết gai rau/chọc ối làm NST đồ thai) ở lần mang thai sau.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm NST đồ ngay cho cả 3 đời: Sai. Không chỉ định đại trà 3 đời ngay lập tức; trước tiên chỉ làm NST đồ cho 2 vợ chồng, chỉ mở rộng cho họ hàng cùng huyết thống của bên mang chuyển đoạn cân bằng nếu phát hiện dương tính.\n- C. Giải trình tự gen cho cả 2 vợ chồng: Sai kỹ thuật di truyền. Giải trình tự gen phát hiện đột biến điểm đơn gen, KHÔNG phát hiện được chuyển đoạn cân bằng toàn bộ NST t(14;21). Sẽ đúng nếu trẻ mắc bệnh đơn gen (như Rett, Thalassemia, Duchenne).\n- D. Nguy cơ tái phát là 100%: Sai với chuyển đoạn t(14;21) (nguy cơ 100% chỉ xảy ra ở chuyển đoạn đồng nguyên rất hiếm t(21;21) khi bố hoặc mẹ mang chuyển đoạn cân bằng)."
     },
     {
       "id": "q_295",
@@ -5496,14 +5601,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 297 (Phần V). [Phần 2 - Mục 1] Sự khác nhau khi nói thể Golgi với nội suốt cơ.",
       "options": [
-        "A. Tín hiệu từ thể Golgi tác động trực tiếp lên neuron alpha",
-        "B. Tín hiệu từ thể Golgi ức chế chính thể Golgi",
-        "C. Tín hiệu từ suốt cơ ức chế chính suốt cơ D."
+        "A. Tín hiệu từ thể Golgi tác động trực tiếp lên nơron vận động alpha",
+        "B. Tín hiệu từ thể Golgi ức chế chính nhóm cơ mà nó chi phối",
+        "C. Tín hiệu từ suốt cơ ức chế chính nhóm cơ mà nó chi phối",
+        "D. Thể Golgi nằm song song với các sợi cơ ngoại suốt trong bụng cơ"
       ],
       "correct_idx": 1,
-      "ans": "B. Tín hiệu từ thể Golgi ức chế chính thể Golgi",
+      "ans": "B. Tín hiệu từ thể Golgi ức chế chính nhóm cơ mà nó chi phối",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Sự khác biệt chức năng cốt lõi giữa cơ quan gân Golgi và thoi cơ (suốt cơ) theo Sinh lý học ĐHYHN: - Thể Golgi gân nằm nối tiếp với sợi cơ ở vùng gân, khi sức căng cơ tăng quá mức sẽ truyền...",
-      "exp": "Sự khác biệt chức năng cốt lõi giữa cơ quan gân Golgi và thoi cơ (suốt cơ) theo Sinh lý học ĐHYHN:\n- Thể Golgi gân nằm nối tiếp với sợi cơ ở vùng gân, khi sức căng cơ tăng quá mức sẽ truyền xung theo sợi hướng tâm Ib vào tủy sống, qua một NEURON TRUNG GIAN ỨC CHẾ để ức chế neuron vận động alpha -> làm GIÃN (ức chế) chính cơ mà nó chi phối (phản xạ ngược căng cơ, giúp bảo vệ cơ và gân khỏi bị đứt rách).\n- Ngược lại, thoi cơ (suốt cơ) truyền xung theo sợi Ia tạo synap trực tiếp kích thích neuron vận động alpha -> làm CO (kích thích) chính cơ nó chi phối.\n\n• Phân tích các phương án khác:\n- A. Tín hiệu từ thể Golgi tác động trực tiếp lên neuron alpha: SAI (như chú thích đúng của SVTN là phải qua 'Neuron trung gian' ức chế; chỉ thoi cơ mới tạo synap trực tiếp đơn synap lên neuron alpha).\n- C. Tín hiệu từ suốt cơ ức chế chính suốt cơ (cơ nó chi phối): SAI hoàn toàn vì suốt cơ KÍCH THÍCH cơ cùng vận (cơ chứa nó) và chỉ ức chế cơ đối vận.\n\n• Ghi chú hiệu đính:\nXác nhận hướng chọn B của SVTN là ĐÚNG (trùng ISSR K117 Câu 58) nhưng ĐÍNH CHÍNH DIỄN ĐẠT CHÍNH XÁC: SVTN chép nhầm 'ức chế chính thể Golgi' — đúng bản chất sinh lý ĐHYHN là 'Tín hiệu từ thể Golgi ức chế chính CƠ (nhóm cơ) mà nó chi phối' (phản xạ ngược căng cơ).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Theo Sinh lý học ĐHYHN, cơ quan gân Golgi nằm nối tiếp với sợi cơ ở vùng gân; khi sức căng cơ tăng quá mức sẽ truyền xung theo sợi hướng tâm Ib vào tủy sống, qua một NƠRON TRUNG GIAN ỨC CHẾ để ức chế nơron vận động alpha → làm GIÃN (ức chế) chính nhóm cơ mà nó chi phối (phản xạ ngược căng cơ / phản xạ bảo vệ chống đứt rách cơ gân).\n\n• Phân tích các phương án khác:\n- A. Tín hiệu từ thể Golgi tác động trực tiếp lên nơron alpha: Sai vì phải đi qua nơron trung gian ức chế (đa synap). Sẽ đúng nếu đổi thành 'Tín hiệu từ thoi cơ (sợi Ia) tác động trực tiếp lên nơron alpha'.\n- C. Tín hiệu từ suốt cơ ức chế chính nhóm cơ mà nó chi phối: Sai vì suốt cơ (thoi cơ) KÍCH THÍCH chính cơ nó chi phối và chỉ ức chế nhóm cơ đối vận. Sẽ đúng nếu đổi thành 'ức chế nhóm cơ đối vận'.\n- D. Thể Golgi nằm song song với sợi cơ ngoại suốt: Sai vì thể Golgi mắc NỐI TIẾP ở vùng gân; mắc song song trong bụng cơ là đặc điểm của THOI CƠ (suốt cơ).",
       "is_trap": true,
       "trap_note": "Xác nhận hướng chọn B của SVTN là ĐÚNG (trùng ISSR K117 Câu 58) nhưng ĐÍNH CHÍNH DIỄN ĐẠT CHÍNH XÁC: SVTN chép nhầm 'ức chế chính thể Golgi' — đúng bản chất sinh lý ĐHYHN là 'Tín hiệu từ thể Golgi ức chế chính CƠ (nhóm cơ) mà nó chi phối' (phản xạ ngược căng cơ)."
     },
@@ -5516,13 +5622,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 298 (Phần V). [Phần 2 - Mục 2] Thuốc Donepezil:",
       "options": [
         "A. Ức chế enzym acetylcholinesterase",
-        "B. Chất chủ vận (hoặc đối kháng) của Nicotinic receptor",
-        "C. Chất chủ vận (hoặc đối kháng) của Muscarinic receptor D."
+        "B. Chất chủ vận hoặc đối kháng trực tiếp thụ thể Nicotinic",
+        "C. Chất chủ vận hoặc đối kháng trực tiếp thụ thể Muscarinic",
+        "D. Đối kháng thụ thể NMDA của Glutamat"
       ],
       "correct_idx": 0,
       "ans": "A. Ức chế enzym acetylcholinesterase",
       "hint": "Gợi ý (Dược lý Thần kinh): Donepezil là thuốc điều trị bệnh Alzheimer thuộc nhóm ức chế chọn lọc, có hồi phục enzym acetylcholinesterase (AChE) tại hệ thần kinh trung ương. Bằng cách ngăn cản AChE thủy phân...",
-      "exp": "Donepezil là thuốc điều trị bệnh Alzheimer thuộc nhóm ức chế chọn lọc, có hồi phục enzym acetylcholinesterase (AChE) tại hệ thần kinh trung ương. Bằng cách ngăn cản AChE thủy phân Acetylcholin thành cholin và acetat, Donepezil làm tăng nồng độ và kéo dài thời gian tác dụng của Acetylcholin tại khe synap, giúp cải thiện trí nhớ và chức năng nhận thức.\n\n• Phân tích các phương án khác:\n- B. Chất chủ vận/đối kháng thụ thể Nicotinic và C. Chất chủ vận/đối kháng thụ thể Muscarinic: Đều SAI vì Donepezil không gắn trực tiếp lên thụ thể ACh ở màng sau synap mà tác động gián tiếp thông qua ức chế enzym phân hủy ACh (thuốc cường cholinergic gián tiếp).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG theo giáo trình Dược lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Donepezil là thuốc điều trị bệnh Alzheimer thuộc nhóm ức chế chọn lọc, có hồi phục enzym acetylcholinesterase (AChE) tại hệ thần kinh trung ương. Nhờ ngăn cản AChE thủy phân Acetylcholine thành cholin và acetat, Donepezil làm tăng nồng độ và kéo dài thời gian tác dụng của ACh tại khe synap, cải thiện trí nhớ và nhận thức.\n\n• Phân tích các phương án khác:\n- B. Chất chủ vận/đối kháng thụ thể Nicotinic và C. Chất chủ vận/đối kháng thụ thể Muscarinic: Đều sai vì Donepezil không gắn trực tiếp lên thụ thể ACh ở màng sau synap mà là thuốc cường cholinergic gián tiếp qua ức chế enzym AChE (chủ vận trực tiếp thụ thể M là Pilocarpine, đối kháng M là Atropine).\n- D. Đối kháng thụ thể NMDA của Glutamat: Sai với Donepezil; đây là cơ chế của Memantine trong điều trị Alzheimer trung bình đến nặng."
     },
     {
       "id": "q_299",
@@ -5530,15 +5637,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 299 (Phần V). [Phần 2 - Mục 3] Thuốc Alzheimer td theo cơ thế tăng Ach",
+      "q": "Câu 299 (Phần V). [Phần 2 - Mục 3] Nhóm thuốc điều trị triệu chứng nền tảng trong bệnh Alzheimer (Donepezil, Rivastigmine, Galantamine) tác dụng theo cơ chế chính nào sau đây?",
       "options": [
-        "A. Đúng",
-        "B. Sai"
+        "A. Tăng nồng độ Acetylcholine (ACh) tại khe synap do ức chế AChE",
+        "B. Tăng nồng độ Glutamat tại khe synap",
+        "C. Tăng giải phóng Dopamine tại thể vân",
+        "D. Tăng cường ức chế GABA qua thụ thể GABA-A"
       ],
       "correct_idx": 0,
-      "ans": "A. Đúng",
+      "ans": "A. Tăng nồng độ Acetylcholine (ACh) tại khe synap do ức chế AChE",
       "hint": "Gợi ý (Dược lý Thần kinh): Trong bệnh Alzheimer, tổn thương thoái hóa nổi bật nhất là sự mất các nơron cholinergic ở hệ viền và vỏ não. Do đó, chiến lược dược lý kinh điển và chủ lực hiện nay là tăng cường dẫn truyền...",
-      "exp": "Trong bệnh Alzheimer, tổn thương thoái hóa nổi bật nhất là sự mất các nơron cholinergic ở hệ viền và vỏ não. Do đó, chiến lược dược lý kinh điển và chủ lực hiện nay là tăng cường dẫn truyền cholinergic bằng các thuốc ức chế acetylcholinesterase (Donepezil, Rivastigmine, Galantamine). Ngoài ra, trong bài giảng Dược lý ĐHYHN còn đề cập thuốc đối kháng thụ thể NMDA của Glutamat (Memantine) dùng ở giai đoạn trung bình - nặng để giảm độc tính thần kinh do kích thích quá mức.\n\n• Phân tích các phương án khác:\n- Không nhầm lẫn với cơ chế 'tăng Glutamat' (sai vì Glutamat dư thừa gây độc tế bào thần kinh) hay 'tăng Dopamine' (là cơ chế thuốc điều trị bệnh Parkinson như Levodopa, không phải Alzheimer).\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú ôn tập (trùng Phần 1 - Câu 9). Xác nhận nội dung đúng và chuẩn hóa bổ sung đầy đủ các nhóm thuốc điều trị Alzheimer theo Dược lý ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trong bệnh Alzheimer, tổn thương thoái hóa nổi bật nhất là mất các nơron cholinergic ở hệ viền và vỏ não. Chiến lược dược lý chủ lực hiện nay là tăng cường dẫn truyền cholinergic bằng các thuốc ức chế enzym acetylcholinesterase (Donepezil, Rivastigmine, Galantamine) nhằm làm tăng nồng độ Acetylcholine tại khe synap.\n\n• Phân tích các phương án khác:\n- B. Tăng nồng độ Glutamat tại khe synap: Sai hoàn toàn vì Glutamat dư thừa gây độc tế bào thần kinh do kích thích quá mức (excitotoxicity); thuốc Alzheimer nhóm còn lại (Memantine) tác dụng bằng cách ĐỐI KHÁNG thụ thể NMDA của Glutamat.\n- C. Tăng giải phóng Dopamine tại thể vân: Sai. Đây là cơ chế điều trị bệnh Parkinson (Levodopa, Amantadine...), không phải bệnh Alzheimer.\n- D. Tăng cường ức chế GABA qua thụ thể GABA-A: Sai. Là cơ chế thuốc an thần gây ngủ/chống động kinh (Benzodiazepine, Barbiturate), không dùng để cải thiện nhận thức trong Alzheimer."
     },
     {
       "id": "q_300",
@@ -5546,15 +5655,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 300 (Phần V). [Phần 2 - Mục 4] Cơ chế td của thuốc chống trầm cảm (ức chế thoái hoá\nNoradrenalin và Serotonin)",
+      "q": "Câu 300 (Phần V). [Phần 2 - Mục 4] Cơ chế dược lý chung của các thuốc chống trầm cảm kinh điển và hiện đại (SSRI, SNRI, TCA, MAOI) là:",
       "options": [
-        "A. Cơ chế chung của thuốc chống trầm cảm là làm TĂNG nồng độ Noradrenalin (NE) và/hoặc Serotonin (5-HT) tại khe synap thông qua: (1) Ức chế tái thu hồi tại màng trước synap (đa số...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Làm tăng nồng độ Noradrenalin (NE) và/hoặc Serotonin (5-HT) tại khe synap (qua ức chế tái thu hồi hoặc ức chế thoái hóa MAO-A)",
+        "B. Ức chế enzym MAO-B làm giảm thoái hóa chọn lọc Dopamine tại thể vân",
+        "C. Phong bế mạnh thụ thể Dopamine D2 tại con đường trung não - hệ viền",
+        "D. Ức chế enzym Acetylcholinesterase làm tăng Acetylcholine tại vỏ não"
       ],
       "correct_idx": 0,
-      "ans": "A. Cơ chế chung của thuốc chống trầm cảm là làm TĂNG nồng độ Noradrenalin (NE) và/hoặc Serotonin (5-HT) tại khe synap thông qua: (1) Ức chế tái thu hồi tại màng trước synap (đa số...",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Dược lý nhóm thuốc hướng thần ĐHYHN, các nhóm thuốc chống trầm cảm chính gồm: 1. Nhóm SSRI (Fluoxetine, Sertraline, Paroxetine, Citalopram, Escitalopram): ức chế tái thu hồi...",
-      "exp": "Theo bài giảng Dược lý nhóm thuốc hướng thần ĐHYHN, các nhóm thuốc chống trầm cảm chính gồm:\n1. Nhóm SSRI (Fluoxetine, Sertraline, Paroxetine, Citalopram, Escitalopram): ức chế tái thu hồi chọn lọc 5-HT.\n2. Nhóm SNRI (Venlafaxine, Duloxetine) và TCA (Amitriptyline, Imipramine, Clomipramine): ức chế tái thu hồi cả NE và 5-HT.\n3. Nhóm MAOI (ức chế MAO-A như Moclobemide, hoặc không chọn lọc như Phenelzine): ức chế thoái hóa NE và 5-HT.\nCần nắm vững cả hai cơ chế 'ức chế tái thu hồi' và 'ức chế thoái hóa' để không bị bẫy câu hỏi trắc nghiệm.\n\n• Phân tích các phương án khác:\n- Lưu ý phân biệt: Ức chế MAO-B (Selegiline, Rasagiline) làm giảm thoái hóa Dopamine -> dùng điều trị bệnh PARKINSON, không dùng để chống trầm cảm (khác với ức chế MAO-A).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & BỔ SUNG QUAN TRỌNG (trùng Phần 1 - Câu 10): Ghi chú SVTN chỉ nêu '(ức chế thoái hóa Noradrenalin và Serotonin)' — đây CHỈ là cơ chế của nhóm MAOI (ức chế MAO-A), KHÔNG đại diện cho đa số thuốc chống trầm cảm hiện nay (SSRI, SNRI, TCA hoạt động bằng cơ chế ỨC CHẾ TÁI THU HỒI NE và/hoặc 5-HT).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "ans": "A. Làm tăng nồng độ Noradrenalin (NE) và/hoặc Serotonin (5-HT) tại khe synap (qua ức chế tái thu hồi hoặc ức chế thoái hóa MAO-A)",
+      "hint": "Liên hệ giả thuyết monoamin (NE, 5-HT) và phân biệt ức chế MAO-A với MAO-B.",
+      "exp": "Theo bài giảng Dược lý nhóm thuốc hướng thần ĐHYHN, các nhóm thuốc chống trầm cảm đều hướng tới tăng nồng độ các monoamin (Noradrenalin và/hoặc Serotonin) tại khe synap trung ương thông qua 2 nhóm cơ chế lớn: (1) Ức chế tái thu hồi tại màng trước synap (chiếm đa số trên lâm sàng: SSRI như Fluoxetine, Sertraline; SNRI như Venlafaxine, Duloxetine; TCA như Amitriptyline, Imipramine); và (2) Ức chế enzym thoái hóa MAO-A (nhóm MAOI như Moclobemide, Phenelzine).\n\n• Phân tích các phương án khác:\n- B. Ức chế enzym MAO-B làm giảm thoái hóa Dopamine: Sai. Đây là cơ chế của Selegiline, Rasagiline dùng trong điều trị bệnh PARKINSON, không phải cơ chế chống trầm cảm chính (chống trầm cảm là ức chế MAO-A).\n- C. Phong bế thụ thể Dopamine D2 tại con đường trung não - hệ viền: Sai. Đây là cơ chế của thuốc chống loạn thần (an thần kinh) điều trị tâm thần phân liệt.\n- D. Ức chế enzym Acetylcholinesterase: Sai. Đây là cơ chế của thuốc điều trị bệnh Alzheimer (Donepezil, Rivastigmine, Galantamine)."
     },
     {
       "id": "q_301",
@@ -5562,15 +5673,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 301 (Phần V). [Phần 2 - Mục 5] Sàng tuyển ( tầm 5 câu gì đó) : độ nhạy, độ đặc hiệu",
+      "q": "Câu 301 (Phần V). [Phần 2 - Mục 5] Trong Dịch tễ học sàng tuyển phát hiện sớm bệnh (bảng 2×2: a = dương tính thật, b = dương tính giả, c = âm tính giả, d = âm tính thật), phát biểu nào sau đây ĐÚNG về Độ nhạy (Se) và Độ đặc hiệu (Sp)?",
       "options": [
-        "A. Độ nhạy (Se) = a / (a + c) = khả năng phát hiện đúng người CÓ bệnh; Độ đặc hiệu (Sp) = d / (b + d) = khả năng loại trừ đúng người KHÔNG bệnh. Trong sàng tuyển cộng đồng ban đầu...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Độ nhạy Se = a/(a+c) là khả năng phát hiện đúng người CÓ bệnh; Độ đặc hiệu Sp = d/(b+d) là khả năng loại trừ đúng người KHÔNG bệnh",
+        "B. Độ nhạy Se = a/(a+b) phụ thuộc chặt chẽ vào tỷ lệ hiện mắc (prevalence) của bệnh trong cộng đồng",
+        "C. Độ đặc hiệu Sp = d/(c+d) phản ánh tỷ lệ người thực sự không mắc bệnh trong số những người có test âm tính",
+        "D. Xét nghiệm sàng tuyển ban đầu trong cộng đồng cần ưu tiên độ đặc hiệu cực cao và chấp nhận bỏ sót nhiều ca âm tính giả"
       ],
       "correct_idx": 0,
-      "ans": "A. Độ nhạy (Se) = a / (a + c) = khả năng phát hiện đúng người CÓ bệnh; Độ đặc hiệu (Sp) = d / (b + d) = khả năng loại trừ đúng người KHÔNG bệnh. Trong sàng tuyển cộng đồng ban đầu...",
-      "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Dịch tễ học ĐHYHN (bài Sàng tuyển phát hiện sớm bệnh): - Bảng 2x2: a = Dương tính thật (TP), b = Dương tính giả (FP), c = Âm tính giả (FN), d = Âm tính thật (TN). - Độ nhạy...",
-      "exp": "Theo giáo trình Dịch tễ học ĐHYHN (bài Sàng tuyển phát hiện sớm bệnh):\n- Bảng 2x2: a = Dương tính thật (TP), b = Dương tính giả (FP), c = Âm tính giả (FN), d = Âm tính thật (TN).\n- Độ nhạy (Sensitivity, Se) = a / (a + c): Tỷ lệ người có kết quả xét nghiệm dương tính trong số những người THỰC SỰ CÓ BỆNH. Độ nhạy cao giúp giảm thiểu âm tính giả (c thấp -> không bỏ sót bệnh), là tiêu chuẩn ưu tiên cho xét nghiệm SÀNG TUYỂN ban đầu.\n- Độ đặc hiệu (Specificity, Sp) = d / (b + d): Tỷ lệ người có kết quả xét nghiệm âm tính trong số những người THỰC SỰ KHÔNG BỆNH. Độ đặc hiệu cao giúp giảm dương tính giả (b thấp), là tiêu chuẩn ưu tiên cho xét nghiệm CHẨN ĐOÁN XÁC ĐỊNH.\n- Lưu ý: Se và Sp là đặc tính cố định của test, KHÔNG phụ thuộc vào tỷ lệ hiện mắc (prevalence), trong khi Giá trị dự báo dương tính (PPV) và âm tính (NPV) phụ thuộc vào tỷ lệ hiện mắc.\n\n• Phân tích các phương án khác:\n- Dương tính giả (b): Người KHÔNG mắc bệnh nhưng test sàng tuyển cho kết quả dương tính.\n- Âm tính giả (c): Người CÓ mắc bệnh nhưng test sàng tuyển cho kết quả âm tính (nguy hiểm nhất trong sàng tuyển vì bỏ sót bệnh nhân).\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú ôn tập chủ đề Dịch tễ học (Sàng tuyển). Hệ thống hóa đầy đủ công thức và nguyên tắc chuẩn Dịch tễ học ĐHYHN về Độ nhạy (Sensitivity) và Độ đặc hiệu (Specificity).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "ans": "A. Độ nhạy Se = a/(a+c) là khả năng phát hiện đúng người CÓ bệnh; Độ đặc hiệu Sp = d/(b+d) là khả năng loại trừ đúng người KHÔNG bệnh",
+      "hint": "Nhớ công thức theo cột của bảng 2×2 (Se = a/(a+c), Sp = d/(b+d)) và phân biệt với giá trị dự báo theo hàng (PPV, NPV).",
+      "exp": "Theo giáo trình Dịch tễ học ĐHYHN (bài Sàng tuyển phát hiện sớm bệnh), trong bảng 2×2:\n- Độ nhạy (Sensitivity, Se) = a / (a + c): Tỷ lệ người có kết quả test dương tính trong số những người THỰC SỰ CÓ BỆNH. Độ nhạy cao giúp giảm thiểu âm tính giả (c thấp → không bỏ sót bệnh), nên được ưu tiên cho test SÀNG TUYỂN ban đầu.\n- Độ đặc hiệu (Specificity, Sp) = d / (b + d): Tỷ lệ người có kết quả test âm tính trong số những người THỰC SỰ KHÔNG BỆNH. Độ đặc hiệu cao giúp giảm dương tính giả (b thấp), nên được ưu tiên cho test CHẨN ĐOÁN XÁC ĐỊNH.\n- Cả Se và Sp là đặc tính cố định của test, KHÔNG phụ thuộc tỷ lệ hiện mắc.\n\n• Phân tích các phương án khác:\n- B. a/(a+b) phụ thuộc tỷ lệ hiện mắc: Sai tên chỉ số. Công thức a/(a+b) là GIÁ TRỊ DỰ BÁO DƯƠNG TÍNH (PPV), không phải độ nhạy. Sẽ đúng nếu đổi 'Độ nhạy Se' thành 'Giá trị dự báo dương tính (PPV)'.\n- C. d/(c+d): Sai tên chỉ số. Công thức d/(c+d) là GIÁ TRỊ DỰ BÁO ÂM TÍNH (NPV), không phải độ đặc hiệu. Sẽ đúng nếu đổi 'Độ đặc hiệu Sp' thành 'Giá trị dự báo âm tính (NPV)'.\n- D. Sàng tuyển ban đầu ưu tiên độ đặc hiệu cao, chấp nhận nhiều âm tính giả: Sai nguyên tắc sàng tuyển. Sàng tuyển ban đầu phải ưu tiên ĐỘ NHẠY cao để không bỏ sót bệnh nhân (âm tính giả là sai lầm nguy hiểm nhất trong sàng tuyển)."
     },
     {
       "id": "q_302",
@@ -5578,15 +5691,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 302 (Phần V). [Phần 2 - Mục 6] Sán lá phổi đi vào cơ thể theo đường nào",
+      "q": "Câu 302 (Phần V). [Phần 2 - Mục 6] Sán lá phổi (Paragonimus westermani) xâm nhập vào cơ thể người theo đường nào sau đây?",
       "options": [
-        "A. Đường tiêu hóa (ăn cua, tôm nước ngọt nấu chưa chín có chứa nang ấu trùng metacercaria).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đường tiêu hóa (ăn cua, tôm nước ngọt nấu chưa chín có chứa nang ấu trùng)",
+        "B. Đường hô hấp (hít phải bào tử hoặc trứng sán trong không khí)",
+        "C. Đường qua da (ấu trùng xuyên trực tiếp qua da khi lội nước)",
+        "D. Đường máu (qua vết đốt của muỗi truyền bệnh)"
       ],
       "correct_idx": 0,
-      "ans": "A. Đường tiêu hóa (ăn cua, tôm nước ngọt nấu chưa chín có chứa nang ấu trùng metacercaria).",
+      "ans": "A. Đường tiêu hóa (ăn cua, tôm nước ngọt nấu chưa chín có chứa nang ấu trùng)",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Sán lá phổi (Paragonimus westermani) có chu kỳ phát triển qua 2 vật chủ trung gian: ốc (vật chủ trung gian 1) và cua/tôm nước ngọt (vật chủ trung gian 2 chứa nang ấu trùng). Người bị nhiễm...",
-      "exp": "Sán lá phổi (Paragonimus westermani) có chu kỳ phát triển qua 2 vật chủ trung gian: ốc (vật chủ trung gian 1) và cua/tôm nước ngọt (vật chủ trung gian 2 chứa nang ấu trùng). Người bị nhiễm qua ĐƯỜNG TIÊU HÓA khi ăn cua, tôm nướng chưa chín kỹ, gỏi cua hoặc uống nước ép cua sống.\n\n• Phân tích các phương án khác:\n- Đường hô hấp: Sai (dù sán ký sinh ở phổi gây ho ra máu).\n- Đường qua da: Sai (đó là đường vào của giun móc, giun lươn ruột, sán máng).\n\n• Ghi chú hiệu đính:\nMục dạng câu hỏi ngắn (trùng Phần 1 - Câu 13). Xác nhận đáp án chuẩn Ký sinh trùng Y học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Sán lá phổi (Paragonimus westermani) có chu kỳ phát triển qua 2 vật chủ trung gian: ốc (VCTG 1) và cua/tôm nước ngọt (VCTG 2 chứa nang ấu trùng metacercaria). Người bị nhiễm qua ĐƯỜNG TIÊU HÓA khi ăn cua, tôm nước ngọt nướng chưa chín kỹ, gỏi cua hoặc uống nước ép cua sống.\n\n• Phân tích các phương án khác:\n- B. Đường hô hấp: Sai dù sán trưởng thành ký sinh ở phổi gây ho ra máu. Đường hít vào phổi là đường xâm nhập của nấm Cryptococcus neoformans hoặc vi khuẩn lao.\n- C. Đường qua da: Sai. Đây là đường xâm nhập của ấu trùng giun móc/mỏ, giun lươn ruột (Strongyloides stercoralis) hoặc ấu trùng đuôi sán máng.\n- D. Đường máu qua vết đốt của muỗi: Sai. Đây là đường lây truyền của ký sinh trùng sốt rét, giun chỉ bạch huyết hoặc virus viêm não Nhật Bản."
     },
     {
       "id": "q_303",
@@ -5594,15 +5709,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 303 (Phần V). [Phần 2 - Mục 7] Bị nhiễm giun lươn khi ăn gì",
+      "q": "Câu 303 (Phần V). [Phần 2 - Mục 7] Trong Module S2.8, người bị nhiễm giun lươn não (Angiostrongylus cantonensis) chủ yếu do ăn thực phẩm nào chưa nấu chín?",
       "options": [
-        "A. Rau sống",
-        "B. Cá chưa nấu chín C."
+        "A. Rau sống thông thường",
+        "B. Cá nước ngọt chưa nấu chín",
+        "C. Ốc, ốc sên nấu chưa chín",
+        "D. Thịt bò tái"
       ],
-      "correct_idx": 0,
-      "ans": "A. Rau sống",
+      "correct_idx": 2,
+      "ans": "C. Ốc, ốc sên nấu chưa chín",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Trong Module S2.8 (nhiễm trùng thần kinh trung ương), giun lươn gây viêm màng não tăng bạch cầu ái toan là giun lươn não (Angiostrongylus cantonensis). Ốc và ốc sên là vật chủ trung gian...",
-      "exp": "Trong Module S2.8 (nhiễm trùng thần kinh trung ương), giun lươn gây viêm màng não tăng bạch cầu ái toan là giun lươn não (Angiostrongylus cantonensis). Ốc và ốc sên là vật chủ trung gian chính chứa ấu trùng L3 gây bệnh. Người nhiễm do ăn ốc/ốc sên nấu chưa chín (hoặc ăn rau sống dính dịch nhầy của ốc, tôm/cua/ếch chưa chín).\n\n• Phân tích các phương án khác:\n- A. Rau sống: Chỉ lây giun lươn não nếu rau sống bị dính chất nhầy của ốc chứa ấu trùng L3 (rau thủy sinh là nguồn lây điển hình của sán lá gan lớn).\n- B. Cá chưa nấu chín: Nguồn lây điển hình của sán lá gan nhỏ (Clonorchis sinensis), không phải vật chủ trung gian chính của giun lươn não.\n\n• Ghi chú hiệu đính:\nPhục dựng phương án C bị thiếu là 'C. Ốc' (đối chiếu Phần 1 - Câu 14). Làm rõ nguồn lây chính của giun lươn não (Angiostrongylus cantonensis) trong Module S2.8 là ỐC/ỐC SÊN (và có thể lây qua rau sống nhiễm chất nhầy ốc).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trong Module S2.8 (nhiễm trùng thần kinh trung ương), giun lươn gây viêm màng não tăng bạch cầu ái toan là giun lươn não / giun mạch chuột (Angiostrongylus cantonensis). Ốc và ốc sên là vật chủ trung gian bắt buộc chứa ấu trùng L3 gây nhiễm; người mắc bệnh chủ yếu do ăn ốc, ốc sên nấu chưa chín.\n\n• Phân tích các phương án khác:\n- A. Rau sống thông thường: Chỉ là nguồn lây gián tiếp nếu rau dính dịch nhầy của ốc chứa ấu trùng L3. Rau sống thủy sinh (rau ngổ, cải xoong) là nguồn lây điển hình của sán lá gan lớn (Fasciola spp.).\n- B. Cá nước ngọt chưa nấu chín: Sai. Gỏi cá nước ngọt là nguồn lây kinh điển của sán lá gan nhỏ (Clonorchis sinensis) và sán lá ruột nhỏ.\n- D. Thịt bò tái: Sai. Là nguồn lây của sán dây bò (Taenia saginata), không phải A. cantonensis."
     },
     {
       "id": "q_304",
@@ -5610,15 +5727,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 304 (Phần V). [Phần 2 - Mục 8] Độc tố của S.Pneumoniae -> vỏ",
+      "q": "Câu 304 (Phần V). [Phần 2 - Mục 8] Yếu tố độc lực quan trọng nhất giúp Streptococcus pneumoniae chống lại hiện tượng thực bào là:",
       "options": [
-        "A. Vỏ polysaccharide (yếu tố độc lực quan trọng nhất của S. pneumoniae).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Vỏ polysaccharide",
+        "B. Độc tố pneumolysin",
+        "C. Nội độc tố lipopolysaccharide (LPS)",
+        "D. Enzym coagulase"
       ],
       "correct_idx": 0,
-      "ans": "A. Vỏ polysaccharide (yếu tố độc lực quan trọng nhất của S. pneumoniae).",
+      "ans": "A. Vỏ polysaccharide",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Vỏ polysaccharide bao quanh phế cầu khuẩn (Streptococcus pneumoniae) giúp vi khuẩn chống lại hiện tượng thực bào của bạch cầu đa nhân trung tính và đại thực bào, đồng thời là kháng nguyên...",
-      "exp": "Vỏ polysaccharide bao quanh phế cầu khuẩn (Streptococcus pneumoniae) giúp vi khuẩn chống lại hiện tượng thực bào của bạch cầu đa nhân trung tính và đại thực bào, đồng thời là kháng nguyên quyết định týp huyết thanh và là thành phần chế tạo vắc-xin phòng phế cầu.\n\n• Phân tích các phương án khác:\n- Pneumolysin: Là độc tố tan máu/đục thủng màng tế bào (cytolysin), đóng vai trò yếu tố độc lực phụ trợ gây tổn thương tế bào và phản ứng viêm; chỉ chọn nếu đề hỏi cụ thể 'độc tố đục thủng màng'.\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 11. Xác nhận 'Vỏ' là yếu tố độc lực quan trọng nhất của Streptococcus pneumoniae, đồng thời đính chính thuật ngữ: vỏ là yếu tố độc lực (chống thực bào), còn ngoại độc tố đục thủng màng tế bào là pneumolysin.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Vỏ polysaccharide bao quanh phế cầu khuẩn (Streptococcus pneumoniae) là yếu tố độc lực quan trọng nhất, giúp vi khuẩn chống lại hiện tượng thực bào của bạch cầu đa nhân trung tính và đại thực bào, đồng thời là kháng nguyên quyết định týp huyết thanh và là thành phần chế tạo vắc-xin phòng phế cầu.\n\n• Phân tích các phương án khác:\n- B. Độc tố pneumolysin: Sai với vai trò chống thực bào chính. Pneumolysin là độc tố đục thủng màng tế bào (cytolysin) gây tan máu và phản ứng viêm; sẽ đúng nếu hỏi 'độc tố tan bào/đục thủng màng của phế cầu'.\n- C. Nội độc tố LPS: Sai vì phế cầu là cầu khuẩn Gram dương, không có LPS (LPS đặc trưng cho vi khuẩn Gram âm như não mô cầu, E. coli).\n- D. Enzym coagulase: Sai vì đây là yếu tố độc lực đặc trưng của tụ cầu vàng (Staphylococcus aureus) giúp làm đông huyết tương, không có ở phế cầu.",
       "is_trap": true,
       "trap_note": "Trùng Phần 1 - Câu 11. Xác nhận 'Vỏ' là yếu tố độc lực quan trọng nhất của Streptococcus pneumoniae, đồng thời đính chính thuật ngữ: vỏ là yếu tố độc lực (chống thực bào), còn ngoại độc tố đục thủng màng tế bào là pneumolysin."
     },
@@ -5628,14 +5747,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 305 (Phần V). [Phần 2 - Mục 9] Bệnh MS k làm tổn thương dây tk ở đâu",
+      "q": "Câu 305 (Phần V). [Phần 2 - Mục 9] Bệnh đa xơ cứng rải rác (MS) KHÔNG làm tổn thương cấu trúc nào sau đây?",
       "options": [
-        "A. Não.",
-        "B. Cơ.",
-        "C. Tủy sống. D.Mắt"
+        "A. Não",
+        "B. Cơ",
+        "C. Tủy sống",
+        "D. Mắt (dây thần kinh thị giác)"
       ],
       "correct_idx": 1,
-      "ans": "B. Cơ.",
+      "ans": "B. Cơ",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Đa xơ cứng rải rác (MS) là bệnh tự miễn khử myelin chỉ xảy ra ở HỆ THẦN KINH TRUNG ƯƠNG (nơi tế bào ít nhánh tạo myelin): chất trắng não, tủy sống và dây thần kinh thị giác (mắt). Bệnh không...",
       "exp": "Đa xơ cứng rải rác (MS) là bệnh tự miễn khử myelin chỉ xảy ra ở HỆ THẦN KINH TRUNG ƯƠNG (nơi tế bào ít nhánh tạo myelin): chất trắng não, tủy sống và dây thần kinh thị giác (mắt). Bệnh không gây tổn thương trực tiếp dây thần kinh ngoại biên hay cơ vân.\n\n• Phân tích các phương án khác:\n- A. Não, C. Tủy sống, D. Mắt (dây TK thị giác): Đều là các vị trí tổn thương kinh điển trong bệnh MS.\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 15. Xác nhận đáp án ĐÚNG là B. Cơ.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -5645,15 +5765,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 306 (Phần V). [Phần 2 - Mục 10] CĐHA cho hình và hỏi vị trí mũi tên chỉ là gì (có hình\nMRI não, tĩnh mạch số hoá xoá nền, ct tủy sống, ct não)",
+      "q": "Câu 306 (Phần V). [Phần 2 - Mục 10] Trong Chẩn đoán hình ảnh thần kinh - cột sống, nhận định nào sau đây ĐÚNG khi phân biệt đặc điểm hình ảnh học và các mốc giải phẫu kinh điển?",
       "options": [
-        "A. Các mốc giải phẫu hình ảnh trọng tâm: (1) MRI cột sống: đĩa đệm, thân đốt sống, ống sống/rễ TK; (2) MRA đa giác Willis: ĐM não giữa (M1), ĐM não trước, ĐM não sau; (3) MRV/CTV...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. MRI mô tả bằng độ tăng/giảm TÍN HIỆU (dịch não tủy trắng sáng trên T2W); trên MRI cắt ngang qua nhân nền, nhân bèo nằm phía ngoài bao trong",
+        "B. MRI mô tả bằng độ tăng/giảm TỶ TRỌNG đo theo đơn vị Hounsfield (HU), còn CLVT mô tả bằng TÍN HIỆU",
+        "C. Trên phim dựng hình tĩnh mạch não nhìn nghiêng, xoang thẳng chạy sát vòm sọ ngoài cùng dọc bờ trên liềm đại não",
+        "D. Trên MRA đa giác Willis, động mạch não trước chạy ngang ra ngoài vào rãnh Sylvius còn động mạch não giữa chạy vào khe gian bán cầu"
       ],
       "correct_idx": 0,
-      "ans": "A. Các mốc giải phẫu hình ảnh trọng tâm: (1) MRI cột sống: đĩa đệm, thân đốt sống, ống sống/rễ TK; (2) MRA đa giác Willis: ĐM não giữa (M1), ĐM não trước, ĐM não sau; (3) MRV/CTV...",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trong Module S2.8 ĐHYHN, phần Chẩn đoán hình ảnh thường gắn mũi tên chỉ trực tiếp vào các mốc giải phẫu kinh điển: - MRI cột sống Sagittal T2W: Thân đốt sống (khối vuông tín hiệu trung gian),...",
-      "exp": "Trong Module S2.8 ĐHYHN, phần Chẩn đoán hình ảnh thường gắn mũi tên chỉ trực tiếp vào các mốc giải phẫu kinh điển:\n- MRI cột sống Sagittal T2W: Thân đốt sống (khối vuông tín hiệu trung gian), Đĩa đệm (khe sáng giữa 2 đốt sống), Dịch não tủy trong ống sống (dải trắng sáng phía sau thân đốt sống).\n- MRA đa giác Willis: ĐM não giữa chạy ngang ra ngoài (nhánh lớn nhất); ĐM não trước chạy thẳng ra trước vào khe liên bán cầu; ĐM thân nền nằm giữa cầu não tách ra 2 ĐM não sau.\n- Tĩnh mạch não 3D/DSA: Xoang thẳng chạy chéo xuống sau về hội lưu xoang, ngay phía sau tĩnh mạch Galen.\n- MRI sọ não Axial qua nhân nền: Bao trong hình chữ V; phía ngoài là Nhân bèo; phía trước trong là Đầu nhân đuôi; phía sau trong là Đồi thị.\n\n• Phân tích các phương án khác:\n- Lưu ý phân biệt thuật ngữ hình ảnh học: MRI dùng 'tăng/giảm TÍN HIỆU' (signal intensity), còn CLVT (CT) dùng 'tăng/giảm TỶ TRỌNG' (attenuation/density). Không bao giờ chọn 'tỷ trọng' cho phim MRI hoặc 'tín hiệu' cho phim CT.\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú tổng hợp ôn tập Chẩn đoán hình ảnh. Hệ thống hóa các cấu trúc giải phẫu trọng tâm hay xuất hiện mũi tên trên phim trong đề thi S2.8 ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "ans": "A. MRI mô tả bằng độ tăng/giảm TÍN HIỆU (dịch não tủy trắng sáng trên T2W); trên MRI cắt ngang qua nhân nền, nhân bèo nằm phía ngoài bao trong",
+      "hint": "Kiểm tra chuẩn thuật ngữ tín hiệu/tỷ trọng và vị trí tương quan của bao trong – nhân bèo, xoang thẳng và đa giác Willis.",
+      "exp": "Theo bài giảng Chẩn đoán hình ảnh Thần kinh - Cột sống ĐHYHN:\n- MRI dùng thuật ngữ TÍN HIỆU (signal intensity); trên chuỗi xung T2W dịch não tủy tăng tín hiệu trắng sáng.\n- Trên lát cắt ngang (Axial) sọ não qua các nhân xám trung ương: Bao trong hình chữ V mở ra ngoài; phía ngoài là Nhân bèo; phía trước trong là Đầu nhân đuôi; phía sau trong là Đồi thị.\n\n• Phân tích các phương án khác:\n- B. Đảo ngược thuật ngữ CĐHA: Sai. CLVT (CT) mới dùng TỶ TRỌNG (đơn vị Hounsfield - HU), còn MRI dùng TÍN HIỆU.\n- C. Xoang chạy sát vòm sọ ngoài cùng dọc bờ trên liềm đại não: Sai tên xoang. Cấu trúc đó là XOANG TĨNH MẠCH DỌC TRÊN; còn xoang thẳng nằm sâu bên trong, chạy chéo xuống sau dọc chỗ giao giữa liềm đại não và lều tiểu não.\n- D. Đảo ngược đường đi ACA và MCA: Sai. Động mạch não giữa (MCA) mới chạy ngang ra ngoài vào rãnh Sylvius, còn động mạch não trước (ACA) chạy vào trong và ra trước vào khe gian bán cầu."
     },
     {
       "id": "q_307",
@@ -5661,15 +5783,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 307 (Phần V). [Phần 2 - Mục 11] Thụ thể tiếp nhận cảm giác áp suất là",
+      "q": "Câu 307 (Phần V). [Phần 2 - Mục 11] Thụ thể cơ học trên da chuyên tiếp nhận cảm giác áp lực sâu kéo dài (áp suất) và góc quay của khớp theo slide Sinh lý cảm giác ĐHYHN là:",
       "options": [
-        "A. Tiểu thể Ruffini (áp lực sâu kéo dài, căng da) — lưu ý phân biệt với Pacini (áp lực thay đổi nhanh & rung tần số cao) và Merkel (áp lực nhẹ ổn định/khu trú vật).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tiểu thể Ruffini",
+        "B. Tiểu thể Pacini",
+        "C. Tiểu thể Meissner",
+        "D. Đĩa Merkel"
       ],
       "correct_idx": 0,
-      "ans": "A. Tiểu thể Ruffini (áp lực sâu kéo dài, căng da) — lưu ý phân biệt với Pacini (áp lực thay đổi nhanh & rung tần số cao) và Merkel (áp lực nhẹ ổn định/khu trú vật).",
+      "ans": "A. Tiểu thể Ruffini",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý học ĐHYHN: - Tiểu thể Ruffini: Nằm ở lớp sâu của da và bao khớp, thích nghi rất chậm -> nhận cảm áp lực sâu kéo dài, đụng chạm mạnh kéo dài và góc quay khớp (đáp án chuẩn của...",
-      "exp": "Theo Sinh lý học ĐHYHN:\n- Tiểu thể Ruffini: Nằm ở lớp sâu của da và bao khớp, thích nghi rất chậm -> nhận cảm áp lực sâu kéo dài, đụng chạm mạnh kéo dài và góc quay khớp (đáp án chuẩn của ISSR K117).\n- Tiểu thể Pacini: Nằm dưới da/mô sâu, thích nghi cực nhanh -> nhận cảm rung tần số cao và sự biến đổi áp lực nhanh.\n- Đĩa Merkel: Nằm ở đáy biểu bì, thích nghi chậm -> nhận cảm áp lực nhẹ ổn định và hình dạng/kết cấu vật.\n- Đầu tận cùng thần kinh tự do: Cũng tham gia nhận cảm đụng chạm và áp lực thô sơ.\n\n• Phân tích các phương án khác:\n- Tiểu thể Meissner: Nằm ở nhú bì da không lông, thích nghi nhanh -> nhận cảm chạm nhẹ, chuyển động trên bề mặt da và rung tần số thấp (không phải thụ thể áp lực sâu).\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 12. Chuẩn hóa phân loại thụ thể cảm giác cơ học trên da theo Sinh lý học ĐHYHN/Guyton để tránh nhầm lẫn giữa đáp án SVTN (Pacini) và ISSR (Ruffini).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "Theo bài giảng Sinh lý cảm giác ĐHYHN (Guyton), Tiểu thể Ruffini nằm ở lớp sâu của da và bao khớp, thích nghi rất chậm, chuyên tiếp nhận cảm giác ÁP LỰC SÂU KÉO DÀI (áp suất), đụng chạm mạnh kéo dài, độ căng da và góc quay của khớp.\n\n• Phân tích các phương án khác:\n- B. Tiểu thể Pacini: Nằm ở mô dưới da, thích nghi cực nhanh, chuyên nhận cảm RUNG TẦN SỐ CAO (30–800 Hz) và thay đổi áp lực tức thời nhanh (sẽ đúng nếu đề hỏi thụ thể rung tần số cao).\n- C. Tiểu thể Meissner: Nằm ở nhú bì da không lông (đầu ngón tay, môi), thích nghi nhanh, nhận cảm chạm nhẹ, chuyển động trên bề mặt da và rung tần số thấp (sẽ đúng nếu hỏi chạm nhẹ hoặc rung tần số thấp).\n- D. Đĩa Merkel: Nằm ở đáy biểu bì, thích nghi chậm, nhận cảm chạm nhẹ ổn định giúp khu trú chính xác và nhận diện hình dạng, kết cấu vật thể (sẽ đúng nếu hỏi thụ thể nhận diện hình dạng/kết cấu vật).",
       "is_trap": true,
       "trap_note": "Trùng Phần 1 - Câu 12. Chuẩn hóa phân loại thụ thể cảm giác cơ học trên da theo Sinh lý học ĐHYHN/Guyton để tránh nhầm lẫn giữa đáp án SVTN (Pacini) và ISSR (Ruffini)."
     },
@@ -5679,15 +5803,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 308 (Phần V). [Phần 2 - Mục 12] Case về liệt mặt, nguyên ủy hư của dây VII (ở đâu? Rãnh\nhành cầu, rãnh cầu cuống, cầu não, cuống đại não), đm\nnào cấp máu cho chỗ đấy (Đm não, Đm nền…)",
+      "q": "Câu 308 (Phần V). [Phần 2 - Mục 12] Trong một ca lâm sàng liệt mặt ngoại biên do tổn thương tại thân não, nguyên ủy hư của dây thần kinh VII và động mạch cấp máu chính cho vùng thoát ra này là:",
       "options": [
-        "A. Nguyên ủy hư dây TK VII: Rãnh hành - cầu (phần ngoài, góc cầu - tiểu não). Động mạch cấp máu chính cho vùng cầu não dưới / rãnh hành - cầu: Động mạch tiểu não dưới trước (AICA)...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Rãnh hành - cầu; động mạch tiểu não dưới trước (AICA) và các nhánh cầu não của động mạch thân nền",
+        "B. Rãnh cầu - cuống (hố gian cuống); động mạch não sau",
+        "C. Rãnh bên sau hành não; động mạch tiểu não dưới sau (PICA)",
+        "D. Mặt sau trung não; động mạch tiểu não trên (SCA)"
       ],
       "correct_idx": 0,
-      "ans": "A. Nguyên ủy hư dây TK VII: Rãnh hành - cầu (phần ngoài, góc cầu - tiểu não). Động mạch cấp máu chính cho vùng cầu não dưới / rãnh hành - cầu: Động mạch tiểu não dưới trước (AICA)...",
+      "ans": "A. Rãnh hành - cầu; động mạch tiểu não dưới trước (AICA) và các nhánh cầu não của động mạch thân nền",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu học ĐHYHN: - Nguyên ủy thật phần vận động dây VII là nhân vận động dây VII nằm ở phần dưới CẦU NÃO. - Nguyên ủy hư (nơi dây thần kinh thoát ra khỏi bề mặt thân não) của dây VII...",
-      "exp": "Theo Giải phẫu học ĐHYHN:\n- Nguyên ủy thật phần vận động dây VII là nhân vận động dây VII nằm ở phần dưới CẦU NÃO.\n- Nguyên ủy hư (nơi dây thần kinh thoát ra khỏi bề mặt thân não) của dây VII (cùng dây VI ở trong và dây VIII ở ngoài) nằm tại RÃNH HÀNH - CẦU.\n- Động mạch cấp máu cho vùng này thuộc hệ đốt sống - thân nền, chủ yếu là ĐỘNG MẠCH TIỂU NÃO DƯỚI TRƯỚC (AICA - tách từ ĐM thân nền, đi sát dây VII và VIII vào ống tai trong) và các nhánh cầu não của ĐỘNG MẠCH THÂN NỀN.\n\n• Phân tích các phương án khác:\n- Rãnh cầu - cuống: Nơi thoát ra của dây TK III (hố gian cuống) ở mặt trước, không phải dây VII.\n- Cuống đại não (trung não): Chứa nhân dây III và IV.\n- Động mạch não trước/giữa/sau: Cấp máu cho bán cầu đại não, không cấp máu cho rãnh hành - cầu (tổn thương các ĐM này chỉ gây liệt VII TRUNG ƯƠNG đối bên, không tổn thương nguyên ủy hư dây VII).\n\n• Ghi chú hiệu đính:\nMục dạng tổng hợp ca lâm sàng liệt mặt / dây VII. Xác định chính xác nguyên ủy hư dây VII và động mạch cấp máu theo Giải phẫu học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu học ĐHYHN:\n- Nguyên ủy hư (nơi dây thần kinh thoát ra khỏi bề mặt thân não) của dây thần kinh VII (cùng dây VI ở trong và dây VIII ở ngoài) nằm tại RÃNH HÀNH - CẦU (góc cầu - tiểu não).\n- Động mạch cấp máu chính cho phần dưới bên cầu não và rãnh hành - cầu thuộc hệ đốt sống - thân nền, chủ yếu là ĐỘNG MẠCH TIỂU NÃO DƯỚI TRƯỚC (AICA — đi sát dây VII và VIII vào ống tai trong) và các nhánh cầu não của động mạch thân nền.\n\n• Phân tích các phương án khác:\n- B. Rãnh cầu - cuống / hố gian cuống; ĐM não sau: Sai với dây VII. Đây là nguyên ủy hư của dây thần kinh III (vận nhãn chung); sẽ đúng nếu đề hỏi nguyên ủy hư dây III.\n- C. Rãnh bên sau hành não; ĐM tiểu não dưới sau (PICA): Sai với dây VII. Đây là nguyên ủy hư của các dây IX, X, XI (tổn thương vùng này gây hội chứng Wallenberg); sẽ đúng nếu đề hỏi dây IX, X, XI.\n- D. Mặt sau trung não; ĐM tiểu não trên (SCA): Sai với dây VII. Mặt sau trung não (ngay dưới gò dưới) là nơi thoát ra duy nhất ở mặt sau thân não của dây thần kinh IV (ròng rọc); sẽ đúng nếu đề hỏi nguyên ủy hư dây IV."
     },
     {
       "id": "q_309",
@@ -5713,17 +5839,18 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 310 (Phần V). [Phần 2 - Mục 14] Kích thích vào phía trước vùng dưới đồi làm",
+      "q": "Câu 310 (Phần V). [Phần 2 - Mục 14] Kích thích vào phía TRƯỚC vùng dưới đồi (vùng trước thị / trên chéo thị giác) gây đáp ứng nào sau đây?",
       "options": [
-        "A. Tăng ha",
+        "A. Tăng huyết áp",
         "B. Giảm nhịp tim",
-        "C. Tăng tiết dịch mật",
-        "D. Tăng nhu động ruột"
+        "C. Giãn đồng tử",
+        "D. Giảm nhu động ruột"
       ],
       "correct_idx": 1,
       "ans": "B. Giảm nhịp tim",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ & Vùng dưới đồi): - Vùng dưới đồi TRƯỚC (vùng trước thị và vùng trên chéo thị giác) điều hòa hệ PHÓ GIAO CẢM. Khi kích thích...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ thần kinh tự chủ & Vùng dưới đồi):\n- Vùng dưới đồi TRƯỚC (vùng trước thị và vùng trên chéo thị giác) điều hòa hệ PHÓ GIAO CẢM. Khi kích thích điện hoặc sinh lý vào vùng này, hệ phó giao cảm được hoạt hóa mạnh -> gây GIẢM NHỊP TIM (nhịp chậm qua dây X), giãn mạch/hạ huyết áp, co đồng tử, tăng tiết dịch tiêu hóa và tăng nhu động ruột.\n- Đối chiếu với Review Đội Máu K117 (trang 8), câu hỏi gốc là 'Kích thích phần trên chéo thị giác của vùng dưới đồi gây: Tăng HA / Giảm nhịp tim / ...' -> đáp án chuẩn là B. Giảm nhịp tim.\n\n• Phân tích các phương án khác:\n- A. Tăng HA (SVTN khoanh SAI): Đây là đáp ứng của hệ GIAO CẢM, chỉ xảy ra khi kích thích vào PHẦN SAU và BÊN của vùng dưới đồi.\n- C. Tăng tiết dịch mật và D. Tăng nhu động ruột: Về mặt sinh lý cũng là đáp ứng của hệ phó giao cảm (chỉ xuất hiện trong câu này do sinh viên chép ghép bộ đáp án của Câu 17 Phần 1 sang câu hỏi 'phía trước vùng dưới đồi'); trong câu hỏi chuẩn của trường sẽ tách biệt rõ chỉ 1 đáp án phó giao cảm (Giảm nhịp tim).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI SAI RẤT NGHIÊM TRỌNG CỦA SVTN: Ở Phần 2 - Mục 14, đề ghi rất rõ 'Kích thích vào PHÍA TRƯỚC vùng dưới đồi', nhưng SVTN lại bôi màu A ('Tăng HA') do copy máy móc từ Câu 17 Phần 1! Theo Sinh lý học ĐHYHN & Guyton (và chính ghi chú xanh của SVTN ở trang 3!), PHÍA TRƯỚC vùng dưới đồi (vùng trước thị / trên chéo thị giác) là trung tâm PHÓ GIAO CẢM -> kích thích sẽ gây GIẢM NHỊP TIM (B), hạ huyết áp, tăng nhu động ruột, tăng tiết dịch tiêu hóa — TUYỆT ĐỐI KHÔNG gây tăng huyết áp!\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Hệ thần kinh tự chủ & Vùng dưới đồi), PHÍA TRƯỚC vùng dưới đồi (vùng trước thị và vùng trên chéo thị giác) là trung tâm điều hòa hệ PHÓ GIAO CẢM. Khi kích thích vùng này, hệ phó giao cảm hoạt hóa mạnh gây GIẢM NHỊP TIM (qua dây X), giãn mạch hạ huyết áp, co đồng tử, tăng tiết dịch và tăng nhu động ruột.\n\n• Phân tích các phương án khác:\n- A. Tăng huyết áp: Sai với phía trước vùng dưới đồi. Đây là đáp ứng GIAO CẢM, sẽ đúng khi kích thích vào PHẦN SAU và BÊN của vùng dưới đồi.\n- C. Giãn đồng tử: Sai. Là đáp ứng của hệ GIAO CẢM (kích thích vùng dưới đồi sau/bên); kích thích phía trước vùng dưới đồi gây CO đồng tử.\n- D. Giảm nhu động ruột: Sai. Là đáp ứng của hệ GIAO CẢM; kích thích phía trước vùng dưới đồi (phó giao cảm) làm TĂNG nhu động ruột và tăng tiết dịch tiêu hóa.",
+      "is_trap": true
     },
     {
       "id": "q_311",
@@ -5731,15 +5858,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 311 (Phần V). [Phần 2 - Mục 15] dẫn truyền cảm giác rung và xúc giác tinh tế của chi trên\nthông qua? → bó chêm",
+      "q": "Câu 311 (Phần V). [Phần 2 - Mục 15] Cảm giác rung và xúc giác tinh tế của CHI TRÊN được dẫn truyền qua bó nào sau đây?",
       "options": [
         "A. Bó chêm (bó Burdach)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Bó thon (bó Goll)",
+        "C. Dải tủy - đồi thị bên",
+        "D. Dải tủy - đồi thị trước"
       ],
       "correct_idx": 0,
       "ans": "A. Bó chêm (bó Burdach)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cảm giác rung (cảm giác sâu có ý thức) và cảm giác xúc giác tinh tế của CHI TRÊN và nửa trên thân mình (từ đốt tủy T6 trở lên) được dẫn truyền lên não qua BÓ CHÊM, nằm ở phần NGOÀI của thừng...",
-      "exp": "Cảm giác rung (cảm giác sâu có ý thức) và cảm giác xúc giác tinh tế của CHI TRÊN và nửa trên thân mình (từ đốt tủy T6 trở lên) được dẫn truyền lên não qua BÓ CHÊM, nằm ở phần NGOÀI của thừng trắng sau tủy sống, đi thẳng lên tạo synap ở nhân chêm tại hành não rồi bắt chéo tạo liềm giữa.\n\n• Phân tích các phương án khác:\n- Bó thon (bó Goll): Nằm ở phần TRONG của thừng sau, dẫn truyền cảm giác rung và xúc giác tinh tế của CHI DƯỚI và nửa dưới thân mình (từ T6 trở xuống).\n- Dải tủy - đồi thị bên: Dẫn truyền cảm giác đau và nhiệt nông.\n- Dải tủy - đồi thị trước: Dẫn truyền cảm giác xúc giác thô sơ và áp lực nhẹ.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án SVTN ('bó chêm') là ĐÚNG theo giáo trình Giải phẫu và Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Cảm giác rung (cảm giác sâu có ý thức) và xúc giác tinh tế của CHI TRÊN và nửa trên thân mình (từ đốt tủy T6 trở lên) được dẫn truyền lên não qua BÓ CHÊM (bó Burdach), nằm ở phần NGOÀI của thừng trắng sau tủy sống, đi thẳng lên tạo synap ở nhân chêm tại hành não rồi bắt chéo tạo liềm giữa.\n\n• Phân tích các phương án khác:\n- B. Bó thon (bó Goll): Sai với chi trên. Nằm ở phần TRONG của thừng sau, dẫn truyền cảm giác rung và xúc giác tinh tế của CHI DƯỚI và nửa dưới thân mình (từ T6 trở xuống). Sẽ đúng nếu đề hỏi của chi dưới.\n- C. Dải tủy - đồi thị bên: Sai. Nằm ở thừng bên, dẫn truyền cảm giác ĐAU và NHIỆT nông. Sẽ đúng nếu đề hỏi cảm giác đau - nhiệt.\n- D. Dải tủy - đồi thị trước: Sai. Nằm ở thừng trước, dẫn truyền cảm giác XÚC GIÁC THÔ SƠ và áp lực nhẹ. Sẽ đúng nếu đề hỏi xúc giác thô sơ."
     },
     {
       "id": "q_312",
@@ -5749,13 +5878,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 312 (Phần V). [Phần 2 - Mục 16] bó nào chi phối các cơ duỗi?",
       "options": [
-        "A. A, vỏ tủy",
-        "B. B, đỏ tủy",
-        "C. C, lưới tủy",
-        "D. D, tiền đình tủy"
+        "A. Vỏ tủy",
+        "B. Đỏ tủy",
+        "C. Lưới tủy",
+        "D. Tiền đình tủy"
       ],
       "correct_idx": 3,
-      "ans": "D. D, tiền đình tủy",
+      "ans": "D. Tiền đình tủy",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Bó tiền đình - tủy (xuất phát từ nhân tiền đình ngoài Deiters) đi xuống thừng trước tủy sống để kích thích mạnh các neuron vận động chi phối các CƠ DUỖI (cơ chống trọng lực ở thân mình và gốc...",
       "exp": "Bó tiền đình - tủy (xuất phát từ nhân tiền đình ngoài Deiters) đi xuống thừng trước tủy sống để kích thích mạnh các neuron vận động chi phối các CƠ DUỖI (cơ chống trọng lực ở thân mình và gốc chi), giúp duy trì tư thế đứng thẳng và thăng bằng. Bó lưới - tủy cầu não cũng có tác dụng kích thích cơ duỗi tương tự.\n\n• Phân tích các phương án khác:\n- A. Vỏ tủy: Chi phối vận động chủ ý tinh tế (đặc biệt ngọn chi), không phải bó chuyên biệt duy trì trương lực cơ duỗi tư thế.\n- B. Đỏ tủy: Chủ yếu kích thích các CƠ GẤP (nhất là chi trên) và ức chế cơ duỗi.\n- C. Lưới tủy: Ghi chung chung cả lưới - tủy cầu não (kích thích cơ duỗi) và lưới - tủy hành não (ức chế cơ duỗi), nên không chính xác bằng D. Tiền đình tủy.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & LÀM RÕ: SVTN bôi màu cả C (lưới tủy) và D (tiền đình tủy). Theo Sinh lý vận động ĐHYHN/Guyton, BÓ TIỀN ĐÌNH - TỦY (D) thuần túy kích thích các cơ duỗi (chống trọng lực), còn lưới - tủy gồm 2 phần đối lập (lưới - tủy cầu não kích thích cơ duỗi, lưới - tủy hành não ức chế cơ duỗi). Vì vậy nếu chọn 1 đáp án chính xác nhất không gây mơ hồ là D. Tiền đình tủy (và hiểu rõ phần lưới - tủy cầu não cũng phối hợp kích thích cơ duỗi).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -5765,18 +5894,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 313 (Phần V). [Phần 2 - Mục 17] Cộng hưởng từ sợi trục không áp dụng trong thăm khám",
+      "q": "Câu 313 (Phần V). [Phần 2 - Mục 17] Cộng hưởng từ bó sợi trục / khuếch tán (DTI / DWI) KHÔNG được áp dụng làm phương pháp chẩn đoán chính trong thăm khám nào sau đây?",
       "options": [
-        "A. nào",
-        "B. A, chảy máu não",
-        "C. B, tụ máu não",
-        "D. C, u não",
-        "E. D, Áp xe não"
+        "A. Nhồi máu não cấp",
+        "B. Tụ máu não / Xuất huyết não",
+        "C. U não",
+        "D. Áp xe não"
       ],
-      "correct_idx": 0,
-      "ans": "A. nào?",
+      "correct_idx": 1,
+      "ans": "B. Tụ máu não / Xuất huyết não",
       "hint": "Gợi ý (Sinh lý Thần kinh): Cộng hưởng từ sức căng khuếch tán / dựng hình bó sợi trục (DTI - Diffusion Tensor Imaging) dựa trên tính khuếch tán dị hướng của phân tử nước dọc theo sợi trục chất trắng để lập bản đồ các bó...",
-      "exp": "Cộng hưởng từ sức căng khuếch tán / dựng hình bó sợi trục (DTI - Diffusion Tensor Imaging) dựa trên tính khuếch tán dị hướng của phân tử nước dọc theo sợi trục chất trắng để lập bản đồ các bó dẫn truyền (bó tháp, tia thị, bó cung...). DTI được ứng dụng mạnh trong lập kế hoạch phẫu thuật U NÃO (xác định mối liên quan giữa u và bó tháp để tránh liệt sau mổ), đánh giá chèn ép/phá hủy bó sợi quanh ổ ÁP XE NÃO hoặc tổn thương sợi trục lan tỏa (DAI). Ngược lại, trong CHẢY MÁU NÃO / TỤ MÁU NÃO, sự có mặt của máu và các sản phẩm thoái hóa hemoglobin (deoxyhemoglobin, hemosiderin) tạo hiệu ứng nhạy từ mạnh làm nhiễu/phá vỡ hoàn toàn tín hiệu sợi trục trên DTI và không phải chỉ định chẩn đoán xuất huyết.\n\n• Phân tích các phương án khác:\n- C. U não và D. Áp xe não: Đều là các tổn thương choán chỗ có chỉ định chụp CHT khuếch tán (DWI) và CHT bó sợi trục (DTI) để chẩn đoán phân biệt và lập kế hoạch phẫu thuật thần kinh.\n\n• Ghi chú hiệu đính:\nPHÂN TÍCH & LÀM RÕ (so sánh với Phần 1 - Câu 20): Ở đây SVTN ghi 'Cộng hưởng từ sợi trục' (DTI - Diffusion Tensor Imaging, phát triển từ kỹ thuật khuếch tán) với cùng 4 đáp án A. chảy máu não, B. tụ máu não, C. u não, D. Áp xe não (không bôi màu). Cả CHT khuếch tán (DWI) lẫn CHT bó sợi trục (DTI) đều KHÔNG áp dụng để chẩn đoán chính trong chảy máu não / tụ máu não (B hoặc A đều thuộc nhóm xuất huyết nội sọ do sinh viên chép trùng 2 phương án từ 1 ý gốc 'Xuất huyết não').\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Cộng hưởng từ sức căng khuếch tán / dựng hình bó sợi trục (DTI) và khuếch tán (DWI) không phải phương pháp chẩn đoán chính cho TỤ MÁU NÃO / XUẤT HUYẾT NÃO vì máu và các sản phẩm thoái hóa hemoglobin (deoxyhemoglobin, hemosiderin) gây nhiễu ảnh nhạy từ mạnh làm biến dạng tín hiệu khuếch tán/bó sợi; xuất huyết não được chẩn đoán ưu tiên bằng CLVT không tiêm thuốc hoặc MRI chuỗi xung nhạy từ (T2*, SWI).\n\n• Phân tích các phương án khác:\n- A. Nhồi máu não cấp: Là chỉ định hàng đầu của CHT khuếch tán (DWI) giúp phát hiện sớm nhất ổ thiếu máu cục bộ tối cấp → không chọn.\n- C. U não: Là chỉ định quan trọng của DTI để lập bản đồ tương quan giữa khối u và các bó sợi trắng (bó tháp, tia thị) trước phẫu thuật thần kinh nhằm tránh di chứng liệt → không chọn.\n- D. Áp xe não: Là chỉ định kinh điển của DWI/DTI để xác định ổ mủ hạn chế khuếch tán và đánh giá đè đẩy bó sợi chất trắng lân cận → không chọn."
     },
     {
       "id": "q_314",
@@ -5784,15 +5912,18 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 314 (Phần V). [Phần 2 - Mục 18] Tam chứng cushing trong TALNS: Tăng HA, giảm nhịp\ntim, Tăng hô hấp,",
+      "q": "Câu 314 (Phần V). [Phần 2 - Mục 18] Tam chứng Cushing kinh điển trong tăng áp lực nội sọ nặng gồm các dấu hiệu nào sau đây?",
       "options": [
-        "A. Tam chứng Cushing chuẩn gồm: (1) Tăng huyết áp (hiệu áp rộng), (2) Giảm nhịp tim (mạch chậm), (3) RỐI LOẠN NHỊP THỞ (thở chậm/không đều — KHÔNG phải 'tăng hô hấp').",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng huyết áp (hiệu áp rộng), giảm nhịp tim và rối loạn nhịp thở",
+        "B. Tăng huyết áp, giảm nhịp tim và tăng nhịp thở đều",
+        "C. Hạ huyết áp, tăng nhịp tim và thở nhanh nông",
+        "D. Tăng huyết áp, tăng nhịp tim và sốt cao liên tục"
       ],
       "correct_idx": 0,
-      "ans": "A. Tam chứng Cushing chuẩn gồm: (1) Tăng huyết áp (hiệu áp rộng), (2) Giảm nhịp tim (mạch chậm), (3) RỐI LOẠN NHỊP THỞ (thở chậm/không đều — KHÔNG phải 'tăng hô hấp').",
+      "ans": "A. Tăng huyết áp (hiệu áp rộng), giảm nhịp tim và rối loạn nhịp thở",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Khi áp lực nội sọ tăng cao đe dọa thoát vị não, cơ thể khởi phát phản xạ Cushing: 1. Tăng huyết áp (huyết áp tâm thu tăng cao, hiệu áp rộng): Do thiếu máu nuôi trung tâm vận mạch ở hành não...",
-      "exp": "Khi áp lực nội sọ tăng cao đe dọa thoát vị não, cơ thể khởi phát phản xạ Cushing:\n1. Tăng huyết áp (huyết áp tâm thu tăng cao, hiệu áp rộng): Do thiếu máu nuôi trung tâm vận mạch ở hành não kích hoạt giao cảm gây co mạch ngoại vi để cố duy trì tưới máu não.\n2. Giảm nhịp tim: Phản xạ phó giao cảm qua thụ thể áp suất (baroreceptor) đáp ứng với huyết áp tăng cao.\n3. Rối loạn nhịp thở: Do chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não gây thở chậm, không đều hoặc ngừng thở.\n\n• Phân tích các phương án khác:\n- Lỗi rất dễ mất điểm trong đề thi: Nhầm 'Rối loạn nhịp thở / giảm nhịp thở' thành 'Tăng nhịp thở / tăng hô hấp'. Tăng thông khí chủ động chỉ là biện pháp điều trị tạm thời của bác sĩ (gây giảm PaCO2 -> co mạch não -> giảm ICP), KHÔNG phải biểu hiện của tam chứng Cushing.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI SAI CỦA SVTN: SVTN ghi 'Tam chứng Cushing trong TALNS: Tăng HA, giảm nhịp tim, Tăng hô hấp' — vế thứ 3 'Tăng hô hấp' là SAI! Theo Sinh lý bệnh & Thần kinh ĐHYHN, vế thứ 3 chuẩn xác phải là RỐI LOẠN NHỊP THỞ (thở chậm, thở không đều, kiểu Cheyne-Stokes hoặc Biot, có cơn ngừng thở).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Khi áp lực nội sọ tăng cao đe dọa thoát vị não, cơ thể khởi phát phản xạ Cushing (tam chứng Cushing) gồm 3 thành phần kinh điển: (1) Tăng huyết áp (huyết áp tâm thu tăng cao, hiệu áp rộng) do thiếu máu trung tâm vận mạch hành não kích hoạt giao cảm co mạch ngoại vi; (2) Giảm nhịp tim (mạch chậm) do phản xạ phó giao cảm qua thụ thể áp suất đáp ứng tăng huyết áp; (3) RỐI LOẠN NHỊP THỞ (thở chậm, không đều, Cheyne-Stokes hoặc Biot, cơn ngừng thở) do chèn ép trực tiếp trung tâm hô hấp ở cầu - hành não.\n\n• Phân tích các phương án khác:\n- B. Tăng nhịp thở đều: Sai ở thành phần thứ 3 — đây là bẫy rất hay gặp; tăng thông khí chủ động là biện pháp hồi sức giảm PaCO2 tạm thời chứ không phải biểu hiện của tam chứng Cushing.\n- C. Hạ huyết áp, tăng nhịp tim, thở nhanh nông: Sai. Đây là biểu hiện kinh điển của SỐC GIẢM THỂ TÍCH / sốc mất máu, ngược hoàn toàn với tăng huyết áp - mạch chậm của phản xạ Cushing.\n- D. Tăng huyết áp, tăng nhịp tim, sốt cao: Sai. Phản xạ Cushing gây MẠCH CHẬM (giảm nhịp tim) chứ không tăng nhịp tim; tăng HA kèm mạch nhanh và sốt cao gặp trong cơn bão giáp hoặc hội chứng ác tính thuốc an thần.",
+      "is_trap": true
     },
     {
       "id": "q_315",
@@ -5800,16 +5931,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 315 (Phần V). [Phần 2 - Mục 19] Cảm giác bản thể có ý thức và xúc giác phân biệt được",
+      "q": "Câu 315 (Phần V). [Phần 2 - Mục 19] Cảm giác bản thể có ý thức và xúc giác phân biệt được dẫn truyền trong cấu trúc nào của tủy sống?",
       "options": [
-        "A. dẫn truyền trong",
-        "B. A, thừng trước tủy sống",
-        "C. B, thừng sau",
-        "D. C, thừng bên",
-        "E. D, sừng sau"
+        "A. Thừng trước tủy sống",
+        "B. Thừng sau tủy sống",
+        "C. Thừng bên tủy sống",
+        "D. Sừng sau tủy sống"
       ],
       "correct_idx": 1,
-      "ans": "B. A, thừng trước tủy sống",
+      "ans": "B. Thừng sau tủy sống",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cảm giác bản thể có ý thức (vị trí khớp, tư thế chi, cảm giác rung) và cảm giác xúc giác phân biệt (xúc giác tinh tế, phân biệt hai điểm) đi lên trong THỪNG SAU (cột trắng sau) của tủy sống...",
       "exp": "Cảm giác bản thể có ý thức (vị trí khớp, tư thế chi, cảm giác rung) và cảm giác xúc giác phân biệt (xúc giác tinh tế, phân biệt hai điểm) đi lên trong THỪNG SAU (cột trắng sau) của tủy sống theo bó thon (chi dưới) và bó chêm (chi trên).\n\n• Phân tích các phương án khác:\n- A. Thừng trước: Chứa dải tủy - đồi thị trước (xúc giác thô sơ, áp lực nhẹ) và các đường vận động xuống.\n- C. Thừng bên: Chứa dải tủy - đồi thị bên (đau, nhiệt nông), dải tủy - tiểu não (cảm giác sâu không ý thức) và dải vỏ - tủy bên.\n- D. Sừng sau: Là chất xám tiếp nhận neuron cảm giác chặng 1, không phải đường dẫn truyền chất trắng lên não.\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 19. Xác nhận đáp án in đậm B (thừng sau) của SVTN là ĐÚNG.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -5837,15 +5967,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 317 (Phần V). [Phần 2 - Mục 21] Có câu liên quan đến dấu hiệu charles Bell: người bệnh\nnhắm mắt thì mắt bên bệnh nhắm không kín. để lộ nhãn\ncầu nhìn lên trên, ra ngoài → liệt dây 7",
+      "q": "Câu 317 (Phần V). [Phần 2 - Mục 21] Khi người bệnh nhắm mắt chủ động, mắt bên bệnh nhắm không kín để lộ nhãn cầu xoay lên trên và ra ngoài (dấu hiệu Charles Bell dương tính). Tổn thương định khu tại:",
       "options": [
-        "A. Liệt dây thần kinh VII NGOẠI BIÊN cùng bên (dấu hiệu Charles Bell dương tính).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Dây thần kinh VII ngoại biên cùng bên",
+        "B. Bó vỏ - nhân (liệt dây VII trung ương) đối bên",
+        "C. Dây thần kinh IV (ròng rọc) cùng bên",
+        "D. Dây thần kinh III (vận nhãn chung) cùng bên"
       ],
       "correct_idx": 0,
-      "ans": "A. Liệt dây thần kinh VII NGOẠI BIÊN cùng bên (dấu hiệu Charles Bell dương tính).",
+      "ans": "A. Dây thần kinh VII ngoại biên cùng bên",
       "hint": "Gợi ý (Sinh lý Thần kinh): Dấu hiệu Charles Bell (mắt bên liệt nhắm không kín khi nhắm mắt chủ động, để lộ nhãn cầu xoay sinh lý lên trên và ra ngoài) xảy ra do liệt cơ vòng mắt — một cơ ở tầng trên mặt. Vì tầng trên...",
-      "exp": "Dấu hiệu Charles Bell (mắt bên liệt nhắm không kín khi nhắm mắt chủ động, để lộ nhãn cầu xoay sinh lý lên trên và ra ngoài) xảy ra do liệt cơ vòng mắt — một cơ ở tầng trên mặt. Vì tầng trên mặt nhận chi phối bó vỏ - nhân từ cả hai bán cầu đại não, cơ vòng mắt chỉ bị liệt khi tổn thương từ nhân dây VII trở ra ngoài (liệt dây VII ngoại biên cùng bên).\n\n• Phân tích các phương án khác:\n- Liệt dây VII trung ương: KHÔNG có dấu hiệu Charles Bell (bệnh nhân vẫn nhắm mắt kín và nhăn trán được bình thường, chỉ liệt 1/4 dưới mặt đối bên).\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 25. Xác nhận ghi chú của SVTN ('liệt dây 7') là ĐÚNG và bổ sung cụ thể là liệt dây VII NGOẠI BIÊN cùng bên.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Dấu hiệu Charles Bell dương tính (mắt bên liệt nhắm không kín khi nhắm mắt chủ động, để lộ phản xạ sinh lý kéo nhãn cầu xoay lên trên và ra ngoài) xảy ra do liệt cơ vòng mắt — cơ ở tầng trên mặt. Vì tầng trên mặt nhận chi phối bó vỏ - nhân từ cả hai bán cầu đại não, cơ vòng mắt chỉ bị liệt khi tổn thương từ nhân dây VII trở ra ngoài (liệt dây thần kinh VII NGOẠI BIÊN cùng bên).\n\n• Phân tích các phương án khác:\n- B. Liệt dây VII trung ương đối bên: Sai vì tầng trên mặt vẫn được bán cầu lành bù trừ nên mắt vẫn nhắm kín (Charles Bell âm tính) và vẫn nhăn trán được, chỉ liệt 1/4 dưới mặt đối bên. Sẽ đúng nếu bệnh nhân chỉ méo miệng nhưng nhắm mắt kín và còn nếp nhăn trán.\n- C. Dây thần kinh IV: Sai. Liệt dây IV (cơ chéo trên) gây nhìn đôi khi nhìn xuống dưới vào trong (đi cầu thang, đọc sách), không gây hở mi hay Charles Bell.\n- D. Dây thần kinh III: Sai. Liệt dây III gây SỤP MI (liệt cơ nâng mi trên) chứ không phải nhắm mắt không kín, kèm lác ngoài và giãn đồng tử."
     },
     {
       "id": "q_318",
@@ -5853,15 +5985,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 318 (Phần V). [Phần 2 - Mục 22] Có hỏi về liệt mặt trung ương và liệt mặt ngoại biên",
+      "q": "Câu 318 (Phần V). [Phần 2 - Mục 22] Đặc điểm lâm sàng quyết định để phân biệt liệt mặt TRUNG ƯƠNG với liệt mặt NGOẠI BIÊN là:",
       "options": [
-        "A. Liệt mặt trung ương: Liệt 1/4 DƯỚI mặt ĐỐI BÊN tổn thương, còn nếp nhăn trán, nhắm mắt kín (Charles Bell âm tính), thường kèm liệt nửa người đối bên. Liệt mặt ngoại biên: Liệt...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Liệt mặt trung ương chỉ liệt 1/4 dưới mặt đối bên (còn nếp nhăn trán, nhắm mắt kín); liệt mặt ngoại biên liệt toàn bộ 1/2 mặt cùng bên (mất nếp nhăn trán, Charles Bell +)",
+        "B. Liệt mặt trung ương gây mất nếp nhăn trán và Charles Bell (+), còn liệt mặt ngoại biên chỉ liệt 1/4 dưới mặt",
+        "C. Liệt mặt trung ương làm miệng méo về bên liệt, còn liệt mặt ngoại biên làm miệng méo về bên lành",
+        "D. Liệt mặt trung ương luôn kèm mất vị giác 2/3 trước lưỡi và tăng thính lực đau"
       ],
       "correct_idx": 0,
-      "ans": "A. Liệt mặt trung ương: Liệt 1/4 DƯỚI mặt ĐỐI BÊN tổn thương, còn nếp nhăn trán, nhắm mắt kín (Charles Bell âm tính), thường kèm liệt nửa người đối bên. Liệt mặt ngoại biên: Liệt...",
+      "ans": "A. Liệt mặt trung ương chỉ liệt 1/4 dưới mặt đối bên (còn nếp nhăn trán, nhắm mắt kín); liệt mặt ngoại biên liệt toàn bộ 1/2 mặt cùng bên (mất nếp nhăn trán, Charles Bell +)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cơ sở giải phẫu (ĐHYHN): Nhân vận động dây VII ở cầu não chia 2 phần: phần trên chi phối cơ tầng trên mặt (cơ trán, cơ vòng mắt) nhận sợi bó vỏ - nhân từ CẢ HAI bán cầu đại não; phần dưới chi...",
-      "exp": "Cơ sở giải phẫu (ĐHYHN): Nhân vận động dây VII ở cầu não chia 2 phần: phần trên chi phối cơ tầng trên mặt (cơ trán, cơ vòng mắt) nhận sợi bó vỏ - nhân từ CẢ HAI bán cầu đại não; phần dưới chi phối cơ tầng dưới mặt (cơ quanh miệng, má) CHỈ nhận sợi từ bán cầu ĐỐI BÊN.\n- Tổn thương trung ương (trên nhân dây VII): Phần trên nhân vẫn được bán cầu lành bù trừ -> chỉ liệt 1/4 dưới mặt đối bên (mờ rãnh mũi - má, miệng méo về bên lành), trán và mắt bình thường.\n- Tổn thương ngoại biên (từ nhân dây VII trở ra): Mất toàn bộ đường ra chung cuối cùng -> liệt toàn bộ 1/2 mặt cùng bên (mất nếp nhăn trán, mắt nhắm không kín / Charles Bell +, mờ rãnh mũi - má, nhân trung lệch về bên lành).\n\n• Phân tích các phương án khác:\n- Mẹo nhớ nhanh: Miệng luôn bị kéo méo về BÊN LÀNH trong cả hai loại liệt; điểm phân biệt quyết định là tầng trên mặt (nhăn trán và dấu hiệu Charles Bell).\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú ôn tập. Hệ thống hóa bảng phân biệt chuẩn Giải phẫu & Triệu chứng học Thần kinh ĐHYHN giữa liệt mặt trung ương và liệt mặt ngoại biên.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu & Triệu chứng học Thần kinh ĐHYHN, phần trên của nhân vận động dây VII (chi phối cơ trán và cơ vòng mắt) nhận sợi bó vỏ - nhân từ CẢ HAI bán cầu đại não, trong khi phần dưới (chi phối cơ quanh miệng, má) chỉ nhận sợi từ bán cầu ĐỐI BÊN:\n- Liệt mặt trung ương (tổn thương trên nhân dây VII): Chỉ liệt 1/4 DƯỚI mặt ĐỐI BÊN tổn thương, còn nếp nhăn trán, nhắm mắt kín (Charles Bell âm tính), thường kèm liệt nửa người đối bên.\n- Liệt mặt ngoại biên (tổn thương từ nhân dây VII trở ra): Liệt toàn bộ 1/2 mặt CÙNG BÊN tổn thương (mất nếp nhăn trán, mắt nhắm không kín / Charles Bell +, mờ rãnh mũi - má).\n\n• Phân tích các phương án khác:\n- B. Đảo ngược biểu hiện giữa liệt trung ương và ngoại biên: Sai hoàn toàn về giải phẫu thần kinh.\n- C. Miệng méo về bên liệt ở liệt trung ương: Sai vì trong CẢ HAI loại liệt mặt (trung ương lẫn ngoại biên), cơ mặt bên lành kéo mạnh hơn nên miệng đều bị kéo méo về BÊN LÀNH.\n- D. Mất vị giác 2/3 trước lưỡi và tăng thính lực đau: Sai với liệt trung ương; đây là dấu hiệu của liệt dây VII NGOẠI BIÊN đoạn trong xương đá (trước chỗ tách nhánh cơ bàn đạp và thừng nhĩ)."
     },
     {
       "id": "q_319",
@@ -5869,15 +6003,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 319 (Phần V). [Phần 2 - Mục 23] Khi nghỉ ngơi, Lưu lượng máu não gấp bao nhiêu lần\nLưu lượng máu cơ?",
+      "q": "Câu 319 (Phần V). [Phần 2 - Mục 23] Khi nghỉ ngơi, lưu lượng máu não (tính trên 100g mô/phút) gấp bao nhiêu lần lưu lượng máu cơ vân?",
       "options": [
         "A. 20 lần",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. 4 lần",
+        "C. 10 lần",
+        "D. 40 lần"
       ],
       "correct_idx": 0,
       "ans": "A. 20 lần",
       "hint": "Gợi ý (Sinh lý Thần kinh): Lúc nghỉ ngơi, lưu lượng máu não khoảng 50–55 ml/100g mô/phút, trong khi lưu lượng máu cơ vân lúc nghỉ chỉ khoảng 2,5–3 ml/100g mô/phút -> gấp khoảng 20 lần.",
-      "exp": "Lúc nghỉ ngơi, lưu lượng máu não khoảng 50–55 ml/100g mô/phút, trong khi lưu lượng máu cơ vân lúc nghỉ chỉ khoảng 2,5–3 ml/100g mô/phút -> gấp khoảng 20 lần.\n\n• Phân tích các phương án khác:\n- So sánh thêm theo bài giảng Sinh lý tuần hoàn não ĐHYHN: Lưu lượng máu não = 1/8 thận, = 2/3 mạch vành, ≈ gan, = 4 lần da, = 20 lần cơ vân lúc nghỉ.\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 21. Xác nhận đáp án chuẩn Sinh lý tuần hoàn não ĐHYHN là 20 lần.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo bài giảng Sinh lý tuần hoàn não ĐHYHN, lúc nghỉ ngơi lưu lượng máu não đạt khoảng 50–55 ml/100g mô/phút, trong khi lưu lượng máu cơ vân lúc nghỉ chỉ khoảng 2,5–3 ml/100g mô/phút → lưu lượng máu não gấp khoảng 20 lần lưu lượng máu cơ vân.\n\n• Phân tích các phương án khác:\n- B. 4 lần: Sai khi so với cơ vân. Con số gấp 4 lần sẽ đúng khi so sánh lưu lượng máu não với lưu lượng máu DA lúc nghỉ.\n- C. 10 lần và D. 40 lần: Sai vì không khớp với tỷ số sinh lý chuẩn (~50–55 / 2,5–3 ≈ 20 lần; so với các cơ quan khác: bằng 1/8 thận, 2/3 mạch vành, xấp xỉ gan)."
     },
     {
       "id": "q_320",
@@ -5885,15 +6021,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 320 (Phần V). [Phần 2 - Mục 24] CĐHA đánh giá tổn thương tủy sống (all in MRI)",
+      "q": "Câu 320 (Phần V). [Phần 2 - Mục 24] Phương pháp chẩn đoán hình ảnh ưu tiên hàng đầu, an toàn và có giá trị cao nhất để đánh giá tổn thương nhu mô tủy sống là:",
       "options": [
-        "A. Cộng hưởng từ (MRI) là phương pháp chẩn đoán hình ảnh ưu tiên hàng đầu, an toàn và giá trị nhất để đánh giá tổn thương tủy sống.",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Cộng hưởng từ (MRI)",
+        "B. Cắt lớp vi tính (CLVT)",
+        "C. X-quang cột sống quy ước",
+        "D. Chụp mạch số hóa xóa nền (DSA)"
       ],
       "correct_idx": 0,
-      "ans": "A. Cộng hưởng từ (MRI) là phương pháp chẩn đoán hình ảnh ưu tiên hàng đầu, an toàn và giá trị nhất để đánh giá tổn thương tủy sống.",
+      "ans": "A. Cộng hưởng từ (MRI)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trong thăm khám tủy sống (chấn thương tủy, thoát vị đĩa đệm chèn ép tủy/rễ, viêm tủy, u tủy, rỗng tủy...), CỘNG HƯỞNG TỪ (MRI) là phương pháp tối ưu nhờ: (1) Độ tương phản mô mềm vượt trội,...",
-      "exp": "Trong thăm khám tủy sống (chấn thương tủy, thoát vị đĩa đệm chèn ép tủy/rễ, viêm tủy, u tủy, rỗng tủy...), CỘNG HƯỞNG TỪ (MRI) là phương pháp tối ưu nhờ: (1) Độ tương phản mô mềm vượt trội, quan sát trực tiếp nhu mô tủy sống, đĩa đệm, dây chằng, khoang dưới nhện và rễ thần kinh; (2) Không dùng tia X ion hóa; (3) Không xâm lấn và an toàn nhất.\n\n• Phân tích các phương án khác:\n- CLVT (CT): Đánh giá tốt cấu trúc XƯƠNG (vỡ thân đốt sống, mảnh xương chèn ống sống) nhưng hạn chế đánh giá nhu mô tủy sống và đĩa đệm; có nhiễm tia X.\n- X-quang quy ước: Chỉ đánh giá sơ bộ trục cột sống và vỡ xương lớn, không thấy tủy sống.\n- DSA (Chụp mạch số hóa xóa nền): Chỉ định chuyên biệt cho bệnh lý MẠCH MÁU tủy (dị dạng thông động - tĩnh mạch tủy AVM/AVF), là thủ thuật xâm lấn.\n\n• Ghi chú hiệu đính:\nXác nhận ghi chú của SVTN ('all in MRI') là ĐÚNG theo bài giảng Chẩn đoán hình ảnh Thần kinh - Cột sống ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Trong thăm khám tổn thương tủy sống (chấn thương tủy, thoát vị đĩa đệm chèn ép tủy/rễ, viêm tủy, u tủy, rỗng tủy), Cộng hưởng từ (MRI) là phương pháp tối ưu nhờ: (1) Độ tương phản mô mềm vượt trội, quan sát trực tiếp nhu mô tủy sống, đĩa đệm, dây chằng và rễ thần kinh; (2) Không sử dụng tia X ion hóa; (3) Không xâm lấn và an toàn nhất.\n\n• Phân tích các phương án khác:\n- B. Cắt lớp vi tính (CLVT): Sai về đánh giá nhu mô tủy (nhiễu ảnh xương, có tia X). Sẽ ưu tiên hơn khi cần đánh giá chi tiết vỡ xương phức tạp thân/cung sau đốt sống trong chấn thương cấp.\n- C. X-quang cột sống quy ước: Sai vì không thấy được nhu mô tủy sống hay đĩa đệm, chỉ khảo sát sơ bộ trục và xương cột sống.\n- D. Chụp mạch số hóa xóa nền (DSA): Sai vì là thủ thuật XÂM LẤN (luồn ống thông nội mạch, dùng tia X và cản quang iod). Sẽ là tiêu chuẩn vàng khi chẩn đoán và can thiệp dị dạng mạch máu tủy (AVM/AVF)."
     },
     {
       "id": "q_321",
@@ -5901,15 +6039,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 321 (Phần V). [Phần 2 - Mục 25] Tổn thương cơ bàn đạp gặp trong tổn thương dây TK sọ\nnào?",
+      "q": "Câu 321 (Phần V). [Phần 2 - Mục 25] Tổn thương cơ bàn đạp (gây triệu chứng tăng thính lực đau) gặp trong tổn thương dây thần kinh sọ nào?",
       "options": [
         "A. Dây thần kinh sọ VII (dây thần kinh mặt)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Dây thần kinh sọ V (dây thần kinh sinh ba)",
+        "C. Dây thần kinh sọ VIII (dây tiền đình - ốc tai)",
+        "D. Dây thần kinh sọ IX (dây thiệt hầu)"
       ],
       "correct_idx": 0,
       "ans": "A. Dây thần kinh sọ VII (dây thần kinh mặt)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cơ bàn đạp nằm trong hòm nhĩ được chi phối bởi nhánh thần kinh cơ bàn đạp tách từ đoạn trong xương đá của dây thần kinh VII. Tổn thương dây VII đoạn gần (trước chỗ tách nhánh này) gây liệt cơ...",
-      "exp": "Cơ bàn đạp nằm trong hòm nhĩ được chi phối bởi nhánh thần kinh cơ bàn đạp tách từ đoạn trong xương đá của dây thần kinh VII. Tổn thương dây VII đoạn gần (trước chỗ tách nhánh này) gây liệt cơ bàn đạp và triệu chứng tăng thính lực đau (hyperacusis).\n\n• Phân tích các phương án khác:\n- Dây V (nhánh V3 - hàm dưới): Chi phối cơ căng màng nhĩ (tensor tympani), không phải cơ bàn đạp.\n- Dây VIII: Dẫn truyền cảm giác thính giác và thăng bằng, không có chức năng vận động cơ.\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 24. Xác nhận đáp án chuẩn Giải phẫu học ĐHYHN là Dây thần kinh sọ VII.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Cơ bàn đạp nằm trong hòm nhĩ có chức năng giảm biên độ rung xương bàn đạp để bảo vệ tai trong trước âm thanh lớn, được chi phối bởi nhánh thần kinh cơ bàn đạp tách từ đoạn trong xương đá của DÂY THẦN KINH VII. Tổn thương dây VII đoạn gần (trước chỗ tách nhánh cơ bàn đạp) gây liệt cơ bàn đạp và triệu chứng tăng thính lực đau (hyperacusis).\n\n• Phân tích các phương án khác:\n- B. Dây thần kinh sọ V: Sai với cơ bàn đạp. Nhánh hàm dưới (V3) chi phối cơ CĂNG MÀNG NHĨ (tensor tympani) và các cơ nhai. Sẽ đúng nếu đề hỏi dây thần kinh chi phối cơ căng màng nhĩ.\n- C. Dây thần kinh sọ VIII: Sai vì dây VIII là dây cảm giác đặc biệt dẫn truyền thính giác và thăng bằng, không có nhánh vận động cơ. Tổn thương gây điếc tiếp nhận, ù tai, chóng mặt.\n- D. Dây thần kinh sọ IX: Sai vì dây IX chi phối cảm giác 1/3 sau lưỡi, hầu, xoang cảnh và vận động cơ trâm hầu, không chi phối cơ bàn đạp."
     },
     {
       "id": "q_322",
@@ -5935,16 +6075,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 323 (Phần V). [Phần 2 - Mục 27] Chụp mạch xóa nền, ý nào sai:",
+      "q": "Câu 323 (Phần V). [Phần 2 - Mục 27] Về kỹ thuật chụp mạch máu số hóa xóa nền (DSA), nhận định nào sau đây SAI?",
       "options": [
-        "A. Sử dụng tia X",
-        "B. Sử dụng từ trường",
-        "C. Là phương pháp thăm khám an toàn nhất"
+        "A. Sử dụng tia X kết hợp bơm thuốc cản quang vào lòng mạch",
+        "B. Sử dụng từ trường mạnh và sóng tần số radio để tạo ảnh mạch máu",
+        "C. Là thủ thuật xâm lấn (luồn ống thông qua động mạch đùi hoặc động mạch quay)",
+        "D. Là tiêu chuẩn vàng đánh giá dị dạng mạch máu não và cho phép can thiệp điều trị cùng thì"
       ],
       "correct_idx": 1,
-      "ans": "B. Sử dụng từ trường",
+      "ans": "B. Sử dụng từ trường mạnh và sóng tần số radio để tạo ảnh mạch máu",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Chụp mạch máu số hóa xóa nền (DSA - Digital Subtraction Angiography) có các đặc điểm chuẩn theo Chẩn đoán hình ảnh ĐHYHN: - Nguyên lý: SỬ DỤNG TIA X kết hợp bơm thuốc cản quang chứa iod trực...",
-      "exp": "Chụp mạch máu số hóa xóa nền (DSA - Digital Subtraction Angiography) có các đặc điểm chuẩn theo Chẩn đoán hình ảnh ĐHYHN:\n- Nguyên lý: SỬ DỤNG TIA X kết hợp bơm thuốc cản quang chứa iod trực tiếp vào lòng mạch qua catheter, sau đó máy tính xóa nền xương và mô mềm để chỉ hiển thị cây mạch máu rõ nét (do đó A. 'Sử dụng tia X' là ĐÚNG).\n- Bản chất kỹ thuật: Là phương pháp XÂM LẤN (luồn ống thông từ động mạch đùi hoặc động mạch quay lên động mạch cảnh/đốt sống), có nguy cơ tai biến (chảy máu vị trí chọc, huyết khối tắc mạch, bóc tách mạch, phản vệ/độc thận thuốc cản quang, nhiễm xạ) -> KHÔNG PHẢI là phương pháp thăm khám an toàn nhất (C SAI).\n- DSA KHÔNG sử dụng từ trường (B SAI — từ trường là nguyên lý của MRI/MRA).\n\n• Phân tích các phương án khác:\n- A. Sử dụng tia X: Là phát biểu ĐÚNG về DSA (nên không chọn khi đề hỏi 'ý nào sai').\n- Nếu đề hỏi 'phương pháp thăm khám mạch máu não có độ phân giải cao nhất / tiêu chuẩn vàng chẩn đoán dị dạng mạch máu (AVM, túi phình nhỏ) và cho phép can thiệp điều trị cùng thì' -> đó mới là ưu điểm của DSA.\n\n• Ghi chú hiệu đính:\nXác nhận phát hiện của SVTN (bôi màu cả B và C): CẢ HAI phương án B ('Sử dụng từ trường') và C ('Là phương pháp thăm khám an toàn nhất') đều là nhận định SAI về chụp mạch số hóa xóa nền (DSA)! Nguyên nhân là sinh viên chép gộp 2 ý nhiễu hoặc đề gốc chỉ chứa 1 trong 2 ý này.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo bài giảng Chẩn đoán hình ảnh Thần kinh ĐHYHN, chụp mạch máu số hóa xóa nền (DSA - Digital Subtraction Angiography) sử dụng TIA X kết hợp bơm thuốc cản quang iod trực tiếp vào lòng mạch qua catheter (thủ thuật xâm lấn), sau đó máy tính xóa nền xương và mô mềm để hiển thị rõ cây mạch máu. DSA hoàn toàn KHÔNG sử dụng từ trường — sử dụng từ trường và sóng tần số radio là nguyên lý của Cộng hưởng từ mạch máu (MRA). Do đó B là nhận định SAI (đáp án cần chọn).\n\n• Phân tích các phương án khác:\n- A. Sử dụng tia X và thuốc cản quang: Đúng với DSA (nên không chọn).\n- C. Là thủ thuật xâm lấn: Đúng với DSA (nên không chọn; vì là thủ thuật xâm lấn có nguy cơ tai biến chảy máu, huyết khối, bóc tách, nhiễm xạ nên DSA không phải phương pháp an toàn nhất).\n- D. Là tiêu chuẩn vàng đánh giá dị dạng mạch máu và cho phép can thiệp: Đúng với DSA (nên không chọn; dùng chẩn đoán và nút phình mạch, dị dạng thông động tĩnh mạch AVM, lấy huyết khối cơ học).\n- Lưu ý: Phương án B sẽ đúng nếu đề hỏi về nguyên lý của chụp cộng hưởng từ mạch máu (MRA)."
     },
     {
       "id": "q_324",
@@ -5956,12 +6097,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Xoang bướm",
         "B. Xoang hang",
-        "C. Xương đá"
+        "C. Xương đá",
+        "D. Bao cảnh"
       ],
       "correct_idx": 0,
       "ans": "A. Xoang bướm",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Đường đi giải phẫu của động mạch cảnh trong (phân loại 7 đoạn Bouthillier: C1 cổ, C2 xương đá, C3 lỗ rách, C4 xoang hang, C5 mỏm yên, C6 mắt, C7 thông): - Động mạch cảnh trong đi trong bao...",
-      "exp": "Đường đi giải phẫu của động mạch cảnh trong (phân loại 7 đoạn Bouthillier: C1 cổ, C2 xương đá, C3 lỗ rách, C4 xoang hang, C5 mỏm yên, C6 mắt, C7 thông):\n- Động mạch cảnh trong đi trong bao cảnh ở cổ (C1), chui vào ống động mạch cảnh trong XƯƠNG ĐÁ (C2), lướt qua lỗ rách (C3), rồi đi xuyên bên trong XOANG HANG (C4).\n- Trên đường đi trong xoang hang, động mạch chỉ áp sát vào mặt ngoài của thân xương bướm (tạo nên rãnh/ấn động mạch cảnh ở thành bên xoang bướm), TUYỆT ĐỐI KHÔNG đi xuyên vào trong lòng XOANG BƯỚM (vốn là xoang cạnh mũi chứa khí).\n\n• Phân tích các phương án khác:\n- B. Xoang hang: ĐM cảnh trong đi xuyên qua lòng xoang hang (cùng dây TK VI ở sát phía ngoài động mạch).\n- C. Xương đá: ĐM cảnh trong đi trong ống động mạch cảnh khoét xuyên qua phần đá xương thái dương.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A (Xoang bướm) của SVTN là ĐÚNG. Ghi chú phân đoạn C1–C7 của SVTN cũng chuẩn theo Giải phẫu học & Chẩn đoán hình ảnh ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu học ĐHYHN, trên đường đi từ cổ lên nền sọ (phân đoạn Bouthillier C1–C7), động mạch cảnh trong đi trong bao cảnh ở cổ (C1), chui qua ống động mạch cảnh trong XƯƠNG ĐÁ (C2), lướt qua lỗ rách (C3), rồi đi xuyên qua lòng XOANG HANG (C4). Động mạch chỉ áp sát mặt ngoài thân xương bướm (tạo rãnh động mạch cảnh ở thành bên xoang bướm), TUYỆT ĐỐI KHÔNG đi vào trong lòng XOANG BƯỚM (xoang cạnh mũi chứa khí).\n\n• Phân tích các phương án khác:\n- B. Xoang hang: ĐM cảnh trong CÓ đi xuyên trong lòng xoang hang (cùng dây TK VI ở sát phía ngoài động mạch) → không chọn.\n- C. Xương đá: ĐM cảnh trong CÓ đi trong ống động mạch cảnh khoét trong phần đá xương thái dương → không chọn.\n- D. Bao cảnh: ĐM cảnh trong (đoạn cổ) CÓ nằm trong bao cảnh cùng tĩnh mạch cảnh trong và dây TK X → không chọn."
     },
     {
       "id": "q_325",
@@ -5969,15 +6111,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 325 (Phần V). [Phần 2 - Mục 29 - Ý 1] 1. Việc cần làm đầu tiên:",
+      "q": "Câu 325 (Phần V). [Phần 2 - Mục 29 - Ý 1] 1. Xét nghiệm máu cơ bản cần làm đầu tiên để định hướng nhóm căn nguyên nhiễm trùng cho bệnh nhân này là:",
       "options": [
-        "A. Xét nghiệm sinh hoá máu",
-        "B. Xét nghiệm số lượng bạch cầu máu"
+        "A. Xét nghiệm sinh hóa máu thường quy",
+        "B. Xét nghiệm công thức và số lượng bạch cầu máu",
+        "C. Định lượng hormone tuyến giáp",
+        "D. Xét nghiệm đông máu toàn bộ"
       ],
       "correct_idx": 1,
-      "ans": "B. Xét nghiệm số lượng bạch cầu máu",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường: 1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu...",
-      "exp": "Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường:\n1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu (B) là xét nghiệm cơ bản, nhanh chóng giúp định hướng nhóm căn nguyên (bạch cầu đa nhân trung tính tăng gợi ý vi khuẩn, lympho tăng gợi ý virus/lao, bạch cầu ái toan tăng mạnh gợi ý viêm màng não do ký sinh trùng như Angiostrongylus cantonensis).\n2. Bước tiếp theo: Chụp CHT não (A) giúp phát hiện tổn thương nhu mô não/màng não (viêm não, áp xe, lao màng não, ấu trùng sán...) và loại trừ khối choán chỗ/tăng áp lực nội sọ trước khi chọc dò dịch não tủy (và kết hợp xét nghiệm miễn dịch ELISA/PCR xác định căn nguyên).\n3. Xử trí sau khi có nguyên nhân: Phải điều trị ĐẶC HIỆU THEO NGUYÊN NHÂN (kháng sinh đúng phổ nếu vi khuẩn kháng thuốc/lao, acyclovir nếu HSV, thuốc kháng nấm nếu Cryptococcus, albendazole/corticoid nếu ký sinh trùng) kết hợp điều trị triệu chứng hỗ trợ.\n\n• Phân tích các phương án khác:\n- Câu 1 - A (Sinh hóa máu): Không định hướng trực tiếp nhóm tác nhân nhiễm trùng bằng công thức bạch cầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Xét nghiệm sinh hoá máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Xét nghiệm số lượng bạch cầu máu).",
+      "ans": "B. Xét nghiệm công thức và số lượng bạch cầu máu",
+      "hint": "Nghĩ tới xét nghiệm huyết học cơ bản giúp phân biệt định hướng vi khuẩn (neutrophil), virus/lao (lympho) hay ký sinh trùng (eosinophil).",
+      "exp": "Ở bệnh nhân sốt cao kéo dài 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường, xét nghiệm công thức và số lượng bạch cầu máu (B) là bước đầu tiên cơ bản, nhanh chóng giúp định hướng nhóm căn nguyên: bạch cầu đa nhân trung tính tăng mạnh gợi ý vi khuẩn, lympho tăng gợi ý virus/lao, còn bạch cầu ái toan tăng cao gợi ý mạnh viêm màng não do ký sinh trùng (như Angiostrongylus cantonensis).\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm sinh hóa máu thường quy: Sai với mục tiêu định hướng nhóm tác nhân nhiễm trùng ban đầu (sinh hóa máu chỉ đánh giá chức năng gan, thận, điện giải, đường huyết hỗ trợ).\n- C. Định lượng hormone tuyến giáp: Sai vì bệnh cảnh là nhiễm trùng thần kinh trung ương, không phải rối loạn nội tiết tuyến giáp.\n- D. Xét nghiệm đông máu toàn bộ: Sai vì không định hướng được nhóm căn nguyên nhiễm trùng (chỉ cần kiểm tra trước thủ thuật chọc dò thắt lưng nếu nghi rối loạn đông máu hoặc xuất huyết).",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r80",
       "is_trap": true,
       "trap_note": "HIỆU ĐÍNH & ĐỐI CHIẾU ĐỀ GỐC (ISSR K119 Câu 50 & Đội Máu K117 trang 5): Đây là case bệnh nhân (thường là trẻ em) sốt cao/viêm màng não điều trị kháng sinh không đáp ứng (gợi ý căn nguyên virus/ký sinh trùng/nấm/lao). (1) Xác nhận câu 1 chọn B. Xét nghiệm số lượng/công thức..."
@@ -5988,15 +6132,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 326 (Phần V). [Phần 2 - Mục 29 - Ý 2] 2. Cần làm tiếp theo",
+      "q": "Câu 326 (Phần V). [Phần 2 - Mục 29 - Ý 2] 2. Phương tiện chẩn đoán hình ảnh cần làm tiếp theo để đánh giá tổn thương nhu mô não - màng não cho bệnh nhân là:",
       "options": [
-        "A. CHT não",
-        "B. CHT mạch máu não"
+        "A. Cộng hưởng từ (CHT) sọ não",
+        "B. Cộng hưởng từ mạch máu não (MRA)",
+        "C. X-quang sọ thẳng - nghiêng",
+        "D. Siêu âm Doppler xuyên sọ"
       ],
       "correct_idx": 0,
-      "ans": "A. CHT não",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường: 1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu...",
-      "exp": "Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường:\n1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu (B) là xét nghiệm cơ bản, nhanh chóng giúp định hướng nhóm căn nguyên (bạch cầu đa nhân trung tính tăng gợi ý vi khuẩn, lympho tăng gợi ý virus/lao, bạch cầu ái toan tăng mạnh gợi ý viêm màng não do ký sinh trùng như Angiostrongylus cantonensis).\n2. Bước tiếp theo: Chụp CHT não (A) giúp phát hiện tổn thương nhu mô não/màng não (viêm não, áp xe, lao màng não, ấu trùng sán...) và loại trừ khối choán chỗ/tăng áp lực nội sọ trước khi chọc dò dịch não tủy (và kết hợp xét nghiệm miễn dịch ELISA/PCR xác định căn nguyên).\n3. Xử trí sau khi có nguyên nhân: Phải điều trị ĐẶC HIỆU THEO NGUYÊN NHÂN (kháng sinh đúng phổ nếu vi khuẩn kháng thuốc/lao, acyclovir nếu HSV, thuốc kháng nấm nếu Cryptococcus, albendazole/corticoid nếu ký sinh trùng) kết hợp điều trị triệu chứng hỗ trợ.\n\n• Phân tích các phương án khác:\n- Câu 2 - B (CHT mạch máu não - MRA): Chỉ chỉ định khi nghi ngờ bệnh lý mạch máu não (tắc mạch, phình mạch, dị dạng mạch), không phải chỉ định ưu tiên trong nhiễm trùng thần kinh không đáp ứng kháng sinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (CHT mạch máu não): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. CHT não).",
+      "ans": "A. Cộng hưởng từ (CHT) sọ não",
+      "hint": "Chọn phương tiện hình ảnh khảo sát trực tiếp nhu mô não và màng não nhạy nhất.",
+      "exp": "Trên bệnh nhân sốt kéo dài nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường, chụp Cộng hưởng từ (CHT) sọ não (A) là bước hình ảnh học ưu tiên tiếp theo vì nhạy nhất trong phát hiện tổn thương viêm màng não, viêm não (như HSV ở thùy thái dương), ổ áp xe, u lao hay tổn thương ký sinh trùng, đồng thời loại trừ khối choán chỗ/nguy cơ tụt kẹt não trước khi chọc dò dịch não tủy.\n\n• Phân tích các phương án khác:\n- B. Cộng hưởng từ mạch máu não (MRA): Sai. Chỉ ưu tiên khi nghi ngờ bệnh lý mạch máu não (hẹp tắc mạch, phình mạch, dị dạng mạch), không đánh giá chi tiết nhu mô và màng não bằng CHT sọ não.\n- C. X-quang sọ thẳng - nghiêng: Sai. Không đánh giá được nhu mô não hay màng não, hiện hầu như không dùng trong nhiễm trùng thần kinh trung ương.\n- D. Siêu âm Doppler xuyên sọ: Sai. Chỉ đo vận tốc dòng chảy động mạch não (như theo dõi co thắt mạch sau xuất huyết dưới nhện), không quan sát được tổn thương viêm nhu mô não.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r80",
       "is_trap": true,
       "trap_note": "HIỆU ĐÍNH & ĐỐI CHIẾU ĐỀ GỐC (ISSR K119 Câu 50 & Đội Máu K117 trang 5): Đây là case bệnh nhân (thường là trẻ em) sốt cao/viêm màng não điều trị kháng sinh không đáp ứng (gợi ý căn nguyên virus/ký sinh trùng/nấm/lao). (1) Xác nhận câu 1 chọn B. Xét nghiệm số lượng/công thức..."
@@ -6007,15 +6153,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 327 (Phần V). [Phần 2 - Mục 29 - Ý 3] 3. Sau khi xác định được nguyên nhân cần làm gì:",
+      "q": "Câu 327 (Phần V). [Phần 2 - Mục 29 - Ý 3] 3. Sau khi xét nghiệm xác định được chính xác căn nguyên gây bệnh, hướng xử trí chính là:",
       "options": [
-        "A. Điều trị kháng sinh đặc hiệu",
-        "B. Điều trị triệu chứng"
+        "A. Điều trị thuốc đặc hiệu theo căn nguyên (kết hợp hỗ trợ triệu chứng)",
+        "B. Chỉ điều trị triệu chứng đơn thuần",
+        "C. Tiếp tục duy trì kháng sinh phổ rộng ban đầu dù không đáp ứng",
+        "D. Phẫu thuật mở sọ giải áp ngay cho mọi trường hợp"
       ],
       "correct_idx": 0,
-      "ans": "A. Điều trị kháng sinh đặc hiệu",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường: 1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu...",
-      "exp": "Phân tích chuỗi xử trí lâm sàng bệnh nhân sốt cao 5 ngày nghi nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường:\n1. Xét nghiệm đầu tiên: Công thức/số lượng bạch cầu máu (B) là xét nghiệm cơ bản, nhanh chóng giúp định hướng nhóm căn nguyên (bạch cầu đa nhân trung tính tăng gợi ý vi khuẩn, lympho tăng gợi ý virus/lao, bạch cầu ái toan tăng mạnh gợi ý viêm màng não do ký sinh trùng như Angiostrongylus cantonensis).\n2. Bước tiếp theo: Chụp CHT não (A) giúp phát hiện tổn thương nhu mô não/màng não (viêm não, áp xe, lao màng não, ấu trùng sán...) và loại trừ khối choán chỗ/tăng áp lực nội sọ trước khi chọc dò dịch não tủy (và kết hợp xét nghiệm miễn dịch ELISA/PCR xác định căn nguyên).\n3. Xử trí sau khi có nguyên nhân: Phải điều trị ĐẶC HIỆU THEO NGUYÊN NHÂN (kháng sinh đúng phổ nếu vi khuẩn kháng thuốc/lao, acyclovir nếu HSV, thuốc kháng nấm nếu Cryptococcus, albendazole/corticoid nếu ký sinh trùng) kết hợp điều trị triệu chứng hỗ trợ.\n\n• Phân tích các phương án khác:\n- Câu 3 - B (Chỉ điều trị triệu chứng): Không đủ khi đã xác định được căn nguyên có thuốc điều trị đặc hiệu (trừ các trường hợp viêm màng não do virus lành tính như Enterovirus không có thuốc kháng virus đặc hiệu).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & ĐỐI CHIẾU ĐỀ GỐC (ISSR K119 Câu 50 & Đội Máu K117 trang 5): Đây là case bệnh nhân (thường là trẻ em) sốt cao/viêm màng não điều trị kháng sinh không đáp ứng (gợi ý căn nguyên virus/ký sinh trùng/nấm/lao). (1) Xác nhận câu 1 chọn B. Xét nghiệm số lượng/công thức bạch cầu máu là ĐÚNG; (2) Câu 2 trong 2 lựa chọn SVTN ghi chọn A. CHT não (lưu ý đề gốc K117/K119 có thêm lựa chọn ELISA chẩn đoán căn nguyên); (3) HIỆU ĐÍNH CÂU 3: SVTN ghi A là 'Điều trị kháng sinh đặc hiệu' — cần sửa theo đề gốc ĐHYHN là 'Điều trị THUỐC ĐẶC HIỆU NGUYÊN NHÂN' (vì nếu căn nguyên là virus, nấm hoặc ký sinh trùng thì không dùng kháng sinh mà dùng thuốc kháng virus/kháng nấm/diệt KST đặc hiệu!).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Điều trị triệu chứng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Điều trị kháng sinh đặc hiệu).",
+      "ans": "A. Điều trị thuốc đặc hiệu theo căn nguyên (kết hợp hỗ trợ triệu chứng)",
+      "hint": "Nhớ nguyên tắc điều trị bệnh nhiễm trùng thần kinh sau khi đã có kết quả vi sinh/ký sinh trùng định danh.",
+      "exp": "Sau khi xác định chính xác căn nguyên gây nhiễm trùng thần kinh trung ương không đáp ứng kháng sinh thông thường, nguyên tắc cốt lõi là ĐIỀU TRỊ THUỐC ĐẶC HIỆU THEO CĂN NGUYÊN (kháng sinh đúng phổ/kháng lao nếu vi khuẩn đặc biệt hoặc lao, acyclovir nếu virus HSV, thuốc kháng nấm nếu Cryptococcus, albendazole/corticoid nếu ký sinh trùng) kết hợp điều trị hỗ trợ triệu chứng.\n\n• Phân tích các phương án khác:\n- B. Chỉ điều trị triệu chứng đơn thuần: Sai khi đã tìm ra căn nguyên có thuốc đặc hiệu (chỉ áp dụng điều trị triệu chứng đơn thuần với viêm màng não do virus lành tính không có thuốc đặc trị như Enterovirus).\n- C. Tiếp tục duy trì kháng sinh ban đầu dù không đáp ứng: Sai vì gây chậm trễ điều trị đặc hiệu, tăng nguy cơ biến chứng thần kinh nặng và tử vong.\n- D. Phẫu thuật mở sọ giải áp ngay cho mọi trường hợp: Sai vì đa số nhiễm trùng thần kinh trung ương điều trị nội khoa đặc hiệu; phẫu thuật chỉ đặt ra khi có chỉ định ngoại khoa cụ thể (áp xe não lớn có hiệu ứng khối, tụ mủ dưới màng cứng, giãn não thất cấp).",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r80",
       "is_trap": true,
       "trap_note": "HIỆU ĐÍNH & ĐỐI CHIẾU ĐỀ GỐC (ISSR K119 Câu 50 & Đội Máu K117 trang 5): Đây là case bệnh nhân (thường là trẻ em) sốt cao/viêm màng não điều trị kháng sinh không đáp ứng (gợi ý căn nguyên virus/ký sinh trùng/nấm/lao). (1) Xác nhận câu 1 chọn B. Xét nghiệm số lượng/công thức..."
@@ -6044,15 +6192,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 329 (Phần V). [Phần 2 - Mục 31] Cơ chế hình thành trí nhớ: kéo dài thời gian dẫn truyền\nqua synap",
+      "q": "Câu 329 (Phần V). [Phần 2 - Mục 31] Cơ chế 'kéo dài thời gian dẫn truyền qua synap' cùng với vòng phản xạ dội lại là cơ sở sinh lý của loại trí nhớ nào?",
       "options": [
-        "A. 'Kéo dài thời gian dẫn truyền qua synap' (cùng với mạch nơron dội lại và tăng cường sau kích thích tần số cao) là cơ chế của TRÍ NHỚ NGẮN HẠN / TẠM THỜI; còn TRÍ NHỚ DÀI HẠN...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Trí nhớ ngắn hạn (trí nhớ tạm thời)",
+        "B. Trí nhớ dài hạn",
+        "C. Phản xạ tủy sống không điều kiện",
+        "D. Quên ngược chiều sau chấn thương sọ não"
       ],
       "correct_idx": 0,
-      "ans": "A. 'Kéo dài thời gian dẫn truyền qua synap' (cùng với mạch nơron dội lại và tăng cường sau kích thích tần số cao) là cơ chế của TRÍ NHỚ NGẮN HẠN / TẠM THỜI; còn TRÍ NHỚ DÀI HẠN...",
+      "ans": "A. Trí nhớ ngắn hạn (trí nhớ tạm thời)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập): 1. Trí nhớ tạm thời / ngắn hạn (vài giây đến vài phút/giờ): Hình thành do (a) các vòng xung động điện thế dội lại...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập):\n1. Trí nhớ tạm thời / ngắn hạn (vài giây đến vài phút/giờ): Hình thành do (a) các vòng xung động điện thế dội lại (reverberating circuits), (b) hiện tượng tăng cường dẫn truyền sau kích thích và (c) KÉO DÀI THỜI GIAN DẪN TRUYỀN QUA SYNAP (do thay đổi tạm thời dòng Ca2+ và giải phóng chất dẫn truyền thần kinh tại cúc tận cùng).\n2. Trí nhớ dài hạn (nhiều ngày đến suốt đời): Hình thành do (a) BIẾN ĐỔI CẤU TRÚC VÀ CHỨC NĂNG SYNAP (tăng số lượng cúc tận cùng, tăng diện tích màng synap, tăng số lượng túi synap và thụ thể), và (b) tổng hợp các PROTEIN / PEPTID NHỚ mới (nhờ hoạt hóa phiên mã gen qua CREB).\n\n• Phân tích các phương án khác:\n- Bẫy đề thi hay gặp (đối chiếu Review Đội Máu K118 câu 47 và ISSR K119 câu 24): Khi đề hỏi 'Cơ chế hình thành TRÍ NHỚ DÀI HẠN' -> phải chọn đáp án có 'biến đổi cấu trúc synap + tổng hợp peptid nhớ', KHÔNG chọn đáp án chỉ có 'kéo dài thời gian dẫn truyền qua synap'.\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú ôn tập Sinh lý trí nhớ. Chuẩn hóa và phân biệt rạch ròi cơ chế TRÍ NHỚ NGẮN HẠN (tạm thời) với TRÍ NHỚ DÀI HẠN theo giáo trình Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý trí nhớ và học tập), TRÍ NHỚ NGẮN HẠN (tạm thời, kéo dài vài giây đến vài phút/giờ) được hình thành dựa trên các biến đổi chức năng tạm thời gồm: (1) vòng xung động điện thế dội lại (reverberating circuits), (2) tăng cường dẫn truyền sau kích thích tần số cao và (3) KÉO DÀI THỜI GIAN DẪN TRUYỀN QUA SYNAP (do thay đổi tạm thời dòng Ca2+ và giải phóng chất dẫn truyền tại cúc tận cùng).\n\n• Phân tích các phương án khác:\n- B. Trí nhớ dài hạn: Sai. Trí nhớ dài hạn dựa trên hai cơ chế bền vững là BIẾN ĐỔI CẤU TRÚC thực thể của synap (tăng số lượng cúc tận cùng, diện tích màng, túi synap) và TỔNG HỢP PROTEIN / PEPTID NHỚ mới. Sẽ đúng nếu đề hỏi về biến đổi cấu trúc synap và tổng hợp peptid nhớ.\n- C. Phản xạ tủy sống không điều kiện: Sai vì phản xạ tủy sống là cung phản xạ bẩm sinh cố định, không phải cơ chế lưu giữ trí nhớ.\n- D. Quên ngược chiều sau chấn thương sọ não: Sai vì đây là rối loạn mất ký ức trước sang chấn do gián đoạn quá trình củng cố trí nhớ, không phải cơ chế hình thành trí nhớ."
     },
     {
       "id": "q_330",
@@ -6078,15 +6228,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 331 (Phần V). [Phần 2 - Mục 33] Vùng Broca: Nằm ở thuỳ trán, vùng 44,45",
+      "q": "Câu 331 (Phần V). [Phần 2 - Mục 33] Vị trí giải phẫu chính xác của vùng Broca (trung tâm vận động ngôn ngữ) trên vỏ não là:",
       "options": [
-        "A. Vùng Broca nằm ở hồi trán dưới của THÙY TRÁN, tương ứng vùng Brodmann 44 và 45 (ở bán cầu ưu thế, thường là bán cầu trái).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hồi trán dưới thuộc thùy trán (vùng Brodmann 44, 45) ở bán cầu ưu thế",
+        "B. Phần sau hồi thái dương trên thuộc thùy thái dương (vùng Brodmann 22)",
+        "C. Hồi sau trung tâm thuộc thùy đỉnh (vùng Brodmann 3, 1, 2)",
+        "D. Hai bờ rãnh cựa thuộc thùy chẩm (vùng Brodmann 17)"
       ],
       "correct_idx": 0,
-      "ans": "A. Vùng Broca nằm ở hồi trán dưới của THÙY TRÁN, tương ứng vùng Brodmann 44 và 45 (ở bán cầu ưu thế, thường là bán cầu trái).",
+      "ans": "A. Hồi trán dưới thuộc thùy trán (vùng Brodmann 44, 45) ở bán cầu ưu thế",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của hồi trán dưới (thùy trán), ngay phía trước vùng vận động sơ cấp điều khiển mặt - miệng - thanh quản. Tổn thương vùng...",
-      "exp": "Vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của hồi trán dưới (thùy trán), ngay phía trước vùng vận động sơ cấp điều khiển mặt - miệng - thanh quản. Tổn thương vùng Broca gây thất ngôn vận động (bệnh nhân hiểu được lời nói nhưng nói khó khăn, ngập ngừng, không lưu loát hoặc không nói được).\n\n• Phân tích các phương án khác:\n- Không nhầm với vùng Wernicke (vùng hiểu ngôn ngữ, Brodmann 22, nằm ở phần sau hồi thái dương trên thuộc thùy thái dương -> tổn thương gây thất ngôn cảm giác: nói lưu loát nhưng vô nghĩa và không hiểu lời nói).\n\n• Ghi chú hiệu đính:\nTrùng Phần 1 - Câu 36. Xác nhận ghi chú của SVTN là ĐÚNG theo Giải phẫu học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu đại não ĐHYHN, vùng Broca (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của HỒI TRÁN DƯỚI thuộc THÙY TRÁN, tương ứng vùng Brodmann 44 và 45 ở bán cầu ưu thế (thường là bán cầu trái). Tổn thương gây thất ngôn vận động (hiểu được lời nói nhưng nói khó, không lưu loát).\n\n• Phân tích các phương án khác:\n- B. Phần sau hồi thái dương trên (Brodmann 22): Sai. Đây là vị trí của VÙNG WERNICKE (vùng hiểu ngôn ngữ); tổn thương gây thất ngôn cảm giác (nói lưu loát nhưng vô nghĩa, không hiểu lời nói). Sẽ đúng nếu đề hỏi vị trí vùng Wernicke.\n- C. Hồi sau trung tâm (Brodmann 3, 1, 2): Sai. Đây là vùng cảm giác thân thể sơ cấp (S1). Sẽ đúng nếu đề hỏi vùng cảm giác sơ cấp.\n- D. Hai bờ rãnh cựa (Brodmann 17): Sai. Đây là vùng thị giác sơ cấp (V1). Sẽ đúng nếu đề hỏi vùng thị giác sơ cấp."
     },
     {
       "id": "q_332",
@@ -6094,15 +6246,18 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 332 (Phần V). [Phần 2 - Mục 34] 1 câu xung động ức chế cưỡng bức…:",
+      "q": "Câu 332 (Phần V). [Phần 2 - Mục 34] Trong cơ chế thần kinh của nghiện chất, hành vi tìm kiếm phần thưởng mang tính XUNG ĐỘNG ban đầu và hành vi thói quen CƯỠNG BỨC về sau lần lượt do hai cấu trúc nào chi phối?",
       "options": [
-        "A. Nhân bụng đồi thị",
-        "B. Nhân lưng đồi thị"
+        "A. Thể vân bụng (nhân nằm) chi phối xung động; Thể vân lưng (nhân đuôi, bèo sẫm) chi phối cưỡng bức",
+        "B. Thể vân lưng chi phối xung động; Thể vân bụng chi phối cưỡng bức",
+        "C. Nhân bụng đồi thị chi phối xung động; Nhân lưng đồi thị chi phối cưỡng bức",
+        "D. Tiểu não chi phối xung động; Hành não chi phối cưỡng bức"
       ],
       "correct_idx": 0,
-      "ans": "A. Nhân bụng đồi thị",
+      "ans": "A. Thể vân bụng (nhân nằm) chi phối xung động; Thể vân lưng (nhân đuôi, bèo sẫm) chi phối cưỡng bức",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Trong cơ chế thần kinh của hành vi nghiện (bài giảng Vòng tưởng thưởng - Xung động - Cưỡng bức, ĐHYHN): 1. Vòng XUNG ĐỘNG (Impulsivity loop): Xuất phát từ THỂ VÂN BỤNG (Ventral striatum,...",
-      "exp": "Trong cơ chế thần kinh của hành vi nghiện (bài giảng Vòng tưởng thưởng - Xung động - Cưỡng bức, ĐHYHN):\n1. Vòng XUNG ĐỘNG (Impulsivity loop): Xuất phát từ THỂ VÂN BỤNG (Ventral striatum, trung tâm là nhân nằm - Nucleus Accumbens) -> Đồi thị -> Vỏ não trước trán (PFC, cụ thể vỏ não trước trán bụng giữa) -> kiểm soát hành vi tìm kiếm khoái cảm tức thì.\n2. Vòng CƯỠNG BỨC (Compulsivity loop): Khi hành vi nghiện lặp đi lặp lại sẽ chuyển dịch quyền kiểm soát từ thể vân bụng sang THỂ VÂN LƯNG (Dorsal striatum: nhân đuôi và bèo sẫm) -> Đồi thị -> Vỏ não trước ổ mắt (OFC) -> tạo thói quen cưỡng bức khó dừng lại.\nDo đó, nếu đề hỏi cấu trúc tham gia VÒNG CƯỠNG BỨC thì chọn THỂ VÂN LƯNG (tương ứng ý B sau khi hiệu đính thuật ngữ).\n\n• Phân tích các phương án khác:\n- Thể vân bụng (nhân nằm): Là cấu trúc của vòng XUNG ĐỘNG (đúng nếu đề hỏi về vòng xung động / trung tâm tưởng thưởng ban đầu).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH LỖI CHÉP THUẬT NGỮ CỦA SVTN: SVTN chép 'Nhân bụng đồi thị / Nhân lưng đồi thị' (dù chú thích xanh bên cạnh đã tự sửa lại là 'thể vân lưng'). Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức ĐHYHN (Stahl), cấu trúc chính xác là THỂ VÂN BỤNG (vòng xung động) và THỂ VÂN LƯNG (vòng cưỡng bức), KHÔNG phải 'nhân bụng/lưng đồi thị'!\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Module S2.8 ĐHYHN):\n1. Vòng XUNG ĐỘNG (Impulsivity loop): xuất phát từ THỂ VÂN BỤNG (Ventral striatum, trung tâm là nhân nằm - Nucleus Accumbens) → Đồi thị → Vỏ não trước trán bụng trong (VMPFC), chi phối hành vi tìm kiếm khoái cảm tức thì.\n2. Vòng CƯỠNG BỨC (Compulsivity loop): khi nghiện lặp đi lặp lại, kiểm soát dịch chuyển sang THỂ VÂN LƯNG (Dorsal striatum: nhân đuôi và bèo sẫm) → Đồi thị → Vỏ não trước ổ mắt (OFC), tạo thói quen cưỡng bức khó dừng lại.\n\n• Phân tích các phương án khác:\n- B. Đảo ngược vai trò thể vân lưng và thể vân bụng: Sai chiều chuyển dịch vòng nối thần kinh trong nghiện chất.\n- C. Nhân bụng đồi thị / Nhân lưng đồi thị: Sai tên cấu trúc giải phẫu (đây là lỗi chép nhầm kinh điển từ 'thể vân bụng / thể vân lưng'). Đồi thị chỉ là trạm trung chuyển trong cả hai vòng nối.\n- D. Tiểu não / Hành não: Sai vì tiểu não điều hòa thăng bằng - phối hợp động tác, còn hành não chứa các trung tâm sinh tồn hô hấp - tim mạch.",
+      "is_trap": true
     },
     {
       "id": "q_333",
@@ -6112,14 +6267,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 333 (Phần V). [Phần 2 - Mục 35] Đánh giá hiệu quả của sàng tuyển dựa theo:",
       "options": [
-        "A. Tỷ suất mới mắc của nhóm sàng tuyển",
-        "B. Tỷ suất mới mắc của nhóm không sàng tuyển",
-        "C. Tỷ lệ mới mắc của nhóm sàng tuyển và mới mắc của không sàng tuyển"
+        "A. Tỷ suất mới mắc của riêng nhóm sàng tuyển",
+        "B. Tỷ suất mới mắc của riêng nhóm không sàng tuyển",
+        "C. So sánh kết cục (tỷ suất mới mắc/tử vong) giữa nhóm được sàng tuyển và nhóm không sàng tuyển",
+        "D. Tổng số người đồng ý tham gia chương trình sàng tuyển"
       ],
       "correct_idx": 2,
-      "ans": "C. Tỷ lệ mới mắc của nhóm sàng tuyển và mới mắc của không sàng tuyển",
+      "ans": "C. So sánh kết cục (tỷ suất mới mắc/tử vong) giữa nhóm được sàng tuyển và nhóm không sàng tuyển",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Dịch tễ học ĐHYHN, để chứng minh một chương trình sàng tuyển thực sự mang lại hiệu quả cho cộng đồng, không thể chỉ nhìn vào số liệu đơn lẻ của riêng nhóm sàng tuyển (A) hay...",
-      "exp": "Theo giáo trình Dịch tễ học ĐHYHN, để chứng minh một chương trình sàng tuyển thực sự mang lại hiệu quả cho cộng đồng, không thể chỉ nhìn vào số liệu đơn lẻ của riêng nhóm sàng tuyển (A) hay riêng nhóm không sàng tuyển (B), mà BẮT BUỘC phải thiết kế nghiên cứu đối chứng (tốt nhất là thử nghiệm lâm sàng ngẫu nhiên có đối chứng - RCT) để SO SÁNH kết cục giữa NHÓM ĐƯỢC SÀNG TUYỂN và NHÓM KHÔNG SÀNG TUYỂN. Do đó trong 3 lựa chọn hồi tưởng này, C là phương án duy nhất phản ánh nguyên tắc so sánh có nhóm chứng.\n\n• Phân tích các phương án khác:\n- A và B: Chỉ đo lường một nhóm đơn độc, không có nhóm chứng để loại trừ diễn biến tự nhiên của bệnh hay các yếu tố nhiễu.\n- Lưu ý chuyên môn: Nếu đề thi chuẩn có phương án 'Số người được chẩn đoán và điều trị sớm' hoặc 'Giảm tỷ lệ tử vong ở nhóm sàng tuyển so với nhóm không sàng tuyển' (như Review Đội Máu K118 câu 55) thì đó là diễn đạt chính xác nhất về mặt dịch tễ học.\n\n• Ghi chú hiệu đính:\nXác nhận lựa chọn C của SVTN là hợp lý nhất trong 3 phương án đã ghi chép (vì đánh giá hiệu quả sàng tuyển BẮT BUỘC phải so sánh giữa nhóm có sàng tuyển và nhóm không sàng tuyển), ĐỒNG THỜI bổ sung lưu ý chuyên môn Dịch tễ học ĐHYHN về chỉ số đánh giá thực chất.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo giáo trình Dịch tễ học ĐHYHN, để chứng minh một chương trình sàng tuyển thực sự có hiệu quả ở cộng đồng, không thể chỉ dựa vào số liệu đơn lẻ của riêng một nhóm mà BẮT BUỘC phải thiết kế đối chứng (lý tưởng là thử nghiệm ngẫu nhiên có đối chứng - RCT) để SO SÁNH kết cục (tỷ lệ mắc bệnh nặng/tử vong) giữa nhóm ĐƯỢC SÀNG TUYỂN và nhóm KHÔNG SÀNG TUYỂN.\n\n• Phân tích các phương án khác:\n- A và B: Sai vì chỉ đo lường đơn độc một nhóm, không có nhóm đối chứng để loại trừ diễn biến tự nhiên của bệnh hay các yếu tố nhiễu.\n- D. Tổng số người tham gia sàng tuyển: Sai vì chỉ phản ánh độ bao phủ/tỷ lệ tham gia chương trình, không chứng minh được chương trình có giúp phát hiện sớm, điều trị sớm và giảm tử vong hay không."
     },
     {
       "id": "q_334",
@@ -6127,16 +6283,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 334 (Phần V). [Phần 2 - Mục 36] Case: BN buổi tối đi ngủ bth, 3h sáng dậy đi vệ sinh bình\nthường nhưng đến 6h lại xuất hiện liệt nửa mặt trái\nnhưng vẫn có thể nhăn trán nhắm mắt\n1. Thời gian đột quỵ:",
+      "q": "Câu 334 (Phần V). [Phần 2 - Mục 36] Case: BN buổi tối đi ngủ lúc 22h bình thường, 3h sáng dậy đi vệ sinh bình thường nhưng đến 6h sáng xuất hiện liệt 1/4 dưới mặt trái (vẫn nhăn trán và nhắm mắt kín bình thường).\nThời điểm khởi phát đột quỵ (Last Known Well) của bệnh nhân được xác định là:",
       "options": [
         "A. 6h sáng",
-        "B. 22 giờ tối hôm qua",
-        "C. 3h sáng"
+        "B. 22h tối hôm qua",
+        "C. 3h sáng",
+        "D. Thời điểm bệnh nhân đến phòng cấp cứu"
       ],
       "correct_idx": 2,
-      "ans": "C. 3h sáng 2. Tổn thương nhánh nào của thần kinh VII",
+      "ans": "C. 3h sáng",
       "hint": "Gợi ý (Dược lý Thần kinh): 1. Thời điểm khởi phát đột quỵ: Áp dụng nguyên tắc 'Last Known Well' (thời điểm cuối cùng bệnh nhân được thấy hoàn toàn bình thường) -> 3h sáng khi dậy đi vệ sinh vẫn bình thường. 2. Định khu...",
-      "exp": "1. Thời điểm khởi phát đột quỵ: Áp dụng nguyên tắc 'Last Known Well' (thời điểm cuối cùng bệnh nhân được thấy hoàn toàn bình thường) -> 3h sáng khi dậy đi vệ sinh vẫn bình thường.\n2. Định khu tổn thương dây VII: Bệnh nhân liệt nửa mặt trái nhưng vẫn nhăn trán và nhắm mắt bình thường (Charles Bell âm tính) -> chứng tỏ tầng trên mặt được bảo tồn nhờ nhận sợi bó vỏ - nhân từ cả hai bán cầu. Đây là dấu hiệu kinh điển của LIỆT VII TRUNG ƯƠNG bên trái do đột quỵ bán cầu não PHẢI (tổn thương hồi trước trung tâm phải hoặc bó vỏ - nhân phải trước khi bắt chéo xuống nhân dây VII trái ở cầu não).\n\n• Phân tích các phương án khác:\n- Câu 1 - A (6h sáng): Thời điểm phát hiện triệu chứng, không phải thời điểm khởi phát; B (22h tối hôm qua): Không dùng vì 3h sáng đã xác nhận bình thường.\n- Câu 2: Chỉ chọn 'tổn thương nhánh ngoại biên / thân dây VII' khi bệnh nhân bị liệt toàn bộ 1/2 mặt cùng bên (MẤT nếp nhăn trán và nhắm mắt KHÔNG kín).\n\n• Ghi chú hiệu đính:\nXác nhận Câu 1 (C. 3h sáng) của SVTN là ĐÚNG. HIỆU ĐÍNH CÂU 2: Câu hỏi ghi 'Tổn thương nhánh nào của thần kinh VII' dễ gây bẫy! Bệnh nhân liệt mặt trái nhưng VẪN NHĂN TRÁN VÀ NHẮM MẮT KÍN ĐƯỢC -> đây là LIỆT DÂY VII TRUNG ƯƠNG bên trái, tức là tổn thương đường dẫn truyền TRÊN NHÂN (bó vỏ - nhân bên PHẢI ở bán cầu phải), KHÔNG phải tổn thương các nhánh ngoại biên của dây VII!\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.",
+      "exp": "1. Thời điểm khởi phát đột quỵ: Theo hướng dẫn xử trí đột quỵ não cấp ĐHYHN & AHA/ASA, khi bệnh nhân đột quỵ lúc ngủ (wake-up stroke), thời điểm khởi phát được quy ước là thời điểm cuối cùng bệnh nhân được thấy hoàn toàn bình thường (Last Known Well) → 3h sáng (khi dậy đi vệ sinh vẫn bình thường).\n2. Lưu ý định khu đi kèm ca lâm sàng: Bệnh nhân liệt mặt trái nhưng VẪN NHĂN TRÁN VÀ NHẮM MẮT KÍN bình thường (Charles Bell âm tính) → đây là LIỆT DÂY VII TRUNG ƯƠNG bên trái (tổn thương đường vỏ - nhân trên nhân dây VII thuộc bán cầu não PHẢI), KHÔNG phải tổn thương nhánh ngoại biên dây VII.\n\n• Phân tích các phương án khác:\n- A. 6h sáng: Sai vì đây là thời điểm PHÁT HIỆN triệu chứng (first found abnormal), không dùng làm mốc giờ vàng vì đột quỵ có thể đã xảy ra ngay sau 3h sáng.\n- B. 22h tối hôm qua: Sai vì sau đó lúc 3h sáng bệnh nhân vẫn được xác nhận bình thường; chỉ chọn 22h nếu từ lúc đi ngủ đến 6h sáng không ai thấy bệnh nhân bình thường.\n- D. Thời điểm đến phòng cấp cứu: Sai vì đây là mốc nhập viện (door time), không phải thời điểm khởi phát tổn thương não.",
       "is_trap": true,
       "trap_note": "Xác nhận Câu 1 (C. 3h sáng) của SVTN là ĐÚNG. HIỆU ĐÍNH CÂU 2: Câu hỏi ghi 'Tổn thương nhánh nào của thần kinh VII' dễ gây bẫy! Bệnh nhân liệt mặt trái nhưng VẪN NHĂN TRÁN VÀ NHẮM MẮT KÍN ĐƯỢC -> đây là LIỆT DÂY VII TRUNG ƯƠNG bên trái, tức là tổn thương đường dẫn truyền TRÊN..."
     },
@@ -6146,15 +6303,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 335 (Phần V). [Phần 2 - Mục 37] Cho hình ảnh tĩnh mạch não và gọi tên chi tiết",
+      "q": "Câu 335 (Phần V). [Phần 2 - Mục 37] Trên hình ảnh dựng mạch tĩnh mạch não (MRV/CTV) nhìn nghiêng, xoang tĩnh mạch nào được hợp thành trực tiếp bởi tĩnh mạch não lớn (Galen) và xoang tĩnh mạch dọc dưới, chạy chéo xuống sau đổ vào hội lưu xoang?",
       "options": [
-        "A. Các mốc tĩnh mạch não trọng tâm cần thuộc vị trí: Xoang tĩnh mạch dọc trên, Xoang tĩnh mạch dọc dưới, Tĩnh mạch não lớn (Galen), Xoang thẳng, Hội lưu xoang, Xoang ngang, Xoang...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Xoang thẳng (Straight sinus)",
+        "B. Xoang tĩnh mạch dọc trên",
+        "C. Xoang sigma",
+        "D. Xoang hang"
       ],
       "correct_idx": 0,
-      "ans": "A. Các mốc tĩnh mạch não trọng tâm cần thuộc vị trí: Xoang tĩnh mạch dọc trên, Xoang tĩnh mạch dọc dưới, Tĩnh mạch não lớn (Galen), Xoang thẳng, Hội lưu xoang, Xoang ngang, Xoang...",
+      "ans": "A. Xoang thẳng (Straight sinus)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trình tự dòng chảy tĩnh mạch não chuẩn theo Giải phẫu học & Chẩn đoán hình ảnh ĐHYHN: - Hệ nông: Máu vỏ não đổ vào Xoang tĩnh mạch dọc trên (chạy dọc bờ trên liềm đại não) -> đổ về Hội lưu...",
-      "exp": "Trình tự dòng chảy tĩnh mạch não chuẩn theo Giải phẫu học & Chẩn đoán hình ảnh ĐHYHN:\n- Hệ nông: Máu vỏ não đổ vào Xoang tĩnh mạch dọc trên (chạy dọc bờ trên liềm đại não) -> đổ về Hội lưu xoang.\n- Hệ sâu: Hai tĩnh mạch não trong hợp thành Tĩnh mạch não lớn (Tĩnh mạch Galen) -> hợp với Xoang tĩnh mạch dọc dưới (chạy dọc bờ dưới liềm đại não) tạo thành XOANG THẲNG (chạy chéo xuống sau dọc chỗ gặp nhau của liềm đại não và lều tiểu não) -> đổ về Hội lưu xoang.\n- Từ Hội lưu xoang -> máu chảy sang hai bên vào Xoang ngang -> uốn cong hình chữ S thành Xoang sigma -> thoát qua lỗ tĩnh mạch cảnh thành Tĩnh mạch cảnh trong.\n\n• Phân tích các phương án khác:\n- Mẹo phân biệt nhanh trên phim nghiêng: Xoang dọc trên chạy sát vòm sọ ngoài cùng; Xoang dọc dưới chạy song song bên trong nhỏ hơn; Tĩnh mạch Galen là đoạn ngắn cong ở trung tâm sâu; Xoang thẳng là đoạn thẳng chạy chéo xuống sau nối từ TM Galen đến hội lưu xoang.\n\n• Ghi chú hiệu đính:\nMục dạng ghi chú ôn tập (trùng Phần 1 - Câu 6). Hệ thống hóa đầy đủ tên các cấu trúc tĩnh mạch não thường bị chỉ mũi tên trên phim MRV/CTV/DSA trong đề thi S2.8 ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu học & Chẩn đoán hình ảnh ĐHYHN, trình tự dẫn lưu tĩnh mạch não hệ sâu: hai tĩnh mạch não trong hợp thành tĩnh mạch não lớn (tĩnh mạch Galen), sau đó hợp với xoang tĩnh mạch dọc dưới tạo thành XOANG THẲNG (Straight sinus). Xoang thẳng chạy chéo xuống dưới ra sau dọc theo đường giao giữa liềm đại não và lều tiểu não để đổ vào hội lưu các xoang (Torcular Herophili).\n\n• Phân tích các phương án khác:\n- B. Xoang tĩnh mạch dọc trên: Sai. Chạy dọc bờ trên liềm đại não sát vòm sọ ngoài cùng, dẫn lưu hệ tĩnh mạch vỏ não nông đổ vào hội lưu xoang. Sẽ đúng nếu mũi tên chỉ xoang lớn nhất chạy sát vòm sọ.\n- C. Xoang sigma: Sai. Là đoạn uốn cong hình chữ S nối tiếp từ xoang ngang ở nền sọ sau để đổ vào tĩnh mạch cảnh trong tại lỗ tĩnh mạch cảnh. Sẽ đúng nếu mũi tên chỉ đoạn cong hình chữ S gần nền sọ.\n- D. Xoang hang: Sai. Nằm hai bên thân xương bướm (hố sọ giữa), chứa động mạch cảnh trong và dây TK VI, dẫn lưu máu từ tĩnh mạch mắt về xoang đá trên và xoang đá dưới."
     },
     {
       "id": "q_336",
@@ -6170,7 +6329,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "D. Bệnh Huntington (đơn gen HTT)"
       ],
       "correct_idx": 0,
-      "ans": "A. Hội chứng Di George",
+      "ans": "A. Hội chứng DiGeorge (mất đoạn 22q11.2)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Hội chứng DiGeorge (hội chứng mất đoạn 22q11.2) gây ra do ĐỘT BIẾN CẤU TRÚC NHIỄM SẮC THỂ (vi mất đoạn nhánh dài NST số 22 tại vùng q11.2), đặc trưng lâm sàng bởi bất thường tim bẩm sinh,...",
       "exp": "Hội chứng DiGeorge (hội chứng mất đoạn 22q11.2) gây ra do ĐỘT BIẾN CẤU TRÚC NHIỄM SẮC THỂ (vi mất đoạn nhánh dài NST số 22 tại vùng q11.2), đặc trưng lâm sàng bởi bất thường tim bẩm sinh, thiểu sản tuyến ức/cận giáp và nguy cơ rất cao mắc tâm thần phân liệt cũng như chậm phát triển nhận thức.\n\n• Phân tích các phương án khác:\n- B. Hội chứng Rett: Là bệnh DI TRUYỀN ĐƠN GEN (đột biến gen MECP2 nằm trên nhánh dài NST X, di truyền trội liên kết X), KHÔNG phải bất thường cấu trúc hay số lượng NST trên NST đồ — sẽ đúng nếu đề hỏi 'bệnh lý rối loạn phát triển thần kinh do di truyền đơn gen'.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A (Hội chứng DiGeorge) của SVTN là ĐÚNG theo giáo trình Di truyền Y học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
     },
@@ -6180,17 +6339,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 337 (Phần V). [Phần 2 - Mục 39] Trung tâm của hệ viền:",
+      "q": "Câu 337 (Phần V). [Phần 2 - Mục 39] Cấu trúc đóng vai trò trung tâm kiểm soát chính và đường ra quan trọng nhất của hệ viền là:",
       "options": [
         "A. Đồi thị",
-        "B. Nhân vú",
-        "C. Hải mã",
-        "D. Nhân vách"
+        "B. Vùng dưới đồi (Hypothalamus)",
+        "C. Hải mã (Hippocampus)",
+        "D. Nhân vách (Vùng vách)"
       ],
       "correct_idx": 1,
-      "ans": "B. Nhân vú",
+      "ans": "B. Vùng dưới đồi (Hypothalamus)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo Guyton & giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ viền): - VÙNG DƯỚI ĐỒI (Hypothalamus) tuy chỉ chiếm chưa tới 1% thể tích não nhưng là CẤU TRÚC TRUNG TÂM và là đường ra chủ yếu quan...",
-      "exp": "Theo Guyton & giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ viền):\n- VÙNG DƯỚI ĐỒI (Hypothalamus) tuy chỉ chiếm chưa tới 1% thể tích não nhưng là CẤU TRÚC TRUNG TÂM và là đường ra chủ yếu quan trọng nhất của toàn bộ hệ viền, điều phối mọi đáp ứng thực vật (giao cảm/phó giao cảm), nội tiết (trục dưới đồi - tuyến yên) và hành vi cảm xúc/bản năng (đói, khát, giận dữ, sợ hãi, tình dục).\n\n• Phân tích các phương án khác:\n- A. Đồi thị: Là trạm chuyển tiếp cảm giác - vận động chính của não (riêng nhân trước đồi thị tham gia vòng Papez của hệ viền).\n- B. Nhân vú (thể vú): Là một nhóm nhân nằm ở phần sau vùng dưới đồi, nhận sợi từ hồi hải mã qua vòm não (fornix) trong vòng Papez.\n- C. Hải mã (Hippocampus): Trung tâm chuyển đổi trí nhớ ngắn hạn thành trí nhớ dài hạn (đúng nếu đề hỏi 'tổn thương gây quên thuận chiều/ngược chiều' hoặc 'trí nhớ').\n- D. Nhân vách (vùng vách): Liên quan đến cảm giác dễ chịu/khoái cảm và ức chế hung hãn.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & PHỤC DỰNG PHƯƠNG ÁN THIẾU: SVTN không bôi màu trong 4 đáp án A–D và chú thích bên cạnh 'E. Dưới đồi' (phương án đúng bị chép thiếu trong danh sách A–D). Theo giáo trình Sinh lý học ĐHYHN & Guyton (bài Hệ viền), VÙNG DƯỚI ĐỒI (Hypothalamus) mới là TRUNG TÂM CHÍNH / cấu trúc trung tâm chi phối các đáp ứng của hệ viền; trong 4 phương án A–D còn lại, Nhân vú (B) là một cấu trúc thuộc vùng dưới đồi, còn Hải mã (C) đóng vai trò trung tâm về trí nhớ.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Guyton & giáo trình Sinh lý học ĐHYHN (bài Sinh lý hệ viền), VÙNG DƯỚI ĐỒI (Hypothalamus) tuy chỉ chiếm chưa tới 1% thể tích não nhưng là CẤU TRÚC TRUNG TÂM và là đường ra chủ yếu quan trọng nhất của toàn bộ hệ viền, điều phối mọi đáp ứng thực vật (giao cảm/phó giao cảm), nội tiết (trục dưới đồi - tuyến yên) và hành vi cảm xúc/bản năng (đói, khát, giận dữ, sợ hãi, sinh dục).\n\n• Phân tích các phương án khác:\n- A. Đồi thị: Sai. Là trạm chuyển tiếp cảm giác - vận động chính của não (riêng nhân trước đồi thị tham gia vòng Papez của hệ viền).\n- C. Hải mã (Hippocampus): Sai với vai trò đường ra trung tâm của toàn hệ viền. Hải mã là trung tâm củng cố chuyển đổi trí nhớ ngắn hạn thành trí nhớ dài hạn (sẽ đúng nếu đề hỏi cấu trúc tổn thương gây quên thuận chiều).\n- D. Nhân vách (vùng vách): Sai. Chủ yếu liên quan đến cảm giác khoái cảm/thưởng và ức chế phản ứng giận dữ, hung hãn."
     },
     {
       "id": "q_338",
@@ -6198,15 +6357,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 338 (Phần V). [Phần 2 - Mục 40] Brown Sequard có biểu hiện: Bên lành còn cảm giác sâu\nmất đau nhiệt, bên bệnh…..",
+      "q": "Câu 338 (Phần V). [Phần 2 - Mục 40] Trong hội chứng Brown-Séquard (tổn thương cắt ngang nửa tủy sống), biểu hiện lâm sàng điển hình từ dưới mức tổn thương là:",
       "options": [
-        "A. Hội chứng Brown-Séquard (tổn thương nửa tủy sống): BÊN BỆNH (cùng bên tổn thương) bị liệt vận động kiểu trung ương (từ dưới mức tổn thương) + MẤT CẢM GIÁC SÂU CÓ Ý THỨC và xúc...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bên bệnh: liệt vận động trung ương và mất cảm giác sâu có ý thức; Bên lành: mất cảm giác đau - nhiệt nông (còn cảm giác sâu)",
+        "B. Bên bệnh: mất cảm giác đau - nhiệt nông; Bên lành: liệt vận động trung ương và mất cảm giác sâu",
+        "C. Mất hoàn toàn vận động và tất cả các loại cảm giác nông - sâu ở cả hai bên cơ thể",
+        "D. Mất cảm giác đau - nhiệt đối xứng hai bên kiểu treo tại mức tổn thương, còn nguyên vận động và cảm giác sâu"
       ],
       "correct_idx": 0,
-      "ans": "A. Hội chứng Brown-Séquard (tổn thương nửa tủy sống): BÊN BỆNH (cùng bên tổn thương) bị liệt vận động kiểu trung ương (từ dưới mức tổn thương) + MẤT CẢM GIÁC SÂU CÓ Ý THỨC và xúc...",
+      "ans": "A. Bên bệnh: liệt vận động trung ương và mất cảm giác sâu có ý thức; Bên lành: mất cảm giác đau - nhiệt nông (còn cảm giác sâu)",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cơ sở giải phẫu đường dẫn truyền tủy sống giải thích hội chứng Brown-Séquard (cắt ngang nửa tủy sống): 1. Tại BÊN BỆNH (cùng bên tổn thương, phía dưới khoanh tủy tổn thương): - Tổn thương bó...",
-      "exp": "Cơ sở giải phẫu đường dẫn truyền tủy sống giải thích hội chứng Brown-Séquard (cắt ngang nửa tủy sống):\n1. Tại BÊN BỆNH (cùng bên tổn thương, phía dưới khoanh tủy tổn thương):\n- Tổn thương bó vỏ - tủy bên (đã bắt chéo ở hành não từ trước) -> LIỆT VẬN ĐỘNG cùng bên (tăng trương lực cơ, tăng phản xạ gân xương, Babinski +).\n- Tổn thương thừng sau (bó thon, bó chêm — CHƯA bắt chéo ở tủy sống) -> MẤT CẢM GIÁC SÂU CÓ Ý THỨC (rung, vị trí khớp) và xúc giác tinh tế cùng bên.\n2. Tại BÊN LÀNH (đối bên tổn thương, thường dưới mức tổn thương 1–2 khoanh tủy):\n- Tổn thương dải tủy - đồi thị bên (các sợi từ bên đối diện ĐÃ bắt chéo ngay qua mép trắng trước tủy sống để sang đi lên ở nửa tủy bên bệnh) -> MẤT CẢM GIÁC ĐAU VÀ NHIỆT NÔNG ở bên đối diện, trong khi vận động và cảm giác sâu bên lành vẫn bình thường.\n\n• Phân tích các phương án khác:\n- Lưu ý phân biệt với Hội chứng cắt ngang tủy hoàn toàn (mất vận động và mất toàn bộ cảm giác nông - sâu cả hai bên từ dưới mức tổn thương) và Hội chứng rỗng tủy / trung tâm tủy (phân ly cảm giác kiểu treo: mất cảm giác đau - nhiệt hai bên tại mức tổn thương do đứt sợi bắt chéo ở mép trắng trước, còn nguyên cảm giác sâu).\n\n• Ghi chú hiệu đính:\nHoàn thiện vế 'bên bệnh...' còn bỏ lửng của SVTN và xác nhận vế 'bên lành còn cảm giác sâu, mất đau nhiệt' là ĐÚNG theo Giải phẫu & Sinh lý tủy sống ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu và Sinh lý đường dẫn truyền tủy sống ĐHYHN, tổn thương cắt ngang nửa tủy sống (Hội chứng Brown-Séquard) gây phân ly vận động - cảm giác kinh điển từ dưới mức tổn thương:\n- BÊN BỆNH (cùng bên tổn thương): (1) Tổn thương bó vỏ - tủy bên (đã bắt chéo ở hành não) → LIỆT VẬN ĐỘNG kiểu trung ương cùng bên; (2) Tổn thương thừng sau (bó thon, bó chêm chưa bắt chéo ở tủy sống) → MẤT CẢM GIÁC SÂU CÓ Ý THỨC và xúc giác tinh tế cùng bên.\n- BÊN LÀNH (đối bên tổn thương): Tổn thương dải tủy - đồi thị bên (các sợi từ bên đối diện đã bắt chéo qua mép trắng trước tủy sống) → MẤT CẢM GIÁC ĐAU VÀ NHIỆT NÔNG bên đối diện (trong khi vận động và cảm giác sâu bên lành còn nguyên).\n\n• Phân tích các phương án khác:\n- B. Đảo ngược bên bệnh và bên lành: Sai vị trí bắt chéo của bó tháp/cột sau (bắt chéo ở hành não) và bó tủy - đồi thị (bắt chéo ngay ở tủy sống).\n- C. Mất hoàn toàn vận động và mọi cảm giác cả hai bên: Sai. Đây là biểu hiện của HỘI CHỨNG CẮT NGANG TỦY HOÀN TOÀN. Sẽ đúng nếu đề hỏi hội chứng cắt ngang tủy hoàn toàn.\n- D. Mất cảm giác đau - nhiệt hai bên kiểu treo, còn nguyên cảm giác sâu: Sai. Đây là biểu hiện của HỘI CHỨNG RỖNG TỦY / TỔN THƯƠNG TRUNG TÂM TỦY (đứt sợi bắt chéo ở mép trắng trước). Sẽ đúng nếu đề hỏi hội chứng rỗng tủy."
     },
     {
       "id": "q_339",
@@ -6214,15 +6375,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 339 (Phần V). [Phần 2 - Mục 41 - Ý 1] Các bước cần làm trong quy trình tư vấn di truyền:",
+      "q": "Câu 339 (Phần V). [Phần 2 - Mục 41 - Ý 1] Các bước cần làm theo đúng trình tự trong quy trình tư vấn di truyền cho trẻ nghi mắc hội chứng Down:",
       "options": [
-        "A. Hỏi bệnh sử → Lập sơ đồ phả hệ → Khám lâm sàng → Chỉ định làm xét nghiệm cận lâm sàng",
-        "B. Hỏi bệnh sử, khám lâm sàng, làm xét nghiệm, lập sơ đồ phả hệ"
+        "A. Hỏi bệnh sử → Lập sơ đồ phả hệ → Khám lâm sàng → Chỉ định xét nghiệm cận lâm sàng",
+        "B. Hỏi bệnh sử → Khám lâm sàng → Chỉ định xét nghiệm → Lập sơ đồ phả hệ",
+        "C. Chỉ định xét nghiệm → Hỏi bệnh sử → Khám lâm sàng → Lập sơ đồ phả hệ",
+        "D. Lập sơ đồ phả hệ → Chỉ định xét nghiệm → Khám lâm sàng → Hỏi bệnh sử"
       ],
       "correct_idx": 0,
-      "ans": "A. Hỏi bệnh sử → Lập sơ đồ phả hệ → Khám lâm sàng → Chỉ định làm xét nghiệm cận lâm sàng",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down: 1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám...",
-      "exp": "Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down:\n1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám lâm sàng phát hiện dấu hiệu hình thái -> (4) Chỉ định xét nghiệm cận lâm sàng khẳng định chẩn đoán (không bao giờ chỉ định xét nghiệm trước khi khám lâm sàng và lập phả hệ).\n2. Xét nghiệm chẩn đoán xác định: Lập NST đồ (Karyotype) từ tế bào lympho máu ngoại vi để xác định thừa NST 21 và phân loại thể (ba 21 tự do, chuyển đoạn Robertsonian hay khảm).\n3. Xử trí khi trẻ bị Down chuyển đoạn 13;21 (hoặc 14;21): Bắt buộc làm NST đồ cho CẢ BỐ VÀ MẸ để xác định xem bố hoặc mẹ có phải người lành mang chuyển đoạn cân bằng hay không, từ đó tính nguy cơ tái phát cho lần sinh sau và tư vấn chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- Câu 1 - A: Sai thứ tự vì đặt 'làm xét nghiệm' trước 'sơ đồ phả hệ'.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Hỏi bệnh sử, khám lâm sàng, làm xét nghiệm, lập sơ đồ phả hệ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Hỏi bệnh sử → Lập sơ đồ phả hệ → Khám lâm sàng → Chỉ định làm xét nghiệm cận lâm sàng).",
+      "ans": "A. Hỏi bệnh sử → Lập sơ đồ phả hệ → Khám lâm sàng → Chỉ định xét nghiệm cận lâm sàng",
+      "hint": "Bước chỉ định xét nghiệm di truyền luôn nằm ở cuối quy trình sau khi hoàn tất hỏi bệnh, lập phả hệ và khám lâm sàng.",
+      "exp": "Theo quy trình tư vấn di truyền chuẩn của Bộ môn Di truyền Y học ĐHYHN, bác sĩ phải khai thác đầy đủ thông tin lâm sàng trước khi chỉ định xét nghiệm: (1) Hỏi tiền sử/bệnh sử → (2) Lập sơ đồ phả hệ (ít nhất 3 thế hệ) → (3) Khám lâm sàng phát hiện kiểu hình đặc trưng → (4) Chỉ định xét nghiệm cận lâm sàng phù hợp để khẳng định chẩn đoán.\n\n• Phân tích các phương án khác:\n- B, C và D: Đều sai trình tự quy trình lâm sàng vì đặt bước 'chỉ định xét nghiệm' lên trước khi hoàn tất việc hỏi bệnh, lập phả hệ và thăm khám lâm sàng định hướng chẩn đoán.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r92"
     },
     {
@@ -6231,15 +6394,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 340 (Phần V). [Phần 2 - Mục 41 - Ý 2] Xét nghiệm chẩn đoán xác định cần chỉ định là gì?",
+      "q": "Câu 340 (Phần V). [Phần 2 - Mục 41 - Ý 2] Xét nghiệm chẩn đoán xác định cần chỉ định cho trẻ nghi mắc hội chứng Down là gì?",
       "options": [
         "A. Lập công thức NST / NST đồ (Karyotype)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Giải trình tự gen đơn lẻ (Sanger sequencing)",
+        "C. Chụp cộng hưởng từ (MRI) sọ não",
+        "D. Tổng phân tích tế bào máu ngoại vi"
       ],
       "correct_idx": 0,
       "ans": "A. Lập công thức NST / NST đồ (Karyotype)",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down: 1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám...",
-      "exp": "Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down:\n1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám lâm sàng phát hiện dấu hiệu hình thái -> (4) Chỉ định xét nghiệm cận lâm sàng khẳng định chẩn đoán (không bao giờ chỉ định xét nghiệm trước khi khám lâm sàng và lập phả hệ).\n2. Xét nghiệm chẩn đoán xác định: Lập NST đồ (Karyotype) từ tế bào lympho máu ngoại vi để xác định thừa NST 21 và phân loại thể (ba 21 tự do, chuyển đoạn Robertsonian hay khảm).\n3. Xử trí khi trẻ bị Down chuyển đoạn 13;21 (hoặc 14;21): Bắt buộc làm NST đồ cho CẢ BỐ VÀ MẸ để xác định xem bố hoặc mẹ có phải người lành mang chuyển đoạn cân bằng hay không, từ đó tính nguy cơ tái phát cho lần sinh sau và tư vấn chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- Câu 3 - B ('Xét nghiệm 3 đời'): Không chỉ định làm đại trà ngay 3 đời; chỉ xét nghiệm trước cho bố mẹ, nếu phát hiện bố hoặc mẹ mang chuyển đoạn cân bằng mới tư vấn xét nghiệm mở rộng cho người thân cùng huyết thống.\n\n• Ghi chú hiệu đính:\nXác nhận sửa lỗi ở Câu 1 theo chú thích xanh của SVTN (phương án A 'làm xét nghiệm' đứng trước 'sơ đồ phả hệ' là SAI; thứ tự đúng phải là Hỏi bệnh sử -> Lập sơ đồ phả hệ -> Khám lâm sàng -> Làm xét nghiệm). Chuẩn hóa thuật ngữ Câu 2 ('Chụp hình NST' -> NST đồ / Karyotype) và xác nhận Câu 3 chọn A ('Xét nghiệm NST cho bố mẹ') là ĐÚNG (khắc phục hoàn toàn lỗi sai 'giải trình tự gen' ở Phần 1 - Câu 46!).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai ([Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lập công thức NST / NST đồ (Karyotype)).",
+      "hint": "Chọn kỹ thuật di truyền tế bào học quan sát trực tiếp số lượng và cấu trúc chuyển đoạn của cả bộ nhiễm sắc thể.",
+      "exp": "Để chẩn đoán xác định hội chứng Down (và phân biệt thể ba 21 tự do, thể khảm hay thể chuyển đoạn Robertsonian t(13;21), t(14;21)), xét nghiệm tiêu chuẩn vàng bắt buộc là LẬP CÔNG THỨC NST / NST ĐỒ (Karyotype) từ tế bào lympho máu ngoại vi.\n\n• Phân tích các phương án khác:\n- B. Giải trình tự gen đơn lẻ: Sai vì chỉ phát hiện đột biến điểm ở mức độ từng gen, không đánh giá được số lượng NST hay chuyển đoạn cân bằng/Robertsonian. Sẽ đúng khi chẩn đoán bệnh di truyền đơn gen (Rett, Huntington, Thalassemia).\n- C. Chụp cộng hưởng từ (MRI) sọ não: Sai vì không chẩn đoán được bất thường nhiễm sắc thể gây hội chứng Down. Sẽ đúng khi cần đánh giá dị tật cấu trúc nhu mô não.\n- D. Tổng phân tích tế bào máu ngoại vi: Sai vì chỉ đánh giá dòng tế bào máu (tầm soát thiếu máu/bạch cầu cấp kèm theo), không xác định được bộ NST.",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r92"
     },
     {
@@ -6248,15 +6413,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 341 (Phần V). [Phần 2 - Mục 41 - Ý 3] Sau khi xét nghiệm thấy trẻ có chuyển đoạn 13;21, cần làm gì tiếp theo?",
+      "q": "Câu 341 (Phần V). [Phần 2 - Mục 41 - Ý 3] Sau khi làm NST đồ thấy trẻ bị hội chứng Down do chuyển đoạn t(13;21), việc cần tư vấn làm tiếp theo cho gia đình muốn sinh thêm con là:",
       "options": [
-        "A. Xét nghiệm NST đồ cho bố mẹ",
-        "B. Xét nghiệm 3 đời"
+        "A. Xét nghiệm NST đồ cho cả bố và mẹ",
+        "B. Xét nghiệm NST đồ ngay cho cả 3 đời trong gia đình",
+        "C. Giải trình tự gen cho cả bố và mẹ",
+        "D. Không cần xét nghiệm gì thêm vì chắc chắn là đột biến mới ngẫu nhiên"
       ],
       "correct_idx": 0,
-      "ans": "A. Xét nghiệm NST đồ cho bố mẹ",
-      "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down: 1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám...",
-      "exp": "Quy trình tư vấn di truyền chuẩn theo giáo trình Di truyền Y học ĐHYHN đối với trẻ nghi mắc hội chứng Down:\n1. Trình tự thăm khám: (1) Hỏi tiền sử/bệnh sử -> (2) Lập sơ đồ phả hệ -> (3) Khám lâm sàng phát hiện dấu hiệu hình thái -> (4) Chỉ định xét nghiệm cận lâm sàng khẳng định chẩn đoán (không bao giờ chỉ định xét nghiệm trước khi khám lâm sàng và lập phả hệ).\n2. Xét nghiệm chẩn đoán xác định: Lập NST đồ (Karyotype) từ tế bào lympho máu ngoại vi để xác định thừa NST 21 và phân loại thể (ba 21 tự do, chuyển đoạn Robertsonian hay khảm).\n3. Xử trí khi trẻ bị Down chuyển đoạn 13;21 (hoặc 14;21): Bắt buộc làm NST đồ cho CẢ BỐ VÀ MẸ để xác định xem bố hoặc mẹ có phải người lành mang chuyển đoạn cân bằng hay không, từ đó tính nguy cơ tái phát cho lần sinh sau và tư vấn chẩn đoán trước sinh.\n\n• Phân tích các phương án khác:\n- Câu 3 - B ('Xét nghiệm 3 đời'): Không chỉ định làm đại trà ngay 3 đời; chỉ xét nghiệm trước cho bố mẹ, nếu phát hiện bố hoặc mẹ mang chuyển đoạn cân bằng mới tư vấn xét nghiệm mở rộng cho người thân cùng huyết thống.\n\n• Ghi chú hiệu đính:\nXác nhận sửa lỗi ở Câu 1 theo chú thích xanh của SVTN (phương án A 'làm xét nghiệm' đứng trước 'sơ đồ phả hệ' là SAI; thứ tự đúng phải là Hỏi bệnh sử -> Lập sơ đồ phả hệ -> Khám lâm sàng -> Làm xét nghiệm). Chuẩn hóa thuật ngữ Câu 2 ('Chụp hình NST' -> NST đồ / Karyotype) và xác nhận Câu 3 chọn A ('Xét nghiệm NST cho bố mẹ') là ĐÚNG (khắc phục hoàn toàn lỗi sai 'giải trình tự gen' ở Phần 1 - Câu 46!).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Xét nghiệm 3 đời): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Xét nghiệm NST đồ cho bố mẹ).",
+      "ans": "A. Xét nghiệm NST đồ cho cả bố và mẹ",
+      "hint": "Xác định đối tượng cần kiểm tra NST đồ trước tiên để biết chuyển đoạn t(13;21) là di truyền từ cha/mẹ hay phát sinh mới.",
+      "exp": "Khi trẻ mắc hội chứng Down thể chuyển đoạn Robertsonian t(13;21) hoặc t(14;21), bước bắt buộc tiếp theo là LÀM XÉT NGHIỆM NST ĐỒ (Karyotype) CHO CẢ BỐ VÀ MẸ để kiểm tra xem bố hoặc mẹ có phải là người lành mang chuyển đoạn cân bằng hay không, từ đó ước lượng chính xác nguy cơ tái phát và tư vấn chẩn đoán trước sinh cho lần mang thai sau.\n\n• Phân tích các phương án khác:\n- B. Xét nghiệm NST đồ ngay cho cả 3 đời: Sai vì không chỉ định đại trà ngay cho cả 3 đời; chỉ mở rộng xét nghiệm cho họ hàng cùng huyết thống của người mang chuyển đoạn cân bằng sau khi đã có kết quả của bố mẹ.\n- C. Giải trình tự gen cho cả bố và mẹ: Sai kỹ thuật vì giải trình tự gen không phát hiện được chuyển đoạn cân bằng NST t(13;21). Sẽ đúng với bệnh di truyền đơn gen.\n- D. Chắc chắn là đột biến mới ngẫu nhiên: Sai vì khoảng 25–50% ca Down chuyển đoạn Robertsonian là di truyền từ bố hoặc mẹ mang chuyển đoạn cân bằng (tỷ lệ không hề nhỏ, nếu bỏ sót sẽ dẫn đến nguy cơ sinh con mắc Down lặp lại rất cao).",
       "stem_id": "case_s28_than_kinh_hanh_vi_s5_r92"
     },
     {
@@ -6267,14 +6434,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 342 (Phần V). [Phần 2 - Mục 42] Phụ nữ bị động kinh muốn mang thai",
       "options": [
-        "A. Trao đổi và lập kế hoạch với bác sĩ tư vấn",
-        "B. Không nên mang thai",
-        "C. Ngừng thuốc động kinh ngay khi phát hiện có thai"
+        "A. Trao đổi và lập kế hoạch trước mang thai cùng bác sĩ chuyên khoa",
+        "B. Không nên mang thai trong mọi trường hợp",
+        "C. Ngừng thuốc chống động kinh ngay lập tức khi phát hiện có thai",
+        "D. Tự ý tăng gấp đôi liều thuốc chống động kinh để phòng co giật"
       ],
       "correct_idx": 0,
-      "ans": "A. Trao đổi và lập kế hoạch với bác sĩ tư vấn",
+      "ans": "A. Trao đổi và lập kế hoạch trước mang thai cùng bác sĩ chuyên khoa",
       "hint": "Gợi ý (Dược lý Thần kinh): Phụ nữ mắc bệnh động kinh hoàn toàn có thể mang thai và sinh con khỏe mạnh nếu được lập kế hoạch trước mang thai cùng bác sĩ chuyên khoa Thần kinh và Sản khoa: (1) Tối ưu hóa phác đồ đơn trị...",
-      "exp": "Phụ nữ mắc bệnh động kinh hoàn toàn có thể mang thai và sinh con khỏe mạnh nếu được lập kế hoạch trước mang thai cùng bác sĩ chuyên khoa Thần kinh và Sản khoa: (1) Tối ưu hóa phác đồ đơn trị liệu ở liều thấp nhất có hiệu quả, ưu tiên thuốc ít nguy cơ gây dị tật thai (như Lamotrigine, Levetiracetam; tránh Valproate nếu có thể); (2) Bổ sung Acid folic liều cao (4–5 mg/ngày) trước thụ thai và trong 3 tháng đầu để phòng dị tật ống thần kinh; (3) Theo dõi nồng độ thuốc và cơn co giật định kỳ trong thai kỳ.\n\n• Phân tích các phương án khác:\n- B. Không nên mang thai: Sai, động kinh không phải chống chỉ định tuyệt đối của việc mang thai.\n- C. Ngừng thuốc động kinh ngay khi phát hiện có thai: Cực kỳ NGUY HIỂM và SAI hoàn toàn vì ngừng thuốc đột ngột dễ gây trạng thái động kinh liên tục (status epilepticus), dẫn tới thiếu oxy nặng, chấn thương, sảy thai hoặc tử vong cho cả mẹ và thai nhi.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án bôi màu A của SVTN là ĐÚNG theo hướng dẫn quản lý động kinh ở phụ nữ mang thai (ĐHYHN).\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Phụ nữ mắc bệnh động kinh hoàn toàn có thể mang thai và sinh con khỏe mạnh nếu trao đổi và lập kế hoạch trước mang thai với bác sĩ chuyên khoa Thần kinh và Sản khoa: tối ưu hóa đơn trị liệu ở liều thấp nhất có hiệu quả, ưu tiên thuốc ít gây quái thai (như Lamotrigine, Levetiracetam; hạn chế Valproate), bổ sung acid folic liều cao (4–5 mg/ngày) trước thụ thai và theo dõi định kỳ suốt thai kỳ.\n\n• Phân tích các phương án khác:\n- B. Không nên mang thai trong mọi trường hợp: Sai vì động kinh không phải chống chỉ định tuyệt đối của thai kỳ; >90% phụ nữ động kinh được quản lý tốt đều sinh con khỏe mạnh.\n- C. Ngừng thuốc chống động kinh ngay khi có thai: Sai và cực kỳ nguy hiểm vì ngừng thuốc đột ngột dễ gây trạng thái động kinh liên tục (status epilepticus), thiếu oxy nặng, chấn thương, sảy thai hoặc tử vong mẹ và thai.\n- D. Tự ý tăng gấp đôi liều thuốc: Sai vì làm tăng mạnh nguy cơ ngộ độc thuốc cho mẹ và tăng nguy cơ dị tật bẩm sinh cho thai nhi."
     },
     {
       "id": "q_343",
@@ -6282,16 +6450,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 343 (Phần V). [Phần 2 - Mục 43] Cho hình ảnh cắt ngang não, hỏi động mạch nào chi phối\nvùng này:",
+      "q": "Câu 343 (Phần V). [Phần 2 - Mục 43] Trên phim MRI sọ não cắt ngang (Axial DWI), thấy ổ nhồi máu tăng tín hiệu khu trú ở vùng vỏ não và chất trắng dưới vỏ mặt ngoài bán cầu đại não, bảo tồn hoàn toàn nhân bèo, nhân đuôi và bao trong. Động mạch bị tắc là:",
       "options": [
-        "A. Nhánh nông Đm não giữa",
-        "B. Đm não giữa",
-        "C. Nhánh sâu đm não giữa"
+        "A. Nhánh nông động mạch não giữa",
+        "B. Thân chính động mạch não giữa (cả nhánh nông và nhánh sâu)",
+        "C. Nhánh sâu động mạch não giữa",
+        "D. Động mạch não trước"
       ],
       "correct_idx": 0,
-      "ans": "A. Nhánh nông Đm não giữa",
+      "ans": "A. Nhánh nông động mạch não giữa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Phân vùng cấp máu của Động mạch não giữa (MCA) trên lát cắt ngang (Axial) CT/MRI não theo Giải phẫu & Chẩn đoán hình ảnh ĐHYHN: - Nhánh sâu (các động mạch bèo - vân / lenticulostriate...",
-      "exp": "Phân vùng cấp máu của Động mạch não giữa (MCA) trên lát cắt ngang (Axial) CT/MRI não theo Giải phẫu & Chẩn đoán hình ảnh ĐHYHN:\n- Nhánh sâu (các động mạch bèo - vân / lenticulostriate arteries): Cấp máu cho nhân bèo (bèo sẫm, cầu nhạt ngoài), phần lớn nhân đuôi và cánh tay trước - gối - phần trên cánh tay sau bao trong.\n- Nhánh nông (nhánh vỏ não): Cấp máu cho gần toàn bộ mặt ngoài bán cầu đại não (vùng vận động - cảm giác mặt và tay, vùng Broca, vùng Wernicke, thùy đảo).\n- Thân chính ĐM não giữa (đoạn M1): Tắc đoạn này gây nhồi máu diện rộng bao gồm CẢ hai vùng trên (như hình minh họa ở Phần 1 - Câu 38).\n\n• Phân tích các phương án khác:\n- Khi làm bài thi có hình, chỉ cần nhìn nhanh vào vùng NHÂN BÈO và BAO TRONG: nếu vùng này bình thường (chỉ trắng vỏ não ngoài) -> chọn A (nhánh nông); nếu chỉ trắng vùng nhân xám sâu -> chọn C (nhánh sâu); nếu trắng lan cả hai vùng -> chọn B (thân chính / cả nhánh nông và sâu ĐM não giữa).\n\n• Ghi chú hiệu đính:\nMục dạng câu hỏi hình ảnh bị thiếu hình đính kèm (tương tự Phần 1 - Câu 38 và ISSR K119 Câu 34/53). Hướng dẫn đầy đủ tiêu chuẩn đọc hình ảnh cắt ngang não để chọn chính xác giữa 3 phương án A, B, C.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Theo Giải phẫu và Chẩn đoán hình ảnh ĐHYHN, vùng cấp máu của Động mạch não giữa (MCA) chia thành hai lãnh thổ rõ rệt trên lát cắt ngang não: nhánh nông (nhánh vỏ não) cấp máu cho mặt ngoài bán cầu đại não (vỏ não và chất trắng dưới vỏ), còn nhánh sâu (các động mạch bèo - vân) cấp máu cho nhân bèo, nhân đuôi và bao trong. Khi ổ nhồi máu chỉ khu trú ở vỏ - dưới vỏ mặt ngoài và bảo tồn hoàn toàn nhân bèo/bao trong, tổn thương là do tắc NHÁNH NÔNG động mạch não giữa.\n\n• Phân tích các phương án khác:\n- B. Thân chính động mạch não giữa (cả nhánh nông và nhánh sâu): Sai vì vùng nhân xám trung ương và bao trong vẫn còn nguyên. Sẽ đúng khi ổ nhồi máu diện rộng bao trùm đồng thời CẢ vỏ não mặt ngoài LẪN nhân bèo và bao trong (tắc đoạn M1).\n- C. Nhánh sâu động mạch não giữa: Sai vì tổn thương chỉ ở vỏ não ngoài. Sẽ đúng khi ổ nhồi máu chỉ khu trú ở nhân bèo, nhân đuôi hoặc bao trong (nhồi máu lỗ khuyết/thể vân - bao trong), còn vỏ não bình thường.\n- D. Động mạch não trước: Sai vì ĐM não trước cấp máu cho mặt trong thùy trán - đỉnh sát khe liên bán cầu. Sẽ đúng khi ổ nhồi máu là dải dọc sát đường giữa phía trước."
     },
     {
       "id": "q_344",
@@ -6301,15 +6470,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 344 (Phần V). [Phần 2 - Mục 44] Cơ chế bệnh sinh Đa xơ cứng MS, trừ:",
       "options": [
-        "A. Hoạt hóa lympho T",
-        "B. Sản xuất cytokin",
-        "C. Khử myelin sợi trục",
-        "D. Ý sai"
+        "A. Hoạt hóa tế bào lympho T tự phản ứng",
+        "B. Sản xuất các cytokine và chemokine tiền viêm",
+        "C. Khử myelin sợi trục tại hệ thần kinh trung ương",
+        "D. Tạo tự kháng thể gắn cạnh tranh thụ thể Acetylcholine tại synap thần kinh - cơ"
       ],
       "correct_idx": 3,
-      "ans": "D. Ý sai",
+      "ans": "D. Tạo tự kháng thể gắn cạnh tranh thụ thể Acetylcholine tại synap thần kinh - cơ",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Cơ chế bệnh sinh của bệnh Đa xơ cứng rải rác (Multiple Sclerosis - MS) gồm chuỗi sự kiện tự miễn tại hệ thần kinh trung ương: - (A) Hoạt hóa tế bào lympho T tự phản ứng (CD4+ Th1/Th17, CD8+)...",
-      "exp": "Cơ chế bệnh sinh của bệnh Đa xơ cứng rải rác (Multiple Sclerosis - MS) gồm chuỗi sự kiện tự miễn tại hệ thần kinh trung ương:\n- (A) Hoạt hóa tế bào lympho T tự phản ứng (CD4+ Th1/Th17, CD8+) với kháng nguyên myelin ở ngoại vi -> vượt qua hàng rào máu - não (tăng tính thấm hàng rào máu - não).\n- (B) Tái hoạt hóa trong TKTƯ, sản xuất các cytokine và chemokine tiền viêm (IFN-gamma, TNF-alpha, IL-17...) lôi kéo đại thực bào và tế bào B.\n- (C) Tấn công tế bào ít nhánh gây viêm và KHỬ MYELIN SỢI TRỤC (phá hủy một phần hoặc toàn bộ bao myelin) ở chất trắng não, tủy sống và dây thần kinh thị giác.\nDo đó A, B, C đều đúng, đáp án cần chọn cho câu hỏi 'TRỪ' là phương án D (ý sai).\n\n• Phân tích các phương án khác:\n- Các phương án nhiễu thường đóng vai trò 'ý sai' (D) trong ngân hàng đề ĐHYHN:\n  + 'Tạo kháng thể kháng thụ thể Acetylcholin (AChR)': cơ chế bệnh Nhược cơ (Myasthenia gravis).\n  + 'Kháng thể kháng GM1': cơ chế bệnh thần kinh vận động đa ổ (MMN) hoặc hội chứng Guillain-Barré.\n  + 'Phá hủy tế bào Schwann / dây thần kinh ngoại biên': MS chỉ phá hủy myelin do tế bào ít nhánh (oligodendrocyte) tạo ra ở TKTƯ.\n\n• Ghi chú hiệu đính:\nXác nhận A, B, C đều là các cơ chế ĐÚNG của bệnh Đa xơ cứng rải rác (MS); phục dựng các 'ý sai' (D) kinh điển hay xuất hiện trong đề thi S2.8 ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản SVTN Phần 2 có bôi màu/chú thích tham khảo của sinh viên cần kiểm định lại."
+      "exp": "Cơ chế bệnh sinh của bệnh Đa xơ cứng rải rác (Multiple Sclerosis - MS) gồm chuỗi sự kiện tự miễn tại hệ thần kinh trung ương: (A) hoạt hóa tế bào lympho T tự phản ứng (CD4+ Th1/Th17, CD8+) vượt qua hàng rào máu - não; (B) sản xuất cytokine/chemokine tiền viêm (IFN-γ, TNF-α, IL-17) lôi kéo đại thực bào và lympho B; (C) tấn công tế bào ít nhánh gây viêm và khử myelin sợi trục ở chất trắng não, tủy sống, dây thần kinh thị giác. Do đó A, B, C đều đúng; phương án D sai (đáp án cần chọn cho câu hỏi TRỪ).\n\n• Phân tích các phương án khác:\n- A, B, C: Đều là các khâu cốt lõi trong cơ chế bệnh sinh bệnh Đa xơ cứng rải rác (MS) nên không chọn.\n- D. Tạo tự kháng thể gắn cạnh tranh thụ thể Acetylcholine tại synap thần kinh - cơ: Đây là cơ chế bệnh sinh của BỆNH NHƯỢC CƠ (Myasthenia Gravis), hoàn toàn không phải bệnh MS. Sẽ đúng nếu đề hỏi cơ chế bệnh sinh bệnh Nhược cơ."
     },
     {
       "id": "q_345",
@@ -6430,7 +6599,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: IRAT TBL1 YK3",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 351 (Phần VI). [Câu 6] Câu 6: Vị trí tổn thương tủy sống có khả năng bị tổn thương ở bệnh nhân này là:\nChọn một đáp án:",
+      "q": "Câu 351 (Phần VI). [Câu 6] Câu 6: Vị trí khoanh tủy sống có khả năng bị tổn thương ở bệnh nhân này là:",
       "options": [
         "A. D8-D9",
         "B. D10",
@@ -6510,12 +6679,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VI",
       "part_title": "PHẦN VI: IRAT TBL1 YK3",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 355 (Phần VI). [Câu 10] Câu 10: Cấu trúc nào dẫn truyền cảm giác rung ở tủy sống của người bệnh",
+      "q": "Câu 355 (Phần VI). [Câu 10] Câu 10: Cấu trúc nào dẫn truyền cảm giác rung ở tủy sống của người bệnh?",
       "options": [
         "A. Bó thon và bó chêm",
-        "B. Bó vỏ tủy đồi thị trước bên",
-        "C. Bó vỏ tủy",
-        "D. Bó tủy tiểu não trước bên"
+        "B. Bó tủy - đồi thị trước bên",
+        "C. Bó vỏ - tủy",
+        "D. Bó tủy - tiểu não trước bên"
       ],
       "correct_idx": 0,
       "ans": "A. Bó thon và bó chêm",
@@ -6547,15 +6716,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 357 (Phần VII). [Câu 2] Câu 2: Cơ chế của doneperil\nThuốc ức chế AchE\n- Doneperil\n- Rivastigmine\n- Galantamine\nỨc chế hình thành mảng beta amyloid (plaques)\n- Kháng thể kháng amyloid: solanezumad, bapineuzumab\n- Vaccine kháng amyloid\n- Chất ức chế TH mảng plaques: Verubecestat\nỨc chế hình thành protein tau:\n- Epothilone – D\nĐối kháng Glutamate tại recepter NMDA: Memantine",
+      "q": "Câu 357 (Phần VII). [Câu 2] Câu 2: Cơ chế tác dụng của thuốc Donepezil trong điều trị bệnh Alzheimer là:",
       "options": [
-        "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) trung ương, làm tăng nồng độ Acetylcholine (ACh) tại khe synap.",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) trung ương, làm tăng nồng độ Acetylcholine tại khe synap",
+        "B. Đối kháng thụ thể NMDA của Glutamate",
+        "C. Kháng thể đơn dòng ức chế/thanh thải mảng beta-amyloid",
+        "D. Ức chế kết tụ và ổn định đám rối protein Tau"
       ],
       "correct_idx": 0,
-      "ans": "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) trung ương, làm tăng nồng độ Acetylcholine (ACh) tại khe synap.",
-      "hint": "Gợi ý (Dược lý Thần kinh): Theo Dược lý ĐHYHN, **Donepezil** (cùng nhóm với Rivastigmine, Galantamine) là thuốc ức chế có hồi phục enzym Acetylcholinesterase (AChE) — enzym chịu trách nhiệm thủy phân Acetylcholine...",
-      "exp": "Theo Dược lý ĐHYHN, **Donepezil** (cùng nhóm với Rivastigmine, Galantamine) là thuốc ức chế có hồi phục enzym Acetylcholinesterase (AChE) — enzym chịu trách nhiệm thủy phân Acetylcholine (ACh) tại khe synap. Trong bệnh Alzheimer có sự thoái hóa nặng các nơron cholinergic (đặc biệt ở nhân nền Meynert, hồi hải mã và vỏ não); việc ức chế AChE giúp kéo dài thời gian tồn tại và tăng nồng độ ACh tại khe synap, từ đó cải thiện triệu chứng nhận thức và trí nhớ.\n\n• Phân tích các phương án khác:\n- **Đối kháng thụ thể NMDA của Glutamate**: Là cơ chế của **Memantine** (dùng cho Alzheimer mức độ trung bình đến nặng nhằm giảm độc tính kích thích do Ca2+ vào tế bào quá mức), không phải của Donepezil. Sẽ đúng nếu đề hỏi cơ chế của Memantine.\n- **Ức chế hình thành/thanh thải mảng beta-amyloid (Aβ)**: Là cơ chế của các kháng thể đơn dòng kháng amyloid (như Aducanumab, Lecanemab, Solanezumab) hoặc thuốc ức chế BACE1 (Verubecestat). Sẽ đúng nếu đề hỏi nhóm thuốc hướng đích mảng amyloid.\n- **Ức chế hình thành đám rối protein Tau**: Là cơ chế nghiên cứu của các thuốc ổn định vi ống/ức chế kết tụ Tau (như Epothilone D). Sẽ đúng nếu đề hỏi cơ chế tác động lên protein Tau.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (Thuốc ức chế enzym Acetylcholinesterase - AChE) là ĐÚNG. Hiệu đính lỗi chính tả tên thuốc trong file gốc: 'Doneperil' -> 'Donepezil', 'solanezumad' -> 'solanezumab', 'recepter' -> 'receptor'.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "ans": "A. Ức chế có hồi phục enzym Acetylcholinesterase (AChE) trung ương, làm tăng nồng độ Acetylcholine tại khe synap",
+      "hint": "Donepezil cùng nhóm với Rivastigmine và Galantamine, tác động lên enzym phân hủy Acetylcholine.",
+      "exp": "Theo Dược lý ĐHYHN, Donepezil (cùng nhóm với Rivastigmine, Galantamine) là thuốc ức chế có hồi phục enzym Acetylcholinesterase (AChE) — enzym thủy phân Acetylcholine (ACh) tại khe synap. Trong bệnh Alzheimer có thoái hóa nặng các nơron cholinergic (nhân nền Meynert, hồi hải mã, vỏ não); ức chế AChE giúp tăng nồng độ và kéo dài tác dụng ACh tại khe synap, cải thiện triệu chứng nhận thức và trí nhớ.\n\n• Phân tích các phương án khác:\n- B. Đối kháng thụ thể NMDA của Glutamate: Sai với Donepezil. Đây là cơ chế của Memantine (dùng cho Alzheimer mức độ trung bình đến nặng nhằm giảm độc tính kích thích do Ca2+ vào tế bào quá mức). Sẽ đúng nếu đề hỏi cơ chế của Memantine.\n- C. Kháng thể đơn dòng ức chế/thanh thải mảng beta-amyloid: Sai với Donepezil. Đây là cơ chế của nhóm thuốc hướng đích mảng amyloid (như Lecanemab, Aducanumab, Solanezumab, Bapineuzumab). Sẽ đúng nếu đề hỏi nhóm kháng thể kháng amyloid.\n- D. Ức chế kết tụ protein Tau: Sai với Donepezil. Đây là cơ chế nghiên cứu của các thuốc nhắm đích đám rối sợi thần kinh Tau (như Epothilone D). Sẽ đúng nếu đề hỏi nhóm thuốc tác động lên protein Tau."
     },
     {
       "id": "q_358",
@@ -6566,13 +6737,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 358 (Phần VII). [Câu 3] Câu 3: Cấu trúc đầu mũi tên trên phim MRI\n[MÔ TẢ HÌNH ẢNH MRI KÈM THEO]: Phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W). Mũi tên xanh chỉ thẳng vào khe gian đốt sống chứa ĐĨA ĐỆM giữa hai thân đốt sống thắt lưng.",
       "options": [
         "A. Đĩa đệm",
-        "B. Đốt sống",
-        "C. Dây chằng"
+        "B. Thân đốt sống",
+        "C. Dây chằng",
+        "D. Tủy sống"
       ],
       "correct_idx": 0,
       "ans": "A. Đĩa đệm",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ thẳng vào cấu trúc hình thấu kính dẹt nằm trong khe gian đốt sống giữa hai thân đốt sống thắt lưng, có...",
-      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ thẳng vào cấu trúc hình thấu kính dẹt nằm trong khe gian đốt sống giữa hai thân đốt sống thắt lưng, có phần trung tâm (nhân nhầy) tăng tín hiệu sáng do giàu nước và ngoại vi (vòng xơ) giảm tín hiệu — đây chính là **đĩa đệm gian đốt sống**.\n\n• Phân tích các phương án khác:\n- **B. Đốt sống**: Trên lát cắt đứng dọc T2W, thân đốt sống có dạng khối hình chữ nhật/hình vuông xếp chồng lên nhau với tín hiệu tủy xương trung gian. Sẽ đúng nếu mũi tên chỉ vào khối xương thân đốt sống (như ở Câu 4).\n- **C. Dây chằng**: Các dây chằng dọc trước, dọc sau hay dây chằng vàng là các dải mảnh giảm tín hiệu (màu đen) chạy dọc mặt trước/sau thân đốt sống hoặc thành sau ống sống. Sẽ đúng nếu mũi tên chỉ vào dải đen mỏng nằm sát bờ trước hoặc sau thân đốt sống/cung sau.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Đĩa đệm) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ thẳng vào cấu trúc hình thấu kính dẹt nằm trong khe gian đốt sống giữa hai thân đốt sống thắt lưng, có nhân nhầy giàu nước tăng tín hiệu sáng ở trung tâm và vòng xơ giảm tín hiệu bao quanh — đó chính là đĩa đệm gian đốt sống.\n\n• Phân tích các phương án khác:\n- B. Thân đốt sống: Sai. Trên lát cắt đứng dọc T2W, thân đốt sống có dạng khối hình chữ nhật xếp chồng lên nhau với tín hiệu tủy xương trung gian (sẽ đúng nếu mũi tên chỉ vào khối xương thân đốt sống).\n- C. Dây chằng: Sai. Các dây chằng dọc trước, dọc sau hay dây chằng vàng là các dải mảnh giảm tín hiệu (màu đen) bám dọc bờ trước/sau thân đốt sống hoặc cung sau (sẽ đúng nếu mũi tên chỉ vào dải đen mỏng).\n- D. Tủy sống: Sai. Nằm trong ống sống phía sau thân đốt sống, bao quanh bởi dịch não tủy trắng sáng trên T2W và tận cùng ở ngang mức L1–L2 (sẽ đúng nếu mũi tên chỉ vào nhu mô tủy sống)."
     },
     {
       "id": "q_359",
@@ -6582,14 +6754,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
       "q": "Câu 359 (Phần VII). [Câu 4] Câu 4: Cấu trúc mũi tên trên phim MRI\n[MÔ TẢ HÌNH ẢNH MRI KÈM THEO]: Phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W). Mũi tên xanh chỉ thẳng vào khối xương hình chữ nhật là THÂN ĐỐT SỐNG thắt lưng.",
       "options": [
-        "A. Đốt sống",
+        "A. Thân đốt sống",
         "B. Đĩa đệm",
-        "C. Dây chằng"
+        "C. Dây chằng",
+        "D. Ống sống chứa dịch não tủy"
       ],
       "correct_idx": 0,
-      "ans": "A. Đốt sống",
+      "ans": "A. Thân đốt sống",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ trực tiếp vào khối xương hình chữ nhật nằm phía trước ống sống, ngăn cách nhau bởi các đĩa đệm — đó là...",
-      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ trực tiếp vào khối xương hình chữ nhật nằm phía trước ống sống, ngăn cách nhau bởi các đĩa đệm — đó là **thân đốt sống** thắt lưng.\n\n• Phân tích các phương án khác:\n- **B. Đĩa đệm**: Nằm xen kẽ giữa hai thân đốt sống, có chiều cao thấp hơn nhiều và nhân nhầy sáng hơn trên T2W. Sẽ đúng nếu mũi tên chỉ vào khe gian đốt sống (như Câu 3).\n- **C. Dây chằng**: Là các dải xơ mảnh giảm tín hiệu (màu đen) bám dọc bờ trước/sau cột sống hoặc giữa các mảnh cung đốt sống. Sẽ đúng nếu mũi tên chỉ vào dây chằng dọc trước, dọc sau hoặc dây chằng vàng.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Đốt sống — chính xác hơn là Thân đốt sống) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Trên phim MRI cột sống thắt lưng lát cắt đứng dọc (Sagittal T2W), đầu mũi tên xanh chỉ trực tiếp vào khối xương hình chữ nhật nằm phía trước ống sống, ngăn cách nhau bởi các đĩa đệm — đó là thân đốt sống thắt lưng.\n\n• Phân tích các phương án khác:\n- B. Đĩa đệm: Sai. Nằm xen kẽ giữa hai thân đốt sống, có chiều cao thấp hơn nhiều và nhân nhầy sáng hơn trên T2W (sẽ đúng nếu mũi tên chỉ vào khe gian đốt sống).\n- C. Dây chằng: Sai. Là các dải xơ mảnh giảm tín hiệu màu đen bám dọc bờ trước/sau cột sống hoặc giữa các mảnh cung sau.\n- D. Ống sống chứa dịch não tủy: Sai. Là dải tăng tín hiệu trắng sáng chạy dọc phía sau thân đốt sống trên T2W (sẽ đúng nếu mũi tên chỉ vào khoang dịch não tủy sau thân đốt sống)."
     },
     {
       "id": "q_360",
@@ -6600,12 +6773,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 360 (Phần VII). [Câu 5] Câu 5: Mũi tên mô tả động mạch nào?\n[MÔ TẢ HÌNH ẢNH MRA KÈM THEO]: Phim MRA đa giác Willis. Mũi tên xanh chỉ thẳng vào đoạn M1 của ĐỘNG MẠCH NÃO GIỮA (nhánh lớn chạy ngang ra ngoài).",
       "options": [
         "A. Động mạch não trước",
-        "B. Đông mạch não giữa",
+        "B. Động mạch não giữa",
         "C. Động mạch não sau",
         "D. Động mạch thông sau"
       ],
       "correct_idx": 1,
-      "ans": "B. Đông mạch não giữa",
+      "ans": "B. Động mạch não giữa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim chụp mạch cộng hưởng từ (MRA) đa giác Willis, đầu mũi tên xanh chỉ vào nhánh tận lớn nhất tách ra từ động mạch cảnh trong, chạy ngang hướng ra ngoài vào rãnh bên (rãnh Sylvius) — đó...",
       "exp": "Trên phim chụp mạch cộng hưởng từ (MRA) đa giác Willis, đầu mũi tên xanh chỉ vào nhánh tận lớn nhất tách ra từ động mạch cảnh trong, chạy ngang hướng ra ngoài vào rãnh bên (rãnh Sylvius) — đó là đoạn M1 của **động mạch não giữa (MCA)**.\n\n• Phân tích các phương án khác:\n- **A. Động mạch não trước (ACA)**: Tách từ ĐM cảnh trong chạy hướng vào trong và ra trước vào khe gian bán cầu, nối với bên đối diện qua ĐM thông trước. Sẽ đúng nếu mũi tên chỉ nhánh chạy thẳng lên phía trên (phía trước) ở đường giữa ảnh.\n- **C. Động mạch não sau (PCA)**: Là hai nhánh tận tách từ đỉnh động mạch thân nền, chạy vòng ra sau quanh cuống đại não. Sẽ đúng nếu mũi tên chỉ cặp nhánh chạy ra sau từ đỉnh thân nền ở phần dưới vòng Willis.\n- **D. Động mạch thông sau (PCoA)**: Là nhánh nối mảnh chạy theo chiều trước-sau nối ĐM cảnh trong với ĐM não sau. Sẽ đúng nếu mũi tên chỉ đoạn mạch nhỏ nối giữa hệ cảnh trong và ĐM não sau.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. Động mạch não giữa) là ĐÚNG. Chỉnh lỗi chính tả trong file gốc ('Đông mạch' -> 'Động mạch').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6633,17 +6806,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 362 (Phần VII). [Câu 7] Câu 7: Phản xạ cushing trong tăng áp lực nội sọ",
+      "q": "Câu 362 (Phần VII). [Câu 7] Câu 7: Phản xạ Cushing (tam chứng Cushing) trong tăng áp lực nội sọ gồm các biểu hiện nào?",
       "options": [
         "A. Tăng huyết áp",
         "B. Giảm nhịp tim",
-        "C. Tăng nhịp thở",
-        "D. Tất cả các đặc điểm trên Tam chứng Cushing trong tăng áp lực nội sọ → Phản xạ bù trừ cuối cùng trước thoát vị não - Tăng huyết áp (tăng SBP & giảm DBP) - Giảm nhịp tim - Rối loạn nhịp thở"
+        "C. Rối loạn nhịp thở",
+        "D. Tất cả các đặc điểm trên"
       ],
       "correct_idx": 3,
-      "ans": "D. Tất cả các đặc điểm trên Tam chứng Cushing trong tăng áp lực nội sọ → Phản xạ bù trừ cuối cùng trước thoát vị não - Tăng huyết áp (tăng SBP & giảm DBP) - Giảm nhịp tim - Rối loạn nhịp thở",
+      "ans": "D. Tất cả các đặc điểm trên",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo giáo trình Sinh lý tuần hoàn não và Ngoại thần kinh ĐHYHN, **Phản xạ Cushing / Tam chứng Cushing** là phản xạ bù trừ cuối cùng khi tăng áp lực nội sọ (TALNS) nặng gây thiếu máu thân não...",
-      "exp": "Theo giáo trình Sinh lý tuần hoàn não và Ngoại thần kinh ĐHYHN, **Phản xạ Cushing / Tam chứng Cushing** là phản xạ bù trừ cuối cùng khi tăng áp lực nội sọ (TALNS) nặng gây thiếu máu thân não và đe dọa thoát vị não, gồm 3 thành phần kinh điển:\n1. **Tăng huyết áp** (đặc biệt tăng huyết áp tâm thu làm giãn rộng hiệu áp): do thiếu máu trung tâm vận mạch ở hành não kích thích mạnh hệ giao cảm gây co mạch ngoại vi nhằm duy trì áp lực tưới máu não (CPP = MAP - ICP).\n2. **Giảm nhịp tim (nhịp chậm)**: do huyết áp tăng vọt kích thích áp thụ cảm xoang cảnh và quai động mạch chủ, gây phản xạ phó giao cảm qua dây X làm chậm nhịp tim.\n3. **Rối loạn nhịp thở** (nhịp thở chậm, không đều, thở Cheyne-Stokes hoặc thở ngáp): do thân não (trung tâm hô hấp ở cầu não và hành não) bị chèn ép trực tiếp. Do đó, ghi 'C. Tăng nhịp thở' là sai bản chất (lỗi nhớ đề của bản review).\n\n• Phân tích các phương án khác:\n- **A. Tăng huyết áp** và **B. Giảm nhịp tim**: Đều là 2 thành phần hoàn toàn đúng của Tam chứng Cushing, nhưng chọn riêng lẻ A hoặc B sẽ thiếu thành phần còn lại nếu đề chuẩn có cả 3 thành phần và chọn D.\n- **C. Tăng nhịp thở**: SAI về mặt sinh lý bệnh vì TALNS chèn ép trung tâm hô hấp gây **rối loạn nhịp thở / giảm nhịp thở / thở không đều**, không đặc trưng bởi tăng nhịp thở đều. Sẽ đúng khi hiệu đính thành 'Rối loạn nhịp thở' (lúc đó D là đáp án đúng hoàn toàn).\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH QUAN TRỌNG: Đáp án in đỏ của ISSR chọn D ('Tất cả các đặc điểm trên') là MÂU THUẪN VỚI CHÍNH GHI CHÚ CỦA ISSR và CHƯA CHÍNH XÁC về mặt y học với nguyên văn ý C ('Tăng nhịp thở'). Tam chứng Cushing chuẩn gồm: (1) Tăng huyết áp, (2) Giảm nhịp tim, (3) RỐI LOẠN nhịp thở (thường thở chậm, không đều, Cheyne-Stokes — KHÔNG PHẢI 'Tăng nhịp thở' đơn thuần). Nếu hiệu đính ý C thành 'Rối loạn nhịp thở' (như đề thi gốc) thì mới chọn D; còn giữ nguyên văn C là 'Tăng nhịp thở' thì C SAI (chỉ có A và B đúng).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính.",
+      "exp": "Theo giáo trình Sinh lý tuần hoàn não và Ngoại thần kinh ĐHYHN, Phản xạ Cushing (Tam chứng Cushing) là phản xạ bù trừ cuối cùng khi tăng áp lực nội sọ (TALNS) nặng gây thiếu máu thân não và đe dọa thoát vị não, gồm đủ 3 thành phần kinh điển:\n1. Tăng huyết áp (tăng huyết áp tâm thu, hiệu áp rộng): do thiếu máu trung tâm vận mạch ở hành não kích thích mạnh hệ giao cảm gây co mạch ngoại vi để duy trì áp lực tưới máu não (CPP = MAP − ICP).\n2. Giảm nhịp tim (mạch chậm): do huyết áp tăng vọt kích thích áp thụ cảm xoang cảnh và quai động mạch chủ gây phản xạ phó giao cảm qua dây X.\n3. Rối loạn nhịp thở (thở chậm, không đều, Cheyne-Stokes hoặc thở ngáp): do chèn ép trực tiếp trung tâm hô hấp ở cầu não và hành não.\n\n• Phân tích các phương án khác:\n- A, B và C: Mỗi phương án đều là một thành phần chính xác của tam chứng Cushing nhưng chưa đầy đủ nếu đứng riêng lẻ → chọn D (Tất cả các đặc điểm trên).\n- Lưu ý bẫy đề thi: Không nhầm 'Rối loạn nhịp thở' với 'Tăng nhịp thở đều' — chèn ép trung tâm hô hấp ở thân não gây rối loạn/giảm nhịp thở.",
       "is_trap": true,
       "trap_note": "HIỆU ĐÍNH QUAN TRỌNG: Đáp án in đỏ của ISSR chọn D ('Tất cả các đặc điểm trên') là MÂU THUẪN VỚI CHÍNH GHI CHÚ CỦA ISSR và CHƯA CHÍNH XÁC về mặt y học với nguyên văn ý C ('Tăng nhịp thở'). Tam chứng Cushing chuẩn gồm: (1) Tăng huyết áp, (2) Giảm nhịp tim, (3) RỐI LOẠN nhịp..."
     },
@@ -6653,15 +6826,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 363 (Phần VII). [Câu 8] Câu 8: Sự khác nhau khi nói thể Golgi với nội suốt cơ.",
+      "q": "Câu 363 (Phần VII). [Câu 8] Câu 8: Nhận định nào sau đây ĐÚNG về sự khác nhau giữa thể gân Golgi và thoi cơ (nội suốt cơ)?",
       "options": [
-        "A. Thể gân Golgi nằm nối tiếp với sợi cơ, nhạy cảm với sức căng cơ, truyền qua sợi Ib và qua nơron trung gian ức chế làm ỨC CHẾ (giãn) chính cơ nó chi phối; ngược lại, thoi cơ...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thể gân Golgi mắc nối tiếp với sợi cơ, cảm nhận sức căng cơ, truyền qua sợi Ib và nơron trung gian ức chế làm giãn chính cơ nó chi phối",
+        "B. Thể gân Golgi mắc song song với sợi cơ, cảm nhận chiều dài cơ và kích thích trực tiếp đơn synap nơron vận động alpha",
+        "C. Thoi cơ dẫn truyền qua sợi Ib tới nơron trung gian ức chế làm giãn chính nhóm cơ bị kéo giãn",
+        "D. Thể gân Golgi có sợi vận động ly tâm gamma điều chỉnh độ nhạy tương tự thoi cơ"
       ],
       "correct_idx": 0,
-      "ans": "A. Thể gân Golgi nằm nối tiếp với sợi cơ, nhạy cảm với sức căng cơ, truyền qua sợi Ib và qua nơron trung gian ức chế làm ỨC CHẾ (giãn) chính cơ nó chi phối; ngược lại, thoi cơ...",
+      "ans": "A. Thể gân Golgi mắc nối tiếp với sợi cơ, cảm nhận sức căng cơ, truyền qua sợi Ib và nơron trung gian ức chế làm giãn chính cơ nó chi phối",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học ĐHYHN (bài Chức năng tủy sống), sự khác nhau cốt lõi giữa **Thể gân Golgi** và **Thoi cơ (sợi nội suốt)** gồm 5 điểm: 1. **Cách bố trí**: Thoi cơ nằm **song song**...",
-      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Chức năng tủy sống), sự khác nhau cốt lõi giữa **Thể gân Golgi** và **Thoi cơ (sợi nội suốt)** gồm 5 điểm:\n1. **Cách bố trí**: Thoi cơ nằm **song song** với sợi cơ ngoại suốt trong bụng cơ; Thể gân Golgi nằm **nối tiếp** với sợi cơ tại chỗ nối cơ - gân.\n2. **Kích thích đặc hiệu**: Thoi cơ phát hiện **sự thay đổi chiều dài cơ** (bị kéo giãn); Thể gân Golgi phát hiện **sức căng cơ** (lực co cơ).\n3. **Sợi hướng tâm**: Thoi cơ dùng sợi **Ia** (tận cùng sơ cấp) và **II** (tận cùng thứ cấp); Thể gân Golgi dùng sợi **Ib**.\n4. **Cung phản xạ & tác dụng lên cơ**: Phản xạ căng cơ (thoi cơ) là cung phản xạ **đơn synap** (sợi Ia kích thích trực tiếp nơron vận động α) → gây **co chính cơ đó**; Phản xạ gân Golgi là cung phản xạ **đa synap** (sợi Ib kích thích **nơron trung gian ức chế** rồi mới ức chế nơron vận động α) → gây **ức chế (giãn) chính cơ đó** nhằm bảo vệ cơ/gân khỏi rách đứt khi căng quá mức.\n5. **Điều hòa ly tâm**: Thoi cơ có sợi vận động **γ** điều chỉnh độ nhạy; Thể gân Golgi **không** có sợi ly tâm.\n\n• Phân tích các phương án khác:\n- Nếu gặp câu trắc nghiệm (như bản SVTN): **'Tín hiệu từ thể Golgi tác động trực tiếp lên nơron alpha'** là SAI vì phải qua **nơron trung gian ức chế** (sẽ đúng nếu nói về sợi Ia của thoi cơ trong phản xạ căng cơ đơn synap).\n- **'Tín hiệu từ suốt cơ ức chế chính suốt cơ/cơ nó chi phối'** là SAI vì suốt cơ kích thích cơ nó chi phối và chỉ ức chế cơ đối vận (sẽ đúng nếu nói về thể gân Golgi ức chế chính nhóm cơ nó chi phối).\n\n• Ghi chú hiệu đính:\nBỔ SUNG ĐÁP ÁN: File ISSR K117 bỏ trống cả phương án trắc nghiệm và đáp án cho câu này. Bổ sung bảng/nội dung đối chiếu đầy đủ giữa Thể gân Golgi và Thoi cơ (sợi nội suốt cơ) theo Sinh lý tủy sống ĐHYHN (khớp với Câu 58 và bản review SVTN).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Chức năng tủy sống), khác biệt cốt lõi giữa Thể gân Golgi và Thoi cơ gồm:\n- Thể gân Golgi: nằm nối tiếp với sợi cơ tại chỗ nối cơ - gân; phát hiện sức căng cơ; dùng sợi hướng tâm Ib đi qua nơron trung gian ức chế (cung đa synap) để ức chế (giãn) chính cơ đó bảo vệ cơ gân khỏi rách đứt; KHÔNG có sợi vận động ly tâm.\n- Thoi cơ (nội suốt cơ): nằm song song với sợi cơ ngoại suốt trong bụng cơ; phát hiện thay đổi chiều dài cơ; dùng sợi Ia tạo cung phản xạ đơn synap kích thích trực tiếp nơron alpha gây co chính cơ bị kéo giãn; CÓ sợi vận động gamma điều chỉnh độ nhạy.\n\n• Phân tích các phương án khác:\n- B. Mắc song song, cảm nhận chiều dài, kích thích trực tiếp nơron alpha: Sai với thể Golgi; đây là đặc điểm của THOI CƠ (sẽ đúng nếu đổi chủ ngữ thành 'Thoi cơ').\n- C. Thoi cơ dẫn truyền qua sợi Ib và ức chế chính cơ bị kéo giãn: Sai hoàn toàn vì đánh tráo cơ chế của thể gân Golgi sang thoi cơ.\n- D. Thể gân Golgi có sợi vận động ly tâm gamma: Sai vì chỉ THOI CƠ mới nhận sợi vận động gamma (đến hai đầu sợi nội suốt), thể gân Golgi không có sợi ly tâm."
     },
     {
       "id": "q_364",
@@ -6671,14 +6846,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 364 (Phần VII). [Câu 9] Câu 9: Cơ chế tác dụng của Thuốc Alzheimer",
       "options": [
-        "A. Tăng Ach",
+        "A. Tăng Acetylcholin (ACh)",
         "B. Tăng GABA",
-        "C. Tăng glutamat"
+        "C. Tăng Glutamat",
+        "D. Tăng Dopamin tại thể vân"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng Ach",
+      "ans": "A. Tăng Acetylcholin (ACh)",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo Dược lý ĐHYHN, cơ chế chính của nhóm thuốc điều trị triệu chứng nền tảng trong bệnh Alzheimer (Donepezil, Rivastigmine, Galantamine) là ức chế enzym Acetylcholinesterase (AChE), làm giảm...",
-      "exp": "Theo Dược lý ĐHYHN, cơ chế chính của nhóm thuốc điều trị triệu chứng nền tảng trong bệnh Alzheimer (Donepezil, Rivastigmine, Galantamine) là ức chế enzym Acetylcholinesterase (AChE), làm giảm phân hủy và **tăng nồng độ Acetylcholine (ACh)** tại khe synap trung ương, bù đắp sự thiếu hụt dẫn truyền cholinergic do thoái hóa nơron.\n\n• Phân tích các phương án khác:\n- **B. Tăng GABA**: Tăng hoạt tính GABA là cơ chế của thuốc an thần gây ngủ (Benzodiazepine, Barbiturate) và nhiều thuốc chống động kinh, không phải thuốc điều trị Alzheimer (tăng GABA thậm chí làm giảm nhận thức/gây buồn ngủ). Sẽ đúng nếu đề hỏi cơ chế của thuốc ngủ/chống động kinh.\n- **C. Tăng glutamat**: Ngược lại hoàn toàn! Trong Alzheimer có tình trạng tăng kích thích glutamate kéo dài gây độc thần kinh, nên thuốc điều trị (Memantine) có cơ chế **đối kháng** thụ thể NMDA của glutamate chứ không làm tăng glutamate.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Tăng Ach) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Dược lý ĐHYHN, cơ chế chính của nhóm thuốc điều trị triệu chứng nền tảng trong bệnh Alzheimer (Donepezil, Rivastigmine, Galantamine) là ức chế enzym Acetylcholinesterase (AChE), làm giảm phân hủy và tăng nồng độ Acetylcholine (ACh) tại khe synap trung ương.\n\n• Phân tích các phương án khác:\n- B. Tăng GABA: Sai. Là cơ chế thuốc an thần gây ngủ (Benzodiazepine, Barbiturate) và thuốc chống động kinh; tăng GABA làm an thần, giảm tỉnh táo. Sẽ đúng nếu đề hỏi thuốc ngủ hoặc chống động kinh.\n- C. Tăng Glutamat: Sai hoàn toàn. Trong Alzheimer có độc tính kích thích do Glutamat dư thừa nên thuốc nhóm còn lại (Memantine) phải ĐỐI KHÁNG thụ thể NMDA của Glutamat.\n- D. Tăng Dopamin tại thể vân: Sai. Là cơ chế thuốc điều trị bệnh Parkinson (Levodopa, thuốc ức chế MAO-B, chủ vận dopamine). Sẽ đúng nếu đề hỏi cơ chế thuốc điều trị Parkinson."
     },
     {
       "id": "q_365",
@@ -6688,14 +6864,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 365 (Phần VII). [Câu 10] Câu 10: Cơ chế td của thuốc chống trầm cảm",
       "options": [
-        "A. ức chế thoái hoá Noradrenalin và Serotonin",
-        "B. tăng tác dụng của NE",
-        "C. tăng tác dụng của 5HT"
+        "A. Ức chế thoái hóa Noradrenalin và Serotonin",
+        "B. Tăng tác dụng đơn độc của Noradrenalin",
+        "C. Tăng tác dụng đơn độc của Serotonin",
+        "D. Đối kháng thụ thể Dopamin D2 ở hệ viền"
       ],
       "correct_idx": 0,
-      "ans": "A. ức chế thoái hoá Noradrenalin và Serotonin",
+      "ans": "A. Ức chế thoái hóa Noradrenalin và Serotonin",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo Dược lý ĐHYHN, giả thuyết sinh bệnh học chính của trầm cảm là sự thiếu hụt hoạt tính các chất dẫn truyền monoamin — đặc biệt là cả **Noradrenalin (NE)** và **Serotonin (5-HT)** — tại khe...",
-      "exp": "Theo Dược lý ĐHYHN, giả thuyết sinh bệnh học chính của trầm cảm là sự thiếu hụt hoạt tính các chất dẫn truyền monoamin — đặc biệt là cả **Noradrenalin (NE)** và **Serotonin (5-HT)** — tại khe synap TKTƯ. Các thuốc chống trầm cảm làm tăng nồng độ các monoamin này bằng hai cơ chế lớn: ức chế tái thu hồi (SSRI, SNRI, TCA) hoặc **ức chế enzym MAO-A làm giảm thoái hóa Noradrenalin và Serotonin** (nhóm IMAO). Trong 3 lựa chọn đã cho, A là phương án mô tả đúng cơ chế dược lý chuẩn xác và bao quát cả hai monoamin chính (NE và Serotonin).\n\n• Phân tích các phương án khác:\n- **B. Tăng tác dụng của NE**: Chỉ nêu riêng lẻ Noradrenalin (chưa đầy đủ vì bỏ qua Serotonin — chất dẫn truyền cốt lõi trong cơ chế trầm cảm). Sẽ đúng nếu đề hỏi riêng về thuốc ức chế tái thu hồi chọn lọc NE (NRI như Reboxetine) hoặc nhóm thuốc cường giao cảm.\n- **C. Tăng tác dụng của 5HT**: Chỉ nêu riêng lẻ Serotonin. Sẽ đúng nếu đề hỏi riêng cơ chế của nhóm **SSRI** (Fluoxetine, Sertraline, Paroxetine, Citalopram, Escitalopram, Fluvoxamine).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A) trong phạm vi 3 phương án của câu review, nhưng HIỆU ĐÍNH LỖI PHÂN NHÓM THUỐC trong ghi chú của ISSR: Mirtazapine và Trazodone KHÔNG thuộc nhóm SNRI (Mirtazapine là thuốc chống trầm cảm không điển hình đối kháng α2/5-HT2/5-HT3; Trazodone là nhóm SARI). Đồng thời lưu ý về cơ chế: chỉ nhóm IMAO mới 'ức chế thoái hóa' NE & Serotonin, còn SSRI/SNRI/TCA là 'ức chế tái thu hồi'.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Dược lý ĐHYHN, giả thuyết sinh bệnh học chính của trầm cảm là sự thiếu hụt hoạt tính các chất dẫn truyền monoamin — đặc biệt là cả Noradrenalin (NE) và Serotonin (5-HT) — tại khe synap TKTƯ. Các thuốc chống trầm cảm làm tăng nồng độ các monoamin này qua ức chế tái thu hồi (SSRI, SNRI, TCA) hoặc ức chế enzym MAO-A làm giảm thoái hóa cả Noradrenalin và Serotonin (nhóm MAOI). Trong 4 lựa chọn, A mô tả đúng cơ chế dược lý trực tiếp và bao quát cả hai monoamin cốt lõi.\n\n• Phân tích các phương án khác:\n- B. Tăng tác dụng đơn độc của Noradrenalin: Chưa bao quát hệ Serotonin; chỉ phù hợp nếu đề hỏi riêng nhóm NRI (Reboxetine).\n- C. Tăng tác dụng đơn độc của Serotonin: Chưa bao quát hệ Noradrenalin; chỉ đúng nếu đề hỏi riêng cơ chế nhóm SSRI (Fluoxetine, Sertraline, Paroxetine...).\n- D. Đối kháng thụ thể Dopamin D2 ở hệ viền: Sai. Là cơ chế của nhóm thuốc chống loạn thần (an thần kinh như Haloperidol, Risperidone), không phải thuốc chống trầm cảm."
     },
     {
       "id": "q_366",
@@ -6703,15 +6880,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 366 (Phần VII). [Câu 11] Câu 11: Độc tố quan trọng nhất của S.Pneumonie ?",
+      "q": "Câu 366 (Phần VII). [Câu 11] Câu 11: Yếu tố độc lực quan trọng nhất giúp Streptococcus pneumoniae chống lại sự thực bào là gì?",
       "options": [
-        "A. vỏ → Vỏ là yếu tố độc lực chính → Chống lại sự thực bào",
-        "B. pneumoielysin → Yếu tố đục thủng màng"
+        "A. Vỏ polysaccharide",
+        "B. Pneumolysin",
+        "C. Nội độc tố LPS",
+        "D. Ngoại độc tố botulinum"
       ],
       "correct_idx": 0,
-      "ans": "A. vỏ → Vỏ là yếu tố độc lực chính → Chống lại sự thực bào",
+      "ans": "A. Vỏ polysaccharide",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo giáo trình Vi sinh y học ĐHYHN, **vỏ polysaccharide** là **yếu tố độc lực quan trọng nhất** quyết định khả năng gây bệnh của phế cầu khuẩn (*Streptococcus pneumoniae*). Vỏ có vai trò bảo...",
-      "exp": "Theo giáo trình Vi sinh y học ĐHYHN, **vỏ polysaccharide** là **yếu tố độc lực quan trọng nhất** quyết định khả năng gây bệnh của phế cầu khuẩn (*Streptococcus pneumoniae*). Vỏ có vai trò bảo vệ vi khuẩn **chống lại hiện tượng thực bào** của bạch cầu và đại thực bào; các chủng phế cầu mất vỏ (dạng R) hầu như mất hoàn toàn độc lực gây bệnh.\n\n• Phân tích các phương án khác:\n- **B. Pneumolysin**: Là một độc tố tan bào (cytolysin phụ thuộc cholesterol) có khả năng đục thủng màng tế bào vật chủ, hoạt hóa bổ thể và kích thích phản ứng viêm, nhưng không phải yếu tố độc lực quan trọng nhất quyết định khả năng sống sót và xâm nhập của phế cầu như vỏ polysaccharide. Sẽ đúng nếu đề hỏi chính xác 'độc tố đục thủng màng tế bào của *S. pneumoniae* là gì?'.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. vỏ) là ĐÚNG theo ý định câu hỏi, nhưng LƯU Ý THUẬT NGỮ VI SINH ĐHYHN: Vỏ polysaccharide là 'yếu tố độc lực quan trọng nhất' (không phải 'độc tố' theo nghĩa hẹp), còn Pneumolysin (ý B, bản gốc gõ sai 'pneumoielysin') mới là ngoại độc tố đục thủng màng.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo giáo trình Vi sinh y học ĐHYHN, vỏ polysaccharide là yếu tố độc lực quan trọng nhất quyết định khả năng gây bệnh của phế cầu khuẩn (Streptococcus pneumoniae), giúp vi khuẩn chống lại hiện tượng thực bào của bạch cầu đa nhân trung tính và đại thực bào; chủng mất vỏ (dạng R) hầu như mất độc lực.\n\n• Phân tích các phương án khác:\n- B. Pneumolysin: Sai với vai trò chống thực bào chính. Pneumolysin là độc tố tan bào (cytolysin phụ thuộc cholesterol) đục thủng màng tế bào chủ và hoạt hóa bổ thể; sẽ đúng nếu đề hỏi 'độc tố đục thủng màng tế bào của S. pneumoniae'.\n- C. Nội độc tố LPS: Sai vì phế cầu là vi khuẩn Gram dương, không có LPS ở vách tế bào (LPS chỉ có ở vi khuẩn Gram âm như Neisseria meningitidis, E. coli).\n- D. Ngoại độc tố botulinum: Sai vì là ngoại độc tố thần kinh của Clostridium botulinum gây liệt mềm do ngăn giải phóng ACh tại bản vận động cơ."
     },
     {
       "id": "q_367",
@@ -6721,10 +6900,10 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Mô học & Phôi thai Thần kinh",
       "q": "Câu 367 (Phần VII). [Câu 12] Câu 12: thụ thể áp suất trên da?",
       "options": [
-        "A. Makel",
+        "A. Merkel",
         "B. Pacini",
         "C. Ruffini",
-        "D. Messiner"
+        "D. Meissner"
       ],
       "correct_idx": 2,
       "ans": "C. Ruffini",
@@ -6739,14 +6918,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 368 (Phần VII). [Câu 13] Câu 13: Sán lá phổi đi vào cơ thể theo đường nào?",
       "options": [
-        "A. Tiêu hóa → Do ăn phải tôm, cua chưa nấu chin có chứa nang ấu trùng của sán lá phổi",
-        "B. Hô hấp",
-        "C. Qua da, niêm mạc"
+        "A. Đường tiêu hóa",
+        "B. Đường hô hấp",
+        "C. Qua da, niêm mạc",
+        "D. Qua côn trùng tiết túc truyền bệnh"
       ],
       "correct_idx": 0,
-      "ans": "A. Tiêu hóa → Do ăn phải tôm, cua chưa nấu chin có chứa nang ấu trùng của sán lá phổi",
+      "ans": "A. Đường tiêu hóa",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Ký sinh trùng y học ĐHYHN, người nhiễm sán lá phổi (*Paragonimus westermani*, *P. heterotremus*) qua **đường tiêu hóa** do ăn tôm, cua nước ngọt chưa nấu chín (cua nướng, gỏi cua, mắm...",
-      "exp": "Theo Ký sinh trùng y học ĐHYHN, người nhiễm sán lá phổi (*Paragonimus westermani*, *P. heterotremus*) qua **đường tiêu hóa** do ăn tôm, cua nước ngọt chưa nấu chín (cua nướng, gỏi cua, mắm cua sống) có chứa nang ấu trùng (*metacercaria*). Sau khi vào ruột non, ấu trùng thoát nang, xuyên qua thành ruột vào ổ bụng, xuyên cơ hoành lên khoang màng phổi và ký sinh tại phổi (có thể lạc chỗ lên não gây viêm não - màng não, động kinh).\n\n• Phân tích các phương án khác:\n- **B. Hô hấp**: Sán lá phổi tuy ký sinh chính ở phổi và trứng theo đờm ra ngoài nhưng KHÔNG lây qua đường hít thở. Đường hô hấp là đường xâm nhập của các vi nấm gây bệnh TKTƯ như *Cryptococcus neoformans* hay *Aspergillus*.\n- **C. Qua da, niêm mạc**: Không phải đường xâm nhập của sán lá phổi. Đường qua da là đường xâm nhập của ấu trùng giun móc, giun mỏ, giun lươn ruột (*Strongyloides stercoralis*) hoặc sán máng (*Schistosoma*).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Tiêu hóa) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Ký sinh trùng y học ĐHYHN, người nhiễm sán lá phổi (Paragonimus westermani, P. heterotremus) qua ĐƯỜNG TIÊU HÓA do ăn tôm, cua nước ngọt chưa nấu chín (cua nướng, gỏi cua, mắm cua sống) có chứa nang ấu trùng (metacercaria). Ấu trùng thoát nang ở ruột, xuyên thành ruột vào ổ bụng, xuyên cơ hoành lên phổi ký sinh (và có thể lạc chỗ lên não).\n\n• Phân tích các phương án khác:\n- B. Đường hô hấp: Sai vì sán lá phổi tuy ký sinh ở phổi nhưng không lây qua đường hít thở. Đường hô hấp là đường xâm nhập của nấm Cryptococcus neoformans hay Aspergillus.\n- C. Qua da, niêm mạc: Sai. Đây là đường xâm nhập của ấu trùng giun móc/mỏ, giun lươn ruột (Strongyloides stercoralis) hoặc sán máng (Schistosoma).\n- D. Qua côn trùng tiết túc truyền bệnh: Sai. Đây là đường lây truyền của ký sinh trùng sốt rét, giun chỉ bạch huyết hoặc virus viêm não Nhật Bản."
     },
     {
       "id": "q_369",
@@ -6754,16 +6934,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
-      "q": "Câu 369 (Phần VII). [Câu 14] Câu 14: Bị nhiễm giun lươn khi ăn gì",
+      "q": "Câu 369 (Phần VII). [Câu 14] Câu 14: Người bị nhiễm giun lươn não (Angiostrongylus cantonensis) chủ yếu khi ăn gì nấu chưa chín?",
       "options": [
-        "A. Rau sống",
-        "B. Cá",
-        "C. ốc ➔ Người nhiễm do ăn phải ấu trùng từ ốc, ốc sên hoặc cá, cua, tôm, rau sống chưa nấu chin hoặc có chứa ấu trùng giun lươn não"
+        "A. Rau sống thông thường",
+        "B. Cá nước ngọt",
+        "C. Ốc, ốc sên",
+        "D. Thịt lợn gạo"
       ],
       "correct_idx": 2,
-      "ans": "C. ốc ➔ Người nhiễm do ăn phải ấu trùng từ ốc, ốc sên hoặc cá, cua, tôm, rau sống chưa nấu chin hoặc có chứa ấu trùng giun lươn não",
+      "ans": "C. Ốc, ốc sên",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Trong Module S2.8 (Thần kinh và Hành vi), tác nhân 'giun lươn' gây viêm màng não tăng bạch cầu ái toan là **giun lươn chuột / giun tròn não (*Angiostrongylus cantonensis*)**. Trong vòng đời...",
-      "exp": "Trong Module S2.8 (Thần kinh và Hành vi), tác nhân 'giun lươn' gây viêm màng não tăng bạch cầu ái toan là **giun lươn chuột / giun tròn não (*Angiostrongylus cantonensis*)**. Trong vòng đời của *A. cantonensis*, **ốc và ốc sên** là **vật chủ trung gian bắt buộc** (ấu trùng L1 phát triển thành ấu trùng giai đoạn 3 — L3 có khả năng gây nhiễm ở trong ốc). Do đó, ăn **ốc / ốc sên** chưa nấu chín kỹ là nguồn lây trực tiếp và kinh điển nhất.\n\n• Phân tích các phương án khác:\n- **A. Rau sống**: Có thể gây nhiễm *A. cantonensis* gián tiếp nếu rau sống dính dịch nhầy của ốc sên/sên trần chứa ấu trùng L3 (và cũng là nguồn lây của giun đũa, sán lá gan lớn, trứng sán dây lợn). Nếu câu hỏi gốc có đáp án 'Tất cả các đáp án trên' thì cả ốc, rau sống, tôm/cua/cá (vật chủ chứa) đều đúng; còn nếu buộc chọn 1 đáp án đặc trưng nhất cho vòng đời *A. cantonensis* thì chọn **C. Ốc**.\n- **B. Cá**: Cá nước ngọt chỉ có thể đóng vai trò vật chủ chứa (paratenic host) không bắt buộc cho *A. cantonensis*. Cá sống/gỏi cá là nguồn lây kinh điển nhất của **sán lá gan nhỏ** (*Clonorchis sinensis*, *Opisthorchis viverrini*).\n\n• Ghi chú hiệu đính:\nBỔ SUNG CHỐT ĐÁP ÁN: File ISSR K117 không tô đỏ A/B/C mà chỉ tô đỏ chú thích liệt kê cả ốc, cá, rau sống. Chốt ưu tiên C. Ốc (vật chủ trung gian chính chứa ấu trùng L3 của giun lươn chuột *Angiostrongylus cantonensis* trong Module S2.8), đồng thời giải thích rõ vai trò của A. Rau sống.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Trong Module S2.8 (Thần kinh và Hành vi), tác nhân gây viêm màng não tăng bạch cầu ái toan là giun lươn chuột / giun tròn não (Angiostrongylus cantonensis). Ốc và ốc sên là VẬT CHỦ TRUNG GIAN BẮT BUỘC chứa ấu trùng L3 có khả năng gây nhiễm; do đó ăn ốc, ốc sên nấu chưa chín kỹ là nguồn lây trực tiếp và kinh điển nhất.\n\n• Phân tích các phương án khác:\n- A. Rau sống thông thường: Chỉ là nguồn lây gián tiếp nếu rau sống dính dịch nhầy của ốc chứa ấu trùng L3. Sẽ là nguồn lây kinh điển khi hỏi về sán lá gan lớn (rau thủy sinh) hoặc trứng giun đũa, sán dây lợn.\n- B. Cá nước ngọt: Chỉ có thể là vật chủ chứa không bắt buộc. Cá sống/gỏi cá là nguồn lây kinh điển nhất của sán lá gan nhỏ (Clonorchis sinensis, Opisthorchis viverrini).\n- D. Thịt lợn gạo: Sai. Ăn thịt lợn gạo nấu chưa chín chứa nang ấu trùng Cysticercus cellulosae là nguồn lây sán dây lợn trưởng thành (Taenia solium), còn bệnh ấu trùng sán lợn ở não là do nuốt phải TRỨNG sán dây lợn."
     },
     {
       "id": "q_370",
@@ -6771,15 +6952,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Mô học & Phôi thai Thần kinh",
-      "q": "Câu 370 (Phần VII). [Câu 15] Câu 15: Bệnh MS k làm tổn tương dây tk ở đâu",
+      "q": "Câu 370 (Phần VII). [Câu 15] Câu 15: Bệnh đa xơ cứng rải rác (MS) KHÔNG làm tổn thương cấu trúc nào sau đây?",
       "options": [
-        "A. Não.",
-        "B. Cơ.",
-        "C. Tủy sống.",
-        "D. Mắt Khử myelin ở não, thần kinh thị giác, tủy sống"
+        "A. Não",
+        "B. Cơ",
+        "C. Tủy sống",
+        "D. Mắt (dây thần kinh thị giác)"
       ],
       "correct_idx": 1,
-      "ans": "B. Cơ.",
+      "ans": "B. Cơ",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Bệnh **Đa xơ cứng rải rác (Multiple Sclerosis - MS)** là bệnh lý tự miễn gây viêm và **khử myelin đặc hiệu tại hệ thần kinh trung ương (TKTƯ)** do tổn thương tế bào ít nhánh...",
       "exp": "Bệnh **Đa xơ cứng rải rác (Multiple Sclerosis - MS)** là bệnh lý tự miễn gây viêm và **khử myelin đặc hiệu tại hệ thần kinh trung ương (TKTƯ)** do tổn thương tế bào ít nhánh (*oligodendrocyte*). Hệ TKTƯ bao gồm não, tủy sống và dây thần kinh thị giác (vì dây II thực chất là một phần của TKTƯ được bao bọc bởi myelin của tế bào ít nhánh). MS **không** làm tổn thương trực tiếp dây thần kinh ngoại biên hay synap thần kinh - cơ tại **cơ**.\n\n• Phân tích các phương án khác:\n- **A. Não**: Là vị trí tổn thương kinh điển của MS (đặc biệt chất trắng quanh não thất, thể chai, thân não, tiểu não) -> sai với câu hỏi 'không tổn thương'.\n- **C. Tủy sống**: Là vị trí tổn thương rất hay gặp trong MS (gây yếu liệt, rối loạn cảm giác, rối loạn cơ tròn) -> sai với câu hỏi 'không tổn thương'.\n- **D. Mắt (Dây thần kinh thị giác)**: Viêm dây thần kinh thị giác hậu nhãn cầu là triệu chứng khởi phát rất điển hình của MS (vì dây II có myelin do tế bào ít nhánh tạo ra) -> sai với câu hỏi 'không tổn thương'. (Lưu ý: tổn thương tại synap thần kinh-cơ là đặc trưng của **Bệnh nhược cơ - Myasthenia Gravis**).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. Cơ) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6794,7 +6975,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
         "A. Trong nan hoa ngoài vòng",
         "B. Đan xen",
         "C. Trong vòng ngoài nan hoa",
-        "D. Song song - Ở lớp ngoài màng nhĩ → Sợi tạo keo có hướng nan hoa bánh xe - Ở lớp trong → Các sợi có hướng vòng"
+        "D. Song song"
       ],
       "correct_idx": 2,
       "ans": "C. Trong vòng ngoài nan hoa",
@@ -6807,15 +6988,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 372 (Phần VII). [Câu 17] Câu 17: Kích thích vào vùng dưới đồi làm",
+      "q": "Câu 372 (Phần VII). [Câu 17] Câu 17: Kích thích vào vùng dưới đồi (phần sau và bên) gây đáp ứng nào sau đây?",
       "options": [
-        "A. Tăng ha",
-        "B. Giảm nhịp tim → Phó giao cảm",
-        "C. Tăng tiết dịch mật → Phó giao cảm",
-        "D. Tăng nhu động ruột → Phó giao cảm Kích hoạt vùng dưới đồi → Cường giao cảm → Phản xạ cường giao cảm"
+        "A. Tăng huyết áp",
+        "B. Giảm nhịp tim",
+        "C. Tăng tiết dịch mật",
+        "D. Tăng nhu động ruột"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng ha",
+      "ans": "A. Tăng huyết áp",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý hệ thần kinh tự chủ ĐHYHN, vùng dưới đồi là trung tâm tích hợp cao cấp của hệ thần kinh tự chủ: **vùng dưới đồi sau và bên** là trung tâm **giao cảm** (khi kích thích gây tăng...",
       "exp": "Theo Sinh lý hệ thần kinh tự chủ ĐHYHN, vùng dưới đồi là trung tâm tích hợp cao cấp của hệ thần kinh tự chủ: **vùng dưới đồi sau và bên** là trung tâm **giao cảm** (khi kích thích gây tăng huyết áp, tăng nhịp tim, co mạch ngoại vi, giãn đồng tử), còn **vùng dưới đồi trước** (vùng trên chéo thị giác) là trung tâm **phó giao cảm**. Trong 4 đáp án đã cho, B, C, D đều cùng là đáp ứng phó giao cảm, chỉ duy nhất **A. Tăng huyết áp** là đáp ứng giao cảm (khi kích thích vùng dưới đồi sau/bên).\n\n• Phân tích các phương án khác:\n- **B. Giảm nhịp tim**, **C. Tăng tiết dịch mật**, **D. Tăng nhu động ruột**: Đều là các biểu hiện của **cường phó giao cảm**. Các đáp án này (đặc biệt **B. Giảm nhịp tim** và giãn mạch/hạ huyết áp) sẽ trở thành đáp án ĐÚNG nếu câu hỏi chỉ rõ là **'kích thích vùng trước vùng dưới đồi / vùng trên chéo thị giác'** (như câu trong bản review K117 Đội Máu).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Tăng huyết áp) là ĐÚNG theo nguyên tắc loại trừ trong 4 phương án, nhưng HIỆU ĐÍNH CHÚ THÍCH của ISSR: Vùng dưới đồi điều hòa CẢ hệ giao cảm (vùng sau và bên) lẫn hệ phó giao cảm (vùng trước / trên chéo thị giác), không phải kích thích bất kỳ vị trí nào của vùng dưới đồi cũng gây cường giao cảm.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6825,15 +7006,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 373 (Phần VII). [Câu 18] ???? Câu 18: BN bị giảm trương lực cơ, nguyên nhân là do tổn thương?",
+      "q": "Câu 373 (Phần VII). [Câu 18] Câu 18: BN bị giảm trương lực cơ, nguyên nhân là do tổn thương bó nào sau đây?",
       "options": [
-        "A. vỏ tủy",
-        "B. đỏ tủy",
-        "C. lưới tủy",
-        "D. tiền đình tủy"
+        "A. Vỏ tủy",
+        "B. Đỏ tủy",
+        "C. Lưới tủy",
+        "D. Tiền đình tủy"
       ],
       "correct_idx": 3,
-      "ans": "D. tiền đình tủy",
+      "ans": "D. Tiền đình tủy",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý kiểm soát vận động ĐHYHN (Guyton), **bó tiền đình - tủy** (xuất phát từ các nhân tiền đình, đặc biệt nhân tiền đình bên Deiters) có tác dụng **kích thích mạnh mẽ và liên tục lên...",
       "exp": "Theo Sinh lý kiểm soát vận động ĐHYHN (Guyton), **bó tiền đình - tủy** (xuất phát từ các nhân tiền đình, đặc biệt nhân tiền đình bên Deiters) có tác dụng **kích thích mạnh mẽ và liên tục lên các nơron vận động chi phối cơ duỗi (cơ chống trọng lực)** để duy trì tư thế và **tăng trương lực cơ**. Do đó, khi tổn thương bó tiền đình - tủy sẽ làm mất luồng xung động kích thích duy trì trương lực cơ duỗi, dẫn đến **giảm trương lực cơ** (và mất phản xạ chống trọng lực).\n\n• Phân tích các phương án khác:\n- **A. Vỏ tủy**: Bó vỏ - tủy (bó tháp) gián tiếp ức chế trương lực cơ thông qua nhân lưới ức chế; do đó tổn thương bó vỏ - tủy (giai đoạn mạn) gây **TĂNG trương lực cơ** (co cứng kiểu tháp), tăng phản xạ gân xương, Babinski (+). Sẽ đúng nếu đề hỏi nguyên nhân gây **tăng trương lực cơ kiểu tháp**.\n- **B. Đỏ tủy**: Bó đỏ - tủy kích thích cơ gấp và ức chế cơ duỗi (đặc biệt ngọn chi trên), hỗ trợ điều hòa trương lực cơ; tổn thương dưới nhân đỏ góp phần gây **duỗi cứng mất não** (tăng trương lực cơ duỗi mạnh). Sẽ đúng nếu đề hỏi bó chi phối cơ gấp ngọn chi hoặc liên quan duỗi cứng mất não.\n- **C. Lưới tủy**: Hệ lưới - tủy gồm 2 bó có tác dụng **ngược nhau**: bó lưới - tủy cầu não (kích thích → tăng trương lực cơ) và bó lưới - tủy hành não (ức chế → giảm trương lực cơ). Vì đề không chỉ rõ 'lưới - tủy cầu não', không thể chọn C chung chung. Sẽ đúng nếu đề ghi rõ **'bó lưới - tủy cầu não'**.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH ĐÁP ÁN: Đáp án in đỏ của ISSR chọn C ('lưới tủy', có dấu '????' phân vân) là CHƯA CHÍNH XÁC. Đáp án đúng phải là **D. Tiền đình tủy** (vì bó tiền đình - tủy kích thích mạnh các cơ duỗi chống trọng lực để duy trì trương lực cơ, nên tổn thương bó này gây giảm trương lực cơ rõ rệt; còn bó lưới - tủy gồm cả nhánh hoạt hóa ở cầu não và nhánh ức chế ở hành não nên nói chung chung 'lưới tủy' không đặc hiệu).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6845,13 +7026,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 374 (Phần VII). [Câu 19] Câu 19: Cảm giác bản thể có ý thức và xúc giác phân biệt được dẫn truyền trong",
       "options": [
-        "A. thừng trước tủy sống",
-        "B. thừng sau → Bó thon và bó chêm",
-        "C. thừng bên",
-        "D. sừng sau"
+        "A. Thừng trước tủy sống",
+        "B. Thừng sau tủy sống",
+        "C. Thừng bên tủy sống",
+        "D. Sừng sau tủy sống"
       ],
       "correct_idx": 1,
-      "ans": "B. thừng sau → Bó thon và bó chêm",
+      "ans": "B. Thừng sau tủy sống",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu tủy sống và đường dẫn truyền thần kinh ĐHYHN, **cảm giác bản thể có ý thức** (cảm giác rung, vị trí khớp trong không gian) và **xúc giác phân biệt (xúc giác tinh tế, phân biệt...",
       "exp": "Theo Giải phẫu tủy sống và đường dẫn truyền thần kinh ĐHYHN, **cảm giác bản thể có ý thức** (cảm giác rung, vị trí khớp trong không gian) và **xúc giác phân biệt (xúc giác tinh tế, phân biệt hai điểm)** được dẫn truyền đi lên trong **thừng sau** (cột sau) của chất trắng tủy sống thông qua **bó thon** (chi dưới) và **bó chêm** (chi trên).\n\n• Phân tích các phương án khác:\n- **A. Thừng trước tủy sống**: Chứa dải tủy - đồi thị trước (dẫn truyền xúc giác thô sơ và áp lực) và các bó vận động đi xuống (vỏ - tủy trước, tiền đình - tủy, lưới - tủy trước). Sẽ đúng nếu đề hỏi đường dẫn truyền xúc giác thô sơ.\n- **C. Thừng bên**: Chứa dải tủy - đồi thị bên (cảm giác đau - nhiệt), các dải tủy - tiểu não trước/sau (cảm giác sâu **không ý thức**) và dải vỏ - tủy bên, đỏ - tủy. Sẽ đúng nếu đề hỏi cảm giác đau - nhiệt hoặc cảm giác sâu không ý thức.\n- **D. Sừng sau**: Là chất xám tiếp nhận và xử lý chặng đầu (synap nơron thứ 2) của cảm giác đau, nhiệt, xúc giác thô sơ; còn các sợi cảm giác sâu có ý thức đi thẳng lên thừng sau mà không dừng tạo synap ở sừng sau (chỉ lên hành não mới tạo synap ở nhân thon, nhân chêm).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. thừng sau) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6863,15 +7044,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
       "q": "Câu 375 (Phần VII). [Câu 20] Câu 20: Cộng hưởng từ mức độ khuếch tán không áp dụng trong thăm khám nào?",
       "options": [
-        "A. chảy máu não",
-        "B. tụ máu não",
-        "C. u não",
+        "A. Chảy máu não (xuất huyết não)",
+        "B. Nhồi máu não cấp (đột quỵ thiếu máu não)",
+        "C. U não",
         "D. Áp xe não"
       ],
       "correct_idx": 0,
-      "ans": "A. chảy máu não",
+      "ans": "A. Chảy máu não (xuất huyết não)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo Chẩn đoán hình ảnh ĐHYHN, **Cộng hưởng từ khuếch tán (DWI)** đánh giá sự hạn chế chuyển động Brown của phân tử nước (proton H+): - Áp dụng cực kỳ hiệu quả trong: **Nhồi máu não cấp**...",
-      "exp": "Theo Chẩn đoán hình ảnh ĐHYHN, **Cộng hưởng từ khuếch tán (DWI)** đánh giá sự hạn chế chuyển động Brown của phân tử nước (proton H+):\n- Áp dụng cực kỳ hiệu quả trong: **Nhồi máu não cấp** (phù độc tế bào gây hạn chế khuếch tán, phát hiện sớm sau vài phút), **Áp xe não (D)** (lõi mủ đặc hạn chế khuếch tán mạnh, giúp phân biệt với u hoại tử dạng nang), và **U não (C)** (đánh giá mật độ tế bào u và độ ác tính).\n- Ngược lại, trong **chảy máu não / tụ máu não (A, B)**, các sản phẩm giáng hóa hemoglobin gây nhiễu từ (*susceptibility artifact*) làm biến dạng ảnh DWI; phương pháp chuẩn để thăm khám xuất huyết/tụ máu não là **CT không tiêm thuốc cản quang** hoặc các chuỗi xung MRI nhạy từ (**T2* GRE, SWI**).\n\n• Phân tích các phương án khác:\n- **C. U não**: DWI có giá trị cao trong đánh giá mật độ tế bào u (u giàu tế bào như lymphoma, medulloblastoma tăng tín hiệu DWI/giảm ADC) và phân biệt u hoại tử với áp xe -> không chọn vì đề hỏi 'không áp dụng'.\n- **D. Áp xe não**: DWI là chuỗi xung then chốt giúp chẩn đoán xác định áp xe não (lõi mủ tăng tín hiệu rất mạnh trên DWI, giảm mạnh trên bản đồ ADC) -> không chọn.\n- **B. Tụ máu não**: Bản chất cũng là khối máu tụ nội sọ không thăm khám bằng DWI (như A); sở dĩ xuất hiện song song với A là do lỗi chép nhầm phương án 'Nhồi máu não' trong đề gốc.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH QUAN TRỌNG: File ISSR chọn B ('tụ máu não') nhưng thực tế CẢ A ('chảy máu não') VÀ B ('tụ máu não') đều KHÔNG phải chỉ định thăm khám chính của MRI khuếch tán (DWI). Đối chiếu bản review K117 Đội Máu cho thấy đề thi gốc có 4 phương án là: *Xuất huyết não (chảy máu não), Đột quỵ thiếu máu não (nhồi máu não), U não, Áp xe não* -> sinh viên chép đề review đã nhầm 'nhồi máu não' thành 'tụ máu não'. Vì vậy, theo đề gốc đáp án chuẩn là **A. Chảy máu não**, còn với nguyên văn đề review hiện tại thì cả A và B đều không dùng DWI làm phương pháp chẩn đoán chính.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Cộng hưởng từ khuếch tán (DWI) không được áp dụng làm phương pháp chẩn đoán chính trong CHẢY MÁU NÃO (xuất huyết não) vì các sản phẩm thoái hóa hemoglobin gây hiệu ứng nhạy từ mạnh làm nhiễu tín hiệu khuếch tán; xuất huyết não được chẩn đoán hàng đầu bằng CLVT không tiêm thuốc hoặc MRI chuỗi xung nhạy từ (T2*, SWI).\n\n• Phân tích các phương án khác:\n- B. Nhồi máu não cấp (đột quỵ thiếu máu não): Là chỉ định QUAN TRỌNG NHẤT của DWI vì phát hiện ổ nhồi máu sớm nhất (tăng tín hiệu mạnh trên DWI, giảm trên bản đồ ADC do phù độc tế bào) → không chọn.\n- C. U não: Là chỉ định có giá trị của DWI để đánh giá mật độ tế bào u và phân biệt u biểu bì với nang màng nhện → không chọn.\n- D. Áp xe não: Là chỉ định kinh điển của DWI (dịch mủ đặc hạn chế khuếch tán mạnh, giúp phân biệt với u não hoại tử trung tâm) → không chọn."
     },
     {
       "id": "q_376",
@@ -6899,13 +7080,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 377 (Phần VII). [Câu 22] Câu 22: Dẫn truyền cảm giác rung và xúc giác tinh tế của chi dưới thông qua?",
       "options": [
-        "A. Bó thon → Cảm giác sâu có ý thức chi dưới",
-        "B. Bó chêm → Cảm giác sâu có ý thức chi trên",
-        "C. Dải tủy đồi thị trước → Cảm giác xúc giác nông",
-        "D. Dải tủy đồi thị bên → Cảm giác đau nhiệt nông"
+        "A. Bó thon",
+        "B. Bó chêm",
+        "C. Dải tủy - đồi thị trước",
+        "D. Dải tủy - đồi thị bên"
       ],
       "correct_idx": 0,
-      "ans": "A. Bó thon → Cảm giác sâu có ý thức chi dưới",
+      "ans": "A. Bó thon",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu hệ thần kinh ĐHYHN, **bó thon (bó Goll)** nằm ở phần trong của thừng sau tủy sống, kéo dài suốt chiều dài tủy sống, chuyên dẫn truyền **cảm giác sâu có ý thức (cảm giác rung,...",
       "exp": "Theo Giải phẫu hệ thần kinh ĐHYHN, **bó thon (bó Goll)** nằm ở phần trong của thừng sau tủy sống, kéo dài suốt chiều dài tủy sống, chuyên dẫn truyền **cảm giác sâu có ý thức (cảm giác rung, vị trí khớp) và xúc giác tinh tế/phân biệt hai điểm của chi dưới và nửa dưới thân mình** (từ đốt tủy T6 trở xuống).\n\n• Phân tích các phương án khác:\n- **B. Bó chêm (bó Burdach)**: Nằm ở phần ngoài thừng sau (chỉ có từ đốt tủy T6 trở lên), dẫn truyền cảm giác rung và xúc giác tinh tế của **chi trên và nửa trên thân mình**. Sẽ đúng nếu đề hỏi của **chi trên**.\n- **C. Dải tủy - đồi thị trước**: Nằm ở thừng trước, dẫn truyền **cảm giác xúc giác nông (thô sơ) và áp lực**. Sẽ đúng nếu đề hỏi xúc giác thô sơ.\n- **D. Dải tủy - đồi thị bên**: Nằm ở thừng bên, dẫn truyền **cảm giác đau và nhiệt**. Sẽ đúng nếu đề hỏi cảm giác đau - nhiệt.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Bó thon) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -6915,16 +7096,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 378 (Phần VII). [Câu 23] Câu 23: loại bệnh tâm thần nào do đột biến NST",
+      "q": "Câu 378 (Phần VII). [Câu 23] Câu 23: Bệnh lý có rối loạn tâm thần nào sau đây do đột biến CẤU TRÚC nhiễm sắc thể?",
       "options": [
         "A. Trầm cảm",
-        "B. Bệnh digeorge",
-        "C. Jacobs"
+        "B. Hội chứng DiGeorge",
+        "C. Hội chứng Jacobs (47, XYY)",
+        "D. Hội chứng Rett (đột biến gen MECP2)"
       ],
       "correct_idx": 1,
-      "ans": "B. Bệnh digeorge",
+      "ans": "B. Hội chứng DiGeorge",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng *Cơ sở di truyền các rối loạn tâm thần* ĐHYHN, bất thường nhiễm sắc thể (NST) chia làm 2 nhóm lớn: 1. **Đột biến cấu trúc NST**: Điển hình là **Hội chứng DiGeorge (B)** do vi...",
-      "exp": "Theo bài giảng *Cơ sở di truyền các rối loạn tâm thần* ĐHYHN, bất thường nhiễm sắc thể (NST) chia làm 2 nhóm lớn:\n1. **Đột biến cấu trúc NST**: Điển hình là **Hội chứng DiGeorge (B)** do vi mất đoạn trên nhánh dài NST 22 (`del(22)(q11.2)`), là yếu tố nguy cơ di truyền mạnh nhất của tâm thần phân liệt (~25–30% người bệnh tiến triển thành tâm thần phân liệt), kèm chậm phát triển trí tuệ và rối loạn lo âu.\n2. **Đột biến số lượng NST**: Điển hình là **Hội chứng Jacobs (C)** có bộ NST `47,XYY` (thể ba NST giới tính Y), có thể biểu hiện rối loạn hành vi nhẹ, tăng động giảm chú ý, khó khăn học tập và khuynh hướng xung động/hung hãn nhẹ.\nDo đề review ghi thiếu chữ 'cấu trúc' hoặc 'số lượng', cả B và C đều đúng với câu hỏi 'do đột biến NST'.\n\n• Phân tích các phương án khác:\n- **A. Trầm cảm**: Không phải do đột biến NST mà thuộc nhóm bệnh **di truyền đa nhân tố** (nhiều gen nhạy cảm tương tác với các yếu tố môi trường, sang chấn tâm lý). Sẽ đúng nếu đề hỏi rối loạn tâm thần di truyền đa nhân tố.\n- **Khi nào chỉ chọn B (DiGeorge)**: Khi đề hỏi 'bất thường **cấu trúc** NST' (như bản review K117 Đội Máu: Rett [đơn gen MECP2], Jacobs [số lượng NST], Rối loạn lưỡng cực [đa nhân tố], DiGeorge [cấu trúc NST]).\n- **Khi nào chỉ chọn C (Jacobs)**: Khi đề hỏi 'bất thường **số lượng** NST' (lệch bội 47,XYY).\n\n• Ghi chú hiệu đính:\nBỔ SUNG & PHÂN TÍCH LỖI ĐỀ REVIEW: File ISSR K117 bỏ trống đáp án (không tô đỏ). Phân tích chuyên môn cho thấy CẢ B (Hội chứng DiGeorge — mất đoạn cấu trúc 22q11.2) VÀ C (Hội chứng Jacobs — lệch bội số lượng 47,XYY) ĐỀU LÀ ĐỘT BIẾN NST! Đối chiếu đề gốc ĐHYHN (bản Đội Máu & SVTN): đề gốc phân biệt rõ 'bất thường CẤU TRÚC NST' (-> chọn B. DiGeorge) và 'bất thường SỐ LƯỢNG NST' (-> chọn C. Jacobs).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN, Hội chứng DiGeorge do vi mất đoạn trên nhánh dài NST 22 (del(22)(q11.2)) là đột biến CẤU TRÚC NST điển hình, là yếu tố nguy cơ di truyền mạnh nhất của tâm thần phân liệt (~25–30% tiến triển thành tâm thần phân liệt).\n\n• Phân tích các phương án khác:\n- A. Trầm cảm: Sai. Là bệnh di truyền ĐA NHÂN TỐ (nhiều gen nhạy cảm tương tác với môi trường), không do đột biến NST. Sẽ đúng nếu đề hỏi rối loạn tâm thần di truyền đa nhân tố.\n- C. Hội chứng Jacobs (47, XYY): Sai với yêu cầu 'cấu trúc NST'. Đây là đột biến SỐ LƯỢNG NST giới tính (lệch bội thể ba). Sẽ đúng nếu đề hỏi bất thường SỐ LƯỢNG NST.\n- D. Hội chứng Rett: Sai vì là rối loạn phát triển thần kinh di truyền ĐƠN GEN trội liên kết NST X (đột biến gen MECP2). Sẽ đúng nếu đề hỏi bệnh di truyền đơn gen."
     },
     {
       "id": "q_379",
@@ -6953,13 +7135,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 380 (Phần VII). [Câu 25] Câu 25: Bệnh nhân nhắm mắt chủ động, mắt bên liệt nhắm không kín, nhãn cầu vận động lên trên\nvà ra ngoài. Đây là dấu hiệu gì?",
       "options": [
         "A. Charles Bell",
-        "B. Brown sequard",
-        "C. Tổn thương hệ ngoại tháp Liệt dây VII Trung ương → Nhân dây VII → Ngoại vi - Tổn thương trước nhân → Trung ương - Sau nhân → Ngoại vi Liệt VII → Miệng méo về phía đối diện Liệt ½ mặt → Liệt ngoại biên cùng bên → Chales bell Liệt ¼ mặt → Liệt trung ương đối bên"
+        "B. Brown-Séquard",
+        "C. Tổn thương hệ ngoại tháp",
+        "D. Hội chứng Claude Bernard-Horner"
       ],
       "correct_idx": 0,
       "ans": "A. Charles Bell",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Khi bệnh nhân nhắm mắt chủ động nhưng mắt bên liệt nhắm không kín (do liệt cơ vòng mắt — dây VII ngoại biên), phản xạ sinh lý bình thường kéo nhãn cầu xoay **lên trên và ra ngoài** sẽ lộ rõ...",
-      "exp": "Khi bệnh nhân nhắm mắt chủ động nhưng mắt bên liệt nhắm không kín (do liệt cơ vòng mắt — dây VII ngoại biên), phản xạ sinh lý bình thường kéo nhãn cầu xoay **lên trên và ra ngoài** sẽ lộ rõ qua khe mi mở — đó là **dấu hiệu Charles Bell (+)**, triệu chứng đặc trưng giúp chẩn đoán **liệt dây thần kinh VII ngoại biên**.\n\n• Phân tích các phương án khác:\n- **B. Brown-Séquard**: Là hội chứng tổn thương **nửa tủy sống** (liệt vận động trung ương và mất cảm giác sâu cùng bên tổn thương; mất cảm giác đau - nhiệt đối bên tổn thương). Sẽ đúng nếu đề mô tả phân ly cảm giác - vận động kiểu nửa tủy.\n- **C. Tổn thương hệ ngoại tháp**: Gây các rối loạn vận động không tự ý (run khi nghỉ, tăng trương lực cơ kiểu bánh xe răng cưa, chậm vận động trong Parkinson; hoặc múa giật, múa vờn). Sẽ đúng nếu đề mô tả hội chứng Parkinson hay múa giật.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Charles Bell) là ĐÚNG. Chỉnh lỗi chính tả trong ghi chú của ISSR ('Chales bell' -> 'Charles Bell').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Khi bệnh nhân nhắm mắt chủ động nhưng mắt bên liệt nhắm không kín (do liệt cơ vòng mắt — dây VII ngoại biên), phản xạ sinh lý bình thường kéo nhãn cầu xoay lên trên và ra ngoài sẽ lộ rõ qua khe mi mở — đó là dấu hiệu Charles Bell (+), triệu chứng đặc trưng của liệt dây thần kinh VII ngoại biên.\n\n• Phân tích các phương án khác:\n- B. Brown-Séquard: Sai. Là hội chứng tổn thương nửa tủy sống (liệt vận động trung ương và mất cảm giác sâu cùng bên; mất cảm giác đau - nhiệt đối bên). Sẽ đúng nếu đề mô tả phân ly cảm giác - vận động kiểu nửa tủy.\n- C. Tổn thương hệ ngoại tháp: Sai. Gây các rối loạn vận động không tự ý (run khi nghỉ, tăng trương lực cơ kiểu bánh xe răng cưa, chậm vận động trong Parkinson; hoặc múa giật, múa vờn). Sẽ đúng nếu đề mô tả hội chứng Parkinson hoặc múa giật.\n- D. Hội chứng Claude Bernard-Horner: Sai. Do tổn thương giao cảm cổ gây sụp mi nhẹ, co đồng tử, giảm tiết mồ hôi nửa mặt cùng bên (mắt vẫn nhắm kín). Sẽ đúng nếu đề mô tả sụp mi kèm co đồng tử cùng bên."
     },
     {
       "id": "q_381",
@@ -6971,12 +7154,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Di truyền đa gen",
         "B. Di truyền đa nhân tố",
-        "C. Di truyền đơn gen Rối loạn NST → số lượng NST, cấu trúc NST Rối loạn đơn gen Rối loạn đa gen Rối loạn đa nhân tố"
+        "C. Di truyền đơn gen",
+        "D. Di truyền ty thể"
       ],
       "correct_idx": 1,
       "ans": "B. Di truyền đa nhân tố",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng *Cơ sở di truyền các rối loạn tâm thần* ĐHYHN, phần lớn các bệnh rối loạn tâm thần phổ biến (trầm cảm, tâm thần phân liệt, rối loạn lưỡng cực, rối loạn lo âu, rối loạn phổ tự...",
-      "exp": "Theo bài giảng *Cơ sở di truyền các rối loạn tâm thần* ĐHYHN, phần lớn các bệnh rối loạn tâm thần phổ biến (trầm cảm, tâm thần phân liệt, rối loạn lưỡng cực, rối loạn lo âu, rối loạn phổ tự kỷ không hội chứng) tuân theo quy luật **di truyền đa nhân tố** — nghĩa là kết quả của sự tương tác phức tạp giữa **nhiều gen nhạy cảm (đa gen)** với các **yếu tố môi trường** (sang chấn tâm lý, nhiễm trùng bào thai, dinh dưỡng, chất kích thích).\n\n• Phân tích các phương án khác:\n- **A. Di truyền đa gen**: Chỉ đề cập đến sự tham gia của nhiều gen mà chưa tính đến vai trò tương tác bắt buộc của yếu tố môi trường. (Lưu ý: nếu một câu hỏi cụ thể như trong bản review K119 hỏi 'bệnh nào do đa gen' và không có đáp án 'đa nhân tố', thì tâm thần phân liệt được chọn trong nhóm đa gen).\n- **C. Di truyền đơn gen**: Chỉ gặp ở một số ít hội chứng đặc thù có biểu hiện tâm thần/chậm phát triển trí tuệ như **hội chứng Rett** (đột biến gen *MECP2*), **hội chứng X dễ gãy / Fragile X** (gen *FMR1*), **bệnh Huntington** (gen *HTT*). Sẽ đúng nếu đề hỏi riêng các hội chứng này.\n\n• Ghi chú hiệu đính:\nBỔ SUNG CHỐT ĐÁP ÁN: File ISSR K117 không tô đỏ A/B/C. Chốt đáp án chuẩn là **B. Di truyền đa nhân tố** cho đa số các bệnh rối loạn tâm thần phổ biến theo bài giảng Di truyền các rối loạn tâm thần ĐHYHN.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo bài giảng Cơ sở di truyền các rối loạn tâm thần ĐHYHN, phần lớn các bệnh rối loạn tâm thần phổ biến (trầm cảm, tâm thần phân liệt, rối loạn lưỡng cực, rối loạn lo âu, đa số rối loạn phổ tự kỷ) tuân theo quy luật DI TRUYỀN ĐA NHÂN TỐ — là kết quả tương tác giữa nhiều gen nhạy cảm (đa gen) và các yếu tố môi trường (sang chấn tâm lý, nhiễm trùng bào thai, dinh dưỡng, chất kích thích).\n\n• Phân tích các phương án khác:\n- A. Di truyền đa gen: Chưa đầy đủ bằng 'đa nhân tố' vì không bao hàm vai trò tương tác bắt buộc của yếu tố môi trường.\n- C. Di truyền đơn gen: Sai với đa số bệnh tâm thần phổ biến; chỉ gặp ở một số hội chứng đặc thù như hội chứng Rett (MECP2), Fragile X (FMR1), bệnh Huntington (HTT). Sẽ đúng nếu đề hỏi riêng các hội chứng này.\n- D. Di truyền ty thể: Sai. Chỉ gặp ở nhóm bệnh lý cơ - não ty thể di truyền theo dòng mẹ (như MELAS, bệnh thần kinh thị giác Leber - LHON)."
     },
     {
       "id": "q_382",
@@ -6986,13 +7170,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
       "q": "Câu 382 (Phần VII). [Câu 27] Câu 27: chất dẫn truyền thần kinh nào tác động lên NMDA receptor",
       "options": [
-        "A. Glutama → Recepter NMDA, AMPA, KA",
-        "B. GABA → RCT GABA – A, GABA – B, GABA – C",
-        "C. Ach",
-        "D. NE"
+        "A. Glutamat",
+        "B. GABA",
+        "C. Acetylcholin (ACh)",
+        "D. Noradrenalin (NE)"
       ],
       "correct_idx": 0,
-      "ans": "A. Glutama → Recepter NMDA, AMPA, KA",
+      "ans": "A. Glutamat",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Theo Hóa sinh & Sinh lý chất dẫn truyền thần kinh ĐHYHN, **Glutamat (Glutamate)** là chất dẫn truyền thần kinh kích thích chính của hệ thần kinh trung ương. Glutamat tác động lên hai nhóm thụ...",
       "exp": "Theo Hóa sinh & Sinh lý chất dẫn truyền thần kinh ĐHYHN, **Glutamat (Glutamate)** là chất dẫn truyền thần kinh kích thích chính của hệ thần kinh trung ương. Glutamat tác động lên hai nhóm thụ thể: thụ thể kênh ion (ionotropic) gồm **NMDA, AMPA, Kainate (KA)** và thụ thể gắn G-protein (mGluR). Thụ thể NMDA đóng vai trò then chốt trong tính mềm dẻo synap, học tập, trí nhớ (cơ chế LTP) và độc tính kích thích khi thiếu máu não.\n\n• Phân tích các phương án khác:\n- **B. GABA**: Tác động lên các thụ thể **GABA-A, GABA-B, GABA-C** (gây ức chế sau synap). Sẽ đúng nếu đề hỏi chất dẫn truyền gắn thụ thể GABA-A/GABA-B.\n- **C. Ach (Acetylcholine)**: Tác động lên thụ thể **Nicotinic (N)** và **Muscarinic (M)**. Sẽ đúng nếu đề hỏi thụ thể N hoặc M.\n- **D. NE (Noradrenalin)**: Tác động lên thụ thể **Adrenergic (α1, α2, β1, β2, β3)**. Sẽ đúng nếu đề hỏi thụ thể α hoặc β.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Glutamat) là ĐÚNG. Chỉnh lỗi chính tả trong file gốc ('Glutama' -> 'Glutamat').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7004,13 +7188,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Dược lý Thần kinh",
       "q": "Câu 383 (Phần VII). [Câu 28] Câu 28: động kinh là do mất cân bằng chất dẫn truyền thần kinh nào",
       "options": [
-        "A. GABA/Glutamat → Tăng dẫn truyền glutamate, giảm dẫn truyền GABA",
+        "A. GABA / Glutamat",
         "B. GABA",
         "C. Glutamat",
         "D. Serotonin"
       ],
       "correct_idx": 0,
-      "ans": "A. GABA/Glutamat → Tăng dẫn truyền glutamate, giảm dẫn truyền GABA",
+      "ans": "A. GABA / Glutamat",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo Sinh lý bệnh & Dược lý thần kinh ĐHYHN, cơ chế cốt lõi gây khởi phát cơn động kinh là **sự mất cân bằng giữa hệ thống ức chế (GABA) và hệ thống kích thích (Glutamat)** — cụ thể là **giảm...",
       "exp": "Theo Sinh lý bệnh & Dược lý thần kinh ĐHYHN, cơ chế cốt lõi gây khởi phát cơn động kinh là **sự mất cân bằng giữa hệ thống ức chế (GABA) và hệ thống kích thích (Glutamat)** — cụ thể là **giảm dẫn truyền ức chế GABA và/hoặc tăng dẫn truyền kích thích Glutamat**, dẫn đến tình trạng khử cực kịch phát, phóng điện đồng bộ quá mức của các quần thể nơron vỏ não.\n\n• Phân tích các phương án khác:\n- **B. GABA** và **C. Glutamat**: Chọn riêng lẻ từng chất là chưa đầy đủ vì bản chất bệnh sinh động kinh là sự mất cân bằng tỷ lệ giữa hai hệ đối lập ức chế/kích thích (GABA/Glutamat). Chỉ đúng riêng lẻ nếu đề hỏi 'chất dẫn truyền ức chế chính bị suy giảm' (GABA) hoặc 'chất dẫn truyền kích thích chính tăng hoạt tính' (Glutamat).\n- **D. Serotonin**: Chủ yếu liên quan đến điều hòa khí sắc (trầm cảm, lo âu), giấc ngủ, cảm giác ngon miệng, không phải trục mất cân bằng chính gây động kinh. Sẽ đúng nếu đề hỏi chất dẫn truyền liên quan bệnh sinh trầm cảm.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. GABA/Glutamat) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7020,7 +7204,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Giải phẫu Thần kinh",
-      "q": "Câu 384 (Phần VII). [Câu 29] Câu 29: BN bị mất nếp nhăn trán lên phải, tổn thương ở?",
+      "q": "Câu 384 (Phần VII). [Câu 29] Câu 29: BN bị mất nếp nhăn trán bên phải, tổn thương ở đâu?",
       "options": [
         "A. VII trung ương",
         "B. VII ngoại biên",
@@ -7038,15 +7222,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Chẩn đoán hình ảnh & Lâm sàng TK",
-      "q": "Câu 385 (Phần VII). [Câu 30] Câu 30: cảm giác bản thể và cảm giác tinh tế, phân biệt 2 điểm được dẫn về ở vị trí nào?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Sơ đồ lát cắt ngang tủy sống có đánh dấu các chữ cái: J = Bó thon (phía trong thừng sau), A = Bó chêm (phía ngoài thừng sau), B = Dải vỏ tủy bên, C = Dải đỏ tủy, D = Hệ thống trước bên (tủy - đồi thị), E = Dải tiền đình tủy, F = Dải vỏ tủy trước, G = Dải tủy - tiểu não trước, H = Dải tủy - tiểu não sau, I = Sừng sau, K = Sừng sau/sừng trước (trên bản chú thích SVTN ghi A. Bó chêm, B. Dải vỏ tủy, C. Đỏ tủy, D. Hệ thống trước bên, E. Tiền đình tủy, F. Vỏ tủy trước, G. Tủy tiểu não trước, H. Tủy tiểu não sau, I. Sừng sau, K. Sừng trước).",
+      "q": "Câu 385 (Phần VII). [Câu 30] Câu 30: Cảm giác bản thể có ý thức và cảm giác xúc giác tinh tế, phân biệt 2 điểm của CHI DƯỚI được dẫn truyền ở vị trí nào trên lát cắt ngang tủy sống?\n[MÔ TẢ HÌNH ẢNH MẶT CẮT NGANG TỦY SỐNG KÈM THEO]: Sơ đồ lát cắt ngang tủy sống có đánh dấu các chữ cái: J = Bó thon (phía trong thừng sau), A = Bó chêm (phía ngoài thừng sau), B = Dải vỏ tủy bên, C = Dải đỏ tủy, D = Hệ thống trước bên (tủy - đồi thị), E = Dải tiền đình tủy, F = Dải vỏ tủy trước, G = Dải tủy - tiểu não trước, H = Dải tủy - tiểu não sau, I = Sừng sau, K = Sừng trước.",
       "options": [
-        "A. A → Bó chêm → Cảm giác sâu có ý thức ở tay",
-        "B. J → Bó thon → Cảm giác sâu có ý thức ở chân",
-        "C. C → Đỏ tủy",
-        "D. D → Tủy đồi thị bên"
+        "A. Vị trí A (Bó chêm)",
+        "B. Vị trí J (Bó thon)",
+        "C. Vị trí C (Dải đỏ - tủy)",
+        "D. Vị trí D (Hệ thống trước - bên)"
       ],
       "correct_idx": 1,
-      "ans": "B. J → Bó thon → Cảm giác sâu có ý thức ở chân",
+      "ans": "B. Vị trí J (Bó thon)",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên sơ đồ lát cắt ngang tủy sống chuẩn ĐHYHN (TBL1): - **Vị trí J** nằm ở phần **trong** của thừng sau là **Bó thon (Goll)**: dẫn truyền cảm giác bản thể có ý thức (rung, vị trí khớp) và xúc...",
       "exp": "Trên sơ đồ lát cắt ngang tủy sống chuẩn ĐHYHN (TBL1):\n- **Vị trí J** nằm ở phần **trong** của thừng sau là **Bó thon (Goll)**: dẫn truyền cảm giác bản thể có ý thức (rung, vị trí khớp) và xúc giác tinh tế, phân biệt hai điểm của **chi dưới và nửa dưới thân mình**.\n- **Vị trí A** nằm ở phần **ngoài** của thừng sau là **Bó chêm (Burdach)**: dẫn truyền cùng loại cảm giác đó cho **chi trên và nửa trên thân mình**.\nVì câu hỏi review bỏ sót cụm 'của chi dưới' (hoặc 'của chi trên'), cần nhớ chắc nguyên tắc định vị giải phẫu: **Thon trong - dưới (J); Chêm ngoài - trên (A)**.\n\n• Phân tích các phương án khác:\n- **C. C (Dải đỏ - tủy)**: Nằm ở thừng bên (ngay phía trước dải vỏ - tủy bên), là đường vận động ngoại tháp chi phối cơ gấp và điều hòa trương lực cơ, không dẫn truyền cảm giác. Sẽ đúng nếu đề hỏi dải ngoại tháp xuất phát từ nhân đỏ.\n- **D. D (Hệ thống trước - bên / Dải tủy - đồi thị)**: Dẫn truyền cảm giác **đau, nhiệt** (tủy - đồi thị bên) và **xúc giác thô sơ** (tủy - đồi thị trước), không dẫn truyền cảm giác bản thể có ý thức và phân biệt 2 điểm. Sẽ đúng nếu đề hỏi đường dẫn truyền cảm giác đau - nhiệt.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & LÀM RÕ LỖI KHUYẾT ĐỀ: Bản ISSR K117 tô xanh B (J = Bó thon) nhưng câu hỏi bị chép thiếu định khu 'chi dưới' hay 'chi trên'. Trên hình lát cắt ngang tủy sống, CẢ **J (Bó thon — phía trong thừng sau, chi dưới)** VÀ **A (Bó chêm — phía ngoài thừng sau, chi trên)** đều dẫn truyền cảm giác bản thể có ý thức và xúc giác tinh tế, phân biệt 2 điểm. Do đó: chọn **B (J)** nếu đề gốc hỏi **chi dưới**; chọn **A (A)** nếu đề gốc hỏi **chi trên**.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7095,8 +7279,8 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 388 (Phần VII). [Câu 34] Tình huống chung (Câu 32-34): BN nam đi ngủ lúc 10h tối, vợ nhìn thấy vẫn bình thường, sau 3h sáng vợ BN nhìn thấy BN đi vệ sinh bình thường, khi 5h sáng phát hiện thấy BN yếu nửa người bên trái, mặt lệch, k nói được, được đưa vào viện.\nCâu 34: động mạch nào cấp máu cho vị trí trên?",
       "options": [
         "A. Động mạch thân nền",
-        "B. Động mạch tiểu não trước",
-        "C. Động mạch tiểu não sao",
+        "B. Động mạch tiểu não dưới trước (AICA)",
+        "C. Động mạch tiểu não dưới sau (PICA)",
         "D. Động mạch mạch mạc trước"
       ],
       "correct_idx": 3,
@@ -7113,13 +7297,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 389 (Phần VII). [Câu 35] Câu 35: Lời khuyên dành cho bệnh nhân bị động kinh",
       "options": [
         "A. Bắt buộc ngủ trưa",
-        "B. Ngủ nhiều hơn người bt",
-        "C. Ngủ đủ giấc, đúng giờ"
+        "B. Ngủ nhiều hơn người bình thường",
+        "C. Ngủ đủ giấc, đúng giờ",
+        "D. Thức khuya rồi ngủ bù vào hôm sau"
       ],
       "correct_idx": 2,
       "ans": "C. Ngủ đủ giấc, đúng giờ",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng Động kinh ĐHYHN, thiếu ngủ hoặc thay đổi nhịp thức - ngủ thất thường là một trong những yếu tố kích phát cơn động kinh phổ biến nhất (làm tăng tính kích thích vỏ não). Do đó,...",
-      "exp": "Theo bài giảng Động kinh ĐHYHN, thiếu ngủ hoặc thay đổi nhịp thức - ngủ thất thường là một trong những yếu tố kích phát cơn động kinh phổ biến nhất (làm tăng tính kích thích vỏ não). Do đó, lời khuyên quan trọng và đúng đắn nhất về giấc ngủ cho bệnh nhân động kinh là duy trì vệ sinh giấc ngủ tốt: **ngủ đủ giấc và đi ngủ - thức dậy đúng giờ**.\n\n• Phân tích các phương án khác:\n- **A. Bắt buộc ngủ trưa**: Không có khuyến cáo y khoa nào bắt buộc bệnh nhân động kinh phải ngủ trưa; ngủ trưa quá dài thậm chí có thể gây khó ngủ ban đêm, làm rối loạn nhịp sinh học.\n- **B. Ngủ nhiều hơn người bình thường**: Không cần thiết và không giúp dự phòng cơn động kinh tốt hơn việc ngủ đủ giấc, điều độ (một số thể động kinh còn dễ xuất hiện cơn trong giai đoạn chuyển giấc ngủ nông NREM).\n\n• Ghi chú hiệu đính:\nBỔ SUNG CHỐT ĐÁP ÁN: File ISSR K117 không tô đỏ đáp án. Chốt đáp án đúng là **C. Ngủ đủ giấc, đúng giờ** (khớp bản SVTN và khuyến cáo lâm sàng thần kinh ĐHYHN).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo bài giảng Động kinh ĐHYHN, thiếu ngủ hoặc thay đổi nhịp thức - ngủ thất thường là một trong những yếu tố kích phát cơn động kinh phổ biến nhất do làm tăng tính kích thích vỏ não. Do đó, lời khuyên quan trọng và đúng đắn nhất về giấc ngủ cho bệnh nhân động kinh là duy trì vệ sinh giấc ngủ tốt: NGỦ ĐỦ GIẤC VÀ ĐÚNG GIỜ mỗi ngày.\n\n• Phân tích các phương án khác:\n- A. Bắt buộc ngủ trưa: Sai. Không có khuyến cáo y khoa nào bắt buộc bệnh nhân động kinh phải ngủ trưa; ngủ trưa quá dài có thể gây khó ngủ ban đêm.\n- B. Ngủ nhiều hơn người bình thường: Sai. Không cần thiết và không giúp dự phòng cơn tốt hơn việc ngủ đủ theo nhu cầu sinh lý và điều độ.\n- D. Thức khuya rồi ngủ bù vào hôm sau: Sai và nguy hiểm vì thiếu ngủ cấp tính rất dễ kích phát cơn co giật (đặc biệt ở động kinh giật cơ thiếu niên)."
     },
     {
       "id": "q_390",
@@ -7129,13 +7314,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 390 (Phần VII). [Câu 36] Câu 36: câu nào sau đây k đúng khi nói về vùng Broca?",
       "options": [
-        "A. B 44,45",
+        "A. Vùng Brodmann 44, 45",
         "B. Chỉ có ở bán cầu não trội",
         "C. Ngay phía trước vùng vận động sơ cấp",
-        "D. Nằm ở thùy đỉnh → nằm ở thùy trán"
+        "D. Nằm ở thùy đỉnh"
       ],
       "correct_idx": 3,
-      "ans": "D. Nằm ở thùy đỉnh → nằm ở thùy trán",
+      "ans": "D. Nằm ở thùy đỉnh",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu đại não ĐHYHN, **vùng Broca** (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của hồi trán dưới thuộc **thùy trán** (tương ứng vùng Brodmann 44, 45), KHÔNG nằm ở thùy...",
       "exp": "Theo Giải phẫu đại não ĐHYHN, **vùng Broca** (vùng vận động ngôn ngữ) nằm ở phần nắp và phần tam giác của hồi trán dưới thuộc **thùy trán** (tương ứng vùng Brodmann 44, 45), KHÔNG nằm ở thùy đỉnh. Do câu hỏi yêu cầu tìm phát biểu KHÔNG đúng nên D là đáp án đúng.\n\n• Phân tích các phương án khác:\n- **A. B 44, 45**: ĐÚNG — vùng Broca tương ứng chính xác với diện Brodmann 44 và 45 -> loại.\n- **B. Chỉ có ở bán cầu não trội**: ĐÚNG về mặt chức năng (ưu thế ở bán cầu trái ở >95% người thuận tay phải) -> loại.\n- **C. Ngay phía trước vùng vận động sơ cấp**: ĐÚNG — nằm ngay phía trước phần dưới của hồi trước trung tâm (Brodmann 4, vùng chi phối cơ mặt - môi - lưỡi - thanh quản) -> loại. *(Lưu ý: nằm ở thùy đỉnh là vùng cảm giác sơ cấp B3,1,2 và hồi góc/hồi trên viền liên quan hiểu ngôn ngữ viết)*.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (D. Nằm ở thùy đỉnh) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7149,12 +7334,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Sau rãnh trung tâm",
         "B. Trên rãnh bên",
-        "C. Gần rãnh cựa"
+        "C. Gần rãnh cựa",
+        "D. Trước rãnh trung tâm"
       ],
       "correct_idx": 0,
       "ans": "A. Sau rãnh trung tâm",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu đại não ĐHYHN, **vùng cảm giác thân thể sơ cấp** (diện Brodmann 3, 1, 2) nằm ở **hồi sau trung tâm** của thùy đỉnh — tức nằm ngay **phía sau rãnh trung tâm (rãnh Rolando)**.",
-      "exp": "Theo Giải phẫu đại não ĐHYHN, **vùng cảm giác thân thể sơ cấp** (diện Brodmann 3, 1, 2) nằm ở **hồi sau trung tâm** của thùy đỉnh — tức nằm ngay **phía sau rãnh trung tâm (rãnh Rolando)**.\n\n• Phân tích các phương án khác:\n- **B. Trên rãnh bên**: Là vị trí của hồi trán dưới (vùng Broca ở phía trước), nắp trán-đỉnh hoặc hồi trên viền, không phải đặc trưng định khu chính của vùng cảm giác sơ cấp. (Nằm dọc bờ dưới rãnh bên trên hồi thái dương trên mới là vùng thính giác sơ cấp B41, 42).\n- **C. Gần rãnh cựa**: Là vị trí của **vùng thị giác sơ cấp (Brodmann 17)** ở hai bờ rãnh cựa thuộc thùy chẩm. Sẽ đúng nếu đề hỏi vị trí vùng thị giác sơ cấp.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Sau rãnh trung tâm) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Giải phẫu đại não ĐHYHN, vùng cảm giác thân thể sơ cấp (diện Brodmann 3, 1, 2) nằm ở hồi sau trung tâm thuộc thùy đỉnh — tức nằm ngay phía SAU RÃNH TRUNG TÂM (rãnh Rolando).\n\n• Phân tích các phương án khác:\n- B. Trên rãnh bên: Sai. Đây là vị trí nắp trán - đỉnh (hồi trán dưới chứa vùng Broca ở phía trước), còn vùng thính giác sơ cấp (Brodmann 41, 42) nằm dọc bờ dưới rãnh bên trên hồi thái dương trên.\n- C. Gần rãnh cựa: Sai. Đây là vị trí của VÙNG THỊ GIÁC SƠ CẤP (Brodmann 17) ở hai bờ rãnh cựa thuộc mặt trong thùy chẩm. Sẽ đúng nếu đề hỏi vị trí vùng thị giác sơ cấp.\n- D. Trước rãnh trung tâm: Sai. Đây là vị trí của hồi trước trung tâm — VÙNG VẬN ĐỘNG SƠ CẤP (Brodmann 4 thuộc thùy trán). Sẽ đúng nếu đề hỏi vị trí vùng vận động sơ cấp."
     },
     {
       "id": "q_392",
@@ -7166,11 +7352,11 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Nhánh nông động mạch não giữa",
         "B. Nhánh sâu động mạch não giữa",
-        "C. Nhánh nong và nhánh sâu động mạch não giữa",
+        "C. Nhánh nông và nhánh sâu động mạch não giữa",
         "D. Động mạch não trước"
       ],
       "correct_idx": 2,
-      "ans": "C. Nhánh nong và nhánh sâu động mạch não giữa",
+      "ans": "C. Nhánh nông và nhánh sâu động mạch não giữa",
       "hint": "Gợi ý (Chẩn đoán hình ảnh & Lâm sàng TK): Trên phim MRI sọ não lát cắt ngang (Axial DWI), vùng tổn thương nhồi máu tăng tín hiệu trắng sáng (hạn chế khuếch tán) rất rộng ở bán cầu đại não trái, bao trùm đồng thời **cả vùng vỏ não -...",
       "exp": "Trên phim MRI sọ não lát cắt ngang (Axial DWI), vùng tổn thương nhồi máu tăng tín hiệu trắng sáng (hạn chế khuếch tán) rất rộng ở bán cầu đại não trái, bao trùm đồng thời **cả vùng vỏ não - chất trắng dưới vỏ** mặt ngoài bán cầu (vùng cấp máu của **nhánh nông/nhánh vỏ** ĐM não giữa) **VÀ vùng nhân xám trung ương, nhân bèo, bao trong** (vùng cấp máu của **nhánh sâu / các ĐM bèo - vân** ĐM não giữa). Hình ảnh này điển hình cho tắc thân chính (đoạn M1) động mạch não giữa trái.\n\n• Phân tích các phương án khác:\n- **A. Nhánh nông động mạch não giữa**: Chỉ gây nhồi máu vùng vỏ và chất trắng dưới vỏ mặt ngoài bán cầu, **chừa lại** vùng nhân bèo và bao trong. Sẽ đúng nếu vùng nhân xám trung ương không tăng tín hiệu.\n- **B. Nhánh sâu động mạch não giữa**: Chỉ gây nhồi máu khu trú ở nhân bèo, nhân đuôi và bao trong (ổ khuyết hoặc nhồi máu thể vân - bao trong), **chừa lại** vỏ não. Sẽ đúng nếu chỉ có ổ tăng tín hiệu nhỏ ở vùng nhân bèo/bao trong.\n- **D. Động mạch não trước**: Gây nhồi máu dải hẹp dọc **mặt trong** thùy trán - đỉnh sát khe gian bán cầu. Sẽ đúng nếu vùng tăng tín hiệu nằm sát đường giữa phía trước.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (C. Nhánh nông và nhánh sâu động mạch não giữa) là ĐÚNG. Chỉnh lỗi chính tả trong file gốc ('nhánh nong' -> 'nhánh nông').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7180,15 +7366,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 393 (Phần VII). [Câu 39] Câu 39: câu nào sau đâu đúng",
+      "q": "Câu 393 (Phần VII). [Câu 39] Câu 39: Câu nào sau đây ĐÚNG về trao đổi khí O2 và CO2 qua hàng rào máu - não?",
       "options": [
-        "A. O2 khếch tán từ huyết tương vào dịch kẽ, CO2 ngược lại",
-        "B. O2 khếch tán từ dịch kẽ vào huyết tương, O2 ngược lại",
-        "C. Cả CO2,O2 đều khuếch tán từ huyết tương vào dich kẽ",
-        "D. Cả CO2,O2 đều khuếch tán từ dịch kẽ vào huyết tương"
+        "A. O2 khuếch tán từ huyết tương vào dịch kẽ, CO2 khuếch tán ngược lại",
+        "B. O2 khuếch tán từ dịch kẽ vào huyết tương, CO2 khuếch tán ngược lại",
+        "C. Cả CO2 và O2 đều khuếch tán từ huyết tương vào dịch kẽ",
+        "D. Cả CO2 và O2 đều khuếch tán từ dịch kẽ vào huyết tương"
       ],
       "correct_idx": 0,
-      "ans": "A. O2 khếch tán từ huyết tương vào dịch kẽ, CO2 ngược lại",
+      "ans": "A. O2 khuếch tán từ huyết tương vào dịch kẽ, CO2 khuếch tán ngược lại",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo Sinh lý hàng rào máu - não và trao đổi khí tại mô não ĐHYHN, cả O2 và CO2 đều tan tốt trong lipid nên dễ dàng vượt qua hàng rào máu - não theo cơ chế khuếch tán thụ động thuận bậc thang...",
       "exp": "Theo Sinh lý hàng rào máu - não và trao đổi khí tại mô não ĐHYHN, cả O2 và CO2 đều tan tốt trong lipid nên dễ dàng vượt qua hàng rào máu - não theo cơ chế khuếch tán thụ động thuận bậc thang phân áp: **O2 khuếch tán từ huyết tương** (PO2 cao) **vào dịch kẽ và tế bào não** để phục vụ chuyển hóa hiếu khí, còn **CO2** (sản phẩm chuyển hóa, PCO2 cao ở mô não) **khuếch tán ngược lại từ dịch kẽ vào huyết tương** để thải ra phổi.\n\n• Phân tích các phương án khác:\n- **B. O2 khuếch tán từ dịch kẽ vào huyết tương, CO2 ngược lại**: Ngược hoàn toàn với bậc thang phân áp sinh lý tại mô não (nhầm với chiều trao đổi khí ở phổi) -> SAI.\n- **C** và **D**: Hai khí O2 và CO2 luôn khuếch tán theo **hai chiều ngược nhau** giữa máu mao mạch và dịch kẽ mô, không bao giờ cùng chiều -> SAI.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A) là ĐÚNG. Chỉnh lỗi chính tả trong file gốc ('khếch tán' -> 'khuếch tán').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7198,15 +7384,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Sinh lý Thần kinh",
-      "q": "Câu 394 (Phần VII). [Câu 40] Câu 40: chọn các ý đúng về bệnh đa xơ cứng rải rác\n1. Tăng tính thấm → Hoạt hóa, sản xuất cytokine, chymokin\n2. Tạo kháng thể cạnh tranh Rc với Ach → Sai\n3. Phá hủy hoàn toàn các bao myelin\n4. Phá hủy 1 phần các bao myelin",
+      "q": "Câu 394 (Phần VII). [Câu 40] Câu 40: Chọn các ý đúng về cơ chế bệnh sinh bệnh đa xơ cứng rải rác (MS):\n1. Tăng tính thấm hàng rào máu - não\n2. Tạo kháng thể cạnh tranh receptor với Acetylcholine\n3. Phá hủy hoàn toàn các bao myelin\n4. Phá hủy một phần các bao myelin",
       "options": [
-        "A. 1,2,3",
-        "B. 1,2,4",
-        "C. 2,3,4",
-        "D. 1,3,4"
+        "A. 1, 2, 3",
+        "B. 1, 2, 4",
+        "C. 2, 3, 4",
+        "D. 1, 3, 4"
       ],
       "correct_idx": 3,
-      "ans": "D. 1,3,4",
+      "ans": "D. 1, 3, 4",
       "hint": "Gợi ý (Sinh lý Thần kinh): Theo bài giảng *Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh* ĐHYHN, cơ chế bệnh sinh của **bệnh đa xơ cứng rải rác (MS)** bao gồm: - **(1) Tăng tính thấm hàng rào máu - não**:...",
       "exp": "Theo bài giảng *Vai trò của miễn dịch trong bệnh lý tự miễn hệ thần kinh* ĐHYHN, cơ chế bệnh sinh của **bệnh đa xơ cứng rải rác (MS)** bao gồm:\n- **(1) Tăng tính thấm hàng rào máu - não**: Các tế bào lympho T tự phản ứng hoạt hóa tiết cytokine và chemokine làm tăng tính thấm hàng rào máu - não, cho phép tế bào miễn dịch xâm nhập vào nhu mô TKTƯ.\n- **(3) Phá hủy hoàn toàn** và **(4) Phá hủy một phần các bao myelin**: Quá trình viêm tự miễn tấn công tế bào ít nhánh và bao myelin, gây khử myelin từng phần hoặc hoàn toàn ở nhiều vị trí và giai đoạn khác nhau trong chất trắng TKTƯ.\n\n• Phân tích các phương án khác:\n- **Ý 2 (Tạo kháng thể cạnh tranh receptor với Acetylcholine)**: Là cơ chế bệnh sinh của **bệnh Nhược cơ (Myasthenia Gravis)** tại synap thần kinh - cơ, KHÔNG phải bệnh MS. Do đó mọi phương án chứa ý 2 (**A. 1,2,3; B. 1,2,4; C. 2,3,4**) đều SAI. Ý 2 sẽ đúng nếu đề hỏi cơ chế bệnh sinh của bệnh nhược cơ.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án ngầm chọn của ISSR (D. 1, 3, 4) là ĐÚNG (file ISSR tô đỏ ý 1 và chú thích ý 2 sai nhưng quên tô đỏ chữ D). Chỉnh lỗi chính tả trong chú thích ('chymokin' -> 'chemokine').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7218,13 +7404,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Tâm lý - Hành vi & Di truyền TK",
       "q": "Câu 395 (Phần VII). [Câu 41] Câu 41: chọn ý đúng về ảnh hưởng của các yếu tố tới phát triển tâm thần ở trẻ\n1. Dinh dưỡng, di truyền\n2. Môi trường, kinh tế\n3. Giáo dục, di truyền\n4. Dinh dưỡng, học tập",
       "options": [
-        "A. 1,2",
-        "B. 3,4",
-        "C. 1,3",
-        "D. 2,4 Các yếu tố ảnh hưởng đến phát triển tâm thần ở trẻ - Gen - Dinh dưỡng - Bệnh tật - Môi trường"
+        "A. 1, 2",
+        "B. 3, 4",
+        "C. 1, 3",
+        "D. 2, 4"
       ],
       "correct_idx": 0,
-      "ans": "A. 1,2",
+      "ans": "A. 1, 2",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo bài giảng *Phát triển tâm thần - vận động của trẻ em* ĐHYHN, 4 nhóm yếu tố cơ bản chi phối sự phát triển tâm thần - vận động của trẻ là: **Di truyền (Gen), Dinh dưỡng, Bệnh tật và Môi...",
       "exp": "Theo bài giảng *Phát triển tâm thần - vận động của trẻ em* ĐHYHN, 4 nhóm yếu tố cơ bản chi phối sự phát triển tâm thần - vận động của trẻ là: **Di truyền (Gen), Dinh dưỡng, Bệnh tật và Môi trường (bao gồm điều kiện kinh tế - xã hội, chăm sóc)**. Do đó, hai cặp yếu tố (1) *Dinh dưỡng, di truyền* và (2) *Môi trường, kinh tế* → **A. 1, 2** phản ánh đầy đủ và chính xác nhất các nhóm yếu tố nền tảng này.\n\n• Phân tích các phương án khác:\n- **B. 3, 4**, **C. 1, 3**, **D. 2, 4**: Các ý (3) *Giáo dục, di truyền* và (4) *Dinh dưỡng, học tập* chỉ đề cập các thành tố hẹp hơn thuộc môi trường xã hội (giáo dục, học tập) và bỏ sót yếu tố môi trường sống - kinh tế tổng thể.\n\n• Ghi chú hiệu đính:\nBỔ SUNG CHỐT ĐÁP ÁN: File ISSR K117 không tô đỏ A/B/C/D dù đã liệt kê đúng 4 yếu tố ở chú thích. Chốt đáp án đúng là **A. 1, 2** (khớp bản SVTN và bài giảng Nhi khoa/Tâm thần ĐHYHN).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7234,15 +7420,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 396 (Phần VII). [Câu 42] Câu 42 phản xạ có điều kiện có đặc điểm nào sau đây",
+      "q": "Câu 396 (Phần VII). [Câu 42] Câu 42: Phản xạ có điều kiện có đặc điểm nào sau đây?",
       "options": [
-        "A. Bẩm sinh → Phản xạ không điều kiện",
-        "B. Là liên hệ tạm thời trên vỏ não → Phản xạ có điều kiện"
+        "A. Có tính bẩm sinh, di truyền theo loài",
+        "B. Là đường liên hệ thần kinh tạm thời hình thành trên vỏ não",
+        "C. Có cung phản xạ cố định nằm hoàn toàn dưới vỏ não",
+        "D. Bền vững suốt đời và không bao giờ bị tắt dần"
       ],
       "correct_idx": 1,
-      "ans": "B. Là liên hệ tạm thời trên vỏ não → Phản xạ có điều kiện",
+      "ans": "B. Là đường liên hệ thần kinh tạm thời hình thành trên vỏ não",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo Sinh lý hoạt động thần kinh cấp cao (học thuyết Pavlov — ĐHYHN), **phản xạ có điều kiện** được hình thành trong quá trình sống nhờ luyện tập/học tập, có tính cá thể, không di truyền và...",
-      "exp": "Theo Sinh lý hoạt động thần kinh cấp cao (học thuyết Pavlov — ĐHYHN), **phản xạ có điều kiện** được hình thành trong quá trình sống nhờ luyện tập/học tập, có tính cá thể, không di truyền và có thể mất đi nếu không củng cố; cơ sở thần kinh của nó là **sự hình thành đường liên hệ thần kinh tạm thời trên vỏ não** giữa các trung tâm tiếp nhận kích thích.\n\n• Phân tích các phương án khác:\n- **A. Bẩm sinh**: Là đặc điểm của **phản xạ không điều kiện** (có tính bẩm sinh, di truyền, bền vững, đặc trưng cho loài, cung phản xạ cố định nằm dưới vỏ). Sẽ đúng nếu đề hỏi đặc điểm của phản xạ không điều kiện.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. Là liên hệ tạm thời trên vỏ não) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Sinh lý hoạt động thần kinh cấp cao (học thuyết Pavlov — ĐHYHN), phản xạ có điều kiện được hình thành trong quá trình sống nhờ luyện tập/học tập, có tính cá thể, không di truyền và có thể tắt dần nếu không củng cố; cơ sở thần kinh của nó là sự hình thành ĐƯỜNG LIÊN HỆ THẦN KINH TẠM THỜI TRÊN VỎ NÃO.\n\n• Phân tích các phương án khác:\n- A. Có tính bẩm sinh, di truyền theo loài: Sai. Đây là đặc điểm của PHẢN XẠ KHÔNG ĐIỀU KIỆN. Sẽ đúng nếu đề hỏi đặc điểm phản xạ không điều kiện.\n- C. Cung phản xạ cố định nằm hoàn toàn dưới vỏ não: Sai. Phản xạ có điều kiện bắt buộc có sự tham gia của vỏ não; cung cố định ở tủy sống/thân não thuộc về phản xạ không điều kiện.\n- D. Bền vững suốt đời không bao giờ tắt dần: Sai. Phản xạ có điều kiện cần được củng cố thường xuyên, nếu không sẽ xảy ra ức chế tắt dần; bền vững suốt đời là đặc điểm của phản xạ không điều kiện."
     },
     {
       "id": "q_397",
@@ -7252,14 +7440,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 397 (Phần VII). [Câu 43] Câu 43: Tác động của GABA",
       "options": [
-        "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào → Tái phân cực",
-        "B. Đóng kệnh K+",
-        "C. Mở kệnh Na+"
+        "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào",
+        "B. Đóng kênh K+",
+        "C. Mở kênh Na+",
+        "D. Mở kênh Ca2+ ở màng sau synap"
       ],
       "correct_idx": 0,
-      "ans": "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào → Tái phân cực",
+      "ans": "A. Mở kênh K+, tăng vận chuyển Cl- vào trong tế bào",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Sinh lý & Hóa sinh chất dẫn truyền thần kinh ĐHYHN, **GABA** là chất dẫn truyền ức chế chủ yếu ở não, hoạt động qua 2 nhóm thụ thể chính: - Thụ thể **GABA-A** (kênh ion): mở kênh Cl-,...",
-      "exp": "Theo Sinh lý & Hóa sinh chất dẫn truyền thần kinh ĐHYHN, **GABA** là chất dẫn truyền ức chế chủ yếu ở não, hoạt động qua 2 nhóm thụ thể chính:\n- Thụ thể **GABA-A** (kênh ion): mở kênh Cl-, làm **tăng dòng ion Cl- đi vào trong tế bào**.\n- Thụ thể **GABA-B** (gắn G-protein ức chế Gi): **mở kênh K+** (cho K+ đi ra ngoài tế bào) và ức chế kênh Ca2+.\nCả hai cơ chế đều làm mặt trong màng tế bào âm hơn so với điện thế nghỉ (**ưu phân cực màng**), từ đó ức chế phát sinh điện thế hoạt động.\n\n• Phân tích các phương án khác:\n- **B. Đóng kênh K+**: Giữ K+ ở lại trong tế bào sẽ làm giảm tính âm bên trong màng (dễ khử cực/tăng hưng phấn), ngược hoàn toàn với tác dụng ức chế của GABA.\n- **C. Mở kênh Na+**: Cho Na+ đi ồ ạt vào trong tế bào gây **khử cực màng** (điện thế kích thích sau synap — EPSP), là cơ chế của các chất dẫn truyền kích thích như **Glutamat** (trên thụ thể AMPA/NMDA) hoặc **Acetylcholine** (trên thụ thể Nicotinic). Sẽ đúng nếu đề hỏi tác động của Glutamat hoặc ACh.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A) là ĐÚNG. Chỉnh lỗi thuật ngữ nhỏ trong chú thích của ISSR: mở kênh K+ và tăng Cl- vào tế bào gây **ưu phân cực màng (hyperpolarization)** — điện thế ức chế sau synap (IPSP), không chỉ gọi là 'tái phân cực'.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Sinh lý & Hóa sinh chất dẫn truyền thần kinh ĐHYHN, GABA là chất dẫn truyền ức chế chủ yếu ở não, tác động qua thụ thể GABA-A (mở kênh Cl- làm tăng dòng Cl- vào tế bào) và thụ thể GABA-B (gắn G-protein ức chế Gi, mở kênh K+ cho K+ đi ra ngoài và đóng kênh Ca2+). Cả hai cơ chế đều gây ƯU PHÂN CỰC màng sau synap (IPSP), ức chế phát sinh điện thế hoạt động.\n\n• Phân tích các phương án khác:\n- B. Đóng kênh K+: Sai. Giữ K+ dương trong tế bào làm giảm tính âm mặt trong màng (tăng hưng phấn), ngược với tác dụng của GABA.\n- C. Mở kênh Na+: Sai. Cho Na+ vào ồ ạt gây khử cực (EPSP) — là cơ chế của Glutamat (AMPA/NMDA) hoặc Acetylcholine (Nicotinic). Sẽ đúng nếu đề hỏi tác động của Glutamat hoặc ACh.\n- D. Mở kênh Ca2+ ở màng sau synap: Sai. Là đặc điểm của thụ thể kích thích NMDA khi gắn Glutamat; ngược lại GABA-B làm đóng kênh Ca2+."
     },
     {
       "id": "q_398",
@@ -7267,16 +7456,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Dược lý Thần kinh",
-      "q": "Câu 398 (Phần VII). [Câu 44] Câu 44: hệ thống cưỡng bức, ý nào sau đây đúng",
+      "q": "Câu 398 (Phần VII). [Câu 44] Câu 44: Về hệ thống cưỡng bức và cơ chế phụ thuộc chất, ý nào sau đây ĐÚNG?",
       "options": [
-        "A. Điều hòa từ vỏ não trước trán → Sai, vỏ não trước ổ mắt",
-        "B. Từ vân bụng đến đồi thị → Thể vân lưng → đồi thị → Vỏ não trước ổ mắt",
-        "C. Mức độ phụ thuốc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế của DNT"
+        "A. Điều hòa chủ yếu từ vỏ não trước trán (PFC)",
+        "B. Đi từ thể vân bụng đến đồi thị",
+        "C. Mức độ phụ thuộc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế chất vận chuyển tái thu hồi dopamine (DAT)",
+        "D. Chỉ liên quan đến hệ GABA mà không phụ thuộc vào hệ dopamine"
       ],
       "correct_idx": 2,
-      "ans": "C. Mức độ phụ thuốc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế của DNT",
+      "ans": "C. Mức độ phụ thuộc chất phụ thuộc vào mức độ giải phóng dopamine và ức chế chất vận chuyển tái thu hồi dopamine (DAT)",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo bài giảng *Vòng tưởng thưởng, xung động và cưỡng bức* (Stahl / ĐHYHN), khả năng gây nghiện và mức độ phụ thuộc một chất phụ thuộc trực tiếp vào **tốc độ và mức độ làm tăng giải phóng...",
-      "exp": "Theo bài giảng *Vòng tưởng thưởng, xung động và cưỡng bức* (Stahl / ĐHYHN), khả năng gây nghiện và mức độ phụ thuộc một chất phụ thuộc trực tiếp vào **tốc độ và mức độ làm tăng giải phóng dopamine** tại khe synap nhân nằm (con đường trung não - hệ viền) cũng như **mức độ ức chế chất vận chuyển tái thu hồi dopamine (DAT)** (ví dụ Cocaine ức chế mạnh DAT, Amphetamine vừa ức chế DAT vừa tăng giải phóng dopamine).\n\n• Phân tích các phương án khác:\n- **A. Điều hòa từ vỏ não trước trán**: Đây là đặc điểm điều hòa ức chế của **vòng xung động (impulsivity)** (điều hòa từ vỏ não trước trán bụng trong - VMPFC), còn **vòng cưỡng bức (compulsivity)** chịu điều hòa từ **vỏ não trước ổ mắt (OFC)**. Sẽ đúng nếu đề hỏi về **hệ thống xung động**.\n- **B. Từ vân bụng đến đồi thị**: Vòng **xung động** mới đi từ **thể vân bụng (nhân nằm)** → đồi thị → VMPFC; còn vòng **cưỡng bức** đi từ **thể vân lưng** → đồi thị → vỏ não trước ổ mắt (OFC). Sẽ đúng nếu đề hỏi cấu trúc của **vòng xung động**.\n\n• Ghi chú hiệu đính:\nBỔ SUNG CHỐT ĐÁP ÁN & HIỆU ĐÍNH LỖI CHÍNH TẢ: File ISSR không tô đỏ đáp án nhưng đã gạch sai A và B -> chốt **C**. Lưu ý hiệu đính lỗi đánh máy trong đề: 'DNT' là gõ nhầm từ **'DAT'** (Dopamine Transporter - chất vận chuyển tái thu hồi dopamine).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo bài giảng Vòng tưởng thưởng, xung động và cưỡng bức (Stahl / ĐHYHN), khả năng gây nghiện và mức độ phụ thuộc một chất phụ thuộc trực tiếp vào tốc độ và mức độ làm tăng giải phóng dopamine tại khe synap nhân nằm cũng như mức độ ức chế chất vận chuyển tái thu hồi dopamine (DAT — ví dụ Cocaine ức chế mạnh DAT, Amphetamine vừa ức chế DAT vừa tăng giải phóng dopamine).\n\n• Phân tích các phương án khác:\n- A. Điều hòa từ vỏ não trước trán (PFC): Sai với vòng cưỡng bức. Vỏ não trước trán bụng trong (VMPFC) điều hòa VÒNG XUNG ĐỘNG, còn vòng cưỡng bức chịu điều hòa từ vỏ não trước ổ mắt (OFC). Sẽ đúng nếu đề hỏi vòng xung động.\n- B. Đi từ thể vân bụng đến đồi thị: Sai với vòng cưỡng bức. Vòng xung động đi từ thể vân bụng → đồi thị → VMPFC; còn vòng cưỡng bức đi từ THỂ VÂN LƯNG → đồi thị → OFC. Sẽ đúng nếu đề hỏi vòng xung động.\n- D. Chỉ liên quan hệ GABA mà không phụ thuộc hệ dopamine: Sai hoàn toàn vì con đường dopamine trung não - hệ viền (VTA → nhân nằm) là trục trung tâm của mọi chất gây nghiện."
     },
     {
       "id": "q_399",
@@ -7287,12 +7477,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 399 (Phần VII). [Câu 45] Tình huống chung (Câu 45-46): Một cặp vợ chồng đến khám, có đứa con mắc hội chứng Down, có rối loạn tâm thần.\nCâu 45: cần làm xét nghiệm gì đầu tiên vs BN?",
       "options": [
         "A. Xét nghiệm tổng phân tích tế bào máu",
-        "B. Làm NST đồ"
+        "B. Lập công thức nhiễm sắc thể (làm NST đồ / Karyotype)",
+        "C. Chụp cắt lớp vi tính (CLVT) sọ não",
+        "D. Xét nghiệm hóa sinh máu thường quy"
       ],
       "correct_idx": 1,
-      "ans": "B. Làm NST đồ",
+      "ans": "B. Lập công thức nhiễm sắc thể (làm NST đồ / Karyotype)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo Di truyền y học ĐHYHN, khi lâm sàng nghi ngờ trẻ mắc **hội chứng Down**, xét nghiệm đầu tiên và là tiêu chuẩn vàng cần chỉ định là **lập công thức nhiễm sắc thể (NST đồ / Karyotype)**....",
-      "exp": "Theo Di truyền y học ĐHYHN, khi lâm sàng nghi ngờ trẻ mắc **hội chứng Down**, xét nghiệm đầu tiên và là tiêu chuẩn vàng cần chỉ định là **lập công thức nhiễm sắc thể (NST đồ / Karyotype)**. Xét nghiệm này không chỉ khẳng định chẩn đoán mà còn xác định chính xác cơ chế tế bào học (thể 3 NST 21 tự do ~95%, thể khảm ~1–2%, hay thể chuyển đoạn Robertson ~3–4%) để phục vụ tư vấn di truyền cho các lần mang thai sau.\n\n• Phân tích các phương án khác:\n- **A. Xét nghiệm tổng phân tích tế bào máu**: Chỉ đánh giá các dòng tế bào máu ngoại vi (hồng cầu, bạch cầu, tiểu cầu — hữu ích nếu sàng lọc biến chứng huyết học như bệnh bạch cầu ở trẻ Down), hoàn toàn không chẩn đoán được bất thường NST gây hội chứng Down. Sẽ đúng nếu đề hỏi xét nghiệm đánh giá thiếu máu hoặc nhiễm trùng/bệnh máu.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. Làm NST đồ) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Di truyền y học ĐHYHN, khi lâm sàng nghi ngờ trẻ mắc hội chứng Down, xét nghiệm đầu tiên và là tiêu chuẩn vàng bắt buộc là LẬP CÔNG THỨC NHIỄM SẮC THỂ (NST đồ / Karyotype) từ tế bào lympho máu ngoại vi. Xét nghiệm này khẳng định chẩn đoán đồng thời xác định chính xác thể bệnh (thể ba 21 tự do ~95%, thể khảm ~1–2%, hay thể chuyển đoạn Robertson ~3–4%) để tư vấn di truyền.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm tổng phân tích tế bào máu: Sai. Chỉ đánh giá các dòng tế bào máu ngoại vi (tầm soát thiếu máu/bạch cầu cấp kèm theo ở trẻ Down), không chẩn đoán được bất thường NST.\n- C. Chụp CLVT sọ não: Sai. Không chẩn đoán được hội chứng Down và gây nhiễm xạ không cần thiết cho trẻ.\n- D. Xét nghiệm hóa sinh máu thường quy: Sai. Không xác định được bất thường NST ở trẻ sau sinh (sinh hóa máu mẹ như Double/Triple test chỉ dùng sàng lọc trước sinh)."
     },
     {
       "id": "q_400",
@@ -7302,14 +7494,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Mô học & Phôi thai Thần kinh",
       "q": "Câu 400 (Phần VII). [Câu 46] Tình huống chung (Câu 45-46): Một cặp vợ chồng đến khám, có đứa con mắc hội chứng Down, có rối loạn tâm thần.\nCâu 46: sau khi làm xn thấy do RL chuyển đoạn 21-14? gia đình này muốn sinh thêm đứa con nữa thì\nlàm gì?",
       "options": [
-        "A. Xn NST 3 đời",
-        "B. Cần lên kế hoạch và sàng lọc trước sinh cho lần sau",
-        "C. Giải trình tự gen cho cả 2 vợ chồng → Khi có đột biến chuyển đoạn, khả năng cao là do bố mẹ, → Xét nghiệm tìm nguyên nhân"
+        "A. Xét nghiệm NST đồ ngay cho cả 3 đời trong gia đình",
+        "B. Cần lên kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh cho lần sau (sau khi kiểm tra NST đồ bố mẹ)",
+        "C. Giải trình tự gen cho cả 2 vợ chồng",
+        "D. Tuyệt đối cấm sinh thêm con vì mọi ca Down chuyển đoạn 14;21 đều tái phát 100%"
       ],
       "correct_idx": 1,
-      "ans": "B. Cần lên kế hoạch và sàng lọc trước sinh cho lần sau",
+      "ans": "B. Cần lên kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh cho lần sau (sau khi kiểm tra NST đồ bố mẹ)",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Khi trẻ mắc **hội chứng Down thể chuyển đoạn Robertson t(14;21)**, quy trình tư vấn di truyền chuẩn ĐHYHN gồm 2 bước nối tiếp: 1. **Làm NST đồ (Karyotype) cho cả 2 vợ chồng** (KHÔNG PHẢI giải...",
-      "exp": "Khi trẻ mắc **hội chứng Down thể chuyển đoạn Robertson t(14;21)**, quy trình tư vấn di truyền chuẩn ĐHYHN gồm 2 bước nối tiếp:\n1. **Làm NST đồ (Karyotype) cho cả 2 vợ chồng** (KHÔNG PHẢI giải trình tự gen!) để xem có ai là người mang chuyển đoạn cân bằng `45,XX/XY,rob(14;21)` hay không. Nếu mẹ mang chuyển đoạn cân bằng, nguy cơ tái phát sinh con Down là ~10–15%; nếu bố mang thì ~2–5%; nếu cả hai bình thường (đột biến *de novo*) thì nguy cơ tái phát thấp (~1%).\n2. **Lập kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh** (chọc ối/sinh thiết gai nhau làm NST đồ thai nhi hoặc thụ tinh ống nghiệm sàng lọc phôi PGT-SR) cho lần mang thai sau.\nVì phương án C trong file ISSR ghi sai thành 'Giải trình tự gen' (kỹ thuật này chỉ tìm đột biến trình tự DNA ở mức đơn gen, không thấy được chuyển đoạn cân bằng giữa 2 NST), nên trong 3 phương án nguyên văn, **B** là đáp án đúng về mặt chuyên môn.\n\n• Phân tích các phương án khác:\n- **C. Giải trình tự gen cho cả 2 vợ chồng**: **SAI KỸ THUẬT** vì giải trình tự gen không phát hiện được chuyển đoạn Robertson cân bằng giữa NST 14 và NST 21. Sẽ trở thành đáp án ĐÚNG ĐẦU TIÊN nếu sửa thành **'Xét nghiệm NST đồ (Karyotype) cho cả 2 vợ chồng'** (đúng như đề thi K118).\n- **A. Xét nghiệm NST 3 đời**: Không cần thiết chỉ định đại trà ngay lập tức cho cả 3 đời; chỉ mở rộng xét nghiệm cho họ hàng (anh chị em ruột, bố mẹ) của **bên có người mang chuyển đoạn cân bằng** sau khi đã có kết quả NST đồ của 2 vợ chồng.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH NGHIÊM TRỌNG ĐÁP ÁN CỦA ISSR: ISSR chọn C ('Giải trình tự gen cho cả 2 vợ chồng') là **SAI PHƯƠNG PHÁP XÉT NGHIỆM**! Chuyển đoạn Robertson t(14;21) là bất thường cấu trúc NST đại thể, KHÔNG phát hiện được bằng giải trình tự gen mà phải dùng **Xét nghiệm NST đồ (Karyotype) cho cả 2 vợ chồng**. Với đúng 3 lựa chọn đang viết trong file này, **B. Cần lên kế hoạch và sàng lọc trước sinh cho lần sau** mới là đáp án đúng về mặt y học; chỉ chọn C nếu đề thi gốc ghi đúng là 'Xét nghiệm NST đồ cho cả 2 vợ chồng' (như bản review K118).\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Khi trẻ mắc hội chứng Down thể chuyển đoạn Robertson t(14;21), quy trình tư vấn di truyền chuẩn ĐHYHN gồm 2 bước nối tiếp: (1) Làm NST đồ (Karyotype) cho cả 2 vợ chồng để xem có ai mang chuyển đoạn cân bằng 45,XX/XY,rob(14;21) không (nếu mẹ mang nguy cơ tái phát ~10–15%, bố mang ~2–5%, đột biến mới de novo ~1%); (2) Lập kế hoạch mang thai và sàng lọc/chẩn đoán trước sinh (sinh thiết gai nhau/chọc ối làm NST đồ thai hoặc PGT-SR) cho lần mang thai sau.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm NST đồ ngay cho cả 3 đời: Sai. Không chỉ định đại trà 3 đời ngay lập tức; chỉ mở rộng xét nghiệm cho họ hàng cùng huyết thống của bên có người mang chuyển đoạn cân bằng.\n- C. Giải trình tự gen cho cả 2 vợ chồng: Sai kỹ thuật xét nghiệm vì giải trình tự gen tìm đột biến điểm đơn gen, KHÔNG phát hiện được chuyển đoạn cân bằng giữa NST 14 và NST 21. Sẽ đúng với bệnh di truyền đơn gen.\n- D. Nguy cơ tái phát 100%: Sai với chuyển đoạn t(14;21) (nguy cơ 100% chỉ gặp ở chuyển đoạn đồng nguyên hiếm gặp t(21;21) ở bố hoặc mẹ)."
     },
     {
       "id": "q_401",
@@ -7320,12 +7513,12 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 401 (Phần VII). [Câu 47] Câu 47: Tác động của thuốc chống động kinh gây ức chế tại màng sau synap thông qua cơ chế:",
       "options": [
         "A. Đóng các kênh Ca2+",
-        "B. Ức chế các kênh K+ và/hoặc kênh Cl–(Giảm K+ đi ra và/hoặc giảm Cl– đi vào).",
-        "C. Mở các kênh K+ và/hoặc kênh Cl–(K+ đi ra và/hoặc tăng vận chuyển Cl– vào trong tếbào).",
+        "B. Ức chế các kênh K+ và/hoặc kênh Cl- (giảm K+ đi ra và/hoặc giảm Cl- đi vào)",
+        "C. Mở các kênh K+ và/hoặc kênh Cl- (K+ đi ra và/hoặc tăng vận chuyển Cl- vào trong tế bào)",
         "D. Mở các kênh Na+"
       ],
       "correct_idx": 2,
-      "ans": "C. Mở các kênh K+ và/hoặc kênh Cl–(K+ đi ra và/hoặc tăng vận chuyển Cl– vào trong tếbào).",
+      "ans": "C. Mở các kênh K+ và/hoặc kênh Cl- (K+ đi ra và/hoặc tăng vận chuyển Cl- vào trong tế bào)",
       "hint": "Gợi ý (Dược lý Thần kinh): Theo Dược lý ĐHYHN, các thuốc chống động kinh gây **ức chế trực tiếp tại màng sau synap** (như nhóm tăng cường tác dụng GABA: Benzodiazepine, Barbiturate, Vigabatrin, Tiagabine; hoặc thuốc mở...",
       "exp": "Theo Dược lý ĐHYHN, các thuốc chống động kinh gây **ức chế trực tiếp tại màng sau synap** (như nhóm tăng cường tác dụng GABA: Benzodiazepine, Barbiturate, Vigabatrin, Tiagabine; hoặc thuốc mở kênh K+ như Retigabine) hoạt động bằng cách **mở kênh Cl-** (tăng Cl- đi vào trong tế bào) và/hoặc **mở kênh K+** (tăng K+ đi ra ngoài tế bào). Cả hai cơ chế đều gây **ưu phân cực màng sau synap**, nâng ngưỡng kích thích và ngăn chặn phóng điện động kinh.\n\n• Phân tích các phương án khác:\n- **A. Đóng các kênh Ca2+**: Là cơ chế của một số thuốc chống động kinh (như Ethosuximide chẹn kênh Ca2+ type T ở đồi thị trị cơn vắng ý thức, hoặc Gabapentin/Pregabalin gắn tiểu đơn vị α2δ kênh Ca2+ tiền synap làm giảm giải phóng chất dẫn truyền), không phải cơ chế gây ưu phân cực trực tiếp tại màng sau synap. Sẽ đúng nếu đề hỏi cơ chế chống cơn vắng ý thức của Ethosuximide hoặc ức chế tiền synap.\n- **B. Ức chế các kênh K+ và/hoặc kênh Cl-**: Làm giảm ưu phân cực (tăng tính kích thích màng) → gây **co giật/động kinh**, ngược hoàn toàn với tác dụng thuốc chống động kinh.\n- **D. Mở các kênh Na+**: Gây khử cực màng và phát sinh điện thế hoạt động → kích thích/gây co giật. (Thuốc chống động kinh như Phenytoin, Carbamazepine, Lamotrigine tác động bằng cách **đóng/kéo dài trạng thái bất hoạt kênh Na+** chứ không mở kênh Na+).\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (C) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7375,7 +7568,7 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Môi trường đa dạng làm tăng số lượng synap",
         "B. Mắt không được kích thích ở giai đoạn thích hợp sẽ gây suy thị giác",
-        "C. Một số vùng não không nhân được thông tin về rct tương ứng sẽ nhận được từ rct vùng khác",
+        "C. Một số vùng não không nhận được thông tin về receptor tương ứng sẽ nhận được từ receptor vùng khác",
         "D. Có sự tăng lượng synap tại một số vùng liên quan đến hình thành trí nhớ"
       ],
       "correct_idx": 3,
@@ -7395,12 +7588,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "options": [
         "A. Lớp sợi thần kinh thị giác",
         "B. Đường ranh giới ngoài",
-        "C. Đường ranh giới trong"
+        "C. Đường ranh giới trong",
+        "D. Hệ thống lưới sợi chống đỡ nâng đỡ các tế bào thần kinh võng mạc"
       ],
       "correct_idx": 0,
       "ans": "A. Lớp sợi thần kinh thị giác",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo Mô học cơ quan thị giác ĐHYHN, **lớp sợi thần kinh thị giác** (lớp thứ 9 của võng mạc) được cấu tạo bởi **sợi trục không myelin của các tế bào hạch (tế bào đa cực)** chạy hội tụ về đĩa...",
-      "exp": "Theo Mô học cơ quan thị giác ĐHYHN, **lớp sợi thần kinh thị giác** (lớp thứ 9 của võng mạc) được cấu tạo bởi **sợi trục không myelin của các tế bào hạch (tế bào đa cực)** chạy hội tụ về đĩa thị giác để tạo nên dây thần kinh thị giác (dây II). **Tế bào Müller** là tế bào thần kinh đệm nâng đỡ chính của võng mạc, không tạo nên lớp sợi thần kinh thị giác.\n\n• Phân tích các phương án khác:\n- **B. Đường ranh giới ngoài** (màng ranh giới ngoài): Được tạo nên bởi phức hợp liên kết giữa các nhánh ngoài của tế bào Müller với tế bào cảm thụ ánh sáng (nón, que) -> có sự tham gia của tế bào Müller, không chọn.\n- **C. Đường ranh giới trong** (màng ranh giới trong): Được tạo nên bởi các chân tận cùng phình rộng của tế bào Müller cùng màng đáy tiếp giáp với dịch kính -> có sự tham gia của tế bào Müller, không chọn. (Cả B và C sẽ đúng nếu đề hỏi 'Tế bào Müller tham gia tạo nên cấu trúc nào?').\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Lớp sợi thần kinh thị giác) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Mô học cơ quan thị giác ĐHYHN, lớp sợi thần kinh thị giác (lớp thứ 9 của võng mạc) được cấu tạo bởi sợi trục không myelin của các TẾ BÀO HẠCH (tế bào đa cực) chạy hội tụ về đĩa thị giác để tạo nên dây thần kinh thị giác (dây II). Tế bào Müller là tế bào thần kinh đệm nâng đỡ chính của võng mạc, không tạo nên lớp sợi thần kinh thị giác.\n\n• Phân tích các phương án khác:\n- B. Đường ranh giới ngoài (màng ranh giới ngoài): Có sự tham gia của tế bào Müller (tạo bởi phức hợp liên kết giữa các nhánh ngoài tế bào Müller với tế bào nón, que) → không chọn.\n- C. Đường ranh giới trong (màng ranh giới trong): Có sự tham gia của tế bào Müller (tạo bởi các chân tận cùng phình rộng của tế bào Müller cùng màng đáy tiếp giáp dịch kính) → không chọn.\n- D. Hệ thống lưới sợi chống đỡ các tế bào võng mạc: Là chức năng cấu trúc trực tiếp của tế bào Müller (chạy xuyên suốt bề dày võng mạc nâng đỡ và dinh dưỡng cho các nơron võng mạc) → không chọn."
     },
     {
       "id": "q_406",
@@ -7411,13 +7605,14 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "q": "Câu 406 (Phần VII). [Câu 52] Câu 52: Đâu là đặc điểm của đốt tủy C7",
       "options": [
         "A. Có khe giữa trước và rãnh bên trước",
-        "B. Có sừng bên",
-        "C. Có nhân dây thần kinh hoành nằm ở sừng sau → Sừng trước"
+        "B. Có sừng bên chất xám",
+        "C. Có nhân dây thần kinh hoành nằm ở sừng sau",
+        "D. Chứa trung tâm phản xạ tiểu tiện phó giao cảm cùng"
       ],
       "correct_idx": 0,
       "ans": "A. Có khe giữa trước và rãnh bên trước",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu tủy sống ĐHYHN, trên hình thể ngoài của mọi đốt tủy sống (bao gồm cả **đốt tủy cổ C7** — nằm trong đoạn phình cổ), mặt trước luôn có **khe giữa trước** sâu ở đường giữa và hai...",
-      "exp": "Theo Giải phẫu tủy sống ĐHYHN, trên hình thể ngoài của mọi đốt tủy sống (bao gồm cả **đốt tủy cổ C7** — nằm trong đoạn phình cổ), mặt trước luôn có **khe giữa trước** sâu ở đường giữa và hai **rãnh bên trước** (nơi các sợi rễ trước/vận động đi ra). Do đó A là đặc điểm hoàn toàn chính xác của đốt tủy C7.\n\n• Phân tích các phương án khác:\n- **B. Có sừng bên**: SAI vì sừng bên chất xám (chứa nhân trung gian bên — nơron tiền hạch giao cảm) chỉ xuất hiện từ **đốt tủy T1 (hoặc C8) đến L2**, không có ở đốt tủy C7. Sẽ đúng nếu đề hỏi đặc điểm của đốt tủy **ngực (T1–T12)** hoặc **thắt lưng trên (L1–L2)**.\n- **C. Có nhân dây thần kinh hoành nằm ở sừng sau**: SAI cả hai vế: (1) nhân dây thần kinh hoành là nhân vận động nên nằm ở **sừng trước** (lá IX), không phải sừng sau; và (2) nhân dây thần kinh hoành nằm ở các đốt tủy cổ **C3–C5**, không nằm ở đốt tủy C7. Sẽ đúng nếu đề hỏi về đốt tủy **C3–C5** và ghi 'sừng trước'.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Có khe giữa trước và rãnh bên trước) là ĐÚNG, đồng thời HIỆU ĐÍNH LỖI THIẾU SÓT trong chú thích ý C của ISSR: nhân dây thần kinh hoành không chỉ sai ở vị trí 'sừng sau' (phải là sừng trước) mà CÒN SAI TẦNG ĐỐT TỦY vì nhân dây TK hoành nằm ở **C3–C5**, KHÔNG nằm ở C7!\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Giải phẫu tủy sống ĐHYHN, trên hình thể ngoài của mọi đốt tủy sống (bao gồm đốt tủy cổ C7 thuộc đoạn phình cổ), mặt trước luôn có khe giữa trước sâu ở đường giữa và hai rãnh bên trước (nơi các sợi rễ trước vận động thoát ra). Do đó A là đặc điểm chính xác.\n\n• Phân tích các phương án khác:\n- B. Có sừng bên chất xám: Sai vì sừng bên (chứa nhân trung gian bên — nơron tiền hạch giao cảm) chỉ xuất hiện từ đốt tủy T1 (hoặc C8) đến L2, không có ở C7. Sẽ đúng với các đốt tủy ngực T1–T12 và L1–L2.\n- C. Có nhân dây thần kinh hoành nằm ở sừng sau: Sai cả hai vế: nhân dây TK hoành là nhân vận động nằm ở SỪNG TRƯỚC và khu trú tại các đốt tủy C3–C5 (không phải C7). Sẽ đúng nếu hỏi đốt tủy C3–C5 với vị trí sừng trước.\n- D. Chứa trung tâm phản xạ tiểu tiện phó giao cảm cùng: Sai vì trung tâm phó giao cảm cùng nằm ở các đốt tủy S2–S4 (nón tủy). Sẽ đúng nếu đề hỏi đặc điểm các đốt tủy S2–S4."
     },
     {
       "id": "q_407",
@@ -7427,14 +7622,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 407 (Phần VII). [Câu 53] Câu 53: Dải vỏ tủy đi xuống chi phối các cơ ngọn chi sẽ tạo xinap đầu tiên với:",
       "options": [
-        "A. neuron trung gian",
-        "B. neuron sừng trước",
-        "C. neuron sừng sau"
+        "A. Nơron trung gian",
+        "B. Nơron vận động sừng trước",
+        "C. Nơron cảm giác sừng sau",
+        "D. Nơron tiền hạch giao cảm sừng bên"
       ],
       "correct_idx": 1,
-      "ans": "B. neuron sừng trước",
+      "ans": "B. Nơron vận động sừng trước",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Giải phẫu & Sinh lý vận động ĐHYHN, mặc dù đa số sợi của dải vỏ - tủy tận cùng qua các nơron trung gian, nhưng các sợi đi xuống **chi phối các cơ ngọn chi** (đặc biệt các cơ nhỏ ở bàn...",
-      "exp": "Theo Giải phẫu & Sinh lý vận động ĐHYHN, mặc dù đa số sợi của dải vỏ - tủy tận cùng qua các nơron trung gian, nhưng các sợi đi xuống **chi phối các cơ ngọn chi** (đặc biệt các cơ nhỏ ở bàn tay, ngón tay thực hiện động tác tinh tế, chính xác) đi thẳng xuống **tạo synap trực tiếp (đầu tiên) với nơron vận động α ở sừng trước tủy sống**.\n\n• Phân tích các phương án khác:\n- **A. Neuron trung gian**: Phần lớn các sợi vỏ - tủy chi phối các **cơ thân mình và cơ gốc chi** (cũng như các bó ngoại tháp) mới tạo synap đầu tiên với nơron trung gian trước khi truyền sang nơron α. Sẽ đúng nếu đề hỏi 'đa số sợi dải vỏ - tủy' hoặc 'sợi chi phối cơ gốc chi/thân mình'.\n- **C. Neuron sừng sau**: Là nơi tiếp nhận xung động cảm giác hướng tâm (đau, nhiệt, xúc giác), không phải đích vận động của sợi vỏ - tủy chi phối cơ ngọn chi.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (B. neuron sừng trước) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Giải phẫu & Sinh lý vận động ĐHYHN, mặc dù phần lớn sợi của dải vỏ - tủy tận cùng qua các nơron trung gian, nhưng các sợi đi xuống chi phối các CƠ NGỌN CHI (đặc biệt các cơ nhỏ ở bàn tay, ngón tay thực hiện động tác tinh tế, chính xác) đi thẳng xuống tạo synap trực tiếp (đầu tiên) với NƠRON VẬN ĐỘNG α Ở SỪNG TRƯỚC tủy sống.\n\n• Phân tích các phương án khác:\n- A. Nơron trung gian: Sai với sợi chi phối cơ ngọn chi. Đây là nơi tận cùng của đa số sợi vỏ - tủy chi phối cơ thân mình/gốc chi và các bó ngoại tháp. Sẽ đúng nếu đề hỏi 'đa số sợi dải vỏ - tủy chi phối cơ thân mình và gốc chi'.\n- C. Nơron cảm giác sừng sau: Sai vì sừng sau là trạm tiếp nhận xung động cảm giác hướng tâm (đau, nhiệt, xúc giác), không phải đích vận động cơ ngọn chi.\n- D. Nơron tiền hạch giao cảm sừng bên: Sai vì sừng bên (T1–L2) thuộc hệ thần kinh tự chủ chi phối cơ trơn, cơ tim, tuyến, không chi phối cơ vân ngọn chi."
     },
     {
       "id": "q_408",
@@ -7460,15 +7656,17 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: ISSR K117",
       "topic": "Tâm lý - Hành vi & Di truyền TK",
-      "q": "Câu 409 (Phần VII). [Câu 55] Câu 55: Trung tâm cao nhất của hệ viền",
+      "q": "Câu 409 (Phần VII). [Câu 55] Câu 55: Trung tâm kiểm soát cao nhất và là đường ra quan trọng nhất của hệ viền là:",
       "options": [
-        "A. Hạnh nhân",
-        "B. Hải mã"
+        "A. Phức hợp hạnh nhân (Amygdala)",
+        "B. Hồi hải mã (Hippocampus)",
+        "C. Vùng dưới đồi (Hypothalamus)",
+        "D. Nhân trước đồi thị"
       ],
-      "correct_idx": 0,
-      "ans": "A. Hạnh nhân",
+      "correct_idx": 2,
+      "ans": "C. Vùng dưới đồi (Hypothalamus)",
       "hint": "Gợi ý (Tâm lý - Hành vi & Di truyền TK): Theo giáo trình Sinh lý học & Giải phẫu hệ viền ĐHYHN (dựa theo Guyton & Hall): - **Vùng dưới đồi (Hypothalamus)**: Chiếm chưa tới 1% khối lượng não nhưng là **trung tâm kiểm soát chính và...",
-      "exp": "Theo giáo trình Sinh lý học & Giải phẫu hệ viền ĐHYHN (dựa theo Guyton & Hall):\n- **Vùng dưới đồi (Hypothalamus)**: Chiếm chưa tới 1% khối lượng não nhưng là **trung tâm kiểm soát chính và đường ra quan trọng nhất của toàn bộ hệ viền**, điều phối trực tiếp hệ thần kinh tự chủ, hệ nội tiết (trục dưới đồi - tuyến yên) và hầu hết các hành vi bản năng (đói, khát, sinh dục, sợ hãi, giận dữ). Do đó nếu đề thi có phương án **Vùng dưới đồi**, chắc chắn chọn Vùng dưới đồi.\n- Xét riêng 2 lựa chọn có trong file review (khi đề khuyết Vùng dưới đồi): **Hồi hải mã (B)** nhận hầu như toàn bộ thông tin cảm giác và liên hợp từ vỏ não mới, giữ vai trò 'trung tâm quyết định/tích hợp' củng cố trí nhớ dài hạn và truyền xung động ra thể vú/vùng dưới đồi qua vòm não (vòng Papez); còn **Phức hợp hạnh nhân (A)** được ví như 'cửa sổ của hệ viền nhìn ra thế giới bên ngoài', là trung tâm xử lý cảm xúc (đặc biệt sợ hãi, lo âu, hung hãn) và hành vi xã hội.\n\n• Phân tích các phương án khác:\n- **A. Hạnh nhân (Phức hợp hạnh nhân)**: Là trung tâm chính của **cảm xúc (sợ hãi, giận dữ) và hành vi xã hội/tình dục** (tổn thương hai bên gây hội chứng Klüver-Bucy). Sẽ là đáp án đúng nhất nếu đề hỏi 'cấu trúc chi phối cảm xúc/hành vi bản năng' hoặc 'cửa sổ của hệ viền'.\n- **B. Hải mã (Hồi hải mã)**: Là trung tâm chính của **trí nhớ dài hạn (chuyển trí nhớ ngắn hạn thành dài hạn) và định hướng không gian** (tổn thương gây quên thuận chiều). Sẽ là đáp án đúng nhất nếu đề hỏi cấu trúc tích hợp vỏ não - trí nhớ hoặc hỏi trong nhóm lựa chọn không có Vùng dưới đồi.\n\n• Ghi chú hiệu đính:\nBỔ SUNG & PHÂN TÍCH CHUYÊN SÂU: File ISSR K117 bỏ trống đáp án và bị khuyết phương án (chỉ chép 2 ý A. Hạnh nhân, B. Hải mã). Theo giáo trình Sinh lý & Giải phẫu hệ viền ĐHYHN (Guyton), **Vùng dưới đồi (Hypothalamus)** mới là trung tâm kiểm soát/điều phối cao nhất (trung tâm đầu ra chính) của hệ viền (khớp ghi chú bổ sung 'E. Dưới đồi' trong bản SVTN). Nếu đề gốc không có Vùng dưới đồi mà chỉ có các cấu trúc vỏ/nhân viền (Hải mã, Hạnh nhân, Vùng vách, Đồi thị), thì **Hồi hải mã (B)** là trung tâm tích hợp cấp cao nhất tiếp nhận thông tin vỏ não để xử lý trí nhớ và phát tín hiệu qua vòm não, còn **Hạnh nhân (A)** là trung tâm cảm xúc - hành vi bản năng.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo giáo trình Sinh lý học & Giải phẫu hệ viền ĐHYHN (Guyton & Hall), VÙNG DƯỚI ĐỒI (Hypothalamus) tuy chỉ chiếm chưa tới 1% khối lượng não nhưng là TRUNG TÂM KIỂM SOÁT CHÍNH và là ĐƯỜNG RA QUAN TRỌNG NHẤT của toàn bộ hệ viền, điều phối trực tiếp hệ thần kinh tự chủ, hệ nội tiết (trục dưới đồi - tuyến yên) và hầu hết các hành vi bản năng (đói, khát, sinh dục, sợ hãi, giận dữ).\n\n• Phân tích các phương án khác:\n- A. Phức hợp hạnh nhân (Amygdala): Sai với vai trò đường ra trung tâm của toàn hệ viền. Hạnh nhân được ví như 'cửa sổ của hệ viền', là trung tâm xử lý cảm xúc (đặc biệt sợ hãi, lo âu, hung hãn) và hành vi xã hội (tổn thương hai bên gây hội chứng Klüver-Bucy). Sẽ đúng nếu đề hỏi cấu trúc chi phối cảm xúc sợ hãi hoặc 'cửa sổ của hệ viền'.\n- B. Hồi hải mã (Hippocampus): Sai. Là trung tâm củng cố chuyển đổi trí nhớ ngắn hạn thành trí nhớ dài hạn và định hướng không gian (tổn thương gây quên thuận chiều). Sẽ đúng nếu đề hỏi trung tâm củng cố trí nhớ dài hạn.\n- D. Nhân trước đồi thị: Sai. Chỉ là trạm trung chuyển trong vòng Papez (nhận sợi từ thể vú qua bó vú - đồi thị và chiếu lên hồi đai)."
     },
     {
       "id": "q_410",
@@ -7478,14 +7676,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Mô học & Phôi thai Thần kinh",
       "q": "Câu 410 (Phần VII). [Câu 56] Câu 56: Đặc điểm của tb hình sao với mạch máu",
       "options": [
-        "A. Giãn mạch → Tiết chất gây giãn mạch",
-        "B. Giảm tính thấm thành mạch",
-        "C. Ở vị trí xa mạch"
+        "A. Làm tăng tính thấm thành mạch máu não",
+        "B. Làm giảm tính thấm thành mạch (duy trì hàng rào máu - não)",
+        "C. Nằm ở vị trí xa mạch máu não",
+        "D. Phá hủy liên kết chặt giữa các tế bào nội mô mao mạch não"
       ],
       "correct_idx": 1,
-      "ans": "B. Giảm tính thấm thành mạch",
+      "ans": "B. Làm giảm tính thấm thành mạch (duy trì hàng rào máu - não)",
       "hint": "Gợi ý (Mô học & Phôi thai Thần kinh): Theo Sinh lý nơron và tế bào thần kinh đệm ĐHYHN, **tế bào hình sao (astrocyte)** có các chân tận cùng (*end-feet*) **ôm sát mao mạch não** và thực hiện 2 vai trò quan trọng với mạch máu: 1....",
-      "exp": "Theo Sinh lý nơron và tế bào thần kinh đệm ĐHYHN, **tế bào hình sao (astrocyte)** có các chân tận cùng (*end-feet*) **ôm sát mao mạch não** và thực hiện 2 vai trò quan trọng với mạch máu:\n1. **Làm giảm tính thấm thành mạch (B)**: Chân giả tế bào hình sao cảm ứng tế bào nội mô mao mạch não hình thành các liên kết chặt (*tight junctions*), tạo nên và duy trì tính toàn vẹn của **hàng rào máu - não (BBB)** — hạn chế tối đa tính thấm tự do của các chất từ máu vào nhu mô não. Đây là chức năng hằng định và kinh điển nhất.\n2. **Điều hòa vận mạch tại chỗ (A)**: Khi nơron tăng hoạt động, tế bào hình sao tiết các chất trung gian (như K+, NO, prostaglandin E2, EETs) gây **giãn mạch** tăng cung cấp máu (nhưng trong điều kiện khác cũng có thể tiết 20-HETE gây co mạch).\n\n• Phân tích các phương án khác:\n- **A. Giãn mạch**: Đúng trong cơ chế ghép nối thần kinh - mạch máu (*neurovascular coupling*) khi nơron hoạt động mạnh (và là đáp án được cả ISSR lẫn SVTN chọn); tuy nhiên không phải tác dụng vận mạch duy nhất vì tế bào hình sao còn có thể gây co mạch.\n- **C. Ở vị trí xa mạch**: Hoàn toàn **SAI** vì tế bào hình sao nằm ngay sát mao mạch não, dùng các chân tận cùng bao bọc gần như toàn bộ bề mặt ngoài mao mạch não.\n\n• Ghi chú hiệu đính:\nHIỆU ĐÍNH & PHÂN TÍCH ĐẦY ĐỦ: ISSR chọn A ('Giãn mạch'), nhưng thực tế theo Sinh lý tế bào thần kinh đệm ĐHYHN, CẢ **B. Giảm tính thấm thành mạch** (duy trì hàng rào máu - não) VÀ **A. Giãn mạch** (điều hòa tăng tưới máu khi nơron hoạt động) ĐỀU ĐÚNG! Tuy nhiên, **B. Giảm tính thấm thành mạch** là chức năng cấu trúc hằng định và chuẩn xác nhất (vì tế bào hình sao có thể gây cả giãn mạch lẫn co mạch tùy chất tiết, và đối chiếu bản review K117 Đội Máu trang 1 có cặp phương án đối lập 'tăng tính thấm' vs 'giảm tính thấm').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Sinh lý nơron và tế bào thần kinh đệm ĐHYHN, tế bào hình sao (astrocyte) có các chân tận cùng (end-feet) ôm sát quanh mao mạch não, cảm ứng tế bào nội mô hình thành các liên kết chặt (tight junctions) tạo nên và duy trì tính toàn vẹn của hàng rào máu - não (BBB), từ đó LÀM GIẢM TÍNH THẤM THÀNH MẠCH — hạn chế sự xâm nhập tự do của các chất từ máu vào nhu mô não (chức năng cấu trúc hằng định và kinh điển nhất).\n\n• Phân tích các phương án khác:\n- A. Làm tăng tính thấm thành mạch máu não: Sai hoàn toàn. Tăng tính thấm hàng rào máu - não chỉ xảy ra trong bệnh lý viêm, tự miễn (như Đa xơ cứng rải rác - MS), u não hoặc chấn thương.\n- C. Nằm ở vị trí xa mạch máu não: Sai vì chân giả tế bào hình sao bám sát bao bọc gần như toàn bộ bề mặt ngoài mao mạch não.\n- D. Phá hủy liên kết chặt giữa các tế bào nội mô: Sai hoàn toàn vì tế bào hình sao tiết các yếu tố cảm ứng hình thành và bảo vệ liên kết chặt của hàng rào máu - não."
     },
     {
       "id": "q_411",
@@ -7495,13 +7694,13 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Vi sinh - Ký sinh trùng & Hóa sinh TK",
       "q": "Câu 411 (Phần VII). [Câu 57] Câu 57: Năng lượng ở neuron được sử dụng chủ yếu để",
       "options": [
-        "A. Vận chuyển ion + tổng hợp chất dẫn truyền thần kinh",
-        "B. Cấu trúc tế bào",
-        "C. Duy trì điện thế nghỉ → Kênh Na – K - ATPase",
+        "A. Vận chuyển ion và tổng hợp chất dẫn truyền thần kinh",
+        "B. Duy trì bộ khung cấu trúc tế bào",
+        "C. Duy trì điện thế nghỉ màng (hoạt động bơm Na+-K+-ATPase)",
         "D. Duy trì điện thế hoạt động"
       ],
       "correct_idx": 2,
-      "ans": "C. Duy trì điện thế nghỉ → Kênh Na – K - ATPase",
+      "ans": "C. Duy trì điện thế nghỉ màng (hoạt động bơm Na+-K+-ATPase)",
       "hint": "Gợi ý (Vi sinh - Ký sinh trùng & Hóa sinh TK): Theo Sinh lý & Hóa sinh thần kinh ĐHYHN, phần lớn năng lượng ATP sản sinh ở nơron (chiếm khoảng 50–70% tổng năng lượng tiêu thụ của não) được dùng để vận hành **bơm Na+-K+-ATPase** trên màng...",
       "exp": "Theo Sinh lý & Hóa sinh thần kinh ĐHYHN, phần lớn năng lượng ATP sản sinh ở nơron (chiếm khoảng 50–70% tổng năng lượng tiêu thụ của não) được dùng để vận hành **bơm Na+-K+-ATPase** trên màng tế bào (bơm chủ động 3 Na+ ra ngoài và 2 K+ vào trong), nhằm **duy trì bậc thang nồng độ ion và điện thế nghỉ của màng nơron** (cũng như tái thiết lập điện thế nghỉ ngay sau mỗi xung điện thế hoạt động).\n\n• Phân tích các phương án khác:\n- **A. Vận chuyển ion + tổng hợp chất dẫn truyền thần kinh**: Tổng hợp chất dẫn truyền thần kinh chỉ tiêu thụ một phần nhỏ ATP so với hoạt động liên tục của bơm Na+-K+-ATPase duy trì điện thế nghỉ.\n- **B. Cấu trúc tế bào**: Duy trì bộ khung tế bào và tổng hợp protein cấu trúc chỉ chiếm tỷ lệ nhỏ năng lượng tiêu thụ ở nơron trưởng thành.\n- **D. Duy trì điện thế hoạt động**: Bản thân pha khử cực (mở kênh Na+) và tái phân cực (mở kênh K+) của điện thế hoạt động là quá trình **khuếch tán thụ động** theo bậc thang điện hóa nên KHÔNG tiêu tốn trực tiếp ATP; ATP chỉ tiêu tốn cho bơm Na+-K+-ATPase để duy trì và phục hồi điện thế nghỉ.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (C. Duy trì điện thế nghỉ) là ĐÚNG. Chỉnh lỗi thuật ngữ trong chú thích của ISSR: Na+-K+-ATPase là **BƠM vận chuyển tích cực** (không gọi là 'Kênh Na-K-ATPase').\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
     },
@@ -7513,13 +7712,15 @@ COURSE_BANKS_DATA['s28_than_kinh_hanh_vi'] = {
       "topic": "Giải phẫu Thần kinh",
       "q": "Câu 412 (Phần VII). [Câu 58] Câu 58: Đặc điểm phân biệt phản xạ căng cơ và phản xạ Golgi",
       "options": [
-        "A. Golgi làm ức chế nhóm cơ nó chi phối",
-        "B. Suốt cơ làm ức chế nhóm cơ nó chi phối"
+        "A. Thể gân Golgi làm ức chế chính nhóm cơ mà nó chi phối",
+        "B. Thoi cơ (suốt cơ) làm ức chế chính nhóm cơ mà nó chi phối",
+        "C. Thể gân Golgi truyền xung theo sợi Ia tạo cung phản xạ đơn synap",
+        "D. Thoi cơ nằm nối tiếp với sợi cơ ngoại suốt tại vùng gân cơ"
       ],
       "correct_idx": 0,
-      "ans": "A. Golgi làm ức chế nhóm cơ nó chi phối",
+      "ans": "A. Thể gân Golgi làm ức chế chính nhóm cơ mà nó chi phối",
       "hint": "Gợi ý (Giải phẫu Thần kinh): Theo Sinh lý chức năng tủy sống ĐHYHN, điểm phân biệt cốt lõi giữa **phản xạ gân Golgi (phản xạ căng cơ nghịch đảo)** và **phản xạ căng cơ (thoi cơ/suốt cơ)** là chiều tác dụng lên chính cơ...",
-      "exp": "Theo Sinh lý chức năng tủy sống ĐHYHN, điểm phân biệt cốt lõi giữa **phản xạ gân Golgi (phản xạ căng cơ nghịch đảo)** và **phản xạ căng cơ (thoi cơ/suốt cơ)** là chiều tác dụng lên chính cơ đó: khi lực căng cơ quá lớn, thể gân Golgi phát xung theo sợi hướng tâm Ib vào tủy sống, kích thích **nơron trung gian ức chế**, từ đó **ức chế nơron vận động α của chính nhóm cơ nó chi phối** làm cơ giãn đột ngột để bảo vệ cơ và gân không bị đứt rách.\n\n• Phân tích các phương án khác:\n- **B. Suốt cơ làm ức chế nhóm cơ nó chi phối**: **SAI** vì trong phản xạ căng cơ, tín hiệu từ suốt cơ (thoi cơ) theo sợi Ia đi thẳng tới **kích thích** nơron vận động α của chính cơ nó chi phối (gây co cơ chống lại sự kéo giãn) và chỉ **ức chế nhóm cơ đối vận** (thông qua nơron trung gian ức chế). Sẽ đúng nếu sửa thành 'Suốt cơ làm **kích thích** nhóm cơ nó chi phối' hoặc 'Suốt cơ làm ức chế nhóm cơ **đối vận**'.\n\n• Ghi chú hiệu đính:\nXác nhận đáp án in đỏ của ISSR (A. Golgi làm ức chế nhóm cơ nó chi phối) là ĐÚNG.\n\n• Ghi chú tài liệu gốc: File ISSR K117 có đáp án in đỏ và ghi chú giải thích tham khảo của CLB cần kiểm định/hiệu đính."
+      "exp": "Theo Sinh lý chức năng tủy sống ĐHYHN, điểm phân biệt cốt lõi giữa phản xạ gân Golgi (phản xạ căng cơ nghịch đảo) và phản xạ căng cơ (thoi cơ) là chiều tác dụng lên chính cơ đó: khi lực căng cơ quá lớn, thể gân Golgi phát xung theo sợi hướng tâm Ib vào tủy sống, kích thích nơron trung gian ức chế, từ đó ỨC CHẾ nơron vận động α của CHÍNH NHÓM CƠ MÀ NÓ CHI PHỐI làm cơ giãn đột ngột để bảo vệ cơ và gân không bị đứt rách.\n\n• Phân tích các phương án khác:\n- B. Thoi cơ làm ức chế chính nhóm cơ mà nó chi phối: Sai vì thoi cơ (suốt cơ) KÍCH THÍCH chính cơ nó chi phối (gây co cơ chống lại sự kéo giãn) và chỉ ức chế nhóm cơ ĐỐI VẬN. Sẽ đúng nếu đổi thành 'ức chế nhóm cơ đối vận'.\n- C. Thể gân Golgi truyền theo sợi Ia tạo cung phản xạ đơn synap: Sai vì thể Golgi truyền qua sợi Ib tạo cung phản xạ ĐA SYNAP (qua nơron trung gian ức chế); sợi Ia đơn synap là đặc điểm của thoi cơ.\n- D. Thoi cơ nằm nối tiếp tại vùng gân cơ: Sai vì thoi cơ nằm SONG SONG với sợi cơ ngoại suốt trong bụng cơ; nằm nối tiếp tại vùng gân cơ là đặc điểm của thể gân Golgi."
     }
   ]
 };

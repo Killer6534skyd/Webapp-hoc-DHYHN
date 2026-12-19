@@ -953,7 +953,7 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
         "A. Chàm vi trùng",
         "B. Ghẻ",
         "C. Viêm da dầu",
-        "D. (không nhớ, hình như là viêm bì cơ?)"
+        "D. Viêm bì cơ"
       ],
       "correct_idx": 3,
       "ans": "D. Viêm bì cơ",
@@ -1969,18 +1969,18 @@ COURSE_BANKS_DATA['s312_4_da_lieu'] = {
       "num": 110,
       "part": "Phần III",
       "topic": "PEMPHIGUS",
-      "q": "Câu 110 (Câu 74 - Ý 2/3 - K117 - YK4). Thuốc bôi cho bệnh nhân này (không nói rõ thân mình hay bàn tay đâu nha)",
+      "q": "Câu 110 (Câu 74 - Ý 2/3 - K117 - YK4). Ở bệnh nhân nữ 96 tuổi được chẩn đoán Pemphigoid bọng nước, thuốc corticoid bôi tại chỗ được lựa chọn đầu tay (hoạt lực rất mạnh nhóm I) là:",
       "options": [
-        "A. Clobetasol propionate 0.3%",
-        "B. Betamethasone valerate 0.1%",
-        "C. Betamethasone valerate 0.025%.",
-        "D. Mometasone furoate (không nhớ chính xác bao nhiêu % nhưng 0.025% là số nhỏ nhất trong 4 số nha)"
+        "A. Clobetasol propionate 0,05%",
+        "B. Betamethasone valerate 0,1%",
+        "C. Betamethasone valerate 0,025%",
+        "D. Mometasone furoate 0,1%"
       ],
       "correct_idx": 0,
-      "ans": "A. Clobetasol propionate (nồng độ chuẩn 0,05% - corticoid bôi hoạt lực rất mạnh nhóm I là lựa chọn đầu tay; lưu ý nếu đề thi bẫy nồng độ sai ở câu A thì chọn B. Betamethasone valerate 0,1%)",
+      "ans": "A. Clobetasol propionate 0,05%",
       "hint": "Gợi ý (PEMPHIGUS): Đối chiếu chuẩn kiến thức PEMPHIGUS ĐHYHN. Đáp án chuẩn: 3.1: A. Pemphigoid thể bọng nước | 3.2: A. Clobetasol propionate (nồng độ chuẩn 0,05% - corticoid bôi hoạt lực.",
       "stem_id": "case_s312_4_da_lieu_r74",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích Case lâm sàng:\n- Ý 3.1 (Chẩn đoán -> Chọn A. Pemphigoid thể bọng nước): Bệnh nhân nữ 96 tuổi (độ tuổi rất điển hình của Pemphigoid bọng nước, thường > 60-70 tuổi), lâm sàng có các sẩn mảng đỏ rải rác ở thân mình kèm BỌNG NƯỚC CĂNG ở cổ tay (mỏm trâm quay) và thân mình; Miễn dịch huỳnh quang trực tiếp (DIF) và gián tiếp (IIF) thấy lắng đọng IgG và C3 THÀNH DẢI dọc màng đáy thượng bì. Đây là các tiêu chuẩn vàng khẳng định chắc chắn bệnh Pemphigoid bọng nước (Bullous pemphigoid).\n- Ý 3.2 (Thuốc bôi cho bệnh nhân này -> Chọn A. Clobetasol propionate): Theo hướng dẫn điều trị Pemphigoid bọng nước của Bộ Y tế / Giáo trình ĐHYHN và khuyến cáo châu Âu (dựa trên thử nghiệm lâm sàng kinh điển của Joly và cộng sự trên tạp chí NEJM), ở bệnh nhân cao tuổi (như cụ bà 96 tuổi này), việc bôi Corticoid hoạt lực rất mạnh (nhóm I - Superpotent topical corticosteroid) là **Clobetasol propionate 0,05%** toàn thân (trừ mặt, liều 10-30 g/ngày) có hiệu quả kiểm soát bệnh tương đương hoặc vượt trội so với Prednisolon đường uống liều 1 mg/kg/ngày nhưng giúp giảm đáng kể tỷ lệ tử vong và biến chứng toàn thân ở người già! (Lưu ý: nếu đề thi yêu cầu chọn nồng độ thấp nhất hoặc kiểm tra chính xác nồng độ dược điển thì Clobetasol propionate chuẩn là 0,05%, Betamethasone valerate chuẩn là 0,1%, Mometasone furoate chuẩn là 0,1%).\n- Ý 3.3 (Tiên lượng và theo dõi bệnh qua định lượng tự kháng thể nào trong máu -> Chọn A. BPAg2 / BP180): Trong Pemphigoid bọng nước có 2 tự kháng nguyên đích tại bán cầu nối hemidesmosome là BPAg1 (BP230 - protein nội bào 230 kDa) và BPAg2 (BP180 / Collagen XVII - protein xuyên màng 180 kDa). Trong đó, tự kháng thể IgG kháng lại vùng ngoại bào **NC16A của BPAg2 (BP180)** trực tiếp gây ra chuỗi phản ứng viêm tạo bọng nước, và hiệu giá kháng thể **Anti-BP180 (BPAg2)** định lượng bằng ELISA tương quan chặt chẽ nhất với mức độ hoạt động lâm sàng cũng như tiên lượng tái phát của bệnh!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 3.1 - Phương án B, C (Pemphigus thông thường / Pemphigus vảy lá): SAI vì Pemphigus gặp ở tuổi trẻ hơn (40-60 tuổi), bọng nước nông nhăn nheo dễ vỡ trên nền da lành và MDHQ lắng đọng IgG hình mạng lưới ở khoảng gian bào thượng bì.\n- Ý 3.3 - Phương án B (Desmoglein 1) và C (Desmoglein 3): SAI đối với Pemphigoid bọng nước; định lượng ELISA kháng thể kháng Dsg1 và Dsg3 chỉ ĐÚNG khi dùng để chẩn đoán và theo dõi tiên lượng bệnh Pemphigus (Pemphigus vảy lá và Pemphigus thông thường).\n- D sai (Mometasone furoate (không nhớ chính xác bao nhiêu % nhưng 0.025% là số nhỏ nhất trong 4 số nha)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Clobetasol propionate 0.3%).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK4):\nCase lâm sàng Pemphigoid bọng nước ở cụ bà 96 tuổi chưa có `raw_answer` trong file gốc. Bổ sung đầy đủ đáp án và giải thích chuyên sâu: 3.1: A (Pemphigoid thể bọng nước); 3.2: A. Clobetasol propionate (lưu ý hiệu đính nồng độ chuẩn dược điển của Clobetasol propionate là 0,05%, trong đề sinh viên nhớ mang máng gõ thành 0.3% hoặc nếu đề hỏi theo đúng nồng độ chuẩn thì Betamethasone valerate 0,1% là nồng độ đúng; tuy nhiên về nguyên tắc điều trị Pemphigoid bọng nước ở người già 96 tuổi, thuốc bôi đầu tay mức bằng chứng A là Clobetasol propionate 0,05% hoạt lực rất mạnh); 3.3: A (BPAg2 / BP180)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH DA LIỄU ĐHYHN & BỘ Y TẾ):\nỞ bệnh nhân cao tuổi (96 tuổi) mắc Pemphigoid bọng nước (Bullous pemphigoid), phác đồ khuyến cáo hàng đầu mức bằng chứng A (theo nghiên cứu NEJM của Joly và cộng sự, Giáo trình Da liễu ĐHYHN) là bôi Corticoid hoạt lực rất mạnh nhóm I — Clobetasol propionate 0,05% toàn thân (trừ mặt, 10–30 g/ngày), cho hiệu quả kiểm soát bệnh tương đương hoặc vượt trội Prednisolon đường uống nhưng giảm rõ rệt tác dụng phụ toàn thân và tỷ lệ tử vong ở người cao tuổi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Betamethasone valerate 0,1% (nhóm III–IV, hoạt lực trung bình - mạnh) và D. Mometasone furoate 0,1% (nhóm IV, hoạt lực trung bình - mạnh): Chưa đủ hoạt lực rất mạnh như Clobetasol 0,05% để kiểm soát đợt cấp Pemphigoid bọng nước lan tỏa; phù hợp hơn cho viêm da cơ địa hoặc vảy nến mức độ vừa ở thân mình.\n- C. Betamethasone valerate 0,025%: Hoạt lực yếu hơn nữa, không đủ kiểm soát bệnh lý bọng nước tự miễn; chỉ dùng duy trì hoặc vùng da mỏng."
     },
     {
       "id": "q_111",

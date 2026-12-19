@@ -685,17 +685,17 @@ COURSE_BANKS_DATA['s312_2_lao'] = {
       "num": 37,
       "part": "Phần II",
       "topic": "Lec 3: Lao các màng",
-      "q": "Câu 37 (Câu 26 - K117 - đợt 3). HCMN người lớn, gồm",
+      "q": "Câu 37 (Câu 26 - K117 - đợt 3). Tam chứng màng não cơ năng kinh điển trong hội chứng màng não ở người lớn bao gồm các triệu chứng sau, NGOẠI TRỪ:",
       "options": [
-        "A. Đau đầu",
-        "B. Buồn nôn",
+        "A. Đau đầu dữ dội",
+        "B. Buồn nôn và nôn vọt",
         "C. Táo bón",
-        "D. Tiêu chảy => Chọn 3 ý: a + b + c"
+        "D. Tiêu chảy"
       ],
-      "correct_idx": 0,
-      "ans": "a, b, c (ABC: Đau đầu, Buồn nôn/Nôn, Táo bón)",
+      "correct_idx": 3,
+      "ans": "D. Tiêu chảy",
       "hint": "Gợi ý (Lec 3: Lao các màng): Đối chiếu chuẩn kiến thức Lec 3: Lao các màng ĐHYHN. Đáp án chuẩn: a, b, c (ABC: Đau đầu, Buồn nôn/Nôn, Táo bón).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ người lớn, Hội chứng màng não (Meningeal syndrome) biểu hiện bằng tam chứng màng não cơ năng kinh điển do tăng áp lực nội sọ và kích thích các rễ thần kinh giao cảm/phó giao cảm ở màng não - tủy:\n1. Đau đầu (a): Là triệu chứng sớm nhất và hằng định nhất, đau dữ dội, lan tỏa khắp đầu hoặc vùng trán - gáy, tăng lên khi có kích thích ánh sáng, tiếng động hoặc khi thay đổi tư thế, dùng thuốc giảm đau thông thường ít tác dụng.\n2. Buồn nôn và nôn (b): Nôn vọt tự nhiên, dễ dàng, không liên quan đến bữa ăn, nôn xong có thể đỡ đau đầu tạm thời.\n3. Táo bón (c): Kéo dài, không kèm chướng bụng và không đáp ứng với thuốc nhuận tràng thông thường.\nKèm theo các dấu hiệu thực thể khi khám: Cố cứng (gáy cứng), dấu hiệu Kernig (+), dấu hiệu Brudzinski (+), vạch màng não (Trousseau) (+), tư thế nằm cò súng quay mặt vào bóng tối.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án d (Tiêu chảy): Sai ở người lớn vì người lớn mắc hội chứng màng não có biểu hiện đặc trưng là táo bón. Phương án d (Tiêu chảy / rối loạn tiêu hóa) sẽ ĐÚNG khi hỏi về triệu chứng hội chứng màng não ở TRẺ NHỎ (đặc biệt là trẻ nhũ nhi dưới 1 tuổi, trẻ thường có nôn trớ, tiêu chảy phân lỏng thay vì táo bón, thóp phồng căng, gáy mềm thay vì gáy cứng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 3):\nCâu hỏi gốc rõ ràng, kiểm tra tam chứng màng não cơ năng kinh điển ở người lớn trong bài Lao màng não. Giữ nguyên đáp án A, B, C (a + b + c)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ người lớn, tam chứng màng não cơ năng kinh điển của Hội chứng màng não gồm 3 triệu chứng: (1) Đau đầu dữ dội, lan tỏa, tăng khi có ánh sáng/tiếng động; (2) Buồn nôn và nôn vọt dễ dàng không liên quan bữa ăn; (3) Táo bón kéo dài không kèm chướng bụng. Do đó 'Tiêu chảy' KHÔNG nằm trong tam chứng màng não kinh điển ở người lớn.\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO D ĐÚNG):\n- A (Đau đầu), B (Buồn nôn/nôn vọt), C (Táo bón): đều là 3 thành phần kinh điển của tam chứng màng não ở người lớn nên không chọn cho câu hỏi NGOẠI TRỪ.\n- Khi nào D (Tiêu chảy) có thể gặp: ở trẻ nhũ nhi/trẻ nhỏ bị viêm màng não, triệu chứng tiêu hóa thường không biểu hiện táo bón điển hình mà có thể gặp nôn trớ, bỏ bú, tiêu chảy kèm thóp phồng."
     },
     {
       "id": "q_38",

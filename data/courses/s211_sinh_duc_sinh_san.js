@@ -422,15 +422,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 5 (Phần I). [Câu 5] Câu 5: Thứ tự hàng rào máu - tinh hoàn?",
+      "q": "Câu 5 (Phần I). [Câu 5] Câu 5: Thứ tự các lớp cấu tạo hàng rào máu - tinh hoàn tính từ lòng mao mạch máu vào trong ống sinh tinh là:",
       "options": [
-        "A. Thành mao mạch máu (tế bào nội mô + màng đáy mao mạch) -> Mô kẽ -> Vỏ xơ (lớp tế bào dạng cơ quanh ống) -> Màng đáy lót ngoài biểu mô tinh -> Phức hợp liên kết (liên kết vòng...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ quanh ống → Màng đáy biểu mô tinh → Phức hợp liên kết giữa các tế bào Sertoli",
+        "B. Thành mao mạch máu → Màng đáy biểu mô tinh → Vỏ xơ quanh ống → Mô kẽ → Phức hợp liên kết tế bào Sertoli",
+        "C. Phức hợp liên kết tế bào Sertoli → Màng đáy biểu mô tinh → Vỏ xơ → Mô kẽ → Thành mao mạch máu",
+        "D. Thành mao mạch máu → Tế bào Leydig → Tinh nguyên bào → Màng đáy biểu mô tinh → Tế bào Sertoli"
       ],
       "correct_idx": 0,
-      "ans": "A. Thành mao mạch máu (tế bào nội mô + màng đáy mao mạch) -> Mô kẽ -> Vỏ xơ (lớp tế bào dạng cơ quanh ống) -> Màng đáy lót ngoài biểu mô tinh -> Phức hợp liên kết (liên kết vòng...",
-      "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo giáo trình Mô phôi học ĐHYHN, hàng rào máu - tinh hoàn ngăn cách dòng máu với khoang trong của biểu mô tinh (nơi chứa các tế bào dòng tinh từ tinh bào I trở đi mang kháng nguyên lạ sau...",
-      "exp": "Theo giáo trình Mô phôi học ĐHYHN, hàng rào máu - tinh hoàn ngăn cách dòng máu với khoang trong của biểu mô tinh (nơi chứa các tế bào dòng tinh từ tinh bào I trở đi mang kháng nguyên lạ sau giảm phân) nhằm bảo vệ tế bào dòng tinh khỏi hệ miễn dịch của chính cơ thể và các chất độc hại. Đi theo chiều từ lòng mao mạch máu vào ống sinh tinh, hàng rào gồm 5 lớp liên tiếp: (1) Thành mao mạch máu (lớp nội mô liên tục và màng đáy mao mạch); (2) Mô liên kết kẽ; (3) Vỏ xơ (mô liên kết và các tế bào dạng cơ quanh ống sinh tinh); (4) Màng đáy lót ngoài biểu mô ống sinh tinh; (5) Phức hợp liên kết bịt (vòng bịt - tight junction) giữa các tế bào Sertoli cạnh nhau. Trong đó, vòng bịt giữa các tế bào Sertoli là hàng rào sinh học quan trọng nhất, chia biểu mô tinh thành ngăn đáy (chứa tinh nguyên bào) và ngăn trong/ngăn gần lòng ống.\n\n• Phân tích các phương án khác:\n- Các phương án nhiễu thường gặp trong đề thi là đảo lộn thứ tự (ví dụ đưa màng đáy ra trước vỏ xơ, hoặc đưa phức hợp liên kết Sertoli ra trước màng đáy) hoặc liệt kê thêm tế bào Leydig / tinh nguyên bào như một lớp màng chắn liên tục.\n- Lưu ý: Nếu câu hỏi đổi chiều thành 'đi từ lòng ống sinh tinh ra mao mạch máu', thứ tự phải đảo ngược hoàn toàn: Liên kết tế bào Sertoli -> Màng đáy -> Vỏ xơ -> Mô kẽ -> Thành mao mạch máu.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D (dạng câu hỏi ôn tập/nhớ lại). Đối chiếu 5 bản K117: Bản docs, Bản (1), Bản (2) đều thống nhất thứ tự: 'Thành mao mạch máu -> mô kẽ -> vỏ xơ -> màng đáy lót ngoài -> phức hợp liên kết các tế bào Sertoli'. Hiệu đính: chuẩn hóa thuật ngữ theo Mô phôi học ĐHYHN (nêu rõ chiều đi từ máu vào lòng ống sinh tinh), giữ nguyên cốt lõi đáp án.\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi đáp án: Thành mao mạch máu -> mô kẽ -> vỏ xơ -> màng đáy lót ngoài -> phức hợp liên kết các tế bào Sertoli."
+      "ans": "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ quanh ống → Màng đáy biểu mô tinh → Phức hợp liên kết giữa các tế bào Sertoli",
+      "hint": "Đi lần lượt từ ngoài thành mao mạch qua mô kẽ, vỏ xơ, màng đáy đến lớp quan trọng nhất là liên kết bịt giữa các tế bào Sertoli.",
+      "exp": "Theo giáo trình Mô phôi học ĐHYHN, hàng rào máu - tinh hoàn ngăn cách dòng máu với khoang gần lòng ống sinh tinh (chứa các tế bào dòng tinh từ tinh bào I trở đi mang kháng nguyên lạ sau giảm phân) nhằm bảo vệ tế bào dòng tinh khỏi hệ miễn dịch. Đi từ lòng mao mạch máu vào trong ống sinh tinh, hàng rào gồm 5 lớp liên tiếp: (1) Thành mao mạch máu (nội mô liên tục + màng đáy mao mạch) → (2) Mô liên kết kẽ → (3) Vỏ xơ (mô liên kết và tế bào dạng cơ quanh ống) → (4) Màng đáy lót ngoài biểu mô ống sinh tinh → (5) Phức hợp liên kết bịt (vòng bịt - tight junction) giữa các tế bào Sertoli cạnh nhau.\n\n• Phân tích các phương án khác:\n- B: Sai thứ tự mô học vì đảo màng đáy biểu mô tinh ra trước vỏ xơ và mô kẽ.\n- C: Sai chiều đề bài yêu cầu (từ máu vào ống sinh tinh); thứ tự C sẽ ĐÚNG nếu đề hỏi chiều đi ngược lại từ lòng ống sinh tinh ra mao mạch máu.\n- D: Sai vì tế bào Leydig (nằm rải rác thành đám trong mô kẽ) và tinh nguyên bào không tạo thành lớp màng ngăn liên tục của hàng rào máu - tinh hoàn."
     },
     {
       "id": "q_6",
@@ -438,15 +440,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 6 (Phần I). [Câu 6] Câu 6: Thứ tự sinh sản, biệt hoá tạo tinh trùng?",
+      "q": "Câu 6 (Phần I). [Câu 6] Câu 6: Thứ tự đúng của quá trình sinh sản và biệt hóa tạo tinh trùng trong thành ống sinh tinh là:",
       "options": [
-        "A. Tinh nguyên bào -> Tinh bào I -> Tinh bào II -> Tiền tinh trùng -> Tinh trùng",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tinh nguyên bào → Tinh bào I → Tinh bào II → Tiền tinh trùng → Tinh trùng",
+        "B. Tinh nguyên bào → Tinh bào I → Tiền tinh trùng → Tinh bào II → Tinh trùng",
+        "C. Tinh nguyên bào → Tiền tinh trùng → Tinh bào I → Tinh bào II → Tinh trùng",
+        "D. Tinh bào I → Tinh nguyên bào → Tinh bào II → Tiền tinh trùng → Tinh trùng"
       ],
       "correct_idx": 0,
-      "ans": "A. Tinh nguyên bào -> Tinh bào I -> Tinh bào II -> Tiền tinh trùng -> Tinh trùng",
+      "ans": "A. Tinh nguyên bào → Tinh bào I → Tinh bào II → Tiền tinh trùng → Tinh trùng",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo Mô phôi học ĐHYHN, quá trình tạo tinh trùng (spermatogenesis) diễn ra liên tục từ tuổi dậy thì trong thành ống sinh tinh, trải qua 3 giai đoạn nối tiếp: (1) Giai đoạn sinh sản (nguyên...",
-      "exp": "Theo Mô phôi học ĐHYHN, quá trình tạo tinh trùng (spermatogenesis) diễn ra liên tục từ tuổi dậy thì trong thành ống sinh tinh, trải qua 3 giai đoạn nối tiếp: (1) Giai đoạn sinh sản (nguyên phân): Tinh nguyên bào A (2n) phân chia tạo tinh nguyên bào B (2n), rồi biệt hóa thành Tinh bào I (2n kép); (2) Giai đoạn giảm phân: Tinh bào I trải qua giảm phân I tạo 2 Tinh bào II (n kép, 23 NST kép); Tinh bào II trải qua giảm phân II rất nhanh tạo 4 Tiền tinh trùng (spermatid, n đơn = 23 NST đơn); (3) Giai đoạn biệt hóa tạo tinh trùng (spermiogenesis): Tiền tinh trùng không phân chia nữa mà biến đổi hình thái (hình thành cực đầu từ bộ Golgi, cô đặc nhân, mọc đuôi từ trung thể, rụng bào tương thừa) để trở thành Tinh trùng trưởng thành (n đơn).\n\n• Phân tích các phương án khác:\n- Các phương án nhiễu thường đảo vị trí giữa 'Tiền tinh trùng' và 'Tinh bào II', hoặc bỏ sót bước 'Tinh bào II' (vì tinh bào II tồn tại rất ngắn nên ít thấy trên tiêu bản mô học, nhưng bắt buộc có trong trình tự sinh học).\n- Lưu ý phân biệt thuật ngữ: 'Quá trình tạo tinh trùng' (spermatogenesis) tính từ Tinh nguyên bào đến Tinh trùng; còn 'Quá trình biệt hóa tinh trùng' (spermiogenesis) chỉ tính riêng chặng cuối từ Tiền tinh trùng thành Tinh trùng.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D. Đối chiếu 5 bản K117: Bản docs, Bản (1), Bản (2) đều thống nhất đáp án: 'Tinh nguyên bào -> Tinh bào 1 -> Tinh bào 2 -> Tiền tinh trùng -> Tinh trùng'. Giữ nguyên đáp án chuẩn theo Mô phôi học & Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi: Tinh nguyên bào -> Tinh bào 1 -> Tinh bào 2 -> Tiền tinh trùng -> Tinh trùng."
+      "exp": "Theo Mô phôi học ĐHYHN, quá trình tạo tinh trùng (spermatogenesis) diễn ra theo đúng trình tự từ sát màng đáy hướng vào lòng ống sinh tinh: Tinh nguyên bào (2n, nguyên phân) → Tinh bào I (2n kép, giảm phân I) → Tinh bào II (n kép, giảm phân II rất nhanh) → Tiền tinh trùng / tinh tử (n đơn, không phân chia nữa mà biệt hóa hình thái tạo cực đầu, cô đặc nhân, mọc đuôi) → Tinh trùng trưởng thành (n đơn).\n\n• Phân tích các phương án khác:\n- B: Sai vì đảo Tiền tinh trùng lên trước Tinh bào II (tiền tinh trùng là sản phẩm sau khi Tinh bào II hoàn tất giảm phân II).\n- C: Sai vì Tiền tinh trùng là giai đoạn đơn bội n đơn sau giảm phân, không thể xuất hiện trước Tinh bào I (2n kép).\n- D: Sai vì Tinh nguyên bào là tế bào gốc đầu dòng nằm sát màng đáy, tạo ra Tinh bào I chứ không phải ngược lại."
     },
     {
       "id": "q_7",
@@ -454,15 +458,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 7 (Phần I). [Câu 7] Câu 7: Noãn nguyên bào có bộ NST?",
+      "q": "Câu 7 (Phần I). [Câu 7] Câu 7: Noãn nguyên bào (oogonium) mang bộ nhiễm sắc thể nào sau đây?",
       "options": [
-        "A. 46, XX (bộ NST lưỡng bội 2n đơn)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 46, XX (2n đơn)",
+        "B. 46, XY (2n đơn)",
+        "C. 23, X (n kép)",
+        "D. 23, X (n đơn)"
       ],
       "correct_idx": 0,
-      "ans": "A. 46, XX (bộ NST lưỡng bội 2n đơn)",
+      "ans": "A. 46, XX (2n đơn)",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo Mô phôi học và Di truyền y học ĐHYHN, noãn nguyên bào (oogonium) có nguồn gốc từ các tế bào sinh dục nguyên thủy di cư vào tuyến sinh dục phôi nữ, tiến hành nguyên phân mạnh mẽ trong...",
-      "exp": "Theo Mô phôi học và Di truyền y học ĐHYHN, noãn nguyên bào (oogonium) có nguồn gốc từ các tế bào sinh dục nguyên thủy di cư vào tuyến sinh dục phôi nữ, tiến hành nguyên phân mạnh mẽ trong thời kỳ bào thai nên mang bộ nhiễm sắc thể lưỡng bội bình thường của giới nữ là 46, XX (2n đơn). Sau khi nhân đôi ADN để bước vào kỳ đầu giảm phân I, noãn nguyên bào trở thành noãn bào I (vẫn là 46, XX nhưng ở trạng thái 2n kép).\n\n• Phân tích các phương án khác:\n- 46, XY: Sai vì đây là bộ NST của tinh nguyên bào / tinh bào I ở nam giới.\n- 23, X (kép - n kép): Sai với noãn nguyên bào; đây là bộ NST của NOÃN BÀO II (hình thành ngay trước khi phóng noãn sau khi kết thúc giảm phân I) và cực cầu I.\n- 23, X (đơn - n đơn): Sai với noãn nguyên bào; đây là bộ NST của NOÃN CHÍN (chỉ hình thành sau khi noãn bào II được tinh trùng xâm nhập kích thích hoàn tất giảm phân II) và cực cầu II.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D. Đối chiếu 5 bản K117: Bản docs, Bản (1), Bản (2) đều ghi đáp án '46, XX' (Bản 1 & 2 có ghi chú thêm bộ NST của noãn bào 1, noãn bào 2, noãn chín). Giữ nguyên đáp án chuẩn 46, XX (2n đơn).\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi: 46XX."
+      "exp": "Theo Mô phôi học và Di truyền y học ĐHYHN, noãn nguyên bào (oogonium) có nguồn gốc từ tế bào sinh dục nguyên thủy di cư vào tuyến sinh dục phôi nữ, tiến hành nguyên phân mạnh trong thời kỳ bào thai nên mang bộ NST lưỡng bội bình thường của giới nữ là 46, XX (2n đơn). Khi nhân đôi ADN bước vào kỳ đầu giảm phân I, nó trở thành noãn bào I (46, XX - 2n kép).\n\n• Phân tích các phương án khác:\n- B. 46, XY: Sai vì là bộ NST của tinh nguyên bào ở nam giới. Sẽ đúng nếu đề hỏi bộ NST của tinh nguyên bào.\n- C. 23, X (n kép): Sai với noãn nguyên bào. Đây là bộ NST của NOÃN BÀO II (và cực cầu I) sau khi kết thúc giảm phân I ngay trước phóng noãn. Sẽ đúng nếu đề hỏi bộ NST của noãn bào II.\n- D. 23, X (n đơn): Sai với noãn nguyên bào. Đây là bộ NST của NOÃN CHÍN (và cực cầu II) chỉ hoàn tất sau khi tinh trùng xâm nhập kích thích kết thúc giảm phân II. Sẽ đúng nếu đề hỏi bộ NST của noãn chín."
     },
     {
       "id": "q_8",
@@ -490,15 +496,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 9 (Phần I). [Câu 9] Câu 9: Nguồn gốc dây sinh dục nguyên phát:",
+      "q": "Câu 9 (Phần I). [Câu 9] Câu 9: Nguồn gốc hình thành dây sinh dục nguyên phát ở phôi thai là:",
       "options": [
-        "A. Do các tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) tăng sinh và xâm nhập vào trung mô dưới sự cảm ứng của các tế bào sinh dục nguyên thủy (gồm tế bào biểu mô mào sinh...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) tăng sinh dưới sự cảm ứng của các tế bào sinh dục nguyên thủy",
+        "B. Tế bào trung mô của mào sinh dục biệt hóa độc lập không cần tế bào sinh dục nguyên thủy",
+        "C. Các ống trung thận (ống Wolff) tiến vào vùng vỏ của mào sinh dục",
+        "D. Các tế bào nội bì thành túi noãn hoàng đơn thuần tự tạo thành dây đặc"
       ],
       "correct_idx": 0,
-      "ans": "A. Do các tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) tăng sinh và xâm nhập vào trung mô dưới sự cảm ứng của các tế bào sinh dục nguyên thủy (gồm tế bào biểu mô mào sinh...",
+      "ans": "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) tăng sinh dưới sự cảm ứng của các tế bào sinh dục nguyên thủy",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo Phôi thai học ĐHYHN (bài Phát triển hệ sinh dục), vào tuần thứ 6 của phôi thai, các tế bào sinh dục nguyên thủy (PGCs - nguồn gốc từ nội bì thành túi noãn hoàng) di cư dọc theo mạc treo...",
-      "exp": "Theo Phôi thai học ĐHYHN (bài Phát triển hệ sinh dục), vào tuần thứ 6 của phôi thai, các tế bào sinh dục nguyên thủy (PGCs - nguồn gốc từ nội bì thành túi noãn hoàng) di cư dọc theo mạc treo ruột sau đến định cư tại mào sinh dục. Chính sự có mặt của các tế bào sinh dục nguyên thủy này tạo tín hiệu cảm ứng làm lớp tế bào biểu mô khoang cơ thể phủ trên mặt mào sinh dục (biểu mô mầm) tăng sinh mạnh, xâm nhập sâu xuống lớp trung mô bên dưới tạo thành các dải tế bào không đều gọi là DÂY SINH DỤC NGUYÊN PHÁT (chứa cả tế bào biểu mô mào sinh dục và tế bào sinh dục nguyên thủy). Về sau, ở phôi nam dây này phát triển thành dây tinh hoàn (ống sinh tinh); ở phôi nữ dây nguyên phát thoái hóa và được thay thế bởi dây sinh dục thứ phát (dây vỏ).\n\n• Phân tích các phương án khác:\n- Nếu chỉ chọn 'Tế bào biểu mô mào sinh dục' đơn độc hoặc 'Tế bào sinh dục nguyên thủy' đơn độc đều chưa đầy đủ (nếu thiếu tế bào sinh dục nguyên thủy đến cảm ứng thì tuyến sinh dục sẽ không phát triển).\n- Nếu hỏi nguồn gốc của 'Tế bào sinh dục nguyên thủy' -> Đáp án phải là: thành túi noãn hoàng (gần niệu nang).\n- Nếu hỏi nguồn gốc của 'Tế bào Leydig' -> Đáp án phải là: trung mô của mào sinh dục (không phải từ dây sinh dục nguyên phát).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D. Đối chiếu 5 bản K117: Bản (2) ghi 'Các tế bào sinh dục nguyên thủy cảm ứng lên tế bào biểu mô mào sinh dục hình thành dây sinh dục nguyên phát'. Đối chiếu thêm bản SVTN và Đội Máu: đáp án trắc nghiệm là 'Tế bào biểu mô mào sinh dục (tế bào mầm của ống sinh tinh) và tế bào sinh dục nguyên thủy'. Hiệu đính: trình bày chuẩn xác theo giáo trình Phôi thai học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản (2) ghi: Các tế bào sinh dục nguyên thủy cảm ứng lên tế bào biểu mô mào sinh dục hình thành dây sinh dục nguyên phát."
+      "exp": "Theo Phôi thai học ĐHYHN (bài Phát triển hệ sinh dục), vào tuần thứ 6 của phôi thai, các tế bào sinh dục nguyên thủy (PGCs — xuất phát từ thành túi noãn hoàng) di cư tới mào sinh dục và cảm ứng lên lớp tế bào biểu mô khoang cơ thể phủ mặt mào sinh dục tăng sinh mạnh, xâm nhập vào lớp trung mô bên dưới tạo thành các DÂY SINH DỤC NGUYÊN PHÁT (chứa cả tế bào biểu mô mào sinh dục và tế bào sinh dục nguyên thủy).\n\n• Phân tích các phương án khác:\n- B. Tế bào trung mô của mào sinh dục: Sai với dây sinh dục nguyên phát. Trung mô mào sinh dục là nguồn gốc tạo nên TẾ BÀO LEYDIG (tế bào kẽ tiết testosterone ở nam) và mô đệm tuyến sinh dục. Sẽ đúng nếu đề hỏi nguồn gốc tế bào Leydig.\n- C. Các ống trung thận (ống Wolff): Sai. Ống trung thận phát triển thành đường dẫn tinh (ống mào tinh, ống dẫn tinh, túi tinh) ở phôi nam, không tạo dây sinh dục nguyên phát.\n- D. Tế bào nội bì thành túi noãn hoàng đơn thuần: Sai vì thiếu tế bào biểu mô khoang cơ thể của mào sinh dục (thành túi noãn hoàng chỉ là nơi xuất phát ban đầu của các tế bào sinh dục nguyên thủy)."
     },
     {
       "id": "q_10",
@@ -532,10 +540,10 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
         "B. Duy trì các đặc tính sinh dục nam thứ phát",
         "C. Tăng tổng hợp xương",
         "D. Giọng nói trầm hơn",
-        "E. [Hiệu đính ĐHYHN] Cả 4 phương án A, B, C, D đều ĐÚNG"
+        "E. Cả 4 phương án A, B, C, D đều đúng (không có đáp án ngoại trừ)"
       ],
       "correct_idx": 4,
-      "ans": "E. [Hiệu đính ĐHYHN] Cả 4 phương án A, B, C, D đều ĐÚNG",
+      "ans": "E. Cả 4 phương án A, B, C, D đều đúng (không có đáp án ngoại trừ)",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý sinh dục nam), Testosteron (chủ yếu do tế bào Leydig tinh hoàn bài tiết) có đầy đủ cả 4 tác dụng nêu trên: - A đúng: Kích thích phát triển cơ...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN (bài Sinh lý sinh dục nam), Testosteron (chủ yếu do tế bào Leydig tinh hoàn bài tiết) có đầy đủ cả 4 tác dụng nêu trên:\n- A đúng: Kích thích phát triển cơ quan sinh dục nam nguyên phát và thứ phát (tăng kích thước dương vật, bìu, tinh hoàn, tuyến tiền liệt, túi tinh).\n- B đúng: Làm xuất hiện từ tuổi dậy thì và duy trì suốt đời các đặc tính sinh dục nam thứ phát (phân bố lông kiểu nam, phát triển khối cơ, tâm sinh lý nam).\n- C đúng: Tăng tổng hợp khung protein của xương, tăng lắng đọng muối calci làm xương dày và chắc hơn, thúc đẩy phát triển chiều dài xương ở tuổi dậy thì và sau đó gây cốt hóa sụn liên hợp ở đầu xương dài.\n- D đúng: Làm phì đại niêm mạc thanh quản, mở rộng thanh quản và dày dây thanh âm nên giọng nói trở nên trầm hơn.\n\n• Phân tích các phương án khác:\n- Bản (1) chọn D (Giọng nói trầm hơn) là sai vì đây là tác dụng kinh điển của Testosteron lên thanh quản.\n- Bản (2) chọn A (Phát triển dương vật) là sai vì Testosteron và dạng hoạt động mạnh DHT (dihydrotestosteron) trực tiếp làm tăng kích thước dương vật ở tuổi dậy thì.\n- Các phương án SẼ ĐÚNG cho câu hỏi 'Tác dụng của testosteron, TRỪ?' trong ngân hàng đề ĐHYHN gồm: 'Giảm số lượng hồng cầu' (thực tế Testosteron kích thích thận tiết erythropoietin làm TĂNG hồng cầu), 'Giảm chuyển hóa cơ sở' (thực tế TĂNG chuyển hóa cơ sở 5–10%), 'Làm giảm khối cơ' (thực tế tăng đồng hóa protein, tăng khối cơ), hoặc 'Tăng lắng đọng mỡ dưới da kiểu nữ' (tác dụng của Estrogen).\n\n• Ghi chú hiệu đính:\nĐỀ GỐC BỊ LỖI CHÉP THIẾU PHƯƠNG ÁN SAI! Cả 4 phương án A, B, C, D trong đề đều là tác dụng ĐÚNG của Testosteron theo Sinh lý học ĐHYHN. Đối chiếu 5 bản K117: Bản (1) tô D, Bản (2) tô A đều sai; bản SVTN và Đội Máu cũng ghi chú 'Đúng hết / Không có đáp án'. Hiệu đính: giữ nguyên phân tích cả 4 ý A, B, C, D đều đúng, bổ sung phương án sai điển hình để hoàn thiện câu hỏi (ví dụ: 'E. Giảm tổng hợp protein / Giảm tạo hồng cầu / Ức chế cốt hóa sụn liên hợp').\n\n• Ghi chú tài liệu gốc: Bản (1) tô D (Giọng nói trầm hơn); Bản (2) tô A (Phát triển dương vật).",
       "is_trap": true,
@@ -619,15 +627,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Sinh lý Sinh dục - Nội tiết",
-      "q": "Câu 16 (Phần I). [Câu 16] Câu 16: Hormon nào có tác dụng tới hoạt động của tuyến vú?",
+      "q": "Câu 16 (Phần I). [Câu 16] Câu 16: Hormon nào sau đây có tác dụng chính kích thích tuyến vú tổng hợp và bài tiết sữa sau sinh?",
       "options": [
-        "A. Prolactin (kích thích bài tiết sữa; lưu ý Oxytocin giúp bài xuất sữa, Estrogen và Progesteron giúp phát triển cấu trúc tuyến vú)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Prolactin",
+        "B. Estrogen",
+        "C. Testosteron",
+        "D. LH (Luteinizing Hormone)"
       ],
       "correct_idx": 0,
-      "ans": "A. Prolactin (kích thích bài tiết sữa; lưu ý Oxytocin giúp bài xuất sữa, Estrogen và Progesteron giúp phát triển cấu trúc tuyến vú)",
+      "ans": "A. Prolactin",
       "hint": "Gợi ý (Sinh lý Sinh dục - Nội tiết): Theo Sinh lý học ĐHYHN, Prolactin (do tế bào hướng sữa của thùy trước tuyến yên bài tiết) là hormon chính điều hòa hoạt động chức năng của tuyến vú, trực tiếp kích thích các tế bào biểu mô...",
-      "exp": "Theo Sinh lý học ĐHYHN, Prolactin (do tế bào hướng sữa của thùy trước tuyến yên bài tiết) là hormon chính điều hòa hoạt động chức năng của tuyến vú, trực tiếp kích thích các tế bào biểu mô nang tuyến vú tổng hợp và BÀI TIẾT sữa (tạo sữa) sau sinh khi nồng độ Estrogen và Progesteron của bánh rau giảm đột ngột.\n\n• Phân tích các phương án khác:\n- Oxytocin (thùy sau tuyến yên): Không tạo sữa mà kích thích co bóp các tế bào cơ-biểu mô quanh nang tuyến vú để đẩy sữa ra ngoài (BÀI XUẤT sữa / phản xạ xuống sữa). Sẽ là đáp án đúng nếu câu hỏi là 'Hormon có tác dụng bài xuất sữa'.\n- Estrogen: Chủ yếu kích thích phát triển hệ thống ỐNG tuyến vú, mô đệm và lắng đọng mỡ ở tuyến vú (nhưng nồng độ cao trong thai kỳ lại ức chế tác dụng tạo sữa của Prolactin).\n- Progesteron: Chủ yếu kích thích phát triển các THÙY và NANG tuyến vú thành tế bào chế tiết (nhưng cũng ức chế bài tiết sữa trong thai kỳ).\n- Testosteron / FSH / LH: Không có tác dụng kích thích hoạt động tiết sữa của tuyến vú.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D. Đối chiếu 5 bản K117: Bản docs và Bản (1) ghi 'Prolactin'; Bản (2) bổ sung 'Prolactin hoặc Oxytocin'. Đối chiếu bản SVTN (Câu 6) và Đội Máu (Câu 43): 4 phương án gốc là A. Estrogen / B. Testosteron / C. Progesteron / D. Prolactin (hoặc Prolactin, FSH, LH, Testosteron) -> đáp án chốt là Prolactin. Hiệu đính: chuẩn hóa đáp án là Prolactin và phân tích đầy đủ vai trò của các hormon liên quan tuyến vú.\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi: Prolactin (Bản 2 thêm Oxytocin)."
+      "exp": "Theo Sinh lý học ĐHYHN, Prolactin (do tế bào hướng sữa thùy trước tuyến yên bài tiết) là hormon chính kích thích tế bào biểu mô nang tuyến vú tổng hợp và BÀI TIẾT sữa (tạo sữa) sau sinh khi nồng độ Estrogen và Progesteron của bánh rau sụt giảm đột ngột.\n\n• Phân tích các phương án khác:\n- B. Estrogen: Sai với tác dụng bài tiết sữa. Estrogen kích thích phát triển hệ thống ỐNG tuyến vú và lắng đọng mỡ, nhưng ở nồng độ cao trong thai kỳ lại ỨC CHẾ tác dụng tạo sữa của Prolactin. Sẽ đúng nếu đề hỏi hormon phát triển hệ thống ống tuyến vú.\n- C. Testosteron: Sai vì là hormon sinh dục nam, không kích thích tạo sữa ở tuyến vú.\n- D. LH: Sai vì LH kích thích phóng noãn, tạo hoàng thể (nữ) và kích thích tế bào Leydig tiết testosteron (nam), không tác động trực tiếp gây tiết sữa tại tuyến vú. (Lưu ý thêm: Oxytocin từ thùy sau tuyến yên gây BÀI XUẤT sữa bằng cách co tế bào cơ-biểu mô nang tuyến vú)."
     },
     {
       "id": "q_17",
@@ -909,15 +919,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 32 (Phần I). [Câu 32] Câu 32: Đặc điểm vi thể gai rau của chửa trứng toàn phần? Tất cả lông rau bị phù và …",
+      "q": "Câu 32 (Phần I). [Câu 32] Câu 32: Đặc điểm vi thể điển hình của gai rau (lông rau) trong chửa trứng toàn phần là:",
       "options": [
-        "A. Tất cả (toàn bộ) lông rau bị phù nước (thoái hóa nước), không có mạch máu trung tâm, kèm tăng sản mạnh và không điển hình các nguyên bào nuôi (đơn bào nuôi và hợp bào nuôi)...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tất cả các lông rau đều phù nước thoái hóa, không có mạch máu trung tâm, tăng sản mạnh nguyên bào nuôi lan tỏa và không có phôi thai",
+        "B. Một số lông rau phù nước xen kẽ lông rau bình thường, còn mạch máu chứa hồng cầu có nhân của thai",
+        "C. Các lông rau phù nước xâm nhập sâu vào lớp cơ tử cung và mạch máu cơ tử cung",
+        "D. Không còn cấu trúc lông rau, chỉ có đám đơn bào nuôi và hợp bào nuôi ác tính kèm hoại tử xuất huyết rộng"
       ],
       "correct_idx": 0,
-      "ans": "A. Tất cả (toàn bộ) lông rau bị phù nước (thoái hóa nước), không có mạch máu trung tâm, kèm tăng sản mạnh và không điển hình các nguyên bào nuôi (đơn bào nuôi và hợp bào nuôi)...",
+      "ans": "A. Tất cả các lông rau đều phù nước thoái hóa, không có mạch máu trung tâm, tăng sản mạnh nguyên bào nuôi lan tỏa và không có phôi thai",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Giải phẫu bệnh ĐHYHN (bài Bệnh lý nguyên bào nuôi), hình ảnh vi thể đặc trưng của CHỬA TRỨNG TOÀN PHẦN (complete hydatidiform mole) gồm 3 tiêu chuẩn vàng: (1) TOÀN BỘ (tất cả)...",
-      "exp": "Theo giáo trình Giải phẫu bệnh ĐHYHN (bài Bệnh lý nguyên bào nuôi), hình ảnh vi thể đặc trưng của CHỬA TRỨNG TOÀN PHẦN (complete hydatidiform mole) gồm 3 tiêu chuẩn vàng: (1) TOÀN BỘ (tất cả) các lông rau bị phù nước/thoái hóa nước mạnh, trương to thành các bọc dịch (tạo các bể dịch trung tâm) và không có mạch máu (hoặc mạch máu tiêu biến hoàn toàn); (2) Tăng sản mạnh mẽ, lan tỏa quanh toàn bộ chu vi lông rau của cả đơn bào nuôi và hợp bào nuôi, có thể có nhân dị dạng nhẹ đến vừa; (3) Không tìm thấy phôi thai, màng ối hay hồng cầu có nhân của thai nhi.\n\n• Phân tích các phương án khác:\n- 'Một số lông rau bị phù nước xen kẽ lông rau bình thường, còn mạch máu có hồng cầu có nhân của thai, tăng sản nguyên bào nuôi khu trú nhẹ': Đây là đặc điểm của CHỬA TRỨNG BÁN PHẦN (partial mole), không phải toàn phần.\n- 'Các lông rau phù nước xâm nhập sâu vào lớp cơ tử cung hoặc mạch máu tử cung': Đây là đặc điểm của CHỬA TRỨNG XÂM NHẬP (invasive mole).\n- 'Không còn cấu trúc lông rau, chỉ thấy đám đơn bào nuôi và hợp bào nuôi ác tính xâm nhập, hoại tử xuất huyết rộng': Đây là đặc điểm của UNG THƯ NGUYÊN BÀO NUÔI (choriocarcinoma).\n\n• Ghi chú hiệu đính:\nĐề gốc là câu hỏi khuyết ('Tất cả lông rau bị phù và ...'), thiếu các phương án trắc nghiệm. Đối chiếu bản Đội Máu (Câu 54) và ĐMPH (Câu 9): đáp án là 'Tất cả gai rau phù và thoái hóa'. Hiệu đính: bổ sung đầy đủ đặc điểm vi thể kinh điển của chửa trứng toàn phần theo Giải phẫu bệnh ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi: Tất cả lông rau bị phù và ..."
+      "exp": "Theo Giải phẫu bệnh ĐHYHN, chửa trứng toàn phần (complete hydatidiform mole) có 3 tiêu chuẩn vi thể kinh điển: (1) TOÀN BỘ (tất cả) lông rau đều phù nước thoái hóa mạnh tạo bể dịch trung tâm và không có mạch máu; (2) Tăng sản mạnh mẽ, lan tỏa quanh toàn bộ chu vi lông rau của cả đơn bào nuôi và hợp bào nuôi; (3) Không có phôi thai, màng ối hay hồng cầu có nhân của thai.\n\n• Phân tích các phương án khác:\n- B. Một số lông rau phù nước xen kẽ lông rau bình thường, còn mạch máu có hồng cầu thai: Sai với toàn phần; đây là đặc điểm của CHỬA TRỨNG BÁN PHẦN (partial mole, bộ NST tam bội 69). Sẽ đúng nếu đề hỏi chửa trứng bán phần.\n- C. Lông rau phù nước xâm nhập sâu vào lớp cơ tử cung: Sai với chửa trứng toàn phần không xâm nhập; đây là đặc điểm của CHỬA TRỨNG XÂM NHẬP (invasive mole). Sẽ đúng nếu đề hỏi chửa trứng xâm nhập.\n- D. Không còn cấu trúc lông rau, chỉ có đơn bào nuôi và hợp bào nuôi ác tính: Sai; đây là tiêu chuẩn vàng của UNG THƯ NGUYÊN BÀO NUÔI (choriocarcinoma). Sẽ đúng nếu đề hỏi ung thư nguyên bào nuôi."
     },
     {
       "id": "q_33",
@@ -925,15 +937,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 33 (Phần I). [Câu 33] Câu 33: Theo dõi tình trạng sau nạo trứng?\nA. Định lượng hCG",
+      "q": "Câu 33 (Phần I). [Câu 33] Câu 33: Xét nghiệm quan trọng và nhạy nhất để theo dõi tình trạng bệnh nhân sau hút nạo chửa trứng là:",
       "options": [
-        "A. Định lượng β-hCG",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Định lượng β-hCG huyết thanh định kỳ",
+        "B. Siêu âm ổ bụng - tiểu khung đơn thuần",
+        "C. Chụp cộng hưởng từ (MRI) tiểu khung định kỳ hàng tuần",
+        "D. Định lượng Estrogen và Progesterone huyết thanh"
       ],
       "correct_idx": 0,
-      "ans": "A. Định lượng β-hCG",
+      "ans": "A. Định lượng β-hCG huyết thanh định kỳ",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Sản phụ khoa ĐHYHN, sau khi hút nạo buồng tử cung điều trị chửa trứng, bệnh nhân có nguy cơ tiến triển thành bệnh nguyên bào nuôi tồn tại hoặc ung thư nguyên bào nuôi (~15–20% ở chửa...",
-      "exp": "Theo Sản phụ khoa ĐHYHN, sau khi hút nạo buồng tử cung điều trị chửa trứng, bệnh nhân có nguy cơ tiến triển thành bệnh nguyên bào nuôi tồn tại hoặc ung thư nguyên bào nuôi (~15–20% ở chửa trứng toàn phần). Do các nguyên bào nuôi bài tiết đặc hiệu β-hCG, phương pháp theo dõi QUAN TRỌNG NHẤT và nhạy nhất là ĐỊNH LƯỢNG β-hCG HUYẾT THANH định kỳ (mỗi 1–2 tuần cho đến khi âm tính 3 lần liên tiếp, sau đó mỗi tháng 1 lần trong ít nhất 6–12 tháng). Nếu β-hCG không giảm, bình nguyên hoặc tăng trở lại là tiêu chuẩn chẩn đoán u nguyên bào nuôi sau chửa trứng để chỉ định hóa trị kịp thời.\n\n• Phân tích các phương án khác:\n- B (bổ sung). Siêu âm: Chỉ có vai trò hỗ trợ đánh giá xem còn sót tổ chức trong buồng tử cung, kích thước tử cung co hồi và theo dõi nang hoàng tuyến buồng trứng thoái triển, không thể thay thế β-hCG trong phát hiện sớm u nguyên bào nuôi.\n- C (bổ sung). MRI / X-quang phổi: Chỉ chỉ định khi nghi ngờ chửa trứng xâm nhập cơ tử cung hoặc tầm soát di căn xa (phổi, não) khi β-hCG tăng bất thường.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án nhiễu B, C, D (đối chiếu bản Đội Máu có thêm B. Siêu âm, C. MRI). Đối chiếu 5 bản K117: Bản (1) và Bản (2) đều thống nhất chọn A (Định lượng hCG). Giữ nguyên đáp án A.\n\n• Ghi chú tài liệu gốc: Bản (1) & (2) tô A (Định lượng hCG)."
+      "exp": "Theo Sản phụ khoa ĐHYHN, sau hút nạo chửa trứng bệnh nhân có nguy cơ tiến triển thành u nguyên bào nuôi sau chửa trứng (~15–20% ở chửa trứng toàn phần). Do tế bào nuôi tiết đặc hiệu β-hCG, ĐỊNH LƯỢNG β-hCG HUYẾT THANH định kỳ (mỗi 1–2 tuần tới khi âm tính 3 lần liên tiếp, sau đó hàng tháng ít nhất 6–12 tháng) là phương pháp theo dõi quan trọng và nhạy nhất giúp phát hiện sớm bệnh tồn tại/tiến triển ác tính.\n\n• Phân tích các phương án khác:\n- B. Siêu âm đơn thuần: Sai vì chỉ hỗ trợ kiểm tra sạch buồng tử cung, sự co hồi tử cung và thoái triển nang hoàng tuyến, không nhạy bằng β-hCG để phát hiện sớm u nguyên bào nuôi.\n- C. Chụp MRI tiểu khung hàng tuần: Sai vì tốn kém, không cần thiết thường quy; chỉ chỉ định MRI/CT/X-quang phổi khi β-hCG bình nguyên hoặc tăng trở lại để đánh giá xâm lấn cơ tử cung và di căn xa.\n- D. Định lượng Estrogen và Progesterone: Sai vì không phải chất chỉ điểm đặc hiệu của tế bào nguyên bào nuôi."
     },
     {
       "id": "q_34",
@@ -1020,15 +1034,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 38 (Phần I). [Câu 38] Câu 38: Biện pháp tránh thai nào có thể ngăn ngừa các bệnh lây nhiễm qua đường tình\ndục? Bao cao su",
+      "q": "Câu 38 (Phần I). [Câu 38] Câu 38: Biện pháp tránh thai nào sau đây vừa có tác dụng tránh thai vừa giúp phòng ngừa các bệnh lây truyền qua đường tình dục (STIs)?",
       "options": [
-        "A. Bao cao su (bao cao su nam hoặc bao cao su nữ)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bao cao su (nam hoặc nữ)",
+        "B. Viên thuốc tránh thai kết hợp hằng ngày",
+        "C. Dụng cụ tử cung (vòng tránh thai)",
+        "D. Triệt sản (thắt ống dẫn trứng / ống dẫn tinh)"
       ],
       "correct_idx": 0,
-      "ans": "A. Bao cao su (bao cao su nam hoặc bao cao su nữ)",
+      "ans": "A. Bao cao su (nam hoặc nữ)",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Sản phụ khoa ĐHYHN, bao cao su là biện pháp tránh thai DUY NHẤT có tác dụng bảo vệ kép: vừa ngăn tinh trùng đi vào đường sinh dục nữ để tránh thai, vừa tạo hàng rào vật lý...",
-      "exp": "Theo Sản phụ khoa ĐHYHN, bao cao su là biện pháp tránh thai DUY NHẤT có tác dụng bảo vệ kép: vừa ngăn tinh trùng đi vào đường sinh dục nữ để tránh thai, vừa tạo hàng rào vật lý (latex/polyurethane) ngăn tiếp xúc trực tiếp giữa niêm mạc và dịch tiết sinh dục hai bên, từ đó phòng ngừa hiệu quả các bệnh lây truyền qua đường tình dục (STIs) như HIV, lậu, Chlamydia, giang mai, viêm gan B, HPV...\n\n• Phân tích các phương án khác:\n- Thuốc tránh thai kết hợp / thuốc chỉ có progestin / thuốc cấy / thuốc tiêm: Chỉ ngăn phóng noãn và làm đặc dịch nhầy cổ tử cung, hoàn toàn KHÔNG ngăn được sự lây truyền vi khuẩn, virus qua đường tình dục.\n- Dụng cụ tử cung (DCTC): Không phòng được STIs; thậm chí nếu đặt khi đang có viêm nhiễm cổ tử cung/STIs còn làm tăng nguy cơ viêm tiểu khung (PID).\n- Xuất tinh ngoài âm đạo / Tính ngày phóng noãn / Triệt sản: Không tạo hàng rào tiếp xúc nên hoàn toàn không phòng được STIs.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu các phương án trắc nghiệm A, B, C, D. Đối chiếu 5 bản K117: Bản docs, Bản (1), Bản (2) (cũng như ĐMPH, Đội Máu) đều thống nhất đáp án là 'Bao cao su'. Giữ nguyên đáp án.\n\n• Ghi chú tài liệu gốc: Bản docs/1/2 ghi: Bao cao su."
+      "exp": "Theo Sản phụ khoa ĐHYHN, BAO CAO SU là biện pháp tránh thai duy nhất có tác dụng bảo vệ kép: vừa ngăn tinh trùng gặp noãn để tránh thai, vừa tạo hàng rào cơ học (latex/polyurethane) ngăn tiếp xúc trực tiếp giữa niêm mạc và dịch tiết sinh dục, từ đó phòng ngừa hiệu quả HIV và các bệnh lây truyền qua đường tình dục (lậu, Chlamydia, giang mai, viêm gan B, HPV).\n\n• Phân tích các phương án khác:\n- B. Viên thuốc tránh thai kết hợp: Sai vì chỉ ức chế phóng noãn và làm đặc chất nhầy cổ tử cung, hoàn toàn không ngăn được vi khuẩn/virus lây qua quan hệ tình dục.\n- C. Dụng cụ tử cung: Sai vì không phòng được STIs (thậm chí đặt khi đang có viêm nhiễm sinh dục còn làm tăng nguy cơ viêm tiểu khung).\n- D. Triệt sản: Sai vì chỉ ngăn đường đi của giao tử (tinh trùng/noãn), không tạo màng chắn ngăn tiếp xúc dịch sinh dục nên không phòng được STIs."
     },
     {
       "id": "q_39",
@@ -1038,13 +1054,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Dược lý & Biện pháp tránh thai",
       "q": "Câu 39 (Phần I). [Câu 39] Câu 39: Nhược điểm của dùng bao cao su là?",
       "options": [
-        "A. Giảm khoái cảm",
-        "B. Cần nơi cung cấp, giá thành cao"
+        "A. Giảm cảm giác / giảm khoái cảm tình dục",
+        "B. Cần cơ sở y tế cung cấp, giá thành cao",
+        "C. Gây rối loạn kinh nguyệt và tăng cân do nội tiết",
+        "D. Làm tăng nguy cơ mang thai ngoài tử cung và viêm tiểu khung"
       ],
       "correct_idx": 0,
-      "ans": "A. Giảm khoái cảm",
+      "ans": "A. Giảm cảm giác / giảm khoái cảm tình dục",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo giáo trình Sản phụ khoa ĐHYHN (bài Các biện pháp tránh thai), nhược điểm thường gặp của bao cao su là: làm giảm cảm giác/giảm khoái cảm tình dục ở một số cặp đôi, phải chuẩn bị và đeo...",
-      "exp": "Theo giáo trình Sản phụ khoa ĐHYHN (bài Các biện pháp tránh thai), nhược điểm thường gặp của bao cao su là: làm giảm cảm giác/giảm khoái cảm tình dục ở một số cặp đôi, phải chuẩn bị và đeo đúng cách trong mỗi lần giao hợp (làm gián đoạn cuộc yêu), phụ thuộc vào sự hợp tác của bạn tình nam, có thể bị tuột/rách nếu dùng sai kỹ thuật và có thể gây dị ứng với chất liệu latex.\n\n• Phân tích các phương án khác:\n- B. Cần nơi cung cấp, giá thành cao: Sai hoàn toàn (Bản 2 tô nhầm). Ngược lại, 'giá thành rẻ, dễ tìm mua ở mọi hiệu thuốc/cửa hàng, không cần nhân viên y tế thực hiện' chính là ƯU ĐIỂM nổi bật của bao cao su. Nhược điểm 'cần cơ sở y tế cung cấp/thực hiện, chi phí ban đầu cao hơn' đúng với que cấy tránh thai hoặc DCTC nội tiết (LNG-IUS).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ có 2 phương án A và B (khuyết C, D). Đối chiếu 5 bản K117 có mâu thuẫn: Bản (1) (cũng như Đội Máu) chọn A (Giảm khoái cảm); Bản (2) tô nhầm B (Cần nơi cung cấp, giá thành cao). Thực tế bao cao su có ưu điểm là giá thành rẻ, dễ tìm mua -> bác bỏ đáp án B của Bản (2) và chốt chuẩn đáp án A.\n\n• Ghi chú tài liệu gốc: Bản (1) tô A (Giảm khoái cảm); Bản (2) tô B (Cần nơi cung cấp, giá thành cao).",
+      "exp": "Theo giáo trình Sản phụ khoa ĐHYHN (bài Các biện pháp tránh thai), nhược điểm thường gặp của bao cao su gồm: làm giảm cảm giác/giảm khoái cảm tình dục ở một số cặp đôi, làm gián đoạn cuộc giao hợp, phụ thuộc sự hợp tác của bạn tình, có thể rách/tuột nếu dùng sai kỹ thuật và một số ít trường hợp dị ứng latex.\n\n• Phân tích các phương án khác:\n- B. Cần cơ sở y tế cung cấp, giá thành cao: Sai hoàn toàn vì ngược lại, giá thành rẻ, dễ mua không cần nhân viên y tế thực hiện là ƯU ĐIỂM của bao cao su. Nhược điểm này đúng với que cấy tránh thai hoặc DCTC nội tiết (LNG-IUS).\n- C. Gây rối loạn kinh nguyệt và tăng cân do nội tiết: Sai vì bao cao su là biện pháp cơ học không chứa hormon. Sẽ đúng với các biện pháp tránh thai nội tiết (thuốc tiêm DMPA, que cấy progestin).\n- D. Tăng nguy cơ chửa ngoài tử cung và viêm tiểu khung: Sai vì bao cao su giúp GIẢM nguy cơ STIs nên giảm viêm tiểu khung. Nhược điểm này liên quan nhiều hơn đến dụng cụ tử cung đặt không đúng chỉ định.",
       "is_trap": true,
       "trap_note": "Đề gốc chỉ có 2 phương án A và B (khuyết C, D). Đối chiếu 5 bản K117 có mâu thuẫn: Bản (1) (cũng như Đội Máu) chọn A (Giảm khoái cảm); Bản (2) tô nhầm B (Cần nơi cung cấp, giá thành cao). Thực tế bao cao su có ưu điểm là giá thành rẻ, dễ tìm mua -> bác bỏ đáp án B của Bản (2)..."
     },
@@ -1188,15 +1206,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 47 (Phần I). [Câu 47] Câu 47: Tầm soát glucose ở phụ nữ có thai vì? (Liên quan đái tháo đường thai kỳ)",
+      "q": "Câu 47 (Phần I). [Câu 47] Câu 47: Lý do chính cần tầm soát đường huyết thường quy (nghiệm pháp dung nạp glucose ở tuần 24–28) cho phụ nữ mang thai là:",
       "options": [
-        "A. Phát hiện sớm Đái tháo đường thai kỳ (do trong thai kỳ các hormon rau thai gây giảm nhạy cảm với insulin / kháng insulin sinh lý)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nguy cơ đái tháo đường thai kỳ do các hormon rau thai (hPL, progesteron, cortisol...) gây giảm nhạy cảm insulin (kháng insulin)",
+        "B. Tụy của thai phụ bị phá hủy hoàn toàn tế bào beta ngay từ đầu thai kỳ giống đái tháo đường type 1",
+        "C. Thai nhi không sử dụng glucose của mẹ làm đường huyết mẹ luôn tăng rất cao sinh lý",
+        "D. Thận của phụ nữ mang thai ngừng hoàn toàn khả năng lọc glucose ra nước tiểu"
       ],
       "correct_idx": 0,
-      "ans": "A. Phát hiện sớm Đái tháo đường thai kỳ (do trong thai kỳ các hormon rau thai gây giảm nhạy cảm với insulin / kháng insulin sinh lý)",
+      "ans": "A. Nguy cơ đái tháo đường thai kỳ do các hormon rau thai (hPL, progesteron, cortisol...) gây giảm nhạy cảm insulin (kháng insulin)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt quý II–III), bánh rau bài tiết mạnh các hormon đối kháng insulin như hPL (human placental lactogen), progesteron,...",
-      "exp": "Theo Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt quý II–III), bánh rau bài tiết mạnh các hormon đối kháng insulin như hPL (human placental lactogen), progesteron, cortisol, estrogen và prolactin, gây ra tình trạng GIẢM NHẠY CẢM VỚI INSULIN (kháng insulin sinh lý) nhằm ưu tiên cung cấp glucose cho thai nhi. Nếu tế bào beta tụy của người mẹ không tăng tiết đủ insulin để bù trừ sẽ dẫn đến ĐÁI THÁO ĐƯỜNG THAI KỲ (GDM). Vì GDM thường không có triệu chứng lâm sàng rõ ràng nhưng gây nhiều biến chứng nặng (thai to, đa ối, tiền sản giật, đẻ khó kẹt vai, hạ đường huyết/suy hô hấp sơ sinh, thai chết lưu), bắt buộc phải tầm soát đường huyết thường quy (nghiệm pháp dung nạp glucose đường uống OGTT 75g ở tuần 24–28 cho mọi thai phụ, hoặc sớm hơn ngay lần khám đầu nếu có yếu tố nguy cơ cao).\n\n• Phân tích các phương án khác:\n- Phương án nhiễu thường gặp là 'Tăng đường huyết đơn thuần do mẹ ăn nhiều' hoặc 'Do tụy mẹ giảm hoàn toàn khả năng tiết insulin' (sai vì cơ chế bệnh sinh nền tảng của đái tháo đường thai kỳ là kháng insulin ngoại vi do hormon rau thai kèm sự bù trừ không đủ của tế bào beta tụy, chứ không phải hủy hoại hoàn toàn tế bào beta như ĐTĐ type 1).\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết các phương án trắc nghiệm, chỉ còn gợi ý '(Liên quan đái tháo đường thai kỳ)'. Đối chiếu bản ĐMPH (Câu 38) và Đội Máu (Câu 52): đáp án gốc là 'Nguy cơ đái tháo đường thai kỳ do giảm nhạy cảm insulin'. Hiệu đính: hoàn thiện đáp án và giải thích chuẩn theo Sản phụ khoa & Sinh lý học ĐHYHN.\n\n• Ghi chú tài liệu gốc: Bản (1) & (2) ghi: Liên quan đái tháo đường thai kỳ."
+      "exp": "Theo Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt quý II–III), bánh rau tiết mạnh các hormon đối kháng insulin như hPL (human placental lactogen), progesterone, cortisol, estrogen và prolactin gây tình trạng GIẢM NHẠY CẢM INSULIN (kháng insulin sinh lý) nhằm ưu tiên glucose cho thai. Nếu tế bào beta tụy mẹ không tăng tiết đủ insulin bù trừ sẽ phát sinh ĐÁI THÁO ĐƯỜNG THAI KỲ (GDM), gây nhiều biến chứng (thai to, đa ối, tiền sản giật, đẻ khó kẹt vai, hạ đường huyết sơ sinh, thai lưu) nên bắt buộc phải tầm soát đường huyết.\n\n• Phân tích các phương án khác:\n- B. Phá hủy hoàn toàn tế bào beta tụy: Sai vì đó là cơ chế tự miễn của đái tháo đường type 1; đái tháo đường thai kỳ chủ yếu do kháng insulin ngoại vi vượt quá khả năng bù trừ của tế bào beta.\n- C. Thai nhi không sử dụng glucose của mẹ: Sai hoàn toàn vì glucose là nguồn năng lượng chính đi qua bánh rau nuôi thai (thực tế đường huyết lúc đói của thai phụ bình thường có xu hướng thấp hơn người không mang thai).\n- D. Thận ngừng lọc glucose: Sai vì trong thai kỳ mức lọc cầu thận (GFR) tăng mạnh khiến ngưỡng tái hấp thu glucose ở ống thận giảm (dễ có glucose niệu sinh lý)."
     },
     {
       "id": "q_48",
@@ -1222,15 +1242,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 49 (Phần I). [Câu 49] Câu 49: Xét nghiệm máu một phụ nữ mang thai có: Hct 35% và hồng cầu 12 g/dL. Đánh\ngiá kết quả này?",
+      "q": "Câu 49 (Phần I). [Câu 49] Câu 49: Xét nghiệm máu một phụ nữ mang thai có Hct 35% và Hemoglobin (Hb) 12 g/dL (120 g/L). Đánh giá kết quả này như thế nào?",
       "options": [
-        "A. Thiếu máu do thiếu sắt và nên bổ sung sắt trong thai kỳ",
-        "B. Đây là hiện tượng bình thường do thể tích tuần hoàn tăng nhiều hơn so với thành phần hữu hình"
+        "A. Thiếu máu do thiếu sắt nặng cần truyền máu và bổ sung sắt tĩnh mạch",
+        "B. Đây là hiện tượng bình thường trong thai kỳ do thể tích huyết tương tăng nhiều hơn so với khối hồng cầu",
+        "C. Đa hồng cầu bệnh lý do cô đặc máu",
+        "D. Suy tủy xương cấp tính do ức chế tạo hồng cầu trong thai kỳ"
       ],
       "correct_idx": 1,
-      "ans": "B. Đây là hiện tượng bình thường do thể tích tuần hoàn tăng nhiều hơn so với thành phần hữu hình",
+      "ans": "B. Đây là hiện tượng bình thường trong thai kỳ do thể tích huyết tương tăng nhiều hơn so với khối hồng cầu",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Sinh lý học và Sản phụ khoa ĐHYHN, trong thời kỳ mang thai, thể tích huyết tương tăng rất mạnh (khoảng 40–50%), trong khi khối lượng hồng cầu (thành phần hữu hình) chỉ tăng ít hơn...",
-      "exp": "Theo Sinh lý học và Sản phụ khoa ĐHYHN, trong thời kỳ mang thai, thể tích huyết tương tăng rất mạnh (khoảng 40–50%), trong khi khối lượng hồng cầu (thành phần hữu hình) chỉ tăng ít hơn (khoảng 20–30%). Sự chênh lệch này tạo ra hiện tượng PHA LOÃNG MÁU SINH LÝ (thiếu máu sinh lý thai kỳ), làm chỉ số Hct và nồng độ Hemoglobin (Hb) giảm nhẹ so với phụ nữ không mang thai (giúp giảm độ nhớt máu, cải thiện tưới máu bánh rau). Theo tiêu chuẩn WHO và Sản khoa ĐHYHN, phụ nữ mang thai chỉ được chẩn đoán thiếu máu khi Hb < 11 g/dL (Hct < 33%) ở quý I và quý III, hoặc Hb < 10,5 g/dL ở quý II. Do đó, kết quả Hct 35% và Hb 12 g/dL (120 g/L) là hoàn toàn bình thường trong thai kỳ.\n\n• Phân tích các phương án khác:\n- A. Thiếu máu do thiếu sắt và nên bổ sung sắt trong thai kỳ: Sai về chẩn đoán 'thiếu máu' vì Hb 12 g/dL (> 11 g/dL) và Hct 35% (> 33%) chưa đạt ngưỡng thiếu máu thai kỳ (dù trên thực tế phụ nữ mang thai vẫn được khuyến cáo bổ sung sắt dự phòng hàng ngày, nhưng không chẩn đoán kết quả xét nghiệm này là thiếu máu thiếu sắt). Phương án A sẽ đúng nếu xét nghiệm cho thấy Hb < 11 g/dL (ví dụ 9,5 g/dL), Hct < 33%, MCV giảm (hồng cầu nhỏ nhược sắc), ferritin giảm.\n\n• Ghi chú hiệu đính:\nĐỀ GỐC CÓ LỖI GHI NHẦM THUẬT NGỮ ('hồng cầu 12 g/dL' thực chất phải là 'Hemoglobin / Hb 12 g/dL' vì đơn vị g/dL là của Hemoglobin, không phải số lượng hồng cầu; đối chiếu bản ISSR K118 Câu 40 ghi 'HCT 35%, Hb bình thường' và bản Review Word ghi 'Hb 120 g/L'). Đề cũng thiếu phương án C, D. Đối chiếu 5 bản K117: Bản (1) và Bản (2) đều thống nhất chọn B. Hiệu đính: sửa 'hồng cầu 12 g/dL' thành 'Hemoglobin (Hb) 12 g/dL'; giữ nguyên đáp án B.\n\n• Ghi chú tài liệu gốc: Bản (1) & (2) tô B (Hiện tượng bình thường do thể tích tuần hoàn tăng nhiều hơn thành phần hữu hình)."
+      "exp": "Theo Sinh lý học và Sản phụ khoa ĐHYHN, trong thai kỳ thể tích huyết tương tăng mạnh (~40–50%) trong khi khối lượng hồng cầu chỉ tăng ít hơn (~20–30%), tạo nên hiện tượng PHA LOÃNG MÁU SINH LÝ (thiếu máu sinh lý thai kỳ) làm Hb và Hct giảm nhẹ. Theo tiêu chuẩn WHO và Sản khoa ĐHYHN, phụ nữ mang thai chỉ chẩn đoán thiếu máu khi Hb < 11 g/dL (Hct < 33%) ở quý I, III hoặc Hb < 10,5 g/dL ở quý II. Do đó Hct 35% và Hb 12 g/dL là hoàn toàn BÌNH THƯỜNG.\n\n• Phân tích các phương án khác:\n- A. Thiếu máu do thiếu sắt nặng: Sai vì Hb 12 g/dL (> 11 g/dL) và Hct 35% (> 33%) chưa đạt ngưỡng thiếu máu thai kỳ. Sẽ đúng chẩn đoán thiếu máu thiếu sắt khi Hb < 11 g/dL kèm hồng cầu nhỏ nhược sắc (MCV, MCH giảm) và ferritin giảm.\n- C. Đa hồng cầu bệnh lý do cô đặc máu: Sai vì ngược lại, trong thai kỳ bình thường máu được pha loãng sinh lý (cô đặc máu với Hct tăng cao bất thường lại là dấu hiệu cảnh báo trong tiền sản giật nặng).\n- D. Suy tủy xương cấp tính: Sai vì tủy xương thai phụ vẫn tăng sinh tạo hồng cầu (+20–30%) dưới tác dụng của erythropoietin."
     },
     {
       "id": "q_50",
@@ -1276,15 +1298,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: K117 TỔNG HỢP (5 FILE)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 52 (Phần I). [Câu 52] Câu 52: GPB: Câu hỏi cho đoạn dài mô tả + hình ảnh -> hỏi bệnh gì?",
+      "q": "Câu 52 (Phần I). [Câu 52] Câu 52: Trên tiêu bản giải phẫu bệnh tử cung thấy tăng sinh ác tính hỗn loạn cả đơn bào nuôi và hợp bào nuôi (nhân dị dạng, nhiều nhân chia), xâm nhập sâu cơ tử cung - mạch máu kèm hoại tử xuất huyết rộng và HOÀN TOÀN KHÔNG CÓ CẤU TRÚC LÔNG RAU. Chẩn đoán xác định là:",
       "options": [
-        "A. Ung thư nguyên bào nuôi (Choriocarcinoma / K nguyên bào nuôi)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
+        "B. Chửa trứng toàn phần",
+        "C. Chửa trứng xâm nhập",
+        "D. Ung thư biểu mô tuyến nội mạc tử cung"
       ],
       "correct_idx": 0,
-      "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma / K nguyên bào nuôi)",
+      "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giải phẫu bệnh ĐHYHN và đối chiếu trực tiếp các bản review cùng đề thi K117, tiêu bản vi thể mô tả bệnh lý ác tính của nguyên bào nuôi với các đặc điểm kinh điển: (1) Sự tăng sinh hỗn...",
-      "exp": "Theo Giải phẫu bệnh ĐHYHN và đối chiếu trực tiếp các bản review cùng đề thi K117, tiêu bản vi thể mô tả bệnh lý ác tính của nguyên bào nuôi với các đặc điểm kinh điển: (1) Sự tăng sinh hỗn loạn, tạo thành các mảng/dải xen kẽ của cả ĐƠN BÀO NUÔI (tế bào đơn nhân, bào tương sáng, nhân lớn dị dạng, nhiều nhân chia bất thường) và HỢP BÀO NUÔI (tế bào khổng lồ đa nhân, bào tương ưa toan đậm, có nhiều hốc); (2) HOÀN TOÀN KHÔNG CÓ CẤU TRÚC LÔNG RAU (tiêu chuẩn vàng phân biệt với chửa trứng xâm nhập); (3) Xâm nhập mạnh vào cơ tử cung và thành mạch máu gây HOẠI TỬ VÀ XUẤT HUYẾT RỘNG. Chẩn đoán xác định là Ung thư nguyên bào nuôi (Choriocarcinoma).\n\n• Phân tích các phương án khác:\n- Chửa trứng toàn phần: Sai nếu tiêu bản không còn cấu trúc lông rau và có xâm nhập cơ/hoại tử xuất huyết ác tính. Sẽ đúng nếu hình ảnh cho thấy toàn bộ các lông rau trương to phù nước, vô mạch, tăng sản nguyên bào nuôi quanh chu vi lông rau nhưng không xâm nhập cơ tử cung.\n- Chửa trứng xâm nhập (Invasive mole): Sẽ đúng nếu hình ảnh vẫn CÒN CẤU TRÚC LÔNG RAU phù nước nhưng các lông rau này đâm xuyên sâu vào lớp cơ tử cung.\n- Ung thư biểu mô nội mạc tử cung (Endometrial carcinoma): Sẽ đúng nếu hình ảnh cho thấy các tuyến nội mạc tử cung ác tính tăng sinh sát nhau (lưng tựa lưng), mất mô đệm xen giữa, không có hợp bào nuôi.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết toàn bộ đoạn mô tả, hình ảnh vi thể và cả 4 phương án trắc nghiệm; cả 5 bản K117 đều không có đáp án chốt sẵn. Đối chiếu các bản cùng kỳ thi S2.11 K117 (Review Word mục III Câu 3, SVTN mục VI Câu 5, ĐMPH Câu 28, Đội Máu Câu 31) đều ghi rõ: 'Cho hình ảnh vi thể tiêu bản, mũi tên chỉ vào hợp bào nuôi / đám nguyên bào nuôi ác tính -> Chẩn đoán là Ung thư nguyên bào nuôi (K nguyên bào nuôi / Choriocarcinoma)'. Hiệu đính: phục dựng đầy đủ tiêu chuẩn chẩn đoán vi thể để chốt đáp án chuẩn theo Giải phẫu bệnh ĐHYHN.",
+      "exp": "Theo Giải phẫu bệnh ĐHYHN, hình ảnh vi thể gồm 3 đặc trưng: (1) tăng sinh ác tính hai dòng đơn bào nuôi và hợp bào nuôi; (2) xâm nhập sâu cơ tử cung và thành mạch máu gây xuất huyết - hoại tử rộng; (3) HOÀN TOÀN KHÔNG CÒN CẤU TRÚC LÔNG RAU là tiêu chuẩn vàng chẩn đoán UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma).\n\n• Phân tích các phương án khác:\n- B. Chửa trứng toàn phần: Sai vì chửa trứng toàn phần vẫn thấy rõ cấu trúc TOÀN BỘ các lông rau phù nước vô mạch và không xâm nhập phá hủy cơ tử cung.\n- C. Chửa trứng xâm nhập (Invasive mole): Sai vì dù có xâm nhập vào cơ tử cung nhưng trên tiêu bản VẪN CÒN CẤU TRÚC LÔNG RAU phù nước (điểm phân biệt quyết định với K nguyên bào nuôi).\n- D. Ung thư biểu mô tuyến nội mạc tử cung: Sai vì hình ảnh vi thể là các ống tuyến nội mạc ác tính tăng sinh xếp sát nhau lưng tựa lưng, không có hợp bào nuôi.",
       "is_trap": true,
       "trap_note": "Đề gốc bị khuyết toàn bộ đoạn mô tả, hình ảnh vi thể và cả 4 phương án trắc nghiệm; cả 5 bản K117 đều không có đáp án chốt sẵn. Đối chiếu các bản cùng kỳ thi S2.11 K117 (Review Word mục III Câu 3, SVTN mục VI Câu 5, ĐMPH Câu 28, Đội Máu Câu 31) đều ghi rõ: 'Cho hình ảnh vi..."
     },
@@ -1564,13 +1588,13 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Di truyền & Sàng lọc trước sinh",
       "q": "Câu 67 (Phần II). [Câu 15] Câu 15: Thăm khám cần chú ý gì?",
       "options": [
-        "A. Tanner",
-        "B. Loại trừ các bệnh lý bẹn bìu",
-        "C. C.",
-        "D. Cả 3"
+        "A. Đánh giá giai đoạn dậy thì theo phân độ Tanner",
+        "B. Khám loại trừ các bệnh lý vùng bẹn - bìu (giãn tĩnh mạch tinh, thoát vị bẹn...)",
+        "C. Khám chi tiết cơ quan sinh dục ngoài (thể tích, mật độ tinh hoàn, mào tinh, ống dẫn tinh, dương vật)",
+        "D. Cả ba nội dung trên"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả 3",
+      "ans": "D. Cả ba nội dung trên",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo quy trình thăm khám lâm sàng Nam khoa ĐHYHN ở bệnh nhân hiếm muộn nam, bác sĩ cần khám toàn diện cả 3 nội dung: 1. Đánh giá phân độ dậy thì Tanner (phát triển cơ quan sinh dục và lông...",
       "exp": "Theo quy trình thăm khám lâm sàng Nam khoa ĐHYHN ở bệnh nhân hiếm muộn nam, bác sĩ cần khám toàn diện cả 3 nội dung:\n1. Đánh giá phân độ dậy thì Tanner (phát triển cơ quan sinh dục và lông mu) cùng các đặc tính sinh dục thứ phát (vú to nam giới, tỷ lệ sải tay/chiều cao) để loại trừ suy sinh dục/bất thường nội tiết hoặc di truyền (như Klinefelter).\n2. Khám loại trừ các bệnh lý vùng bẹn – bìu: giãn tĩnh mạch tinh (nghiệm pháp Valsalva ở tư thế đứng), thoát vị bẹn, tràn dịch màng tinh hoàn, u tinh hoàn, sẹo mổ cũ vùng bẹn.\n3. Khám chi tiết cơ quan sinh dục ngoài: đo thể tích tinh hoàn (bằng thước Prader), đánh giá mật độ tinh hoàn, sờ mào tinh hoàn, xác nhận sự hiện diện của ống dẫn tinh hai bên (loại trừ bất sản ống dẫn tinh bẩm sinh) và kiểm tra dương vật, vị trí lỗ tiểu.\n\n• Phân tích các phương án khác:\n- A. Tanner: Sai vì chỉ đánh giá mức độ phát triển đặc tính sinh dục thứ phát, không phát hiện được giãn tĩnh mạch tinh hay teo tinh hoàn. Đúng khi câu hỏi chỉ yêu cầu thang điểm đánh giá giai đoạn dậy thì.\n- B. Loại trừ các bệnh lý bẹn bìu: Sai vì chưa đủ, bỏ qua đánh giá nội tiết/Tanner và thể tích tinh hoàn. Đúng khi câu hỏi chỉ tập trung vào phát hiện giãn tĩnh mạch tinh hoặc thoát vị bẹn.\n- C. Khám cơ quan sinh dục ngoài (phần bị khuyết trong đề gốc): Sai vì chỉ là một trong ba bước thăm khám toàn diện bệnh nhân hiếm muộn nam.\n\n• Ghi chú hiệu đính:\nĐề gốc bị lỗi đánh máy nặng: trùng ký hiệu và khuyết hoàn toàn nội dung ý C ('A. C.'), đồng thời đánh nhãn nhầm phương án cuối là 'C. Cả 3' thay vì 'D. Cả 3'. Đã chuẩn hóa lại thành: C. Khám cơ quan sinh dục ngoài (kích thước, mật độ tinh hoàn, mào tinh, ống dẫn tinh, dương vật) và D. Cả 3. Đáp án chuẩn sau khi sửa là D. Cả 3 (tương ứng phương án 'C. Cả 3' của đề gốc).",
       "stem_id": "case_s211_sinh_duc_sinh_san_s2_r17"
@@ -1638,15 +1662,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: ISSR K118",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 71 (Phần II). [Câu 19] CÂu 19: CĐHA trúng file MCQs 19 câu",
+      "q": "Câu 71 (Phần II). [Câu 19] Câu 19: Theo bộ câu hỏi Chẩn đoán hình ảnh Module S2.11 ĐHYHN, nhận định nào sau đây ĐÚNG về vai trò của siêu âm trong Sản phụ khoa?",
       "options": [
-        "A. Không có đáp án trắc nghiệm (dòng ghi chú ôn tập bộ 19 câu MCQ Chẩn đoán hình ảnh S2.11 ĐHYHN)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Siêu âm đường âm đạo phát hiện túi thai trong buồng tử cung khi β-hCG > 1.000–1.500 mIU/mL và đánh giá chửa ngoài tử cung tốt hơn siêu âm đường bụng",
+        "B. Chỉ được phép chẩn đoán chửa ngoài tử cung khi nhìn thấy trực tiếp túi thai có phôi sống ở ngoài buồng tử cung",
+        "C. Siêu âm dễ dàng thay thế xét nghiệm tế bào học cổ tử cung (Pap smear) và sinh thiết để phát hiện sớm ung thư cổ tử cung",
+        "D. Siêu âm chỉ có thể chẩn đoán được tình trạng ít ối ở quý III thai kỳ, không chẩn đoán được ở quý II"
       ],
       "correct_idx": 0,
-      "ans": "A. Không có đáp án trắc nghiệm (dòng ghi chú ôn tập bộ 19 câu MCQ Chẩn đoán hình ảnh S2.11 ĐHYHN)",
+      "ans": "A. Siêu âm đường âm đạo phát hiện túi thai trong buồng tử cung khi β-hCG > 1.000–1.500 mIU/mL và đánh giá chửa ngoài tử cung tốt hơn siêu âm đường bụng",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Các kiến thức cốt lõi bắt buộc nắm vững trong bộ 19 câu MCQ Chẩn đoán hình ảnh Module S2.11 ĐHYHN: 1. Siêu âm tìm túi thai: Có thể phát hiện túi thai trong buồng tử cung khi β-hCG máu >...",
-      "exp": "Các kiến thức cốt lõi bắt buộc nắm vững trong bộ 19 câu MCQ Chẩn đoán hình ảnh Module S2.11 ĐHYHN:\n1. Siêu âm tìm túi thai: Có thể phát hiện túi thai trong buồng tử cung khi β-hCG máu > 1000–1500 mIU/mL (đầu dò âm đạo); không phải lúc nào cũng thấy khi chậm kinh < 7 ngày.\n2. Chửa ngoài tử cung (CNTC): Siêu âm đường âm đạo tốt hơn đường thành bụng; hình ảnh ổ máu tụ cạnh tử cung và dịch máu ổ bụng gợi ý CNTC (đặc biệt là dấu hiệu CNTC vỡ gây chảy máu) ở phụ nữ chậm kinh, ra máu.\n3. Siêu âm thai quý I: Sàng lọc dị tật thai thực hiện ở tuổi thai 11–14 tuần (đo độ mờ da gáy, phát hiện các dị tật lớn).\n4. Siêu âm đánh giá rau thai: Đánh giá vị trí, độ trưởng thành, bệnh lý bánh rau (chửa trứng, phù bánh rau, u máu bánh rau) và đánh giá chức năng bánh rau thông qua siêu âm Doppler động mạch rốn, tĩnh mạch rốn, động mạch tử cung.\n5. Siêu âm đánh giá nước ối: Phát hiện ít ối (AFI < 5 cm hoặc khoang ối sâu nhất < 2 cm), đa ối (AFI > 20–25 cm hoặc khoang sâu nhất > 8 cm) ngay từ quý II và phát hiện các bất thường liên quan (thai chậm phát triển, dị tật thận – tiết niệu, suy chức năng bánh rau).\n6. Siêu âm phụ khoa: Đầu tay trong chẩn đoán u buồng trứng; đường âm đạo quan sát tử cung – phần phụ rõ hơn đường bụng; phát hiện tốt bất thường giải phẫu tử cung (gây vô sinh I, sảy thai liên tiếp), tắc nghẽn đường sinh dục (hẹp âm đạo, màng trinh không thủng gây ứ máu), bất thường thận tiết niệu phối hợp, và ứ dịch vòi trứng/áp xe phần phụ.\n\n• Phân tích các phương án khác:\nCác nhận định SAI kinh điển hay làm phương án nhiễu trong bộ 19 câu MCQ CĐHA S2.11 ĐHYHN:\n- 'Chỉ chẩn đoán CNTC khi thấy túi thai ngoài tử cung': Sai vì nhiều ca chỉ thấy khối âm hỗn hợp cạnh tử cung + dịch ổ bụng + buồng tử cung trống kèm β-hCG (+). Chỉ đúng khi hỏi dấu hiệu trực tiếp đặc hiệu nhất (thấy túi thai có yolk sac/phôi ngoài tử cung).\n- 'Siêu âm đường bụng tốt hơn đường âm đạo trong CNTC/phụ khoa': Sai vì đầu dò âm đạo tần số cao tiếp cận sát tiểu khung nên độ phân giải cao hơn hẳn. Đường bụng chỉ ưu thế hơn khi cần trường quan sát rộng (u lớn vượt tiểu khung, thai quý II–III, khám các tạng khác trong ổ bụng) hoặc bệnh nhân chưa quan hệ tình dục.\n- 'Siêu âm dễ dàng phát hiện sớm ung thư cổ tử cung / ung thư niêm mạc tử cung': Sai vì siêu âm chỉ có giá trị gợi ý (đánh giá độ dày nội mạc, mức độ xâm lấn); chẩn đoán sớm ung thư cổ tử cung dựa vào Pap smear/HPV/soi cổ tử cung sinh thiết, còn ung thư nội mạc tử cung chẩn đoán xác định bằng sinh thiết/nạo buồng tử cung làm giải phẫu bệnh.\n- 'Siêu âm chỉ chẩn đoán ít ối ở quý III': Sai vì có thể chẩn đoán ít ối ngay từ quý II.\n\n• Ghi chú hiệu đính:\nĐề gốc ('CÂu 19: CĐHA trúng file MCQs 19 câu') KHÔNG PHẢI một câu hỏi trắc nghiệm mà chỉ là dòng ghi chú của sinh viên tổng hợp đề thi K118 (cho biết toàn bộ phần Chẩn đoán hình ảnh trong đề thi lấy từ bộ 19 câu MCQ CĐHA S2.11 của Bộ môn Chẩn đoán hình ảnh ĐHYHN). Không thể gán đáp án A/B/C/D; phần giải thích dưới đây hệ thống hóa trọn vẹn trọng tâm 19 câu MCQ CĐHA này."
+      "exp": "Theo bộ 19 câu MCQ Chẩn đoán hình ảnh Module S2.11 ĐHYHN: Siêu âm đầu dò âm đạo (tần số cao, tiếp cận sát tử cung - phần phụ) cho độ phân giải vượt trội hơn đường bụng trong khảo sát thai sớm và chửa ngoài tử cung, thường phát hiện được túi thai trong buồng tử cung khi nồng độ β-hCG máu đạt ngưỡng phân biệt > 1.000–1.500 mIU/mL.\n\n• Phân tích các phương án khác:\n- B. Chỉ chẩn đoán CNTC khi thấy túi thai có phôi sống ngoài tử cung: Sai vì rất nhiều ca CNTC trên siêu âm chỉ biểu hiện buồng tử cung trống kèm khối âm hỗn hợp cạnh tử cung + dịch máu ổ bụng và β-hCG (+). Sẽ đúng nếu hỏi dấu hiệu trực tiếp ĐẶC HIỆU NHẤT của CNTC.\n- C. Siêu âm thay thế Pap smear/sinh thiết phát hiện sớm K cổ tử cung: Sai hoàn toàn vì siêu âm không phát hiện được tổn thương tiền ung thư biểu mô cổ tử cung; sàng lọc sớm K cổ tử cung dựa vào Pap smear/HPV và soi cổ tử cung sinh thiết.\n- D. Chỉ chẩn đoán ít ối ở quý III: Sai vì siêu âm hoàn toàn có thể chẩn đoán ít ối (AFI < 5 cm hoặc khoang ối sâu nhất < 2 cm) ngay từ quý II để tầm soát dị tật thận - tiết niệu hoặc suy rau thai."
     },
     {
       "id": "q_72",
@@ -1654,16 +1680,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: ISSR K118",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 72 (Phần II). [Câu 20] Câu 20: Đâu không phải căn nguyên gây NKNĐ ko do lậu:",
+      "q": "Câu 72 (Phần II). [Câu 20] Tác nhân nào sau đây KHÔNG phải căn nguyên gây nhiễm khuẩn niệu đạo không do lậu (NGU)?",
       "options": [
-        "A. N.gonnerhae vcl đề",
-        "B. Giang mai",
-        "C. Chamlydia Các case trúng RV K117"
+        "A. Neisseria gonorrhoeae",
+        "B. Mycoplasma genitalium",
+        "C. Chlamydia trachomatis",
+        "D. Trichomonas vaginalis"
       ],
       "correct_idx": 0,
-      "ans": "A. N.gonnerhae vcl đề",
+      "ans": "A. Neisseria gonorrhoeae",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Trong bệnh học Nhiễm khuẩn lây truyền qua đường tình dục (Vi sinh & Da liễu – Nam khoa ĐHYHN), viêm/nhiễm khuẩn niệu đạo được phân làm 2 nhóm lớn: - Nhiễm khuẩn niệu đạo **do lậu (Gonococcal...",
-      "exp": "Trong bệnh học Nhiễm khuẩn lây truyền qua đường tình dục (Vi sinh & Da liễu – Nam khoa ĐHYHN), viêm/nhiễm khuẩn niệu đạo được phân làm 2 nhóm lớn:\n- Nhiễm khuẩn niệu đạo **do lậu (Gonococcal urethritis)**: căn nguyên duy nhất là song cầu khuẩn Gram âm nội bào **Neisseria gonorrhoeae** (lậu cầu khuẩn).\n- Nhiễm khuẩn niệu đạo **không do lậu (Non-gonococcal urethritis - NGU)**: căn nguyên hàng đầu là *Chlamydia trachomatis*, tiếp đến là *Mycoplasma genitalium*, *Ureaplasma urealyticum*, *Trichomonas vaginalis*...\nCâu hỏi đặt phủ định kép 'không phải căn nguyên gây NKNĐ không do lậu' thực chất hỏi tác nhân gây viêm niệu đạo **do lậu**, do đó đáp án chính xác tuyệt đối là **A. Neisseria gonorrhoeae**.\n\n• Phân tích các phương án khác:\n- B. Giang mai (Treponema pallidum): Sai vì xoắn khuẩn giang mai không phải lậu cầu; dù giang mai chủ yếu biểu hiện bằng vết loét cứng không đau (săng giang mai) ở cơ quan sinh dục chứ ít gây hội chứng viêm niệu đạo tiết dịch (trừ trường hợp săng nằm trong lỗ sáo), nó vẫn không phải tác nhân định nghĩa viêm niệu đạo do lậu như A. Đúng khi câu hỏi hỏi căn nguyên gây vết loét sinh dục (săng) không đau kèm hạch bẹn.\n- C. Chlamydia (Chlamydia trachomatis): Sai vì đây chính là căn nguyên PHỔ BIẾN NHẤT (chiếm 30–50%) gây nhiễm khuẩn niệu đạo không do lậu (NGU). Đúng khi đề hỏi 'Căn nguyên thường gặp nhất gây viêm niệu đạo không do lậu'.\n- D. (Khuyết trong đề gốc, thường là Mycoplasma genitalium / Trichomonas vaginalis): Sai vì đây đều là các tác nhân gây viêm niệu đạo không do lậu.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc 4 lỗi: (1) Sai chính tả tên vi khuẩn ('N.gonnerhae' -> 'Neisseria gonorrhoeae', 'Chamlydia' -> 'Chlamydia trachomatis'); (2) Chèn lời bình luận thô tục ('vcl đề') và dòng phân tách thừa ('Các case trúng RV K117'); (3) Thiếu phương án D (thường là Mycoplasma genitalium hoặc Trichomonas vaginalis); (4) Câu hỏi dùng phủ định kép ('Đâu không phải căn nguyên gây NKNĐ không do lậu' = hỏi căn nguyên GÂY VIÊM NIỆU ĐẠO DO LẬU). Sau khi chuẩn hóa đề và chính tả, đáp án chắc chắn là A. Neisseria gonorrhoeae."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong bệnh học Nhiễm khuẩn lây truyền qua đường tình dục (Vi sinh – Da liễu ĐHYHN), viêm/nhiễm khuẩn niệu đạo chia 2 nhóm:\n• Viêm niệu đạo DO LẬU: căn nguyên duy nhất là song cầu khuẩn Gram âm nội bào Neisseria gonorrhoeae.\n• Viêm niệu đạo KHÔNG DO LẬU (NGU): căn nguyên hàng đầu là Chlamydia trachomatis, tiếp đến là Mycoplasma genitalium, Ureaplasma urealyticum, Trichomonas vaginalis...\nCâu hỏi phủ định kép ('không phải căn nguyên gây NKNĐ không do lậu') hỏi tác nhân gây viêm niệu đạo DO LẬU ⇒ Chọn A (Neisseria gonorrhoeae).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (Mycoplasma genitalium) SAI: là căn nguyên phổ biến đứng thứ hai gây viêm niệu đạo không do lậu (sẽ đúng nếu đề hỏi căn nguyên gây NGU kháng trị hoặc thường gặp sau Chlamydia).\n- C (Chlamydia trachomatis) SAI: là căn nguyên HÀNG ĐẦU (chiếm tỷ lệ cao nhất) gây viêm niệu đạo không do lậu.\n- D (Trichomonas vaginalis) SAI: là đơn bào trùng roi gây viêm niệu đạo không do lậu (sẽ đúng nếu đề hỏi căn nguyên ký sinh trùng gây NGU)."
     },
     {
       "id": "q_73",
@@ -1874,16 +1901,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: ISSR K118",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 84 (Phần II). [Câu 30] Câu 30: Đâu là biểu hiện của sự tăng miễn dịch trong K tế bào nuôi",
+      "q": "Câu 84 (Phần II). [Câu 30] Biểu hiện mô bệnh học của phản ứng miễn dịch cơ thể mẹ chống khối u trong ung thư biểu mô nguyên bào nuôi (choriocarcinoma) là:",
       "options": [
-        "A. Hoại tử máu trong cơ và niêm mạc tử cung",
-        "B. 2 đáp án có phản ứng màng rụng => loại",
-        "C. Ko có phản ứng màng rụng, các TB viêm đơn nhân xâm nhập Dược lý trúng hết rv K117, ko có câu nào mới Sinh lý full trong YHTT nhé…"
+        "A. Hoại tử và xuất huyết lan rộng trong cơ và niêm mạc tử cung",
+        "B. Có phản ứng màng rụng mạnh kèm nhiều lông rau phù nề",
+        "C. Không có phản ứng màng rụng, có xâm nhập các tế bào viêm đơn nhân quanh đám tế bào u",
+        "D. Tăng sinh mạch máu mới kèm lắng đọng fibrin đơn thuần không có tế bào viêm"
       ],
       "correct_idx": 2,
-      "ans": "C. Ko có phản ứng màng rụng, các TB viêm đơn nhân xâm nhập Dược lý trúng hết rv K117, ko có câu nào mới Sinh lý full trong YHTT nhé…",
+      "ans": "C. Không có phản ứng màng rụng, có xâm nhập các tế bào viêm đơn nhân quanh đám tế bào u",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Giải phẫu bệnh ĐHYHN (bài Bệnh lý nguyên bào nuôi – Ung thư biểu mô nguyên bào nuôi / Choriocarcinoma), tế bào ung thư nguyên bào nuôi có nguồn gốc phôi thai (mang kháng...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh ĐHYHN (bài Bệnh lý nguyên bào nuôi – Ung thư biểu mô nguyên bào nuôi / Choriocarcinoma), tế bào ung thư nguyên bào nuôi có nguồn gốc phôi thai (mang kháng nguyên từ người bố – bản chất như một mô bán dị ghép đối với cơ thể mẹ). Khi xâm nhập vào niêm mạc và cơ tử cung, phản ứng miễn dịch của cơ thể mẹ đối với khối u được thể hiện trên mô bệnh học bằng **sự xâm nhập của các tế bào viêm đơn nhân** (chủ yếu là lympho bào, tương bào và đại thực bào) vây quanh các đám tế bào u; đồng thời **không có phản ứng màng rụng** và không còn cấu trúc lông rau. Mức độ xâm nhập tế bào viêm đơn nhân càng mạnh thường gợi ý đáp ứng miễn dịch chống u tốt hơn.\n\n• Phân tích các phương án khác:\n- A. Hoại tử máu trong cơ và niêm mạc tử cung: Sai vì hoại tử chảy máu diện rộng là hậu quả của tính chất xâm nhập và phá hủy thành mạch máu cực mạnh của các hợp bào nuôi và đơn bào nuôi ác tính (gây vỡ mạch, xuất huyết và di căn sớm theo đường máu), KHÔNG phải biểu hiện của sự tăng miễn dịch chống u. Đúng khi câu hỏi hỏi đặc điểm mô bệnh học đặc trưng gây triệu chứng chảy máu ồ ạt hoặc di căn đường máu của K nguyên bào nuôi.\n- B. (Các phương án nhiễu có 'phản ứng màng rụng'): Sai vì phản ứng màng rụng là hiện tượng sinh lý biến đổi tế bào mô đệm nội mạc tử cung dưới tác dụng của progesterone trong thai kỳ bình thường (hoặc chửa ngoài tử cung), KHÔNG xuất hiện trong ung thư nguyên bào nuôi.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết 2 phương án nhiễu (sinh viên chỉ ghi chú ở B: '2 đáp án có phản ứng màng rụng => loại') và bị dính 2 dòng ghi chú thừa ở cuối ('Dược lý trúng hết rv K117, ko có câu nào mới', 'Sinh lý full trong YHTT nhé…'). Cần chuẩn hóa tên bệnh là 'Ung thư biểu mô nguyên bào nuôi (K nguyên bào nuôi)' và lược bỏ dòng ghi chú thừa. Đáp án chuẩn là C."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Giải phẫu bệnh ĐHYHN (bài Bệnh lý nguyên bào nuôi), tế bào ung thư biểu mô nguyên bào nuôi (choriocarcinoma) mang kháng nguyên phôi thai (bản chất bán dị ghép với mẹ). Biểu hiện đáp ứng miễn dịch của cơ thể mẹ đối với khối u là sự xâm nhập mạnh của các tế bào viêm đơn nhân (lympho bào, tương bào, đại thực bào) vây quanh đám tế bào u, đồng thời KHÔNG có phản ứng màng rụng và không có cấu trúc lông rau.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: hoại tử và xuất huyết lan rộng là đặc điểm đại thể/vi thể đặc trưng cho tính chất xâm lấn hủy mạch của choriocarcinoma, KHÔNG phải biểu hiện của phản ứng miễn dịch bảo vệ (sẽ đúng nếu đề hỏi tổn thương mô học đặc trưng của u xâm nhập cơ tử cung).\n- B SAI: phản ứng màng rụng và hình ảnh lông rau thoái hóa nước phù nề gặp trong chửa trứng lành tính hoặc thai bình thường, không có trong choriocarcinoma điển hình.\n- D SAI: lắng đọng fibrin đơn thuần không có tế bào viêm đơn nhân không thể hiện đáp ứng miễn dịch tế bào của cơ thể chủ."
     },
     {
       "id": "q_85",
@@ -1909,15 +1937,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: ISSR K118",
       "topic": "Mô học & Phôi thai Sinh dục",
-      "q": "Câu 86 (Phần II). [Câu 32] Câu 32: Nguyên nhân của tử cung 2 sừng.",
+      "q": "Câu 86 (Phần II). [Câu 32] Câu 32: Nguyên nhân phôi thai học gây dị tật tử cung hai sừng (uterus bicornis) là:",
       "options": [
         "A. Đoạn dưới của hai ống cận trung thận (ống Müller) không sáp nhập hoàn toàn với nhau",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Đoạn trên của hai ống cận trung thận không sáp nhập với nhau",
+        "C. Ống trung thận (ống Wolff) không thoái triển",
+        "D. Không tiêu biến vách ngăn giữa hai ống cận trung thận sau khi đã sáp nhập hoàn toàn"
       ],
       "correct_idx": 0,
       "ans": "A. Đoạn dưới của hai ống cận trung thận (ống Müller) không sáp nhập hoàn toàn với nhau",
       "hint": "Gợi ý (Mô học & Phôi thai Sinh dục): Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ hai ống cận trung thận (ống Müller) phát triển thành đường sinh dục trong theo từng đoạn: - Đoạn dọc trên và đoạn ngang giữa của hai ống không...",
-      "exp": "Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ hai ống cận trung thận (ống Müller) phát triển thành đường sinh dục trong theo từng đoạn:\n- Đoạn dọc trên và đoạn ngang giữa của hai ống không sáp nhập với nhau -> tạo thành hai **vòi tử cung** (vòi trứng).\n- **Đoạn dọc dưới** của hai ống tiến vào đường giữa và **sáp nhập với nhau** tạo thành ống tử cung – âm đạo -> phát triển thành **tử cung** và 1/3 trên âm đạo.\nKhi **đoạn dưới của hai ống cận trung thận không sáp nhập hoàn toàn với nhau** ở phần đáy/thân tử cung (nhưng vẫn sáp nhập ở phần cổ tử cung), sẽ hình thành dị tật **tử cung hai sừng (uterus bicornis)**.\n\n• Phân tích các phương án khác:\n- Đoạn trên của ống cận trung thận không sáp nhập với nhau: Sai vì bình thường đoạn trên của hai ống cận trung thận vốn KHÔNG sáp nhập với nhau để tạo ra hai vòi tử cung riêng biệt ở hai bên.\n- Ống trung thận (ống Wolff) không thoái triển: Sai vì ở phôi nữ, ống trung thận thoái triển tự nhiên do thiếu testosterone; nếu còn sót lại sẽ tạo các nang Gartner ở thành âm đạo hoặc nang cạnh buồng trứng, không gây tử cung hai sừng.\n- Không tiêu biến vách ngăn giữa hai ống cận trung thận sau khi đã sáp nhập: Sai vì cơ chế này tạo ra **tử cung có vách ngăn (uterus septus)** (bờ ngoài đáy tử cung phẳng bình thường), khác với tử cung 2 sừng (đáy tử cung lõm chia 2 sừng rõ).\n\n• Ghi chú hiệu đính:\nĐề gốc chỉ có thân câu hỏi ('Câu 32: Nguyên nhân của tử cung 2 sừng.'), khuyết hoàn toàn 4 phương án A, B, C, D. Khôi phục từ bộ câu hỏi gốc S2.11 ĐHYHN (trùng Câu 10 K117): A. Đoạn trên của ống cận trung thận không sáp nhập với nhau | B. Đoạn dưới của ống cận trung thận không sáp nhập với nhau | C. Ống trung thận không thoái triển | D. Gờ sinh dục không phát triển. Đáp án chuẩn là đoạn dưới ống cận trung thận không sáp nhập hoàn toàn với nhau (B)."
+      "exp": "Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ, đoạn trên và đoạn ngang giữa của hai ống cận trung thận (ống Müller) không sáp nhập tạo nên hai vòi tử cung; còn ĐOẠN DƯỚI tiến vào đường giữa và sáp nhập tạo ống tử cung - âm đạo (tạo thân tử cung, cổ tử cung và 1/3 trên âm đạo). Khi đoạn dưới hai ống cận trung thận KHÔNG SÁP NHẬP HOÀN TOÀN ở phần đáy/thân tử cung sẽ hình thành dị tật TỬ CUNG HAI SỪNG (uterus bicornis).\n\n• Phân tích các phương án khác:\n- B. Đoạn trên của hai ống cận trung thận không sáp nhập: Sai vì bình thường đoạn trên hai ống cận trung thận vốn KHÔNG sáp nhập để tạo hai vòi tử cung.\n- C. Ống trung thận (ống Wolff) không thoái triển: Sai vì sự tồn dư ống Wolff ở nữ tạo ra các nang Gartner ở thành âm đạo hoặc nang cạnh buồng trứng, không gây tử cung hai sừng.\n- D. Không tiêu biến vách ngăn giữa hai ống sau khi đã sáp nhập hoàn toàn: Sai với tử cung 2 sừng; cơ chế này tạo ra TỬ CUNG CÓ VÁCH NGĂN (uterus septus, mặt ngoài đáy tử cung phẳng). Sẽ đúng nếu đề hỏi nguyên nhân tử cung có vách ngăn."
     },
     {
       "id": "q_87",
@@ -1965,15 +1995,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: ISSR K118",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 89 (Phần II). [Câu 35] Câu 35: Cơ chế dậy thì.",
+      "q": "Câu 89 (Phần II). [Câu 35] Câu 35: Cơ chế sinh lý khởi phát quá trình dậy thì bình thường ở người là:",
       "options": [
-        "A. Hệ limbic trưởng thành có khả năng kích thích vùng dưới đồi bài tiết GnRH phát",
-        "B. động hoạt động của trục vùng dưới đồi tuyến yên tuyến sinh dục."
+        "A. Hệ limbic trưởng thành kích thích vùng dưới đồi bài tiết GnRH theo nhịp xung, phát động hoạt động trục vùng dưới đồi - tuyến yên - tuyến sinh dục",
+        "B. Thùy trước tuyến yên tự trưởng thành và bài tiết FSH, LH hoàn toàn độc lập với vùng dưới đồi",
+        "C. Tuyến sinh dục (tinh hoàn, buồng trứng) tự sản xuất hormon sinh dục kích thích ngược lên tuyến yên",
+        "D. Vỏ thượng thận tăng tiết đột ngột ACTH gây trưởng thành buồng trứng và tinh hoàn"
       ],
-      "correct_idx": 1,
-      "ans": "B. động hoạt động của trục vùng dưới đồi tuyến yên tuyến sinh dục.",
+      "correct_idx": 0,
+      "ans": "A. Hệ limbic trưởng thành kích thích vùng dưới đồi bài tiết GnRH theo nhịp xung, phát động hoạt động trục vùng dưới đồi - tuyến yên - tuyến sinh dục",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Sinh lý học ĐHYHN (bài Sinh lý sinh sản – Cơ chế khởi phát dậy thì): - Trong thời kỳ trẻ em (trước dậy thì), trục vùng dưới đồi – tuyến yên – tuyến sinh dục ở trạng thái bị ức...",
-      "exp": "Theo Giáo trình Sinh lý học ĐHYHN (bài Sinh lý sinh sản – Cơ chế khởi phát dậy thì):\n- Trong thời kỳ trẻ em (trước dậy thì), trục vùng dưới đồi – tuyến yên – tuyến sinh dục ở trạng thái bị ức chế (vùng dưới đồi nhạy cảm rất cao với điều hòa ngược âm tính của nồng độ thấp hormon sinh dục, đồng thời bị ức chế bởi các tín hiệu thần kinh trung ương).\n- Khi đến tuổi dậy thì, sự **trưởng thành của hệ limbic** (kết hợp với hoạt hóa hệ thống nơron kisspeptin/GPR54 và giảm ngưỡng nhạy cảm với ức chế ngược) kích thích vùng dưới đồi bắt đầu bài tiết **GnRH theo từng đợt nhịp xung** (ban đầu tăng vào ban đêm).\n- GnRH kích thích thùy trước tuyến yên bài tiết **FSH và LH**, từ đó kích thích tuyến sinh dục (tinh hoàn ở nam, buồng trứng ở nữ) phát triển, sản xuất giao tử và bài tiết hormon sinh dục (testosterone, estrogen), tạo nên các đặc tính sinh dục thứ phát và hoàn thiện quá trình dậy thì.\n\n• Phân tích các phương án khác:\nVì đề gốc không có các phương án nhiễu A, B, C, D, cần lưu ý các bẫy trắc nghiệm thường gặp về cơ chế dậy thì trong ngân hàng đề Sinh lý ĐHYHN:\n- 'Tuyến yên tự trưởng thành và bài tiết FSH, LH độc lập với vùng dưới đồi': Sai vì tuyến yên phụ thuộc hoàn toàn vào sự kích thích theo nhịp xung của GnRH từ vùng dưới đồi (nếu cắt cuống tuyến yên hoặc thiếu GnRH sẽ gây dậy thì muộn/suy sinh dục thứ phát).\n- 'Tuyến sinh dục tự bài tiết hormon kích thích vùng dưới đồi': Sai vì tuyến sinh dục ở trẻ em đã có khả năng đáp ứng nhưng phải chờ tín hiệu phát động từ trên xuống (hệ limbic -> vùng dưới đồi -> tuyến yên). Chỉ xảy ra tự tiết hormon sinh dục độc lập với trục trong bệnh lý **dậy thì sớm ngoại biên** (u tinh hoàn, u buồng trứng, tăng sản thượng thận bẩm sinh).\n\n• Ghi chú hiệu đính:\nĐề gốc ở dạng câu hỏi tự luận kèm sẵn đáp án ('Câu 35: Cơ chế dậy thì. Hệ limbic trưởng thành có khả năng kích thích vùng dưới đồi bài tiết GnRH phát động hoạt động của trục vùng dưới đồi tuyến yên tuyến sinh dục.'), khuyết các phương án trắc nghiệm A, B, C, D. Giữ nguyên nội dung cốt lõi chuẩn theo Sinh lý học ĐHYHN."
+      "exp": "Theo Giáo trình Sinh lý học ĐHYHN (bài Sinh lý sinh sản), khi đến tuổi dậy thì, sự trưởng thành của HỆ LIMBIC (phối hợp hệ nơron kisspeptin/GPR54 và giảm nhạy cảm ức chế ngược) kích thích vùng dưới đồi bắt đầu bài tiết GnRH theo từng nhịp xung → kích thích thùy trước tuyến yên bài tiết FSH và LH → kích thích tuyến sinh dục phát triển, tạo giao tử và tiết hormon sinh dục (testosterone, estrogen).\n\n• Phân tích các phương án khác:\n- B. Tuyến yên tự tiết FSH, LH độc lập vùng dưới đồi: Sai vì tuyến yên phụ thuộc hoàn toàn vào nhịp xung GnRH từ vùng dưới đồi (thiếu GnRH như hội chứng Kallmann sẽ không dậy thì).\n- C. Tuyến sinh dục tự tiết hormon độc lập trục trên: Sai với dậy thì sinh lý bình thường. Cơ chế này chỉ gặp trong bệnh lý DẬY THÌ SỚM NGOẠI BIÊN (u buồng trứng, u tinh hoàn tiết hormon).\n- D. Vỏ thượng thận tăng tiết ACTH làm trưởng thành tuyến sinh dục: Sai vì ACTH điều hòa vỏ thượng thận (tiết cortisol và androgen thượng thận gây mọc lông mu/nách - adrenarche), không phát động trục sinh dục trưởng thành giao tử."
     },
     {
       "id": "q_90",
@@ -2304,15 +2336,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: RV ĐMPH",
       "topic": "Mô học & Phôi thai Sinh dục",
-      "q": "Câu 108 (Phần III). [Câu 14] 14.  Tử cung hai sừng do:",
+      "q": "Câu 108 (Phần III). [Câu 14] 14. Dị tật tử cung hai sừng (uterus bicornis) xảy ra do bất thường phát triển của cấu trúc nào?",
       "options": [
-        "A. Phần trên ống cận trung thận",
-        "B. Phần dưới ống cận trung thận"
+        "A. Phần trên của hai ống cận trung thận không sáp nhập với nhau",
+        "B. Phần dưới của hai ống cận trung thận (ống Müller) không sáp nhập hoàn toàn với nhau",
+        "C. Ống trung thận (ống Wolff) không thoái triển",
+        "D. Vách ngăn giữa hai ống cận trung thận không tiêu biến sau khi đã sáp nhập hoàn toàn"
       ],
       "correct_idx": 1,
-      "ans": "B. Phần dưới ống cận trung thận",
+      "ans": "B. Phần dưới của hai ống cận trung thận (ống Müller) không sáp nhập hoàn toàn với nhau",
       "hint": "Gợi ý (Mô học & Phôi thai Sinh dục): Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ, hai ống cận trung thận (ống Müller) phát triển: đoạn trên thẳng đứng và đoạn giữa nằm ngang không sáp nhập mà mở vào ổ bụng tạo thành hai vòi...",
-      "exp": "Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ, hai ống cận trung thận (ống Müller) phát triển: đoạn trên thẳng đứng và đoạn giữa nằm ngang không sáp nhập mà mở vào ổ bụng tạo thành hai vòi tử cung; còn PHẦN DƯỚI (đoạn dọc dưới) tiến về đường giữa và sáp nhập với nhau tạo ống tử cung – âm đạo (hình thành thân tử cung, cổ tử cung và 1/3 trên âm đạo). Nếu phần dưới của hai ống cận trung thận không sáp nhập hoàn toàn ở vùng đáy/thân tử cung sẽ gây dị tật tử cung hai sừng (uterus bicornis).\n\n• Phân tích các phương án khác:\n- A. Phần trên ống cận trung thận: Sai vì phần trên của hai ống cận trung thận về mặt bình thường vốn KHÔNG sáp nhập với nhau mà phát triển thành hai vòi tử cung; sẽ đúng khi câu hỏi hỏi nguồn gốc phôi thai của vòi tử cung.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B, khuyết 2 phương án nhiễu C/D và ghi vắn tắt (thiếu vế 'không sáp nhập với nhau'). Chuẩn hóa đầy đủ thành 'A. Phần trên ống cận trung thận không sáp nhập với nhau' và 'B. Phần dưới ống cận trung thận không sáp nhập với nhau'. Đáp án giữ nguyên là B."
+      "exp": "Theo Giáo trình Phôi thai học ĐHYHN, ở phôi nữ phần trên hai ống cận trung thận (ống Müller) mở vào ổ bụng tạo hai vòi tử cung, còn PHẦN DƯỚI tiến vào đường giữa và sáp nhập với nhau tạo ống tử cung - âm đạo (thân tử cung, cổ tử cung và 1/3 trên âm đạo). Nếu phần dưới của hai ống cận trung thận không sáp nhập hoàn toàn ở vùng đáy/thân tử cung sẽ hình thành dị tật TỬ CUNG HAI SỪNG.\n\n• Phân tích các phương án khác:\n- A. Phần trên hai ống cận trung thận không sáp nhập: Sai vì đây là diễn biến phát triển BÌNH THƯỜNG tạo hai vòi tử cung.\n- C. Ống trung thận (ống Wolff) không thoái triển: Sai vì tồn dư ống Wolff tạo nang Gartner thành âm đạo hoặc nang cạnh buồng trứng.\n- D. Vách ngăn không tiêu biến sau khi đã sáp nhập hoàn toàn: Sai với tử cung 2 sừng; cơ chế này tạo TỬ CUNG CÓ VÁCH NGĂN (uterus septus). Sẽ đúng nếu đề hỏi tử cung có vách ngăn."
     },
     {
       "id": "q_109",
@@ -2338,15 +2372,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: RV ĐMPH",
       "topic": "Mô học & Phôi thai Sinh dục",
-      "q": "Câu 110 (Phần III). [Câu 16] 16. Dây sinh dục nguyên phát do cái gì tạo thành:",
+      "q": "Câu 110 (Phần III). [Câu 16] 16. Dây sinh dục nguyên phát ở phôi thai được cấu tạo bởi thành phần nào sau đây?",
       "options": [
-        "A. Tế bào mầm của ống sinh tinh và TB SDNT",
-        "B. Tế bào mầm của ống sinh tinh"
+        "A. Tế bào biểu mô mào sinh dục (tế bào mầm ống sinh tinh) và tế bào sinh dục nguyên thủy",
+        "B. Chỉ gồm các tế bào biểu mô mào sinh dục đơn thuần",
+        "C. Chỉ gồm các tế bào trung mô mào sinh dục",
+        "D. Tế bào biểu mô ống trung thận (ống Wolff) và tế bào Leydig"
       ],
       "correct_idx": 0,
-      "ans": "A. Tế bào mầm của ống sinh tinh và TB SDNT",
+      "ans": "A. Tế bào biểu mô mào sinh dục (tế bào mầm ống sinh tinh) và tế bào sinh dục nguyên thủy",
       "hint": "Gợi ý (Mô học & Phôi thai Sinh dục): Theo Giáo trình Phôi thai học ĐHYHN (Phát triển hệ sinh dục), vào tuần thứ 5–6 của phôi, các tế bào sinh dục nguyên thủy (TB SDNT) di cư từ thành túi noãn hoàng tới mào sinh dục và cảm ứng...",
-      "exp": "Theo Giáo trình Phôi thai học ĐHYHN (Phát triển hệ sinh dục), vào tuần thứ 5–6 của phôi, các tế bào sinh dục nguyên thủy (TB SDNT) di cư từ thành túi noãn hoàng tới mào sinh dục và cảm ứng lên tế bào biểu mô phủ mào sinh dục (sau này biệt hóa thành tế bào Sertoli lót ống sinh tinh ở nam hoặc tế bào nang ở nữ). Biểu mô tăng sinh xâm nhập vào trung mô bao lấy các TB SDNT, hình thành nên các dây sinh dục nguyên phát.\n\n• Phân tích các phương án khác:\n- B. Tế bào mầm của ống sinh tinh: Sai vì thiếu thành phần bắt buộc là tế bào sinh dục nguyên thủy (nếu không có TB SDNT di cư đến cảm ứng thì không hình thành tuyến sinh dục bình thường).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B và khuyết 2 phương án nhiễu C/D; viết tắt 'TB SDNT' (tế bào sinh dục nguyên thủy). Về thuật ngữ Mô phôi ĐHYHN, cụm 'Tế bào mầm của ống sinh tinh' là cách sinh viên chép lại chưa thật chuẩn (thuật ngữ chuẩn là 'Tế bào biểu mô mào sinh dục / biểu mô khoang cơ thể'). Sau khi chuẩn hóa thuật ngữ, đáp án giữ nguyên là A."
+      "exp": "Theo Giáo trình Phôi thai học ĐHYHN, vào tuần thứ 5–6 của phôi, các tế bào sinh dục nguyên thủy (TB SDNT) di cư từ thành túi noãn hoàng tới mào sinh dục và cảm ứng lên tế bào biểu mô khoang cơ thể phủ mào sinh dục tăng sinh, xâm nhập vào trung mô bao lấy các TB SDNT, tạo thành các DÂY SINH DỤC NGUYÊN PHÁT (gồm cả hai loại tế bào này).\n\n• Phân tích các phương án khác:\n- B. Chỉ gồm tế bào biểu mô mào sinh dục đơn thuần: Sai vì thiếu thành phần bắt buộc là tế bào sinh dục nguyên thủy (nếu không có TB SDNT đến cảm ứng thì tuyến sinh dục không phát triển bình thường).\n- C. Chỉ gồm tế bào trung mô mào sinh dục: Sai vì trung mô mào sinh dục biệt hóa thành mô đệm và tế bào Leydig ở kẽ tinh hoàn, không tạo dây sinh dục nguyên phát.\n- D. Biểu mô ống trung thận và tế bào Leydig: Sai vì ống trung thận tạo đường dẫn tinh (mào tinh, ống dẫn tinh), còn tế bào Leydig biệt hóa muộn hơn từ trung mô kẽ."
     },
     {
       "id": "q_111",
@@ -2447,13 +2483,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Dược lý & Biện pháp tránh thai",
       "q": "Câu 116 (Phần III). [Câu 20] 20. Nhược điểm bao cao su:",
       "options": [
-        "A. Giảm khoái cảm",
-        "B. Giá thành đắt, khó kiếm"
+        "A. Giảm khoái cảm tình dục",
+        "B. Giá thành đắt, khó tìm mua",
+        "C. Gây tăng cân và rối loạn nội tiết toàn thân",
+        "D. Cần nhân viên y tế thực hiện thủ thuật đặt vào cơ thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Giảm khoái cảm",
+      "ans": "A. Giảm khoái cảm tình dục",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Sản phụ khoa ĐHYHN, các nhược điểm thường gặp của bao cao su gồm: làm giảm cảm giác/giảm khoái cảm tình dục ở cả hai giới, gây gián đoạn cuộc giao hợp, có thể gây dị ứng latex...",
-      "exp": "Theo Giáo trình Sản phụ khoa ĐHYHN, các nhược điểm thường gặp của bao cao su gồm: làm giảm cảm giác/giảm khoái cảm tình dục ở cả hai giới, gây gián đoạn cuộc giao hợp, có thể gây dị ứng latex (một tỷ lệ nhỏ), và đòi hỏi tuân thủ đúng kỹ thuật mỗi lần quan hệ để tránh rách hoặc tuột.\n\n• Phân tích các phương án khác:\n- B. Giá thành đắt, khó kiếm: Sai vì ngược lại, ưu điểm nổi bật của bao cao su là giá thành rẻ, dễ mua, dễ tiếp cận rộng rãi và không cần kê đơn hay nhân viên y tế thực hiện. Phương án này chỉ có thể đúng nếu nói về một số biện pháp chi phí cao đòi hỏi thủ thuật y tế (như que cấy tránh thai, DCTC giải phóng levonorgestrel).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B và khuyết 2 phương án nhiễu C/D. Kiến thức chính xác theo Sản phụ khoa ĐHYHN; đáp án giữ nguyên là A."
+      "exp": "Theo Giáo trình Sản phụ khoa ĐHYHN, các nhược điểm thường gặp của bao cao su gồm: làm giảm cảm giác/giảm khoái cảm tình dục ở một số cặp đôi, gây gián đoạn cuộc giao hợp, phụ thuộc hợp tác bạn tình và có thể gây dị ứng latex.\n\n• Phân tích các phương án khác:\n- B. Giá thành đắt, khó tìm mua: Sai hoàn toàn vì ngược lại, bao cao su có ưu điểm giá rẻ, phổ biến, dễ tiếp cận rộng rãi.\n- C. Gây tăng cân và rối loạn nội tiết: Sai vì bao cao su là biện pháp cơ học không chứa hormon; nhược điểm này thuộc nhóm tránh thai nội tiết (thuốc tiêm DMPA, thuốc cấy/uống).\n- D. Cần nhân viên y tế thực hiện thủ thuật: Sai vì người dùng tự sử dụng dễ dàng tại nhà; nhược điểm này đúng với đặt dụng cụ tử cung (DCTC) hoặc cấy que tránh thai."
     },
     {
       "id": "q_117",
@@ -2482,13 +2520,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Di truyền & Sàng lọc trước sinh",
       "q": "Câu 118 (Phần III). [Câu 21 - Ý 21.2] 21.2. Xét nghiệm thấy bệnh nhân có NST giới tính là XXY, nguyên nhân gây dậy thì muộn ở bệnh nhân là:",
       "options": [
-        "A. Tinh hoàn không phát triển (Suy tinh hoàn nguyên phát)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích]"
+        "A. Tinh hoàn không phát triển (Suy sinh dục nguyên phát do thừa NST X)",
+        "B. Suy tuyến yên bẩm sinh (giảm tiết LH, FSH)",
+        "C. Suy vùng dưới đồi bẩm sinh (Hội chứng Kallmann thiếu GnRH)",
+        "D. Tăng tiết quá mức hormon tuyến giáp"
       ],
       "correct_idx": 0,
-      "ans": "A. Tinh hoàn không phát triển (Suy tinh hoàn nguyên phát)",
+      "ans": "A. Tinh hoàn không phát triển (Suy sinh dục nguyên phát do thừa NST X)",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): - 21.1 (A): Theo bảng phân độ dậy thì Tanner ở nam giới: G1 (trước dậy thì) đặc trưng bởi thể tích tinh hoàn < 4 ml (bệnh nhân này 2 ml) và dương vật dạng trẻ em (~4 cm); P1 đặc trưng bởi...",
-      "exp": "- 21.1 (A): Theo bảng phân độ dậy thì Tanner ở nam giới: G1 (trước dậy thì) đặc trưng bởi thể tích tinh hoàn < 4 ml (bệnh nhân này 2 ml) và dương vật dạng trẻ em (~4 cm); P1 đặc trưng bởi hoàn toàn không có lông mu. Do đó phân độ là G1, P1 (đồng thời bệnh nhân 14 tuổi vẫn G1 là đủ tiêu chuẩn chẩn đoán dậy thì muộn).\n- 21.2 (A): Bộ NST giới tính XXY (47,XXY) là Hội chứng Klinefelter — nguyên nhân di truyền phổ biến nhất gây suy sinh dục nguyên phát ở nam giới. Thừa một NST X làm thoái hóa, xơ hóa ống sinh tinh và suy tế bào Leydig khiến tinh hoàn nhỏ, không phát triển, dẫn đến giảm testosterone và tăng phản hồi LH, FSH.\n- 21.3 (B): Do tổn thương nguyên phát tại tinh hoàn (suy sinh dục tăng gonadotropin, bản thân LH và FSH nội sinh đã tăng cao nhưng tinh hoàn không đáp ứng), phương pháp điều trị chuẩn là liệu pháp thay thế testosterone ngoại sinh nhằm kích thích phát triển đặc tính sinh dục nam thứ phát, khối cơ, mật độ xương và tâm sinh lý.\n\n• Phân tích các phương án khác:\n- Tiểu câu 21.1: G2 đòi hỏi tinh hoàn ≥ 4 ml (da bìu mỏng đỏ hơn); P2 đòi hỏi bắt đầu có lông mu thưa mảnh ở gốc dương vật. Do đó B, C, D đều sai với dữ kiện 'tinh hoàn 2 ml, không có lông mu'.\n- Tiểu câu 21.2: Các phương án nhiễu như suy tuyến yên, suy vùng dưới đồi là nguyên nhân gây suy sinh dục THỨ PHÁT (giảm gonadotropin — như hội chứng Kallmann, u tuyến yên), không phải cơ chế của hội chứng Klinefelter (47,XXY).\n- Tiểu câu 21.3:\n  + A. Theo dõi: Sai vì bệnh nhân đã 14 tuổi (đạt ngưỡng dậy thì muộn) và đã xác định nguyên nhân thực thể là hội chứng Klinefelter, không thể tự dậy thì bình thường; chỉ 'theo dõi' khi là trẻ < 14 tuổi dậy thì bình thường (như case trẻ 11 tuổi G2P2) hoặc chậm dậy thì thể tạng lành tính.\n  + C. Sử dụng LH, FSH và D. Điều trị GnRH: Sai vì trong suy sinh dục nguyên phát, trục dưới đồi – tuyến yên vẫn hoạt động mạnh (LH, FSH nội sinh đã cao), tinh hoàn xơ hóa không đáp ứng với kích thích gonadotropin; hai phương pháp này chỉ đúng trong điều trị suy sinh dục THỨ PHÁT (do thiếu GnRH hoặc suy tuyến yên).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B/C/D ở cả 3 tiểu câu; viết thường tên riêng 'tanner' -> sửa thành 'Tanner'; tiểu câu 21.2 bị khuyết các phương án nhiễu B, C, D (bản ISSR K118 có B. Suy tuyến yên, C. Suy vùng dưới đồi, D. Cả 3 ý trên). Nội dung chuyên môn rõ ràng; đáp án giữ nguyên: 21.1-A, 21.2-A, 21.3-B.",
+      "exp": "Bộ NST giới tính XXY (47,XXY) là HỘI CHỨNG KLINEFELTER — nguyên nhân di truyền phổ biến nhất gây SUY SINH DỤC NGUYÊN PHÁT ở nam giới (suy sinh dục tăng gonadotropin). Thừa 1 NST X làm thoái hóa, xơ hóa ống sinh tinh và suy tế bào Leydig khiến tinh hoàn nhỏ, không phát triển, giảm testosterone và tăng phản hồi LH, FSH.\n\n• Phân tích các phương án khác:\n- B. Suy tuyến yên bẩm sinh và C. Suy vùng dưới đồi (Hội chứng Kallmann): Sai với Klinefelter (47,XXY). Đây là nguyên nhân gây SUY SINH DỤC THỨ PHÁT (giảm gonadotropin: LH, FSH đều thấp). Sẽ đúng nếu xét nghiệm cho thấy LH, FSH thấp kèm mất khứu giác (Kallmann) hoặc u tuyến yên.\n- D. Tăng tiết quá mức hormon tuyến giáp: Sai vì cường giáp làm tăng SHBG gây suy sinh dục chức năng thứ phát, không phải cơ chế bệnh sinh của bất thường NST 47,XXY.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s3_r24"
     },
     {
@@ -2667,15 +2707,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: RV ĐMPH",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 128 (Phần III). [Câu 28] 28. Hình ảnh:\nK nguyên bào nuôi",
+      "q": "Câu 128 (Phần III). [Câu 28] 28. Trên tiêu bản giải phẫu bệnh tử cung thấy khối u gồm hai thành phần đơn bào nuôi và hợp bào nuôi tăng sản ác tính mạnh, xuất huyết - hoại tử lan rộng, xâm nhập sâu cơ tử cung - mạch máu và KHÔNG CÒN CẤU TRÚC GAI RAU. Đây là hình ảnh của:",
       "options": [
-        "A. Ung thư nguyên bào nuôi (Choriocarcinoma) — mục ghi chú thiếu hình ảnh và phương án trắc nghiệm gốc",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
+        "B. Chửa trứng toàn phần",
+        "C. Chửa trứng xâm nhập",
+        "D. Ung thư biểu mô nội mạc tử cung"
       ],
       "correct_idx": 0,
-      "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma) — mục ghi chú thiếu hình ảnh và phương án trắc nghiệm gốc",
+      "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Giải phẫu bệnh ĐHYHN, các đặc điểm hình ảnh kinh điển dùng để nhận diện Ung thư nguyên bào nuôi (Choriocarcinoma) trong đề thi gồm: 1. Đại thể: Khối u mềm, mủn, màu đỏ thẫm...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh ĐHYHN, các đặc điểm hình ảnh kinh điển dùng để nhận diện Ung thư nguyên bào nuôi (Choriocarcinoma) trong đề thi gồm:\n1. Đại thể: Khối u mềm, mủn, màu đỏ thẫm hoặc tím đen do xuất huyết – hoại tử mạnh, xâm nhập sâu phá hủy cơ tử cung (có thể thủng thanh mạc).\n2. Vi thể (điểm nhận diện cốt lõi trên tiêu bản): Tăng sản ác tính hỗn hợp cả hai thành phần ĐƠN BÀO NUÔI (tế bào đa diện, nhân lớn không đều, nhiều hình ảnh nhân chia bất thường) và HỢP BÀO NUÔI (tế bào khổng lồ đa nhân, bào tương rộng ưa toan đậm), kèm XUẤT HUYẾT – HOẠI TỬ lan rộng, xâm nhập sâu vào lớp cơ tử cung và mạch máu. Đặc biệt: KHÔNG CÒN CẤU TRÚC GAI RAU.\n\n• Phân tích các phương án khác:\n- Chửa trứng toàn phần / bán phần: Sẽ đúng nếu tiêu bản vẫn còn các gai rau phù nề thoái hóa nước (không có hiện tượng xâm nhập phá hủy cơ tử cung và hoại tử xuất huyết ác tính).\n- Chửa trứng xâm nhập: Sẽ đúng nếu thấy tổn thương xâm nhập sâu vào lớp cơ tử cung nhưng VẪN CÒN CẤU TRÚC GAI RAU phù nề (điểm phân biệt quan trọng nhất với K nguyên bào nuôi).\n- Ung thư biểu mô nội mạc tử cung: Sẽ đúng nếu tiêu bản gồm các ống tuyến ác tính xếp sát nhau lưng tựa lưng, không có hợp bào nuôi và đơn bào nuôi.\n\n• Ghi chú hiệu đính:\nĐề gốc CHỈ LÀ GHI CHÚ NGẮN ('28. Hình ảnh: K nguyên bào nuôi'), bị khuyết hoàn toàn hình ảnh tiêu bản vi thể/đại thể, câu dẫn và 4 phương án A/B/C/D. Không có đáp án trắc nghiệm để thay đổi; đã bổ sung đầy đủ tiêu chuẩn nhận diện hình ảnh Giải phẫu bệnh ĐHYHN để ôn tập."
+      "exp": "Theo Giáo trình Giải phẫu bệnh ĐHYHN, hình ảnh vi thể đặc trưng của UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma) là sự tăng sản ác tính hỗn hợp cả đơn bào nuôi (nhân lớn dị dạng, nhiều nhân chia bất thường) và hợp bào nuôi (tế bào khổng lồ đa nhân bào tương ưa toan), xâm nhập sâu cơ tử cung - mạch máu kèm xuất huyết hoại tử rộng và KHÔNG CÒN CẤU TRÚC GAI RAU.\n\n• Phân tích các phương án khác:\n- B. Chửa trứng toàn phần: Sai vì trên tiêu bản vẫn thấy toàn bộ các gai rau phù nước thoái hóa, không xâm nhập phá hủy cơ tử cung.\n- C. Chửa trứng xâm nhập: Sai vì dù xâm nhập sâu cơ tử cung nhưng VẪN CÒN CẤU TRÚC GAI RAU phù nước (tiêu chuẩn phân biệt then chốt với K nguyên bào nuôi).\n- D. Ung thư biểu mô nội mạc tử cung: Sai vì gồm các ống tuyến ác tính xếp lưng tựa lưng, không có hợp bào nuôi và đơn bào nuôi."
     },
     {
       "id": "q_129",
@@ -2884,15 +2926,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: RV ĐMPH",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 140 (Phần III). [Câu 38] 38. Tại sao cần định lượng đường huyết thường xuyên cho PNCT:",
+      "q": "Câu 140 (Phần III). [Câu 38] 38. Tại sao cần định lượng và tầm soát đường huyết cho phụ nữ có thai?",
       "options": [
-        "A. Nguy cơ ĐTĐ thai kỳ do giảm nhạy cảm insulin",
-        "B. Tăng đường huyết"
+        "A. Nguy cơ đái tháo đường thai kỳ do các hormon rau thai gây giảm nhạy cảm insulin (kháng insulin)",
+        "B. Mọi phụ nữ mang thai đều tăng đường huyết lúc đói sinh lý rất cao",
+        "C. Nguy cơ phá hủy tế bào beta tụy cấp tính do miễn dịch tự thân",
+        "D. Thận thai phụ ngừng lọc hoàn toàn glucose nên dễ gây tăng đường huyết"
       ],
       "correct_idx": 0,
-      "ans": "A. Nguy cơ ĐTĐ thai kỳ do giảm nhạy cảm insulin",
+      "ans": "A. Nguy cơ đái tháo đường thai kỳ do các hormon rau thai gây giảm nhạy cảm insulin (kháng insulin)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt tuần 24–28), bánh rau tiết ra nồng độ cao các hormon kháng insulin — nổi bật nhất là hPL (human Placental...",
-      "exp": "Theo Giáo trình Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt tuần 24–28), bánh rau tiết ra nồng độ cao các hormon kháng insulin — nổi bật nhất là hPL (human Placental Lactogen) cùng progesterone, estrogen, cortisol và prolactin — gây ra tình trạng GIẢM NHẠY CẢM INSULIN (kháng insulin) để ưu tiên cung cấp glucose cho thai nhi. Nếu tế bào beta tụy mẹ không tăng tiết đủ insulin bù trừ sẽ phát sinh ĐÁI THÁO ĐƯỜNG THAI KỲ (GDM), làm tăng nguy cơ thai to, đa ối, tiền sản giật, thai chết lưu và hạ đường huyết sơ sinh, nên cần tầm soát và theo dõi đường huyết.\n\n• Phân tích các phương án khác:\n- B. Tăng đường huyết: Sai vì diễn đạt quá chung chung, không phản ánh đúng cơ chế bệnh sinh (kháng insulin do hormon rau thai) và mục đích tầm soát đái tháo đường thai kỳ (thực tế phụ nữ mang thai bình thường thậm chí có đường huyết lúc đói thấp hơn người không mang thai do thai tiêu thụ glucose liên tục).\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B, khuyết 2 phương án nhiễu C/D và viết tắt 'PNCT' (phụ nữ có thai), 'ĐTĐ' (đái tháo đường). Kiến thức chuẩn Sinh lý học – Sản phụ khoa ĐHYHN; đáp án giữ nguyên là A."
+      "exp": "Theo Giáo trình Sinh lý học và Sản phụ khoa ĐHYHN, từ nửa sau thai kỳ (đặc biệt tuần 24–28), bánh rau tiết nồng độ cao các hormon đối kháng insulin (nổi bật là hPL cùng progesterone, estrogen, cortisol, prolactin) gây GIẢM NHẠY CẢM INSULIN (kháng insulin). Nếu tế bào beta tụy mẹ không tăng tiết đủ insulin bù trừ sẽ gây ĐÁI THÁO ĐƯỜNG THAI KỲ (GDM) với nhiều biến chứng nguy hiểm cho cả mẹ và thai.\n\n• Phân tích các phương án khác:\n- B. Mọi thai phụ đều tăng đường huyết lúc đói sinh lý: Sai vì thực tế ở thai phụ bình thường, đường huyết lúc đói có xu hướng GIẢM nhẹ do thai tiêu thụ glucose liên tục qua bánh rau.\n- C. Phá hủy tế bào beta tụy do tự miễn: Sai vì đó là cơ chế của đái tháo đường type 1, không phải cơ chế chủ đạo của đái tháo đường thai kỳ.\n- D. Thận ngừng lọc glucose: Sai vì mức lọc cầu thận (GFR) trong thai kỳ tăng mạnh nên lượng glucose lọc qua cầu thận tăng lên."
     },
     {
       "id": "q_141",
@@ -2900,15 +2944,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần III",
       "part_title": "PHẦN III: RV ĐMPH",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 141 (Phần III). [Câu 39] 39. Một số câu về K NBN",
+      "q": "Câu 141 (Phần III). [Câu 39] 39. Nhận định nào sau đây ĐÚNG về đặc điểm giải phẫu bệnh và lâm sàng của Ung thư nguyên bào nuôi (Choriocarcinoma)?",
       "options": [
-        "A. Chủ đề ôn tập tổng hợp về Ung thư nguyên bào nuôi (Choriocarcinoma) — không có câu hỏi và phương án gốc",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Di căn xa rất sớm chủ yếu theo đường máu (thường gặp nhất tới phổi), tiêu bản vi thể không còn cấu trúc gai rau và theo dõi bằng định lượng β-hCG",
+        "B. Di căn xa chủ yếu theo đường bạch huyết vùng chậu tương tự ung thư cổ tử cung",
+        "C. Tiêu bản vi thể luôn thấy rõ cấu trúc gai rau phù nước kèm phản ứng màng rụng mạnh",
+        "D. Chỉ có thể theo dõi sau điều trị bằng siêu âm ổ bụng mà không có chất chỉ điểm sinh hóa đặc hiệu"
       ],
       "correct_idx": 0,
-      "ans": "A. Chủ đề ôn tập tổng hợp về Ung thư nguyên bào nuôi (Choriocarcinoma) — không có câu hỏi và phương án gốc",
+      "ans": "A. Di căn xa rất sớm chủ yếu theo đường máu (thường gặp nhất tới phổi), tiêu bản vi thể không còn cấu trúc gai rau và theo dõi bằng định lượng β-hCG",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa ĐHYHN, các câu hỏi thi Module S2.11 xoay quanh Ung thư nguyên bào nuôi (K NBN) tập trung vào 5 kiến thức cốt lõi: 1. Đường di căn xa chính: Di...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa ĐHYHN, các câu hỏi thi Module S2.11 xoay quanh Ung thư nguyên bào nuôi (K NBN) tập trung vào 5 kiến thức cốt lõi:\n1. Đường di căn xa chính: Di căn sớm theo ĐƯỜNG MẠCH MÁU (thường gặp nhất tới phổi ~80%, âm đạo ~30%, não, gan).\n2. Đặc điểm vi thể chẩn đoán: Tăng sản ác tính hỗn hợp đơn bào nuôi và hợp bào nuôi, xuất huyết – hoại tử mạnh, xâm nhập cơ tử cung và mạch máu, KHÔNG CÒN CẤU TRÚC GAI RAU.\n3. Biểu hiện đáp ứng miễn dịch tại chỗ: Không có phản ứng màng rụng, có xâm nhập các tế bào viêm đơn nhân (lympho bào, đại thực bào).\n4. Theo dõi sau điều trị chửa trứng / K NBN: Định lượng β-hCG huyết thanh định kỳ là xét nghiệm quan trọng nhất.\n5. Biến chứng cấp cứu: Xâm nhập xuyên thủng cơ tử cung gây vỡ tử cung, chảy máu ồ ạt trong ổ bụng (xử trí vừa hồi sức vừa phẫu thuật cấp cứu).\n\n• Phân tích các phương án khác:\n- Di căn theo đường bạch huyết: Sai với K NBN (đúng với đa số ung thư biểu mô như ung thư cổ tử cung, ung thư vú).\n- Còn cấu trúc gai rau phù nước: Sai với K NBN; đúng khi hỏi chửa trứng toàn phần, bán phần hoặc chửa trứng xâm nhập.\n- Có phản ứng màng rụng: Sai trong K NBN; đúng trong thai kỳ bình thường hoặc phản ứng Arias-Stella của chửa ngoài tử cung.\n\n• Ghi chú hiệu đính:\nĐề gốc KHÔNG phải câu hỏi trắc nghiệm hoàn chỉnh mà chỉ là dòng ghi chú tóm tắt chủ đề ('39. Một số câu về K NBN' — Ung thư nguyên bào nuôi). Không có phương án gốc để chọn; đã hệ thống hóa đầy đủ các câu hỏi trọng tâm nhất về K nguyên bào nuôi trong ngân hàng đề Module S2.11 ĐHYHN."
+      "exp": "Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa ĐHYHN, Ung thư nguyên bào nuôi (K NBN / Choriocarcinoma) có các đặc trưng kinh điển: (1) Tế bào nuôi xâm nhập mạch máu cực sớm nên di căn xa chủ yếu theo ĐƯỜNG MÁU (phổi ~80%, âm đạo ~30%, gan, não); (2) Vi thể tăng sản ác tính đơn bào nuôi + hợp bào nuôi, xuất huyết hoại tử rộng, KHÔNG CÒN CẤU TRÚC GAI RAU và không có phản ứng màng rụng; (3) Theo dõi bằng định lượng β-hCG huyết thanh.\n\n• Phân tích các phương án khác:\n- B. Di căn chủ yếu đường bạch huyết: Sai với K NBN (đúng với ung thư cổ tử cung, ung thư nội mạc tử cung, ung thư vú).\n- C. Còn cấu trúc gai rau phù nước kèm phản ứng màng rụng: Sai vì K NBN không còn gai rau và không có phản ứng màng rụng (còn gai rau phù nước xâm nhập cơ là Chửa trứng xâm nhập).\n- D. Không có chất chỉ điểm sinh hóa đặc hiệu: Sai hoàn toàn vì β-hCG là dấu ấn sinh hóa cực kỳ đặc hiệu và nhạy cảm để chẩn đoán và theo dõi điều trị K NBN."
     },
     {
       "id": "q_142",
@@ -3031,13 +3077,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
       "q": "Câu 148 (Phần IV). [I - Câu 3] 3. Dấu hiệu khởi đầu của dậy thì ở nữ:",
       "options": [
-        "A. Vú to",
-        "B. Kinh nguyệt"
+        "A. Tuyến vú bắt đầu phát triển (xuất hiện nụ vú - Thelarche)",
+        "B. Xuất hiện kinh nguyệt lần đầu (Menarche)",
+        "C. Mọc lông nách và lông mu (Pubarche)",
+        "D. Đạt đỉnh tăng vọt chiều cao"
       ],
       "correct_idx": 0,
-      "ans": "A. Vú to",
+      "ans": "A. Tuyến vú bắt đầu phát triển (xuất hiện nụ vú - Thelarche)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Sinh lý học và Sản phụ khoa Đại học Y Hà Nội, quá trình dậy thì bình thường ở trẻ nữ diễn ra theo một trình tự sinh lý kinh điển: 1. Khởi đầu bằng sự phát triển của tuyến vú...",
-      "exp": "Theo Giáo trình Sinh lý học và Sản phụ khoa Đại học Y Hà Nội, quá trình dậy thì bình thường ở trẻ nữ diễn ra theo một trình tự sinh lý kinh điển:\n1. Khởi đầu bằng sự phát triển của tuyến vú (Thelarche - xuất hiện nụ vú, Tanner B2), thường xảy ra ở độ tuổi 8–13 (trung bình khoảng 10–11 tuổi) dưới tác dụng của estrogen bắt đầu tăng từ buồng trứng.\n2. Tiếp theo là mọc lông mu và lông nách (Pubarche/Adrenarche) do androgen tuyến thượng thận và buồng trứng.\n3. Giai đoạn tăng vọt chiều cao (Growth spurt).\n4. Cuối cùng mới xuất hiện kinh nguyệt lần đầu (Menarche), thường xảy ra sau khi tuyến vú bắt đầu phát triển khoảng 2 – 2,5 năm (thường ở giai đoạn Tanner B4).\n\n• Phân tích các phương án khác:\n- Kinh nguyệt: Sai vì kinh nguyệt lần đầu (Menarche) là dấu hiệu xuất hiện MUỘN, đánh dấu giai đoạn hoàn thiện dần của trục hạ đồi - tuyến yên - buồng trứng chứ không phải dấu hiệu khởi đầu dậy thì. Sẽ là đáp án đúng nếu câu hỏi là 'Dấu hiệu xuất hiện muộn nhất trong trình tự dậy thì ở nữ' hoặc 'Dấu hiệu chứng tỏ chu kỳ nội tiết buồng trứng đã đủ kích thích niêm mạc tử cung bong ra'.\n- Mọc lông mu, lông nách (phương án phục dựng): Sai vì thường xuất hiện sau phát triển tuyến vú khoảng 6 tháng (trừ một tỷ lệ nhỏ biến thể bình thường). Sẽ đúng nếu hỏi dấu hiệu đặc trưng của hoạt hóa tuyến thượng thận (Adrenarche).\n- Lớn nhanh / tăng vọt chiều cao (phương án phục dựng): Sai vì đỉnh tăng trưởng chiều cao ở nữ thường đạt ở giai đoạn Tanner B2–B3, sau khi nụ vú bắt đầu xuất hiện. Sẽ đúng nếu hỏi dấu hiệu đạt đỉnh trước khi có kinh nguyệt lần đầu khoảng 6–12 tháng.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B/C/D và thiếu 2 phương án nhiễu so với đề chuẩn ĐHYHN (bản đầy đủ có 4 phương án: A. Lớn nhanh, B. Kinh nguyệt, C. Mọc lông nách, lông mu, D. Tuyến vú bắt đầu phát triển). Sửa/phục dựng: Giữ nguyên nội dung câu hỏi, phục dựng đủ 4 phương án theo đề chuẩn ĐHYHN. Đáp án vẫn giữ nguyên là 'Vú to (Tuyến vú bắt đầu phát triển)'."
+      "exp": "Theo Giáo trình Sinh lý học và Sản phụ khoa ĐHYHN, trình tự dậy thì sinh lý kinh điển ở trẻ nữ là: (1) Khởi đầu bằng PHÁT TRIỂN TUYẾN VÚ (xuất hiện nụ vú, Tanner B2, thường 8–13 tuổi dưới tác dụng estrogen buồng trứng) → (2) Mọc lông mu, lông nách → (3) Đỉnh tăng vọt chiều cao → (4) Xuất hiện kinh nguyệt lần đầu (Menarche, thường sau phát triển vú 2–2,5 năm ở Tanner B4).\n\n• Phân tích các phương án khác:\n- B. Kinh nguyệt lần đầu: Sai vì đây là dấu hiệu xuất hiện MUỘN nhất trong chuỗi dậy thì ở nữ. Sẽ đúng nếu đề hỏi dấu hiệu xuất hiện muộn nhất của dậy thì nữ.\n- C. Mọc lông mu, lông nách: Sai vì thường xuất hiện sau khi có nụ vú khoảng 6 tháng (liên quan hoạt hóa androgen thượng thận - Adrenarche).\n- D. Đạt đỉnh tăng vọt chiều cao: Sai vì xảy ra ở giai đoạn Tanner B2–B3, sau khi nụ vú bắt đầu phát triển và trước kinh nguyệt lần đầu khoảng 6–12 tháng."
     },
     {
       "id": "q_149",
@@ -3045,15 +3093,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 149 (Phần IV). [III - Câu 1] 1. Ảnh hưởng phân phối thuốc trong PNCT do:",
+      "q": "Câu 149 (Phần IV). [III - Câu 1] 1. Sự phân bố thuốc (Distribution) ở phụ nữ có thai bị thay đổi rõ rệt do GIẢM yếu tố nào sau đây?",
       "options": [
-        "A. Giảm pH dịch vị",
-        "B. Giảm albumin"
+        "A. Giảm pH dịch vị dạ dày",
+        "B. Giảm nồng độ albumin huyết tương",
+        "C. Giảm thể tích máu và dịch ngoại bào",
+        "D. Giảm cung lượng tim"
       ],
       "correct_idx": 1,
-      "ans": "B. Giảm albumin",
+      "ans": "B. Giảm nồng độ albumin huyết tương",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Dược lý học Đại học Y Hà Nội (bài Sử dụng thuốc cho phụ nữ có thai), trong thai kỳ, giai đoạn phân bố thuốc (Distribution) bị thay đổi rõ rệt do: - Tăng tổng lượng nước cơ...",
-      "exp": "Theo Giáo trình Dược lý học Đại học Y Hà Nội (bài Sử dụng thuốc cho phụ nữ có thai), trong thai kỳ, giai đoạn phân bố thuốc (Distribution) bị thay đổi rõ rệt do:\n- Tăng tổng lượng nước cơ thể, tăng thể tích máu/huyết tương (~40–50%), tăng dịch ngoại bào và tăng tích tụ mô mỡ -> làm tăng thể tích phân bố ($V_d$) của cả thuốc tan trong nước và thuốc tan trong lipid.\n- Giảm nồng độ albumin huyết tương (do hiện tượng pha loãng máu sinh lý) -> làm giảm tỷ lệ thuốc gắn với protein huyết tương, dẫn đến TĂNG tỷ lệ thuốc ở dạng tự do (dạng có hoạt tính dược lý, dễ đi vào mô đích, dễ qua hàng rào rau thai và cũng dễ bị chuyển hóa/thải trừ hơn).\n\n• Phân tích các phương án khác:\n- Giảm pH dịch vị: Sai vì hai lý do: (1) Ở phụ nữ có thai, pH dịch vị thực tế TĂNG lên (do giảm tiết acid HCl) kèm giảm nhu động dạ dày - ruột; (2) Sự thay đổi pH dịch vị ảnh hưởng đến giai đoạn HẤP THU (Absorption) thuốc qua đường tiêu hóa chứ không phải giai đoạn phân bố. Sẽ liên quan đến đáp án đúng nếu hỏi 'Yếu tố ảnh hưởng đến sự hấp thu thuốc đường uống ở PNCT' (tăng pH dịch vị, chậm làm rỗng dạ dày).\n- Thể tích máu / Dịch ngoại bào (phương án phục dựng): Sai vì trong thai kỳ các yếu tố này TĂNG chứ không giảm. Sẽ đúng nếu đề hỏi 'Sự phân bố thuốc ở PNCT thay đổi do TĂNG yếu tố nào?'.\n- Cung lượng tim (phương án phục dựng): Sai vì cung lượng tim TĂNG 30–50% trong thai kỳ, chủ yếu làm tăng lưu lượng máu tới thận (tăng mức lọc cầu thận GFR -> tăng thải trừ thuốc qua thận) và tăng tưới máu gan/các mô.\n\n• Ghi chú hiệu đính:\nĐề gốc viết tắt 'PNCT' (Phụ nữ có thai), dùng từ 'phân phối thuốc' (thuật ngữ chuẩn Dược lý là 'phân bố thuốc'), thiếu ký hiệu A/B/C/D và thiếu 2 phương án nhiễu (đề chuẩn ĐHYHN có thêm: 'Thể tích máu' và 'Cung lượng tim'). Sửa/phục dựng: Chuẩn hóa câu hỏi thành 'Ảnh hưởng của quá trình mang thai lên sự phân bố thuốc ở phụ nữ có thai do giảm:' và phục dựng đủ 4 phương án. Đáp án vẫn giữ nguyên là 'Giảm albumin (Giảm nồng độ albumin huyết tương)'."
+      "exp": "Theo Giáo trình Dược lý học ĐHYHN (bài Sử dụng thuốc cho phụ nữ có thai), trong thai kỳ sự pha loãng máu sinh lý làm GIẢM NỒNG ĐỘ ALBUMIN HUYẾT TƯƠNG → giảm tỷ lệ thuốc gắn với protein huyết tương → TĂNG tỷ lệ thuốc ở dạng tự do (dạng có hoạt tính dược lý và dễ khuếch tán qua hàng rào rau thai), làm thay đổi trực tiếp giai đoạn phân bố thuốc.\n\n• Phân tích các phương án khác:\n- A. Giảm pH dịch vị dạ dày: Sai cả chiều thay đổi lẫn giai đoạn dược động học — ở thai phụ pH dịch vị TĂNG (giảm tiết HCl) và ảnh hưởng đến giai đoạn HẤP THU đường uống chứ không phải phân bố.\n- C. Giảm thể tích máu và dịch ngoại bào: Sai chiều vì trong thai kỳ tổng lượng nước, thể tích huyết tương (+40–50%) và dịch ngoại bào TĂNG mạnh (làm tăng Vd của thuốc tan trong nước).\n- D. Giảm cung lượng tim: Sai chiều vì cung lượng tim trong thai kỳ TĂNG 30–50%, làm tăng lưu lượng máu thận (tăng GFR → tăng thải trừ thuốc qua thận)."
     },
     {
       "id": "q_150",
@@ -3061,15 +3111,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 150 (Phần IV). [III - Câu 2] 2. Dấu hiệu di căn xa của K NBN là:\nXâm nhập máu",
+      "q": "Câu 150 (Phần IV). [III - Câu 2] 2. Dấu hiệu/con đường di căn xa đặc trưng và sớm nhất của Ung thư nguyên bào nuôi (Choriocarcinoma) là:",
       "options": [
-        "A. Xâm nhập máu (Di căn theo đường mạch máu).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Xâm nhập mạch máu và di căn theo đường máu",
+        "B. Di căn sớm chủ yếu theo đường bạch huyết",
+        "C. Lan trực tiếp theo bề mặt thanh mạc phúc mạc",
+        "D. Chỉ xâm lấn tại chỗ trong lớp cơ tử cung, không bao giờ di căn xa"
       ],
       "correct_idx": 0,
-      "ans": "A. Xâm nhập máu (Di căn theo đường mạch máu).",
+      "ans": "A. Xâm nhập mạch máu và di căn theo đường máu",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Giải phẫu bệnh Đại học Y Hà Nội, Ung thư biểu mô nguyên bào nuôi (Choriocarcinoma - K NBN) là một khối u ác tính có nguồn gốc từ tế bào nuôi của bánh rau, đặc trưng bởi sự...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh Đại học Y Hà Nội, Ung thư biểu mô nguyên bào nuôi (Choriocarcinoma - K NBN) là một khối u ác tính có nguồn gốc từ tế bào nuôi của bánh rau, đặc trưng bởi sự tăng sinh mất kiểm soát của cả đơn bào nuôi và hợp bào nuôi, hoàn toàn không còn hình ảnh gai rau, kèm hoại tử và xuất huyết rất rộng. Do đặc tính sinh học vốn có của tế bào nuôi là ăn mòn và xâm nhập thành mạch máu, tế bào K NBN xâm nhập cực sớm vào các xoang tĩnh mạch và mạch máu cơ tử cung, từ đó di căn xa rất sớm và chủ yếu theo ĐƯỜNG MÁU. Các vị trí di căn xa thường gặp nhất theo thứ tự là: Phổi (~80%), âm đạo (~30%), tiểu khung, gan, não và thận.\n\n• Phân tích các phương án khác:\n- Di căn theo đường bạch huyết (phương án phục dựng): Sai vì K NBN rất hiếm khi di căn theo đường bạch huyết, khác biệt rõ với các ung thư biểu mô (carcinoma) thông thường khác. Sẽ là đáp án đúng nếu hỏi đường di căn chính của ung thư cổ tử cung, ung thư nội mạc tử cung, ung thư vú hoặc ung thư dạ dày.\n- Ung thư âm đạo (phương án phục dựng): Sai vì nhân di căn âm đạo (thường có màu tím sẫm, dễ chảy máu) là MỘT VỊ TRÍ di căn chứ không phải cơ chế/dấu hiệu vi thể của đường di căn xa, và đó là di căn từ K NBN chứ không phải ung thư nguyên phát của âm đạo.\n- Xâm lấn cơ tử cung (phương án phục dựng): Sai vì đây là biểu hiện xâm lấn tại chỗ (gặp trong cả chửa trứng xâm nhập và K NBN), không phải dấu hiệu của di căn xa.\n\n• Ghi chú hiệu đính:\nĐề gốc viết tắt 'K NBN' (Ung thư nguyên bào nuôi / Choriocarcinoma), thiếu ký hiệu A/B/C/D và thiếu 3 phương án nhiễu (đề gốc GPB S2.11 ĐHYHN gồm 4 phương án: A. Di căn theo đường mạch máu, B. Di căn theo đường bạch huyết, C. Ung thư âm đạo, D. Xâm lấn cơ tử cung). Sửa/phục dựng: Phục dựng đầy đủ tên bệnh 'Ung thư nguyên bào nuôi' và 4 phương án. Đáp án vẫn giữ nguyên là 'Xâm nhập máu (Di căn theo đường mạch máu)'."
+      "exp": "Theo Giáo trình Giải phẫu bệnh ĐHYHN, do bản chất sinh học của nguyên bào nuôi là ăn mòn thành mạch máu, tế bào Ung thư nguyên bào nuôi (Choriocarcinoma) xâm nhập cực sớm vào các xoang tĩnh mạch và mạch máu cơ tử cung, từ đó DI CĂN XA RẤT SỚM VÀ CHỦ YẾU THEO ĐƯỜNG MÁU (hay gặp nhất tới phổi ~80%, âm đạo ~30%, gan, não).\n\n• Phân tích các phương án khác:\n- B. Di căn chủ yếu theo đường bạch huyết: Sai với K nguyên bào nuôi; đây là đường di căn chính của đa số ung thư biểu mô (ung thư cổ tử cung, ung thư nội mạc tử cung, ung thư vú). Sẽ đúng nếu đề hỏi đường di căn chính của K cổ tử cung.\n- C. Lan theo bề mặt thanh mạc phúc mạc: Sai với K nguyên bào nuôi; đây là con đường lan truyền điển hình của ung thư biểu mô buồng trứng (gieo rắc phúc mạc). Sẽ đúng nếu đề hỏi ung thư buồng trứng.\n- D. Không bao giờ di căn xa: Sai hoàn toàn vì K nguyên bào nuôi nổi tiếng di căn xa rất sớm (nhiều bệnh nhân phát hiện bệnh nhờ triệu chứng ho ra máu do di căn phổi hoặc chảy máu nhân di căn âm đạo)."
     },
     {
       "id": "q_151",
@@ -3077,15 +3129,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 151 (Phần IV). [III - Câu 3] 3. Cho một hình ảnh tiêu bản, mũi tên chỉ vào hợp bào nuôi.Hỏi đây là tiêu bản của:\nK NBN",
+      "q": "Câu 151 (Phần IV). [III - Câu 3] 3. Trên hình ảnh tiêu bản vi thể tử cung có mũi tên chỉ vào đám hợp bào nuôi và đơn bào nuôi tăng sinh ác tính đa hình, kèm xuất huyết hoại tử rộng và không thấy gai rau. Đây là tiêu bản của bệnh lý nào?",
       "options": [
-        "A. Ung thư nguyên bào nuôi (K NBN / Choriocarcinoma).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
+        "B. Chửa trứng toàn phần",
+        "C. Chửa trứng bán phần",
+        "D. Rau cài răng lược"
       ],
       "correct_idx": 0,
-      "ans": "A. Ung thư nguyên bào nuôi (K NBN / Choriocarcinoma).",
+      "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Giải phẫu bệnh Đại học Y Hà Nội, trên tiêu bản vi thể của Ung thư nguyên bào nuôi (Choriocarcinoma), cấu trúc đặc trưng gồm: - Sự tăng sinh hỗn loạn thành từng đám lớn của hai...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh Đại học Y Hà Nội, trên tiêu bản vi thể của Ung thư nguyên bào nuôi (Choriocarcinoma), cấu trúc đặc trưng gồm:\n- Sự tăng sinh hỗn loạn thành từng đám lớn của hai dòng tế bào: đơn bào nuôi (cytotrophoblast - tế bào đa diện, ranh giới rõ, bào tương sáng, nhân lớn nhiều hình nhân chia) và hợp bào nuôi (syncytiotrophoblast - tế bào khổng lồ nhiều nhân kiềm tính, bào tương ưa toan, nhiều không bào).\n- Không còn cấu trúc gai rau (điểm then chốt phân biệt với chửa trứng).\n- Hiện tượng hoại tử, xuất huyết rất rộng và tế bào u xâm nhập sâu vào cơ tử cung cũng như lòng các mạch máu.\n\n• Phân tích các phương án khác:\n- Chửa trứng toàn phần (phương án phục dựng): Sai vì trên tiêu bản chửa trứng toàn phần vẫn thấy rõ hình ảnh TẤT CẢ các gai rau phù nước, tạo bể chứa dịch trung tâm, không có mạch máu, bao quanh bởi lớp nguyên bào nuôi tăng sinh lan tỏa. Sẽ đúng khi tiêu bản chỉ vào gai rau phù nước kèm bể dịch trung tâm.\n- Chửa trứng bán phần (phương án phục dựng): Sai vì tiêu bản có hai quần thể gai rau: gai rau phù nước bờ hình vỏ sò xen kẽ gai rau bình thường có mạch máu chứa hồng cầu nhân của thai, tăng sinh nguyên bào nuôi khu trú nhẹ. Sẽ đúng khi tiêu bản mô tả hình ảnh trên.\n- Rau cài răng lược (phương án phục dựng): Sai vì tiêu bản thấy các gai rau bình thường cắm trực tiếp vào các bó cơ trơn tử cung mà không có lớp màng rụng nền ngăn cách, không có tế bào nuôi ác tính. Sẽ đúng khi tiêu bản thể hiện gai rau bám thẳng vào cơ tử cung.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu hình ảnh tiêu bản vi thể đính kèm, thiếu dấu cách sau dấu chấm, viết tắt 'K NBN', thiếu ký hiệu A/B/C/D và thiếu 3 phương án nhiễu (thường gồm: Chửa trứng toàn phần, Chửa trứng bán phần, Rau cài răng lược). Sửa/phục dựng: Bổ sung mô tả đặc điểm tiêu bản kinh điển của ngân hàng đề GPB S2.11 ĐHYHN (đám hợp bào nuôi và đơn bào nuôi ác tính đa hình, tăng sắc, hoại tử chảy máu rộng, không thấy gai rau) cùng các phương án nhiễu. Đáp án giữ nguyên là 'Ung thư nguyên bào nuôi (K NBN)'."
+      "exp": "Theo Giáo trình Giải phẫu bệnh ĐHYHN, tiêu bản vi thể với đám hợp bào nuôi (tế bào khổng lồ nhiều nhân kiềm tính, bào tương ưa toan có không bào) và đơn bào nuôi tăng sinh ác tính hỗn loạn, xuất huyết hoại tử rộng, xâm nhập sâu cơ tử cung - mạch máu và KHÔNG CÒN CẤU TRÚC GAI RAU là tiêu chuẩn vàng của UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma).\n\n• Phân tích các phương án khác:\n- B. Chửa trứng toàn phần: Sai vì trên tiêu bản chửa trứng toàn phần vẫn thấy rõ TẤT CẢ các gai rau phù nước tạo bể dịch trung tâm và không có mạch máu.\n- C. Chửa trứng bán phần: Sai vì tiêu bản có hai quần thể gai rau (gai rau phù nước bờ hình vỏ sò xen kẽ gai rau bình thường có hồng cầu nhân của thai).\n- D. Rau cài răng lược: Sai vì tiêu bản cho thấy các gai rau bình thường cắm trực tiếp vào bó cơ trơn tử cung (thiếu lớp màng rụng nền Nitabuch), không có tế bào nuôi ác tính."
     },
     {
       "id": "q_152",
@@ -3111,15 +3165,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 153 (Phần IV). [III - Câu 5] 5. Thai phụ 38 tuần mổ lấy thai. Gai rau bám chắc vào cơ tử cung. Nguyên nhân?",
+      "q": "Câu 153 (Phần IV). [III - Câu 5] 5. Thai phụ 38 tuần mổ lấy thai, phát hiện các gai rau bám chắc vào lớp cơ tử cung không thể bóc tách được. Chẩn đoán phù hợp nhất là:",
       "options": [
-        "A. Rau cài răng lược bám vào cơ tử cung",
-        "B. Ung thư nguyên bào nuôi"
+        "A. Rau cài răng lược (bám vào cơ tử cung)",
+        "B. Ung thư nguyên bào nuôi",
+        "C. Rau tiền đạo đơn thuần",
+        "D. Rau bong non"
       ],
       "correct_idx": 0,
-      "ans": "A. Rau cài răng lược bám vào cơ tử cung",
+      "ans": "A. Rau cài răng lược (bám vào cơ tử cung)",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Sản phụ khoa và Giải phẫu bệnh Đại học Y Hà Nội, Rau cài răng lược (Placenta accreta spectrum - PAS) là tình trạng bánh rau bám bất thường quá sâu vào thành tử cung do thiếu...",
-      "exp": "Theo Giáo trình Sản phụ khoa và Giải phẫu bệnh Đại học Y Hà Nội, Rau cài răng lược (Placenta accreta spectrum - PAS) là tình trạng bánh rau bám bất thường quá sâu vào thành tử cung do thiếu hụt hoặc khiếm khuyết lớp màng rụng nền (decidua basalis / lớp Nitabuch) — thường gặp ở thai phụ có sẹo mổ lấy thai cũ, tiền sử nạo buồng tử cung hoặc rau tiền đạo.\nBệnh được phân thành 3 mức độ xâm lấn:\n1. Placenta accreta (bám chặt): Gai rau bám trực tiếp vào bề mặt lớp cơ tử cung.\n2. Placenta increta (ăn sâu vào cơ): Gai rau xâm lấn sâu vào trong lớp cơ tử cung.\n3. Placenta percreta (xuyên thủng): Gai rau xuyên qua toàn bộ lớp cơ và thanh mạc tử cung, có thể xâm lấn bàng quang hoặc tạng lân cận.\nHậu quả là khi mổ lấy thai hoặc sau sổ thai ở tuổi thai 38 tuần, bánh rau bám chắc không bóc tách được khỏi cơ tử cung, gây chảy máu ồ ạt đe dọa tính mạng, nhiều trường hợp buộc phải cắt tử cung cầm máu.\n\n• Phân tích các phương án khác:\n- Ung thư nguyên bào nuôi: Sai vì đây là bệnh lý ác tính sau thai nghén (chửa trứng, sảy thai, đẻ thường) đặc trưng bởi tăng sinh tế bào nuôi ác tính, không còn cấu trúc gai rau, β-hCG tăng rất cao và di căn xa; không phải hình ảnh gai rau bình thường bám chắc vào cơ tử cung ở thai đủ tháng 38 tuần. Sẽ đúng nếu bệnh nhân ra máu kéo dài sau đẻ/nạo trứng, β-hCG tăng cao, giải phẫu bệnh có hợp bào nuôi và đơn bào nuôi ác tính không có gai rau.\n- Rau tiền đạo (phương án phục dựng): Sai vì rau tiền đạo là tình trạng bánh rau bám thấp ở đoạn dưới tử cung, che một phần hoặc toàn bộ lỗ trong cổ tử cung (là yếu tố nguy cơ lớn dẫn đến rau cài răng lược nhưng bản thân nó không đồng nghĩa với gai rau bám chặt vào cơ). Sẽ đúng nếu mô tả ra máu âm đạo đỏ tươi tự nhiên, tái phát nhiều lần ở quý III, không đau bụng.\n- Rau bong non (phương án phục dựng): Sai vì rau bong non là bánh rau bám đúng vị trí nhưng bị bong sớm trước khi thai sổ ra ngoài (trái ngược hoàn toàn với bám chặt không bóc được). Sẽ đúng nếu mô tả đau bụng dữ dội, tử cung co cứng như gỗ, ra máu đen loãng không đông, suy thai cấp.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B/C/D, thiếu 2 phương án nhiễu (bản đầy đủ trong bộ đề ĐHYHN gồm: Rau cài răng lược bám vào cơ tử cung, Ung thư nguyên bào nuôi, Rau tiền đạo, Rau bong non) và câu hỏi dùng từ 'Nguyên nhân?' thực chất là hỏi 'Chẩn đoán phù hợp nhất là gì?'. Sửa/phục dựng: Phục dựng đủ 4 phương án và làm rõ ý hỏi chẩn đoán. Đáp án giữ nguyên là 'Rau cài răng lược bám vào cơ tử cung'."
+      "exp": "Theo Giáo trình Sản phụ khoa và Giải phẫu bệnh ĐHYHN, RAU CÀI RĂNG LƯỢC (Placenta accreta spectrum - PAS) là tình trạng gai rau bám trực tiếp hoặc ăn sâu vào lớp cơ tử cung do khiếm khuyết lớp màng rụng nền (lớp Nitabuch, hay gặp ở thai phụ có sẹo mổ lấy thai cũ hoặc nạo hút buồng tử cung). Khi mổ lấy thai đủ tháng 38 tuần, bánh rau bám chặt vào cơ tử cung không bóc được, nguy cơ băng huyết nặng.\n\n• Phân tích các phương án khác:\n- B. Ung thư nguyên bào nuôi: Sai vì là bệnh ác tính sau thai nghén, không còn gai rau, β-hCG tăng rất cao, không phải hình ảnh gai rau đủ tháng bám chắc vào cơ tử cung.\n- C. Rau tiền đạo đơn thuần: Sai vì rau tiền đạo là bánh rau bám thấp ở đoạn dưới che lỗ trong cổ tử cung (là yếu tố nguy cơ của rau cài răng lược nhưng bản thân rau tiền đạo đơn thuần vẫn có lớp màng rụng bình thường và bóc được). Sẽ đúng nếu mô tả ra máu đỏ tươi không đau ở quý III.\n- D. Rau bong non: Sai vì rau bong non là bánh rau BONG SỚM trước khi sổ thai (trái ngược hoàn toàn với bám chặt không bóc được). Sẽ đúng nếu mô tả đau bụng dữ dội, tử cung co cứng như gỗ, ra máu đen loãng không đông."
     },
     {
       "id": "q_154",
@@ -3127,15 +3183,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 154 (Phần IV). [III - Câu 6] 6. Chửa trứng toàn phần là:",
+      "q": "Câu 154 (Phần IV). [III - Câu 6] 6. Đặc điểm mô bệnh học chuẩn của Chửa trứng toàn phần là:",
       "options": [
-        "A. Bệnh lý nguyên bào nuôi thai kỳ đặc trưng bởi TẤT CẢ các gai rau đều bị phù nước, thoái hóa dạng bọc nước (như chùm nho), tăng sinh mạnh nguyên bào nuôi lan tỏa, không có mạch...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tất cả các gai rau đều phù nước thoái hóa thành bọc dịch vô mạch, tăng sinh mạnh nguyên bào nuôi lan tỏa, không có phôi thai",
+        "B. Một số gai rau phù nước xen kẽ gai rau bình thường có mạch máu chứa hồng cầu nhân, có tổ chức phôi thai",
+        "C. Chỉ một vài gai rau đơn lẻ bị phù nước nhẹ, không có tăng sản nguyên bào nuôi",
+        "D. Không còn cấu trúc gai rau, chỉ có tăng sinh đơn bào nuôi và hợp bào nuôi ác tính kèm hoại tử chảy máu rộng"
       ],
       "correct_idx": 0,
-      "ans": "A. Bệnh lý nguyên bào nuôi thai kỳ đặc trưng bởi TẤT CẢ các gai rau đều bị phù nước, thoái hóa dạng bọc nước (như chùm nho), tăng sinh mạnh nguyên bào nuôi lan tỏa, không có mạch...",
+      "ans": "A. Tất cả các gai rau đều phù nước thoái hóa thành bọc dịch vô mạch, tăng sinh mạnh nguyên bào nuôi lan tỏa, không có phôi thai",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa Đại học Y Hà Nội, Chửa trứng toàn phần (Complete hydatidiform mole) có các đặc trưng kinh điển sau: - Đại thể: Toàn bộ bánh rau thoái hóa thành...",
-      "exp": "Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa Đại học Y Hà Nội, Chửa trứng toàn phần (Complete hydatidiform mole) có các đặc trưng kinh điển sau:\n- Đại thể: Toàn bộ bánh rau thoái hóa thành vô số bọc nước trong suốt to nhỏ không đều (đường kính từ vài mm đến 2–3 cm) dính vào nhau thành từng chùm giống chùm nho, KHÔNG có tổ chức phôi hay thai nhi, không có màng ối.\n- Vi thể: TẤT CẢ (100%) các gai rau đều phù nước mạnh, trục liên kết thưa thớt tạo thành các bể chứa dịch (cisterns) ở trung tâm, KHÔNG có mạch máu trong trục gai rau; lớp nguyên bào nuôi (cả đơn bào nuôi và hợp bào nuôi) tăng sinh mạnh mẽ, lan tỏa quanh chu vi gai rau và có thể có nhân không điển hình.\n- Di truyền: Bộ NST lưỡng bội 46,XX (~90%) hoặc 46,XY (~10%), 100% nguồn gốc từ bố.\n- Lâm sàng & tiên lượng: Tử cung to hơn tuổi thai, β-hCG tăng rất cao (>100.000 mUI/mL), nguy cơ tiến triển thành u nguyên bào nuôi thai kỳ (GTN) cao hơn nhiều so với chửa trứng bán phần (~15–20% so với <5%).\n\n• Phân tích các phương án khác:\n- Một số gai rau bị phù nước xen kẽ gai rau bình thường, có tổ chức phôi/thai nhi (phương án phục dựng B): Sai vì đây là đặc điểm của CHỬA TRỨNG BÁN PHẦN (Partial mole), có bộ NST tam bội (69,XXY / 69,XXX), gai rau bờ hình vỏ sò, có mạch máu chứa hồng cầu nhân của thai. Sẽ là đáp án đúng nếu câu hỏi là 'Chửa trứng bán phần là:'.\n- Chỉ một gai rau bị phù nước (phương án phục dựng C): Sai vì hiện tượng phù nước nhẹ ở một vài gai rau đơn lẻ có thể gặp trong sảy thai lưu thoái hóa nước (hydropic abortus), không phải chửa trứng toàn phần.\n- Không còn cấu trúc gai rau, tăng sinh ác tính đơn bào nuôi và hợp bào nuôi kèm hoại tử chảy máu rộng (phương án phục dựng D): Sai vì đây là tiêu chuẩn chẩn đoán UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma). Sẽ là đáp án đúng nếu hỏi đặc điểm vi thể của K nguyên bào nuôi.\n\n• Ghi chú hiệu đính:\nĐề gốc bị cụt hoàn toàn, chỉ còn tiêu đề câu hỏi '6. Chửa trứng toàn phần là:' mà thiếu toàn bộ 4 phương án A/B/C/D. Sửa/phục dựng: Đối chiếu ngân hàng đề GPB S2.11 ĐHYHN (câu 32 bản K117 và câu 54 bản Đội Máu), phục dựng đầy đủ câu hỏi về đặc điểm vi thể gai rau và định nghĩa chửa trứng toàn phần với 4 phương án chuẩn: A. Tất cả các gai rau đều bị phù nước và thoái hóa, tăng sinh nguyên bào nuôi lan tỏa, không có phôi thai; B. Một số gai rau bị phù nước xen kẽ gai rau bình thường, có phôi thai; C. Chỉ một gai rau bị phù nước; D. Không còn cấu trúc gai rau, chỉ có tăng sinh đơn bào nuôi và hợp bào nuôi ác tính. Đáp án sau phục dựng: Phương án A."
+      "exp": "Theo Giáo trình Giải phẫu bệnh và Sản phụ khoa ĐHYHN, Chửa trứng toàn phần (46,XX hoặc 46,XY, 100% nguồn gốc từ bố) có đặc điểm: đại thể toàn bộ bánh rau thoái hóa thành chùm bọc nước như chùm nho, không có phôi thai; vi thể TẤT CẢ các gai rau đều phù nước tạo bể dịch trung tâm, vô mạch, kèm tăng sinh mạnh lan tỏa cả đơn bào nuôi và hợp bào nuôi quanh chu vi gai rau.\n\n• Phân tích các phương án khác:\n- B: Sai vì mô tả CHỬA TRỨNG BÁN PHẦN (tam bội 69,XXY / 69,XXX). Sẽ đúng nếu đề hỏi chửa trứng bán phần.\n- C: Sai vì phù nước nhẹ vài gai rau không tăng sản nguyên bào nuôi chỉ gặp trong sảy thai lưu thoái hóa nước (hydropic abortus).\n- D: Sai vì mô tả UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma). Sẽ đúng nếu đề hỏi ung thư nguyên bào nuôi."
     },
     {
       "id": "q_155",
@@ -3359,15 +3417,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 167 (Phần IV). [V - Câu 2] 2. Nguyên nhân suy sinh dục nguyên phát",
+      "q": "Câu 167 (Phần IV). [V - Câu 2] 2. Nguyên nhân nào sau đây gây suy sinh dục NGUYÊN PHÁT (tăng gonadotropin) ở nam giới?",
       "options": [
-        "A. Tổn thương trực tiếp tại tuyến sinh dục (tinh hoàn ở nam / buồng trứng ở nữ) — trong ngân hàng đề chuẩn ĐHYHN là: Không có tinh hoàn bẩm sinh (ngoài ra còn có Hội chứng...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Không có tinh hoàn bẩm sinh (hoặc Hội chứng Klinefelter 47,XXY)",
+        "B. Suy tuyến yên",
+        "C. Cường giáp",
+        "D. Suy vùng dưới đồi (Hội chứng Kallmann)"
       ],
       "correct_idx": 0,
-      "ans": "A. Tổn thương trực tiếp tại tuyến sinh dục (tinh hoàn ở nam / buồng trứng ở nữ) — trong ngân hàng đề chuẩn ĐHYHN là: Không có tinh hoàn bẩm sinh (ngoài ra còn có Hội chứng...",
+      "ans": "A. Không có tinh hoàn bẩm sinh (hoặc Hội chứng Klinefelter 47,XXY)",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo Giáo trình Nam khoa, Sinh lý học và Nội tiết Đại học Y Hà Nội, suy sinh dục được phân loại theo vị trí tổn thương trên trục hạ đồi - tuyến yên - tuyến sinh dục: - Suy sinh dục NGUYÊN...",
-      "exp": "Theo Giáo trình Nam khoa, Sinh lý học và Nội tiết Đại học Y Hà Nội, suy sinh dục được phân loại theo vị trí tổn thương trên trục hạ đồi - tuyến yên - tuyến sinh dục:\n- Suy sinh dục NGUYÊN PHÁT (suy sinh dục tăng gonadotropin - Hypergonadotropic hypogonadism): Tổn thương trực tiếp tại tuyến sinh dục (tinh hoàn ở nam hoặc buồng trứng ở nữ) làm giảm sản xuất hormone sinh dục (testosterone/estrogen) và giảm sinh giao tử. Do mất cơ chế điều hòa ngược âm tính (negative feedback), vùng dưới đồi và tuyến yên tăng cường bài tiết GnRH, LH và FSH -> xét nghiệm thấy Testosterone GIẢM, LH và FSH TĂNG CAO.\n- Các nguyên nhân kinh điển ở nam: Không có tinh hoàn bẩm sinh (anorchia), hội chứng Klinefelter (47,XXY - nguyên nhân di truyền phổ biến nhất), tinh hoàn ẩn hai bên, viêm tinh hoàn biến chứng sau quai bị, chấn thương/xoắn tinh hoàn, hóa chất/xạ trị gây độc tế bào mầm và Leydig.\n\n• Phân tích các phương án khác:\n- Suy tuyến yên (phương án phục dựng B): Sai vì tuyến yên nằm ở tầng trung ương phía trên tinh hoàn -> gây SUY SINH DỤC THỨ PHÁT (suy sinh dục giảm gonadotropin: Testosterone giảm kèm LH và FSH giảm). Sẽ là đáp án đúng nếu hỏi 'Nguyên nhân suy sinh dục thứ phát'.\n- Cường giáp (phương án phục dựng C): Sai vì cường giáp là bệnh lý nội tiết toàn thân làm tăng SHBG (globulin gắn hormone sinh dục) và rối loạn trục hạ đồi - tuyến yên, không phải tổn thương nguyên phát tại tinh hoàn (được xếp vào nhóm nguyên nhân suy sinh dục thứ phát/hỗn hợp).\n- Suy vùng dưới đồi / Hội chứng Kallmann (phương án phục dựng D): Sai vì đây là nguyên nhân gây SUY SINH DỤC THỨ PHÁT (hoặc tam phát do thiếu hụt GnRH bẩm sinh kèm mất khứu giác). Sẽ đúng nếu hỏi 'Nguyên nhân suy sinh dục do thiếu GnRH kèm mất ngửi'.\n\n• Ghi chú hiệu đính:\nĐề gốc bị cụt hoàn toàn, chỉ còn tiêu đề '2. Nguyên nhân suy sinh dục nguyên phát' mà không có các phương án A/B/C/D. Sửa/phục dựng: Đối chiếu ngân hàng đề S2.11 ĐHYHN (câu 42 bản K117 và câu 12 bản Đội Máu), phục dựng đầy đủ câu hỏi 'Nguyên nhân gây suy sinh dục nguyên phát ở nam là:' với các phương án chuẩn: A. Không có tinh hoàn bẩm sinh; B. Suy tuyến yên; C. Cường giáp; D. Suy vùng dưới đồi (Hội chứng Kallmann). Đáp án sau phục dựng: A. Không có tinh hoàn bẩm sinh (và các nguyên nhân tổn thương trực tiếp tại tinh hoàn như hội chứng Klinefelter 47,XXY, viêm tinh hoàn do quai bị, chấn thương/xoắn tinh hoàn, hóa-xạ trị)."
+      "exp": "Theo Giáo trình Nam học và Sinh lý ĐHYHN, SUY SINH DỤC NGUYÊN PHÁT (suy sinh dục tăng gonadotropin: Testosterone giảm, LH và FSH tăng cao) bắt nguồn từ tổn thương trực tiếp tại TINH HOÀN như không có tinh hoàn bẩm sinh (anorchia), hội chứng Klinefelter (47,XXY), tinh hoàn ẩn hai bên, viêm tinh hoàn sau quai bị, xoắn/chấn thương tinh hoàn hoặc hóa xạ trị.\n\n• Phân tích các phương án khác:\n- B. Suy tuyến yên: Sai vì tổn thương tầng trung ương làm giảm LH, FSH → gây SUY SINH DỤC THỨ PHÁT (giảm gonadotropin). Sẽ đúng nếu đề hỏi nguyên nhân suy sinh dục thứ phát.\n- C. Cường giáp: Sai vì làm tăng SHBG và rối loạn điều hòa trục dưới đồi - tuyến yên, xếp vào nguyên nhân thứ phát/chức năng chứ không phải tổn thương nguyên phát tinh hoàn.\n- D. Suy vùng dưới đồi (Hội chứng Kallmann): Sai vì thiếu GnRH bẩm sinh kèm mất khứu giác gây SUY SINH DỤC THỨ PHÁT (giảm gonadotropin). Sẽ đúng nếu đề hỏi suy sinh dục kèm mất khứu giác."
     },
     {
       "id": "q_168",
@@ -3375,15 +3435,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 168 (Phần IV). [V - Câu 3] 3. Thai phụ mang thai 3x tuần, xét nghiệm giảm Hb (120) và HCT (3x):",
+      "q": "Câu 168 (Phần IV). [V - Câu 3] 3. Thai phụ mang thai quý III (32 tuần) có xét nghiệm Hemoglobin (Hb) 120 g/L (12 g/dL) và Hematocrit (Hct) 35%. Nhận định nào sau đây ĐÚNG?",
       "options": [
-        "A. Cần bổ sung sắt",
-        "B. Là chỉ số bình thường do thể tích huyết tương tăng"
+        "A. Thiếu máu do thiếu sắt nặng cần điều trị ngay",
+        "B. Là chỉ số bình thường trong thai kỳ do thể tích huyết tương tăng nhiều hơn khối hồng cầu",
+        "C. Thiếu máu cấp do xuất huyết ẩn",
+        "D. Do giảm cung lượng tim trong thai kỳ"
       ],
       "correct_idx": 1,
-      "ans": "B. Là chỉ số bình thường do thể tích huyết tương tăng",
+      "ans": "B. Là chỉ số bình thường trong thai kỳ do thể tích huyết tương tăng nhiều hơn khối hồng cầu",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Sản phụ khoa và Sinh lý học Đại học Y Hà Nội: - Trong thời kỳ mang thai, thể tích huyết tương tăng rất mạnh (khoảng 40–50%, đạt đỉnh ở tuần 32–34) trong khi khối lượng hồng...",
-      "exp": "Theo Giáo trình Sản phụ khoa và Sinh lý học Đại học Y Hà Nội:\n- Trong thời kỳ mang thai, thể tích huyết tương tăng rất mạnh (khoảng 40–50%, đạt đỉnh ở tuần 32–34) trong khi khối lượng hồng cầu chỉ tăng khoảng 20–30%. Sự tăng không tương xứng này gây ra hiện tượng PHA LOÃNG MÁU SINH LÝ (thiếu máu sinh lý thai kỳ), làm nồng độ Hemoglobin (Hb) và Hematocrit (Hct) giảm nhẹ một cách bình thường.\n- Theo tiêu chuẩn WHO/CDC và giáo trình Sản ĐHYHN, phụ nữ mang thai chỉ được chẩn đoán THIẾU MÁU khi:\n  + Quý I và Quý III: Hb < 110 g/L (11 g/dL) và Hct < 33%.\n  + Quý II: Hb < 105 g/L (10,5 g/dL) và Hct < 32%.\n- Do đó, ở thai phụ quý III (3x tuần) có Hb = 120 g/L (12 g/dL) và Hct ~35% là hoàn toàn BÌNH THƯỜNG, phản ánh sự thích nghi huyết động sinh lý của thai kỳ.\n\n• Phân tích các phương án khác:\n- Cần bổ sung sắt (điều trị thiếu máu thiếu sắt): Sai trong ngữ cảnh đánh giá chỉ số này là bệnh lý thiếu máu vì Hb 120 g/L và Hct 35% cao hơn ngưỡng chẩn đoán thiếu máu thai kỳ (110 g/L và 33%). Sẽ là đáp án đúng nếu thai phụ có Hb < 110 g/L (quý I, III) hoặc < 105 g/L (quý II) kèm hồng cầu nhỏ nhược sắc (MCV, MCH giảm) và ferritin giảm (lưu ý: sắt dự phòng liều thấp vẫn được khuyến cáo thường quy trong thai kỳ nhưng không chẩn đoán là thiếu máu với Hb 120 g/L).\n- Thiếu máu cấp (phương án phục dựng): Sai vì không có biểu hiện mất máu cấp (xuất huyết, mạch nhanh, tụt HA) và Hb/Hct vẫn trong giới hạn bình thường.\n- Cung lượng tim giảm (phương án phục dựng): Sai vì trong thai kỳ cung lượng tim TĂNG 30–50% chứ không giảm.\n\n• Ghi chú hiệu đính:\nĐề gốc sinh viên chép thiếu số liệu chính xác ('3x tuần', 'HCT 3x'), thiếu đơn vị của Hb ('120' -> 120 g/L tương đương 12 g/dL), thiếu ký hiệu A/B/C/D và thiếu 2 phương án nhiễu (đề gốc ĐHYHN có số liệu chuẩn là Hct 35%, Hb 12 g/dL và thêm phương án nhiễu như 'Thiếu máu cấp', 'Cung lượng tim giảm'). Sửa/phục dựng: Chuẩn hóa số liệu tham chiếu theo bản đầy đủ (Hb 120 g/L = 12 g/dL, Hct 35%) và bổ sung phân tích các phương án nhiễu. Đáp án giữ nguyên là 'Là chỉ số bình thường do thể tích huyết tương tăng'."
+      "exp": "Theo Giáo trình Sản phụ khoa và Sinh lý học ĐHYHN, trong thai kỳ thể tích huyết tương tăng 40–50% (đạt đỉnh tuần 32–34) trong khi khối lượng hồng cầu chỉ tăng 20–30%, gây PHA LOÃNG MÁU SINH LÝ. Theo WHO, ngưỡng chẩn đoán thiếu máu thai kỳ ở quý I và quý III là Hb < 110 g/L (Hct < 33%), quý II là Hb < 105 g/L. Do đó Hb 120 g/L và Hct 35% ở tuần 32 là hoàn toàn BÌNH THƯỜNG.\n\n• Phân tích các phương án khác:\n- A. Thiếu máu do thiếu sắt nặng: Sai vì Hb 120 g/L > 110 g/L và Hct 35% > 33%. Sẽ đúng khi Hb < 110 g/L kèm MCV, MCH, ferritin giảm.\n- C. Thiếu máu cấp: Sai vì không có biểu hiện mất máu cấp và chỉ số Hb/Hct trong ngưỡng bình thường của thai kỳ.\n- D. Do giảm cung lượng tim: Sai hoàn toàn vì cung lượng tim TĂNG 30–50% trong thai kỳ."
     },
     {
       "id": "q_169",
@@ -3446,15 +3508,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: RV SINH DỤC (WORD)",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 172 (Phần IV). [Case - Câu 3] 3. Xử trí?\nKhông cần xử trí gì thêm",
+      "q": "Câu 172 (Phần IV). [Case - Câu 3] 3. Ở bệnh nhi nam 11 tuổi đã bắt đầu dậy thì ở giai đoạn Tanner G2P2 (tinh hoàn 4 ml, dương vật mềm dài 5 cm, bắt đầu có lông tơ mu), hướng xử trí phù hợp nhất là:",
       "options": [
-        "A. Không cần xử trí gì thêm (Giải thích, trấn an gia đình và theo dõi tiến triển dậy thì tự nhiên).",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Không cần điều trị thuốc, giải thích trấn an gia đình và theo dõi tiến triển dậy thì tự nhiên",
+        "B. Điều trị thay thế Testosterone ngoại sinh ngay lập tức",
+        "C. Tiêm LH / hCG kéo dài",
+        "D. Tiêm FSH đơn độc"
       ],
       "correct_idx": 0,
-      "ans": "A. Không cần xử trí gì thêm (Giải thích, trấn an gia đình và theo dõi tiến triển dậy thì tự nhiên).",
+      "ans": "A. Không cần điều trị thuốc, giải thích trấn an gia đình và theo dõi tiến triển dậy thì tự nhiên",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo Giáo trình Nam khoa và Nhi khoa Đại học Y Hà Nội: - Độ tuổi khởi phát dậy thì sinh lý bình thường ở trẻ nam là từ 9 đến 14 tuổi. Chỉ chẩn đoán DẬY THÌ MUỘN ở trẻ nam khi trẻ ĐÃ QUA 14...",
-      "exp": "Theo Giáo trình Nam khoa và Nhi khoa Đại học Y Hà Nội:\n- Độ tuổi khởi phát dậy thì sinh lý bình thường ở trẻ nam là từ 9 đến 14 tuổi. Chỉ chẩn đoán DẬY THÌ MUỘN ở trẻ nam khi trẻ ĐÃ QUA 14 TUỔI mà vẫn chưa có dấu hiệu dậy thì (tinh hoàn vẫn < 4 ml, giai đoạn G1).\n- Kích thước dương vật mềm 5 cm ở trẻ nam 11 tuổi nằm hoàn toàn trong giới hạn bình thường (ngưỡng dương vật nhỏ - micropenis khi chiều dài dương vật kéo căng < -2,5 SD so với tuổi, ở tuổi tiền dậy thì thường < 3,8–4 cm).\n- Hơn nữa, bệnh nhi đã bước vào giai đoạn G2P2 (tinh hoàn 4 ml, bắt đầu có lông tơ vùng mu), chứng tỏ trục hạ đồi - tuyến yên - tinh hoàn đã khởi động hoàn toàn bình thường. Do đó KHÔNG có chỉ định can thiệp thuốc hay hormone, chỉ cần tư vấn trấn an gia đình và theo dõi định kỳ.\n\n• Phân tích các phương án khác:\n- Điều trị thay thế Testosterone (phương án phục dựng): Sai và có hại vì dùng testosterone ngoại sinh ở trẻ dậy thì bình thường sẽ gây ức chế ngược trục hạ đồi - tuyến yên, teo tinh hoàn và làm cốt hóa sớm sụn đầu xương gây lùn. Sẽ là đáp án đúng nếu trẻ > 14 tuổi được chẩn đoán suy sinh dục nguyên phát (như hội chứng Klinefelter 47,XXY, không có tinh hoàn bẩm sinh) hoặc cần khởi phát dậy thì ngắn hạn trong chậm dậy thì thể chất.\n- Điều trị thay thế LH / hCG (phương án phục dựng): Sai vì trẻ không bị suy sinh dục thứ phát. Sẽ đúng trong điều trị suy sinh dục giảm gonadotropin (suy tuyến yên/vùng dưới đồi) nhằm kích thích tế bào Leydig tiết testosterone nội sinh.\n- Điều trị thay thế FSH (phương án phục dựng): Sai vì không có chỉ định ở trẻ bình thường. Sẽ đúng khi phối hợp với LH/hCG trong điều trị suy sinh dục thứ phát ở nam trưởng thành có nhu cầu kích thích sinh tinh để sinh con.\n\n• Ghi chú hiệu đính:\nĐề gốc thiếu ký hiệu A/B/C/D và thiếu 3 phương án nhiễu (đề gốc ĐHYHN gồm 4 phương án: A. Điều trị thay thế FSH, B. Điều trị thay thế LH, C. Điều trị thay thế testosterone, D. Không cần điều trị/xử trí gì thêm). Sửa/phục dựng: Phục dựng đầy đủ 4 phương án theo đề chuẩn ĐHYHN. Đáp án giữ nguyên là 'Không cần xử trí gì thêm'.",
+      "exp": "Theo Giáo trình Nam học và Nhi khoa ĐHYHN, tuổi khởi phát dậy thì bình thường ở trẻ nam là 9–14 tuổi (chỉ gọi là dậy thì muộn khi > 14 tuổi vẫn ở G1 với tinh hoàn < 4 ml). Trẻ 11 tuổi có tinh hoàn 4 ml (G2), bắt đầu có lông mu (P2) và dương vật mềm dài 5 cm là hoàn toàn BÌNH THƯỜNG về giải phẫu và sinh lý dậy thì → KHÔNG can thiệp nội tiết, chỉ tư vấn trấn an gia đình và theo dõi tự nhiên.\n\n• Phân tích các phương án khác:\n- B. Điều trị thay thế Testosterone: Sai và có hại vì gây ức chế ngược trục dưới đồi - tuyến yên, teo tinh hoàn và cốt hóa sớm sụn đầu xương gây lùn. Sẽ đúng ở trẻ > 14 tuổi suy sinh dục nguyên phát (Klinefelter, không có tinh hoàn).\n- C. Tiêm LH / hCG và D. Tiêm FSH: Sai vì trẻ không bị suy sinh dục thứ phát. Hai nhóm này chỉ dùng điều trị suy sinh dục giảm gonadotropin (suy tuyến yên/hạ đồi) ở bệnh nhân đã chẩn đoán xác định.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s4_r28"
     },
     {
@@ -3520,13 +3584,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
       "q": "Câu 176 (Phần IV). [Case - Câu 2] 2. BN được chẩn đoán chửa ngoài tử cung, xử trí:",
       "options": [
-        "A. Vừa hồi sức truyền máu, vừa mổ lấy khối chửa",
-        "B. Vừa hồi sức truyền máu, mổ nội soi bảo toàn còi tử cung trái"
+        "A. Vừa hồi sức truyền máu, vừa mổ cấp cứu lấy khối chửa (cắt vòi tử cung cầm máu)",
+        "B. Vừa hồi sức truyền máu, vừa mổ nội soi bảo tồn vòi tử cung trái",
+        "C. Hồi sức truyền máu chờ huyết động hoàn toàn ổn định rồi mới phẫu thuật",
+        "D. Điều trị nội khoa bằng Methotrexate và theo dõi β-hCG"
       ],
       "correct_idx": 0,
-      "ans": "A. Vừa hồi sức truyền máu, vừa mổ lấy khối chửa",
+      "ans": "A. Vừa hồi sức truyền máu, vừa mổ cấp cứu lấy khối chửa (cắt vòi tử cung cầm máu)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo Giáo trình Sản phụ khoa Đại học Y Hà Nội và Hướng dẫn quốc gia về các dịch vụ chăm sóc sức khỏe sinh sản (Bộ Y tế), xử trí CHỬA NGOÀI TỬ CUNG VỠ CÓ SỐC MẤT MÁU (Mạch 120 lần/phút, HA...",
-      "exp": "Theo Giáo trình Sản phụ khoa Đại học Y Hà Nội và Hướng dẫn quốc gia về các dịch vụ chăm sóc sức khỏe sinh sản (Bộ Y tế), xử trí CHỬA NGOÀI TỬ CUNG VỠ CÓ SỐC MẤT MÁU (Mạch 120 lần/phút, HA 90/60 mmHg, cùng đồ sau căng đau) phải tuân thủ tuyệt đối 2 nguyên tắc:\n1. Nguyên tắc thời gian: KHÔNG được chờ hồi sức ổn định rồi mới mổ (vì máu vẫn tiếp tục chảy từ vòi tử cung vỡ), mà phải VỪA HỒI SỨC TÍCH CỰC, TRUYỀN MÁU, VỪA PHẪU THUẬT CẤP CỨU NGAY để cầm máu tận gốc.\n2. Nguyên tắc lựa chọn phương pháp (Cắt vòi lấy khối chửa vs Bảo tồn vòi): Dù bệnh nhân có tiền sử đã cắt vòi tử cung phải trước đó, ca bệnh này KHÔNG CÓ CHỈ ĐỊNH mổ nội soi bảo tồn vòi tử cung trái vì hội tụ đủ 3 chống chỉ định kinh điển:\n   - Huyết động không ổn định, đang sốc mất máu (Mạch 120, HA 90/60): Ưu tiên số 1 là cứu tính mạng bằng thao tác nhanh gọn nhất (cắt vòi/lấy khối chửa cầm máu; thậm chí cân nhắc mổ mở nếu sốc nặng), tránh kéo dài thời gian phẫu thuật và bơm hơi CO2 ổ bụng kéo dài.\n   - Khối chửa ĐÃ VỠ: Thành vòi tử cung tổn thương nặng nề, khó bảo tồn chức năng và nguy cơ chảy máu tái phát, sót nguyên bào nuôi hoặc tái phát CNTC rất cao.\n   - Bệnh nhân đã 34 tuổi, PARA 2022 (đã đủ 2 con sống): Không có chỉ định mạo hiểm tính mạng để giữ lại vòi tử cung đã vỡ (nếu sau này vẫn mong muốn sinh thêm con hoàn toàn có thể thực hiện thụ tinh trong ống nghiệm - IVF).\n\n• Phân tích các phương án khác:\n- Vừa hồi sức truyền máu, mổ nội soi bảo tồn vòi tử cung trái: Sai ở bệnh nhân này vì bệnh nhân đang sốc mất máu (HA 90/60, mạch 120), khối chửa đã vỡ và đã đủ 2 con (PARA 2022). Việc cố gắng mổ nội soi bảo tồn (xẻ vòi lấy khối thai, khâu cầm máu) làm kéo dài thời gian mổ, tăng nguy cơ chảy máu khó cầm, sót gai rau và đe dọa tính mạng bệnh nhân. Sẽ là đáp án đúng nếu bệnh nhân TRẺ TUỔI, CHƯA ĐỦ CON (hoặc chưa có con), khối CNTC CHƯA VỠ (kích thước nhỏ < 3–4 cm), thành vòi tổn thương ít và HUYẾT ĐỘNG HOÀN TOÀN ỔN ĐỊNH.\n- Hồi sức, truyền máu chờ bệnh nhân ổn định rồi mới phẫu thuật (phương án phục dựng): Sai hoàn toàn và là lỗi xử trí chết người trong sản khoa! Trong chảy máu nội tạng do CNTC vỡ, nguồn chảy máu đang hoạt động liên tục nên càng trì hoãn mổ để chờ huyết áp lên thì bệnh nhân càng tụt áp sâu và rơi vào sốc không hồi phục. Chỉ áp dụng hồi sức ổn định trước mổ ở các bệnh lý KHÔNG đang chảy máu cấp tính đe dọa tính mạng.\n\n• Ghi chú hiệu đính:\nĐề gốc mắc lỗi chính tả 'bảo toàn còi tử cung trái' (đúng là 'bảo tồn vòi tử cung trái'), thiếu ký hiệu A/B/C/D và thiếu 2 phương án nhiễu (đề gốc ĐHYHN có thêm 2 phương án trì hoãn 'Hồi sức truyền máu chờ ổn định rồi mới mổ cắt vòi / bảo tồn'). Sửa/phục dựng: Sửa chính tả thành 'bảo tồn vòi tử cung trái', bổ sung 2 phương án nhiễu và phân tích kỹ lưỡng chỉ định cắt vòi vs bảo tồn vòi theo chuẩn Sản phụ khoa ĐHYHN. Đáp án chuẩn xác nhất là phương án 1 ('Vừa hồi sức truyền máu, vừa mổ lấy khối chửa').",
+      "exp": "Theo Giáo trình Sản phụ khoa ĐHYHN và Hướng dẫn Bộ Y tế, bệnh nhân 34 tuổi (PARA 2022, đã đủ 2 con) bị CHỬA NGOÀI TỬ CUNG VỠ CÓ SỐC MẤT MÁU (Mạch 120, HA 90/60, cùng đồ sau căng đau) phải tuân thủ tuyệt đối nguyên tắc: VỪA HỒI SỨC TRUYỀN MÁU TÍCH CỰC VỪA PHẪU THUẬT CẤP CỨU NGAY để cầm máu tận gốc (cắt vòi lấy khối chửa nhanh gọn cứu tính mạng).\n\n• Phân tích các phương án khác:\n- B. Mổ nội soi bảo tồn vòi tử cung trái: Sai vì có đủ 3 chống chỉ định bảo tồn: huyết động không ổn định/đang sốc mất máu, khối chửa đã vỡ nát thành vòi và bệnh nhân đã đủ 2 con. Sẽ đúng khi bệnh nhân trẻ chưa đủ con, khối chửa CHƯA VỠ nhỏ (< 3–4 cm) và huyết động ổn định.\n- C. Hồi sức chờ ổn định rồi mới mổ: Sai nghiêm trọng và đe dọa tính mạng vì nguồn máu trong ổ bụng vẫn tiếp tục chảy ồ ạt, càng chờ bệnh nhân càng rơi vào sốc không hồi phục.\n- D. Điều trị nội khoa Methotrexate: CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI trong CNTC vỡ có huyết động không ổn định. Chỉ chỉ định Methotrexate khi CNTC chưa vỡ, huyết động ổn định, đường kính < 3,5 cm, chưa có tim thai và β-hCG thấp.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s4_r33"
     },
     {
@@ -3573,13 +3639,15 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
       "q": "Câu 179 (Phần V). [I - Câu 3] 3. Đặc điểm giải phẫu của cấu trúc hay gặp chửa ngoài tử cung",
       "options": [
-        "A. Nơi hẹp nhất",
-        "B. Nơi gấp góc của vòi tử cung OC. Nơi diễn ra sự thụ tinh foam"
+        "A. Nơi hẹp nhất của vòi tử cung",
+        "B. Nơi gấp góc của vòi tử cung",
+        "C. Nơi diễn ra sự thụ tinh (đoạn bóng)",
+        "D. Đoạn nằm hoàn toàn trong thành cơ tử cung"
       ],
-      "correct_idx": 1,
-      "ans": "B. Nơi gấp góc của vòi tử cung OC. Nơi diễn ra sự thụ tinh foam",
+      "correct_idx": 2,
+      "ans": "C. Nơi diễn ra sự thụ tinh (đoạn bóng)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Vị trí thường gặp nhất của chửa ngoài tử cung là **đoạn bóng của vòi tử cung** (chiếm khoảng 70–80% các trường hợp). Về đặc điểm giải phẫu - sinh lý, đoạn bóng là đoạn dài nhất, rộng nhất của...",
-      "exp": "Vị trí thường gặp nhất của chửa ngoài tử cung là **đoạn bóng của vòi tử cung** (chiếm khoảng 70–80% các trường hợp). Về đặc điểm giải phẫu - sinh lý, đoạn bóng là đoạn dài nhất, rộng nhất của vòi tử cung, niêm mạc có nhiều nếp gấp phân nhánh và chính là **nơi diễn ra sự thụ tinh** giữa noãn và tinh trùng.\n\n• Phân tích các phương án khác:\n- A (Nơi hẹp nhất) sai vì nơi hẹp nhất của vòi tử cung là đoạn eo hoặc đoạn kẽ (nội thành), không phải vị trí hay gặp chửa ngoài tử cung nhất (chửa đoạn eo/kẽ ít gặp hơn nhưng dễ vỡ sớm và chảy máu nặng).\n- B (Nơi gấp góc của vòi tử cung) sai vì không phải đặc điểm nhận diện đặc trưng của đoạn bóng; nếu đề hỏi về đặc điểm dễ gây vỡ sớm thì chọn đoạn eo/kẽ.\n\n• Ghi chú hiệu đính:\nChuẩn hóa lỗi OCR ('OC.', 'foam') và bổ sung phương án D bị chép thiếu trong bản gốc (thường là 'Đoạn có niêm mạc gấp nếp' hoặc 'Đoạn có nhiều cơ dọc'). Xác nhận khoanh đỏ C của SVTN là ĐÚNG."
+      "exp": "Vị trí thường gặp nhất của chửa ngoài tử cung là ĐOẠN BÓNG của vòi tử cung (chiếm ~70–80%). Về giải phẫu - sinh lý, đoạn bóng là đoạn dài nhất, rộng nhất, niêm mạc có nhiều nếp gấp phân nhánh và chính là NƠI DIỄN RA SỰ THỤ TINH giữa noãn và tinh trùng.\n\n• Phân tích các phương án khác:\n- A. Nơi hẹp nhất của vòi tử cung: Sai vì nơi hẹp nhất là đoạn eo và đoạn kẽ (thành) — chửa ở đoạn này ít gặp hơn đoạn bóng nhưng rất dễ vỡ sớm và chảy máu ồ ạt.\n- B. Nơi gấp góc của vòi tử cung: Sai vì không phải đặc điểm giải phẫu - sinh lý đặc trưng nhất của đoạn bóng.\n- D. Đoạn nằm hoàn toàn trong thành cơ tử cung: Sai vì đây là mô tả của ĐOẠN KẼ (đoạn thành), chỉ chiếm ~2–3% ca CNTC nhưng có tỷ lệ tử vong cao nhất khi vỡ."
     },
     {
       "id": "q_180",
@@ -3587,15 +3655,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 180 (Phần V). [I - Câu 4] 4. Vòi tử cung có mấy đoạn 4",
+      "q": "Câu 180 (Phần V). [I - Câu 4] 4. Theo Giải phẫu học ĐHYHN, vòi tử cung (vòi trứng) được chia làm mấy đoạn?",
       "options": [
-        "A. 4 đoạn (từ ngoài vào trong: đoạn phễu/loa vòi, đoạn bóng, đoạn eo, đoạn thành/nội thành tử cung)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 4 đoạn (phễu, bóng, eo, thành/kẽ)",
+        "B. 2 đoạn (bóng và eo)",
+        "C. 3 đoạn (phễu, bóng và eo)",
+        "D. 5 đoạn"
       ],
       "correct_idx": 0,
-      "ans": "A. 4 đoạn (từ ngoài vào trong: đoạn phễu/loa vòi, đoạn bóng, đoạn eo, đoạn thành/nội thành tử cung)",
+      "ans": "A. 4 đoạn (phễu, bóng, eo, thành/kẽ)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Giải phẫu học ĐHYHN, vòi tử cung dài khoảng 10–12 cm và được chia làm **4 đoạn** tính từ ngoài (phía buồng trứng) vào trong (phía tử cung): (1) Đoạn phễu (loa vòi) có các tua...",
-      "exp": "Theo giáo trình Giải phẫu học ĐHYHN, vòi tử cung dài khoảng 10–12 cm và được chia làm **4 đoạn** tính từ ngoài (phía buồng trứng) vào trong (phía tử cung): (1) Đoạn phễu (loa vòi) có các tua vòi để đón noãn; (2) Đoạn bóng (dài và rộng nhất, nơi thụ tinh và hay gặp CNTC nhất); (3) Đoạn eo (hẹp, thành cơ dày); (4) Đoạn thành (đoạn kẽ, nằm ngay trong thành cơ tử cung).\n\n• Phân tích các phương án khác:\n- Các phương án nhiễu thường gặp trong đề trắc nghiệm (3, 5, 6 đoạn) đều sai vì không khớp với phân chia giải phẫu chuẩn 4 đoạn của vòi tử cung.\n\n• Ghi chú hiệu đính:\nChuẩn hóa câu hỏi tự luận ngắn (bản gốc SVTN ghi tay đáp án đỏ '4 đoạn', bị OCR thành số 4 cuối câu). Xác nhận đáp án 4 đoạn của SVTN là ĐÚNG."
+      "exp": "Theo giáo trình Giải phẫu học ĐHYHN, vòi tử cung dài khoảng 10–12 cm và được chia làm 4 ĐOẠN tính từ ngoài (phía buồng trứng) vào trong (phía tử cung): (1) Đoạn phễu (loa vòi có các tua vòi đón noãn); (2) Đoạn bóng (dài và rộng nhất, nơi thụ tinh và hay gặp CNTC nhất); (3) Đoạn eo (hẹp, thành cơ dày); (4) Đoạn thành (đoạn kẽ, xuyên trong thành cơ tử cung).\n\n• Phân tích các phương án khác:\n- B (2 đoạn), C (3 đoạn) và D (5 đoạn): Đều sai so với phân chia giải phẫu chuẩn 4 đoạn của vòi tử cung."
     },
     {
       "id": "q_181",
@@ -3730,15 +3800,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 188 (Phần V). [II - Câu 8] 8. Xét nghiệm theo dõi trong chửa ngoài tử cung:\n0",
+      "q": "Câu 188 (Phần V). [II - Câu 8] 8. Xét nghiệm cận lâm sàng quan trọng nhất để theo dõi diễn tiến và đáp ứng sau điều trị chửa ngoài tử cung là:",
       "options": [
-        "A. Beta HCG",
-        "B. Siêu âm âm đạo"
+        "A. Định lượng β-hCG huyết thanh",
+        "B. Siêu âm đầu dò âm đạo",
+        "C. Chụp cộng hưởng từ (MRI) tiểu khung",
+        "D. Định lượng Progesterone huyết thanh định kỳ"
       ],
       "correct_idx": 0,
-      "ans": "A. Beta HCG",
+      "ans": "A. Định lượng β-hCG huyết thanh",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Sản phụ khoa ĐHYHN, định lượng **β-hCG huyết thanh** là xét nghiệm chuẩn và quan trọng nhất để theo dõi diễn tiến chửa ngoài tử cung (theo dõi động học tăng/giảm mỗi 48 giờ...",
-      "exp": "Theo giáo trình Sản phụ khoa ĐHYHN, định lượng **β-hCG huyết thanh** là xét nghiệm chuẩn và quan trọng nhất để theo dõi diễn tiến chửa ngoài tử cung (theo dõi động học tăng/giảm mỗi 48 giờ khi nghi ngờ, theo dõi đáp ứng sau điều trị nội khoa bằng Methotrexate và theo dõi sau mổ bảo tồn vòi tử cung cho đến khi β-hCG trở về âm tính nhằm loại trừ tồn lưu nguyên bào nuôi).\n\n• Phân tích các phương án khác:\n- B (Siêu âm âm đạo) là phương tiện chẩn đoán hình ảnh đầu tay rất giá trị trong *chẩn đoán* vị trí khối chửa và phát hiện dịch máu ổ bụng, nhưng không nhạy bằng định lượng β-hCG trong việc *theo dõi* thoái triển sinh hóa hay phát hiện sót rau sau điều trị.\n\n• Ghi chú hiệu đính:\nChuẩn hóa lỗi OCR ('0' trước A). Xác nhận khoanh đỏ A của SVTN là ĐÚNG."
+      "exp": "Theo giáo trình Sản phụ khoa ĐHYHN, định lượng β-hCG HUYẾT THANH là xét nghiệm chuẩn và quan trọng nhất để theo dõi diễn tiến chửa ngoài tử cung (theo dõi động học mỗi 48 giờ khi chẩn đoán, đánh giá đáp ứng sau điều trị nội khoa Methotrexate ngày 4 và ngày 7, và theo dõi sau mổ bảo tồn vòi tử cung tới khi âm tính để loại trừ sót nguyên bào nuôi).\n\n• Phân tích các phương án khác:\n- B. Siêu âm đầu dò âm đạo: Rất giá trị trong CHẨN ĐOÁN ban đầu (tìm khối cạnh tử cung, dịch máu ổ bụng), nhưng kém nhạy hơn định lượng β-hCG trong theo dõi thoái triển sinh hóa hay phát hiện sót nguyên bào nuôi sau điều trị.\n- C. Chụp MRI tiểu khung: Sai vì tốn kém, không dùng để theo dõi thường quy CNTC.\n- D. Định lượng Progesterone: Sai vì chỉ hỗ trợ đánh giá sơ bộ tình trạng thai sống/nghén bất thường lúc ban đầu, không dùng để theo dõi sạch nguyên bào nuôi như β-hCG."
     },
     {
       "id": "q_189",
@@ -3746,15 +3818,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 189 (Phần V). [II - Câu 9] 9. Hỏi bé đang ở gđ P mấy.",
+      "q": "Câu 189 (Phần V). [II - Câu 9] 9. Trẻ nam 11 tuổi khám có xuất hiện ít lông tơ mảnh, dài, sẫm màu nhẹ ở gốc dương vật. Theo phân độ dậy thì Tanner về lông mu, trẻ đang ở giai đoạn nào?",
       "options": [
-        "A. P2 (Tanner lông mu giai đoạn 2)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Giai đoạn P2",
+        "B. Giai đoạn P1",
+        "C. Giai đoạn P3",
+        "D. Giai đoạn P5"
       ],
       "correct_idx": 0,
-      "ans": "A. P2 (Tanner lông mu giai đoạn 2)",
+      "ans": "A. Giai đoạn P2",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo bảng phân độ dậy thì Tanner (giáo trình Nhi khoa & Nam học ĐHYHN), giai đoạn **P2** được xác định khi bắt đầu xuất hiện một ít lông tơ mảnh, dài, thẳng hoặc hơi xoăn, sẫm màu nhẹ ở vùng...",
-      "exp": "Theo bảng phân độ dậy thì Tanner (giáo trình Nhi khoa & Nam học ĐHYHN), giai đoạn **P2** được xác định khi bắt đầu xuất hiện một ít lông tơ mảnh, dài, thẳng hoặc hơi xoăn, sẫm màu nhẹ ở vùng gốc dương vật.\n\n• Phân tích các phương án khác:\n- P1: Chưa có lông mu (trước dậy thì).\n- P3: Lông sẫm màu hơn, thô và xoăn hơn, lan ra vùng khớp mu.\n- P4: Lông kiểu người lớn nhưng diện tích hẹp hơn, chưa lan ra mặt trong đùi.\n- P5: Lông phân bố hình tam giác ngược/hình thoi kiểu người trưởng thành, lan ra mặt trong đùi.\n\n• Ghi chú hiệu đính:\nChuẩn hóa đề bài (bỏ ký tự '2' bị OCR từ chữ viết tay đỏ 'P2' của SVTN). Xác nhận đáp án P2 của SVTN là ĐÚNG.",
+      "exp": "Theo bảng phân độ dậy thì Tanner (Nhi khoa & Nam học ĐHYHN), giai đoạn P2 được xác định khi bắt đầu xuất hiện một ít lông tơ mảnh, dài, thẳng hoặc hơi xoăn, sẫm màu nhẹ ở vùng gốc dương vật.\n\n• Phân tích các phương án khác:\n- B. Giai đoạn P1: Sai vì P1 là trước dậy thì, hoàn toàn chưa có lông mu.\n- C. Giai đoạn P3: Sai vì ở P3 lông đã sẫm màu hơn, thô và xoăn hơn, lan lên vùng khớp mu.\n- D. Giai đoạn P5: Sai vì ở P5 lông phân bố dày kiểu người trưởng thành (hình tam giác ngược/hình thoi) lan ra mặt trong đùi.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3763,15 +3837,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 190 (Phần V). [II - Câu 10] 10. Hỏi bé đang ở gđ G mấy.",
+      "q": "Câu 190 (Phần V). [II - Câu 10] 10. Trẻ nam 11 tuổi có thể tích tinh hoàn đạt 4 ml, da bìu bắt đầu mỏng và hơi đỏ, dương vật mềm dài 5 cm. Theo phân độ Tanner về cơ quan sinh dục nam, trẻ đang ở giai đoạn nào?",
       "options": [
-        "A. G2 (Tanner cơ quan sinh dục nam giai đoạn 2)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Giai đoạn G2",
+        "B. Giai đoạn G1",
+        "C. Giai đoạn G3",
+        "D. Giai đoạn G5"
       ],
       "correct_idx": 0,
-      "ans": "A. G2 (Tanner cơ quan sinh dục nam giai đoạn 2)",
+      "ans": "A. Giai đoạn G2",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo bảng phân độ Tanner ở nam giới, dấu hiệu khởi phát dậy thì là thể tích tinh hoàn đạt **≥ 4 ml** (chiều dài 2,5–3,2 cm), tương ứng với giai đoạn **G2** (tinh hoàn và bìu bắt đầu to ra, da...",
-      "exp": "Theo bảng phân độ Tanner ở nam giới, dấu hiệu khởi phát dậy thì là thể tích tinh hoàn đạt **≥ 4 ml** (chiều dài 2,5–3,2 cm), tương ứng với giai đoạn **G2** (tinh hoàn và bìu bắt đầu to ra, da bìu mỏng và hơi đỏ, dương vật kích thước ít thay đổi, dài 5 cm lúc mềm là bình thường ở tuổi 11).\n\n• Phân tích các phương án khác:\n- G1: Trước dậy thì, thể tích tinh hoàn < 4 ml (thường 1–3 ml).\n- G3: Dương vật bắt đầu dài ra rõ, tinh hoàn 6–12 ml.\n- G4: Dương vật tăng cả chiều dài và đường kính, phát triển quy đầu, tinh hoàn 12–15 ml.\n- G5: Cơ quan sinh dục trưởng thành, tinh hoàn > 15–20 ml.\n\n• Ghi chú hiệu đính:\nChuẩn hóa đề bài (bỏ ký tự '2' bị OCR từ chữ viết tay đỏ 'G2' của SVTN). Xác nhận đáp án G2 của SVTN là ĐÚNG.",
+      "exp": "Theo bảng phân độ Tanner ở nam giới, mốc khởi phát dậy thì là thể tích tinh hoàn đạt ≥ 4 ml (chiều dài 2,5–3,2 cm), bìu hơi lớn và da bìu mỏng đỏ hơn, dương vật hầu như chưa tăng kích thước rõ — tương ứng GIAI ĐOẠN G2.\n\n• Phân tích các phương án khác:\n- B. Giai đoạn G1: Sai vì G1 là trước dậy thì với thể tích tinh hoàn < 4 ml (1–3 ml).\n- C. Giai đoạn G3: Sai vì ở G3 dương vật bắt đầu dài ra rõ rệt và thể tích tinh hoàn 6–12 ml.\n- D. Giai đoạn G5: Sai vì ở G5 cơ quan sinh dục đạt kích thước trưởng thành với tinh hoàn > 15–20 ml.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3799,16 +3875,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 192 (Phần V). [II - Câu 12] 12. Thể trắng được tạo thành từ:\nO",
+      "q": "Câu 192 (Phần V). [II - Câu 12] Thể trắng (corpus albicans) ở buồng trứng được tạo thành từ:",
       "options": [
-        "A. Hoàng thể chu kì",
-        "B. Nang trứng nhăn",
-        "C. Nang trứng …"
+        "A. Hoàng thể chu kỳ (và hoàng thể thai nghén) thoái hóa",
+        "B. Nang trứng thoái triển (nang trứng nhăn)",
+        "C. Nang trứng nguyên thủy",
+        "D. Nang trứng có hốc (nang thứ cấp)"
       ],
       "correct_idx": 0,
-      "ans": "A. Hoàng thể chu kì",
+      "ans": "A. Hoàng thể chu kỳ (và hoàng thể thai nghén) thoái hóa",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo giáo trình Mô phôi học ĐHYHN, sau khi phóng noãn, phần còn lại của nang trứng chín tạo thành hoàng thể (hoàng thể chu kỳ nếu không thụ thai, tồn tại khoảng 14 ngày; hoặc hoàng thể thai...",
-      "exp": "Theo giáo trình Mô phôi học ĐHYHN, sau khi phóng noãn, phần còn lại của nang trứng chín tạo thành hoàng thể (hoàng thể chu kỳ nếu không thụ thai, tồn tại khoảng 14 ngày; hoặc hoàng thể thai nghén nếu có thai). Khi thoái hóa, các tế bào hoàng thể bị tiêu hủy và thay thế bởi mô liên kết xơ màu trắng tạo thành **thể trắng (corpus albicans)**.\n\n• Phân tích các phương án khác:\n- B (Nang trứng nhăn/thoái triển) và C sai vì nang trứng thoái triển không trải qua giai đoạn hoàng thể để tạo thể trắng điển hình (chúng bị đại thực bào dọn sạch hoặc chỉ để lại dải xơ mảnh trong mô đệm buồng trứng).\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm trong file JSON đầu vào; chuẩn hóa lỗi OCR ('O' trước A). Xác nhận khoanh đỏ A của SVTN là ĐÚNG.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Mô phôi học ĐHYHN, sau khi phóng noãn, phần còn lại của nang trứng chín (nang De Graaf) biến thành hoàng thể (hoàng thể chu kỳ nếu không thụ thai, tồn tại ~14 ngày; hoặc hoàng thể thai nghén nếu có thai). Khi thoái hóa, các tế bào hoàng thể bị tiêu hủy và thay thế bằng mô liên kết xơ màu trắng tạo thành thể trắng (corpus albicans).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (Nang trứng thoái triển/nhăn) SAI: các nang trứng bị thoái triển trước khi phóng noãn không chuyển thành hoàng thể nên không tạo thể trắng điển hình (chúng bị đại thực bào dọn sạch hoặc chỉ để lại dải xơ mảnh).\n- C (Nang trứng nguyên thủy) SAI: là nguồn dự trữ noãn nằm ở vùng vỏ buồng trứng chưa phát triển.\n- D (Nang trứng có hốc) SAI: là giai đoạn phát triển trước khi chín và phóng noãn (chỉ sau khi nang chín phóng noãn tạo hoàng thể rồi thoái hóa mới thành thể trắng).",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3835,15 +3912,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 194 (Phần V). [II - Câu 14] 14. Nguyên nhân suy sinh dục nguyên phát:",
+      "q": "Câu 194 (Phần V). [II - Câu 14] 14. Nguyên nhân nào sau đây gây suy sinh dục NGUYÊN PHÁT ở nam giới?",
       "options": [
-        "A. Tổn thương tại tuyến sinh dục (tinh hoàn): Không có tinh hoàn bẩm sinh, Hội chứng Klinefelter (47,XXY), tinh hoàn ẩn, viêm tinh hoàn do quai bị, chấn thương/xoắn tinh hoàn, xạ...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hội chứng Klinefelter (47,XXY) hoặc không có tinh hoàn bẩm sinh",
+        "B. Suy thùy trước tuyến yên",
+        "C. Hội chứng Kallmann (thiếu GnRH bẩm sinh kèm mất khứu giác)",
+        "D. U tuyến yên tăng tiết Prolactin (Prolactinoma)"
       ],
       "correct_idx": 0,
-      "ans": "A. Tổn thương tại tuyến sinh dục (tinh hoàn): Không có tinh hoàn bẩm sinh, Hội chứng Klinefelter (47,XXY), tinh hoàn ẩn, viêm tinh hoàn do quai bị, chấn thương/xoắn tinh hoàn, xạ...",
+      "ans": "A. Hội chứng Klinefelter (47,XXY) hoặc không có tinh hoàn bẩm sinh",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Suy sinh dục nguyên phát (suy sinh dục tăng gonadotropin: Testosterone giảm, FSH và LH tăng cao do mất điều hòa ngược âm tính) bắt nguồn từ bất thường hoặc tổn thương trực tiếp tại **tinh...",
-      "exp": "Suy sinh dục nguyên phát (suy sinh dục tăng gonadotropin: Testosterone giảm, FSH và LH tăng cao do mất điều hòa ngược âm tính) bắt nguồn từ bất thường hoặc tổn thương trực tiếp tại **tinh hoàn** (ở nam) hoặc **buồng trứng** (ở nữ). Trong ngân hàng đề S2.11 ĐHYHN, đáp án kinh điển nhất thường xuất hiện là **Không có tinh hoàn bẩm sinh** (hoặc Hội chứng Klinefelter, chấn thương tinh hoàn).\n\n• Phân tích các phương án khác:\n- Các nguyên nhân tại trục hạ đồi - tuyến yên (suy tuyến yên, u tuyến yên, hội chứng Kallmann, u tế bào mầm nội sọ) hay cường giáp gây **suy sinh dục thứ phát** (giảm gonadotropin), sẽ đúng ở Câu 19 (II - Câu 15).\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm. Đây là câu ghi nhớ đề dạng tự luận ngắn (không có phương án trắc nghiệm trong bản SVTN), chuẩn hóa hệ thống kiến thức theo giáo trình Sinh lý & Nam học ĐHYHN.",
+      "exp": "Suy sinh dục nguyên phát (suy sinh dục tăng gonadotropin: Testosterone giảm, LH và FSH tăng cao) là do tổn thương trực tiếp tại TINH HOÀN, điển hình là Hội chứng Klinefelter (47,XXY), không có tinh hoàn bẩm sinh, tinh hoàn ẩn hai bên, viêm tinh hoàn sau quai bị, xoắn tinh hoàn hoặc hóa - xạ trị.\n\n• Phân tích các phương án khác:\n- B. Suy thùy trước tuyến yên, C. Hội chứng Kallmann và D. U tuyến yên tăng tiết Prolactin: Đều là các tổn thương tại tầng trung ương (vùng hạ đồi - tuyến yên) làm giảm tiết GnRH/LH/FSH → gây SUY SINH DỤC THỨ PHÁT (giảm gonadotropin). Cả B, C, D sẽ đúng nếu đề hỏi nguyên nhân suy sinh dục thứ phát.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3852,15 +3931,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 195 (Phần V). [II - Câu 15] 15. Nguyên nhân suy sinh dục thứ phát:",
+      "q": "Câu 195 (Phần V). [II - Câu 15] 15. Nguyên nhân nào sau đây gây suy sinh dục THỨ PHÁT (giảm gonadotropin) ở nam giới?",
       "options": [
-        "A. Tổn thương tại vùng hạ đồi - tuyến yên: Suy tuyến yên, u tuyến yên (u tiết prolactin), u tế bào mầm nội sọ (germinoma), hội chứng Kallmann, xạ trị/phẫu thuật vùng sọ não, cường...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Suy tuyến yên hoặc Hội chứng Kallmann (tổn thương trục hạ đồi - tuyến yên)",
+        "B. Hội chứng Klinefelter (47,XXY)",
+        "C. Không có tinh hoàn bẩm sinh",
+        "D. Viêm tinh hoàn hai bên biến chứng sau quai bị"
       ],
       "correct_idx": 0,
-      "ans": "A. Tổn thương tại vùng hạ đồi - tuyến yên: Suy tuyến yên, u tuyến yên (u tiết prolactin), u tế bào mầm nội sọ (germinoma), hội chứng Kallmann, xạ trị/phẫu thuật vùng sọ não, cường...",
+      "ans": "A. Suy tuyến yên hoặc Hội chứng Kallmann (tổn thương trục hạ đồi - tuyến yên)",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Suy sinh dục thứ phát (suy sinh dục giảm gonadotropin: Testosterone giảm kèm theo FSH, LH giảm hoặc bình thường thấp) xảy ra do tổn thương tại **vùng hạ đồi** (thiếu GnRH) hoặc **tuyến yên**...",
-      "exp": "Suy sinh dục thứ phát (suy sinh dục giảm gonadotropin: Testosterone giảm kèm theo FSH, LH giảm hoặc bình thường thấp) xảy ra do tổn thương tại **vùng hạ đồi** (thiếu GnRH) hoặc **tuyến yên** (thiếu LH, FSH). Trong ngân hàng đề S2.11 ĐHYHN, các phương án đúng hay gặp là **Suy tuyến yên**, **U tế bào mầm (vùng tuyến tùng/trên yên)** hoặc **Cường giáp**.\n\n• Phân tích các phương án khác:\n- Hội chứng Klinefelter, không có tinh hoàn bẩm sinh, chấn thương vùng tinh hoàn hay hóa trị làm tổn thương trực tiếp tinh hoàn là nguyên nhân của **suy sinh dục nguyên phát** (sẽ đúng ở Câu 18 / II - Câu 14).\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm. Câu ghi nhớ đề dạng tự luận ngắn, tổng hợp chuẩn theo giáo trình Sinh lý & Nội tiết - Nam học ĐHYHN.",
+      "exp": "Suy sinh dục thứ phát (suy sinh dục giảm gonadotropin: Testosterone giảm kèm LH và FSH thấp/bình thường thấp) xảy ra do tổn thương tại vùng hạ đồi (thiếu GnRH như Hội chứng Kallmann) hoặc tuyến yên (suy tuyến yên, u tuyến yên tiết prolactin, u tế bào mầm trên yên, phẫu thuật/xạ trị sọ não).\n\n• Phân tích các phương án khác:\n- B. Hội chứng Klinefelter (47,XXY), C. Không có tinh hoàn bẩm sinh và D. Viêm tinh hoàn hai bên sau quai bị: Đều là tổn thương trực tiếp tại tinh hoàn (LH, FSH tăng cao phản hồi) → gây SUY SINH DỤC NGUYÊN PHÁT. Sẽ đúng nếu đề hỏi nguyên nhân suy sinh dục nguyên phát.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3869,15 +3950,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 196 (Phần V). [II - Câu 16] 16. Thay đổi phụ nữ trong thai kỳ:",
+      "q": "Câu 196 (Phần V). [II - Câu 16] 16. Tập hợp nào sau đây mô tả ĐÚNG các thay đổi sinh lý đặc trưng của cơ thể người phụ nữ trong thai kỳ?",
       "options": [
-        "A. Tăng thể tích huyết tương (pha loãng máu sinh lý), tăng đông máu, tăng cung lượng tim, tăng GFR, tăng đề kháng insulin, tăng lipid máu (TG, cholesterol, acid béo tự do), giảm...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng thể tích huyết tương (pha loãng máu), tăng cung lượng tim, tăng GFR, tăng yếu tố đông máu và giảm albumin huyết tương",
+        "B. Giảm thể tích huyết tương, giảm cung lượng tim, giảm mức lọc cầu thận và tăng albumin máu",
+        "C. Giảm đề kháng insulin, giảm triglycerid máu và giảm nồng độ các yếu tố đông máu (nguy cơ chảy máu tự phát)",
+        "D. Tăng mạnh độ toan dịch vị (giảm pH dạ dày) và tăng nhanh tốc độ làm rỗng dạ dày"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng thể tích huyết tương (pha loãng máu sinh lý), tăng đông máu, tăng cung lượng tim, tăng GFR, tăng đề kháng insulin, tăng lipid máu (TG, cholesterol, acid béo tự do), giảm...",
+      "ans": "A. Tăng thể tích huyết tương (pha loãng máu), tăng cung lượng tim, tăng GFR, tăng yếu tố đông máu và giảm albumin huyết tương",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Trong thai kỳ, cơ thể người mẹ có các thay đổi sinh lý đặc trưng: (1) Huyết học: thể tích huyết tương tăng 40–50% trong khi khối hồng cầu chỉ tăng 20–30% gây pha loãng máu sinh lý; tăng tổng...",
-      "exp": "Trong thai kỳ, cơ thể người mẹ có các thay đổi sinh lý đặc trưng: (1) Huyết học: thể tích huyết tương tăng 40–50% trong khi khối hồng cầu chỉ tăng 20–30% gây pha loãng máu sinh lý; tăng tổng hợp các yếu tố đông máu (I, VII, VIII, IX, X) tạo trạng thái tăng đông; (2) Tim mạch: cung lượng tim tăng 30–50%, giảm sức cản ngoại vi; (3) Thận: tăng lưu lượng máu thận và mức lọc cầu thận (GFR); (4) Chuyển hóa: giảm nhạy cảm insulin (nguy cơ đái tháo đường thai kỳ), tăng triglycerid, cholesterol và acid béo; (5) Tiêu hóa - dược động học: tăng pH dạ dày, chậm làm rỗng dạ dày, giảm albumin huyết tương.\n\n• Phân tích các phương án khác:\n- Lưu ý tránh nhầm lẫn ngược chiều: khi mang thai **không** giảm cung lượng tim, **không** giảm yếu tố đông máu, **không** tăng albumin máu và **không** giảm cholesterol/triglycerid.\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm. Câu ghi nhớ chủ đề tổng hợp, tóm lược đầy đủ các biến đổi sinh lý trọng tâm trong thai kỳ theo giáo trình Sản khoa & Sinh lý ĐHYHN.",
+      "exp": "Theo Sinh lý học và Sản phụ khoa ĐHYHN, trong thai kỳ cơ thể mẹ có các biến đổi sinh lý kinh điển: (1) Huyết học: tăng thể tích huyết tương 40–50% (pha loãng máu sinh lý), tăng tổng hợp các yếu tố đông máu I, VII, VIII, IX, X (trạng thái tăng đông); (2) Tim mạch: tăng cung lượng tim 30–50%, giảm sức cản ngoại vi; (3) Thận: tăng lưu lượng máu thận và mức lọc cầu thận (GFR); (4) Chuyển hóa & dược động học: tăng đề kháng insulin, tăng lipid máu và giảm albumin huyết tương.\n\n• Phân tích các phương án khác:\n- B, C và D: Đều mô tả NGƯỢC CHIỀU so với sinh lý thai kỳ (thực tế thai kỳ tăng thể tích huyết tương, tăng cung lượng tim, tăng GFR, tăng đông, tăng kháng insulin, tăng lipid, giảm albumin, tăng pH dịch vị và chậm làm rỗng dạ dày).",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3886,15 +3969,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 197 (Phần V). [II - Câu 17] 17. 1 câu giảm HBG vì tăng thể tích huyết tương nhanh hơn so với tăng HC.",
+      "q": "Câu 197 (Phần V). [II - Câu 17] 17. Trong thai kỳ bình thường, nồng độ Hemoglobin (Hb) và Hematocrit (Hct) giảm nhẹ (ví dụ Hb = 12 g/dL, Hct = 35%) là do cơ chế nào?",
       "options": [
-        "A. Hiện tượng pha loãng máu sinh lý bình thường trong thai kỳ (do thể tích huyết tương tăng nhanh và nhiều hơn so với sự tăng của khối hồng cầu)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hiện tượng pha loãng máu sinh lý do thể tích huyết tương tăng nhanh và nhiều hơn so với khối hồng cầu",
+        "B. Tủy xương ngừng sản xuất hồng cầu dưới tác dụng của progesterone",
+        "C. Thiếu máu tan máu tự miễn sinh lý trong mọi thai kỳ",
+        "D. Thiếu máu mất máu cấp tính qua bánh rau"
       ],
       "correct_idx": 0,
-      "ans": "A. Hiện tượng pha loãng máu sinh lý bình thường trong thai kỳ (do thể tích huyết tương tăng nhanh và nhiều hơn so với sự tăng của khối hồng cầu)",
+      "ans": "A. Hiện tượng pha loãng máu sinh lý do thể tích huyết tương tăng nhanh và nhiều hơn so với khối hồng cầu",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Trong thai kỳ bình thường, thể tích huyết tương tăng khoảng 40–50% trong khi tổng khối lượng hồng cầu chỉ tăng khoảng 20–30%. Sự chênh lệch này làm giảm nhẹ nồng độ Hemoglobin (Hb) và...",
-      "exp": "Trong thai kỳ bình thường, thể tích huyết tương tăng khoảng 40–50% trong khi tổng khối lượng hồng cầu chỉ tăng khoảng 20–30%. Sự chênh lệch này làm giảm nhẹ nồng độ Hemoglobin (Hb) và Hematocrit (Hct), gọi là **pha loãng máu sinh lý**. Với chỉ số Hb = 12 g/dL và Hct = 35% (trên ngưỡng chẩn đoán thiếu máu thai kỳ của WHO là Hb < 11 g/dL, Hct < 33%), đây hoàn toàn là trạng thái sinh lý bình thường.\n\n• Phân tích các phương án khác:\n- Phương án 'Thiếu máu do thiếu sắt' hoặc 'Thiếu máu cấp' chỉ đúng khi Hb < 11 g/dL (ở quý I, III) hoặc < 10,5 g/dL (ở quý II) kèm các chỉ số hồng cầu nhỏ nhược sắc (MCV, MCH giảm) và ferritin giảm.\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm. Chuẩn hóa câu ghi nhớ đề (HBG -> Hb/Hemoglobin) theo giáo trình Sinh lý & Sản khoa ĐHYHN.",
+      "exp": "Trong thai kỳ bình thường, thể tích huyết tương tăng 40–50% trong khi khối lượng hồng cầu chỉ tăng 20–30%. Sự tăng không tương xứng này gây hiện tượng PHA LOÃNG MÁU SINH LÝ, làm Hb và Hct giảm nhẹ (vẫn trên ngưỡng thiếu máu thai kỳ của WHO là Hb ≥ 11 g/dL ở quý I, III và ≥ 10,5 g/dL ở quý II).\n\n• Phân tích các phương án khác:\n- B. Tủy xương ngừng sản xuất hồng cầu: Sai vì thực tế khối hồng cầu vẫn TĂNG 20–30% nhờ erythropoietin tăng.\n- C. Thiếu máu tan máu tự miễn sinh lý: Sai vì không có hiện tượng tan máu tự miễn sinh lý trong thai kỳ bình thường.\n- D. Thiếu máu mất máu cấp qua bánh rau: Sai vì tuần hoàn mẹ và thai ngăn cách qua hàng rào rau thai.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3903,15 +3988,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 198 (Phần V). [II - Câu 18] 18. Quá trình sinh tinh từ: tinh nguyên bào - tinh bào 1 - tinh bào 2 -.....",
+      "q": "Câu 198 (Phần V). [II - Câu 18] 18. Thứ tự đầy đủ của các thế hệ tế bào dòng tinh từ sát màng đáy vào lòng ống sinh tinh là:",
       "options": [
-        "A. Tinh nguyên bào → Tinh bào 1 → Tinh bào 2 → Tiền tinh trùng (tinh tử) → Tinh trùng",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tinh nguyên bào → Tinh bào I → Tinh bào II → Tiền tinh trùng (tinh tử) → Tinh trùng",
+        "B. Tinh nguyên bào → Tinh bào I → Tiền tinh trùng → Tinh bào II → Tinh trùng",
+        "C. Tinh nguyên bào → Tinh bào II → Tinh bào I → Tiền tinh trùng → Tinh trùng",
+        "D. Tinh bào I → Tinh bào II → Tinh nguyên bào → Tiền tinh trùng → Tinh trùng"
       ],
       "correct_idx": 0,
-      "ans": "A. Tinh nguyên bào → Tinh bào 1 → Tinh bào 2 → Tiền tinh trùng (tinh tử) → Tinh trùng",
+      "ans": "A. Tinh nguyên bào → Tinh bào I → Tinh bào II → Tiền tinh trùng (tinh tử) → Tinh trùng",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo giáo trình Mô phôi học ĐHYHN, trình tự các tế bào dòng tinh từ sát màng đáy tiến dần vào lòng ống sinh tinh là: **Tinh nguyên bào** (2n, nguyên phân) → **Tinh bào I** (2n kép, giảm phân...",
-      "exp": "Theo giáo trình Mô phôi học ĐHYHN, trình tự các tế bào dòng tinh từ sát màng đáy tiến dần vào lòng ống sinh tinh là: **Tinh nguyên bào** (2n, nguyên phân) → **Tinh bào I** (2n kép, giảm phân I) → **Tinh bào II** (n kép, giảm phân II) → **Tiền tinh trùng / tinh tử** (n đơn, biệt hóa không phân chia) → **Tinh trùng** (n đơn, có đầu - cổ - thân - đuôi).\n\n• Phân tích các phương án khác:\n- Lưu ý phân biệt: quá trình chuyển từ *tinh bào I → tinh bào II* là giảm phân I (phân chia giảm nhiễm thực sự giảm số lượng NST từ 2n xuống n), còn *tiền tinh trùng → tinh trùng* là quá trình biệt hóa hình thái (spermiogenesis), không có phân bào.\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm. Hoàn thiện đầy đủ chuỗi thứ tự quá trình sinh tinh theo giáo trình Mô phôi học ĐHYHN.",
+      "exp": "Theo giáo trình Mô phôi học ĐHYHN, trình tự các tế bào dòng tinh từ sát màng đáy tiến vào lòng ống sinh tinh là: Tinh nguyên bào (2n, nguyên phân) → Tinh bào I (2n kép, giảm phân I) → Tinh bào II (n kép, giảm phân II) → Tiền tinh trùng / tinh tử (n đơn, biệt hóa hình thái không phân bào) → Tinh trùng trưởng thành.\n\n• Phân tích các phương án khác:\n- B, C và D: Đều đảo lộn sai trình tự phân bào giảm phân I, giảm phân II và giai đoạn biệt hóa của quá trình sinh tinh.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r16"
     },
     {
@@ -3920,16 +4007,16 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Sinh lý - Nam khoa & CĐHA",
-      "q": "Câu 199 (Phần V). [II - Câu 19] 19. Tác dụng của testosterol trừ :\nhit\nHis",
+      "q": "Câu 199 (Phần V). [II - Câu 19] Tác dụng sinh lý của testosteron bao gồm các đặc điểm sau, TRỪ:",
       "options": [
-        "A. PHát triển kích thước dương vật",
+        "A. Phát triển kích thước dương vật",
         "B. Tăng tạo xương",
         "C. Duy trì đặc tính sinh dục thứ phát",
         "D. Gây giọng trầm ở nam",
-        "E. [Hiệu đính ĐHYHN] Không có đáp án sai trong 4 phương án A, B, C, D"
+        "E. Cả 4 phương án A, B, C, D đều đúng (không có đáp án sai)"
       ],
       "correct_idx": 4,
-      "ans": "E. [Hiệu đính ĐHYHN] Không có đáp án sai trong 4 phương án A, B, C, D",
+      "ans": "E. Cả 4 phương án A, B, C, D đều đúng (không có đáp án sai)",
       "hint": "Gợi ý (Sinh lý - Nam khoa & CĐHA): Theo giáo trình Sinh lý học ĐHYHN, cả 4 phương án được chép lại đều là tác dụng sinh lý đúng của Testosteron: - **A. Phát triển kích thước dương vật**: kích thích phát triển cơ quan sinh dục...",
       "exp": "Theo giáo trình Sinh lý học ĐHYHN, cả 4 phương án được chép lại đều là tác dụng sinh lý đúng của Testosteron:\n- **A. Phát triển kích thước dương vật**: kích thích phát triển cơ quan sinh dục ngoài và tuyến sinh dục phụ từ thời kỳ bào thai và dậy thì.\n- **B. Tăng tạo xương**: tăng tổng hợp khung protein của xương, tăng lắng đọng muối calci, làm dày xương và cốt hóa sụn liên hợp.\n- **C. Duy trì đặc tính sinh dục thứ phát**: xuất hiện và duy trì lông, râu, phân bố cơ bắp, cơ quan sinh dục nam.\n- **D. Gây giọng trầm ở nam**: làm phì đại niêm mạc thanh quản và mở rộng kích thước thanh quản, làm dày dây thanh âm.\nDo đó bản review SVTN (cũng như các bản review khác cùng kỳ) đã chép thiếu phương án sai gốc của câu hỏi 'trừ'.\n\n• Phân tích các phương án khác:\n- Trong đề thi chuẩn của ĐHYHN, phương án sai cần chọn cho câu hỏi 'Tác dụng của testosteron, trừ' thường là một trong các ý: *'Kích thích phát triển tuyến vú'* (tác dụng của estrogen/progesterone), *'Làm mở rộng khung chậu theo chiều ngang'* (tác dụng của estrogen), *'Giảm tạo hồng cầu'* (thực tế testosteron kích thích tạo hồng cầu) hoặc *'Giảm tổng hợp protein'*.\n\n• Ghi chú hiệu đính:\nTách bỏ đoạn dẫn Case câu 9–11 bị gán nhầm; chuẩn hóa lỗi OCR ('hit', 'His' từ chữ viết tay đỏ 'Đúng hết' của SVTN; 'testosterol' -> 'testosteron'). CHỈ RÕ LỖI ĐỀ GỐC: cả 4 phương án A, B, C, D đều là tác dụng ĐÚNG của Testosteron — đề review đã chép thiếu phương án sai.",
       "is_trap": true,
@@ -4178,15 +4265,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Di truyền & Sàng lọc trước sinh",
-      "q": "Câu 213 (Phần V). [V - Câu 3] 3. Kết quả siêu âm có khoảng sáng da gáy dày 4mm. Xét nghiệm sau đó có thể\nlàm tiếp theo:\nOA. NIPT",
+      "q": "Câu 213 (Phần V). [V - Câu 3] 3. Siêu âm thai quý I (11–14 tuần) phát hiện khoảng sáng sau gáy (NT) dày 4 mm. Xét nghiệm thích hợp nhất cần chỉ định tiếp theo là:",
       "options": [
-        "A. Triple test",
-        "B. Chọc tb dịch ối"
+        "A. Xét nghiệm NIPT",
+        "B. Xét nghiệm Triple test",
+        "C. Chọc tế bào dịch ối (hoặc sinh thiết gai rau làm Karyotype/CMA)",
+        "D. Xét nghiệm Double test"
       ],
-      "correct_idx": 1,
-      "ans": "B. Chọc tb dịch ối",
+      "correct_idx": 2,
+      "ans": "C. Chọc tế bào dịch ối (hoặc sinh thiết gai rau làm Karyotype/CMA)",
       "hint": "Gợi ý (Di truyền & Sàng lọc trước sinh): Theo giáo trình Di truyền Y học và khuyến cáo Sản khoa ĐHYHN, khi siêu âm quý I phát hiện khoảng sáng sau gáy (NT) dày **4 mm** (vượt xa ngưỡng bất thường ≥ 3,0–3,5 mm), thai có nguy cơ rất...",
-      "exp": "Theo giáo trình Di truyền Y học và khuyến cáo Sản khoa ĐHYHN, khi siêu âm quý I phát hiện khoảng sáng sau gáy (NT) dày **4 mm** (vượt xa ngưỡng bất thường ≥ 3,0–3,5 mm), thai có nguy cơ rất cao mắc các bất thường số lượng NST (Trisomy 21, 18, 13, hội chứng Turner 45,X), bất thường cấu trúc NST/vi mất đoạn và dị tật tim bẩm sinh. Do đó, bước tiếp theo bắt buộc phải chỉ định **xét nghiệm chẩn đoán xâm lấn** — trong 3 phương án của câu hỏi là **C. Chọc tế bào dịch ối** (thực hiện ở tuần 15–18; hoặc sinh thiết gai rau ngay ở tuần 11–13 nếu có phương án này) để lập công thức NST (Karyotype) / vi mảng NST (CMA).\n\n• Phân tích các phương án khác:\n- A (NIPT — SVTN khoanh đỏ SAI) chỉ là **xét nghiệm sàng lọc** không xâm lấn, không có giá trị chẩn đoán xác định và thường chỉ khảo sát các lệch bội phổ biến nên có thể bỏ sót các bất thường cấu trúc NST hoặc vi mất đoạn khi NT dày ≥ 3,5 mm; NIPT chỉ phù hợp cho sàng lọc ban đầu hoặc nguy cơ trung gian.\n- B (Triple test) sai vì cũng chỉ là xét nghiệm sàng lọc sinh hóa quý II có độ chính xác thấp, không dùng khi đã có NT dày 4 mm.\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH QUAN TRỌNG: Khoanh đỏ A (NIPT) của SVTN là SAI! Theo khuyến cáo Di truyền Y học & Sản khoa ĐHYHN, khi khoảng sáng sau gáy dày 4 mm (≥ 3,5 mm), bắt buộc phải chuyển sang xét nghiệm CHẨN ĐOÁN XÂM LẤN (C. Chọc tế bào dịch ối ở tuần 15–18 hoặc sinh thiết gai rau ở tuần 11–13) để làm Karyotype/CMA, KHÔNG dùng xét nghiệm sàng lọc NIPT làm bước tiếp theo. Đổi đáp án từ A sang C.",
+      "exp": "Theo giáo trình Di truyền Y học và khuyến cáo Sản khoa ĐHYHN, khi siêu âm quý I thấy khoảng sáng sau gáy (NT) dày 4 mm (≥ 3,5 mm — vượt xa ngưỡng bình thường), thai có nguy cơ rất cao mắc các bất thường số lượng NST (Trisomy 21, 18, 13, Turner 45,X), bất thường cấu trúc/vi mất đoạn NST và dị tật tim bẩm sinh. Do đó bắt buộc chỉ định XÉT NGHIỆM CHẨN ĐOÁN XÂM LẤN — Chọc tế bào dịch ối (tuần 15–18) hoặc sinh thiết gai rau (tuần 11–13) để lập Karyotype/CMA.\n\n• Phân tích các phương án khác:\n- A. Xét nghiệm NIPT: Sai ở bước này vì NIPT chỉ là xét nghiệm SÀNG LỌC không xâm lấn (thường chỉ khảo sát lệch bội phổ biến nên dễ bỏ sót bất thường cấu trúc/vi mất đoạn khi NT ≥ 3,5 mm). NIPT phù hợp cho sàng lọc ban đầu hoặc nguy cơ trung gian.\n- B. Triple test và D. Double test: Sai vì chỉ là các xét nghiệm sàng lọc sinh hóa huyết thanh mẹ (quý II và quý I), có độ chính xác thấp hơn và không có giá trị chẩn đoán xác định.",
       "is_trap": true,
       "trap_note": "ĐÍNH CHÍNH QUAN TRỌNG: Khoanh đỏ A (NIPT) của SVTN là SAI! Theo khuyến cáo Di truyền Y học & Sản khoa ĐHYHN, khi khoảng sáng sau gáy dày 4 mm (≥ 3,5 mm), bắt buộc phải chuyển sang xét nghiệm CHẨN ĐOÁN XÂM LẤN (C. Chọc tế bào dịch ối ở tuần 15–18 hoặc sinh thiết gai rau ở tuần...",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r38"
@@ -4218,15 +4307,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 215 (Phần V). [VI - Câu 1] 1. Cấu tạo dây sinh dục nguyên phát:\nTB biểu mô + TB sinh dục nguyên thuỷ",
+      "q": "Câu 215 (Phần V). [VI - Câu 1] 1. Dây sinh dục nguyên phát ở phôi thai được cấu tạo từ hai thành phần tế bào nào?",
       "options": [
-        "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) + Tế bào sinh dục nguyên thủy",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) và tế bào sinh dục nguyên thủy",
+        "B. Tế bào trung mô mào sinh dục và tế bào Leydig",
+        "C. Tế bào biểu mô ống trung thận (ống Wolff) và tế bào biểu mô ống cận trung thận",
+        "D. Tế bào ngoại bì bề mặt và tế bào mào thần kinh"
       ],
       "correct_idx": 0,
-      "ans": "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) + Tế bào sinh dục nguyên thủy",
+      "ans": "A. Tế bào biểu mô khoang cơ thể (biểu mô mào sinh dục) và tế bào sinh dục nguyên thủy",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Mô phôi học ĐHYHN, vào tuần thứ 6 của phôi thai, các **tế bào sinh dục nguyên thủy** (có nguồn gốc từ thượng bì phôi, di cư từ thành túi noãn hoàng dọc theo mạc treo ruột sau...",
-      "exp": "Theo giáo trình Mô phôi học ĐHYHN, vào tuần thứ 6 của phôi thai, các **tế bào sinh dục nguyên thủy** (có nguồn gốc từ thượng bì phôi, di cư từ thành túi noãn hoàng dọc theo mạc treo ruột sau tới mào sinh dục) cảm ứng lên các **tế bào biểu mô khoang cơ thể** của mào sinh dục tăng sinh xâm nhập xuống lớp trung mô bên dưới, hợp thành các **dây sinh dục nguyên phát**.\n\n• Phân tích các phương án khác:\n- Ở phôi nam (có gen SRY), dây sinh dục nguyên phát tiến sâu vào vùng tủy tạo dây tinh hoàn (sau thành ống sinh tinh); ở phôi nữ, dây sinh dục nguyên phát thoái triển và hình thành dây sinh dục thứ phát ở vùng vỏ buồng trứng.\n\n• Ghi chú hiệu đính:\nChuẩn hóa câu hỏi tự luận ngắn. Xác nhận đáp án tóm tắt của SVTN ('TB biểu mô + TB sinh dục nguyên thủy') là ĐÚNG và bổ sung chi tiết phôi thai học chuẩn."
+      "exp": "Theo giáo trình Mô phôi học ĐHYHN, vào tuần thứ 6 của phôi thai, các tế bào sinh dục nguyên thủy (di cư từ thành túi noãn hoàng tới mào sinh dục) cảm ứng lên tế bào biểu mô khoang cơ thể của mào sinh dục tăng sinh xâm nhập vào trung mô bên dưới, hợp thành các DÂY SINH DỤC NGUYÊN PHÁT.\n\n• Phân tích các phương án khác:\n- B. Trung mô mào sinh dục và tế bào Leydig: Sai vì trung mô tạo mô đệm và tế bào Leydig nằm ở khoảng kẽ bên ngoài dây sinh dục nguyên phát.\n- C. Ống trung thận và ống cận trung thận: Sai vì hai ống này biệt hóa thành hệ thống đường dẫn sinh dục (mào tinh - ống dẫn tinh ở nam; vòi trứng - tử cung - 1/3 trên âm đạo ở nữ), không tạo dây sinh dục nguyên phát.\n- D. Ngoại bì bề mặt và mào thần kinh: Sai nguồn gốc phôi thai (hệ sinh dục phát sinh từ trung bì trung gian và tế bào sinh dục nguyên thủy)."
     },
     {
       "id": "q_216",
@@ -4252,15 +4343,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 217 (Phần V). [VI - Câu 3] 3. Hình ảnh gai rau trong chửa trứng toàn phần:\nHA gai rau phù nước",
+      "q": "Câu 217 (Phần V). [VI - Câu 3] 3. Hình ảnh vi thể gai rau đặc trưng nhất trong chửa trứng toàn phần là:",
       "options": [
-        "A. Tất cả (toàn bộ) các gai rau đều phù nước thoái hóa, không có mạch máu gai rau, kèm tăng sinh mạnh các tế bào nuôi (đơn bào nuôi và hợp bào nuôi) xung quanh chu vi gai rau;...",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Toàn bộ các gai rau phù nước thoái hóa, không có mạch máu, tăng sinh mạnh tế bào nuôi lan tỏa và không có tổ chức thai nhi",
+        "B. Chỉ một phần gai rau phù nước xen kẽ gai rau bình thường có hồng cầu nhân của thai",
+        "C. Các gai rau bình thường cắm trực tiếp vào cơ tử cung không có lớp màng rụng nền",
+        "D. Mất hoàn toàn cấu trúc gai rau, chỉ có đám hợp bào nuôi và đơn bào nuôi ác tính hoại tử xuất huyết"
       ],
       "correct_idx": 0,
-      "ans": "A. Tất cả (toàn bộ) các gai rau đều phù nước thoái hóa, không có mạch máu gai rau, kèm tăng sinh mạnh các tế bào nuôi (đơn bào nuôi và hợp bào nuôi) xung quanh chu vi gai rau;...",
+      "ans": "A. Toàn bộ các gai rau phù nước thoái hóa, không có mạch máu, tăng sinh mạnh tế bào nuôi lan tỏa và không có tổ chức thai nhi",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Giải phẫu bệnh ĐHYHN, hình ảnh vi thể kinh điển của chửa trứng toàn phần gồm 3 đặc điểm chính: (1) **Toàn bộ các lông rau (gai rau) đều phù nề thoái hóa nước** tạo các bể dịch...",
-      "exp": "Theo giáo trình Giải phẫu bệnh ĐHYHN, hình ảnh vi thể kinh điển của chửa trứng toàn phần gồm 3 đặc điểm chính: (1) **Toàn bộ các lông rau (gai rau) đều phù nề thoái hóa nước** tạo các bể dịch trung tâm (hình ảnh chùm nho đại thể); (2) **Không có mạch máu** trong trục liên kết gai rau và không có tổ chức thai nhi; (3) **Quá sản mạnh các tế bào nuôi** (cả đơn bào nuôi và hợp bào nuôi) bao quanh toàn bộ chu vi gai rau.\n\n• Phân tích các phương án khác:\n- Nếu chỉ có *một số* gai rau phù nước xen kẽ gai rau bình thường, gai rau còn mạch máu (có hồng cầu nhân của thai) và có tổ chức thai nhi thì đó là **chửa trứng bán phần**.\n\n• Ghi chú hiệu đính:\nChuẩn hóa câu hỏi tự luận ngắn. Xác nhận ý chính của SVTN ('HA gai rau phù nước') là ĐÚNG và bổ sung đầy đủ tiêu chuẩn vi thể chửa trứng toàn phần theo Giải phẫu bệnh ĐHYHN."
+      "exp": "Theo giáo trình Giải phẫu bệnh ĐHYHN, chửa trứng toàn phần có 3 đặc điểm vi thể kinh điển: (1) TOÀN BỘ các gai rau đều phù nước thoái hóa tạo bể dịch trung tâm; (2) Không có mạch máu trong trục gai rau và không có tổ chức thai nhi; (3) Quá sản mạnh cả đơn bào nuôi và hợp bào nuôi bao quanh toàn bộ chu vi gai rau.\n\n• Phân tích các phương án khác:\n- B: Sai vì mô tả CHỬA TRỨNG BÁN PHẦN (partial mole).\n- C: Sai vì mô tả RAU CÀI RĂNG LƯỢC (placenta accreta).\n- D: Sai vì mô tả UNG THƯ NGUYÊN BÀO NUÔI (choriocarcinoma)."
     },
     {
       "id": "q_218",
@@ -4286,15 +4379,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 219 (Phần V). [VI - Câu 5] 5. Cho hình ảnh vi thể, chỉ hình ảnh hợp bào nuôi, chẩn đoán là gì?",
+      "q": "Câu 219 (Phần V). [VI - Câu 5] 5. Trên hình ảnh tiêu bản vi thể tử cung thấy các đám hợp bào nuôi và đơn bào nuôi quá sản ác tính, xâm nhập phá hủy cơ tử cung, xuất huyết hoại tử rộng và không còn gai rau. Chẩn đoán là:",
       "options": [
         "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Chửa trứng xâm nhập",
+        "C. Chửa trứng toàn phần",
+        "D. Rau cài răng lược"
       ],
       "correct_idx": 0,
       "ans": "A. Ung thư nguyên bào nuôi (Choriocarcinoma)",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo ngân hàng tiêu bản Giải phẫu bệnh Module S2.11 ĐHYHN, hình ảnh vi thể có các đám tế bào nuôi ác tính quá sản mạnh gồm **hợp bào nuôi** (tế bào lớn, nhiều nhân quái, bào tương ưa toan) và...",
-      "exp": "Theo ngân hàng tiêu bản Giải phẫu bệnh Module S2.11 ĐHYHN, hình ảnh vi thể có các đám tế bào nuôi ác tính quá sản mạnh gồm **hợp bào nuôi** (tế bào lớn, nhiều nhân quái, bào tương ưa toan) và **đơn bào nuôi** xếp xen kẽ, xâm nhập phá hủy cơ tử cung, xuất huyết hoại tử rộng và đặc trưng **không còn cấu trúc trục liên kết gai rau** là chẩn đoán xác định **Ung thư nguyên bào nuôi (Choriocarcinoma)**.\n\n• Phân tích các phương án khác:\n- Nếu trên tiêu bản vẫn còn thấy rõ cấu trúc *gai rau phù nước* xâm nhập sâu vào lớp cơ tử cung (hoặc mạch máu) thì chẩn đoán là **Chửa trứng xâm nhập**.\n\n• Ghi chú hiệu đính:\nChuẩn hóa câu hỏi ghi nhớ đề có hình ảnh Giải phẫu bệnh (bản gốc không kèm ảnh). Xác định chẩn đoán chuẩn theo ngân hàng đề S2.11 ĐHYHN."
+      "exp": "Theo Giải phẫu bệnh Module S2.11 ĐHYHN, sự quá sản ác tính hỗn hợp của hợp bào nuôi (tế bào khổng lồ đa nhân quái, bào tương ưa toan) và đơn bào nuôi xâm nhập cơ tử cung, xuất huyết hoại tử rộng và KHÔNG CÒN CẤU TRÚC GAI RAU là tiêu chuẩn chẩn đoán xác định UNG THƯ NGUYÊN BÀO NUÔI (Choriocarcinoma).\n\n• Phân tích các phương án khác:\n- B. Chửa trứng xâm nhập: Sai vì tiêu bản chửa trứng xâm nhập VẪN CÒN cấu trúc gai rau phù nước xâm nhập vào cơ tử cung.\n- C. Chửa trứng toàn phần: Sai vì còn toàn bộ gai rau phù nước vô mạch và không xâm nhập phá hủy cơ tử cung.\n- D. Rau cài răng lược: Sai vì chỉ là gai rau bình thường bám trực tiếp vào cơ tử cung, không có tế bào nuôi ác tính."
     },
     {
       "id": "q_220",
@@ -4302,15 +4397,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 220 (Phần V). [VI - Câu 6] 6. Nguyên nhân gây tử cung 2 sừng?",
+      "q": "Câu 220 (Phần V). [VI - Câu 6] 6. Nguyên nhân phôi thai học gây dị tật tử cung hai sừng (uterus bicornis) là:",
       "options": [
-        "A. Đoạn trên ống Muller ko sát nhập",
-        "B. Đoạn dưới ống Muller ko sát nhập"
+        "A. Phần trên của đoạn hợp nhất hai ống Müller (đoạn dưới ống cận trung thận) không sáp nhập hoàn toàn với nhau",
+        "B. Toàn bộ đoạn hợp nhất của hai ống Müller không sáp nhập (tạo tử cung đôi có 2 cổ tử cung)",
+        "C. Ống trung thận (ống Wolff) không thoái triển",
+        "D. Vách ngăn giữa hai ống Müller không tiêu biến sau khi đã sáp nhập hoàn toàn"
       ],
       "correct_idx": 0,
-      "ans": "A. Đoạn trên ống Muller ko sát nhập",
+      "ans": "A. Phần trên của đoạn hợp nhất hai ống Müller (đoạn dưới ống cận trung thận) không sáp nhập hoàn toàn với nhau",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Mô phôi học ĐHYHN, hai ống cận trung thận (ống Müller) phát triển thành vòi tử cung (phần trên không sát nhập), thân tử cung, cổ tử cung và 1/3 trên âm đạo (phần dưới hợp nhất...",
-      "exp": "Theo giáo trình Mô phôi học ĐHYHN, hai ống cận trung thận (ống Müller) phát triển thành vòi tử cung (phần trên không sát nhập), thân tử cung, cổ tử cung và 1/3 trên âm đạo (phần dưới hợp nhất với nhau ở đường giữa tạo ống tử cung - âm đạo). **Tử cung hai sừng (uterus bicornis)** hình thành khi **phần trên** của đoạn hợp nhất hai ống Müller không sát nhập hoàn toàn với nhau (tạo 2 sừng tử cung riêng biệt), trong khi **đoạn dưới** vẫn sát nhập bình thường để tạo 1 cổ tử cung và 1 âm đạo chung.\n\n• Phân tích các phương án khác:\n- B (Đoạn dưới ống Müller không sát nhập — SVTN khoanh đỏ SAI) là nhận định sai cơ chế. Nếu *toàn bộ* đoạn hợp nhất (cả trên lẫn dưới) của hai ống Müller không sát nhập với nhau sẽ tạo ra **tử cung đôi (uterus didelphys)** gồm 2 thân tử cung, 2 cổ tử cung (và có thể kèm vách ngăn âm đạo).\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH QUAN TRỌNG: Khoanh đỏ B (Đoạn dưới ống Müller không sát nhập) của SVTN là SAI về phôi thai học! Đoạn dưới sát nhập tạo cổ tử cung và 1/3 trên âm đạo, còn tử cung 2 sừng là do phần trên của đoạn hợp nhất ống cận trung thận (ống Müller) không sát nhập hoàn toàn. Đổi đáp án từ B sang A.",
+      "exp": "Theo giáo trình Mô phôi học ĐHYHN, đoạn dọc dưới của hai ống cận trung thận (ống Müller) hợp nhất ở đường giữa tạo ống tử cung - âm đạo. Khi PHẦN TRÊN của đoạn hợp nhất này (vùng tạo đáy/thân tử cung) không sáp nhập hoàn toàn trong khi phần dưới vẫn sáp nhập tạo 1 cổ tử cung chung sẽ hình thành TỬ CUNG HAI SỪNG (uterus bicornis).\n\n• Phân tích các phương án khác:\n- B. Toàn bộ đoạn hợp nhất của hai ống Müller không sáp nhập: Sai với tử cung hai sừng; cơ chế này tạo ra TỬ CUNG ĐÔI (uterus didelphys — gồm 2 thân tử cung và 2 cổ tử cung riêng biệt). Sẽ đúng nếu đề hỏi tử cung đôi.\n- C. Ống trung thận (ống Wolff) không thoái triển: Sai vì tạo nang Gartner thành âm đạo hoặc nang cạnh buồng trứng.\n- D. Vách ngăn không tiêu biến sau khi đã sáp nhập hoàn toàn: Sai với tử cung hai sừng; cơ chế này tạo TỬ CUNG CÓ VÁCH NGĂN (uterus septus). Sẽ đúng nếu đề hỏi tử cung có vách ngăn.",
       "is_trap": true,
       "trap_note": "ĐÍNH CHÍNH QUAN TRỌNG: Khoanh đỏ B (Đoạn dưới ống Müller không sát nhập) của SVTN là SAI về phôi thai học! Đoạn dưới sát nhập tạo cổ tử cung và 1/3 trên âm đạo, còn tử cung 2 sừng là do phần trên của đoạn hợp nhất ống cận trung thận (ống Müller) không sát nhập hoàn toàn. Đổi..."
     },
@@ -4320,15 +4417,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 221 (Phần V). [VI - Câu 7] 7. Cấu trúc hàng rào máu - tinh hoàn",
+      "q": "Câu 221 (Phần V). [VI - Câu 7] 7. Thứ tự các lớp cấu tạo của hàng rào máu - tinh hoàn tính từ lòng mao mạch máu vào ống sinh tinh là:",
       "options": [
-        "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ (màng quanh ống) → Màng đáy lót ngoài ống sinh tinh → Phức hợp liên kết (liên kết vòng bịt) giữa các tế bào Sertoli",
-        "B. [Câu hỏi tự luận / Ghi nhớ ngắn — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ quanh ống → Màng đáy ống sinh tinh → Phức hợp liên kết giữa các tế bào Sertoli",
+        "B. Phức hợp liên kết tế bào Sertoli → Màng đáy ống sinh tinh → Vỏ xơ → Mô kẽ → Thành mao mạch máu",
+        "C. Thành mao mạch máu → Màng đáy ống sinh tinh → Mô kẽ → Vỏ xơ → Phức hợp liên kết tế bào Sertoli",
+        "D. Thành mao mạch máu → Tế bào Leydig → Vỏ xơ → Tinh nguyên bào → Tế bào Sertoli"
       ],
       "correct_idx": 0,
-      "ans": "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ (màng quanh ống) → Màng đáy lót ngoài ống sinh tinh → Phức hợp liên kết (liên kết vòng bịt) giữa các tế bào Sertoli",
+      "ans": "A. Thành mao mạch máu → Mô kẽ → Vỏ xơ quanh ống → Màng đáy ống sinh tinh → Phức hợp liên kết giữa các tế bào Sertoli",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Theo giáo trình Mô học ĐHYHN, hàng rào máu - tinh hoàn ngăn cách dòng máu với khoang sâu của biểu mô tinh (nơi chứa các tế bào dòng tinh từ tinh bào I trở đi để tránh phản ứng tự miễn), gồm 5...",
-      "exp": "Theo giáo trình Mô học ĐHYHN, hàng rào máu - tinh hoàn ngăn cách dòng máu với khoang sâu của biểu mô tinh (nơi chứa các tế bào dòng tinh từ tinh bào I trở đi để tránh phản ứng tự miễn), gồm 5 lớp đi từ ngoài (máu) vào trong (ống sinh tinh): (1) Thành mao mạch máu (tế bào nội mô + màng đáy mao mạch); (2) Mô kẽ; (3) Vỏ xơ (mô liên kết và tế bào dạng cơ quanh ống); (4) Màng đáy của ống sinh tinh; (5) **Phức hợp liên kết (liên kết vòng bịt - tight junction) giữa các tế bào Sertoli** (là thành phần quan trọng nhất của hàng rào).\n\n• Phân tích các phương án khác:\n- Khi làm câu hỏi trắc nghiệm thứ tự, cần kiểm tra kỹ chiều đi từ *máu vào ống sinh tinh* (bắt đầu bằng thành mao mạch máu, kết thúc bằng phức hợp liên kết tế bào Sertoli) để tránh chọn nhầm phương án đảo ngược thứ tự.\n\n• Ghi chú hiệu đính:\nChuẩn hóa câu hỏi tự luận ngắn (bản SVTN không ghi đáp án). Trình bày đầy đủ thứ tự cấu trúc hàng rào máu - tinh hoàn theo giáo trình Mô học ĐHYHN."
+      "exp": "Theo giáo trình Mô học ĐHYHN, hàng rào máu - tinh hoàn đi từ máu vào lòng ống sinh tinh gồm 5 lớp liên tiếp: (1) Thành mao mạch máu → (2) Mô kẽ → (3) Vỏ xơ quanh ống → (4) Màng đáy ống sinh tinh → (5) Phức hợp liên kết bịt (tight junction) giữa các tế bào Sertoli (thành phần quan trọng nhất của hàng rào).\n\n• Phân tích các phương án khác:\n- B: Sai chiều đề bài yêu cầu (đây là chiều ngược từ lòng ống sinh tinh ra mao mạch máu).\n- C: Sai thứ tự mô học (màng đáy nằm sát biểu mô ống sinh tinh, ở trong vỏ xơ và mô kẽ).\n- D: Sai vì tế bào Leydig và tinh nguyên bào không tạo nên lớp màng ngăn liên tục của hàng rào máu - tinh hoàn."
     },
     {
       "id": "q_222",
@@ -4356,15 +4455,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Dược lý & Biện pháp tránh thai",
-      "q": "Câu 223 (Phần V). [VII - Câu 2] 2. Thay đổi nào của phụ nữ mang thai ảnh hưởng tới sự phân bố của thuốc\n0",
+      "q": "Câu 223 (Phần V). [VII - Câu 2] 2. Thay đổi sinh lý nào của phụ nữ mang thai ảnh hưởng trực tiếp tới giai đoạn phân bố thuốc (làm tăng tỷ lệ thuốc dạng tự do)?",
       "options": [
-        "A. Giảm albumin huyết tương",
-        "B. Tăng tiểu cầu C."
+        "A. Giảm nồng độ albumin huyết tương",
+        "B. Tăng số lượng tiểu cầu trong máu",
+        "C. Giảm thể tích huyết tương và tổng lượng nước cơ thể",
+        "D. Giảm pH dịch vị dạ dày"
       ],
       "correct_idx": 0,
-      "ans": "A. Giảm albumin huyết tương",
+      "ans": "A. Giảm nồng độ albumin huyết tương",
       "hint": "Gợi ý (Dược lý & Biện pháp tránh thai): Theo giáo trình Dược lý học ĐHYHN, trong quá trình mang thai, do pha loãng máu sinh lý làm **giảm nồng độ albumin huyết tương**, kéo theo giảm tỷ lệ thuốc gắn với protein huyết tương và...",
-      "exp": "Theo giáo trình Dược lý học ĐHYHN, trong quá trình mang thai, do pha loãng máu sinh lý làm **giảm nồng độ albumin huyết tương**, kéo theo giảm tỷ lệ thuốc gắn với protein huyết tương và **tăng tỷ lệ thuốc ở dạng tự do** (dạng có hoạt tính dược lý và dễ khuếch tán qua hàng rào rau thai), làm thay đổi trực tiếp giai đoạn **phân bố thuốc**.\n\n• Phân tích các phương án khác:\n- B (Tăng tiểu cầu) sai vì mang thai không gây tăng tiểu cầu (thường bình thường hoặc giảm nhẹ sinh lý) và không ảnh hưởng trực tiếp đến phân bố thuốc.\n- Các yếu tố nhiễu khác hay gặp ở đề gốc: *Thể tích máu* và *Cung lượng tim* thực tế **tăng** (không giảm) khi mang thai; *pH dạ dày* ảnh hưởng đến giai đoạn **hấp thu**, không phải phân bố.\n\n• Ghi chú hiệu đính:\nChuẩn hóa lỗi OCR ('0' trước A) và ghi nhận phương án C bị bỏ trống trong bản gốc SVTN (thường là các yếu tố nhiễu như Tăng/giảm pH dạ dày, Giảm thể tích máu...). Xác nhận khoanh đỏ A của SVTN là ĐÚNG."
+      "exp": "Theo giáo trình Dược lý học ĐHYHN, trong quá trình mang thai hiện tượng pha loãng máu sinh lý làm GIẢM NỒNG ĐỘ ALBUMIN HUYẾT TƯƠNG, kéo theo giảm tỷ lệ thuốc gắn với protein huyết tương và tăng tỷ lệ thuốc ở dạng tự do (có hoạt tính dược lý và dễ khuếch tán qua bánh rau), làm thay đổi trực tiếp giai đoạn phân bố thuốc.\n\n• Phân tích các phương án khác:\n- B. Tăng số lượng tiểu cầu: Sai vì mang thai không gây tăng tiểu cầu (thường bình thường hoặc giảm nhẹ sinh lý) và tiểu cầu không chi phối phân bố thuốc.\n- C. Giảm thể tích huyết tương: Sai chiều vì trong thai kỳ thể tích huyết tương và tổng lượng nước cơ thể TĂNG mạnh (+40–50%).\n- D. Giảm pH dịch vị dạ dày: Sai vì thai kỳ làm TĂNG pH dịch vị (giảm tiết acid) và pH dịch vị ảnh hưởng giai đoạn HẤP THU đường uống chứ không phải phân bố."
     },
     {
       "id": "q_224",
@@ -4390,15 +4491,17 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "part": "Phần V",
       "part_title": "PHẦN V: RV SVTN",
       "topic": "Giải phẫu bệnh & Sản phụ khoa",
-      "q": "Câu 225 (Phần V). [VIII - Câu 2] 2. Hướng xử trí tiếp theo",
+      "q": "Câu 225 (Phần V). [VIII - Câu 2] 2. Trước bệnh nhân vỡ tử cung đang choáng mất máu cấp tính (mạch nhanh, huyết áp tụt, chảy máu ồ ạt trong ổ bụng), hướng xử trí đúng nhất là:",
       "options": [
-        "A. Truyền máu chờ BN ổn định rồi mổ",
-        "B. Vừa hồi sức vừa mổ"
+        "A. Truyền máu, hồi sức chờ bệnh nhân hoàn toàn ổn định huyết áp rồi mới mổ",
+        "B. Vừa hồi sức tích cực (truyền dịch, truyền máu) vừa chuyển mổ cấp cứu ngay lập tức",
+        "C. Tiêm thuốc tăng co tử cung Oxytocin và theo dõi đẻ đường âm đạo",
+        "D. Chỉ điều trị nội khoa cầm máu bảo tồn và theo dõi tại buồng bệnh"
       ],
       "correct_idx": 1,
-      "ans": "B. Vừa hồi sức vừa mổ",
+      "ans": "B. Vừa hồi sức tích cực (truyền dịch, truyền máu) vừa chuyển mổ cấp cứu ngay lập tức",
       "hint": "Gợi ý (Giải phẫu bệnh & Sản phụ khoa): Bệnh nhân đang trong tình trạng **choáng mất máu cấp tính** (mạch nhanh, huyết áp tụt) do vỡ tử cung gây chảy máu ồ ạt trong ổ bụng. Theo nguyên tắc xử trí cấp cứu chảy máu trong ổ bụng của...",
-      "exp": "Bệnh nhân đang trong tình trạng **choáng mất máu cấp tính** (mạch nhanh, huyết áp tụt) do vỡ tử cung gây chảy máu ồ ạt trong ổ bụng. Theo nguyên tắc xử trí cấp cứu chảy máu trong ổ bụng của Sản phụ khoa ĐHYHN, bắt buộc phải **vừa hồi sức tích cực (lập 2 đường truyền lớn, truyền dịch, truyền máu, thở oxy) vừa chuyển mổ cấp cứu ngay lập tức** để giải quyết nguyên nhân chảy máu (cầm máu/khâu hoặc cắt tử cung tùy tổn thương).\n\n• Phân tích các phương án khác:\n- A (Truyền máu chờ BN ổn định rồi mổ) là **sai nghiêm trọng và nguy hiểm tính mạng**, vì nguồn chảy máu trong ổ bụng vẫn đang tiếp diễn ồ ạt nên việc trì hoãn phẫu thuật sẽ khiến bệnh nhân không thể ổn định được mà nhanh chóng rơi vào sốc không hồi phục và tử vong.\n\n• Ghi chú hiệu đính:\nBản SVTN không khoanh đỏ câu này. Xác định đáp án chuẩn cấp cứu sản khoa theo giáo trình Sản phụ khoa ĐHYHN.",
+      "exp": "Bệnh nhân đang choáng mất máu cấp tính do vỡ tử cung chảy máu ồ ạt trong ổ bụng. Theo nguyên tắc xử trí cấp cứu sản khoa ĐHYHN, bắt buộc phải VỪA HỒI SỨC TÍCH CỰC (lập 2 đường truyền lớn, truyền dịch, truyền máu, thở oxy) VỪA PHẪU THUẬT CẤP CỨU NGAY LẬP TỨC để cầm máu tận gốc (khâu bảo tồn hoặc cắt tử cung tùy tổn thương).\n\n• Phân tích các phương án khác:\n- A. Truyền máu chờ ổn định rồi mới mổ: Sai nghiêm trọng và nguy hiểm tính mạng vì máu vẫn tiếp tục chảy ồ ạt từ vết vỡ tử cung nên bệnh nhân sẽ không thể ổn định mà nhanh chóng rơi vào sốc không hồi phục và tử vong.\n- C. Tiêm Oxytocin cho đẻ đường âm đạo: CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI trong vỡ tử cung vì làm rách rộng vết vỡ và chảy máu ồ ạt hơn.\n- D. Điều trị nội khoa bảo tồn: Sai hoàn toàn vì vỡ tử cung có chảy máu trong ổ bụng là cấp cứu ngoại - sản khoa bắt buộc phải phẫu thuật.",
       "stem_id": "case_s211_sinh_duc_sinh_san_s5_r51"
     },
     {
@@ -5449,8 +5552,8 @@ COURSE_BANKS_DATA['s211_sinh_duc_sinh_san'] = {
       "options": [
         "A. Âm đạo",
         "B. Dây chằng tròn",
-        "C. Dây chằng riêng buồng trứng (đề gốc ghi nhầm là dây chằng treo buồng trứng)",
-        "D. Vòi tử cung (đề gốc ghi nhầm là dây chằng treo tử cung)"
+        "C. Dây chằng riêng buồng trứng",
+        "D. Vòi tử cung"
       ],
       "correct_idx": 0,
       "ans": "A. Âm đạo",

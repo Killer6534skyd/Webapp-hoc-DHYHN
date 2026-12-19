@@ -2046,14 +2046,14 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 103 (Thi thử HĐH Nghệ An • Câu 13). Coenzyme vận chuyển CO2 là?",
       "options": [
-        "A. TPP",
+        "A. TPP (Thiamin pyrophosphat)",
         "B. Coenzyme A",
-        "C. NAD",
+        "C. NAD⁺",
         "D. FAD",
-        "E. [Hiệu đính ĐHYHN] LỖI ĐỀ (Đáp án đúng chuẩn hóa sinh: Biotin — Vitamin B7/H; đề gốc thiếu Biotin và thường gán nhầm A. TPP)"
+        "E. Biotin (Vitamin B7 / Vitamin H)"
       ],
       "correct_idx": 4,
-      "ans": "E. [Hiệu đính ĐHYHN] LỖI ĐỀ (Đáp án đúng chuẩn hóa sinh: Biotin — Vitamin B7/H; đề gốc thiếu Biotin và thường gán nhầm A. TPP)",
+      "ans": "E. Biotin (Vitamin B7 / Vitamin H)",
       "hint": "Gợi ý: Trong Hóa sinh học, coenzyme chuyên vận chuyển nhóm CO2 (gốc carboxyl hoạt hóa dưới dạng carboxybiotin) cho các phản ứng carboxyl hóa (như Pyruvate carboxylase, Acetyl-CoA car…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Hóa sinh học, coenzyme chuyên vận chuyển nhóm CO2 (gốc carboxyl hoạt hóa dưới dạng carboxybiotin) cho các phản ứng carboxyl hóa (như Pyruvate carboxylase, Acetyl-CoA carboxylase, Propionyl-CoA carboxylase) là BIOTIN (Vitamin H/B7). Cả 4 phương án A, B, C, D của đề đều sai: TPP (Thiamin pyrophosphat - Vitamin B1) là coenzyme vận chuyển nhóm aldehyd hoạt hóa trong phản ứng khử carboxyl oxy hóa (loại CO2 khỏi α-cetoacid) và chuyển nhóm cetol, không phải vận chuyển CO2. Đề thi đã nhầm lẫn giữa 'khử carboxyl' và 'vận chuyển CO2' nên thiếu đáp án Biotin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (TPP) đúng khi hỏi coenzyme của phản ứng khử carboxyl oxy hóa α-cetoacid hoặc phản ứng transketolase. B (Coenzyme A) đúng khi hỏi coenzyme vận chuyển nhóm acyl (như acetyl). C (NAD) và D (FAD) đúng khi hỏi coenzyme vận chuyển hydro và điện tử (phản ứng oxy hóa khử).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPHÁT HIỆN LỖI ĐỀ NGHIÊM TRỌNG: Coenzyme vận chuyển nhóm CO2 chuẩn hóa sinh là Biotin (Vitamin B7/H), nhưng cả 4 đáp án A, B, C, D đều KHÔNG có Biotin! Phục dựng đáp án chuẩn là Biotin; đồng thời cảnh báo lỗi đề hay gán nhầm A. TPP.",
       "is_trap": true,
@@ -2786,15 +2786,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 142,
       "part": "Phần II",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 142 (Thi thử HĐH Nghệ An • Câu 52). Phát biểu nào sau đây không chính xác?\nA. Khi dịch mã ngừng lại, riboxom tách khỏi\nmARN và giữ nguyên cấu trúc để tiếp tục\ndịch mã\ng C. Trong dịch mã ở tế bào nhân thực, tARN\nmang aa mở đầu là metionin đến riboxom\nđể bắt đầu dịch mã\nD. Giai đoạn mở đầu kết thúc khi phân tử\nGTP gắn với IF2 bị thủy phân thành GDP\nvà Pi\nE. Khi dịch mã ngừng lại, một enzym đặc\nhiệu loại bỏ acid amin mở đầu và giải\nphóng chuỗi poilipeptid",
+      "q": "Câu 142 (Thi thử HĐH Nghệ An • Câu 52). Phát biểu nào sau đây KHÔNG chính xác về quá trình dịch mã?",
       "options": [
-        "A. Khi dịch mã ngừng lại, riboxom tách khỏi mARN và giữ nguyên cấu trúc để tiếp tục dịch mã",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Khi dịch mã ngừng lại, riboxom tách khỏi mARN và giữ nguyên cấu trúc hoàn chỉnh để tiếp tục dịch mã",
+        "B. Trong dịch mã ở tế bào nhân thực, tARN mang acid amin mở đầu là methionin đến riboxom để bắt đầu dịch mã",
+        "C. Giai đoạn mở đầu kết thúc khi phân tử GTP gắn với IF2 bị thủy phân thành GDP và Pi",
+        "D. Khi dịch mã ngừng lại, một enzym đặc hiệu loại bỏ acid amin mở đầu và giải phóng chuỗi polypeptid"
       ],
       "correct_idx": 0,
-      "ans": "A. Khi dịch mã ngừng lại, riboxom tách khỏi mARN và giữ nguyên cấu trúc để tiếp tục dịch mã",
+      "ans": "A. Khi dịch mã ngừng lại, riboxom tách khỏi mARN và giữ nguyên cấu trúc hoàn chỉnh để tiếp tục dịch mã",
       "hint": "Gợi ý: Khi ribosom gặp mã kết thúc (UAA, UAG, UGA) trên mARN và quá trình dịch mã ngừng lại, dưới tác động của yếu tố giải phóng (RF) và yếu tố tái sử dụng ribosom (RRF), ribosom tác…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi ribosom gặp mã kết thúc (UAA, UAG, UGA) trên mARN và quá trình dịch mã ngừng lại, dưới tác động của yếu tố giải phóng (RF) và yếu tố tái sử dụng ribosom (RRF), ribosom tách khỏi mARN đồng thời PHÂN LY thành hai tiểu đơn vị lớn và nhỏ riêng biệt (không giữ nguyên cấu trúc hoàn chỉnh) để chuẩn bị cho chu kỳ mở đầu dịch mã mới. Do đó A là phát biểu không chính xác.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nC đúng vì ở tế bào nhân thực acid amin mở đầu là Methionin (khác với formyl-methionin ở nhân sơ). D đúng vì ở Prokaryota giai đoạn mở đầu kết thúc khi GTP gắn IF2 bị thủy phân thành GDP + Pi để tiểu đơn vị 50S gắn vào tạo phức hợp 70S. E đúng vì sau khi giải phóng chuỗi polypeptid, enzyme aminopeptidase đặc hiệu thường cắt bỏ acid amin mở đầu Met/fMet. C, D, E chỉ chọn khi đề hỏi phát biểu chính xác.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nLỗi đánh nhãn đề gốc thiếu chữ cái B (các phương án được ghi là A, C, D, E). Xóa ký tự rác OCR 'g' trước phương án C và sửa chính tả 'poilipeptid' thành 'polypeptid'.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi ribosom gặp mã kết thúc (UAA, UAG, UGA) trên mARN và quá trình dịch mã ngừng lại, dưới tác động của yếu tố giải phóng (RF) và yếu tố tái sử dụng ribosom (RRF), ribosom tách khỏi mARN đồng thời PHÂN LY thành hai tiểu đơn vị lớn và nhỏ riêng biệt (không giữ nguyên cấu trúc hoàn chỉnh) để chuẩn bị cho chu kỳ mở đầu dịch mã mới. Do đó A là phát biểu KHÔNG chính xác.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B đúng (nên không chọn): Ở tế bào nhân thực, acid amin mở đầu là Methionin (khác với formyl-methionin ở nhân sơ).\n- C đúng (nên không chọn): Ở Prokaryota, giai đoạn mở đầu kết thúc khi GTP gắn IF2 bị thủy phân thành GDP + Pi để tiểu đơn vị lớn 50S gắn vào tạo phức hợp 70S.\n- D đúng (nên không chọn): Sau khi giải phóng chuỗi polypeptid, enzyme aminopeptidase đặc hiệu thường cắt bỏ acid amin mở đầu Met/fMet.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -3429,13 +3431,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 176,
       "part": "Phần II",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 176 (Thi thử HĐH Nghệ An • Câu 86). NH3 có pKb = 4,74. Vậy pH của dung dịch\ngồm NH3 0,12M và NH4Cl 0,1M là?",
+      "q": "Câu 176 (Thi thử HĐH Nghệ An • Câu 86). NH3 có pKb = 4,74. Vậy pH của dung dịch gồm NH3 0,12M và NH4Cl 0,1M là:",
       "options": [
-        "A. 8,253 C. 9,34",
-        "B. 9,29 D. 10,26"
+        "A. 8,253",
+        "B. 9,29",
+        "C. 9,34",
+        "D. 10,26"
       ],
-      "correct_idx": 0,
-      "ans": "A. 8,253 C. 9,34",
+      "correct_idx": 2,
+      "ans": "C. 9,34",
       "hint": "Gợi ý: Dung dịch gồm base yếu NH3 (Cb = 0,12 M, pKb = 4,74) và muối của acid liên hợp NH4Cl (Cm = 0,10 M) tạo thành hệ đệm base.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nDung dịch gồm base yếu NH3 (Cb = 0,12 M, pKb = 4,74) và muối của acid liên hợp NH4Cl (Cm = 0,10 M) tạo thành hệ đệm base. Áp dụng công thức Henderson-Hasselbalch: pOH = pKb + log(Cm / Cb) = 4,74 + log(0,10 / 0,12) = 4,74 + log(0,8333) = 4,74 - 0,0792 = 4,6608. Suy ra pH = 14 - pOH = 14 - 4,6608 = 9,3392 ≈ 9,34.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (8,253) và D (10,26) sai công thức. B (9,29) là kết quả sai nếu nhầm pKb = 4,79 hoặc cộng/trừ nhầm logarit (nếu đảo ngược thành log(0,12/0,10) = +0,079 thì pOH = 4,82 ⇒ pH = 9,18).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nGiữ nguyên đề gốc. Tính toán chính xác bằng Python theo phương trình Henderson-Hasselbalch cho dung dịch đệm base yếu.",
       "is_trap": false,
@@ -3615,13 +3619,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 186,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 186 (Review K117 • Câu 6). vàng da trước gan do?",
+      "q": "Câu 186 (Review K117 • Câu 6). Vàng da trước gan (vàng da tan máu) có đặc điểm hóa sinh nào sau đây?",
       "options": [
-        "A. tăng bilirubin tự do do tan máu",
-        "B. tăng bilirubin liên hợp do vỡ hồng cầu bẩm sinh"
+        "A. Tăng bilirubin tự do (gián tiếp) trong máu do tan máu",
+        "B. Tăng bilirubin liên hợp (trực tiếp) do vỡ hồng cầu bẩm sinh",
+        "C. Tăng chủ yếu bilirubin liên hợp do tắc mật ngoài gan",
+        "D. Giảm urobilinogen và stercobilinogen trong phân"
       ],
       "correct_idx": 0,
-      "ans": "A. tăng bilirubin tự do do tan máu",
+      "ans": "A. Tăng bilirubin tự do (gián tiếp) trong máu do tan máu",
       "hint": "Gợi ý: Trong vàng da trước gan (vàng da tan máu, như sốt rét, bất đồng nhóm máu, tan máu bẩm sinh...), hồng cầu bị phá hủy ồ ạt làm giải phóng lượng lớn hemoglobin.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong vàng da trước gan (vàng da tan máu, như sốt rét, bất đồng nhóm máu, tan máu bẩm sinh...), hồng cầu bị phá hủy ồ ạt làm giải phóng lượng lớn hemoglobin. Quá trình thoái hóa Hem tăng mạnh tạo ra lượng lớn bilirubin tự do (gián tiếp) vượt quá khả năng thu nhận và liên hợp với acid glucuronic của gan, dẫn đến tăng cao bilirubin tự do trong huyết tương. Do bilirubin tự do không tan trong nước và gắn chặt vào albumin nên không qua được cầu thận (nước tiểu không có sắc tố mật/bilirubin niệu âm tính), trong khi lượng bilirubin xuống ruột tăng làm tăng stercobilin (phân sẫm màu) và urobilinogen.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Tăng bilirubin liên hợp do vỡ hồng cầu bẩm sinh: Sai vì vỡ hồng cầu trực tiếp làm tăng bilirubin tự do (gián tiếp), không phải tăng chủ yếu bilirubin liên hợp.\n- C. Tăng chủ yếu bilirubin liên hợp do tắc mật ngoài gan: Đúng khi đề hỏi về vàng da sau gan (tắc mật do sỏi, u đầu tụy).\n- D. Giảm urobilinogen và stercobilinogen trong phân: Đúng với vàng da sau gan (tắc mật hoàn toàn gây phân bạc màu); ngược lại vàng da trước gan làm tăng stercobilin trong phân.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nBổ sung đủ 4 phương án C, D chuẩn Hóa sinh lâm sàng ĐHYHN (đề gốc chỉ có A, B):\n\"Vàng da trước gan (vàng da tan máu) có đặc điểm hóa sinh nào sau đây?\nA. Tăng bilirubin tự do (gián tiếp) trong máu do tan máu\nB. Tăng bilirubin liên hợp (trực tiếp) do vỡ hồng cầu bẩm sinh\nC. Tăng chủ yếu bilirubin liên hợp do tắc mật ngoài gan\nD. Giảm urobilinogen và stercobilinogen trong phân\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -3744,10 +3750,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 193,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 193 (Review K117 • Câu 13). nội thực bào khác ẩm bào như nào ?",
+      "q": "Câu 193 (Review K117 • Câu 13). Nội thực bào (nhập bào qua trung gian thụ thể) khác với ẩm bào ở đặc điểm nào sau đây?",
       "options": [
-        "A. có ổ tiếp nhận",
-        "B. gắn không đặc hiệu C…"
+        "A. Có ổ tiếp nhận (thụ thể/receptor đặc hiệu trên màng)",
+        "B. Gắn không đặc hiệu lên màng tế bào",
+        "C. Không cần năng lượng ATP",
+        "D. Chỉ vận chuyển nước và các ion vô cơ nhỏ"
       ],
       "correct_idx": 0,
       "ans": "A. Có ổ tiếp nhận (thụ thể/receptor đặc hiệu trên màng)",
@@ -3761,16 +3769,16 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 194,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 194 (Review K117 • Câu 14). lưới nội chất nhẵn ?",
+      "q": "Câu 194 (Review K117 • Câu 14). Phát biểu nào sau đây ĐÚNG về lưới nội sinh chất nhẵn (SER)?",
       "options": [
-        "A. cholesterol lớn hơn lưới nc hạt, chiếm 10% thành phần lipid",
-        "B. có nhiều ở tuyến bã,…",
-        "C. phosphatidyl cholin chiếm 18%, giống màng tế bào",
-        "D. tỷ lệ P/L giống màng tế bào",
-        "E. [Hiệu đính ĐHYHN] Cả A và B đều đúng (cholesterol SER chiếm 10% > 6% của RER; đồng thời SER phát triển mạnh ở tuyến bã)"
+        "A. Tỷ lệ cholesterol lớn hơn lưới nội sinh chất hạt, chiếm khoảng 10% thành phần lipid màng",
+        "B. Phát triển mạnh ở tế bào tuyến bã, tế bào tổng hợp hormon steroid và tế bào gan",
+        "C. Phosphatidylcholine chiếm 18%, tương đương màng tế bào",
+        "D. Tỷ lệ Protein/Lipid (P/L) tương đương màng tế bào (≈ 1)",
+        "E. Cả A và B đều đúng"
       ],
       "correct_idx": 4,
-      "ans": "E. [Hiệu đính ĐHYHN] Cả A và B đều đúng (theo giáo trình Sinh học tế bào ĐHYHN: cholesterol lưới nội chất nhẵn chiếm 10% > 6% của lưới hạt; đồng thời lưới nội chất nhẵn phát triển mạnh ở tuyến bã. Nếu buộc chọn 1 ý số liệu đặc hiệu nhất khi ôn thi, chú ý A có thông số định lượng chính xác 10% > 6%, nhưng về chuyên môn cả A và B đều đúng).",
+      "ans": "E. Cả A và B đều đúng",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (bài Cấu trúc màng và các bào quan): Lưới nội sinh chất nhẵn (SER) có thành phần lipid gồm cholesterol chiếm 10% (cao hơn lưới nội sinh c…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (bài Cấu trúc màng và các bào quan): Lưới nội sinh chất nhẵn (SER) có thành phần lipid gồm cholesterol chiếm 10% (cao hơn lưới nội sinh chất hạt chỉ chiếm 6%), phosphatidylcholin chiếm khoảng 55%, tỷ lệ Protein/Lipid (P/L) xấp xỉ 2. Về phân bố và chức năng, SER chuyên tổng hợp lipid, phospholipid, hormon steroid và khử độc nên phát triển rất mạnh ở các tế bào tuyến bã, tế bào vỏ thượng thận, tế bào Leydig tinh hoàn và tế bào gan. Do đó cả A và B đều là các phát biểu đúng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- C. Phosphatidylcholin chiếm 18%, giống màng tế bào: Sai. Ở lưới nội sinh chất nhẵn, phosphatidylcholin chiếm tới khoảng 55% thành phần lipid, cao hơn nhiều so với màng tế bào (~18%). Sẽ đúng nếu hỏi về tỷ lệ phosphatidylcholin ở màng tế bào.\n- D. Tỷ lệ P/L giống màng tế bào: Sai. Tỷ lệ P/L của lưới nội sinh chất nhẵn xấp xỉ 2, còn của màng tế bào xấp xỉ 1.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính chính tả và lưu ý về câu hỏi gốc: Trong đề gốc sinh viên ghi nhớ, cả hai phương án A và B đều ĐÚNG theo giáo trình Sinh học tế bào ĐHYHN (Lec 8). Câu hỏi chuẩn có thể là dạng chọn tổ hợp hoặc câu hỏi có lỗi biên tập của sinh viên khi chép lại.\nPhục dựng chuẩn:\n\"Phát biểu nào sau đây đúng về lưới nội sinh chất nhẵn (SER)?\nA. Tỷ lệ cholesterol lớn hơn lưới nội sinh chất hạt, chiếm 10% thành phần lipid\nB. Có nhiều ở tế bào tuyến bã (và các tế bào tổng hợp lipid, hormon steroid)\nC. Phosphatidylcholin chiếm 18%, giống màng tế bào\nD. Tỷ lệ Protein/Lipid (P/L) xấp xỉ 1, giống màng tế bào\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": true,
@@ -3819,10 +3827,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 197,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 197 (Review K117 • Câu 17). vận chuyển thụ động?",
+      "q": "Câu 197 (Review K117 • Câu 17). Đặc điểm nào sau đây ĐÚNG với vận chuyển thụ động qua màng tế bào?",
       "options": [
-        "A. làm biến đổi bản chất hóa học của chất vận chuyển",
-        "B. không làm biến đổi bản chất…. C…"
+        "A. Làm biến đổi bản chất hóa học của chất vận chuyển",
+        "B. Không làm biến đổi bản chất hóa học của chất vận chuyển",
+        "C. Luôn vận chuyển ngược chiều gradient nồng độ",
+        "D. Luôn tiêu tốn năng lượng từ sự thủy phân ATP"
       ],
       "correct_idx": 1,
       "ans": "B. Không làm biến đổi bản chất hóa học của chất vận chuyển",
@@ -3984,10 +3994,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 206,
       "part": "Phần III",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 206 (Review K117 • Câu 26). enzyme điều hòa tổng hợp acid béo\nA. acetyl coa carboxylase",
+      "q": "Câu 206 (Review K117 • Câu 26). Enzym chủ chốt có vai trò điều hòa tốc độ của quá trình tổng hợp acid béo bão hòa ở bào tương là:",
       "options": [
         "A. Acetyl-CoA carboxylase",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. HMG-CoA reductase",
+        "C. Carnitin acyltransferase I (CPT-I)",
+        "D. Acyl-CoA dehydrogenase"
       ],
       "correct_idx": 0,
       "ans": "A. Acetyl-CoA carboxylase",
@@ -4001,13 +4013,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 207,
       "part": "Phần III",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 207 (Review K117 • Câu 27). thoái hóa glycerol bước 2 tạo ra",
+      "q": "Câu 207 (Review K117 • Câu 27). Trong quá trình thoái hóa glycerol, phản ứng bước 2 (do enzym glycerol-3-phosphat dehydrogenase xúc tác) tạo ra sản phẩm nào sau đây?",
       "options": [
-        "A. diaxyaceton phosphate",
-        "B. glycerol 3 phosphat"
+        "A. Dihydroxyaceton phosphat (DHAP)",
+        "B. Glycerol-3-phosphat",
+        "C. Glyceraldehyd-3-phosphat (G3P)",
+        "D. Pyruvat"
       ],
       "correct_idx": 0,
-      "ans": "A. diaxyaceton phosphate",
+      "ans": "A. Dihydroxyaceton phosphat (DHAP)",
       "hint": "Gợi ý: Quá trình thoái hóa glycerol (chủ yếu ở gan và thận) gồm 2 bước chính trước khi hòa vào con đường đường phân hoặc tân tạo đường:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuá trình thoái hóa glycerol (chủ yếu ở gan và thận) gồm 2 bước chính trước khi hòa vào con đường đường phân hoặc tân tạo đường:\n- Bước 1: Glycerol + ATP --(glycerol kinase)--> Glycerol-3-phosphat + ADP.\n- Bước 2: Glycerol-3-phosphat + NAD+ --(glycerol-3-phosphat dehydrogenase)--> Dihydroxyaceton phosphat (DHAP) + NADH + H+.\nDo đó sản phẩm của bước 2 là Dihydroxyaceton phosphat (DHAP).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Glycerol-3-phosphat: Là sản phẩm của bước 1 (sẽ đúng nếu đề hỏi \"thoái hóa glycerol bước 1 tạo ra\").\n- C. Glyceraldehyd-3-phosphat (G3P): Được tạo thành ở bước tiếp theo khi DHAP đồng phân hóa dưới tác dụng của triose phosphat isomerase.\n- D. Pyruvat: Là sản phẩm cuối của cả con đường đường phân hiếu khí sau nhiều bước tiếp theo từ DHAP/G3P.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính lỗi chính tả trong đề gốc (\"diaxyaceton phosphate\" -> \"Dihydroxyaceton phosphat (DHAP)\") và bổ sung phương án C, D chuẩn giáo trình Hóa sinh ĐHYHN:\n\"Trong quá trình thoái hóa glycerol, phản ứng bước 2 (do enzym glycerol-3-phosphat dehydrogenase xúc tác) tạo ra sản phẩm nào sau đây?\nA. Dihydroxyaceton phosphat (DHAP)\nB. Glycerol-3-phosphat\nC. Glyceraldehyd-3-phosphat (G3P)\nD. Pyruvat\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4036,13 +4050,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 209,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 209 (Review K117 • Câu 29). ngộ độc cyanua có thể gây tử vong, da vẫn có màu hồng, tăng lactat",
+      "q": "Câu 209 (Review K117 • Câu 29). Ngộ độc cyanua (CN-) có thể gây tử vong nhanh, da bệnh nhân vẫn có màu hồng và tăng lactat máu là do cơ chế nào sau đây?",
       "options": [
-        "A. ngăn cản sử dụng o2",
-        "B. ngăn H+ và điện tử từ phức hợp III tới o2,"
+        "A. Ngăn cản tế bào sử dụng O2 (ức chế phức hợp IV - cytochrom c oxidase)",
+        "B. Ngăn vận chuyển H+ và điện tử từ phức hợp III tới O2",
+        "C. Gắn cạnh tranh với O2 trên Hemoglobin tạo carboxyhemoglobin",
+        "D. Ức chế phức hợp I từ NADH sang CoQ"
       ],
       "correct_idx": 0,
-      "ans": "A. ngăn cản sử dụng o2",
+      "ans": "A. Ngăn cản tế bào sử dụng O2 (ức chế phức hợp IV - cytochrom c oxidase)",
       "hint": "Gợi ý: Ion cyanua (CN-) gắn chặt với ion Fe3+ trong nhân hem của cytochrom a3 thuộc phức hợp IV (cytochrom c oxidase) trên màng trong ty thể, phong bế bước cuối cùng của chuỗi vận ch…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nIon cyanua (CN-) gắn chặt với ion Fe3+ trong nhân hem của cytochrom a3 thuộc phức hợp IV (cytochrom c oxidase) trên màng trong ty thể, phong bế bước cuối cùng của chuỗi vận chuyển điện tử (từ cytochrom a3 sang O2). Hệ quả: (1) Tế bào hoàn toàn không sử dụng được O2 để tạo ATP (thiếu oxy mô tế bào cấp tính dẫn tới tử vong nhanh); (2) Máu tĩnh mạch vẫn giàu oxy (không bị rút oxy ở mô) nên da và niêm mạc bệnh nhân vẫn có màu đỏ hồng; (3) Chuỗi hô hấp bị tắc làm tăng NADH/NAD+ và chuyển sang đường phân yếm khí gây tăng mạnh lactat máu (toan chuyển hóa lactic).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Ngăn H+ và điện tử từ phức hợp III tới O2: Sai về mặt vị trí vì phức hợp III chuyển điện tử tới cytochrom c, còn phức hợp IV (cytochrom a, a3) mới chuyển điện tử tới O2.\n- C. Gắn cạnh tranh với O2 trên Hemoglobin: Là cơ chế ngộ độc khí CO (tạo HbCO).\n- D. Ức chế phức hợp I (NADH -> CoQ): Là cơ chế tác dụng của Rotenon, amytal, piericidin A.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa chính tả và bổ sung phương án C, D (đề gốc chỉ có A, B):\n\"Ngộ độc cyanua (CN-) có thể gây tử vong nhanh, da bệnh nhân vẫn có màu hồng và tăng lactat máu là do cơ chế nào sau đây?\nA. Ngăn cản tế bào sử dụng O2 (ức chế phức hợp IV - cytochrom c oxidase)\nB. Ngăn vận chuyển H+ và điện tử từ phức hợp III tới O2\nC. Gắn cạnh tranh với O2 trên Hemoglobin tạo carboxyhemoglobin\nD. Ức chế phức hợp I từ NADH sang CoQ\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4053,13 +4069,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 210,
       "part": "Phần III",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 210 (Review K117 • Câu 30). ý nghĩa của quá trình hexomonophosphat",
+      "q": "Câu 210 (Review K117 • Câu 30). Ý nghĩa sinh học quan trọng nhất của con đường hexose monophosphat (con đường pentose phosphat) là:",
       "options": [
-        "A. tạo ribose-5-phosphat và NADPH",
-        "B. NADPH và ATP"
+        "A. Tạo ribose-5-phosphat và NADPH",
+        "B. Tạo NADPH và ATP",
+        "C. Tạo pyruvat và ATP",
+        "D. Tạo acetyl-CoA và NADH"
       ],
       "correct_idx": 0,
-      "ans": "A. tạo ribose-5-phosphat và NADPH",
+      "ans": "A. Tạo ribose-5-phosphat và NADPH",
       "hint": "Gợi ý: Con đường hexose monophosphat (pentose phosphat) diễn ra ở bào tương, không nhằm mục đích sinh ATP mà có 2 vai trò sống còn: (1) Cung cấp NADPH, H+ (chất khử cần thiết cho sin…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCon đường hexose monophosphat (pentose phosphat) diễn ra ở bào tương, không nhằm mục đích sinh ATP mà có 2 vai trò sống còn: (1) Cung cấp NADPH, H+ (chất khử cần thiết cho sinh tổng hợp acid béo, cholesterol, hormon steroid và duy trì glutathion dạng khử GSH giúp bảo vệ màng hồng cầu khỏi stress oxy hóa); (2) Cung cấp Ribose-5-phosphat làm khung đường tổng hợp nucleotid, acid nucleic (ADN, ARN) và các coenzym (ATP, NAD+, FAD, CoA).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. NADPH và ATP: Sai vì con đường pentose phosphat không tạo trực tiếp ATP.\n- C. Tạo pyruvat và ATP: Là ý nghĩa của con đường đường phân (glycolysis).\n- D. Tạo acetyl-CoA và NADH: Là sản phẩm của phản ứng khử carboxyl oxy hóa pyruvat hoặc quá trình β-oxy hóa acid béo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa thuật ngữ (\"hexomonophosphat\" -> \"con đường hexose monophosphat / pentose phosphat\") và bổ sung phương án C, D (đề gốc chỉ có A, B):\n\"Ý nghĩa sinh học quan trọng nhất của con đường hexose monophosphat (con đường pentose phosphat) là:\nA. Tạo ribose-5-phosphat và NADPH\nB. Tạo NADPH và ATP\nC. Tạo pyruvat và ATP\nD. Tạo acetyl-CoA và NADH\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4070,13 +4088,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 211,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 211 (Review K117 • Câu 31). Cho công thức cấu tạo của Histamin(Có 1 câu thân chung về histamine,1 câu\nriêng)\na/Tính chất nhận proton ,tính base do Nito ở vị trí nào quyết định\nb/\n\n[MÔ TẢ HÌNH ẢNH CẤU TRÚC HISTAMIN KÈM THEO]: Công thức cấu tạo Histamin gồm vòng imidazol (chứa 2 nguyên tử N: N1 dạng -NH- có cặp e tham gia hệ thơm và N3 dạng =N- có cặp e tự do trên orbital sp2) nối qua chuỗi ethyl (-CH2-CH2-) với nhóm amin béo -NH2 mạch nhánh.",
+      "q": "Câu 211 (Review K117 • Câu 31). Cho công thức cấu tạo của Histamin (gồm vòng imidazol có N1 dạng -NH- và N3 dạng =N-, nối qua mạch ethyl -CH2-CH2- với nhóm -NH2 mạch nhánh). Nguyên tử Nitơ quyết định tính base mạnh nhất và nguồn gốc sinh hóa của Histamin là:",
       "options": [
-        "A. a) Nhóm amin béo mạch nhánh (-NH2, lai hóa sp3, pKa ≈ 9,7) quyết định tính base mạnh nhất của phân tử; nguyên tử N3 trong vòng imidazol (dạng =N-, lai hóa sp2, cặp e tự do không tham gia hệ thơm, pKa ≈ 6,0) cũng có…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nhóm -NH2 mạch nhánh (sp3, pKa ≈ 9,7) quyết định tính base mạnh nhất; tạo thành do khử carboxyl của Histidin",
+        "B. Nguyên tử N1 (-NH-) trong vòng imidazol có tính base mạnh nhất; tạo thành do khử amin của Histidin",
+        "C. Nguyên tử N3 (=N-) trong vòng imidazol mạnh hơn nhóm -NH2 mạch nhánh; tạo thành từ Tyrosin",
+        "D. Cả ba nguyên tử Nitơ có tính base bằng nhau; tạo thành từ Tryptophan"
       ],
       "correct_idx": 0,
-      "ans": "A. a) Nhóm amin béo mạch nhánh (-NH2, lai hóa sp3, pKa ≈ 9,7) quyết định tính base mạnh nhất của phân tử; nguyên tử N3 trong vòng imidazol (dạng =N-, lai hóa sp2, cặp e tự do không tham gia hệ thơm, pKa ≈ 6,0) cũng có khả năng nhận proton (và quyết định tính đệm quanh pH sinh lý). Nguyên tử N1 (-NH-) trong vòng imidazol có cặp e tham gia hệ thơm 6π nên không có tính base.\nb) Histamin được tạo thành từ phản ứng khử carboxyl (loại CO2) của acid amin Histidin nhờ enzym histidin decarboxylase (coenzym PLP).",
+      "ans": "A. Nhóm -NH2 mạch nhánh (sp3, pKa ≈ 9,7) quyết định tính base mạnh nhất; tạo thành do khử carboxyl của Histidin",
       "hint": "Gợi ý: Xét cấu trúc hóa học của Histamin:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét cấu trúc hóa học của Histamin:\n1. Nguyên tử N mạch nhánh (-NH2): lai hóa sp3, gắn với nhóm alkyl đẩy điện tử (+I), cặp electron tự do hoàn toàn tự do nên nhận proton (H+) dễ dàng nhất (pKa ≈ 9,7 -> tính base mạnh nhất, ở pH sinh lý 7,4 luôn tồn tại dạng -NH3+).\n2. Nguyên tử N3 trong vòng imidazol (dạng =N- kiểu pyridin): lai hóa sp2, cặp electron tự do nằm trên orbital sp2 ngoài mặt phẳng vòng thơm (không tham gia hệ liên hợp 6π) nên vẫn nhận được proton với pKa ≈ 6,0.\n3. Nguyên tử N1 trong vòng imidazol (dạng -NH- kiểu pyrol): cặp electron tự do tham gia trực tiếp vào hệ liên hợp thơm 6π của vòng imidazol nên không còn khả năng nhận proton (hầu như không có tính base).\nVề nguồn gốc sinh hóa: Histamin là amin sinh học được tạo ra bằng phản ứng khử carboxyl của L-histidin (mất nhóm -COOH dưới xúc tác histidin decarboxylase), đóng vai trò chất trung gian hóa học trong phản ứng dị ứng, giãn mạch và kích thích tiết HCl dạ dày.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Dễ nhầm lẫn giữa N1 (-NH-) và N3 (=N-) của vòng imidazol: nếu chọn N1 (-NH-) là sai vì proton hóa N1 sẽ phá vỡ tính thơm bền vững của vòng imidazol.\n- Khi đề hỏi \"vị trí N quyết định tính base mạnh nhất của Histamin\": chọn N của nhóm -NH2 mạch nhánh (lai hóa sp3).\n- Khi đề hỏi \"vị trí N trong vòng imidazol có khả năng nhận proton / quyết định khả năng đệm ở vùng pH gần sinh lý (6–7)\": chọn N3 (dạng =N-, lai hóa sp2).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ câu thân chung về Histamin (đề gốc chỉ có ý a và để trống ý b):\n\"Cho công thức cấu tạo của Histamin (gồm vòng imidazol có N1 dạng -NH- và N3 dạng =N-, nối qua mạch ethyl -CH2-CH2- với nhóm -NH2 mạch nhánh):\na) Tính chất nhận proton, tính base của phân tử Histamin do nguyên tử Nitơ ở vị trí nào quyết định?\nb) Histamin được tạo thành trong cơ thể từ phản ứng nào và từ acid amin nào?\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4087,10 +4107,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 212,
       "part": "Phần III",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 212 (Review K117 • Câu 32). Sắp xếp theo tính tăng dần base của\npyrol,pyrolidin,pyridine,anilin,ethylamine,amoniac",
+      "q": "Câu 212 (Review K117 • Câu 32). Sắp xếp các chất sau theo thứ tự TĂNG DẦN tính base: pyrol, pyrolidin, pyridin, anilin, ethylamin, amoniac.",
       "options": [
         "A. Pyrol < Anilin < Pyridin < Amoniac < Ethylamin < Pyrolidin",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Pyrol < Pyridin < Anilin < Amoniac < Ethylamin < Pyrolidin",
+        "C. Anilin < Pyrol < Pyridin < Amoniac < Pyrolidin < Ethylamin",
+        "D. Pyrol < Anilin < Amoniac < Pyridin < Ethylamin < Pyrolidin"
       ],
       "correct_idx": 0,
       "ans": "A. Pyrol < Anilin < Pyridin < Amoniac < Ethylamin < Pyrolidin",
@@ -4104,13 +4126,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 213,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 213 (Review K117 • Câu 33). Cấu dạng nào bền nhất của C4H10\na/Anti\nb/syn\nc/trans\nd/cis",
+      "q": "Câu 213 (Review K117 • Câu 33). Cấu dạng nào bền nhất của phân tử n-butan (C4H10)?",
       "options": [
-        "A. Anti",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Anti (xen kẽ đối)",
+        "B. Syn (che khuất toàn phần)",
+        "C. Trans",
+        "D. Cis"
       ],
       "correct_idx": 0,
-      "ans": "A. Anti",
+      "ans": "A. Anti (xen kẽ đối)",
       "hint": "Gợi ý: Khi quay quanh trục liên kết đơn C2–C3 của phân tử n-butan (CH3-CH2-CH2-CH3), phân tử có các cấu dạng khác nhau.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi quay quanh trục liên kết đơn C2–C3 của phân tử n-butan (CH3-CH2-CH2-CH3), phân tử có các cấu dạng khác nhau. Cấu dạng Anti (xen kẽ đối, góc nhị diện giữa hai nhóm -CH3 bằng 180°) có khoảng cách giữa hai nhóm methyl lớn nhất, lực đẩy không gian (ứng suất lập thể) nhỏ nhất nên có năng lượng thấp nhất và bền vững nhất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Syn (che khuất toàn phần, góc nhị diện 0°): Hai nhóm -CH3 nằm chồng khít lên nhau gây lực đẩy không gian lớn nhất, năng lượng cao nhất nên kém bền nhất (chọn B nếu đề hỏi cấu dạng KÉM BỀN NHẤT của C4H10).\n- C. Trans và D. Cis: Là danh pháp dùng cho đồng phân hình học (cấu hình) ở liên kết đôi C=C hoặc vòng no, không phải tên gọi cấu dạng của ankan mạch hở.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ký hiệu phương án A, B, C, D và công thức n-butan (C4H10):\n\"Cấu dạng nào bền nhất của phân tử n-butan (C4H10)?\nA. Anti (xen kẽ đối)\nB. Syn (che khuất toàn phần)\nC. Trans\nD. Cis\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4121,13 +4145,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 214,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 214 (Review K117 • Câu 34). (Đây là gộp luôn nhiều câu thân chung hoặc câu nhận định có mấy đ/a đúng\na/Hỏi về menthol là đồng phân D hay L\nb/Hỏi về cấu trúc phẳng của benzen\nc/Hỏi về phản ứng của Glucose với Phenylhydrazin cho sản phẩm như nào\nd/Phản ứng của pyridine với acid picric tạo kết tủa màu gì\ne/Nhận định đúng hay sai về alcanoid có nhiều trong thực vật\nf/",
+      "q": "Câu 214 (Review K117 • Câu 34). Tổ hợp nhận định nào sau đây ĐÚNG về Hóa học hữu cơ đại cương (menthol, benzen, glucose, pyridin và alcaloid)?",
       "options": [
-        "A. a) L-menthol (hay (-)-menthol, cấu hình 1R,2S,5R)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Menthol tự nhiên là L-menthol; benzen phẳng lục giác đều (sp2, 6π); glucose + phenylhydrazin dư tạo glucosazon vàng; pyridin + acid picric tạo tủa vàng; alcaloid có nhiều trong thực vật",
+        "B. Menthol tự nhiên là D-menthol; benzen có 3 nối đôi ngắn hơn 3 nối đơn; glucose + phenylhydrazin tạo tủa trắng",
+        "C. Pyridin + acid picric tạo dung dịch xanh lam không kết tủa; alcaloid không chứa nitơ và có nhiều ở động vật",
+        "D. Benzen có các carbon lai hóa sp3; glucose chỉ phản ứng với phenylhydrazin theo tỉ lệ 1:1 tạo tinh thể đỏ nâu"
       ],
       "correct_idx": 0,
-      "ans": "A. a) L-menthol (hay (-)-menthol, cấu hình 1R,2S,5R)\nb) Cấu trúc lục giác đều phẳng, 6 nguyên tử C lai hóa sp2, góc liên kết 120°, hệ liên hợp thơm kín 6π\nc) Tạo Glucosazon (phenylosazon) kết tủa tinh thể hình kim màu vàng\nd) Tạo muối pyridin picrat kết tủa màu vàng\ne) Đúng",
+      "ans": "A. Menthol tự nhiên là L-menthol; benzen phẳng lục giác đều (sp2, 6π); glucose + phenylhydrazin dư tạo glucosazon vàng; pyridin + acid picric tạo tủa vàng; alcaloid có nhiều trong thực vật",
       "hint": "Gợi ý: - Ý a: Menthol tự nhiên (chiết xuất từ tinh dầu bạc hà) là đồng phân L-menthol (tả tuyền, (-)-menthol), có 3 carbon bất đối (8 đồng phân quang học = 4 cặp đối quang), chỉ đồng…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n- Ý a: Menthol tự nhiên (chiết xuất từ tinh dầu bạc hà) là đồng phân L-menthol (tả tuyền, (-)-menthol), có 3 carbon bất đối (8 đồng phân quang học = 4 cặp đối quang), chỉ đồng phân (-)-menthol mới tạo cảm giác mát lạnh đặc trưng.\n- Ý b: Trong phân tử benzen (C6H6), cả 6 nguyên tử C đều ở trạng thái lai hóa sp2, liên kết với nhau và với 6 nguyên tử H tạo mặt phẳng lục giác đều (góc 120°, độ dài liên kết C–C đều bằng 1,39 Å); 6 orbital p không lai hóa vuông góc mặt phẳng vòng xen phủ bên tạo hệ liên hợp thơm 6π kín bền vững (thỏa quy tắc Hückel 4n+2 với n=1).\n- Ý c: Glucose (1 mol) phản ứng với Phenylhydrazin dư (3 mol) khi đun nóng nhẹ tạo Glucosazon (kết tủa tinh thể hình kim màu vàng đặc trưng). Do phản ứng xảy ra ở C1 và C2 nên Glucose, Fructose và Mannose đều cho cùng một tinh thể glucosazon giống hệt nhau.\n- Ý d: Pyridin có tính base phản ứng với acid picric (2,4,6-trinitrophenol) tạo muối kết tủa tinh thể màu vàng (pyridin picrat), có nhiệt độ nóng chảy xác định, dùng để định tính và tinh chế pyridin.\n- Ý e: Đúng. Alcaloid là các hợp chất hữu cơ chứa nitơ (thường nằm trong dị vòng), có tính kiềm (base), phân bố chủ yếu trong thực vật bậc cao (như morphin, quinin, atropin, nicotin, cafein...) và có tác dụng dược lý/độc tính mạnh.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Ý a dễ nhầm với D-menthol (đồng phân đối quang (+)-menthol không có trong tự nhiên và không cho vị mát đặc trưng mạnh như L-menthol).\n- Ý b dễ nhầm rằng benzen có 3 nối đôi và 3 nối đơn xen kẽ có độ dài khác nhau (thực tế mọi liên kết C–C đều dài bằng nhau 1,39 Å, trung gian giữa liên kết đơn và đôi).\n- Ý c dễ nhầm tỉ lệ 1:1 (tạo phenylhydrazon tan) với tỉ lệ 1:3 (tạo osazon kết tủa vàng).\n- Ý d dễ nhầm sang màu đỏ nâu hay trắng; kết tủa với acid picric (thuốc thử của amin/alcaloid) luôn có màu vàng.\n- Ý e sẽ Sai nếu phát biểu đổi thành \"alcaloid có nhiều trong động vật\" hoặc \"alcaloid không chứa nitơ\".\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ 5 ý nhận định Hóa hữu cơ ĐHYHN bị sinh viên gộp lại (đề gốc chỉ ghi gợi ý các ý a, b, c, d, e và để trống f):\n\"Đánh giá các nhận định Hóa hữu cơ sau đây:\na) Menthol tự nhiên trong tinh dầu bạc hà là đồng phân D hay L?\nb) Đặc điểm cấu trúc phẳng của phân tử benzen (C6H6)?\nc) Phản ứng của Glucose với Phenylhydrazin dư tạo sản phẩm như thế nào?\nd) Phản ứng của Pyridin với acid picric tạo kết tủa màu gì?\ne) Nhận định 'Alcaloid là hợp chất hữu cơ chứa nitơ, có tính base, có nhiều trong thực vật' là Đúng hay Sai?\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4138,13 +4164,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 215,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 215 (Review K117 • Câu 35). Histamin vì sao có thể làm dung dịch đệm:\nCó tính base vì có Nito ở vị trí nào…. có thể nhận proton",
+      "q": "Câu 215 (Review K117 • Câu 35). Vì sao Histamin (và acid amin Histidin) có khả năng đóng vai trò như một hệ đệm ở vùng pH gần sinh lý?",
       "options": [
-        "A. Nhờ nguyên tử N3 (dạng =N-, lai hóa sp2) của vòng imidazol có khả năng nhận proton (pKa ≈ 6,0)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nhờ nguyên tử N3 (dạng =N-, lai hóa sp2) của vòng imidazol có pKa ≈ 6,0 có thể nhận và nhường proton thuận nghịch",
+        "B. Nhờ nguyên tử N1 (dạng -NH-) của vòng imidazol có cặp electron tự do mạnh không tham gia hệ thơm",
+        "C. Nhờ nhóm -COOH có pKa ≈ 2,0 nằm sát pH sinh lý",
+        "D. Nhờ liên kết đôi C=C của vòng imidazol dễ dàng nhận proton"
       ],
       "correct_idx": 0,
-      "ans": "A. Nhờ nguyên tử N3 (dạng =N-, lai hóa sp2) của vòng imidazol có khả năng nhận proton (pKa ≈ 6,0)",
+      "ans": "A. Nhờ nguyên tử N3 (dạng =N-, lai hóa sp2) của vòng imidazol có pKa ≈ 6,0 có thể nhận và nhường proton thuận nghịch",
       "hint": "Gợi ý: Cả Histamin và tiền chất của nó là acid amin Histidin đều chứa dị vòng thơm imidazol.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCả Histamin và tiền chất của nó là acid amin Histidin đều chứa dị vòng thơm imidazol. Trên vòng imidazol, nguyên tử N3 (kiểu pyridin, dạng =N-, lai hóa sp2) có cặp electron tự do không tham gia vào hệ thơm 6π nên có thể nhận proton (H+) tạo ion imidazolium và nhường lại proton một cách thuận nghịch với pKa ≈ 6,0 (rất gần pH sinh lý 7,4). Nhờ giá trị pKa nằm sát pH sinh lý, vòng imidazol (đặc biệt ở gốc Histidin trong phân tử hemoglobin và protein huyết tương) tạo nên khả năng đệm sinh lý rất hiệu quả.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Nguyên tử N1 (dạng -NH-): Sai vì cặp e tự do của N1 đã tham gia hệ thơm 6π của vòng imidazol, không thể nhận proton mà không phá vỡ tính thơm.\n- C. Nhóm -COOH (ở histidin, pKa ≈ 1,8) hay nhóm -NH2 mạch nhánh (pKa ≈ 9,2–9,7): Có giá trị pKa quá xa pH sinh lý (7,4) nên không có tác dụng đệm tốt ở vùng pH sinh lý.\n- D. Liên kết đôi C=C: Không có khả năng nhận/nhường proton tạo hệ đệm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính chuyên môn và phục dựng thành câu hỏi trắc nghiệm chuẩn ĐHYHN (lưu ý: trong giáo trình Hóa sinh ĐHYHN, sinh viên thường nhầm giữa acid amin Histidin - chất đệm sinh lý chính của protein/hemoglobin máu - với Histamin; tuy nhiên cả hai phân tử đều chung vòng imidazol với nguyên tử N3 quyết định tính đệm ở vùng pH ~6–7):\n\"Vì sao Histamin (và acid amin Histidin) có khả năng đóng vai trò như một hệ đệm ở vùng pH gần sinh lý?\nA. Nhờ nguyên tử N3 (dạng =N-, lai hóa sp2) của vòng imidazol có pKa ≈ 6,0 có thể nhận và nhường proton thuận nghịch\nB. Nhờ nguyên tử N1 (dạng -NH-) của vòng imidazol có cặp electron tự do mạnh\nC. Nhờ nhóm -COOH có pKa ≈ 2,0\nD. Nhờ liên kết đôi C=C của vòng imidazol\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4155,13 +4183,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 216,
       "part": "Phần III",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 216 (Review K117 • Câu 36). Sản phẩm đầu tiên của thoái hóa bilirubin:biliverdin",
+      "q": "Câu 216 (Review K117 • Câu 36). Sản phẩm đầu tiên của quá trình thoái hóa nhân HEM là chất nào sau đây?",
       "options": [
-        "A. Biliverdin (sản phẩm đầu tiên của thoái hóa HEM, KHÔNG phải của thoái hóa bilirubin)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Biliverdin",
+        "B. Bilirubin tự do",
+        "C. Bilirubin liên hợp",
+        "D. Urobilinogen"
       ],
       "correct_idx": 0,
-      "ans": "A. Biliverdin (sản phẩm đầu tiên của thoái hóa HEM, KHÔNG phải của thoái hóa bilirubin)",
+      "ans": "A. Biliverdin",
       "hint": "Gợi ý: Quá trình thoái hóa nhân Hem tại các tế bào hệ liên võng nội mô (lách, gan, tủy xương) diễn ra theo trình tự bắt buộc:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuá trình thoái hóa nhân Hem tại các tế bào hệ liên võng nội mô (lách, gan, tủy xương) diễn ra theo trình tự bắt buộc:\n1. Bước 1: Nhân Hem bị mở vòng porphyrin tại cầu nối α-methenyl nhờ enzym Heme oxygenase (cần O2 và NADPH), giải phóng Fe3+, khí CO và tạo thành sản phẩm đầu tiên là Biliverdin (sắc tố màu xanh lục).\n2. Bước 2: Biliverdin bị khử nhờ enzym Biliverdin reductase (cần NADPH) tạo thành Bilirubin tự do (gián tiếp, sắc tố màu vàng).\nNhư vậy, đề gốc ghi \"thoái hóa bilirubin -> biliverdin\" là bị viết ngược hoàn toàn.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Bilirubin tự do: Là sản phẩm thứ hai (tạo ra từ sự khử biliverdin), được albumin vận chuyển về gan.\n- C. Bilirubin liên hợp (bilirubin diglucuronid): Được tạo ra tại gan nhờ enzym UDP-glucuronosyltransferase gắn 2 phân tử acid glucuronic vào bilirubin tự do.\n- D. Urobilinogen: Là sản phẩm thoái hóa tiếp theo của bilirubin liên hợp dưới tác dụng của hệ vi khuẩn đường ruột (khi đề hỏi \"sản phẩm chuyển hóa của bilirubin tại ruột\" mới chọn urobilinogen/stercobilinogen).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI SAI CHUYÊN MÔN NGHIÊM TRỌNG TRONG ĐỀ GỐC: Đề gốc viết \"Sản phẩm đầu tiên của thoái hóa bilirubin: biliverdin\" là SAI NGƯỢC chiều phản ứng! Thực tế Biliverdin là sản phẩm đầu tiên của thoái hóa HEM, sau đó Biliverdin mới bị khử thành Bilirubin.\nPhục dựng thành câu hỏi trắc nghiệm chuẩn Hóa sinh ĐHYHN:\n\"Sản phẩm đầu tiên của quá trình thoái hóa nhân HEM là chất nào sau đây?\nA. Biliverdin\nB. Bilirubin tự do\nC. Bilirubin liên hợp\nD. Urobilinogen\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": true,
@@ -4172,10 +4202,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 217,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 217 (Review K117 • Câu 37). Acid amin nào quan trọng nhất: Tryptophan",
+      "q": "Câu 217 (Review K117 • Câu 37). Acid amin thiết yếu nào sau đây chứa nhân indol, hấp thụ mạnh ánh sáng tử ngoại bước sóng 280 nm và là tiền chất sinh tổng hợp serotonin, melatonin và vitamin B3?",
       "options": [
         "A. Tryptophan (Trp)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Glycin (Gly)",
+        "C. Alanin (Ala)",
+        "D. Prolin (Pro)"
       ],
       "correct_idx": 0,
       "ans": "A. Tryptophan (Trp)",
@@ -4189,13 +4221,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 218,
       "part": "Phần III",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 218 (Review K117 • Câu 38). Nhận định về Quinin tác dụng H2SO4 theo tỉ lệ mấy,Khi cho dung dịch muối\ncủa quinin tác dụng với NaOH thì dung dịch sẽ có dạng như nào",
+      "q": "Câu 218 (Review K117 • Câu 38). Nhận định nào ĐÚNG về phản ứng của Quinin với H2SO4 và phản ứng của dung dịch muối Quinin với NaOH?",
       "options": [
-        "A. a) Quinin là một di-base (chứa 2 nguyên tử N có tính base), tác dụng với H2SO4 theo 2 tỉ lệ mol: tỉ lệ 2:1 tạo muối trung hòa quinin sulfat ((Quinin)2·H2SO4) và tỉ lệ 1:1 tạo muối acid quinin bisulfat (Quinin·H2SO4).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Quinin tác dụng H2SO4 theo 2 tỉ lệ mol (2:1 tạo quinin sulfat và 1:1 tạo quinin bisulfat); dung dịch muối quinin + NaOH bị vẩn đục, kết tủa trắng",
+        "B. Quinin chỉ tác dụng H2SO4 theo tỉ lệ 1:1 duy nhất; dung dịch muối quinin + NaOH vẫn trong suốt hoàn toàn",
+        "C. Quinin không phản ứng với H2SO4; dung dịch muối quinin + NaOH tạo kết tủa đỏ nâu",
+        "D. Quinin là đơn acid phản ứng với NaOH tạo muối tan hoàn toàn trong nước"
       ],
       "correct_idx": 0,
-      "ans": "A. a) Quinin là một di-base (chứa 2 nguyên tử N có tính base), tác dụng với H2SO4 theo 2 tỉ lệ mol: tỉ lệ 2:1 tạo muối trung hòa quinin sulfat ((Quinin)2·H2SO4) và tỉ lệ 1:1 tạo muối acid quinin bisulfat (Quinin·H2SO4).\nb) Khi cho dung dịch muối quinin tác dụng với NaOH, dung dịch bị vẩn đục và xuất hiện kết tủa trắng (do kiềm mạnh đẩy quinin dạng base tự do ít tan ra khỏi muối).",
+      "ans": "A. Quinin tác dụng H2SO4 theo 2 tỉ lệ mol (2:1 tạo quinin sulfat và 1:1 tạo quinin bisulfat); dung dịch muối quinin + NaOH bị vẩn đục, kết tủa trắng",
       "hint": "Gợi ý: Theo giáo trình Hóa hữu cơ ĐHYHN:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa hữu cơ ĐHYHN:\n- Về tỉ lệ phản ứng với H2SO4: Phân tử Quinin (C20H24N2O2) chứa 2 nguyên tử Nitơ có tính base (1 nguyên tử N bậc 3 ở nhân quinuclidin có tính base mạnh hơn và 1 nguyên tử N ở nhân quinolin có tính base yếu hơn). Khi phản ứng với H2SO4 (acid 2 nấc): theo tỉ lệ 2 mol quinin : 1 mol H2SO4 sẽ tạo muối trung hòa quinin sulfat (ít tan trong nước, thường dùng dạng viên nén điều trị sốt rét); theo tỉ lệ 1 mol quinin : 1 mol H2SO4 sẽ tạo muối acid quinin bisulfat (tan tốt trong nước, dung dịch có huỳnh quang xanh lam đặc trưng dưới tia UV).\n- Về phản ứng với NaOH: Các muối alcaloid (như quinin sulfat/hydroclorid) tan được trong nước, nhưng alcaloid dạng base tự do lại rất ít tan trong nước. Khi nhỏ dung dịch kiềm mạnh NaOH vào dung dịch muối quinin, OH- trung hòa proton giải phóng quinin base tự do, làm dung dịch vẩn đục và kết tủa trắng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Dễ nhầm rằng quinin chỉ phản ứng với H2SO4 theo tỉ lệ 1:1 (bỏ sót tỉ lệ 2:1 tạo muối trung hòa) hoặc nhầm rằng muối quinin gặp NaOH vẫn trong suốt (thực tế tạo kết tủa trắng vẩn đục; ngược lại, nếu cho quinin base tự do ít tan tác dụng với acid loãng như HCl/H2SO4 thì kết tủa mới tan thành dung dịch trong suốt).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ câu hỏi về Quinin theo giáo trình Hóa hữu cơ ĐHYHN (bài Alcaloid):\n\"a) Quinin tác dụng với acid sulfuric (H2SO4) theo những tỉ lệ mol nào để tạo muối?\nb) Khi cho dung dịch muối của quinin tác dụng với dung dịch kiềm mạnh (NaOH) thì có hiện tượng gì xảy ra?\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4206,13 +4240,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 219,
       "part": "Phần III",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 219 (Review K117 • Câu 39). Hỏi về Phage của vi khuẩn",
+      "q": "Câu 219 (Review K117 • Câu 39). Phát biểu nào sau đây ĐÚNG khi nói về Phage (thực khuẩn thể) ký sinh ở vi khuẩn?",
       "options": [
-        "A. Là virus ký sinh đặc hiệu trong tế bào vi khuẩn, có dạng nòng nọc gồm phần đầu hình khối đa diện (chứa lõi ADN/ARN) và phần đuôi hình trụ (vỏ protein)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Là virus ký sinh đặc hiệu trong tế bào vi khuẩn, dạng nòng nọc gồm đầu đa diện chứa lõi acid nucleic và đuôi hình trụ vỏ protein",
+        "B. Là một loại vi khuẩn ký sinh trong tế bào nhân thực",
+        "C. Khi xâm nhập vào vi khuẩn, cả vỏ protein và lõi ADN đều đi vào bên trong tế bào vi khuẩn",
+        "D. Có cấu tạo đầy đủ màng sinh chất và ribosome riêng để tự tổng hợp protein"
       ],
       "correct_idx": 0,
-      "ans": "A. Là virus ký sinh đặc hiệu trong tế bào vi khuẩn, có dạng nòng nọc gồm phần đầu hình khối đa diện (chứa lõi ADN/ARN) và phần đuôi hình trụ (vỏ protein)",
+      "ans": "A. Là virus ký sinh đặc hiệu trong tế bào vi khuẩn, dạng nòng nọc gồm đầu đa diện chứa lõi acid nucleic và đuôi hình trụ vỏ protein",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào & Di truyền ĐHYHN, Phage (bacteriophage / thực khuẩn thể) là virus ký sinh bắt buộc trong tế bào vi khuẩn.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào & Di truyền ĐHYHN, Phage (bacteriophage / thực khuẩn thể) là virus ký sinh bắt buộc trong tế bào vi khuẩn. Phage điển hình (như phage T2, T4) có hình dạng giống con nòng nọc: phần đầu hình khối nhiều cạnh (đa diện) chứa vật chất di truyền (thường là ADN mạch kép) được bọc bởi vỏ capsid protein; phần đuôi hình trụ rỗng có đĩa gốc và các sợi lông đuôi giúp bám đặc hiệu lên thụ thể thành tế bào vi khuẩn rồi co rút bơm lõi ADN vào bên trong tế bào chủ, còn vỏ protein ở lại ngoài.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Là vi khuẩn ký sinh: Sai hoàn toàn về phân loại sinh học, phage là virus (chưa có cấu tạo tế bào), ký sinh trên vi khuẩn.\n- C. Cả vỏ protein và ADN đều vào trong tế bào: Sai — thí nghiệm Hershey–Chase chứng minh chỉ lõi ADN (đánh dấu 32P) đi vào tế bào vi khuẩn, vỏ protein (35S) ở lại bên ngoài.\n- D. Có màng sinh chất và ribosome riêng: Sai — virus không có ribosome và không tự trao đổi chất, phải dùng bộ máy dịch mã của vi khuẩn chủ để nhân lên.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng thành câu hỏi trắc nghiệm chuẩn giáo trình Sinh học & Di truyền ĐHYHN (đề gốc chỉ ghi '39. Hỏi về Phage của vi khuẩn'):\n\"Phát biểu nào sau đây đúng khi nói về Phage (thực khuẩn thể) ký sinh ở vi khuẩn?\nA. Là virus ký sinh đặc hiệu trong tế bào vi khuẩn, có dạng nòng nọc gồm đầu hình khối đa diện (chứa lõi acid nucleic) và đuôi hình trụ (vỏ protein)\nB. Là một loại vi khuẩn ký sinh trong tế bào nhân thực\nC. Khi xâm nhập vào vi khuẩn, cả vỏ protein và lõi ADN đều đi vào bên trong tế bào vi khuẩn\nD. Có cấu tạo đầy đủ màng sinh chất và ribosome riêng để tự tổng hợp protein\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4223,13 +4259,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 220,
       "part": "Phần III",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 220 (Review K117 • Câu 40). Nhận định về NST philadenphia : Do mất đoạn ở nhánh lớn NST22 chuyển cho\nNST số 9 nhánh lớn (hình như thế)",
+      "q": "Câu 220 (Review K117 • Câu 40). Nhiễm sắc thể Philadelphia (Ph1) đặc trưng trong bệnh bạch cầu mạn dòng tủy (CML) được hình thành do cơ chế nào sau đây?",
       "options": [
-        "A. Chuyển đoạn tương hỗ giữa nhánh dài NST 9 và nhánh dài NST 22: t(9;22)(q34;q11), tạo NST 22 mất đoạn nhánh dài (22q-)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chuyển đoạn tương hỗ giữa nhánh dài NST số 9 và nhánh dài NST số 22, t(9;22)(q34;q11), tạo NST 22q-",
+        "B. Mất đoạn nhánh ngắn NST số 5 (5p-)",
+        "C. Chuyển đoạn hòa hợp tâm (Robertsonian) giữa NST số 14 và NST số 21",
+        "D. Chuyển đoạn tương hỗ giữa nhánh ngắn NST số 9 và nhánh ngắn NST số 22"
       ],
       "correct_idx": 0,
-      "ans": "A. Chuyển đoạn tương hỗ giữa nhánh dài NST 9 và nhánh dài NST 22: t(9;22)(q34;q11), tạo NST 22 mất đoạn nhánh dài (22q-)",
+      "ans": "A. Chuyển đoạn tương hỗ giữa nhánh dài NST số 9 và nhánh dài NST số 22, t(9;22)(q34;q11), tạo NST 22q-",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học ĐHYHN (Lec 19 - Đại cương bệnh học NST), nhiễm sắc thể Philadelphia (Ph1) là NST số 22 bị mất một đoạn ở nhánh dài (22q-) do hiện tượng chuyển…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học ĐHYHN (Lec 19 - Đại cương bệnh học NST), nhiễm sắc thể Philadelphia (Ph1) là NST số 22 bị mất một đoạn ở nhánh dài (22q-) do hiện tượng chuyển đoạn tương hỗ giữa nhánh dài của NST số 9 (vùng q34 chứa gen sinh ung thư ABL) và nhánh dài của NST số 22 (vùng q11 chứa vùng BCR), ký hiệu t(9;22)(q34;q11). Sự trao đổi này tạo ra gen tổ hợp mới BCR-ABL trên NST 22q-, mã hóa protein tyrosin kinase hoạt động liên tục gây tăng sinh ác tính dòng bạch cầu hạt (bệnh bạch cầu kinh dòng tủy - CML).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Mất đoạn nhánh ngắn NST số 5 (5p-): Gây hội chứng tiếng mèo kêu (Cri-du-chat).\n- C. Chuyển đoạn hòa hợp tâm giữa NST 14 và 21, t(14;21): Gây hội chứng Down chuyển đoạn.\n- D. Nhánh ngắn NST 9 và nhánh ngắn NST 22: Sai vị trí nhánh (chuyển đoạn xảy ra ở nhánh DÀI q, không phải nhánh ngắn p).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính thuật ngữ và phục dựng thành câu hỏi chuẩn giáo trình Di truyền Y học ĐHYHN (đề gốc sinh viên ghi 'Do mất đoạn ở nhánh lớn NST22 chuyển cho NST số 9 nhánh lớn (hình như thế)' -> sửa 'nhánh lớn' thành 'nhánh dài (q)' và nêu rõ bản chất chuyển đoạn tương hỗ):\n\"Nhiễm sắc thể Philadelphia (Ph1) đặc trưng trong bệnh bạch cầu mạn dòng tủy (CML) được hình thành do cơ chế nào sau đây?\nA. Chuyển đoạn tương hỗ giữa nhánh dài NST số 9 và nhánh dài NST số 22, ký hiệu t(9;22)(q34;q11), tạo NST 22 mất đoạn nhánh dài (22q-)\nB. Mất đoạn nhánh ngắn NST số 5 (5p-)\nC. Chuyển đoạn hòa hợp tâm (Robertsonian) giữa NST số 14 và NST số 21\nD. Chuyển đoạn tương hỗ giữa nhánh ngắn NST số 9 và nhánh ngắn NST số 22\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4240,13 +4278,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 221,
       "part": "Phần III",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 221 (Review K117 • Câu 41). [NỘI DUNG BÀI TẬP TRONG ẢNH CHỤP KÈM THEO]: Ví dụ: Xác định khối lượng mol phân tử của hemoglobin biết rằng dung dịch 80g hemoglobin/lít có áp suất thẩm thấu 0,026 at, ở 4°C. (Ảnh có sẵn lời giải mẫu: C = 80/MA; π = R.C.T = 0,082.(80/MA).277 = 0,026 => MA ≈ 70.000 g/mol).",
+      "q": "Câu 221 (Review K117 • Câu 41). Xác định khối lượng mol phân tử (M) của hemoglobin biết rằng dung dịch chứa 80 g hemoglobin trong 1 lít dung dịch có áp suất thẩm thấu π = 0,026 atm ở 4°C (R = 0,082 L·atm/(mol·K)):",
       "options": [
-        "A. M ≈ 70.000 g/mol (tính chính xác: 69.889,23 g/mol với T = 277 K; hoặc 69.927,08 g/mol với T = 277,15 K)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ≈ 70.000 g/mol (69.889 g/mol)",
+        "B. ≈ 1.000 g/mol",
+        "C. ≈ 35.000 g/mol",
+        "D. ≈ 140.000 g/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. M ≈ 70.000 g/mol (tính chính xác: 69.889,23 g/mol với T = 277 K; hoặc 69.927,08 g/mol với T = 277,15 K)",
+      "ans": "A. ≈ 70.000 g/mol (69.889 g/mol)",
       "hint": "Gợi ý: Áp dụng định luật Van't Hoff về áp suất thẩm thấu cho dung dịch loãng chất không điện ly (hoặc đại phân tử protein ở điểm đẳng điện):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nÁp dụng định luật Van't Hoff về áp suất thẩm thấu cho dung dịch loãng chất không điện ly (hoặc đại phân tử protein ở điểm đẳng điện):\n  π = R · C · T = R · (m / (M · V)) · T\nThay số liệu bài cho:\n- Khối lượng chất tan: m = 80 g\n- Thể tích dung dịch: V = 1 lít\n- Áp suất thẩm thấu: π = 0,026 atm\n- Nhiệt độ tuyệt đối: T = 4 + 273 = 277 K (theo đúng giáo trình Hóa học ĐHYHN; nếu dùng 273,15 thì T = 277,15 K)\n- Hằng số khí: R = 0,082 L·atm/(mol·K)\nSuy ra:\n  M = (R · m · T) / (π · V) = (0,082 × 80 × 277) / (0,026 × 1) = 1817,12 / 0,026 = 69.889,23 g/mol ≈ 70.000 g/mol.\n(Nếu lấy T = 277,15 K: M = 1818,104 / 0,026 = 69.927,08 g/mol ≈ 70.000 g/mol).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Lỗi sai phổ biến 1: Quên đổi nhiệt độ từ độ C sang độ Kelvin (thay T = 4 thay vì 277 K) -> ra kết quả sai nhỏ hơn gần 70 lần.\n- Lỗi sai phổ biến 2: Dùng nhầm hằng số R = 8,314 J/(mol·K) hoặc R = 1,987 cal/(mol·K) khi áp suất đang ở đơn vị atm và thể tích ở đơn vị lít -> phải dùng R = 0,082 L·atm/(mol·K).\n- Lỗi sai phổ biến 3: Nếu đề đổi khối lượng thành 40 g/L ở 4°C với M = 70.000 g/mol thì áp suất thẩm thấu sẽ giảm một nửa còn π ≈ 0,013 atm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài tập Hóa lý ĐHYHN từ ảnh chụp kèm theo:\n\"Xác định khối lượng mol phân tử (M) của hemoglobin biết rằng dung dịch chứa 80 g hemoglobin trong 1 lít dung dịch có áp suất thẩm thấu π = 0,026 atm ở 4°C. Cho R = 0,082 L·atm/(mol·K).\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4257,13 +4297,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 222,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 222 (Review K117 • Câu 42). [NỘI DUNG BÀI TẬP TRONG ẢNH CHỤP KÈM THEO]: Bài 7.11: Hạt keo gelatin có pHi = 4,7. Hỏi đưa nó vào dung dịch đệm có pH = 7 thì nó sẽ di chuyển về điện cực nào trong 1 điện trường?",
+      "q": "Câu 222 (Review K117 • Câu 42). Hạt keo gelatin có điểm đẳng điện pHi = 4,7. Khi đưa hạt keo này vào dung dịch đệm có pH = 7 và đặt trong một điện trường một chiều, hạt keo sẽ di chuyển như thế nào?",
       "options": [
-        "A. Di chuyển về cực DƯƠNG (anod)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tích điện âm và di chuyển về cực dương (anod)",
+        "B. Tích điện dương và di chuyển về cực âm (catod)",
+        "C. Trung hòa điện và đứng yên ở giữa điện trường",
+        "D. Bị kết tủa ngay lập tức do pH = pHi"
       ],
       "correct_idx": 0,
-      "ans": "A. Di chuyển về cực DƯƠNG (anod)",
+      "ans": "A. Tích điện âm và di chuyển về cực dương (anod)",
       "hint": "Gợi ý: Gelatin có bản chất là protein lưỡng tính (chứa cả nhóm acid -COOH và nhóm base -NH2).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nGelatin có bản chất là protein lưỡng tính (chứa cả nhóm acid -COOH và nhóm base -NH2). Quy tắc điện di protein theo điểm đẳng điện pHi:\n- Tại pH = pHi = 4,7: tổng điện tích bằng 0 (trung hòa điện), hạt keo không di chuyển trong điện trường.\n- Trong dung dịch đệm có pH = 7 > pHi = 4,7: môi trường có tính kiềm hơn so với điểm đẳng điện của gelatin, làm nhóm -COOH phân ly nhường H+ thành -COO- và nhóm -NH3+ mất H+ thành -NH2 -> hạt keo gelatin mang ĐIỆN TÍCH ÂM.\n- Khi đặt trong điện trường một chiều, hạt keo mang điện tích âm sẽ bị hút và di chuyển về phía CỰC DƯƠNG (anod).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Chọn \"di chuyển về cực âm (catod)\": Sai vì nhầm lẫn dấu điện tích. Hạt keo gelatin chỉ di chuyển về cực âm (catod) khi đặt trong môi trường có pH < pHi = 4,7 (môi trường acid hơn điểm đẳng điện -> hạt keo nhận H+ tích điện dương).\n- Chọn \"đứng yên ở giữa\": Chỉ đúng khi pH dung dịch đệm đúng bằng pHi = 4,7.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài tập Hóa keo ĐHYHN (Bài 7.11) từ ảnh chụp kèm theo:\n\"Hạt keo gelatin có điểm đẳng điện pHi = 4,7. Khi đưa hạt keo này vào dung dịch đệm có pH = 7 và đặt trong một điện trường, hạt keo sẽ di chuyển về điện cực nào?\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4274,13 +4316,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 223,
       "part": "Phần III",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 223 (Review K117 • Câu 43). [NỘI DUNG BÀI TẬP TRONG ẢNH CHỤP KÈM THEO]: Bài 4: Cho phản ứng: D,L-leucin + glycin -> leucylglycin + H2O. Biết ΔH°s (kcal/mol): -154,2; -126,7; -207,1; -68,3. S° (cal/mol.K): 49,5; 21,6; 67,2; 16,7. a/ Ở điều kiện chuẩn phản ứng trên xảy ra theo chiều nào? b/ Ở nhiệt độ nào phản ứng xảy ra theo chiều ngược lại, coi ΔH và ΔS không phụ thuộc vào nhiệt độ?",
+      "q": "Câu 223 (Review K117 • Câu 43). Cho phản ứng: D,L-leucin + glycin → leucylglycin + H2O. Biết ΔH°s (kcal/mol) lần lượt là -154,2; -126,7; -207,1; -68,3 và S° (cal/(mol·K)) lần lượt là 49,5; 21,6; 67,2; 16,7. Chiều phản ứng ở 298 K và nhiệt độ đảo chiều tự diễn biến theo chiều thuận là:",
       "options": [
-        "A. a) ΔH° = +5,5 kcal/mol; ΔS° = +12,8 cal/(mol·K); ở 298 K có ΔG° = +1,686 kcal/mol > 0 -> phản ứng KHÔNG tự xảy ra theo chiều thuận, mà TỰ XẢY RA THEO CHIỀU NGHỊCH.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ở 298 K: ΔG° = +1,686 kcal/mol > 0 (tự xảy ra theo chiều nghịch); tự xảy ra theo chiều thuận khi T > 429,69 K (≈ 156,5°C)",
+        "B. Ở 298 K: ΔG° = -1,686 kcal/mol < 0 (tự xảy ra theo chiều thuận); đảo chiều khi T > 429,69 K",
+        "C. Ở 298 K: ΔG° = +5,5 kcal/mol; tự xảy ra theo chiều thuận khi T < 298 K",
+        "D. Phản ứng tự xảy ra theo chiều thuận ở mọi nhiệt độ vì ΔH° < 0 và ΔS° > 0"
       ],
       "correct_idx": 0,
-      "ans": "A. a) ΔH° = +5,5 kcal/mol; ΔS° = +12,8 cal/(mol·K); ở 298 K có ΔG° = +1,686 kcal/mol > 0 -> phản ứng KHÔNG tự xảy ra theo chiều thuận, mà TỰ XẢY RA THEO CHIỀU NGHỊCH.\nb) Phản ứng đảo chiều (tự xảy ra theo chiều thuận) khi T > 429,69 K (≈ 156,5°C).",
+      "ans": "A. Ở 298 K: ΔG° = +1,686 kcal/mol > 0 (tự xảy ra theo chiều nghịch); tự xảy ra theo chiều thuận khi T > 429,69 K (≈ 156,5°C)",
       "hint": "Gợi ý: Bước 1 — Tính biến thiên entanpi chuẩn (ΔH°) và biến thiên entropi chuẩn (ΔS°) của phản ứng:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBước 1 — Tính biến thiên entanpi chuẩn (ΔH°) và biến thiên entropi chuẩn (ΔS°) của phản ứng:\n- ΔH° = [ΔH°s(leucylglycin) + ΔH°s(H2O)] - [ΔH°s(D,L-leucin) + ΔH°s(glycin)]\n      = [(-207,1) + (-68,3)] - [(-154,2) + (-126,7)]\n      = -275,4 - (-280,9) = +5,5 kcal/mol = +5.500 cal/mol.\n- ΔS° = [S°(leucylglycin) + S°(H2O)] - [S°(D,L-leucin) + S°(glycin)]\n      = (67,2 + 16,7) - (49,5 + 21,6)\n      = 83,9 - 71,1 = +12,8 cal/(mol·K) = +0,0128 kcal/(mol·K).\n\nBước 2 — Giải câu a) Ở điều kiện chuẩn (T = 298 K):\n- ΔG° = ΔH° - T·ΔS° = 5,5 - 298 × 0,0128 = 5,5 - 3,8144 = +1,6856 kcal/mol ≈ +1,686 kcal/mol.\n  (Nếu dùng T = 298,15 K thì ΔG° = +1,6837 kcal/mol).\n- Vì ΔG° > 0, ở điều kiện chuẩn phản ứng KHÔNG tự xảy ra theo chiều thuận (tổng hợp dipeptid), mà TỰ XẢY RA THEO CHIỀU NGHỊCH (thủy phân leucylglycin thành leucin và glycin).\n\nBước 3 — Giải câu b) Tìm nhiệt độ đảo chiều phản ứng:\n- Để phản ứng xảy ra theo chiều ngược lại (tức tự diễn biến theo chiều thuận), cần ΔG° < 0:\n  ΔH° - T·ΔS° < 0  <=>  T > ΔH° / ΔS° = 5.500 / 12,8 = 429,6875 K ≈ 429,69 K.\n- Đổi ra độ C: t = 429,69 - 273,15 = 156,54°C ≈ 156,5°C (hoặc 429,69 - 273 = 156,69°C).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Lỗi sai phổ biến 1: Quên quy đổi đồng nhất đơn vị giữa ΔH° (kcal/mol) và ΔS° (cal/mol·K) khi thay vào công thức ΔG° = ΔH° - T·ΔS° (phải chia ΔS° cho 1000 để đổi ra kcal hoặc nhân ΔH° với 1000 để đổi ra cal).\n- Lỗi sai phổ biến 2: Lấy chất đầu trừ sản phẩm khi tính ΔH° hoặc ΔS° -> sai ngược dấu (luôn nhớ: Σ sản phẩm - Σ chất tham gia).\n- Ý nghĩa sinh học: Vì tạo liên kết peptid có ΔG° > 0 nên trong tế bào sống, sự tổng hợp protein không thể tự xảy ra trực tiếp từ acid amin mà phải ghép cặp với phản ứng thủy phân ATP (hoạt hóa acid amin).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài tập Nhiệt động học ĐHYHN (Bài 4) từ ảnh chụp kèm theo:\n\"Cho phản ứng: D,L-leucin + glycin -> leucylglycin + H2O.\nBiết sinh nhiệt tiêu chuẩn ΔH°s (kcal/mol) lần lượt là: -154,2; -126,7; -207,1; -68,3.\nEntropi tiêu chuẩn S° (cal/(mol·K)) lần lượt là: 49,5; 21,6; 67,2; 16,7.\na) Ở điều kiện chuẩn (25°C = 298 K), phản ứng trên xảy ra theo chiều nào?\nb) Ở nhiệt độ nào phản ứng xảy ra theo chiều ngược lại (tự xảy ra theo chiều thuận), coi ΔH° và ΔS° không phụ thuộc vào nhiệt độ?\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4291,13 +4335,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 224,
       "part": "Phần III",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 224 (Review K117 • Câu 44). [NỘI DUNG BÀI TẬP TRONG ẢNH CHỤP KÈM THEO]: Bài 2: Nồng độ ure trong huyết tương là 0,005 mol/lít và trong nước tiểu là 0,333 mol/lít. Tính năng lượng tự do vận chuyển 0,1 mol ure từ máu vào nước tiểu (ở 37°C).",
+      "q": "Câu 224 (Review K117 • Câu 44). Nồng độ ure trong huyết tương là 0,005 mol/L và trong nước tiểu là 0,333 mol/L. Biến thiên năng lượng tự do (ΔG) để vận chuyển 0,1 mol ure từ máu vào nước tiểu ở 37°C (310 K, R = 1,987 cal/(mol·K)) là:",
       "options": [
-        "A. ΔG ≈ +258,63 cal (≈ +258,6 cal hay +1,082 kJ)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. +258,63 cal (≈ +1,082 kJ)",
+        "B. +2.586,3 cal (≈ +10,82 kJ)",
+        "C. +112,3 cal (≈ +0,47 kJ)",
+        "D. -258,63 cal (quá trình tự diễn biến)"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔG ≈ +258,63 cal (≈ +258,6 cal hay +1,082 kJ)",
+      "ans": "A. +258,63 cal (≈ +1,082 kJ)",
       "hint": "Gợi ý: Năng lượng tự do cần thiết để vận chuyển n mol chất không điện ly (ure) từ nơi có nồng độ C1 sang nơi có nồng độ C2 ở nhiệt độ không đổi T được tính theo công thức:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nNăng lượng tự do cần thiết để vận chuyển n mol chất không điện ly (ure) từ nơi có nồng độ C1 sang nơi có nồng độ C2 ở nhiệt độ không đổi T được tính theo công thức:\n  ΔG = n · R · T · ln(C2 / C1)\nThay số liệu bài cho:\n- Số mol ure vận chuyển: n = 0,1 mol\n- Nồng độ ban đầu (huyết tương): C1 = 0,005 mol/L\n- Nồng độ đích (nước tiểu): C2 = 0,333 mol/L -> tỉ số C2 / C1 = 0,333 / 0,005 = 66,6\n- Nhiệt độ cơ thể người: T = 37 + 273 = 310 K (nếu dùng 310,15 K kết quả chênh 0,12 cal)\n- Tính theo đơn vị cal (R = 1,987 cal/(mol·K)):\n  ΔG = 0,1 × 1,987 × 310 × ln(66,6) = 61,597 × 4,198705 = +258,63 cal (≈ +258,6 cal).\n- Tính theo đơn vị Jun/kJ (R = 8,314 J/(mol·K)):\n  ΔG = 0,1 × 8,314 × 310 × ln(66,6) = +1.082,1 J ≈ +1,082 kJ.\nGiá trị ΔG > 0 cho thấy quá trình cô đặc ure từ máu vào nước tiểu đi ngược chiều gradient nồng độ nên không tự diễn biến mà cần cung cấp năng lượng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Lỗi sai phổ biến 1: Quên nhân với số mol n = 0,1 (tính cho 1 mol ra 2.586,3 cal — chỉ đúng nếu đề yêu cầu vận chuyển 1 mol ure).\n- Lỗi sai phổ biến 2: Dùng logarit thập phân (log10) thay vì logarit tự nhiên (ln) mà quên nhân hệ số chuyển đổi 2,303 -> ra sai kết quả nhỏ hơn 2,303 lần.\n- Lỗi sai phổ biến 3: Nhầm đơn vị giữa cal và kcal (258,63 cal = 0,2586 kcal, tuyệt đối không chọn 258,63 kcal).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài tập Nhiệt động học vận chuyển qua màng ĐHYHN (Bài 2) từ ảnh chụp kèm theo (bổ sung rõ nhiệt độ sinh lý cơ thể người t = 37°C = 310 K):\n\"Nồng độ ure trong huyết tương là C1 = 0,005 mol/lít và trong nước tiểu là C2 = 0,333 mol/lít. Tính biến thiên năng lượng tự do (ΔG) để vận chuyển 0,1 mol ure từ máu vào nước tiểu ở nhiệt độ cơ thể người (37°C).\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4308,13 +4354,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 225,
       "part": "Phần IV",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 225 (Review K118 • Câu 1). Acid pyruvic , acid succinic lai hóa gì? (sp2, sp3, góc liên kết)",
+      "q": "Câu 225 (Review K118 • Câu 1). Trạng thái lai hóa và góc liên kết của các nguyên tử carbon trong phân tử acid pyruvic (CH3-CO-COOH) và acid succinic (HOOC-CH2-CH2-COOH) là:",
       "options": [
-        "A. Cả acid pyruvic và acid succinic đều có các nguyên tử carbon lai hóa sp2 (tại nhóm -COOH, -CO-, góc liên kết ~120°) và sp3 (tại nhóm -CH3, -CH2-, góc liên kết ~109°28').",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Cả hai acid đều có carbon lai hóa sp2 (nhóm -COOH, -CO-, góc ~120°) và sp3 (nhóm -CH3, -CH2-, góc ~109°28')",
+        "B. Cả hai acid chỉ chứa carbon lai hóa sp3 (góc ~109°28')",
+        "C. Cả hai acid đều chứa carbon lai hóa sp (góc 180°) ở nhóm carbonyl",
+        "D. Acid pyruvic chỉ có sp2 còn acid succinic chỉ có sp3"
       ],
       "correct_idx": 0,
-      "ans": "A. Cả acid pyruvic và acid succinic đều có các nguyên tử carbon lai hóa sp2 (tại nhóm -COOH, -CO-, góc liên kết ~120°) và sp3 (tại nhóm -CH3, -CH2-, góc liên kết ~109°28').",
+      "ans": "A. Cả hai acid đều có carbon lai hóa sp2 (nhóm -COOH, -CO-, góc ~120°) và sp3 (nhóm -CH3, -CH2-, góc ~109°28')",
       "hint": "Gợi ý: Theo giáo trình Hóa học Đại học Y Hà Nội:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học Đại học Y Hà Nội:\n- Acid pyruvic (CH3-CO-COOH): C1 (nhóm -COOH) và C2 (nhóm -CO-) mỗi nguyên tử tạo 3 liên kết sigma và 1 liên kết pi nên ở trạng thái lai hóa sp2, cấu trúc tam giác phẳng với góc liên kết xấp xỉ 120°; C3 (nhóm -CH3) tạo 4 liên kết đơn sigma nên lai hóa sp3, cấu trúc tứ diện với góc liên kết xấp xỉ 109°28'.\n- Acid succinic (HOOC-CH2-CH2-COOH): C1 và C4 (thuộc 2 nhóm -COOH) lai hóa sp2 (góc ~120°); C2 và C3 (thuộc 2 nhóm -CH2-) lai hóa sp3 (góc ~109°28').\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Lai hóa sp (góc 180°, đường thẳng): KHÔNG xuất hiện trong hai acid này. Chỉ đúng khi phân tử chứa liên kết ba (C≡C, C≡N) hoặc hai liên kết đôi liền kề (allene, CO2).\n- Nếu đề hỏi chỉ định một nguyên tử C cụ thể (ví dụ C của nhóm carbonyl/carboxyl) thì chọn sp2 (~120°); nếu hỏi C của gốc alkyl no (-CH3, -CH2-) thì chọn sp3 (~109°28').\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Xác định trạng thái lai hóa và góc liên kết của các nguyên tử carbon trong phân tử acid pyruvic (CH3-CO-COOH) và acid succinic (HOOC-CH2-CH2-COOH).'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4325,13 +4373,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 226,
       "part": "Phần IV",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 226 (Review K118 • Câu 3). Bệnh tangier do thiếu lipoprotein nào?",
+      "q": "Câu 226 (Review K118 • Câu 3). Bệnh Tangier (đột biến gen ABCA1) đặc trưng bởi tình trạng thiếu hụt nghiêm trọng loại lipoprotein nào trong huyết tương?",
       "options": [
-        "A. HDL (High-Density Lipoprotein – lipoprotein tỷ trọng cao).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. HDL (High-Density Lipoprotein)",
+        "B. LDL (Low-Density Lipoprotein)",
+        "C. VLDL (Very Low-Density Lipoprotein)",
+        "D. Chylomicron"
       ],
       "correct_idx": 0,
-      "ans": "A. HDL (High-Density Lipoprotein – lipoprotein tỷ trọng cao).",
+      "ans": "A. HDL (High-Density Lipoprotein)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid), bệnh Tangier là rối loạn chuyển hóa lipoprotein di truyền lặn trên NST thường do đột biến gen mã hóa protein vận chuyển ABCA1.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid), bệnh Tangier là rối loạn chuyển hóa lipoprotein di truyền lặn trên NST thường do đột biến gen mã hóa protein vận chuyển ABCA1. Đột biến này làm tế bào không thể vận chuyển cholesterol tự do ra gắn với apoA-I để hình thành HDL trưởng thành. Hậu quả là nồng độ HDL trong huyết tương giảm rất nặng hoặc gần như bằng 0, cholesterol ester ứ đọng trong các đại thực bào gây phì đại amidan màu vàng cam, gan lách to và bệnh lý thần kinh ngoại biên.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- LDL (lipoprotein tỷ trọng thấp): Sai. Tăng LDL (do thiếu hụt thụ thể LDL-receptor) gây bệnh tăng cholesterol máu có tính gia đình và xơ vữa động mạch sớm.\n- Chylomicron và VLDL: Sai. Thiếu hụt đồng thời chylomicron, VLDL và LDL gặp trong bệnh không có beta-lipoprotein máu (abetalipoproteinemia) do đột biến gen MTP hoặc apoB.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa tên bệnh: 'Bệnh Tangier do thiếu hụt loại lipoprotein nào trong máu?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4342,13 +4392,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 227,
       "part": "Phần IV",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 227 (Review K118 • Câu 4). Bệnh Zall… do rối loạn chuyển hóa( acid béo không thiết yếu, thiết yếu…)",
+      "q": "Câu 227 (Review K118 • Câu 4). Hội chứng Zellweger (hội chứng não - gan - thận) do rối loạn chức năng bào quan và ứ đọng chất nào sau đây?",
       "options": [
-        "A. Rối loạn chức năng peroxisome, dẫn đến ứ đọng các acid béo chuỗi rất dài (VLCFA - Very Long Chain Fatty Acids, > 22 carbon).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Rối loạn chức năng peroxisome, ứ đọng các acid béo chuỗi rất dài (VLCFA, > 22C)",
+        "B. Rối loạn kênh carnitin (CPT-I) ở ty thể, ứ đọng acid béo chuỗi trung bình",
+        "C. Thiếu enzym lysosome, ứ đọng glycogen trong bào tương",
+        "D. Rối loạn tổng hợp cholesterol tại lưới nội chất hạt"
       ],
       "correct_idx": 0,
-      "ans": "A. Rối loạn chức năng peroxisome, dẫn đến ứ đọng các acid béo chuỗi rất dài (VLCFA - Very Long Chain Fatty Acids, > 22 carbon).",
+      "ans": "A. Rối loạn chức năng peroxisome, ứ đọng các acid béo chuỗi rất dài (VLCFA, > 22C)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid), Hội chứng Zellweger (hội chứng não - gan - thận) là bệnh di truyền lặn trên NST thường do khiếm khuyết sinh tổng hợp bào…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid), Hội chứng Zellweger (hội chứng não - gan - thận) là bệnh di truyền lặn trên NST thường do khiếm khuyết sinh tổng hợp bào quan peroxisome (thiếu các peroxisome chức năng). Vì quá trình beta-oxy hóa các acid béo chuỗi rất dài (VLCFA, có mạch > 22C) xảy ra chủ yếu tại peroxisome, sự mất chức năng peroxisome khiến VLCFA không được thoái hóa và ứ đọng nặng tại não, gan, thận (đồng thời giảm tổng hợp plasmalogen và acid mật).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Ghi chú quan trọng về phương án gây nhiễu ('acid béo thiết yếu' / 'acid béo không thiết yếu'): Trong một số tài liệu review cũ sinh viên ghi nhầm đáp án là 'ứ đọng acid béo thiết yếu', tuy nhiên theo bản chất Hóa sinh chuẩn, chất ứ đọng đặc hiệu là acid béo chuỗi rất dài (VLCFA) do rối loạn peroxisome.\n- Acid béo chuỗi dài (14–20C): Được beta-oxy hóa chủ yếu ở ty thể nhờ hệ thống vận chuyển carnitin (thiếu carnitin hoặc CPT-I/II gây rối loạn oxy hóa acid béo chuỗi dài, không phải hội chứng Zellweger).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính tên bệnh và nội dung: 'Bệnh Zall...' là lỗi gõ của Hội chứng Zellweger (Zellweger syndrome). Câu hỏi chuẩn: 'Hội chứng Zellweger do rối loạn chuyển hóa chất nào / bào quan nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4359,13 +4411,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 228,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 228 (Review K118 • Câu 5). Bệnh vàng da trước gan gây ra ?( tăng birirubin tự do, screc…",
+      "q": "Câu 228 (Review K118 • Câu 5). Vàng da trước gan (vàng da tan máu) gây ra tập hợp biến đổi hóa sinh nào sau đây?",
       "options": [
-        "A. Tăng bilirubin tự do (gián tiếp) trong máu, tăng stercobilinogen/stercobilin trong phân (phân sẫm màu), tăng urobilinogen trong nước tiểu và KHÔNG có bilirubin (sắc tố mật) trong nước tiểu.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng bilirubin tự do trong máu, tăng stercobilin phân (phân sẫm màu), tăng urobilinogen nước tiểu và không có bilirubin niệu",
+        "B. Tăng chủ yếu bilirubin liên hợp, có bilirubin niệu, phân bạc màu (giảm stercobilin)",
+        "C. Tăng chủ yếu bilirubin liên hợp, không có urobilinogen nước tiểu và men ALP tăng rất cao",
+        "D. Tăng cả bilirubin tự do và liên hợp kèm men gan ALT, AST tăng rất cao do hoại tử tế bào gan"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng bilirubin tự do (gián tiếp) trong máu, tăng stercobilinogen/stercobilin trong phân (phân sẫm màu), tăng urobilinogen trong nước tiểu và KHÔNG có bilirubin (sắc tố mật) trong nước tiểu.",
+      "ans": "A. Tăng bilirubin tự do trong máu, tăng stercobilin phân (phân sẫm màu), tăng urobilinogen nước tiểu và không có bilirubin niệu",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin): Vàng da trước gan xảy ra do tan máu (vỡ hồng cầu hàng loạt), làm tăng mạnh lượng hem thoái hóa vượt quá khả năng li…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin): Vàng da trước gan xảy ra do tan máu (vỡ hồng cầu hàng loạt), làm tăng mạnh lượng hem thoái hóa vượt quá khả năng liên hợp của gan. Hậu quả:\n1. Bilirubin tự do (gián tiếp) tăng rất cao trong máu.\n2. Lượng bilirubin liên hợp được gan tạo ra và bài tiết xuống ruột cũng tăng theo -> tăng mạnh stercobilinogen/stercobilin trong phân (phân sẫm màu) và tăng tái hấp thu theo chu trình gan-ruột -> tăng urobilinogen trong nước tiểu.\n3. Không có bilirubin tự do trong nước tiểu vì bilirubin tự do không tan trong nước và gắn chặt với albumin nên không lọc qua được cầu thận.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Tăng chủ yếu bilirubin liên hợp, có bilirubin trong nước tiểu, phân bạc màu (giảm/mất stercobilin), giảm/mất urobilinogen nước tiểu: Đúng với vàng da SAU GAN (tắc mật).\n- Tăng cả bilirubin tự do và bilirubin liên hợp trong máu, có bilirubin trong nước tiểu, men gan (ALT, AST) tăng cao: Đúng với vàng da TẠI GAN (viêm gan, tổn thương tế bào gan).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính lỗi chính tả: 'birirubin' -> 'bilirubin', 'screc...' -> 'stercobilinogen / stercobilin'. Câu hỏi chuẩn: 'Vàng da trước gan (vàng da do tan máu) gây ra những biến đổi hóa sinh nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4376,13 +4430,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 229,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 229 (Review K118 • Câu 6). Heroin  tác dụng mạnh với acid mạnh và base mạnh  nhóm nào quyết định (OH ở vị trí nào và N)",
+      "q": "Câu 229 (Review K118 • Câu 6). Morphin có tính lưỡng tính (tác dụng mạnh với cả acid mạnh và base mạnh NaOH) do những nhóm chức nào trong phân tử quyết định?",
       "options": [
-        "A. Ở Morphin: tính acid (tác dụng với base mạnh NaOH) do nhóm -OH phenol ở vị trí C3; tính base (tác dụng với acid mạnh) do nguyên tử Nitơ amin bậc 3 ở vị trí số 17 (N17). Ở Heroin (diacetylmorphin): không còn nhóm -OH…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tính acid do nhóm -OH phenol ở C3; tính base do nguyên tử Nitơ amin bậc 3 ở N17",
+        "B. Tính acid do nhóm -OH alcol ở C6; tính base do cầu oxy ở vị trí 4–5",
+        "C. Tính acid do nguyên tử N17; tính base do nhóm -OH phenol ở C3",
+        "D. Tính lưỡng tính giống hệt Heroin vì Heroin vẫn giữ nguyên nhóm -OH phenol tự do ở C3"
       ],
       "correct_idx": 0,
-      "ans": "A. Ở Morphin: tính acid (tác dụng với base mạnh NaOH) do nhóm -OH phenol ở vị trí C3; tính base (tác dụng với acid mạnh) do nguyên tử Nitơ amin bậc 3 ở vị trí số 17 (N17). Ở Heroin (diacetylmorphin): không còn nhóm -OH phenol tự do nên chủ yếu thể hiện tính base nhờ N17 (nhưng 2 nhóm ester -OCOCH3 ở C3, C6 có thể bị thủy phân trong base mạnh đun nóng).",
+      "ans": "A. Tính acid do nhóm -OH phenol ở C3; tính base do nguyên tử Nitơ amin bậc 3 ở N17",
       "hint": "Gợi ý: Theo giáo trình Hóa học ĐHYHN (phần Alkaloid – dẫn xuất morphinan):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học ĐHYHN (phần Alkaloid – dẫn xuất morphinan):\n- Morphin có 2 nhóm hydroxyl là -OH phenol ở C3 và -OH alcol ở C6, cùng 1 nguyên tử N amin bậc 3 ở vị trí 17. Nhóm -OH phenol ở C3 có tính acid yếu nên tan được trong dung dịch kiềm mạnh (NaOH) tạo muối phenolat; còn nguyên tử N17 có cặp electron tự do (lai hóa sp3) nên có tính base mạnh, dễ tạo muối tan với các acid mạnh (như morphin hydroclorid).\n- Heroin (diacetylmorphin) được tạo ra bằng cách acetyl hóa cả hai nhóm -OH (C3 và C6) của morphin thành nhóm ester (-OCOCH3). Do đó Heroin mất nhóm -OH phenol tự do, không tan ngay trong dung dịch NaOH nguội như morphin, chỉ giữ lại tính base mạnh ở N17 (nhưng bị thủy phân nhóm ester bởi kiềm mạnh đun nóng).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Nhóm -OH alcol ở vị trí C6 của Morphin: Sai, vì -OH alcol không có tính acid nên không phản ứng với dung dịch NaOH.\n- Codein (methylmorphin): Nhóm -OH phenol ở C3 đã bị methyl hóa thành -OCH3 nên cũng mất tính acid (không tan trong NaOH), chỉ còn tính base do N17.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính quan trọng về hóa hữu cơ: Sinh viên ghi nhầm 'Heroin' với 'Morphin'. Câu hỏi chuẩn theo giáo trình Hóa học ĐHYHN: 'Morphin có tính lưỡng tính (tác dụng mạnh với cả acid mạnh và base mạnh) do những nhóm chức nào quyết định?' (và phân biệt với Heroin).\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4393,13 +4449,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 230,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 230 (Review K118 • Câu 7). Histidin là aa tham gia vào hệ đệm máu  Vị trí N nào quyết định",
+      "q": "Câu 230 (Review K118 • Câu 7). Histidin là acid amin quan trọng tham gia vào hệ đệm sinh lý của máu. Nguyên tử Nitơ ở vị trí nào quyết định khả năng đệm này?",
       "options": [
-        "A. Nguyên tử Nitơ ở vị trí số 3 (N3, nhóm =N- lai hóa sp2) trên vòng imidazol.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nguyên tử Nitơ ở vị trí số 3 (N3, nhóm =N- lai hóa sp2) trên vòng imidazol (pKR ≈ 6,0)",
+        "B. Nguyên tử Nitơ ở vị trí số 1 (N1, nhóm -NH-) trên vòng imidazol",
+        "C. Nhóm α-NH2 của mạch chính (đã tạo liên kết peptid trong Hemoglobin)",
+        "D. Nguyên tử Nitơ của nhóm guanidinium mạch bên"
       ],
       "correct_idx": 0,
-      "ans": "A. Nguyên tử Nitơ ở vị trí số 3 (N3, nhóm =N- lai hóa sp2) trên vòng imidazol.",
+      "ans": "A. Nguyên tử Nitơ ở vị trí số 3 (N3, nhóm =N- lai hóa sp2) trên vòng imidazol (pKR ≈ 6,0)",
       "hint": "Gợi ý: Theo giáo trình Hóa học và Hóa sinh ĐHYHN: Mạch bên (gốc R) của Histidin chứa vòng dị vòng thơm imidazol gồm 2 nguyên tử Nitơ:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học và Hóa sinh ĐHYHN: Mạch bên (gốc R) của Histidin chứa vòng dị vòng thơm imidazol gồm 2 nguyên tử Nitơ:\n- N1 (nhóm -NH-): cặp electron tự do tham gia vào hệ liên hợp thơm 6 electron pi của vòng imidazol nên hầu như không còn khả năng nhận proton H+.\n- N3 (nhóm =N-, kiểu pyridin, lai hóa sp2): cặp electron tự do nằm trên orbital lai hóa sp2 hướng ra ngoài mặt phẳng vòng, KHÔNG tham gia hệ thơm, nên có thể thuận nghịch nhận và nhường proton H+ với giá trị pKR ≈ 6,0 (gần với pH sinh lý của máu 7,35–7,45 nhất trong số 20 acid amin). Nhờ đó, các gốc Histidin (đặc biệt trong Hemoglobin) tạo nên hệ đệm sinh lý cực kỳ quan trọng của máu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- N1 của vòng imidazol: Sai, vì cặp e tự do đã bị hút vào hệ thơm (6e pi).\n- Nhóm alpha-NH2 của Histidin: Sai khi xét trong chuỗi polypeptid/protein (như Hemoglobin), vì nhóm alpha-NH2 đã tham gia tạo liên kết peptid (-CO-NH-) nên mất khả năng đệm; mặt khác ở Histidin tự do thì pK của alpha-NH2 ≈ 9,2, quá xa pH sinh lý 7,4.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Histidin là acid amin quan trọng tham gia vào hệ đệm của máu. Nguyên tử Nitơ ở vị trí nào trong phân tử Histidin quyết định khả năng đệm này?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4410,13 +4468,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 231,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 231 (Review K118 • Câu 8). Heroin có N số mấy mạnh nhất?",
+      "q": "Câu 231 (Review K118 • Câu 8). Trong phân tử Heroin (diacetylmorphin), nguyên tử Nitơ ở vị trí nào quyết định tính base của phân tử?",
       "options": [
-        "A. Trong phân tử Heroin chỉ có DUY NHẤT 1 nguyên tử Nitơ ở vị trí số 17 (N17, amin bậc 3 lai hóa sp3) quyết định tính base.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nguyên tử Nitơ duy nhất ở vị trí số 17 (N17, amin bậc 3 mạch vòng no lai hóa sp3)",
+        "B. Nguyên tử Nitơ ở vị trí số 3 trên vòng thơm benzen",
+        "C. Nguyên tử Nitơ trong nhóm ester acetyl ở C6",
+        "D. Nguyên tử Nitơ ở vị trí số 1 của vòng imidazol"
       ],
       "correct_idx": 0,
-      "ans": "A. Trong phân tử Heroin chỉ có DUY NHẤT 1 nguyên tử Nitơ ở vị trí số 17 (N17, amin bậc 3 lai hóa sp3) quyết định tính base.",
+      "ans": "A. Nguyên tử Nitơ duy nhất ở vị trí số 17 (N17, amin bậc 3 mạch vòng no lai hóa sp3)",
       "hint": "Gợi ý: Phân tử Heroin (diacetylmorphin) có khung morphinan chỉ chứa 1 nguyên tử Nitơ duy nhất là N17 gắn nhóm -CH3 (amin bậc 3 mạch vòng no, lai hóa sp3).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tử Heroin (diacetylmorphin) có khung morphinan chỉ chứa 1 nguyên tử Nitơ duy nhất là N17 gắn nhóm -CH3 (amin bậc 3 mạch vòng no, lai hóa sp3). Cặp electron tự do trên N17 không tham gia liên hợp với vòng thơm nên có mật độ electron cao và quyết định tính base của Heroin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý sinh viên có thể nhớ nhầm tên chất với các phân tử có NHIỀU nguyên tử Nitơ rất hay ra trong đề Hóa học ĐHYHN:\n- Histamin: N amin bậc 1 ở mạch nhánh (sp3) mạnh hơn N3 trong vòng imidazol (sp2), mạnh hơn N1 (tham gia hệ thơm).\n- Nicotin: N ở vòng pyrrolidin (amin bậc 3 no, sp3) mạnh hơn N ở vòng pyridin (sp2).\n- Quinin: N ở vòng quinuclidin (amin bậc 3 no, sp3) mạnh hơn N ở vòng quinolin (sp2).\n- Cafein / nhân purin: N9 (hoặc N7 tùy quy ước đánh số vòng imidazol của xanthin, kiểu =N- sp2) có tính base mạnh nhất vì cặp e không tham gia liên hợp amid hay hệ thơm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa và làm rõ câu hỏi: 'Trong phân tử Heroin, nguyên tử Nitơ ở vị trí số mấy có tính base mạnh nhất?' (kèm mở rộng cho các alkaloid/dị vòng chứa nhiều Nitơ hay thi trong ĐHYHN).\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4427,13 +4487,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 232,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 232 (Review K118 • Câu 9). Chất nào vân chuyển chậm nhất khi qua màng? (glycerol)",
+      "q": "Câu 232 (Review K118 • Câu 9). Trong các phân tử khuếch tán đơn thuần qua lớp kép phospholipid màng tế bào sau đây, chất nào vận chuyển CHẬM NHẤT?",
       "options": [
-        "A. Glycerol.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Glycerol",
+        "B. O2",
+        "C. Ethanol",
+        "D. Ure"
       ],
       "correct_idx": 0,
-      "ans": "A. Glycerol.",
+      "ans": "A. Glycerol",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào), tốc độ khuếch tán đơn thuần qua lớp kép phospholipid phụ thuộc vào kích thước phân tử và độ ta…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào), tốc độ khuếch tán đơn thuần qua lớp kép phospholipid phụ thuộc vào kích thước phân tử và độ tan trong lipid (tính không phân cực). Thứ tự tốc độ vận chuyển GIẢM DẦN là: O2 (32 Da, không phân cực) > CO2 (44 Da, không phân cực) > Ethanol (46 Da) > Ure (60 Da) > Glycerol (92 Da). Glycerol có phân tử lượng lớn nhất trong nhóm và có 3 nhóm -OH phân cực tạo nhiều liên kết hydro với nước nên thấm qua lớp kép lipid chậm nhất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- O2: Sai, đây là chất vận chuyển qua màng NHANH NHẤT (phân tử nhỏ, không phân cực, tan tốt trong lipid).\n- Ethanol, Ure: Sai, có kích thước nhỏ hơn glycerol nên khuếch tán nhanh hơn glycerol (Ethanol nhanh hơn Ure, Ure nhanh hơn Glycerol).\n- Nếu đề hỏi 'Chất nào vận chuyển qua màng NHANH nhất?' thì mới chọn O2.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('vân chuyển' -> 'vận chuyển'): 'Trong các chất khuếch tán đơn thuần qua màng tế bào (O2, CO2, ethanol, ure, glycerol), chất nào vận chuyển chậm nhất?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4444,13 +4506,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 233,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 233 (Review K118 • Câu 10). Enzyme nào chuyển hóa argine thành ure?",
+      "q": "Câu 233 (Review K118 • Câu 10). Enzym nào sau đây xúc tác phản ứng cuối cùng chuyển hóa Arginin thành Ure và Ornithin trong chu trình Ure?",
       "options": [
-        "A. Arginase.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Arginase",
+        "B. Carbamoyl phosphate synthetase I (CPS-I)",
+        "C. Ornithine transcarbamoylase (OTC)",
+        "D. Argininosuccinate synthetase"
       ],
       "correct_idx": 0,
-      "ans": "A. Arginase.",
+      "ans": "A. Arginase",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Acid amin – Chu trình Ure), phản ứng thứ 5 (phản ứng cuối cùng) của chu trình Ure diễn ra tại bào tương tế bào gan: Arginin + H2…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Acid amin – Chu trình Ure), phản ứng thứ 5 (phản ứng cuối cùng) của chu trình Ure diễn ra tại bào tương tế bào gan: Arginin + H2O → Ure + Ornithin, dưới tác dụng xúc tác của enzyme Arginase (cần ion Mn2+ làm yếu tố hoạt hóa). Ornithin sau đó được vận chuyển trở lại ty thể để tiếp tục vòng chu trình mới, còn Ure đi vào máu tới thận và đào thải ra nước tiểu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Carbamoyl phosphate synthetase I (CPS-I): Sai, xúc tác phản ứng 1 tổng hợp carbamoyl phosphat từ NH4+, HCO3- và 2 ATP ở ty thể.\n- Ornithine transcarbamoylase (OTC): Sai, xúc tác phản ứng 2 gắn carbamoyl phosphat với ornithin tạo citrullin ở ty thể.\n- Argininosuccinate synthetase: Sai, xúc tác phản ứng 3 tạo argininosuccinat từ citrullin và aspartat ở bào tương.\n- Argininosuccinase (Argininosuccinate lyase): Sai, xúc tác phản ứng 4 cắt argininosuccinat thành arginin và fumarat ở bào tương.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('argine' -> 'arginin'): 'Enzyme nào xúc tác phản ứng chuyển hóa Arginin thành Ure trong chu trình Ure?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4461,13 +4525,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 234,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 234 (Review K118 • Câu 11). Quá trình khử amin hóa oxy hóa glutamate tạo ra sản phẩm nào? (cetoglutamat)",
+      "q": "Câu 234 (Review K118 • Câu 11). Quá trình khử amin oxy hóa Glutamat (nhờ Glutamat dehydrogenase) tạo ra sản phẩm chính nào sau đây?",
       "options": [
-        "A. α-cetoglutarat (alpha-ketoglutarate) và NH3 (NH4+) (kèm coenzyme khử NADH+H+ hoặc NADPH+H+).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. α-cetoglutarat (alpha-ketoglutarate) và NH4+ (NH3)",
+        "B. Pyruvat và NH4+",
+        "C. Oxaloacetat và NH4+",
+        "D. Glutamin và ATP"
       ],
       "correct_idx": 0,
-      "ans": "A. α-cetoglutarat (alpha-ketoglutarate) và NH3 (NH4+) (kèm coenzyme khử NADH+H+ hoặc NADPH+H+).",
+      "ans": "A. α-cetoglutarat (alpha-ketoglutarate) và NH4+ (NH3)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Acid amin), khử amin oxy hóa Glutamat là con đường khử amin oxy hóa chủ yếu ở người, xảy ra trong chất nền ty thể dưới xúc tác c…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Acid amin), khử amin oxy hóa Glutamat là con đường khử amin oxy hóa chủ yếu ở người, xảy ra trong chất nền ty thể dưới xúc tác của enzyme Glutamat dehydrogenase (GLDH, có coenzyme là NAD+ hoặc NADP+):\nL-Glutamat + NAD(P)+ + H2O ⇌ α-cetoglutarat + NH4+ + NAD(P)H + H+.\nNhờ phản ứng này, nhóm amin từ hầu hết các acid amin (sau khi trao đổi amin chuyển sang α-cetoglutarat tạo Glutamat) sẽ được giải phóng dưới dạng NH4+ để đưa vào chu trình Ure.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Pyruvat: Sai, là sản phẩm khử amin/trao đổi amin của Alanin (do ALT/GPT xúc tác).\n- Oxaloacetat: Sai, là sản phẩm trao đổi amin của Aspartat (do AST/GOT xúc tác).\n- Glutamin: Sai, là sản phẩm khi gắn thêm NH4+ vào Glutamat (nhờ Glutamin synthetase, tiêu tốn ATP) để vận chuyển NH3 không độc trong máu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('cetoglutamat' -> 'alpha-cetoglutarat'): 'Quá trình khử amin oxy hóa của Glutamat tạo ra sản phẩm nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4478,13 +4544,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 235,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 235 (Review K118 • Câu 12). Chức năng nào sau đây không phải của protein ( dự trữ năng lượng, vận chuyển, co cơ, xúc tác phản ứng sinh hóa)",
+      "q": "Câu 235 (Review K118 • Câu 12). Chức năng nào sau đây KHÔNG phải là chức năng chính của protein trong cơ thể?",
       "options": [
-        "A. Dự trữ năng lượng.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Dự trữ năng lượng",
+        "B. Vận chuyển các chất trong máu",
+        "C. Co cơ và vận động tế bào",
+        "D. Xúc tác các phản ứng sinh hóa (enzym)"
       ],
       "correct_idx": 0,
-      "ans": "A. Dự trữ năng lượng.",
+      "ans": "A. Dự trữ năng lượng",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học Protein), protein đảm nhiệm các chức năng sinh học thiết yếu gồm: xúc tác phản ứng sinh hóa (enzyme), vận chuyển (hemoglobin, album…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học Protein), protein đảm nhiệm các chức năng sinh học thiết yếu gồm: xúc tác phản ứng sinh hóa (enzyme), vận chuyển (hemoglobin, albumin, transferrin...), co cơ/vận động (actin, myosin), cấu trúc (collagen, elastin, keratin), bảo vệ (globulin miễn dịch), điều hòa (hormon peptid) và duy trì áp suất keo huyết tương. Protein KHÔNG có chức năng dự trữ năng lượng; cơ thể không có kho dự trữ protein thuần túy để sinh năng lượng (chỉ khi đói kéo dài hoặc suy kiệt, protein cấu trúc/cơ mới bị dị hóa để tân tạo đường).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Vận chuyển, co cơ, xúc tác phản ứng sinh hóa: Đều là các chức năng điển hình của protein nên bị loại khi đề hỏi 'KHÔNG phải'.\n- Nếu đề hỏi 'Chất nào có chức năng chính là dự trữ năng lượng cho cơ thể?' thì đáp án là Lipid (triglycerid ở mô mỡ – dự trữ lâu dài) và Carbohydrate (glycogen ở gan và cơ – dự trữ ngắn hạn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Chức năng nào sau đây KHÔNG phải là chức năng chính của protein?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4495,13 +4563,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 236,
       "part": "Phần IV",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 236 (Review K118 • Câu 13). Đặc điểm lâm sàng nào của thai nhi mà bác sĩ sẽ chuẩn đoán đó là bệnh turno?",
+      "q": "Câu 236 (Review K118 • Câu 13). Đặc điểm siêu âm ở thai nhi (và lâm sàng giai đoạn sơ sinh) gợi ý mạnh nhất Hội chứng Turner (45,X) là:",
       "options": [
-        "A. Ở thai nhi: nang bạch huyết vùng cổ (cystic hygroma), dày da gáy (tăng khoảng sáng sau gáy) và phù thai (hydrops fetalis). Ở giai đoạn sơ sinh: thừa da gáy (cổ cánh bướm) và phù bạch huyết mu bàn tay, mu bàn chân.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai (sơ sinh có thừa da gáy và phù bạch huyết mu bàn tay, bàn chân)",
+        "B. Bộ phận sinh dục ngoài mơ hồ ái nam ái nữ ngay lúc sinh",
+        "C. Chậm phát triển trí tuệ nặng kèm khe hở môi - vòm miệng và thừa ngón (tứ chứng Patau)",
+        "D. Dậy thì sớm và chiều cao vượt trội ở trẻ sơ sinh"
       ],
       "correct_idx": 0,
-      "ans": "A. Ở thai nhi: nang bạch huyết vùng cổ (cystic hygroma), dày da gáy (tăng khoảng sáng sau gáy) và phù thai (hydrops fetalis). Ở giai đoạn sơ sinh: thừa da gáy (cổ cánh bướm) và phù bạch huyết mu bàn tay, mu bàn chân.",
+      "ans": "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai (sơ sinh có thừa da gáy và phù bạch huyết mu bàn tay, bàn chân)",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học ĐHYHN (bài Bệnh học NST – Hội chứng Turner, karyotype điển hình 45,X):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học ĐHYHN (bài Bệnh học NST – Hội chứng Turner, karyotype điển hình 45,X):\n- Giai đoạn thai nhi (phát hiện qua siêu âm trước sinh): dấu hiệu gợi ý kinh điển nhất là nang bạch huyết vùng cổ (cystic hygroma), tăng khoảng sáng sau gáy (dày da gáy), phù thai toàn thân (hydrops fetalis), kèm có thể thấy hẹp eo động mạch chủ hoặc thận hình móng ngựa.\n- Giai đoạn sơ sinh (rất hay hỏi trong đề S1.2 ĐHYHN): trẻ gái có thừa da gáy (cổ ngắn, rộng, có nếp da hình cánh bướm) và phù bạch huyết ở mu bàn tay, mu bàn chân.\n- Chẩn đoán xác định bắt buộc bằng xét nghiệm di truyền tế bào (lập karyotype).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Tóc mọc thấp xuống gáy, nhiều nốt ruồi, lùn, vô kinh nguyên phát, tuyến sinh dục không phát triển: Là các đặc điểm lâm sàng biểu hiện rõ ở trẻ lớn và tuổi dậy thì/trưởng thành, không phải dấu hiệu gợi ý ở giai đoạn thai nhi/sơ sinh.\n- Bộ phận sinh dục ngoài không rõ ràng (ái nam ái nữ): Sai, bệnh nhân Turner có cơ quan sinh dục ngoài kiểu hình nữ rõ ràng (dù kém phát triển); bộ phận sinh dục ngoài mơ hồ gặp ở các rối loạn phát triển giới tính (lưỡng giới).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('bệnh turno' -> 'Hội chứng Turner', 'chuẩn đoán' -> 'chẩn đoán'): 'Đặc điểm lâm sàng/siêu âm nào ở giai đoạn thai nhi (và sơ sinh) gợi ý bác sĩ chẩn đoán Hội chứng Turner?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4512,13 +4582,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 237,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 237 (Review K118 • Câu 14). Chất vận chuyển Hem trong máu? Albumin",
+      "q": "Câu 237 (Review K118 • Câu 14). Protein huyết tương nào đảm nhiệm chức năng gắn và vận chuyển HEM tự do trong máu tới gan?",
       "options": [
-        "A. Hemopexin (đính chính: KHÔNG phải Albumin).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hemopexin",
+        "B. Albumin",
+        "C. Haptoglobin",
+        "D. Transferrin"
       ],
       "correct_idx": 0,
-      "ans": "A. Hemopexin (đính chính: KHÔNG phải Albumin).",
+      "ans": "A. Hemopexin",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin), cần phân biệt chính xác 3 protein vận chuyển trong máu liên quan đến thoái hóa hồng cầu:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin), cần phân biệt chính xác 3 protein vận chuyển trong máu liên quan đến thoái hóa hồng cầu:\n1. Hem tự do (khi tách khỏi hemoglobin trong lòng mạch) được vận chuyển trong máu tới gan nhờ **Hemopexin** (một beta-globulin huyết tương có ái lực rất cao với hem).\n2. Hemoglobin tự do (vỡ hồng cầu nội mạch) được gắn và vận chuyển nhờ **Haptoglobin**.\n3. Bilirubin tự do (gián tiếp) mới được vận chuyển trong máu tới gan nhờ **Albumin**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Albumin: Sai cho câu hỏi vận chuyển Hem (chỉ đúng khi hỏi chất vận chuyển **Bilirubin tự do** hoặc acid béo tự do trong máu).\n- Haptoglobin: Sai cho Hem tự do (chỉ đúng khi hỏi chất vận chuyển **Hemoglobin tự do** trong máu).\n- Transferrin: Sai (đây là protein vận chuyển ion sắt **Fe3+** trong máu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH ĐÁP ÁN SAI TRONG GHI CHÚ SINH VIÊN: Sinh viên ghi 'Albumin' cho câu 'Chất vận chuyển Hem trong máu?' là SAI. Đáp án đúng phải là Hemopexin.\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": true,
@@ -4529,13 +4601,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 238,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 238 (Review K118 • Câu 15). Chất vận chuyển bilirubin?",
+      "q": "Câu 238 (Review K118 • Câu 15). Protein huyết tương nào đảm nhiệm chức năng gắn và vận chuyển Bilirubin tự do (gián tiếp) trong máu đến tế bào gan?",
       "options": [
-        "A. Albumin.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Albumin",
+        "B. Hemopexin",
+        "C. Haptoglobin",
+        "D. Globin"
       ],
       "correct_idx": 0,
-      "ans": "A. Albumin.",
+      "ans": "A. Albumin",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin): Bilirubin tự do (bilirubin gián tiếp) được tạo thành từ sự thoái hóa hem ở các tế bào hệ liên võng nội mô (lách, tủ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Hemoglobin): Bilirubin tự do (bilirubin gián tiếp) được tạo thành từ sự thoái hóa hem ở các tế bào hệ liên võng nội mô (lách, tủy xương, tế bào Kupffer). Do bilirubin tự do không tan trong nước và có độc tính với tế bào thần kinh, nó phải gắn kết với **Albumin** huyết tương để hòa tan và vận chuyển trong máu đến tế bào nhu mô gan. Tại gan, albumin tách ra và bilirubin tự do được liên hợp với acid glucuronic tạo bilirubin liên hợp.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Hemopexin: Sai, dùng để vận chuyển **Hem tự do** trong máu.\n- Haptoglobin: Sai, dùng để vận chuyển **Hemoglobin tự do** trong máu.\n- Globin: Sai, là phần protein cấu tạo nên phân tử Hemoglobin, không phải chất vận chuyển bilirubin.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Protein nào đảm nhiệm vai trò vận chuyển Bilirubin tự do trong máu đến gan?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4546,13 +4620,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 239,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 239 (Review K118 • Câu 16). Insulin tác động đến gan như thế nào làm tăng tổng hợp glycogen? (tăng hoạt động của GLUT2; tăng hoạt hóa enzyme glycogen synthesis bằng phản ứng P hóa…)",
+      "q": "Câu 239 (Review K118 • Câu 16). Insulin tác động lên tế bào gan làm tăng tổng hợp glycogen thông qua cơ chế nào sau đây?",
       "options": [
-        "A. Insulin hoạt hóa enzyme Glycogen synthase bằng phản ứng KHỬ PHOSPHORYL HÓA (dephosphorylation).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hoạt hóa enzym Glycogen synthase bằng phản ứng KHỬ PHOSPHORYL HÓA (thông qua protein phosphatase-1)",
+        "B. Hoạt hóa enzym Glycogen synthase bằng phản ứng phosphoryl hóa qua cAMP và PKA",
+        "C. Tăng huy động kênh GLUT2 từ bào tương ra màng tế bào gan",
+        "D. Hoạt hóa enzym Glycogen phosphorylase bằng phản ứng phosphoryl hóa"
       ],
       "correct_idx": 0,
-      "ans": "A. Insulin hoạt hóa enzyme Glycogen synthase bằng phản ứng KHỬ PHOSPHORYL HÓA (dephosphorylation).",
+      "ans": "A. Hoạt hóa enzym Glycogen synthase bằng phản ứng KHỬ PHOSPHORYL HÓA (thông qua protein phosphatase-1)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate – Điều hòa chuyển hóa glycogen):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate – Điều hòa chuyển hóa glycogen):\n- Enzyme chủ chốt của tổng hợp glycogen là **Glycogen synthase**, tồn tại ở hai dạng: dạng **a** (hoạt động, ở trạng thái **không phosphoryl hóa**) và dạng **b** (không hoạt động, ở trạng thái **phosphoryl hóa**).\n- Khi nồng độ glucose máu tăng sau ăn, Insulin gắn vào thụ thể trên màng tế bào gan, kích hoạt chuỗi tín hiệu nội bào làm ức chế kinase (GSK-3) và hoạt hóa **protein phosphatase-1 (PP1)**. PP1 xúc tác **khử phosphoryl hóa** chuyển glycogen synthase b (bất hoạt) thành glycogen synthase a (hoạt động), thúc đẩy tổng hợp glycogen. Đồng thời PP1 khử phosphoryl hóa glycogen phosphorylase (từ dạng a sang dạng b bất hoạt) để ngừng thoái hóa glycogen.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- 'Hoạt hóa glycogen synthase bằng phản ứng phosphoryl hóa': SAI hoàn toàn. Phosphoryl hóa (do Glucagon/Adrenalin thông qua cAMP và PKA) sẽ LÀM BẤT HOẠT glycogen synthase và HOẠT HÓA glycogen phosphorylase (gây thoái hóa glycogen).\n- 'Tăng hoạt động của kênh GLUT2': SAI. Kênh vận chuyển glucose ở gan là GLUT2 hoạt động KHÔNG phụ thuộc insulin (kênh phụ thuộc insulin là GLUT4 ở cơ vân, cơ tim và mô mỡ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH LỖI SAI TRONG GHI CHÚ SINH VIÊN: Ghi chú trong ngoặc viết 'tăng hoạt hóa enzyme glycogen synthesis bằng phản ứng P hóa' là SAI cơ chế. Phải là KHỬ PHOSPHORYL HÓA (dephosphorylation) enzyme glycogen synthase!\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4563,13 +4639,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 240,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 240 (Review K118 • Câu 17). Yếu tố nào quyết định sự khác biệt Hemoglobin giữa các loài sinh vật (Hem, globin, Phos.. IX và Fe2+ )",
+      "q": "Câu 240 (Review K118 • Câu 17). Thành phần nào quyết định sự khác biệt đặc hiệu loài của phân tử Hemoglobin giữa các loài động vật có xương sống?",
       "options": [
-        "A. Globin (phần protein).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Phần protein Globin",
+        "B. Nhóm ngoại Hem",
+        "C. Vòng Protoporphyrin IX",
+        "D. Ion sắt hóa trị II (Fe2+)"
       ],
       "correct_idx": 0,
-      "ans": "A. Globin (phần protein).",
+      "ans": "A. Phần protein Globin",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học Hemoglobin): Phân tử Hemoglobin là một chromoprotein gồm 2 phần:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học Hemoglobin): Phân tử Hemoglobin là một chromoprotein gồm 2 phần:\n- Nhóm ngoại **Hem** (gồm vòng protoporphyrin IX gắn ion Fe2+ ở trung tâm): có cấu trúc hoàn toàn GIỐNG NHAU ở tất cả các loài động vật có xương sống.\n- Phần protein **Globin** (gồm 4 chuỗi polypeptid): có trình tự acid amin khác nhau giữa các loài sinh vật (và khác nhau giữa các loại Hb trong cùng một loài như HbA1, HbA2, HbF). Do đó, **Globin** quyết định tính đặc hiệu loài của Hemoglobin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Hem, Protoporphyrin IX, Fe2+: Đều sai vì chúng là thành phần không đặc hiệu loài, giống hệt nhau ở mọi loài động vật có Hemoglobin.\n- Fe2+ trong nhân Hem chỉ quyết định chức năng gắn và nhả O2 thuận nghịch (nếu Fe2+ bị oxy hóa thành Fe3+ sẽ tạo Methemoglobin mất khả năng vận chuyển O2).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('Phos.. IX' -> 'Protoporphyrin IX'): 'Yếu tố nào quyết định sự khác biệt của phân tử Hemoglobin giữa các loài sinh vật?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4580,13 +4658,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 241,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 241 (Review K118 • Câu 18). Hình dưới đây là của aa nào? (Prolin)",
+      "q": "Câu 241 (Review K118 • Câu 18). Trong 20 acid amin chuẩn, acid amin nào có nhóm α-amin bậc 2 (-NH-) đóng vòng 5 cạnh (vòng pyrrolidin) cùng mạch bên và thường gây gập khúc, phá vỡ cấu trúc xoắn α của protein?",
       "options": [
-        "A. Prolin (Pro).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Prolin (Pro)",
+        "B. Histidin (His)",
+        "C. Tryptophan (Trp)",
+        "D. Glutamin (Gln)"
       ],
       "correct_idx": 0,
-      "ans": "A. Prolin (Pro).",
+      "ans": "A. Prolin (Pro)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học Acid amin), Prolin có đặc điểm cấu trúc nhận diện rất riêng biệt, dễ nhận ra nhất trên hình vẽ trong đề thi:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học Acid amin), Prolin có đặc điểm cấu trúc nhận diện rất riêng biệt, dễ nhận ra nhất trên hình vẽ trong đề thi:\n- Là acid amin duy nhất trong 20 acid amin chuẩn có nhóm amin bậc 2 (-NH-, thường gọi là acid imin / imino acid) thay vì nhóm -NH2 tự do.\n- Mạch bên (gốc R gồm 3 nhóm -CH2-) đóng vòng 5 cạnh (vòng pyrrolidin) nối trực tiếp từ C-alpha trở lại nguyên tử Nitơ của nhóm alpha-amin.\n- Do vòng cứng nhắc, Prolin thường tạo chỗ gập khúc và phá vỡ cấu trúc xoắn alpha của protein.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý nhận diện nhanh các hình vẽ acid amin khác thường gặp trong đề S1.2 ĐHYHN:\n- Histidin: có vòng 5 cạnh chứa 2 nguyên tử N (vòng imidazol).\n- Tryptophan: có vòng đôi indol (vòng benzen ghép vòng 5 cạnh chứa 1 N).\n- Valin, Leucin, Isoleucin: gốc R mạch hydrocarbon no phân nhánh (Val: isopropyl; Leu: isobutyl; Ile: sec-butyl).\n- Glutamin: có nhóm amid (-CONH2) ở cuối mạch nhánh 3C.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi (tài liệu gốc bị thiếu hình vẽ công thức cấu tạo, chỉ có ghi chú 'Prolin'): 'Nhận diện công thức cấu tạo của acid amin Prolin.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4597,13 +4677,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 242,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 242 (Review K118 • Câu 19). Aa nào thiết yếu?",
+      "q": "Câu 242 (Review K118 • Câu 19). Acid amin nào sau đây thuộc nhóm 8 acid amin THIẾT YẾU đối với cơ thể người trưởng thành?",
       "options": [
-        "A. 8 acid amin thiết yếu ở người trưởng thành: Valin (Val), Leucin (Leu), Isoleucin (Ile), Threonin (Thr), Methionin (Met), Phenylalanin (Phe), Tryptophan (Trp), Lysin (Lys). (Ở trẻ em bổ sung thêm 2 acid amin bán thiế…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Leucin (Leu)",
+        "B. Glycin (Gly)",
+        "C. Alanin (Ala)",
+        "D. Tyrosin (Tyr)"
       ],
       "correct_idx": 0,
-      "ans": "A. 8 acid amin thiết yếu ở người trưởng thành: Valin (Val), Leucin (Leu), Isoleucin (Ile), Threonin (Thr), Methionin (Met), Phenylalanin (Phe), Tryptophan (Trp), Lysin (Lys). (Ở trẻ em bổ sung thêm 2 acid amin bán thiết yếu là Histidin và Arginin).",
+      "ans": "A. Leucin (Leu)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN, acid amin thiết yếu (cần thiết) là những acid amin mà cơ thể người không thể tự tổng hợp được (hoặc tổng hợp không đủ nhu cầu) nên bắt buộc phả…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN, acid amin thiết yếu (cần thiết) là những acid amin mà cơ thể người không thể tự tổng hợp được (hoặc tổng hợp không đủ nhu cầu) nên bắt buộc phải cung cấp qua thức ăn. Có 8 acid amin thiết yếu tuyệt đối cho người trưởng thành: Val, Leu, Ile, Thr, Met, Phe, Trp, Lys. Ở trẻ em đang phát triển cần thêm His và Arg (mẹo nhớ kinh điển: PVT TIM HALL – Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Các acid amin KHÔNG thiết yếu (cơ thể tự tổng hợp được, thường dùng làm phương án nhiễu trong đề thi): Glycin (Gly), Alanin (Ala), Serin (Ser), Cystein (Cys), Tyrosin (Tyr), Aspartat (Asp), Asparagin (Asn), Glutamat (Glu), Glutamin (Gln), Prolin (Pro).\n- Nếu đề hỏi trắc nghiệm chọn 1 đáp án thiết yếu giữa Gly, Ala, Leu, Tyr -> chọn Leu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Những acid amin nào sau đây là acid amin thiết yếu (cần thiết) đối với cơ thể người trưởng thành?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4614,13 +4696,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 243,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 243 (Review K118 • Câu 20). Leu là aa loại nào?",
+      "q": "Câu 243 (Review K118 • Câu 20). Theo phân loại Hóa sinh ĐHYHN, Leucin (Leu) thuộc nhóm acid amin nào?",
       "options": [
-        "A. Theo gốc R: acid amin có gốc R không phân cực (kỵ nước), mạch hydrocarbon no phân nhánh. Theo dinh dưỡng: acid amin thiết yếu. Theo chuyển hóa: acid amin thuần sinh ceton (ketogenic).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Gốc R hydrocarbon no phân nhánh không phân cực (kỵ nước), thiết yếu và thuần sinh ceton (ketogenic)",
+        "B. Gốc R có vòng thơm, không thiết yếu và thuần sinh đường",
+        "C. Gốc R phân cực không tích điện, vừa sinh đường vừa sinh ceton",
+        "D. Gốc R tích điện dương (base) ở pH sinh lý, không thiết yếu"
       ],
       "correct_idx": 0,
-      "ans": "A. Theo gốc R: acid amin có gốc R không phân cực (kỵ nước), mạch hydrocarbon no phân nhánh. Theo dinh dưỡng: acid amin thiết yếu. Theo chuyển hóa: acid amin thuần sinh ceton (ketogenic).",
+      "ans": "A. Gốc R hydrocarbon no phân nhánh không phân cực (kỵ nước), thiết yếu và thuần sinh ceton (ketogenic)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học và Chuyển hóa Acid amin), Leucin có 3 đặc tính phân loại hay được hỏi trong đề thi:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học và Chuyển hóa Acid amin), Leucin có 3 đặc tính phân loại hay được hỏi trong đề thi:\n1. Phân loại theo cấu tạo/tính phân cực gốc R: thuộc nhóm acid amin mạch thẳng/phân nhánh có gốc R **hydrocarbon no (béo), không phân cực (kỵ nước)** (nhóm acid amin mạch nhánh BCAA gồm Val, Leu, Ile).\n2. Phân loại theo dinh dưỡng: là **acid amin thiết yếu**.\n3. Phân loại theo số phận khung carbon khi thoái hóa: là **acid amin thuần tạo ceton (ketogenic)** (chỉ có 2 acid amin thuần ketogenic là Leucin và Lysin; khi thoái hóa chỉ tạo Acetyl-CoA/Acetoacetyl-CoA, không tạo được glucose).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Acid amin có nhân thơm: Sai (chỉ đúng với Phe, Tyr, Trp).\n- Acid amin phân cực không tích điện: Sai (chỉ đúng với Ser, Thr, Cys, Asn, Gln).\n- Acid amin thuần sinh đường (glucogenic) hoặc vừa sinh đường vừa sinh ceton: Sai (Ile, Phe, Tyr, Trp là vừa sinh đường vừa sinh ceton; các acid amin còn lại trừ Leu và Lys là thuần sinh đường).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Leucin (Leu) thuộc nhóm acid amin loại nào theo phân loại Hóa sinh?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4631,13 +4715,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 244,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 244 (Review K118 • Câu 21). Liên kết H ở cấu trúc bậc 2 của protein được hình thành từ đâu ? (nhóm CO NH cách nhau mấy aa)",
+      "q": "Câu 244 (Review K118 • Câu 21). Liên kết hydro trong cấu trúc bậc 2 (xoắn α) của protein được hình thành giữa những nhóm chức nào?",
       "options": [
-        "A. Hình thành giữa nhóm C=O và nhóm N-H của các liên kết peptid trên khung chính polypeptid; trong xoắn α, liên kết hydro nối nhóm C=O của acid amin thứ n với nhóm N-H của acid amin thứ n+4 (cách nhau 4 gốc acid amin).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Giữa nhóm C=O của gốc acid amin thứ n với nhóm N-H của gốc acid amin thứ n+4 trên khung chính polypeptid",
+        "B. Giữa hai nhóm -SH của hai gốc Cystein tạo cầu nối disulfua (-S-S-)",
+        "C. Giữa các gốc R tích điện trái dấu và tương tác kỵ nước giữa các mạch nhánh",
+        "D. Giữa nhóm C=O của gốc thứ n với nhóm N-H của gốc thứ n+1 ngay liền kề"
       ],
       "correct_idx": 0,
-      "ans": "A. Hình thành giữa nhóm C=O và nhóm N-H của các liên kết peptid trên khung chính polypeptid; trong xoắn α, liên kết hydro nối nhóm C=O của acid amin thứ n với nhóm N-H của acid amin thứ n+4 (cách nhau 4 gốc acid amin).",
+      "ans": "A. Giữa nhóm C=O của gốc acid amin thứ n với nhóm N-H của gốc acid amin thứ n+4 trên khung chính polypeptid",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Cấu trúc Protein): Cấu trúc bậc 2 của protein được duy trì chủ yếu nhờ **liên kết hydro** giữa nguyên tử oxy của nhóm carbonyl (-C=O) và ng…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Cấu trúc Protein): Cấu trúc bậc 2 của protein được duy trì chủ yếu nhờ **liên kết hydro** giữa nguyên tử oxy của nhóm carbonyl (-C=O) và nguyên tử hydro của nhóm amid (-N-H) thuộc các liên kết peptid:\n- Trong **xoắn α (α-helix)**: liên kết hydro nội chuỗi tạo thành giữa nhóm -C=O của gốc acid amin thứ n với nhóm -N-H của gốc acid amin thứ n+4 (cách nhau 4 gốc acid amin), chạy song song với trục xoắn (mỗi vòng xoắn chứa 3,6 acid amin).\n- Trong **nếp gấp β (β-sheet)**: liên kết hydro hình thành giữa các nhóm -C=O và -N-H thuộc hai đoạn mạch polypeptid nằm cạnh nhau (xếp song song hoặc đối song).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Liên kết disulfua (-S-S-), tương tác kỵ nước, liên kết ion giữa các gốc R: Sai đối với cấu trúc bậc 2; đây là các liên kết duy trì **cấu trúc bậc 3** (và tương tác không cộng hóa trị giữa các tiểu đơn vị trong **cấu trúc bậc 4**).\n- Liên kết peptid (-CO-NH-): Là liên kết cộng hóa trị duy trì **cấu trúc bậc 1** (và có mặt ở mọi protein), không phải lực tương tác đặc trưng tạo nên hình dạng xoắn/gấp bậc 2.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Liên kết hydro trong cấu trúc bậc 2 của protein được hình thành giữa những nhóm chức nào và cách nhau mấy acid amin?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4648,13 +4734,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 245,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 245 (Review K118 • Câu 22). Thí nghiệm của griff đã mô tả được hiện tượng chuyển thể.",
+      "q": "Câu 245 (Review K118 • Câu 22). Thí nghiệm của Frederick Griffith (1928) trên phế cầu khuẩn (Streptococcus pneumoniae) chủng S và chủng R đã phát hiện ra hiện tượng nào?",
       "options": [
-        "A. Hiện tượng biến nạp (chuyển thể – transformation).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hiện tượng biến nạp (chuyển thể - transformation)",
+        "B. Hiện tượng tải nạp qua thực khuẩn thể (transduction)",
+        "C. Hiện tượng tiếp hợp qua cầu nối giữa hai vi khuẩn (conjugation)",
+        "D. Chứng minh trực tiếp bằng enzym DNase rằng bản chất hóa học của gen là ADN"
       ],
       "correct_idx": 0,
-      "ans": "A. Hiện tượng biến nạp (chuyển thể – transformation).",
+      "ans": "A. Hiện tượng biến nạp (chuyển thể - transformation)",
       "hint": "Gợi ý: Theo giáo trình Sinh học & Di truyền ĐHYHN: Năm 1928, Frederick Griffith làm thí nghiệm với phế cầu khuẩn (Streptococcus pneumoniae) chủng S (có vỏ nhầy, gây độc) và chủng R (…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học & Di truyền ĐHYHN: Năm 1928, Frederick Griffith làm thí nghiệm với phế cầu khuẩn (Streptococcus pneumoniae) chủng S (có vỏ nhầy, gây độc) và chủng R (không vỏ, không gây độc) trên chuột. Khi tiêm hỗn hợp chủng R sống và chủng S đã bị đun chết cho chuột, chuột vẫn chết và trong máu chuột chết phân lập được vi khuẩn chủng S sống. Griffith kết luận đã có một 'nhân tố chuyển thể' truyền từ xác chủng S sang chủng R sống, biến R thành S có độc lực – gọi là **hiện tượng chuyển thể (biến nạp)**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Chứng minh bản chất chất gây chuyển thể là ADN: Không phải Griffith (ông chưa biết bản chất hóa học), mà là công trình của **Avery, MacLeod và McCarty (1944)** (dùng enzyme DNase phá hủy ADN thì mất hiện tượng chuyển thể).\n- Tải nạp (transduction): Là quá trình chuyển gen nhờ thực khuẩn thể (phage), không phải thí nghiệm của Griffith.\n- Tiếp hợp (conjugation): Là sự truyền vật chất di truyền trực tiếp qua cầu tiếp hợp giữa hai vi khuẩn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('griff' -> 'Griffith'): 'Thí nghiệm của Frederick Griffith (1928) trên phế cầu khuẩn đã phát hiện và mô tả hiện tượng nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4665,13 +4753,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 246,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 246 (Review K118 • Câu 23). Tiêm chúng S có độc vào gây chuột nhiễm và chết.",
+      "q": "Câu 246 (Review K118 • Câu 23). Trong thí nghiệm của Griffith, khi tiêm phế cầu khuẩn chủng S (có vỏ polysaccharid, còn sống) vào chuột sẽ xảy ra kết quả nào?",
       "options": [
-        "A. Chuột bị nhiễm khuẩn (viêm phổi / nhiễm khuẩn huyết) và chết.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chuột bị nhiễm khuẩn nặng và chết (phân lập được chủng S sống trong máu chuột)",
+        "B. Chuột vẫn sống khỏe mạnh vì chủng S không có độc lực",
+        "C. Chuột sống và trong máu chỉ phân lập được chủng R không vỏ",
+        "D. Chuột chỉ chết khi tiêm chủng S đã bị đun sôi giết chết bằng nhiệt"
       ],
       "correct_idx": 0,
-      "ans": "A. Chuột bị nhiễm khuẩn (viêm phổi / nhiễm khuẩn huyết) và chết.",
+      "ans": "A. Chuột bị nhiễm khuẩn nặng và chết (phân lập được chủng S sống trong máu chuột)",
       "hint": "Gợi ý: Theo giáo trình Sinh học & Di truyền ĐHYHN: Phế cầu khuẩn chủng S (Smooth – khuẩn lạc nhẵn) có lớp vỏ bao bọc bằng polysaccharid giúp vi khuẩn chống lại sự thực bào của hệ miễ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học & Di truyền ĐHYHN: Phế cầu khuẩn chủng S (Smooth – khuẩn lạc nhẵn) có lớp vỏ bao bọc bằng polysaccharid giúp vi khuẩn chống lại sự thực bào của hệ miễn dịch vật chủ, do đó có độc lực mạnh. Khi tiêm chủng S sống vào chuột, vi khuẩn nhân lên nhanh chóng gây nhiễm trùng nặng và làm chuột chết.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nĐối chiếu 3 lô thí nghiệm còn lại của Griffith để không nhầm lẫn:\n- Tiêm chủng R sống (Rough – không vỏ, không độc): Chuột sống.\n- Tiêm chủng S đã đun chết bằng nhiệt: Chuột sống (vi khuẩn đã chết, không thể nhân lên gây bệnh).\n- Tiêm hỗn hợp chủng R sống + chủng S đã đun chết: Một số/phần lớn chuột chết và phân lập được chủng S sống trong xác chuột (do hiện tượng chuyển thể).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('chúng S' -> 'chủng S'): 'Trong thí nghiệm của Griffith, khi tiêm phế cầu khuẩn chủng S sống có độc lực vào chuột sẽ xảy ra hiện tượng gì?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4682,13 +4772,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 247,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 247 (Review K118 • Câu 24). Đặc điểm nào sau đây đúng với vận chuyển chủ động",
+      "q": "Câu 247 (Review K118 • Câu 24). Đặc điểm nào sau đây ĐÚNG với hình thức vận chuyển chủ động (tích cực) qua màng tế bào?",
       "options": [
-        "A. Vận chuyển chất ngược chiều gradient nồng độ (từ thấp đến cao), tiêu tốn năng lượng (ATP trực tiếp hoặc gián tiếp từ gradient ion), cần protein màng đặc hiệu (bơm/vận tải viên) và có tính bão hòa.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Vận chuyển ngược chiều gradient nồng độ, tiêu tốn năng lượng (ATP trực tiếp/gián tiếp), cần protein mang đặc hiệu và có tính bão hòa",
+        "B. Vận chuyển xuôi chiều gradient nồng độ và không tiêu tốn năng lượng ATP",
+        "C. Khuếch tán trực tiếp qua lớp kép phospholipid không cần protein màng",
+        "D. Không có hiện tượng bão hòa và không bị ức chế bởi các chất độc chuyển hóa năng lượng"
       ],
       "correct_idx": 0,
-      "ans": "A. Vận chuyển chất ngược chiều gradient nồng độ (từ thấp đến cao), tiêu tốn năng lượng (ATP trực tiếp hoặc gián tiếp từ gradient ion), cần protein màng đặc hiệu (bơm/vận tải viên) và có tính bão hòa.",
+      "ans": "A. Vận chuyển ngược chiều gradient nồng độ, tiêu tốn năng lượng (ATP trực tiếp/gián tiếp), cần protein mang đặc hiệu và có tính bão hòa",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào), vận chuyển chủ động (tích cực) có 4 đặc điểm cốt lõi:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào), vận chuyển chủ động (tích cực) có 4 đặc điểm cốt lõi:\n1. Đi **ngược chiều gradient nồng độ** hoặc gradient điện hóa (từ nơi nồng độ thấp sang nơi nồng độ cao).\n2. **Cần tiêu tốn năng lượng** (vận chuyển chủ động nguyên phát dùng trực tiếp ATP như bơm Na+/K+-ATPase, Ca2+-ATPase, H+-ATPase; vận chuyển chủ động thứ phát dùng năng lượng dự trữ từ gradient ion như đồng vận chuyển Na+-glucose).\n3. **Bắt buộc có protein xuyên màng** làm chất mang/bơm đặc hiệu.\n4. Có tính chọn lọc cao, có hiện tượng **bão hòa** khi cơ chất thừa và bị ức chế bởi các chất ức chế chuyển hóa năng lượng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Xuôi chiều gradient nồng độ (từ cao xuống thấp), không tiêu tốn năng lượng ATP: Sai, đây là đặc điểm của **vận chuyển thụ động** (khuếch tán đơn thuần hoặc khuếch tán có trung gian/tăng cường).\n- Không cần protein màng (đi trực tiếp qua lớp kép lipid): Sai, đây là đặc điểm của **khuếch tán đơn thuần** (O2, CO2, chất tan trong lipid).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Những đặc điểm nào sau đây đúng với hình thức vận chuyển chủ động qua màng tế bào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4699,13 +4791,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 248,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 248 (Review K118 • Câu 25). pKC6H5NH2 = 9,42. Cho 100ml C6H5NH2 0.1M vào 50ml HCl 0,1M  pH = ?",
+      "q": "Câu 248 (Review K118 • Câu 25). Biết pKb(C6H5NH2) = 9,42. Trộn 100 mL dung dịch C6H5NH2 0,1 M với 50 mL dung dịch HCl 0,1 M. Giá trị pH của dung dịch thu được là:",
       "options": [
-        "A. pH = 4,58.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 4,58",
+        "B. 9,42",
+        "C. 7,00",
+        "D. 2,94"
       ],
       "correct_idx": 0,
-      "ans": "A. pH = 4,58.",
+      "ans": "A. 4,58",
       "hint": "Gợi ý: Tính toán chính xác theo giáo trình Hóa học ĐHYHN (bài Dung dịch đệm – pH):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTính toán chính xác theo giáo trình Hóa học ĐHYHN (bài Dung dịch đệm – pH):\n- Số mol anilin ban đầu: n(C6H5NH2) = 0,100 L × 0,1 M = 0,010 mol.\n- Số mol HCl: n(HCl) = 0,050 L × 0,1 M = 0,005 mol.\n- Phản ứng trung hòa: C6H5NH2 + HCl → C6H5NH3+Cl-.\n- Sau phản ứng, dung dịch chứa hỗn hợp base yếu và muối acid liên hợp (hệ đệm base):\n  + n(C6H5NH2 dư) = 0,010 - 0,005 = 0,005 mol.\n  + n(C6H5NH3+ tạo thành) = 0,005 mol.\n- Áp dụng phương trình Henderson-Hasselbalch cho hệ đệm base:\n  pOH = pKb + log([C6H5NH3+] / [C6H5NH2]) = 9,42 + log(0,005 / 0,005) = 9,42 + 0 = 9,42.\n- Suy ra: pH = 14 - pOH = 14 - 9,42 = **4,58**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Nhầm lẫn pKb thành pKa và lấy thẳng pH = 9,42: Sai hoàn toàn vì C6H5NH2 (anilin) là base yếu, giá trị 9,42 là pKb nên pKa của ion anilini (C6H5NH3+) = 14 - 9,42 = 4,58.\n- Nếu đề cho 100 mL C6H5NH2 0,1M + 100 mL HCl 0,1M (phản ứng vừa đủ): khi đó dung dịch chỉ còn muối C6H5NH3Cl nồng độ C = 0,05 M, phải tính pH dung dịch acid yếu theo công thức pH = 1/2(pKa - log C).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài: 'Biết pKb(C6H5NH2) = 9,42. Trộn 100 mL dung dịch C6H5NH2 0,1 M với 50 mL dung dịch HCl 0,1 M. Tính pH của dung dịch thu được.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4716,13 +4810,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 249,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 249 (Review K118 • Câu 26). Cho 0,245g acid benzoic vào 20g benzene thu được dung dịch có nhiệt độ đông đặc là 5,232. Biết nhiệt độ đông đặc của benzene là 5,478 và Kđ = 4,9. Tính độ tụ của acid benzoic trong benzene. (",
+      "q": "Câu 249 (Review K118 • Câu 26). Hòa tan 0,245 g acid benzoic (M = 122 g/mol) vào 20 g benzen thu được dung dịch có nhiệt độ đông đặc 5,232°C (benzen nguyên chất đông đặc ở 5,478°C; Kđ = 4,9 °C·kg/mol). Độ tụ (hệ số kết hợp n) của acid benzoic trong benzen bằng:",
       "options": [
-        "A. Độ tụ (hệ số kết hợp) n = 2 (acid benzoic dime hóa trong dung môi benzen).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. n = 2 (dime hóa trong dung môi không phân cực)",
+        "B. n = 0,5",
+        "C. n = 1 (không kết hợp cũng không phân ly)",
+        "D. n = 4"
       ],
       "correct_idx": 0,
-      "ans": "A. Độ tụ (hệ số kết hợp) n = 2 (acid benzoic dime hóa trong dung môi benzen).",
+      "ans": "A. n = 2 (dime hóa trong dung môi không phân cực)",
       "hint": "Gợi ý: Tính toán theo định luật Raoult về độ hạ điểm đông đặc (Hóa học đại cương ĐHYHN):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTính toán theo định luật Raoult về độ hạ điểm đông đặc (Hóa học đại cương ĐHYHN):\n- Độ hạ nhiệt độ đông đặc thực tế: Δt_tt = 5,478 - 5,232 = 0,246 °C.\n- Số mol lý thuyết của acid benzoic (M_lt = 122 g/mol): n_lt = 0,245 / 122 = 0,0020082 mol.\n- Nồng độ molan lý thuyết trong 20 g (= 0,020 kg) benzen: C_m(lt) = 0,0020082 / 0,020 = 0,10041 mol/kg.\n- Độ hạ nhiệt độ đông đặc lý thuyết: Δt_lt = Kđ × C_m(lt) = 4,9 × 0,10041 = 0,4920 °C.\n- Độ tụ (hệ số kết hợp phân tử) n = Δt_lt / Δt_tt = 0,4920 / 0,246 = **2,0**.\n(Cách 2: Tính khối lượng mol thực tế M_tt = (Kđ × m_ct) / (Δt_tt × m_dm(kg)) = (4,9 × 0,245) / (0,246 × 0,020) = 244,0 g/mol ⇒ n = M_tt / M_lt = 244 / 122 = **2**).\nÝ nghĩa hóa học: Trong dung môi không phân cực benzen, 2 phân tử acid benzoic liên kết với nhau qua 2 liên kết hydro liên phân tử tạo thành phân tử kép (dime).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Nếu lấy nhầm tỉ số ngược Δt_tt / Δt_lt = 0,5: Đó là hệ số Van't Hoff (i = 0,5 < 1, biểu thị sự liên hợp/tụ hợp làm giảm một nửa số tiểu phân), KHÔNG phải độ tụ n (n = 1/i = 2).\n- Khi dung môi là nước (phân cực), acid benzoic phân ly một phần thành ion nên i > 1 và Δt_tt > Δt_lt (không xảy ra dime hóa).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài: 'Hòa tan 0,245 g acid benzoic (C6H5COOH, M = 122 g/mol) vào 20 g benzen thu được dung dịch có nhiệt độ đông đặc 5,232°C. Biết nhiệt độ đông đặc của benzen nguyên chất là 5,478°C và hằng số nghiệm lạnh Kđ = 4,9 °C·kg/mol. Tính độ tụ (hệ số kết hợp n) của acid benzoic trong benzen.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4733,13 +4829,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 250,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 250 (Review K118 • Câu 27). Dạng cấu trúc butan nào là bền nhất?(syn, cis(trans), chồng lấp…",
+      "q": "Câu 250 (Review K118 • Câu 27). Khi quay quanh trục liên kết C2–C3 của phân tử n-butan (C4H10), cấu dạng nào sau đây bền vững nhất?",
       "options": [
-        "A. Cấu dạng Anti (cấu dạng đối / xen kẽ đối – anti-staggered).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Cấu dạng Anti (xen kẽ đối, góc nhị diện 180°)",
+        "B. Cấu dạng Syn (che khuất hoàn toàn, góc nhị diện 0°)",
+        "C. Đồng phân hình học Cis",
+        "D. Đồng phân hình học Trans"
       ],
       "correct_idx": 0,
-      "ans": "A. Cấu dạng Anti (cấu dạng đối / xen kẽ đối – anti-staggered).",
+      "ans": "A. Cấu dạng Anti (xen kẽ đối, góc nhị diện 180°)",
       "hint": "Gợi ý: Theo giáo trình Hóa học hữu cơ ĐHYHN (bài Đồng phân cấu dạng của ankan): Khi quay quanh liên kết đơn C2-C3 của n-butan, hai nhóm thế cồng kềnh -CH3 tương tác đẩy không gian vớ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học hữu cơ ĐHYHN (bài Đồng phân cấu dạng của ankan): Khi quay quanh liên kết đơn C2-C3 của n-butan, hai nhóm thế cồng kềnh -CH3 tương tác đẩy không gian với nhau. Ở cấu dạng **Anti (xen kẽ đối)**, góc nhị diện giữa hai nhóm -CH3 là 180° (xa nhau nhất), lực đẩy không gian nhỏ nhất nên năng lượng thế thấp nhất và **bền vững nhất**.\nThứ tự độ bền giảm dần: Anti (180°) > Gauche/xen kẽ lệch (60°) > Che khuất một phần (120°) > Syn/che khuất hoàn toàn (0°).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Syn (chồng lấp / che khuất hoàn toàn, góc 0°): Sai, đây là cấu dạng KÉM BỀN NHẤT vì hai nhóm -CH3 chồng lấp sát nhau gây sức căng đẩy không gian cực đại.\n- Cis / Trans: Sai, vì cis-trans là danh pháp của **đồng phân hình học** (ở anken có nối đôi C=C hoặc cycloalkan), không dùng cho cấu dạng quay tự do của ankan mạch hở n-butan.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Trong các cấu dạng của n-butan (C4H10) khi quay quanh trục liên kết C2-C3, cấu dạng nào bền vững nhất?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4750,13 +4848,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 251,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 251 (Review K118 • Câu 28). Dùng trong điện ly protein dung  3<pH<10",
+      "q": "Câu 251 (Review K118 • Câu 28). Trong kỹ thuật điện di và khảo sát tính điện ly của protein (trong khoảng pH an toàn 3 < pH < 10 để tránh biến tính), nhận định nào sau đây ĐÚNG?",
       "options": [
-        "A. Trong kỹ thuật điện di/nghiên cứu tính điện ly của protein, sử dụng dung dịch đệm phù hợp với khoảng pH cần khảo sát (ví dụ đệm đa chức/vạn năng như đệm citrat-phosphat-borat bao phủ rộng pH 3–10, hoặc đệm Veronal p…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Dùng hệ đệm thích hợp (như đệm Veronal pH 8,6 hoặc đệm đa chức pH 3–10); khi pH > pHi protein tích điện âm và di chuyển về cực dương (anod)",
+        "B. Khi pH > pHi, protein tích điện dương và di chuyển về cực âm (catod)",
+        "C. Khi pH = pHi, protein di chuyển nhanh nhất về cực dương",
+        "D. Phải tiến hành điện di ở pH < 2 hoặc pH > 12 để protein không bị biến tính"
       ],
       "correct_idx": 0,
-      "ans": "A. Trong kỹ thuật điện di/nghiên cứu tính điện ly của protein, sử dụng dung dịch đệm phù hợp với khoảng pH cần khảo sát (ví dụ đệm đa chức/vạn năng như đệm citrat-phosphat-borat bao phủ rộng pH 3–10, hoặc đệm Veronal pH 8,6 trong điện di protein huyết thanh để giữ protein ổn định trong vùng 3 < pH < 10 không bị biến tính).",
+      "ans": "A. Dùng hệ đệm thích hợp (như đệm Veronal pH 8,6 hoặc đệm đa chức pH 3–10); khi pH > pHi protein tích điện âm và di chuyển về cực dương (anod)",
       "hint": "Gợi ý: Theo giáo trình Hóa học & Hóa sinh ĐHYHN:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học & Hóa sinh ĐHYHN:\n- Protein là chất điện ly lưỡng tính có điểm đẳng điện pHi. Trong điện di protein (ví dụ điện di protein huyết thanh trên đệm Veronal pH = 8,6), người ta duy trì pH dung dịch trong vùng an toàn (khoảng 3 < pH < 10) để tránh biến tính protein bởi acid quá mạnh (pH < 3) hay kiềm quá mạnh (pH > 10).\n- Ở pH > pHi (như pH = 8,6 đối với đa số protein huyết thanh có pHi khoảng 4,7–7,0), protein tích điện âm (anion) và di chuyển về cực dương (anod); ngược lại khi pH < pHi, protein tích điện dương (cation) và di chuyển về cực âm (catod); tại pH = pHi, protein trung hòa điện, đứng yên và dễ kết tủa nhất.\n- Để tạo dải pH rộng 3–10 trong phòng thí nghiệm dùng hệ đệm hỗn hợp (đệm vạn năng Britton-Robinson hoặc citrat-phosphat-borat).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Nếu câu hỏi gốc ở bài tập trắc nghiệm cho sẵn pH và pHi (ví dụ: 'Hạt keo protein/gelatin có pHi = 4,7 đặt vào đệm pH = 7 hoặc pH = 8 thì di chuyển về cực nào?'): Vì pH > pHi nên hạt keo tích điện ÂM và di chuyển về **cực dương (anod)**.\n- Nếu pH < pHi (ví dụ đặt vào môi trường pH = 2) thì protein tích điện DƯƠNG và di chuyển về **cực âm (catod)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ghi chép thiếu vế đầu của sinh viên ('Dùng trong điện ly protein dung 3<pH<10'): 'Hệ đệm/dung dịch nào được dùng để điều chỉnh và duy trì pH trong khoảng rộng 3 < pH < 10 (hoặc dùng trong điện di/điện ly protein)?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4767,13 +4867,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 252,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 252 (Review K118 • Câu 29). Phản ứng sinh hóa pH=8 thì dùng hệ đệm bicarbonate có pH =..",
+      "q": "Câu 252 (Review K118 • Câu 29). Một phản ứng sinh hóa cần tiến hành ổn định ở pH = 8,0. Nhận định nào sau đây ĐÚNG về việc lựa chọn hệ đệm (biết pKa1 của hệ bicarbonat H2CO3/HCO3- ≈ 6,1–6,35)?",
       "options": [
-        "A. KHÔNG nên dùng hệ đệm bicarbonat cho pH = 8 vì pKa1(H2CO3) ≈ 6,1–6,35 (vùng đệm hiệu quả chỉ trong khoảng pKa ± 1, tức 5,1–7,35). Để đệm ở pH = 8 cần chọn hệ đệm có pKa gần 8 như đệm Tris (pKa ≈ 8,1), đệm Veronal (p…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Không nên dùng hệ đệm bicarbonat vì pH = 8 nằm ngoài vùng đệm hiệu quả (pKa ± 1); cần chọn hệ đệm có pKa gần 8 như Tris (pKa ≈ 8,1) hoặc Veronal (pKa ≈ 8,0)",
+        "B. Hệ đệm bicarbonat hoạt động tối ưu nhất tại pH = 8,0 vì pH cách xa pKa càng tốt",
+        "C. Hệ đệm acetat (pKa = 4,76) có năng lực đệm mạnh nhất ở pH = 8,0",
+        "D. Một hệ đệm bất kỳ đều có năng lực đệm như nhau ở mọi giá trị pH từ 1 đến 14"
       ],
       "correct_idx": 0,
-      "ans": "A. KHÔNG nên dùng hệ đệm bicarbonat cho pH = 8 vì pKa1(H2CO3) ≈ 6,1–6,35 (vùng đệm hiệu quả chỉ trong khoảng pKa ± 1, tức 5,1–7,35). Để đệm ở pH = 8 cần chọn hệ đệm có pKa gần 8 như đệm Tris (pKa ≈ 8,1), đệm Veronal (pKa ≈ 8,0) hoặc cận trên đệm phosphat (pKa2 ≈ 7,2).",
+      "ans": "A. Không nên dùng hệ đệm bicarbonat vì pH = 8 nằm ngoài vùng đệm hiệu quả (pKa ± 1); cần chọn hệ đệm có pKa gần 8 như Tris (pKa ≈ 8,1) hoặc Veronal (pKa ≈ 8,0)",
       "hint": "Gợi ý: Theo giáo trình Hóa học ĐHYHN (bài Dung dịch đệm): Một hệ đệm hoạt động có năng lực đệm tốt nhất trong vùng **pH = pKa ± 1** (khi tỉ lệ nồng độ [Base liên hợp]/[Acid] nằm tron…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học ĐHYHN (bài Dung dịch đệm): Một hệ đệm hoạt động có năng lực đệm tốt nhất trong vùng **pH = pKa ± 1** (khi tỉ lệ nồng độ [Base liên hợp]/[Acid] nằm trong khoảng 0,1 đến 10).\n- Hệ đệm bicarbonat (H2CO3 / HCO3-) có pKa1 = 6,1 (ở 37°C, hoặc 6,35 ở 25°C) nên vùng đệm tối ưu là từ 5,1 đến 7,1 (tối đa 7,35). Ở pH = 8, tỉ lệ [HCO3-]/[H2CO3] lên tới ~80:1 nên khả năng trung hòa kiềm thêm vào gần như bằng 0.\n- Vì vậy, với phản ứng sinh hóa ở pH = 8, phải chọn hệ đệm có pKa nằm trong khoảng 7,0–9,0 (tốt nhất sát 8,0 như Tris pKa = 8,1 hoặc Veronal pKa = 8,0).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Khi nào chọn hệ đệm bicarbonat? Khi hệ phản ứng ở gần pH 6,1–7,4 (trong cơ thể sống, hệ đệm bicarbonat là hệ đệm chủ yếu nhất của huyết tương ở pH = 7,4 nhờ cơ chế hệ đệm mở liên tục thải CO2 qua phổi và tái hấp thu HCO3- qua thận).\n- Nếu câu hỏi gốc hỏi hệ đệm phosphat (H2PO4-/HPO4^2-, pKa2 = 7,2): vùng đệm là 6,2–8,2 nên CÓ THỂ dùng được ở pH = 8 (dù sát biên trên).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ghi chép thiếu vế của sinh viên ('Phản ứng sinh hóa pH=8 thì dùng hệ đệm bicarbonate có pH =..'): 'Một phản ứng sinh hóa cần tiến hành ở pH = 8. Đánh giá việc sử dụng hệ đệm bicarbonat (H2CO3/HCO3-) và nguyên tắc chọn hệ đệm phù hợp.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4784,13 +4886,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 253,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 253 (Review K118 • Câu 30). Trẻ con 3 tháng tuổi sẽ tổng hợp Hb nào? (A1, A2, C, E F chọn tổ hợp)",
+      "q": "Câu 253 (Review K118 • Câu 30). Ở trẻ em 3 tháng tuổi khỏe mạnh bình thường, cơ thể tổng hợp tổ hợp những loại Hemoglobin nào sau đây?",
       "options": [
-        "A. HbA1, HbA2 và HbF (tổ hợp A1, A2, F).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. HbA1, HbA2 và HbF",
+        "B. HbA1, HbC và HbE",
+        "C. Chỉ tổng hợp duy nhất HbF, chưa tổng hợp HbA1",
+        "D. HbA1, HbS và HbF"
       ],
       "correct_idx": 0,
-      "ans": "A. HbA1, HbA2 và HbF (tổ hợp A1, A2, F).",
+      "ans": "A. HbA1, HbA2 và HbF",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học Hemoglobin): Người bình thường sau khi sinh tổng hợp 3 loại Hemoglobin sinh lý:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học Hemoglobin): Người bình thường sau khi sinh tổng hợp 3 loại Hemoglobin sinh lý:\n- **HbA1 (α2β2)**: bắt đầu tăng mạnh sau sinh, đến 6 tháng chiếm ưu thế và ở người lớn chiếm ~96–98%.\n- **HbA2 (α2δ2)**: chiếm tỷ lệ nhỏ (~2–3% ở người lớn).\n- **HbF (α2γ2 – hemoglobin bào thai)**: chiếm ưu thế lúc mới sinh (~70–80%), giảm dần trong năm đầu đời; ở trẻ **3 tháng tuổi**, trẻ vẫn đang tổng hợp đáng kể HbF song song với HbA1 và HbA2 (đến 1 tuổi thì tỷ lệ ổn định như người trưởng thành với HbF < 1%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- HbC (α2β2^6Lys – thay Glu số 6 chuỗi beta bằng Lys) và HbE (α2β2^26Lys – thay Glu số 26 chuỗi beta bằng Lys): Sai, đây là các **Hemoglobin bệnh lý** do đột biến gen chuỗi beta-globin (tương tự HbS trong bệnh hồng cầu liềm), không xuất hiện ở trẻ khỏe mạnh bình thường.\n- Nếu đề hỏi 'Loại Hb nào chiếm ưu thế nhất ở trẻ sơ sinh?' -> chọn HbF; 'ở người trưởng thành?' -> chọn HbA1.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Ở trẻ em 3 tháng tuổi khỏe mạnh, cơ thể tổng hợp những loại Hemoglobin nào? (Chọn tổ hợp từ A1, A2, C, E, F).'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4801,13 +4905,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 254,
       "part": "Phần IV",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 254 (Review K118 • Câu 31). Chất nào có cả trong đường phân, tân tạo đường và thoái hóa glycogen? (G6P)",
+      "q": "Câu 254 (Review K118 • Câu 31). Chất chuyển hóa trung gian nào đóng vai trò ngã tư có mặt trong CẢ BA con đường: đường phân, tân tạo đường và thoái hóa glycogen?",
       "options": [
-        "A. Glucose-6-phosphate (G6P).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Glucose-6-phosphate (G6P)",
+        "B. Glucose-1-phosphate (G1P)",
+        "C. Fructose-1,6-bisphosphate (F1,6BP)",
+        "D. Pyruvat"
       ],
       "correct_idx": 0,
-      "ans": "A. Glucose-6-phosphate (G6P).",
+      "ans": "A. Glucose-6-phosphate (G6P)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate), **Glucose-6-phosphate (G6P)** là chất trung gian ngã tư kết nối tất cả các con đường chuyển hóa glucid chính:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate), **Glucose-6-phosphate (G6P)** là chất trung gian ngã tư kết nối tất cả các con đường chuyển hóa glucid chính:\n1. **Đường phân**: Glucose → **G6P** → F6P → ... → Pyruvat.\n2. **Tân tạo đường**: Pyruvat/Lactat/Glycerol → ... → F6P → **G6P** → Glucose tự do (ở gan nhờ G6Pase).\n3. **Thoái hóa glycogen**: Glycogen → G1P → **G6P** (nhờ phosphoglucomutase, sau đó đi vào đường phân ở cơ hoặc tạo glucose tự do ở gan).\nNgoài ra, G6P còn là điểm khởi đầu của con đường Pentose phosphate và tổng hợp glycogen.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Glucose-1-phosphate (G1P): Sai, chỉ xuất hiện trong tổng hợp và thoái hóa glycogen (không nằm trên trục chính của đường phân hay tân tạo đường).\n- Fructose-1,6-bisphosphate (F1,6BP) hoặc Pyruvat: Sai, có trong đường phân và tân tạo đường nhưng không phải sản phẩm trực tiếp của thoái hóa glycogen.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Chất chuyển hóa trung gian nào có mặt trong cả ba con đường: đường phân, tân tạo đường và thoái hóa glycogen?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4818,13 +4924,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 255,
       "part": "Phần IV",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 255 (Review K118 • Câu 32). Các bước làm tiêu bản NST (5 bước – sắp xếp theo thứ tự)",
+      "q": "Câu 255 (Review K118 • Câu 32). Thứ tự đúng của 5 bước làm tiêu bản nhiễm sắc thể gián tiếp từ tế bào lympho máu ngoại vi là:",
       "options": [
-        "A. Thứ tự 5 bước chuẩn: (1) Nuôi cấy tế bào (kích thích phân chia bằng PHA) → (2) Xử lý Colchicin (chặn phân bào ở kỳ giữa) → (3) Xử lý nhược trương (KCl 0,075M) → (4) Cố định tế bào (dung dịch Carnoy) → (5) Dàn tiêu b…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nuôi cấy tế bào (có PHA) → Xử lý Colchicin → Xử lý nhược trương (KCl 0,075M) → Cố định (Carnoy) → Dàn tiêu bản, nhuộm và quan sát",
+        "B. Nuôi cấy tế bào → Cố định (Carnoy) → Xử lý nhược trương → Xử lý Colchicin → Dàn tiêu bản và nhuộm",
+        "C. Xử lý Colchicin → Cố định (Carnoy) → Nuôi cấy tế bào → Xử lý nhược trương → Dàn tiêu bản",
+        "D. Xử lý nhược trương → Nuôi cấy tế bào → Xử lý Colchicin → Dàn tiêu bản → Cố định"
       ],
       "correct_idx": 0,
-      "ans": "A. Thứ tự 5 bước chuẩn: (1) Nuôi cấy tế bào (kích thích phân chia bằng PHA) → (2) Xử lý Colchicin (chặn phân bào ở kỳ giữa) → (3) Xử lý nhược trương (KCl 0,075M) → (4) Cố định tế bào (dung dịch Carnoy) → (5) Dàn tiêu bản (nhỏ lên lam kính), nhuộm màu và quan sát.",
+      "ans": "A. Nuôi cấy tế bào (có PHA) → Xử lý Colchicin → Xử lý nhược trương (KCl 0,075M) → Cố định (Carnoy) → Dàn tiêu bản, nhuộm và quan sát",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học ĐHYHN (bài Phương pháp nghiên cứu Di truyền tế bào), quy trình 5 bước làm tiêu bản NST từ máu ngoại vi gồm:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học ĐHYHN (bài Phương pháp nghiên cứu Di truyền tế bào), quy trình 5 bước làm tiêu bản NST từ máu ngoại vi gồm:\n1. **Nuôi cấy tế bào**: Lấy máu tĩnh mạch chống đông heparin, nuôi cấy tế bào lympho trong môi trường có chất kích thích phân bào PHA (phytohemagglutinin) ở 37°C trong 72 giờ.\n2. **Dừng phân bào bằng Colchicin**: Thêm colchicin để phá hủy thoi vô sắc, giữ nhiều tế bào dừng lại ở kỳ giữa (lúc NST co xoắn cực đại, rõ hình thái nhất).\n3. **Xử lý nhược trương**: Dùng dung dịch KCl 0,075M làm tế bào hút nước trương phồng, giúp các NST tách rời nhau khi dàn tiêu bản.\n4. **Cố định tế bào**: Dùng dung dịch Carnoy (methanol : acid acetic = 3:1) để cố định hình thái NST và rửa sạch tạp chất.\n5. **Dàn tiêu bản (nhỏ giọt lên lam kính), nhuộm màu (Giemsa / nhuộm băng G) và soi dưới kính hiển vi** để chụp ảnh, lập karyotype.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Nếu làm tiêu bản NST **trực tiếp** (từ mô có sẵn tế bào đang phân chia mạnh như tế bào tủy xương, tế bào tua rau): Bỏ qua bước 1 (nuôi cấy kích thích bằng PHA), tiến hành ngay từ bước xử lý colchicin → nhược trương → cố định → dàn và nhuộm.\n- Đảo thứ tự bước nhược trương và cố định (cố định trước nhược trương): Sai, vì nếu cố định màng trước thì tế bào không thể trương vỡ trong dung dịch nhược trương và NST sẽ dính chụm không đọc được.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Trình bày và sắp xếp đúng thứ tự 5 bước làm tiêu bản nhiễm sắc thể (phương pháp gián tiếp nuôi cấy tế bào lympho máu ngoại vi).'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4835,13 +4943,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 256,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 256 (Review K118 • Câu 33). Tiền chất của phosphotidycholin?",
+      "q": "Câu 256 (Review K118 • Câu 33). Tiền chất trực tiếp tổng hợp nên Phosphatidylcholin (Lecithin) theo con đường tổng hợp mới hoặc methyl hóa tại gan là:",
       "options": [
-        "A. Acid phosphatidic / 1,2-Diacylglycerol (DAG) kết hợp với CDP-cholin (con đường tổng hợp mới Kennedy), hoặc Phosphatidylethanolamin (Cephalin) qua phản ứng methyl hóa ở gan.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Acid phosphatidic / 1,2-Diacylglycerol (kết hợp CDP-cholin) hoặc Phosphatidylethanolamin (Cephalin)",
+        "B. Sphingosin và Ceramid",
+        "C. Cholesterol và Acid mật",
+        "D. Acetyl-CoA và Thể ceton"
       ],
       "correct_idx": 0,
-      "ans": "A. Acid phosphatidic / 1,2-Diacylglycerol (DAG) kết hợp với CDP-cholin (con đường tổng hợp mới Kennedy), hoặc Phosphatidylethanolamin (Cephalin) qua phản ứng methyl hóa ở gan.",
+      "ans": "A. Acid phosphatidic / 1,2-Diacylglycerol (kết hợp CDP-cholin) hoặc Phosphatidylethanolamin (Cephalin)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid – Tổng hợp Glycerophospholipid), Phosphatidylcholin (Lecithin) được tổng hợp theo hai con đường:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid – Tổng hợp Glycerophospholipid), Phosphatidylcholin (Lecithin) được tổng hợp theo hai con đường:\n1. **Con đường tổng hợp mới (chủ yếu)**: Tiền chất chung của các glycerophospholipid là **Acid phosphatidic** → khử nhóm phosphat tạo **1,2-Diacylglycerol (DAG)**; sau đó DAG phản ứng với **CDP-cholin** (cholin hoạt hóa) để tạo Phosphatidylcholin.\n2. **Con đường methyl hóa (xảy ra chủ yếu ở gan)**: **Phosphatidylethanolamin (Cephalin)** nhận lần lượt 3 nhóm methyl (-CH3) từ chất cho methyl là S-adenosylmethionin (SAM) để tạo thành Phosphatidylcholin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Sphingosin / Ceramid: Sai, là tiền chất tổng hợp **Sphingophospholipid** (như Sphingomyelin) và Glycolipid, không phải tiền chất của Phosphatidylcholin.\n- Tùy bộ đáp án trắc nghiệm của đề bài: nếu đáp án có 'Acid phosphatidic' (hoặc '1,2-Diacylglycerol + CDP-cholin') hay 'Phosphatidylethanolamin (Cephalin)' đều là tiền chất trực tiếp đúng theo từng con đường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('phosphotidycholin' -> 'phosphatidylcholin'): 'Tiền chất tổng hợp nên Phosphatidylcholin (Lecithin) là chất nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4852,13 +4962,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 257,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 257 (Review K118 • Câu 34). Bơm Ca2+ ATPase trên màng lưới nội sinh chất nhẵn? (bơm vào LNSCN cơ duỗi)",
+      "q": "Câu 257 (Review K118 • Câu 34). Hoạt động của bơm Ca2+-ATPase (SERCA) trên màng lưới nội sinh chất nhẵn của tế bào cơ có tác dụng nào sau đây?",
       "options": [
-        "A. Bơm Ca2+-ATPase bơm ion Ca2+ từ bào tương VÀO trong lòng lưới nội sinh chất nhẵn (tiêu tốn ATP) làm giảm nồng độ Ca2+ bào tương → gây DUỖI CƠ.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn (tiêu tốn ATP), làm giảm Ca2+ bào tương → gây DUỖI CƠ",
+        "B. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn → gây CO CƠ",
+        "C. Giải phóng thụ động Ca2+ từ lòng lưới nội sinh chất nhẵn ra bào tương → gây DUỖI CƠ",
+        "D. Bơm chủ động Ca2+ từ lòng lưới nội sinh chất nhẵn ra bào tương không tiêu tốn ATP"
       ],
       "correct_idx": 0,
-      "ans": "A. Bơm Ca2+-ATPase bơm ion Ca2+ từ bào tương VÀO trong lòng lưới nội sinh chất nhẵn (tiêu tốn ATP) làm giảm nồng độ Ca2+ bào tương → gây DUỖI CƠ.",
+      "ans": "A. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn (tiêu tốn ATP), làm giảm Ca2+ bào tương → gây DUỖI CƠ",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào – Vận chuyển chủ động nguyên phát): Trên màng lưới nội sinh chất nhẵn của tế bào cơ (lưới cơ tươ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng tế bào – Vận chuyển chủ động nguyên phát): Trên màng lưới nội sinh chất nhẵn của tế bào cơ (lưới cơ tương – SR) có bơm **Ca2+-ATPase (SERCA)**. Bơm này sử dụng năng lượng từ thủy phân ATP để bơm chủ động ion Ca2+ ngược chiều gradient nồng độ từ bào tương trở vào khoang dự trữ của lưới nội sinh chất nhẵn. Khi nồng độ Ca2+ tự do trong bào tương giảm xuống mức thấp, Ca2+ tách khỏi troponin C, làm tropomyosin che lại vị trí gắn myosin trên sợi actin → sợi cơ ngừng trượt và **cơ duỗi ra**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- 'Bơm Ca2+ vào lòng lưới nội sinh chất nhẵn thì cơ CO': Sai hoàn toàn về sinh lý cơ.\n- 'Giải phóng Ca2+ từ lòng lưới nội sinh chất nhẵn ra bào tương': Quá trình này diễn ra qua kênh giải phóng Ca2+ (thụ thể ryanodin, vận chuyển thụ động xuôi gradient) khi có điện thế hoạt động, làm tăng Ca2+ bào tương → gây **CO CƠ** (không phải do bơm Ca2+-ATPase bơm ra).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Hoạt động của bơm Ca2+-ATPase trên màng lưới nội sinh chất nhẵn (lưới cơ tương) liên quan như thế nào đến sự co và duỗi cơ?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4869,13 +4981,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 258,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 258 (Review K118 • Câu 35). Cho nồng độ ure trong máu là xM, nồng độ ure trong nước tiểu là yM. Tính năng lượng tự do vận chuyển 1 mol ure từ máu vào nước tiểu.",
+      "q": "Câu 258 (Review K118 • Câu 35). Cho nồng độ ure trong máu là x (mol/L) và trong nước tiểu là y (mol/L). Công thức tính biến thiên năng lượng tự do (ΔG) khi vận chuyển 1 mol ure từ máu vào nước tiểu ở nhiệt độ tuyệt đối T là:",
       "options": [
-        "A. ΔG = R · T · ln(y / x) = 2,303 · R · T · log(y / x).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔG = R · T · ln(y / x) = 2,303 · R · T · log(y / x)",
+        "B. ΔG = R · T · ln(x / y)",
+        "C. ΔG = R · T · log(y / x)",
+        "D. ΔG = -R · T · ln(y / x)"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔG = R · T · ln(y / x) = 2,303 · R · T · log(y / x).",
+      "ans": "A. ΔG = R · T · ln(y / x) = 2,303 · R · T · log(y / x)",
       "hint": "Gợi ý: Theo giáo trình Hóa học đại cương ĐHYHN (bài Nhiệt động học – Ứng dụng trong sinh học): Năng lượng tự do cần thiết để vận chuyển n mol chất tan không mang điện tích từ dung dị…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học đại cương ĐHYHN (bài Nhiệt động học – Ứng dụng trong sinh học): Năng lượng tự do cần thiết để vận chuyển n mol chất tan không mang điện tích từ dung dịch có nồng độ C1 sang dung dịch có nồng độ C2 ở nhiệt độ T (K) được tính bằng công thức:\nΔG = n · R · T · ln(C2 / C1).\nVới bài toán vận chuyển n = 1 mol ure từ máu (C1 = x M) sang nước tiểu (C2 = y M), ta có:\n**ΔG = R · T · ln(y / x)** (với R = 1,987 cal/(mol·K) hoặc 8,314 J/(mol·K); ở thân nhiệt 37°C thì T = 310 K).\nVí dụ áp dụng số liệu kinh điển của đề thi ĐHYHN (x = 0,005 M; y = 0,333 M; T = 310 K): ΔG = 1,987 × 310 × ln(0,333 / 0,005) ≈ **+2586,3 cal/mol** (≈ +10,82 kJ/mol). Vì y > x nên ΔG > 0, chứng tỏ quá trình vận chuyển ure từ máu vào nước tiểu đi ngược gradient nồng độ và cần tiêu tốn năng lượng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- ΔG = R · T · ln(x / y): Sai dấu, vì công thức luôn lấy tỉ số nồng độ trạng thái CUỐI (nước tiểu, y) chia cho trạng thái ĐẦU (máu, x).\n- Nếu đề hỏi vận chuyển **0,1 mol** ure (như đề thi thử ĐHYHN/HĐH Nghệ An với x = 0,005 M và y = 0,333 M): phải nhân thêm n = 0,1 → ΔG = 0,1 × 2586,3 = **258,63 cal**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa đề bài: 'Cho nồng độ ure trong máu là x (mol/L) và nồng độ ure trong nước tiểu là y (mol/L). Viết công thức tính biến thiên năng lượng tự do Gibbs (ΔG) khi vận chuyển 1 mol ure từ máu vào nước tiểu ở nhiệt độ tuyệt đối T.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4886,13 +5000,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 259,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 259 (Review K118 • Câu 36). Bơm Na+/ K+ ( bơm 3 Na ra ngoài và 2 K+ vào trong)",
+      "q": "Câu 259 (Review K118 • Câu 36). Cơ chế vận chuyển và tỉ lệ ion của bơm Na+/K+-ATPase trên màng sinh chất trong mỗi chu kỳ thủy phân 1 phân tử ATP là:",
       "options": [
-        "A. Bơm Na+/K+-ATPase vận chuyển chủ động nguyên phát (dùng 1 ATP) để bơm 3 ion Na+ từ trong tế bào ra ngoài màng và đưa 2 ion K+ từ ngoài vào trong tế bào.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bơm chủ động 3 ion Na+ từ trong tế bào ra ngoài và đưa 2 ion K+ từ ngoài vào trong tế bào",
+        "B. Bơm chủ động 3 ion K+ từ trong tế bào ra ngoài và đưa 2 ion Na+ từ ngoài vào trong tế bào",
+        "C. Bơm chủ động 2 ion Na+ ra ngoài và đưa 3 ion K+ vào trong tế bào",
+        "D. Vận chuyển thụ động 3 ion Na+ vào trong và 2 ion K+ ra ngoài không cần ATP"
       ],
       "correct_idx": 0,
-      "ans": "A. Bơm Na+/K+-ATPase vận chuyển chủ động nguyên phát (dùng 1 ATP) để bơm 3 ion Na+ từ trong tế bào ra ngoài màng và đưa 2 ion K+ từ ngoài vào trong tế bào.",
+      "ans": "A. Bơm chủ động 3 ion Na+ từ trong tế bào ra ngoài và đưa 2 ion K+ từ ngoài vào trong tế bào",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng): Bơm Na+/K+-ATPase là protein xuyên màng thực hiện vận chuyển chủ động nguyên phát (ngược chiều gradie…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (bài Vận chuyển vật chất qua màng): Bơm Na+/K+-ATPase là protein xuyên màng thực hiện vận chuyển chủ động nguyên phát (ngược chiều gradient nồng độ vì dịch ngoại bào giàu Na+, dịch nội bào giàu K+). Trong mỗi chu kỳ thủy phân 1 phân tử ATP, bơm đẩy **3 ion Na+ ra ngoài tế bào** và thu **2 ion K+ vào trong tế bào**. Do sự chênh lệch 1 điện tích dương đẩy ra ngoài, bơm có tính sinh điện (góp phần duy trì điện thế nghỉ âm ở mặt trong màng tế bào) và giúp kiểm soát áp suất thẩm thấu, ngăn tế bào bị trương vỡ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- 'Bơm 3 ion K+ ra ngoài và 2 ion Na+ vào trong' hoặc '2 Na+ ra ngoài, 3 K+ vào trong': Sai chiều và sai tỉ lệ (rất hay gặp làm phương án bẫy trong đề thi S1.2).\n- Chú ý nhớ nhanh: Nội bào giàu K+, ngoại bào giàu Na+, bơm đi NGƯỢC gradient nên phải đẩy Na+ ra (3 Na+ ra) và kéo K+ vào (2 K+ vào).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Trình bày cơ chế hoạt động và tỉ lệ ion vận chuyển của bơm Na+/K+-ATPase trên màng tế bào.'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4903,13 +5019,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 260,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 260 (Review K118 • Câu 37). Trong hồng cầu, sản phẩm của quá trình đường phân là gì?(lactat, anilin, pyruvate, oxaloacetic)",
+      "q": "Câu 260 (Review K118 • Câu 37). Trong tế bào hồng cầu trưởng thành, sản phẩm cuối cùng của quá trình đường phân là chất nào sau đây?",
       "options": [
-        "A. Lactat.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Lactat",
+        "B. Pyruvat",
+        "C. Oxaloacetat",
+        "D. Anilin"
       ],
       "correct_idx": 0,
-      "ans": "A. Lactat.",
+      "ans": "A. Lactat",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate): Tế bào hồng cầu trưởng thành **không có nhân và không có ty thể**, do đó không thể thực hiện chu trình Krebs và c…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Carbohydrate): Tế bào hồng cầu trưởng thành **không có nhân và không có ty thể**, do đó không thể thực hiện chu trình Krebs và chuỗi hô hấp tế bào. Quá trình đường phân ở hồng cầu luôn đi theo con đường **yếm khí**: Glucose → 2 Pyruvat → **2 Lactat** (nhờ enzyme Lactate dehydrogenase sử dụng NADH+H+ tạo ra ở bước GAPDH để tái sinh NAD+, giúp đường phân tiếp tục hoạt động liên tục và thu được 2 ATP/1 phân tử glucose).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Pyruvat: Sai đối với hồng cầu; chỉ đúng là sản phẩm cuối của đường phân trong điều kiện **hiếu khí** ở các tế bào **có ty thể** (sau đó pyruvat vào ty thể khử carboxyl oxy hóa thành Acetyl-CoA).\n- Oxaloacetat: Sai, là chất trung gian của chu trình Krebs và con đường tân tạo đường.\n- Anilin: Sai, là amin thơm (C6H5NH2), không liên quan đến đường phân.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Trong tế bào hồng cầu trưởng thành, sản phẩm cuối cùng của quá trình đường phân là chất nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4920,13 +5038,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 261,
       "part": "Phần IV",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 261 (Review K118 • Câu 38). Từ 2 điện tử của NADHH+ vận chuyển trong chuỗi chuyền e thì bơm được mấy H+? (8, 10, 6, 12 )",
+      "q": "Câu 261 (Review K118 • Câu 38). Khi 2 điện tử từ NADH+H+ được vận chuyển qua chuỗi chuyền điện tử ở màng trong ty thể đến O2 thì có bao nhiêu proton H+ được bơm ra khoảng gian màng?",
       "options": [
-        "A. 10 H+ (4 H+ ở phức hợp I + 4 H+ ở phức hợp III + 2 H+ ở phức hợp IV).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 10 H+",
+        "B. 6 H+",
+        "C. 8 H+",
+        "D. 12 H+"
       ],
       "correct_idx": 0,
-      "ans": "A. 10 H+ (4 H+ ở phức hợp I + 4 H+ ở phức hợp III + 2 H+ ở phức hợp IV).",
+      "ans": "A. 10 H+",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Oxy hóa khử sinh học – Chuỗi hô hấp tế bào): Chuỗi vận chuyển điện tử nằm ở màng trong ty thể gồm 4 phức hợp (I, II, III, IV), trong đó chỉ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Oxy hóa khử sinh học – Chuỗi hô hấp tế bào): Chuỗi vận chuyển điện tử nằm ở màng trong ty thể gồm 4 phức hợp (I, II, III, IV), trong đó chỉ có phức hợp I, III và IV hoạt động như bơm proton H+ từ chất nền ty thể ra khoảng gian màng:\n- 1 cặp e- từ **NADH+H+** đi qua: Phức hợp I (bơm **4 H+**) → CoQ → Phức hợp III (bơm **4 H+**) → Cyt c → Phức hợp IV (bơm **2 H+**) → O2.\n- Tổng số proton H+ được bơm ra: 4 + 4 + 2 = **10 H+** (tương ứng tổng hợp khoảng 2,5 ATP theo ước tính hiện đại hoặc 3 ATP theo cách tính cổ điển).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- 6 H+: Sai đối với NADH+H+; chỉ đúng khi 2 điện tử đi từ **FADH2** (vào qua phức hợp II – không bơm H+ → chỉ bơm 4 H+ ở phức hợp III + 2 H+ ở phức hợp IV = **6 H+**).\n- 8 H+, 12 H+: Sai, không tương ứng với tổng số H+ bơm ra từ 1 cặp điện tử của NADH+H+ hay FADH2.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Khi 1 cặp điện tử (2 e-) từ NADH+H+ được vận chuyển qua chuỗi chuyền điện tử ở màng trong ty thể đến O2 thì có bao nhiêu proton H+ được bơm ra khoảng gian màng?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4937,13 +5057,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 262,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 262 (Review K118 • Câu 39). aicid tartiric và acid 2,3,4 hydroxy butanoic có số đồng phân quang học lần lượt là?",
+      "q": "Câu 262 (Review K118 • Câu 39). Acid tartaric và acid 2,3,4-trihydroxybutanoic có tổng số đồng phân quang học lần lượt là bao nhiêu?",
       "options": [
-        "A. 3 và 4.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 3 và 4",
+        "B. 4 và 4",
+        "C. 2 và 4",
+        "D. 3 và 8"
       ],
       "correct_idx": 0,
-      "ans": "A. 3 và 4.",
+      "ans": "A. 3 và 4",
       "hint": "Gợi ý: Phân tích theo quy tắc đồng phân quang học (Hóa học hữu cơ ĐHYHN):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tích theo quy tắc đồng phân quang học (Hóa học hữu cơ ĐHYHN):\n1. **Acid tartaric** (HOOC-CH(OH)-CH(OH)-COOH): có 2 nguyên tử carbon bất đối xứng (C2*, C3*), nhưng phân tử có **mặt phẳng đối xứng** chia đôi hai nửa gắn các nhóm thế giống hệt nhau (-COOH, -H, -OH). Do đó, thay vì 2^2 = 4, số đồng phân quang học giảm xuống còn **3 đồng phân**, gồm: **2 đồng phân hoạt động quang học** (1 cặp đối quang d-tartaric và l-tartaric) và **1 đồng phân meso** (không hoạt động quang học do tự bù trừ nội phân tử).\n2. **Acid 2,3,4-trihydroxybutanoic** (HOOC-CH(OH)-CH(OH)-CH2OH): có 2 nguyên tử carbon bất đối xứng là C2* và C3* (C4 là -CH2OH gắn 2 H nên không bất đối xứng), và hai đầu phân tử khác nhau (-COOH vs -CH2OH) nên **không có mặt phẳng đối xứng**. Áp dụng công thức N = 2^n = 2^2 = **4 đồng phân quang học** (2 cặp đối quang).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- '4 và 4': Sai vì quên trừ trùng lặp do đồng phân meso ở acid tartaric.\n- '2 và 4': Sai nếu đề hỏi tổng số đồng phân quang học (chỉ chọn 2 cho acid tartaric khi đề hỏi riêng 'số đồng phân **hoạt động quang học**' của acid tartaric).\n- '3 và 8': Sai vì đếm nhầm C4 (-CH2OH) của acid 2,3,4-trihydroxybutanoic là carbon bất đối xứng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('aicid tartiric' -> 'acid tartaric', 'acid 2,3,4 hydroxy butanoic' -> 'acid 2,3,4-trihydroxybutanoic'): 'Acid tartaric và acid 2,3,4-trihydroxybutanoic có số đồng phân quang học lần lượt là bao nhiêu?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4954,13 +5076,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 263,
       "part": "Phần IV",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 263 (Review K118 • Câu 40). Nguyên tử có 3e độc thân, ở chu kì 3 thì là nguyên tử có số p là?",
+      "q": "Câu 263 (Review K118 • Câu 40). Một nguyên tử ở trạng thái cơ bản có 3 electron độc thân và thuộc chu kỳ 3 trong bảng tuần hoàn. Nguyên tử đó có số proton (Z) bằng:",
       "options": [
-        "A. 15 (nguyên tố Photpho – P).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 15 (Photpho - P)",
+        "B. 13 (Nhôm - Al)",
+        "C. 16 (Lưu huỳnh - S)",
+        "D. 7 (Nitơ - N)"
       ],
       "correct_idx": 0,
-      "ans": "A. 15 (nguyên tố Photpho – P).",
+      "ans": "A. 15 (Photpho - P)",
       "hint": "Gợi ý: Giải theo quy tắc cấu hình electron (Hóa học đại cương ĐHYHN):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nGiải theo quy tắc cấu hình electron (Hóa học đại cương ĐHYHN):\n- Nguyên tử thuộc **chu kỳ 3** nên có 3 lớp electron (lớp ngoài cùng là n = 3, gồm các phân lớp 3s và 3p).\n- Theo quy tắc Hund, để có **3 electron độc thân** ở lớp vỏ ngoài cùng, phân lớp 3p (gồm 3 orbital) phải có đúng 3 electron điền vào 3 ô lượng tử khác nhau: 3p3.\n- Cấu hình electron đầy đủ: **1s2 2s2 2p6 3s2 3p3**.\n- Tổng số electron = số proton (Z) = 2 + 2 + 6 + 2 + 3 = **15** (Photpho – P, nguyên tố quan trọng cấu tạo xương, răng, acid nucleic và ATP).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nCác trường hợp dễ nhầm ở chu kỳ 3:\n- Z = 13 (Al: 3s2 3p1): có 3 electron hóa trị (lớp ngoài cùng) nhưng chỉ có **1 electron độc thân**.\n- Z = 14 (Si: 3s2 3p2) hoặc Z = 16 (S: 3s2 3p4): có **2 electron độc thân**.\n- Z = 7 (N: 1s2 2s2 2p3): cũng có 3 electron độc thân nhưng thuộc **chu kỳ 2**, không phải chu kỳ 3.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Một nguyên tử ở trạng thái cơ bản có 3 electron độc thân và thuộc chu kỳ 3 trong bảng tuần hoàn. Nguyên tử đó có số proton (Z) bằng bao nhiêu?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4971,13 +5095,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 264,
       "part": "Phần IV",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 264 (Review K118 • Câu 41). Vận chuyển acetyl CoA từ tty thể ra ngoài bào tương nhờ hệ thống nào? (tricacboxylat + carnitin)",
+      "q": "Câu 264 (Review K118 • Câu 41). Quá trình vận chuyển Acetyl-CoA từ trong ty thể ra ngoài bào tương để tổng hợp acid béo diễn ra nhờ hệ thống nào?",
       "options": [
-        "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat – chủ yếu) và hệ thống vận chuyển carnitin (con thoi acetyl-carnitin).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat - chủ yếu) và hệ thống carnitin",
+        "B. Hệ thống vận chuyển Malat - Aspartat",
+        "C. Khuếch tán đơn thuần trực tiếp của Acetyl-CoA qua màng trong ty thể",
+        "D. Bơm Na+/K+-ATPase trên màng trong ty thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat – chủ yếu) và hệ thống vận chuyển carnitin (con thoi acetyl-carnitin).",
+      "ans": "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat - chủ yếu) và hệ thống carnitin",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid – Tổng hợp acid béo): Acetyl-CoA được tạo ra trong ty thể nhưng quá trình tổng hợp acid béo lại diễn ra ở bào tương, trong…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid – Tổng hợp acid béo): Acetyl-CoA được tạo ra trong ty thể nhưng quá trình tổng hợp acid béo lại diễn ra ở bào tương, trong khi màng trong ty thể không thấm trực tiếp với Acetyl-CoA. Do đó Acetyl-CoA được vận chuyển từ ty thể ra bào tương qua 2 hệ thống:\n1. **Hệ thống vận chuyển tricarboxylat (chủ yếu)**: Acetyl-CoA kết hợp với oxaloacetat tạo **citrat** (nhờ citrate synthase); citrat đi qua màng trong ty thể nhờ chất vận chuyển tricarboxylat ra bào tương, tại đây enzyme ATP-citrate lyase phân cắt citrat tái tạo Acetyl-CoA và oxaloacetat.\n2. **Hệ thống vận chuyển carnitin**: Chuyển nhóm acetyl sang carnitin tạo acetyl-carnitin đi qua màng (đóng vai trò phụ trợ bên cạnh con đường tricarboxylat).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Hệ thống vận chuyển Malat-Aspartat: Sai, hệ thống này dùng để vận chuyển tương đương khử (NADH+H+) từ bào tương vào ty thể.\n- Nếu đề hỏi vận chuyển **acid béo chuỗi dài (Acyl-CoA) từ bào tương VÀO trong ty thể** để beta-oxy hóa: Chỉ chọn **hệ thống vận chuyển Carnitin** (với CPT-I, CPT-II).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('tty thể' -> 'ty thể'): 'Quá trình vận chuyển Acetyl-CoA từ trong ty thể ra ngoài bào tương diễn ra nhờ hệ thống vận chuyển nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -4988,13 +5114,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 265,
       "part": "Phần IV",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 265 (Review K118 • Câu 42). Leucin gốc R thuộc loại nào?",
+      "q": "Câu 265 (Review K118 • Câu 42). Gốc R (mạch bên) của acid amin Leucin (Leu) thuộc loại nào theo phân loại Hóa sinh ĐHYHN?",
       "options": [
-        "A. Gốc R không phân cực (kỵ nước), mạch hydrocarbon no phân nhánh (nhóm isobutyl: -CH2-CH(CH3)2).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Gốc R hydrocarbon no phân nhánh, không phân cực (kỵ nước)",
+        "B. Gốc R chứa vòng thơm",
+        "C. Gốc R phân cực không tích điện",
+        "D. Gốc R tích điện âm (acid) ở pH sinh lý"
       ],
       "correct_idx": 0,
-      "ans": "A. Gốc R không phân cực (kỵ nước), mạch hydrocarbon no phân nhánh (nhóm isobutyl: -CH2-CH(CH3)2).",
+      "ans": "A. Gốc R hydrocarbon no phân nhánh, không phân cực (kỵ nước)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN (bài Hóa học Acid amin): Dựa vào tính phân cực và cấu tạo hóa học của mạch bên R, 20 acid amin chuẩn được chia làm 5 nhóm chính.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (bài Hóa học Acid amin): Dựa vào tính phân cực và cấu tạo hóa học của mạch bên R, 20 acid amin chuẩn được chia làm 5 nhóm chính. **Leucin (Leu)** có gốc R là **-CH2-CH(CH3)2** (chỉ chứa C và H liên kết đơn), thuộc nhóm **acid amin có gốc R hydrocarbon no (béo), không phân cực (kỵ nước)** cùng với Glycin, Alanin, Valin và Isoleucin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Gốc R có vòng thơm (nhân thơm): Sai, chỉ đúng với Phenylalanin (Phe), Tyrosin (Tyr), Tryptophan (Trp).\n- Gốc R phân cực không tích điện: Sai, chỉ đúng với Ser, Thr, Cys, Asn, Gln.\n- Gốc R tích điện âm (acid): Sai, chỉ đúng với Asp, Glu.\n- Gốc R tích điện dương (base): Sai, chỉ đúng với Lys, Arg, His.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa câu hỏi: 'Gốc R (mạch bên) của acid amin Leucin thuộc loại nào?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -5005,10 +5133,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 266,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 266 (Review 2020 • Câu 1). Enz xúc tác phản ứng : H2O2 + H2O2 -> O2 + H2O",
+      "q": "Câu 266 (Review 2020 • Câu 1). Enzym nào sau đây xúc tác phản ứng phân hủy trực tiếp hydrogen peroxide: 2 H2O2 → O2 + 2 H2O?",
       "options": [
         "A. Catalase",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Glutathione peroxidase",
+        "C. Superoxide dismutase (SOD)",
+        "D. Cytochrom c oxidase"
       ],
       "correct_idx": 0,
       "ans": "A. Catalase",
@@ -5022,13 +5152,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 267,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 267 (Review 2020 • Câu 2). Phần quyết định đặc tính cơ bản của enz là :",
+      "q": "Câu 267 (Review 2020 • Câu 2). Trong cấu tạo của một enzym hai thành phần (holoenzym), phần quyết định tính đặc hiệu cơ chất và các đặc tính cơ bản của enzym là:",
       "options": [
-        "A. Apoenzyme",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Apoenzyme (phần protein)",
+        "B. Coenzyme (phần hữu cơ không phải protein)",
+        "C. Ion kim loại hoạt hóa",
+        "D. Isoenzyme"
       ],
       "correct_idx": 0,
-      "ans": "A. Apoenzyme",
+      "ans": "A. Apoenzyme (phần protein)",
       "hint": "Gợi ý: Enzyme hai thành phần (holoenzyme) gồm phần protein (apoenzyme) và phần không phải protein (cofactor: coenzyme hoặc ion kim loại).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nEnzyme hai thành phần (holoenzyme) gồm phần protein (apoenzyme) và phần không phải protein (cofactor: coenzyme hoặc ion kim loại). Apoenzyme quyết định tính đặc hiệu cơ chất và đặc tính cơ bản (bản chất protein, tính chất lý hóa) của enzyme, đồng thời làm tăng hiệu lực xúc tác của coenzyme.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nCoenzyme (phần không phải protein, gắn lỏng lẻo) quyết định kiểu phản ứng hóa học mà enzyme xúc tác (như oxy hóa-khử, chuyển nhóm) và trực tiếp tham gia vận chuyển điện tử/nhóm hóa học; nhiều apoenzyme khác nhau có thể dùng chung một coenzyme (như NAD+). Isoenzyme là các dạng phân tử khác nhau của cùng một enzyme xúc tác cùng một phản ứng nhưng khác nhau về tính chất lý hóa và phân bố mô.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Apoenzyme) CHÍNH XÁC theo giáo trình Hóa sinh ĐHYHN.\n\n📌 Ghi chú tài liệu gốc: Đ/á: Apoenzyme",
       "is_trap": false,
@@ -5039,13 +5171,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 268,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 268 (Review 2020 • Câu 3). Phức hợp nào vận chuyển H+:",
+      "q": "Câu 268 (Review 2020 • Câu 3). Trong chuỗi vận chuyển điện tử ở màng trong ty thể, các phức hợp nào đóng vai trò bơm proton H+ từ chất nền ra khoảng gian màng?",
       "options": [
-        "A. Phức hợp I, III, IV",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Phức hợp I, III và IV",
+        "B. Phức hợp I, II và IV",
+        "C. Phức hợp I, II và III",
+        "D. Cả bốn phức hợp I, II, III và IV"
       ],
       "correct_idx": 0,
-      "ans": "A. Phức hợp I, III, IV",
+      "ans": "A. Phức hợp I, III và IV",
       "hint": "Gợi ý: Trong chuỗi vận chuyển điện tử ở màng trong ty thể, chỉ có 3 phức hợp đóng vai trò là bơm proton (vận chuyển H+ từ chất nền ty thể ra khoảng gian màng để tạo gradient điện hóa…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong chuỗi vận chuyển điện tử ở màng trong ty thể, chỉ có 3 phức hợp đóng vai trò là bơm proton (vận chuyển H+ từ chất nền ty thể ra khoảng gian màng để tạo gradient điện hóa H+ tổng hợp ATP): Phức hợp I (NADH-CoQ reductase, bơm 4 H+), Phức hợp III (CoQ-Cytochrome c reductase, bơm 4 H+) và Phức hợp IV (Cytochrome c oxidase, bơm 2 H+).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhức hợp II (Succinate-CoQ reductase / Succinate dehydrogenase) chỉ nhận điện tử từ FADH2 (trong chu trình Krebs) rồi truyền thẳng cho CoQ (Ubiquinone) mà KHÔNG bơm H+ vì biến thiên năng lượng tự do của chặng này không đủ lớn để bơm proton. Chính vì bỏ qua Phức hợp I và bản thân Phức hợp II không bơm H+, mỗi FADH2 chỉ bơm được 6 H+ (4 ở phức hợp III + 2 ở phức hợp IV), tạo ít ATP hơn NADH (1,5 ATP so với 2,5 ATP).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'Phức hợp I, II, IV' là SAI HOÀN TOÀN! Phức hợp II (Succinate dehydrogenase) KHÔNG bơm proton H+ qua màng trong ty thể. Đáp án chuẩn theo giáo trình Hóa sinh ĐHYHN là: Phức hợp I, III, IV.\n\n📌 Ghi chú tài liệu gốc: Đ/á: Phức hợp I, II, IV",
       "is_trap": false,
@@ -5056,10 +5190,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 269,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 269 (Review 2020 • Câu 4). Điện tử từ NADHH đi vào chuỗi vận chuyển điện tử sẽ có mấy H+ bơm ra ngoài:",
+      "q": "Câu 269 (Review 2020 • Câu 4). Khi một cặp điện tử (2 e-) từ NADH + H+ đi qua chuỗi vận chuyển điện tử đến O2, tổng số proton H+ được bơm từ chất nền ty thể ra khoảng gian màng là:",
       "options": [
         "A. 10 H+",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. 6 H+",
+        "C. 8 H+",
+        "D. 12 H+"
       ],
       "correct_idx": 0,
       "ans": "A. 10 H+",
@@ -5073,10 +5209,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 270,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 270 (Review 2020 • Câu 5). 4 phức hợp của chuỗi vận chuyển điện tử nằm ở đâu:",
+      "q": "Câu 270 (Review 2020 • Câu 5). Bốn phức hợp của chuỗi vận chuyển điện tử (I, II, III, IV) định vị tại cấu trúc nào của tế bào?",
       "options": [
         "A. Màng trong ty thể",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Màng ngoài ty thể",
+        "C. Chất nền ty thể (matrix)",
+        "D. Bào tương"
       ],
       "correct_idx": 0,
       "ans": "A. Màng trong ty thể",
@@ -5090,13 +5228,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 271,
       "part": "Phần V",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 271 (Review 2020 • Câu 6). C-O~P đây là liên kết gì",
+      "q": "Câu 271 (Review 2020 • Câu 6). Liên kết phosphat giàu năng lượng dạng C=C–O~P (điển hình ở Phosphoenolpyruvat - PEP) thuộc loại liên kết nào sau đây?",
       "options": [
-        "A. enolphosphat",
-        "B. acylphosphat"
+        "A. Liên kết enolphosphat",
+        "B. Liên kết acylphosphat",
+        "C. Liên kết anhydrid phosphat (pyrophosphat)",
+        "D. Liên kết amid phosphat (guanidin phosphat)"
       ],
       "correct_idx": 0,
-      "ans": "A. Enolphosphat (nếu cấu trúc gốc là C=C-O~P); B. Acylphosphat (nếu cấu trúc gốc là R-C(=O)-O~P)",
+      "ans": "A. Liên kết enolphosphat",
       "hint": "Gợi ý: Trong Hóa sinh y học ĐHYHN, các liên kết phosphat giàu năng lượng (~P, ΔG°' thủy phân < -7,3 kcal/mol) gồm: (1) Enolphosphat (C=C-O~P, ví dụ phosphoenolpyruvat - PEP, ΔG°' = -…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong Hóa sinh y học ĐHYHN, các liên kết phosphat giàu năng lượng (~P, ΔG°' thủy phân < -7,3 kcal/mol) gồm: (1) Enolphosphat (C=C-O~P, ví dụ phosphoenolpyruvat - PEP, ΔG°' = -14,8 kcal/mol); (2) Acylphosphat (R-CO-O~P, ví dụ 1,3-bisphosphoglycerat, carbamoyl phosphat); (3) Anhydrid phosphat (P-O~P, ví dụ ATP, ADP); (4) Amid phosphat / Guanidin phosphat (N~P, ví dụ creatin phosphat). Trong bộ đề review S1.2 (tương ứng câu 78 đề HTTC & câu 23 Review K117 hỏi về PEP), đáp án thường chọn là A. Enolphosphat.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu công thức trên đề thi in rõ nhóm carbonyl (C=O) gắn với -O~P tức -C(=O)-O~P thì mới chọn B. Acylphosphat. Còn nếu là C-O-P bình thường (như Glucose-6-phosphat, Glycerol-3-phosphat) thì là liên kết este phosphat nghèo năng lượng (ΔG°' khoảng -3 đến -4 kcal/mol).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề bài gốc chép thiếu nối đôi ở nguyên tử C (liên kết đơn C-O-P là liên kết este phosphat nghèo năng lượng, ký hiệu '-'). Với ký hiệu '~' (giàu năng lượng), đề thi ĐHYHN thường hỏi cấu trúc C=C-O~P (Enolphosphat, gặp ở Phosphoenolpyruvat - PEP) hoặc O=C-O~P (Acylphosphat, gặp ở 1,3-bisphosphoglycerat).",
       "is_trap": false,
@@ -5107,10 +5247,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 272,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 272 (Review 2020 • Câu 7). Phản ứng tạo ure từ arginine xúc tác bởi enzyme nào",
+      "q": "Câu 272 (Review 2020 • Câu 7). Phản ứng thủy phân Arginin tạo thành Ure và Ornithin ở bước cuối chu trình Ure được xúc tác bởi enzym nào?",
       "options": [
         "A. Arginase",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Urease",
+        "C. Argininosuccinase (Argininosuccinate lyase)",
+        "D. Ornithine transcarbamoylase (OTC)"
       ],
       "correct_idx": 0,
       "ans": "A. Arginase",
@@ -5124,13 +5266,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 273,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 273 (Review 2020 • Câu 8). ß- oxh chất hữu cơ xảy ra ở đâu",
+      "q": "Câu 273 (Review 2020 • Câu 8). Quá trình β-oxy hóa các acid béo bão hòa mạch trung bình và mạch dài (C14–C20) diễn ra chủ yếu ở đâu trong tế bào?",
       "options": [
-        "A. Ty thể (chất nền ty thể)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chất nền ty thể",
+        "B. Bào tương",
+        "C. Màng ngoài ty thể",
+        "D. Lưới nội sinh chất hạt"
       ],
       "correct_idx": 0,
-      "ans": "A. Ty thể (chất nền ty thể)",
+      "ans": "A. Chất nền ty thể",
       "hint": "Gợi ý: Quá trình β-oxy hóa các acid béo bão hòa mạch trung bình và mạch dài (phổ biến nhất là C14–C20) diễn ra chủ yếu tại chất nền ty thể (sau khi acid béo được hoạt hóa thành Acyl-…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuá trình β-oxy hóa các acid béo bão hòa mạch trung bình và mạch dài (phổ biến nhất là C14–C20) diễn ra chủ yếu tại chất nền ty thể (sau khi acid béo được hoạt hóa thành Acyl-CoA ở bào tương và vận chuyển qua màng trong ty thể nhờ hệ thống Carnitine). Mỗi vòng β-oxy hóa cắt đi 2 carbon dưới dạng 1 phân tử Acetyl-CoA và tạo ra 1 FADH2 + 1 NADH, H+.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý ngoại lệ: Các acid béo chuỗi rất dài (VLCFA, ≥ C22) được β-oxy hóa ban đầu tại Peroxisome để rút ngắn mạch rồi mới chuyển vào ty thể (khiếm khuyết peroxisome gây hội chứng Zellweger). Quá trình tổng hợp mới acid béo lại xảy ra ở bào tương, còn kéo dài chuỗi acid béo xảy ra ở lưới nội sinh chất nhẵn và ty thể.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc ghi 'ß-oxh chất hữu cơ' là chép tắt chưa chuẩn thuật ngữ; chính xác là 'Quá trình beta-oxy hóa acid béo xảy ra ở đâu?'. Đáp án gốc (Ty thể) CHÍNH XÁC (cụ thể là chất nền ty thể).\n\n📌 Ghi chú tài liệu gốc: Đ/á: ty thể",
       "is_trap": false,
@@ -5141,10 +5285,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 274,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 274 (Review 2020 • Câu 9). Thành phần giống nhau ở đường phân, tân tạo đường và thoái hóa glycogen\nlà:",
+      "q": "Câu 274 (Review 2020 • Câu 9). Chất chuyển hóa trung gian xuất hiện đồng thời trong cả ba con đường: đường phân, tân tạo đường và thoái hóa glycogen là:",
       "options": [
         "A. Glucose-6-phosphat (G6P)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Glucose-1-phosphat (G1P)",
+        "C. Pyruvat",
+        "D. Acetyl-CoA"
       ],
       "correct_idx": 0,
       "ans": "A. Glucose-6-phosphat (G6P)",
@@ -5158,13 +5304,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 275,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 275 (Review 2020 • Câu 10). Ở đâu có lượng glycogen nhiều nhất",
+      "q": "Câu 275 (Review 2020 • Câu 10). Tính theo TỔNG KHỐI LƯỢNG tuyệt đối trong toàn cơ thể người trưởng thành, cơ quan nào dự trữ lượng glycogen nhiều nhất (~300–400 g)?",
       "options": [
         "A. Gan",
-        "B. Cơ"
+        "B. Cơ xương",
+        "C. Não",
+        "D. Mô mỡ"
       ],
       "correct_idx": 1,
-      "ans": "B. Cơ (nếu tính theo TỔNG KHỐI LƯỢNG tuyệt đối trong toàn cơ thể: ~300–400g); A. Gan (nếu tính theo TỶ LỆ % khối lượng mô: ~5–8% trọng lượng gan)",
+      "ans": "B. Cơ xương",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN: Glycogen dự trữ chủ yếu ở gan và cơ xương.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN: Glycogen dự trữ chủ yếu ở gan và cơ xương. Xét về nồng độ/tỷ lệ phần trăm khối lượng cơ quan, gan cao nhất (chiếm 5–8%, có thể tới 10% trọng lượng gan, tương đương khoảng 70–100g ở người trưởng thành). Tuy nhiên, do tổng khối lượng cơ xương toàn cơ thể rất lớn (~30–40% trọng lượng cơ thể) dù tỷ lệ glycogen chỉ khoảng 1–2% khối lượng cơ, nên XÉT VỀ TỔNG LƯỢNG GLYCOGEN TUYỆT ĐỐI trong cơ thể thì CƠ nhiều nhất (~300–400g, gấp 3–4 lần gan). Với câu hỏi 'Ở đâu có lượng glycogen nhiều nhất', đáp án chuẩn về tổng lượng là B. Cơ; còn nếu câu hỏi ghi 'tỷ lệ % glycogen cao nhất' hoặc 'giàu glycogen nhất tính theo đơn vị khối lượng mô' thì là A. Gan.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý khác biệt chức năng: Glycogen ở gan dùng để điều hòa glucose máu (vì gan có enzyme glucose-6-phosphatase giúp tạo glucose tự do đi vào máu), còn glycogen ở cơ chỉ dùng tại chỗ để cung cấp năng lượng cho co cơ (vì cơ không có glucose-6-phosphatase).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn và rất dễ gây tranh cãi nếu không phân biệt rõ 'tỷ lệ % theo khối lượng mô' với 'tổng khối lượng tuyệt đối toàn cơ thể'. Cần nắm vững cả hai góc nhìn theo giáo trình Hóa sinh ĐHYHN.",
       "is_trap": false,
@@ -5194,13 +5342,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 277,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 277 (Review 2020 • Câu 12). Bệnh ĐTĐ type 1 khác typ 2 ở chỗ:\nA, Không phụ thuốc insulin\nB. Xuất hiện thể ceton niệu",
+      "q": "Câu 277 (Review 2020 • Câu 12). Đặc điểm hóa sinh lâm sàng kinh điển giúp phân biệt Đái tháo đường type 1 với Đái tháo đường type 2 là:",
       "options": [
-        "A. B. Xuất hiện thể ceton niệu",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đái tháo đường type 1 dễ xuất hiện thể ceton niệu và nhiễm toan ceton do thiếu insulin tuyệt đối",
+        "B. Đái tháo đường type 1 không phụ thuộc insulin ngoại sinh",
+        "C. Đái tháo đường type 1 có nồng độ insulin máu lúc mới chẩn đoán luôn tăng rất cao",
+        "D. Đái tháo đường type 1 không bao giờ gây tăng đường huyết lúc đói"
       ],
       "correct_idx": 0,
-      "ans": "A. B. Xuất hiện thể ceton niệu",
+      "ans": "A. Đái tháo đường type 1 dễ xuất hiện thể ceton niệu và nhiễm toan ceton do thiếu insulin tuyệt đối",
       "hint": "Gợi ý: Đái tháo đường (ĐTĐ) type 1 là do phá hủy tế bào beta tụy gây thiếu hụt insulin tuyệt đối (phụ thuộc insulin ngoại sinh).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐái tháo đường (ĐTĐ) type 1 là do phá hủy tế bào beta tụy gây thiếu hụt insulin tuyệt đối (phụ thuộc insulin ngoại sinh). Vì thiếu insulin nặng, quá trình phân giải lipid mô mỡ tăng mạnh, acid béo tự do đổ về gan tạo lượng lớn Acetyl-CoA vượt quá khả năng xử lý của chu trình Krebs → gan tổng hợp ồ ạt các thể ceton (acetoacetat, β-hydroxybutyrat, aceton) gây nhiễm toan ceton và xuất hiện thể ceton niệu (rất đặc trưng để phân biệt với ĐTĐ type 2).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA sai vì 'không phụ thuộc insulin' là đặc điểm của ĐTĐ type 2, còn ĐTĐ type 1 bắt buộc phải phụ thuộc insulin ngoại sinh. Ở ĐTĐ type 2 vẫn còn một lượng insulin nội sinh đủ để ức chế phần lớn sự phân giải lipid nên thường KHÔNG (hoặc rất ít) xuất hiện thể ceton niệu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn và chép thiếu phương án C, D. Phương án A viết sai chính tả 'phụ thuốc' (đúng là 'phụ thuộc').",
       "is_trap": false,
@@ -5211,13 +5361,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 278,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 278 (Review 2020 • Câu 13). Thể ceton có thể tăng do",
+      "q": "Câu 278 (Review 2020 • Câu 13). Thể ceton (acetoacetat, β-hydroxybutyrat, aceton) trong máu tăng cao chủ yếu do nguyên nhân chuyển hóa nào?",
       "options": [
-        "A. Tăng mạnh acetyl coA",
-        "B. Do tổng hợp ceton từ pyruvat ở gan"
+        "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan (từ tăng β-oxy hóa acid béo vượt quá khả năng của chu trình Krebs)",
+        "B. Tổng hợp trực tiếp thể ceton từ pyruvat ở gan",
+        "C. Tăng hoạt động tổng hợp glycogen ở gan dưới tác dụng của insulin",
+        "D. Ức chế quá trình thủy phân triglycerid ở mô mỡ"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng mạnh acetyl coA",
+      "ans": "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan (từ tăng β-oxy hóa acid béo vượt quá khả năng của chu trình Krebs)",
       "hint": "Gợi ý: Các thể ceton (acetoacetat, β-hydroxybutyrat, aceton) được tổng hợp tại ty thể tế bào gan từ nguyên liệu trực tiếp là Acetyl-CoA (2 phân tử Acetyl-CoA ngưng tụ tạo Acetoacetyl…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCác thể ceton (acetoacetat, β-hydroxybutyrat, aceton) được tổng hợp tại ty thể tế bào gan từ nguyên liệu trực tiếp là Acetyl-CoA (2 phân tử Acetyl-CoA ngưng tụ tạo Acetoacetyl-CoA nhờ thiolase, sau đó qua HMG-CoA). Khi tốc độ β-oxy hóa acid béo tăng mạnh (như trong đói kéo dài, ĐTĐ type 1), lượng Acetyl-CoA tạo ra quá lớn trong khi oxaloacetat bị rút cạn cho tân tạo đường → Acetyl-CoA ứ đọng và chuyển hướng sang tổng hợp mạnh thể ceton.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB sai vì thể ceton KHÔNG được tổng hợp trực tiếp từ pyruvat mà từ Acetyl-CoA (chủ yếu có nguồn gốc từ β-oxy hóa acid béo và một phần acid amin sinh ceton như Leucin, Lysin). Pyruvat ở trạng thái đói/ĐTĐ lại được ưu tiên carboxyl hóa thành oxaloacetat để đi vào con đường tân tạo đường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn và chép thiếu phương án C, D.",
       "is_trap": false,
@@ -5228,13 +5380,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 279,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 279 (Review 2020 • Câu 14). Vận chuyển acetyl CoA qua màng ty thể nhờ:",
+      "q": "Câu 279 (Review 2020 • Câu 14). Vận chuyển Acetyl-CoA từ trong ty thể ra bào tương (phục vụ tổng hợp acid béo) diễn ra nhờ cơ chế nào?",
       "options": [
-        "A. Hệ thống vận chuyển tricarboxylat (citrat) và hệ thống vận chuyển carnitin (acetyl-carnitin)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat - chủ yếu) và hệ thống carnitin",
+        "B. Hệ thống con thoi Malat - Aspartat",
+        "C. Hệ thống con thoi Glycerol-3-phosphat",
+        "D. Khuếch tán đơn thuần trực tiếp của Acetyl-CoA qua màng trong ty thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Hệ thống vận chuyển tricarboxylat (citrat) và hệ thống vận chuyển carnitin (acetyl-carnitin)",
+      "ans": "A. Hệ thống vận chuyển tricarboxylat (con thoi citrat - chủ yếu) và hệ thống carnitin",
       "hint": "Gợi ý: Màng trong ty thể không thấm trực tiếp với Acetyl-CoA.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMàng trong ty thể không thấm trực tiếp với Acetyl-CoA. Để đưa gốc Acetyl từ ty thể ra bào tương (phục vụ tổng hợp acid béo và cholesterol), tế bào sử dụng 2 cơ chế: (1) Chủ yếu qua hệ thống vận chuyển tricarboxylat: Acetyl-CoA kết hợp với oxaloacetat tạo Citrat trong ty thể → Citrat đi qua màng nhờ chất vận chuyển tricarboxylat ra bào tương → enzyme ATP-citrat lyase phân cắt lại thành Acetyl-CoA và oxaloacetat; (2) Thứ yếu qua hệ thống vận chuyển Carnitin: Acetyl-CoA chuyển nhóm acetyl cho carnitin tạo acetyl-carnitin đi qua màng rồi tái tạo Acetyl-CoA ở bào tương.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nĐừng nhầm với vận chuyển Acyl-CoA (acid béo mạch dài) từ bào tương VÀO ty thể để β-oxy hóa: quá trình này chỉ dùng hệ thống con thoi Carnitin (CPT-I, translocase, CPT-II). Còn hệ thống con thoi Malat-Aspartat hoặc Glycerol-3-phosphat dùng để vận chuyển đương lượng khử (NADH) từ bào tương vào ty thể.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc ghi 'Chất vận chuyển carnitn, hệ thống vận chuyển tricarboxylat' (lỗi chính tả 'carnitn' -> 'carnitine') là ĐÚNG theo giáo trình Hóa sinh ĐHYHN (bài Chuyển hóa Lipid).\n\n📌 Ghi chú tài liệu gốc: Đ/á: Chất vận chuyển carnitn, hệ thống vận chuyển tricarboxylat",
       "is_trap": false,
@@ -5263,10 +5417,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 281,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 281 (Review 2020 • Câu 16). Sau khi ăn bữa ăn nhiều dầu mỡ khoảng 2-3h huyết tương đục do:",
+      "q": "Câu 281 (Review 2020 • Câu 16). Sau bữa ăn nhiều dầu mỡ khoảng 2–3 giờ, huyết tương trở nên trắng đục như sữa là do tăng rất cao loại lipoprotein nào?",
       "options": [
         "A. Chylomicron",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. VLDL",
+        "C. LDL",
+        "D. HDL"
       ],
       "correct_idx": 0,
       "ans": "A. Chylomicron",
@@ -5280,10 +5436,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 282,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 282 (Review 2020 • Câu 17). Công thức cấu tạo....hỏi là của acid amin nào:",
+      "q": "Câu 282 (Review 2020 • Câu 17). Trong 20 acid amin chuẩn, acid amin nào có cấu trúc dị vòng 5 cạnh (vòng pyrrolidin) tạo bởi mạch bên nối trực tiếp vào nhóm α-amin tạo nhóm imin bậc 2 (-NH-)?",
       "options": [
         "A. Prolin (Pro)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Histidin (His)",
+        "C. Tryptophan (Trp)",
+        "D. Phenylalanin (Phe)"
       ],
       "correct_idx": 0,
       "ans": "A. Prolin (Pro)",
@@ -5316,10 +5474,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 284,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 284 (Review 2020 • Câu 19). aa nào có gốc R không phân cực:",
+      "q": "Câu 284 (Review 2020 • Câu 19). Acid amin nào sau đây có gốc R (mạch bên) KHÔNG phân cực (kỵ nước)?",
       "options": [
         "A. Leucin (Leu)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Serin (Ser)",
+        "C. Glutamat (Glu)",
+        "D. Lysin (Lys)"
       ],
       "correct_idx": 0,
       "ans": "A. Leucin (Leu)",
@@ -5370,10 +5530,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 287,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 287 (Review 2020 • Câu 22). Đâu là pr cấu trúc:",
+      "q": "Câu 287 (Review 2020 • Câu 22). Protein nào sau đây thuộc nhóm protein CẤU TRÚC (dạng sợi, nâng đỡ cơ học)?",
       "options": [
         "A. Collagen",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Albumin",
+        "C. Insulin",
+        "D. Hemoglobin"
       ],
       "correct_idx": 0,
       "ans": "A. Collagen",
@@ -5424,13 +5586,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 290,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 290 (Review 2020 • Câu 25). Chất nhận gốc amin từ các amino acid trong quá trình khử amin oxy hóa:",
+      "q": "Câu 290 (Review 2020 • Câu 25). Chất nhận nhóm amin (-NH2) trung tâm từ đa số các acid amin trong quá trình khử amin oxy hóa gián tiếp là:",
       "options": [
-        "A. Alpha-cetoglutarat (α-cetoglutarat)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. α-cetoglutarat (Alpha-ketoglutarat)",
+        "B. Pyruvat",
+        "C. Oxaloacetat",
+        "D. Succinyl-CoA"
       ],
       "correct_idx": 0,
-      "ans": "A. Alpha-cetoglutarat (α-cetoglutarat)",
+      "ans": "A. α-cetoglutarat (Alpha-ketoglutarat)",
       "hint": "Gợi ý: Đa số các acid amin trong cơ thể không khử amin oxy hóa trực tiếp mà qua cơ chế gián tiếp gồm 2 bước: (1) Trao đổi amin (transamin hóa) nhờ enzyme aminotransferase (coenzyme p…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐa số các acid amin trong cơ thể không khử amin oxy hóa trực tiếp mà qua cơ chế gián tiếp gồm 2 bước: (1) Trao đổi amin (transamin hóa) nhờ enzyme aminotransferase (coenzyme pyridoxal phosphat - PLP): chuyển nhóm -NH2 từ acid amin sang chất nhận chung là α-cetoglutarat để tạo thành Glutamat và acid α-cetonic tương ứng; (2) Glutamat sau đó bị khử amin oxy hóa nhờ Glutamat dehydrogenase để giải phóng NH4+ và tái tạo α-cetoglutarat.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPyruvat và Oxaloacetat cũng có thể tham gia phản ứng trao đổi amin (tạo Alanin và Aspartat tương ứng), nhưng α-cetoglutarat là chất nhận nhóm amin trung tâm phổ biến nhất cho hầu hết các acid amin trong quá trình khử amin gián tiếp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Alpha-cetoglutarat) CHÍNH XÁC về chất nhận nhóm amin trung tâm trong quá trình khử amin oxy hóa gián tiếp (trao đổi amin kết hợp khử amin oxy hóa).\n\n📌 Ghi chú tài liệu gốc: Đ/á: Alpha-cetoglutarat",
       "is_trap": false,
@@ -5479,13 +5643,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 293,
       "part": "Phần V",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 293 (Review 2020 • Câu 28). Vàng da trước gan là do",
+      "q": "Câu 293 (Review 2020 • Câu 28). Vàng da trước gan có cơ chế bệnh sinh và đặc điểm hóa sinh chính nào sau đây?",
       "options": [
-        "A. Do tan máu (vỡ hồng cầu hàng loạt) làm tăng quá mức Bilirubin tự do (gián tiếp) trong máu",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Do tan máu (vỡ hồng cầu hàng loạt) làm tăng quá mức Bilirubin tự do (gián tiếp) trong máu, không có bilirubin niệu",
+        "B. Do sỏi ống mật chủ gây tắc mật, tăng chủ yếu Bilirubin liên hợp và phân bạc màu",
+        "C. Do viêm gan virus cấp làm hủy hoại tế bào gan, tăng mạnh men ALT/AST và bilirubin niệu",
+        "D. Do giảm thoái hóa nhân Hem tại lách và tủy xương"
       ],
       "correct_idx": 0,
-      "ans": "A. Do tan máu (vỡ hồng cầu hàng loạt) làm tăng quá mức Bilirubin tự do (gián tiếp) trong máu",
+      "ans": "A. Do tan máu (vỡ hồng cầu hàng loạt) làm tăng quá mức Bilirubin tự do (gián tiếp) trong máu, không có bilirubin niệu",
       "hint": "Gợi ý: Vàng da trước gan (vàng da tan máu) xảy ra khi hồng cầu bị phá hủy quá mức (như bất đồng nhóm máu Rh/ABO, sốt rét, thalassemia, thiếu G6PD, hồng cầu hình liềm...).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVàng da trước gan (vàng da tan máu) xảy ra khi hồng cầu bị phá hủy quá mức (như bất đồng nhóm máu Rh/ABO, sốt rét, thalassemia, thiếu G6PD, hồng cầu hình liềm...). Lượng Hemoglobin giải phóng ồ ạt tạo ra lượng rất lớn Bilirubin tự do (gián tiếp) vượt quá khả năng liên hợp của gan. Xét nghiệm điển hình: Bilirubin tự do máu tăng rất cao; Bilirubin liên hợp máu bình thường hoặc tăng nhẹ; KHÔNG có bilirubin trong nước tiểu (vì bilirubin tự do không tan trong nước, không lọc qua cầu thận); Urobilinogen nước tiểu và Stercobilin phân tăng mạnh (phân sẫm màu).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhân biệt với vàng da tại gan (tổn thương tế bào gan như viêm gan, xơ gan: tăng cả bilirubin tự do và liên hợp, nước tiểu có sắc tố mật và urobilinogen tăng) và vàng da sau gan (tắc mật do sỏi/u đầu tụy: tăng chủ yếu bilirubin liên hợp trong máu, nước tiểu sẫm màu có nhiều bilirubin liên hợp, phân bạc màu như phân cò do thiếu stercobilin, không có urobilinogen niệu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là câu hỏi mở chưa chép các phương án trắc nghiệm.",
       "is_trap": false,
@@ -5496,10 +5662,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 294,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 294 (Review 2020 • Câu 29). Sản phẩm đầu tiên của quá trình chuyển hóa nhân hem:",
+      "q": "Câu 294 (Review 2020 • Câu 29). Sản phẩm sắc tố mật đầu tiên được tạo thành trong quá trình thoái hóa nhân Hem (dưới tác dụng của Heme oxygenase) là:",
       "options": [
         "A. Biliverdin",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Bilirubin tự do",
+        "C. Bilirubin liên hợp",
+        "D. δ-aminolevulinat (δ-ALA)"
       ],
       "correct_idx": 0,
       "ans": "A. Biliverdin",
@@ -5513,10 +5681,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 295,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 295 (Review 2020 • Câu 30). Thoái hóa glucose ở hồng cầu đến sản phẩm cuối cùng: lactad",
+      "q": "Câu 295 (Review 2020 • Câu 30). Trong tế bào hồng cầu trưởng thành, thoái hóa glucose tạo ra sản phẩm cuối cùng là:",
       "options": [
         "A. Lactat (Acid lactic)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Pyruvat",
+        "C. CO2 và H2O",
+        "D. Acetyl-CoA"
       ],
       "correct_idx": 0,
       "ans": "A. Lactat (Acid lactic)",
@@ -5530,13 +5700,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 296,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 296 (Review 2020 • Câu 31). Cấu trúc bậc 2 của protein:",
+      "q": "Câu 296 (Review 2020 • Câu 31). Cấu trúc bậc 2 của protein (xoắn α và nếp gấp β) được duy trì chủ yếu nhờ loại liên kết nào?",
       "options": [
-        "A. Được duy trì bởi LIÊN KẾT HYDRO hình thành giữa nhóm C=O và nhóm N-H của khung peptid (trong cùng chuỗi ở xoắn α hoặc giữa các đoạn chuỗi song song/đối song ở nếp gấp β)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Liên kết hydro hình thành giữa nhóm C=O và nhóm N-H của khung peptid",
+        "B. Liên kết peptid (-CO-NH-) nối các đoạn chuỗi song song với nhau",
+        "C. Cầu nối disulfua (-S-S-) giữa các gốc Cystein",
+        "D. Liên kết ion (cầu muối) giữa các gốc R tích điện trái dấu"
       ],
       "correct_idx": 0,
-      "ans": "A. Được duy trì bởi LIÊN KẾT HYDRO hình thành giữa nhóm C=O và nhóm N-H của khung peptid (trong cùng chuỗi ở xoắn α hoặc giữa các đoạn chuỗi song song/đối song ở nếp gấp β)",
+      "ans": "A. Liên kết hydro hình thành giữa nhóm C=O và nhóm N-H của khung peptid",
       "hint": "Gợi ý: Cấu trúc bậc 2 của protein là sự sắp xếp đều đặn, có chu kỳ trong không gian của khung chuỗi polypeptid, được ổn định chủ yếu nhờ các LIÊN KẾT HYDRO giữa nguyên tử oxy của nhó…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCấu trúc bậc 2 của protein là sự sắp xếp đều đặn, có chu kỳ trong không gian của khung chuỗi polypeptid, được ổn định chủ yếu nhờ các LIÊN KẾT HYDRO giữa nguyên tử oxy của nhóm C=O và nguyên tử hydro của nhóm N-H thuộc các liên kết peptid: (1) Xoắn α: liên kết hydro nội chuỗi giữa nhóm C=O của acid amin thứ n với nhóm N-H của acid amin thứ (n+4); (2) Nếp gấp β (phiến gấp β): liên kết hydro giữa các đoạn chuỗi polypeptid nằm cạnh nhau, xếp song song (cùng hướng N→C) hoặc đối song (ngược hướng, bền hơn).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLiên kết peptid (-CO-NH-) là liên kết cộng hóa trị quyết định cấu trúc BẬC 1 (trình tự acid amin), KHÔNG phải liên kết tạo ra sự gấp cuộn bậc 2 giữa C=O và N-H của các đoạn chuỗi cạnh nhau. Các tương tác giữa các gốc R (kỵ nước, cầu muối ion, cầu disulfua) lại quyết định cấu trúc bậc 3 và bậc 4.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'do liên kết peptit hình thành giữa liên kết C-O và nhóm N-H...' là SAI BẢN CHẤT HÓA HỌC! Liên kết duy trì cấu trúc bậc 2 phải là LIÊN KẾT HYDRO hình thành giữa nhóm C=O (carbonyl) và nhóm N-H (amin) của các liên kết peptid!\n\n📌 Ghi chú tài liệu gốc: Đ/á: do liên kết peptit hình thành giữa liên kết C-O và nhóm N-H của các chuỗi",
       "is_trap": false,
@@ -5547,13 +5719,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 297,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 297 (Review 2020 • Câu 32). : Thực chất của quá trình phosphoryl-oxy hóa là:",
+      "q": "Câu 297 (Review 2020 • Câu 32). Thực chất của quá trình phosphoryl - oxy hóa diễn ra tại màng trong ty thể là:",
       "options": [
-        "A. Vận chuyển điện tử (oxy hóa sinh học) gắn liền với phosphoryl hóa ADP để dự trữ năng lượng dưới dạng ATP",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ghép cặp vận chuyển điện tử (oxy hóa sinh học) với phosphoryl hóa ADP để dự trữ năng lượng dưới dạng ATP",
+        "B. Chuyển trực tiếp nhóm phosphat từ cơ chất cao năng sang ADP không cần chuỗi hô hấp",
+        "C. Thủy phân hoàn toàn ATP để giải phóng nhiệt năng cho tế bào",
+        "D. Tách rời quá trình vận chuyển điện tử khỏi tổng hợp ATP nhờ các chất phá ghép như DNP"
       ],
       "correct_idx": 0,
-      "ans": "A. Vận chuyển điện tử (oxy hóa sinh học) gắn liền với phosphoryl hóa ADP để dự trữ năng lượng dưới dạng ATP",
+      "ans": "A. Ghép cặp vận chuyển điện tử (oxy hóa sinh học) với phosphoryl hóa ADP để dự trữ năng lượng dưới dạng ATP",
       "hint": "Gợi ý: Phosphoryl-oxy hóa diễn ra tại màng trong ty thể là sự ghép cặp giữa hai quá trình: (1) Oxy hóa sinh học (vận chuyển điện tử từ NADH, FADH2 qua chuỗi hô hấp tế bào đến O2, giả…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhosphoryl-oxy hóa diễn ra tại màng trong ty thể là sự ghép cặp giữa hai quá trình: (1) Oxy hóa sinh học (vận chuyển điện tử từ NADH, FADH2 qua chuỗi hô hấp tế bào đến O2, giải phóng năng lượng để bơm H+ ra khoảng gian màng tạo lực vận động proton); và (2) Phosphoryl hóa (dòng H+ quay trở lại chất nền ty thể qua phức hợp ATP synthase thúc đẩy tổng hợp ATP từ ADP + Pi).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu hai quá trình này bị tách rời (nhờ các chất phá ghép như 2,4-dinitrophenol - DNP, thermogenin/UCP1 ở mô mỡ nâu), quá trình vận chuyển điện tử vẫn diễn ra mạnh nhưng năng lượng giải phóng hoàn toàn dưới dạng nhiệt mà không tổng hợp được ATP.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Vận chuyển điện tử và dự trữ năng lượng dưới dạng ATP) CHÍNH XÁC theo giáo trình Hóa sinh ĐHYHN.\n\n📌 Ghi chú tài liệu gốc: Đ/á: vận chuyển điện tử và dự trữ năng lượng dưới dạng ATP",
       "is_trap": false,
@@ -5564,13 +5738,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 298,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 298 (Review 2020 • Câu 33). Tiền chất tạo thành phosphatidin cholin là:",
+      "q": "Câu 298 (Review 2020 • Câu 33). Tiền chất tạo thành Phosphatidylcholin (Lecithin) là:",
       "options": [
-        "A. Cholin (CDP-cholin) và Diacylglycerol (DAG) [hoặc Phosphatidylethanolamin (Cephalin) qua phản ứng methyl hóa ở gan]",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Cholin (dạng hoạt hóa CDP-cholin) + 1,2-Diacylglycerol (hoặc methyl hóa Phosphatidylethanolamin ở gan)",
+        "B. Ceramid + Sphingosin",
+        "C. CDP-diacylglycerol + Inositol",
+        "D. Cholesterol tự do + Acid mật"
       ],
       "correct_idx": 0,
-      "ans": "A. Cholin (CDP-cholin) và Diacylglycerol (DAG) [hoặc Phosphatidylethanolamin (Cephalin) qua phản ứng methyl hóa ở gan]",
+      "ans": "A. Cholin (dạng hoạt hóa CDP-cholin) + 1,2-Diacylglycerol (hoặc methyl hóa Phosphatidylethanolamin ở gan)",
       "hint": "Gợi ý: Phosphatidylcholin (Lecithin) là phospholipid phong phú nhất của màng tế bào, được tổng hợp theo 2 con đường chính: (1) Con đường chủ yếu (con đường Kennedy / de novo): Cholin…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhosphatidylcholin (Lecithin) là phospholipid phong phú nhất của màng tế bào, được tổng hợp theo 2 con đường chính: (1) Con đường chủ yếu (con đường Kennedy / de novo): Cholin được phosphoryl hóa thành phosphocholin, hoạt hóa bằng CTP thành CDP-cholin rồi kết hợp với 1,2-diacylglycerol (DAG, có nguồn gốc từ acid phosphatidic) tạo phosphatidylcholin; (2) Con đường methyl hóa ở gan: Phosphatidylethanolamin nhận 3 nhóm methyl từ S-adenosylmethionin (SAM) tạo thành phosphatidylcholin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhông nhầm với tiền chất của Sphingomyelin (là Ceramid + Phosphatidylcholin) hay tiền chất của Phosphatidylinositol (là CDP-diacylglycerol + Inositol).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc viết sai chính tả 'phosphatidin cholin' (đúng phải là 'Phosphatidylcholin' hay Lecithin) và chưa có đáp án chốt sẵn.",
       "is_trap": false,
@@ -5581,13 +5757,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 299,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 299 (Review 2020 • Câu 34). Insulin kích thích tổng hợp hợp glycogen nhờ:",
+      "q": "Câu 299 (Review 2020 • Câu 34). Insulin kích thích mạnh tổng hợp glycogen tại gan chủ yếu nhờ cơ chế nào?",
       "options": [
-        "A. Kích thích enz glycogen synthase",
-        "B. Tăng tính cảm ứng glucoso của GLUT2"
+        "A. Kích thích (hoạt hóa) enzym glycogen synthase thông qua khử phosphoryl hóa",
+        "B. Tăng tính cảm ứng và huy động kênh GLUT2 trên màng tế bào gan",
+        "C. Phosphoryl hóa glycogen synthase thông qua cAMP và PKA",
+        "D. Hoạt hóa mạnh enzym glycogen phosphorylase ở gan"
       ],
       "correct_idx": 0,
-      "ans": "A. Kích thích enzyme glycogen synthase (thông qua khử phosphoryl hóa)",
+      "ans": "A. Kích thích (hoạt hóa) enzym glycogen synthase thông qua khử phosphoryl hóa",
       "hint": "Gợi ý: Insulin kích thích mạnh quá trình tổng hợp glycogen ở gan và cơ bằng cách hoạt hóa enzyme protein phosphatase-1 (PP1), xúc tác phản ứng khử phosphoryl hóa (dephosphoryl hóa) c…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nInsulin kích thích mạnh quá trình tổng hợp glycogen ở gan và cơ bằng cách hoạt hóa enzyme protein phosphatase-1 (PP1), xúc tác phản ứng khử phosphoryl hóa (dephosphoryl hóa) chuyển Glycogen synthase từ dạng bất hoạt (dạng D, phosphoryl hóa) sang dạng hoạt động (dạng I, khử phosphoryl hóa), đồng thời bất hoạt glycogen phosphorylase (ức chế thoái hóa glycogen).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB sai vì GLUT2 (ở gan, tế bào beta tụy, thận, ruột) là kênh vận chuyển glucose có ái lực thấp (Km cao), hoạt động theo gradient nồng độ và KHÔNG phụ thuộc insulin. Kênh vận chuyển glucose phụ thuộc insulin là GLUT4 (có ở tế bào cơ và mô mỡ). Ngoài ra lưu ý: Insulin hoạt hóa glycogen synthase bằng KHỬ phosphoryl hóa, chứ không phải phosphoryl hóa (Glucagon/Adrenalin mới gây phosphoryl hóa qua cAMP-PKA làm ức chế glycogen synthase và hoạt hóa glycogen phosphorylase).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn và chép thiếu phương án C, D. Lưu ý phương án B ghi 'GLUT2' là sai bản chất (GLUT2 ở gan/tụy vận chuyển glucose không phụ thuộc insulin).",
       "is_trap": false,
@@ -5598,13 +5776,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 300,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 300 (Review 2020 • Câu 35). Pyruvat thành alanin nhờ",
+      "q": "Câu 300 (Review 2020 • Câu 35). Phản ứng chuyển hóa thuận nghịch Pyruvat thành Alanin (Pyruvat + Glutamat ⇌ Alanin + α-cetoglutarat) được xúc tác bởi enzym nào?",
       "options": [
-        "A. Enzyme transaminase (cụ thể: Alanin aminotransferase - ALT / GPT, coenzyme pyridoxal phosphat - PLP)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Enzym transaminase (cụ thể là Alanin aminotransferase - ALT / GPT)",
+        "B. Aspartat aminotransferase (AST / GOT)",
+        "C. Glutamat dehydrogenase (GLDH)",
+        "D. Pyruvat decarboxylase"
       ],
       "correct_idx": 0,
-      "ans": "A. Enzyme transaminase (cụ thể: Alanin aminotransferase - ALT / GPT, coenzyme pyridoxal phosphat - PLP)",
+      "ans": "A. Enzym transaminase (cụ thể là Alanin aminotransferase - ALT / GPT)",
       "hint": "Gợi ý: Phản ứng chuyển hóa thuận nghịch giữa Pyruvat và Alanin là phản ứng trao đổi amin: Pyruvat + Glutamat ⇌ Alanin + α-cetoglutarat, được xúc tác bởi enzyme thuộc nhóm transaminas…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng chuyển hóa thuận nghịch giữa Pyruvat và Alanin là phản ứng trao đổi amin: Pyruvat + Glutamat ⇌ Alanin + α-cetoglutarat, được xúc tác bởi enzyme thuộc nhóm transaminase (aminotransferase), cụ thể là Alanin aminotransferase (ALT, tên cũ là GPT - Glutamat Pyruvat Transaminase) với coenzyme là Pyridoxal phosphat (PLP - dẫn xuất vitamin B6).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhản ứng tương tự giữa Oxaloacetat và Aspartat được xúc tác bởi Aspartat aminotransferase (AST / GOT). Cả ALT và AST đều là các chỉ số sinh hóa quan trọng đánh giá tổn thương hủy hoại tế bào gan (đặc biệt ALT đặc hiệu cho gan hơn AST).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Enzyme transaminase) CHÍNH XÁC (cụ thể nhất là Alanin aminotransferase - ALT hay GPT).\n\n📌 Ghi chú tài liệu gốc: Đ/á: enz transaminase",
       "is_trap": false,
@@ -5615,13 +5795,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 301,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 301 (Review 2020 • Câu 36). Hỏi về cấu trúc bậc 4 của hemoglobin",
+      "q": "Câu 301 (Review 2020 • Câu 36). Nhận định nào sau đây ĐÚNG về cấu trúc bậc 4 của phân tử Hemoglobin (HbA1)?",
       "options": [
-        "A. Hemoglobin là protein cấu trúc bậc 4 gồm 4 tiểu đơn vị (tetramer), mỗi tiểu đơn vị có cấu trúc bậc 3 gồm 1 chuỗi globin gắn với 1 nhân Hem (Fe2+), liên kết với nhau bằng các liên kết yếu không cộng hóa trị (hydro, i…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Gồm 4 tiểu đơn vị (2 chuỗi α, 2 chuỗi β), mỗi chuỗi gắn 1 nhân Hem (Fe2+), liên kết nhau bằng các liên kết yếu không cộng hóa trị và gắn tối đa 4 phân tử O2 theo cơ chế hợp tác",
+        "B. Chỉ gồm 1 chuỗi polypeptid đơn độc gắn 1 nhân Hem tương tự Myoglobin",
+        "C. 4 chuỗi polypeptid gắn chặt với nhau chủ yếu nhờ các cầu nối disulfua (-S-S-) cộng hóa trị",
+        "D. Chỉ có khả năng gắn tối đa 1 phân tử O2 với đường cong phân ly oxy hình hyperbol"
       ],
       "correct_idx": 0,
-      "ans": "A. Hemoglobin là protein cấu trúc bậc 4 gồm 4 tiểu đơn vị (tetramer), mỗi tiểu đơn vị có cấu trúc bậc 3 gồm 1 chuỗi globin gắn với 1 nhân Hem (Fe2+), liên kết với nhau bằng các liên kết yếu không cộng hóa trị (hydro, ion, kỵ nước), có khả năng gắn thuận nghịch tối đa 4 phân tử O2 theo cơ chế hợp tác dị lập thể",
+      "ans": "A. Gồm 4 tiểu đơn vị (2 chuỗi α, 2 chuỗi β), mỗi chuỗi gắn 1 nhân Hem (Fe2+), liên kết nhau bằng các liên kết yếu không cộng hóa trị và gắn tối đa 4 phân tử O2 theo cơ chế hợp tác",
       "hint": "Gợi ý: Ở người trưởng thành bình thường, Hemoglobin chính là HbA1 (α2β2), gồm 4 chuỗi polypeptid (2 chuỗi α có 141 acid amin và 2 chuỗi β có 146 acid amin).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ người trưởng thành bình thường, Hemoglobin chính là HbA1 (α2β2), gồm 4 chuỗi polypeptid (2 chuỗi α có 141 acid amin và 2 chuỗi β có 146 acid amin). Mỗi chuỗi cuộn gập thành cấu trúc bậc 3 và chứa 1 hốc kỵ nước gắn 1 nhân Hem (chứa Fe2+). 4 tiểu đơn vị kết hợp thành cấu trúc bậc 4 (tetramer) nhờ liên kết hydro, tương tác kỵ nước và cầu muối ion (không có cầu disulfua giữa các tiểu đơn vị). Cấu trúc bậc 4 tạo nên hiệu ứng hợp tác (đường cong phân ly oxy hình chữ S) và hiệu ứng Bohr.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nSo sánh với Myoglobin (ở cơ): Myoglobin chỉ là monomer (1 chuỗi polypeptid + 1 nhân Hem), chỉ có đến cấu trúc bậc 3 (KHÔNG có cấu trúc bậc 4), chỉ gắn được 1 phân tử O2 và có đường cong phân ly oxy hình hyperbol.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc chỉ ghi ý tóm tắt câu hỏi mở về cấu trúc bậc 4 của Hemoglobin.",
       "is_trap": false,
@@ -5632,13 +5814,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 302,
       "part": "Phần V",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 302 (Review 2020 • Câu 37). Bệnh cholesterol có tính chất gia đình biểu hiện: tăng LDL",
+      "q": "Câu 302 (Review 2020 • Câu 37). Bệnh tăng cholesterol máu có tính chất gia đình (đột biến thụ thể LDLR) biểu hiện đặc trưng trên xét nghiệm lipid máu là:",
       "options": [
-        "A. Tăng rất cao nồng độ LDL-cholesterol (LDL) trong máu",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tăng rất cao nồng độ LDL-cholesterol trong máu",
+        "B. Thiếu hụt hoàn toàn hoặc giảm rất nặng HDL-cholesterol",
+        "C. Chỉ tăng đơn độc Chylomicron do thiếu enzym LPL",
+        "D. Giảm toàn bộ các thành phần lipoprotein máu"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng rất cao nồng độ LDL-cholesterol (LDL) trong máu",
+      "ans": "A. Tăng rất cao nồng độ LDL-cholesterol trong máu",
       "hint": "Gợi ý: Bệnh tăng cholesterol máu có tính chất gia đình (Familial Hypercholesterolemia - FH) là bệnh di truyền trội trên NST thường, chủ yếu do đột biến gen mã hóa thụ thể LDL (LDL-re…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBệnh tăng cholesterol máu có tính chất gia đình (Familial Hypercholesterolemia - FH) là bệnh di truyền trội trên NST thường, chủ yếu do đột biến gen mã hóa thụ thể LDL (LDL-receptor) trên bề mặt tế bào gan (hoặc đột biến ApoB-100, PCSK9). Do thiếu/hỏng thụ thể LDL, các hạt LDL giàu cholesterol không được tế bào gan thu nhận và thanh thải, dẫn đến nồng độ LDL máu tăng rất cao, lắng đọng cholesterol tạo u vàng (xanthoma) ở gân/da và gây xơ vữa động mạch, nhồi máu cơ tim rất sớm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhông nhầm với bệnh Tangier (đột biến gen ABCA1 gây thiếu hụt trầm trọng HDL) hay tăng chylomicron máu gia đình (thiếu lipoprotein lipase - LPL hoặc ApoC-II gây tăng rất cao chylomicron và triglycerid).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc ghi sẵn kết quả 'tăng LDL' là CHÍNH XÁC.",
       "is_trap": false,
@@ -5649,10 +5833,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 303,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 303 (Review 2020 • Câu 38). Hemoglobin được vận chuyển đến gan nhờ:",
+      "q": "Câu 303 (Review 2020 • Câu 38). Khi hồng cầu vỡ nội mạch, Hemoglobin tự do giải phóng vào huyết tương được gắn và vận chuyển đến hệ liên võng nội mô (gan/lách) nhờ protein nào?",
       "options": [
         "A. Haptoglobin",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Albumin",
+        "C. Hemopexin",
+        "D. Transferrin"
       ],
       "correct_idx": 0,
       "ans": "A. Haptoglobin",
@@ -5666,10 +5852,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 304,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 304 (Review 2020 • Câu 39). Đâu là protein thuần:",
+      "q": "Câu 304 (Review 2020 • Câu 39). Protein nào sau đây thuộc nhóm protein THUẦN (protein đơn giản, thủy phân hoàn toàn chỉ cho các acid amin)?",
       "options": [
         "A. Albumin",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Hemoglobin",
+        "C. Lipoprotein",
+        "D. Glycoprotein"
       ],
       "correct_idx": 0,
       "ans": "A. Albumin",
@@ -5683,10 +5871,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 305,
       "part": "Phần V",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 305 (Review 2020 • Câu 40). Chức năng nào không phải của protein",
+      "q": "Câu 305 (Review 2020 • Câu 40). Chức năng nào sau đây KHÔNG phải là chức năng sinh học chính của protein?",
       "options": [
         "A. Dự trữ năng lượng",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Xúc tác phản ứng sinh hóa",
+        "C. Bảo vệ miễn dịch (kháng thể, bổ thể)",
+        "D. Cấu trúc và nâng đỡ cơ học"
       ],
       "correct_idx": 0,
       "ans": "A. Dự trữ năng lượng",
@@ -5700,13 +5890,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 306,
       "part": "Phần V",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 306 (Review 2020 • Câu 41). (NH2)2CO + H2O -> CO2 + 2NH3\n△ H𝑠 - 76,3 -68,3 -98,7 -19.3\nTính hiệu ứng nhiệt",
+      "q": "Câu 306 (Review 2020 • Câu 41). Cho phản ứng thủy phân ure: (NH2)2CO + H2O → CO2 + 2 NH3. Biết nhiệt tạo thành tiêu chuẩn ΔHs° (kcal/mol) lần lượt là -76,3; -68,3; -98,7; -19,3. Hiệu ứng nhiệt tiêu chuẩn ΔH° của phản ứng là:",
       "options": [
-        "A. ΔH° = +7,3 kcal/mol (phản ứng thu nhiệt)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. +7,3 kcal/mol (phản ứng thu nhiệt)",
+        "B. -7,3 kcal/mol (phản ứng tỏa nhiệt)",
+        "C. +26,6 kcal/mol",
+        "D. -26,6 kcal/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔH° = +7,3 kcal/mol (phản ứng thu nhiệt)",
+      "ans": "A. +7,3 kcal/mol (phản ứng thu nhiệt)",
       "hint": "Gợi ý: Phản ứng thủy phân ure: (NH2)2CO (dd) + H2O (l) → CO2 (dd) + 2 NH3 (dd).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng thủy phân ure: (NH2)2CO (dd) + H2O (l) → CO2 (dd) + 2 NH3 (dd). Áp dụng định luật Hess (tính theo nhiệt tạo thành tiêu chuẩn ΔHs°): ΔH°pư = Σ ΔHs°(sản phẩm) - Σ ΔHs°(chất tham gia) = [ΔHs°(CO2) + 2 × ΔHs°(NH3)] - [ΔHs°((NH2)2CO) + ΔHs°(H2O)] = [-98,7 + 2 × (-19,3)] - [-76,3 + (-68,3)] = (-98,7 - 38,6) - (-144,6) = -137,3 + 144,6 = +7,3 kcal/mol.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nBẫy tính toán hay gặp: (1) Quên nhân hệ số 2 trước ΔHs° của NH3 sẽ ra sai (-98,7 - 19,3 + 144,6 = +26,6 kcal/mol); (2) Lấy chất tham gia trừ sản phẩm sẽ ra ngược dấu (-7,3 kcal/mol); (3) Nhầm lẫn đơn vị kcal/mol với kJ/mol (nếu đổi sang kJ/mol: +7,3 × 4,184 ≈ +30,54 kJ/mol).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn. Bài tập trích nguyên văn từ giáo trình Hóa học ĐHYHN (cũng xuất hiện ở Bài 6 mục 4 tài liệu ISSR). Đơn vị chuẩn là kcal/mol.",
       "is_trap": false,
@@ -5717,13 +5909,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 307,
       "part": "Phần V",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 307 (Review 2020 • Câu 42). Cho phản ứng….: A + B -> C + D\n△ H𝑠:.......................\n△ S\nTính △ G",
+      "q": "Câu 307 (Review 2020 • Câu 42). Để tính biến thiên năng lượng tự do Gibbs chuẩn (ΔG°) của phản ứng A + B → C + D khi biết ΔH° (kcal/mol) và ΔS° (cal/(mol·K)) ở nhiệt độ T (K), công thức và điều kiện phản ứng tự diễn biến theo chiều thuận là:",
       "options": [
-        "A. Công thức tính: ΔG° = ΔH° - T·ΔS° (chú ý đồng nhất đơn vị giữa ΔH° và ΔS°, thường đổi ΔS° từ cal/mol.K sang kcal/mol.K bằng cách chia cho 1000)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔG° = ΔH° − T·(ΔS°/1000); phản ứng tự diễn biến theo chiều thuận khi ΔG° < 0",
+        "B. ΔG° = ΔH° + T·ΔS°; phản ứng tự diễn biến theo chiều thuận khi ΔG° > 0",
+        "C. ΔG° = ΔH° − T·ΔS° (không cần đổi đơn vị cal và kcal); tự diễn biến khi ΔG° < 0",
+        "D. ΔG° = ΔS° − T·ΔH°; tự diễn biến khi ΔG° = 0"
       ],
       "correct_idx": 0,
-      "ans": "A. Công thức tính: ΔG° = ΔH° - T·ΔS° (chú ý đồng nhất đơn vị giữa ΔH° và ΔS°, thường đổi ΔS° từ cal/mol.K sang kcal/mol.K bằng cách chia cho 1000)",
+      "ans": "A. ΔG° = ΔH° − T·(ΔS°/1000); phản ứng tự diễn biến theo chiều thuận khi ΔG° < 0",
       "hint": "Gợi ý: Các bước giải chuẩn bài toán Nhiệt động hóa học S1.2: (1) Tính biến thiên enthalpy phản ứng: ΔH°pư = Σ(ν·ΔHs° sản phẩm) - Σ(ν·ΔHs° chất đầu) [đơn vị kcal/mol hoặc kJ/mol]; (2)…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCác bước giải chuẩn bài toán Nhiệt động hóa học S1.2: (1) Tính biến thiên enthalpy phản ứng: ΔH°pư = Σ(ν·ΔHs° sản phẩm) - Σ(ν·ΔHs° chất đầu) [đơn vị kcal/mol hoặc kJ/mol]; (2) Tính biến thiên entropy phản ứng: ΔS°pư = Σ(ν·S° sản phẩm) - Σ(ν·S° chất đầu) [đơn vị cal/mol.K hoặc J/mol.K]; (3) Tính biến thiên năng lượng tự do Gibbs ở nhiệt độ T (K = t°C + 273): ΔG° = ΔH° - T × (ΔS° / 1000) [nếu ΔH° tính bằng kcal/mol và ΔS° tính bằng cal/mol.K]. Nếu ΔG° < 0 phản ứng tự diễn biến theo chiều thuận; ΔG° > 0 phản ứng không tự diễn biến (tự xảy ra theo chiều nghịch); ΔG° = 0 hệ đạt trạng thái cân bằng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi sai phổ biến nhất của sinh viên là quên chia ΔS° cho 1000 (nhầm lẫn giữa cal và kcal, hoặc giữa J và kJ), dẫn đến sai lệch hàng nghìn lần! Ngoài ra, nếu đề hỏi nhiệt độ đảo chiều phản ứng thì giải phương trình ΔG° = 0 ⇒ T = (ΔH° × 1000) / ΔS°.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là khung bài tập mẫu chưa điền số liệu cụ thể (tương tự dạng Bài 10, 11 mục 5 tài liệu Hóa đại cương ISSR).",
       "is_trap": false,
@@ -5734,13 +5928,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 308,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 308 (Review 2020 • Câu 43). 100ml C6H5NH2 0,1M vào 50ml HCl 0,1M. Cho pkC6H5NH2=9,42. Tính pH",
+      "q": "Câu 308 (Review 2020 • Câu 43). Trộn 100 mL dung dịch anilin C6H5NH2 0,1 M (pKb = 9,42) với 50 mL dung dịch HCl 0,1 M. Giá trị pH của dung dịch thu được là:",
       "options": [
-        "A. pH = 4,58",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 4,58",
+        "B. 9,42",
+        "C. 7,00",
+        "D. 5,42"
       ],
       "correct_idx": 0,
-      "ans": "A. pH = 4,58",
+      "ans": "A. 4,58",
       "hint": "Gợi ý: Tính số mol ban đầu: n(C6H5NH2) = 0,1 L × 0,1 M = 0,01 mol; n(HCl) = 0,05 L × 0,1 M = 0,005 mol.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTính số mol ban đầu: n(C6H5NH2) = 0,1 L × 0,1 M = 0,01 mol; n(HCl) = 0,05 L × 0,1 M = 0,005 mol. Phản ứng xảy ra hoàn toàn: C6H5NH2 + HCl → C6H5NH3Cl. Sau phản ứng, dung dịch thu được là hệ đệm base yếu/muối của nó gồm: n(C6H5NH3+) = 0,005 mol và n(C6H5NH2 dư) = 0,01 - 0,005 = 0,005 mol (thể tích chung V = 0,15 L, nên tỷ lệ nồng độ [C6H5NH3+] / [C6H5NH2] = 0,005 / 0,005 = 1). Áp dụng phương trình Henderson-Hasselbalch cho hệ đệm base: pOH = pKb + log([muối]/[base]) = 9,42 + log(1) = 9,42. Suy ra pH = 14 - pOH = 14 - 9,42 = 4,58.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nBẫy kinh điển: (1) Quên trừ từ 14 mà lấy luôn 9,42 làm pH (9,42 là pOH, không phải pH!); (2) Nhầm pKb = 9,42 thành pKa = 9,42 (thực chất pKa của ion C6H5NH3+ là 14 - 9,42 = 4,58, áp dụng pH = pKa + log([base]/[acid]) = 4,58 + log(1) = 4,58 cũng cho kết quả tương tự).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn. Ký hiệu 'pkC6H5NH2 = 9,42' là pKb của anilin (C6H5NH2).",
       "is_trap": false,
@@ -5751,13 +5947,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 309,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 309 (Review 2020 • Câu 44). Nồng độ ure trong máu là 0,005mol/l , nồng độ NH3 trong nước tiểu là\n0,333mol/l. Tính biến thiên năng lượng tự do khi vận chuyển 1mol ure từ máu vào\nnc tiểu ở nhiệt độ 37",
+      "q": "Câu 309 (Review 2020 • Câu 44). Nồng độ ure trong máu là 0,005 mol/L và nồng độ ure trong nước tiểu là 0,333 mol/L. Biến thiên năng lượng tự do (ΔG) khi vận chuyển 1 mol ure từ máu vào nước tiểu ở 37°C (T = 310 K, R = 1,987 cal/(mol·K)) là:",
       "options": [
-        "A. ΔG ≈ +2586,3 cal (≈ +2,586 kcal/mol ≈ +10,82 kJ/mol)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. +2.586,3 cal/mol (≈ +2,586 kcal/mol ≈ +10,82 kJ/mol)",
+        "B. +258,63 cal/mol",
+        "C. -2.586,3 cal/mol",
+        "D. +1.123,0 cal/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔG ≈ +2586,3 cal (≈ +2,586 kcal/mol ≈ +10,82 kJ/mol)",
+      "ans": "A. +2.586,3 cal/mol (≈ +2,586 kcal/mol ≈ +10,82 kJ/mol)",
       "hint": "Gợi ý: Quá trình vận chuyển ngược chiều gradient nồng độ từ máu (C1 = 0,005 mol/L) vào nước tiểu (C2 = 0,333 mol/L) ở t = 37°C (T = 37 + 273 = 310 K) với n = 1 mol ure.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuá trình vận chuyển ngược chiều gradient nồng độ từ máu (C1 = 0,005 mol/L) vào nước tiểu (C2 = 0,333 mol/L) ở t = 37°C (T = 37 + 273 = 310 K) với n = 1 mol ure. Áp dụng công thức năng lượng tự do thẩm thấu/vận chuyển: ΔG = n · R · T · ln(C2 / C1). Với R = 1,987 cal/(mol·K): ΔG = 1 × 1,987 × 310 × ln(0,333 / 0,005) = 615,97 × ln(66,6) ≈ 615,97 × 4,1987 ≈ +2586,28 cal ≈ +2,586 kcal/mol. Nếu tính theo đơn vị Joule với R = 8,314 J/(mol·K): ΔG = 1 × 8,314 × 310 × ln(66,6) ≈ +10821,5 J ≈ +10,82 kJ/mol. (Lưu ý: Nếu dùng T = 310,15 K thì ΔG ≈ +2587,5 cal). Giá trị ΔG > 0 chứng tỏ đây là quá trình không tự diễn biến, cần tiêu tốn năng lượng (vận chuyển tích cực).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý số mol đề hỏi: Ở đề thi thử Nghệ An (câu 16) và Review K117 (câu 44), đề hỏi vận chuyển 0,1 mol ure nên đáp án là +258,63 cal; còn câu này hỏi vận chuyển 1 mol ure nên đáp án gấp 10 lần là +2586,3 cal (+2,586 kcal). Cũng tránh nhầm dùng log10 thay vì ln (nếu dùng log10 phải nhân thêm 2,303).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH ĐỀ BÀI: Đề gốc chép nhầm 'nồng độ NH3 trong nước tiểu là 0,333 mol/l' — thực chất theo giáo trình Hóa học ĐHYHN (cũng có ở câu 44 Review K117 và câu 16 Đề thi thử Nghệ An) phải là 'nồng độ URE trong nước tiểu là 0,333 mol/l'. Cần giải cho vận chuyển 1 mol ure ở 37°C (T = 310 K).",
       "is_trap": false,
@@ -5768,13 +5966,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 310,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 310 (Review 2020 • Câu 45). Cho pH=8, pHi=...(<8) thì di chuyển về cực âm\n𝑅. 𝑇1 𝑇2\n𝑘𝑇1",
+      "q": "Câu 310 (Review 2020 • Câu 45). Đặt một phân tử protein (hoặc acid amin) có điểm đẳng điện pHi < 8 vào dung dịch đệm có pH = 8 trong một điện trường một chiều. Phân tử đó sẽ tích điện và di chuyển như thế nào?",
       "options": [
-        "A. Di chuyển về cực DƯƠNG (Anod)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tích điện âm (anion) và di chuyển về cực DƯƠNG (Anod)",
+        "B. Tích điện dương (cation) và di chuyển về cực ÂM (Catod)",
+        "C. Trung hòa điện và đứng yên ở giữa điện trường",
+        "D. Chuyển động hỗn loạn không định hướng về điện cực"
       ],
       "correct_idx": 0,
-      "ans": "A. Di chuyển về cực DƯƠNG (Anod)",
+      "ans": "A. Tích điện âm (anion) và di chuyển về cực DƯƠNG (Anod)",
       "hint": "Gợi ý: Điểm đẳng điện (pHi) là giá trị pH mà tại đó tổng điện tích của phân tử acid amin/protein bằng 0 (tồn tại ở dạng ion lưỡng cực, không di chuyển trong điện trường).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐiểm đẳng điện (pHi) là giá trị pH mà tại đó tổng điện tích của phân tử acid amin/protein bằng 0 (tồn tại ở dạng ion lưỡng cực, không di chuyển trong điện trường). Khi đặt phân tử vào môi trường có pH > pHi (môi trường kiềm hơn pHi), phân tử sẽ nhường proton H+ để trở thành ion tích điện ÂM (anion, ví dụ R-CH(NH2)-COO-). Dưới tác dụng của điện trường một chiều, hạt tích điện âm bị hút và di chuyển về phía CỰC DƯƠNG (anod).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhân tử chỉ di chuyển về CỰC ÂM (catod) khi pH < pHi (môi trường acid hơn pHi, phân tử nhận H+ tạo cation tích điện dương). Khi pH = pHi, phân tử đứng yên không di chuyển và có độ tan thấp nhất (dễ kết tủa nhất).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'di chuyển về cực âm' là SAI NGƯỢC HOÀN TOÀN! Khi pH > pHi (ở đây pH = 8 > pHi), phân tử protein/acid amin/hạt keo tồn tại chủ yếu ở dạng ANION (tích điện ÂM) nên trong điện trường sẽ di chuyển về CỰC DƯƠNG (Anod)! Ngoài ra, 3 ký tự công thức ở cuối chuỗi là do lỗi OCR ghép nhầm từ Câu 46.",
       "is_trap": false,
@@ -5785,13 +5985,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 311,
       "part": "Phần V",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 311 (Review 2020 • Câu 46). Nói chung có các câu tính pH, có các câu dùng đến ct E = . ln\n𝑇2 − 𝑇1 𝑘𝑇2\n, △ G = - RT.lnK",
+      "q": "Câu 311 (Review 2020 • Câu 46). Bộ công thức chuẩn Hóa đại cương (phương trình Arrhenius tính năng lượng hoạt hóa Ea theo kT1, kT2 ở T2 > T1 và liên hệ giữa ΔG° với hằng số cân bằng K) là:",
       "options": [
-        "A. Hệ thống công thức trọng tâm Hóa đại cương S1.2: (1) pH dung dịch acid/base/đệm; (2) Phương trình Arrhenius: Ea = [R·T1·T2 / (T2 - T1)] · ln(kT2 / kT1); (3) Liên hệ ΔG° và hằng số cân bằng: ΔG° = -R·T·ln(K)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ea = [R·T1·T2 / (T2 − T1)] · ln(kT2 / kT1) và ΔG° = −R·T·ln(K)",
+        "B. Ea = [R·T1·T2 / (T2 − T1)] · ln(kT1 / kT2) và ΔG° = +R·T·ln(K)",
+        "C. Ea = [R·(T2 − T1) / (T1·T2)] · ln(kT2 / kT1) và ΔG° = −R·T·log(K)",
+        "D. Ea = R·T·ln(kT2 / kT1) và ΔG° = −R·T / ln(K)"
       ],
       "correct_idx": 0,
-      "ans": "A. Hệ thống công thức trọng tâm Hóa đại cương S1.2: (1) pH dung dịch acid/base/đệm; (2) Phương trình Arrhenius: Ea = [R·T1·T2 / (T2 - T1)] · ln(kT2 / kT1); (3) Liên hệ ΔG° và hằng số cân bằng: ΔG° = -R·T·ln(K)",
+      "ans": "A. Ea = [R·T1·T2 / (T2 − T1)] · ln(kT2 / kT1) và ΔG° = −R·T·ln(K)",
       "hint": "Gợi ý: Câu này là ghi chú tổng hợp các dạng công thức hay thi: (1) Tính pH: acid mạnh pH = -log(Ca); acid yếu pH = 1/2(pKa - log Ca); hệ đệm acid pH = pKa + log([Muối]/[Acid]); hệ đệ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCâu này là ghi chú tổng hợp các dạng công thức hay thi: (1) Tính pH: acid mạnh pH = -log(Ca); acid yếu pH = 1/2(pKa - log Ca); hệ đệm acid pH = pKa + log([Muối]/[Acid]); hệ đệm base pOH = pKb + log([Muối]/[Base]) và pH = 14 - pOH. (2) Phương trình Arrhenius tính năng lượng hoạt hóa Ea từ hằng số tốc độ k tại 2 nhiệt độ T1, T2: ln(k2/k1) = (Ea/R)·(1/T1 - 1/T2) ⇒ Ea = [R·T1·T2 / (T2 - T1)] · ln(k2 / k1) (dùng R = 8,314 J/mol.K hoặc 1,987 cal/mol.K). (3) Đẳng nhiệt Van't Hoff ở trạng thái chuẩn: ΔG° = -R·T·ln(K_cb).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nChú ý 3 lỗi hay mất điểm khi bấm máy: (1) Đổi nhiệt độ từ °C sang K (T = t + 273); (2) Chọn R khớp đơn vị với Ea và ΔG° (J thì 8,314; cal thì 1,987; nếu đáp án là kJ hoặc kcal nhớ chia 1000); (3) Luôn kiểm tra dấu: Ea luôn dương (Ea > 0), và nếu K_cb > 1 thì ΔG° < 0 (chiều thuận ưu thế).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH CÔNG THỨC TRONG ĐỀ GỐC: Công thức tính năng lượng hoạt hóa Arrhenius trong đề ghi 'Ea = [R·T1·T2 / (T2 - T1)] · ln(kT1 / kT2)' là BỊ NGƯỢC TỶ SỐ k (nếu T2 > T1 thì kT2 > kT1 nên ln(kT1/kT2) < 0, sẽ ra Ea âm vô lý!). Công thức chuẩn phải là: Ea = [R·T1·T2 / (T2 - T1)] · ln(kT2 / kT1).",
       "is_trap": false,
@@ -5802,13 +6004,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 312,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 312 (Review 2020 • Câu 47). : Cho 0,245g acid benzoic vào 20g benzen thu được dung dịch có nhiệt độ\nđông đặc là 5,232. Biết nhiệt độ đông đặc của benzen là 5,478 và kđ=4,9. Tính độ tụ\ncủa acid benzoic trong benzen",
+      "q": "Câu 312 (Review 2020 • Câu 47). Cho 0,245 g acid benzoic (M = 122 g/mol) vào 20 g benzen thu được dung dịch có nhiệt độ đông đặc 5,232°C (benzen nguyên chất đông đặc ở 5,478°C; kđ = 4,9). Độ tụ của acid benzoic trong benzen là:",
       "options": [
-        "A. Độ tụ = 2 (acid benzoic tồn tại ở dạng dimer trong dung môi benzen)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Độ tụ n = 2 (tồn tại ở dạng dimer)",
+        "B. Độ tụ n = 0,5",
+        "C. Độ tụ n = 1",
+        "D. Độ tụ n = 3"
       ],
       "correct_idx": 0,
-      "ans": "A. Độ tụ = 2 (acid benzoic tồn tại ở dạng dimer trong dung môi benzen)",
+      "ans": "A. Độ tụ n = 2 (tồn tại ở dạng dimer)",
       "hint": "Gợi ý: Ta có khối lượng chất tan (acid benzoic, C6H5COOH, M_lý_thuyết = 122 g/mol): m_ct = 0,245 g; khối lượng dung môi benzen: m_dm = 20 g; độ hạ nhiệt độ đông đặc: ΔT_đ = T°_đ - T_…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTa có khối lượng chất tan (acid benzoic, C6H5COOH, M_lý_thuyết = 122 g/mol): m_ct = 0,245 g; khối lượng dung môi benzen: m_dm = 20 g; độ hạ nhiệt độ đông đặc: ΔT_đ = T°_đ - T_đ = 5,478 - 5,232 = 0,246°C; hằng số nghiệm đông k_đ = 4,9. Áp dụng định luật Raoult II: ΔT_đ = k_đ × C_m = k_đ × (m_ct × 1000) / (M_tn × m_dm) ⇒ Khối lượng mol thực nghiệm M_tn = (k_đ × m_ct × 1000) / (ΔT_đ × m_dm) = (4,9 × 0,245 × 1000) / (0,246 × 20) = 1200,5 / 4,92 = 244,0 g/mol. Độ tụ (hệ số kết hợp) của acid benzoic trong benzen là: n = M_tn / M_lt = 244 / 122 = 2.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nGiải thích bản chất hóa học: Trong dung môi không phân cực như benzen, 2 phân tử acid benzoic liên kết với nhau qua 2 liên kết hydro liên phân tử giữa các nhóm -COOH tạo thành phân tử kép (dimer) nên khối lượng mol đo được bằng phương pháp nghiệm đông gấp đôi thực tế (độ tụ = 2). Không nhầm lẫn độ tụ (n = M_tn / M_lt = 2) với hệ số đẳng trương Van't Hoff (i = M_lt / M_tn = 0,5).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn. Bài tập kinh điển trong giáo trình Hóa học ĐHYHN (cũng xuất hiện ở câu 26 Review K118).",
       "is_trap": false,
@@ -5819,13 +6023,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 313,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 313 (Review 2020 • Câu 48). N ở vị trí nào có tính bazo mạnh nhất\n\n[MÔ TẢ HÌNH ẢNH CẤU TRÚC KÈM THEO]: Công thức cấu tạo của Theophyllin (1,3-dimethylxanthin — dẫn xuất nhân purin/xanthin gồm vòng pyrimidindion có 2 nhóm C=O gắn với 2 nguyên tử N mang nhóm -CH3, ngưng tụ với vòng imidazol có 1 nguyên tử N dạng -NH- [N7] và 1 nguyên tử N dạng =N- [N9] chưa bão hòa có cặp electron tự do lai hóa sp2).",
+      "q": "Câu 313 (Review 2020 • Câu 48). Trong phân tử Theophyllin (1,3-dimethylxanthin, dẫn xuất nhân purin/xanthin gồm vòng pyrimidindion có N1, N3 gắn kề nhóm C=O ngưng tụ với vòng imidazol có N7 dạng -NH- và N9 dạng =N-), nguyên tử Nitơ nào có tính base mạnh nhất?",
       "options": [
-        "A. Nguyên tử N ở vị trí N9 (nguyên tử =N- chưa bão hòa kiểu pyridin trong vòng imidazol 5 cạnh)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nguyên tử N9 (=N- chưa bão hòa kiểu pyridin trong vòng imidazol 5 cạnh, lai hóa sp2)",
+        "B. Nguyên tử N7 (-NH- kiểu pyrol trong vòng imidazol có cặp e tham gia hệ thơm 6π)",
+        "C. Nguyên tử N1 gắn kề nhóm carbonyl C=O trong vòng pyrimidindion",
+        "D. Nguyên tử N3 gắn kề hai nhóm carbonyl C=O trong vòng pyrimidindion"
       ],
       "correct_idx": 0,
-      "ans": "A. Nguyên tử N ở vị trí N9 (nguyên tử =N- chưa bão hòa kiểu pyridin trong vòng imidazol 5 cạnh)",
+      "ans": "A. Nguyên tử N9 (=N- chưa bão hòa kiểu pyridin trong vòng imidazol 5 cạnh, lai hóa sp2)",
       "hint": "Gợi ý: Trong phân tử Theophyllin (dẫn xuất nhân purin/xanthin) có 4 nguyên tử nitơ: (1) Hai nguyên tử N1 và N3 (trong vòng pyrimidindion 6 cạnh, gắn nhóm -CH3) đều nằm kề nhóm carbon…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong phân tử Theophyllin (dẫn xuất nhân purin/xanthin) có 4 nguyên tử nitơ: (1) Hai nguyên tử N1 và N3 (trong vòng pyrimidindion 6 cạnh, gắn nhóm -CH3) đều nằm kề nhóm carbonyl C=O nên cặp electron tự do của chúng liên hợp mạnh với nhóm C=O (bản chất amid) → hầu như mất hoàn toàn tính base; (2) Nguyên tử N7 (-NH- trong vòng imidazol 5 cạnh, kiểu pyrol) có cặp electron tự do tham gia vào hệ thống 6 electron π thơm của vòng → rất khó nhận proton (thậm chí H ở N7 còn có tính acid yếu); (3) Nguyên tử N9 (=N- trong vòng imidazol 5 cạnh, kiểu pyridin) ở trạng thái lai hóa sp2, có cặp electron tự do nằm trên orbital lai hóa sp2 hướng ra ngoài mặt phẳng vòng và KHÔNG tham gia vào hệ liên hợp thơm → dễ dàng nhận proton H+ nhất, có tính base mạnh nhất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nQuy tắc vàng giải mọi bài tập so sánh tính base của N trong dị vòng (Histidin, Histamin, Purin, Theophyllin, Cafein, Nicotin...): N kiểu amin béo (sp3, mạch ngoài, không liên hợp) > N kiểu pyridin (=N-, sp2, cặp e tự do ngoài hệ thơm) >> N kiểu pyrol (-NH-, cặp e tham gia hệ thơm) và N kiểu amid (-NH-CO-, cặp e liên hợp hút về C=O).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc đính kèm hình công thức cấu tạo của Theophyllin (1,3-dimethylxanthin) nhưng chưa đánh số và chưa có đáp án chốt sẵn.",
       "is_trap": false,
@@ -5855,13 +6061,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 315,
       "part": "Phần V",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 315 (Review 2020 • Câu 50). Dùng hệ đệm nào phù hợp…..",
+      "q": "Câu 315 (Review 2020 • Câu 50). Nguyên tắc cốt lõi để lựa chọn một hệ đệm (dung dịch đệm) phù hợp cho một giá trị pH mục tiêu là:",
       "options": [
-        "A. Chọn hệ đệm có giá trị pKa (của thành phần acid liên hợp) gần nhất với pH cần duy trì (nằm trong vùng đệm hiệu quả: pH = pKa ± 1)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chọn hệ đệm có giá trị pKa của acid liên hợp gần nhất với pH mục tiêu (nằm trong vùng đệm hiệu quả pH = pKa ± 1)",
+        "B. Chọn hệ đệm có pKa cách xa pH mục tiêu ít nhất 3 đơn vị pH",
+        "C. Luôn chọn trực tiếp base có pKb bằng giá trị pH mục tiêu mà không cần đổi sang pKa",
+        "D. Mọi hệ đệm đều đạt năng lực đệm cực đại khi [Base liên hợp] gấp 100 lần [Acid]"
       ],
       "correct_idx": 0,
-      "ans": "A. Chọn hệ đệm có giá trị pKa (của thành phần acid liên hợp) gần nhất với pH cần duy trì (nằm trong vùng đệm hiệu quả: pH = pKa ± 1)",
+      "ans": "A. Chọn hệ đệm có giá trị pKa của acid liên hợp gần nhất với pH mục tiêu (nằm trong vùng đệm hiệu quả pH = pKa ± 1)",
       "hint": "Gợi ý: Theo phương trình Henderson-Hasselbalch: pH = pKa + log([Base liên hợp]/[Acid]).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo phương trình Henderson-Hasselbalch: pH = pKa + log([Base liên hợp]/[Acid]). Khả năng đệm (đệm năng) của một dung dịch đệm đạt cực đại khi [Acid] = [Base liên hợp], tức pH = pKa, và hệ đệm chỉ hoạt động hiệu quả trong khoảng pH = pKa ± 1. Ví dụ trong sinh học/hóa học y học: (1) Để đệm ở pH ≈ 4,76 chọn đệm acetat (CH3COOH/CH3COONa, pKa = 4,76); (2) Để đệm ở pH ≈ 7,2 chọn đệm phosphat (H2PO4-/HPO4^2-, pKa2 = 7,21); (3) Để đệm ở pH ≈ 9,25 chọn đệm amoni (NH4+/NH3, pKa = 9,25); (4) Ở máu người (pH = 7,35–7,45), hệ đệm bicarbonat (H2CO3/HCO3-, pKa = 6,1) chiếm ưu thế nhờ là hệ đệm mở điều hòa được qua phổi (CO2) và thận (HCO3-).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý bẫy: Nếu đề cho pKb của một base yếu (như NH3 có pKb = 4,75), bắt buộc phải đổi sang pKa = 14 - pKb = 9,25 trước khi so sánh với pH yêu cầu; tuyệt đối không so sánh trực tiếp pKb với pH.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là câu hỏi tóm tắt dạng bài chọn hệ đệm phù hợp cho một giá trị pH mục tiêu (ví dụ pH = 8 như câu 28 Review K118).",
       "is_trap": false,
@@ -5872,13 +6080,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 316,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 316 (Review 2020 • Câu 51). Bt liên quan tìm m,M dựa vào CT π = RCT",
+      "q": "Câu 316 (Review 2020 • Câu 51). Theo định luật Van't Hoff về áp suất thẩm thấu của dung dịch loãng chất không điện ly (π = R·CM·T), công thức xác định khối lượng mol phân tử M của đại phân tử (như protein) từ khối lượng chất tan m (g) trong thể tích V (L) là:",
       "options": [
-        "A. Công thức chuẩn: π = R · C_M · T = R · (m / (M · V)) · T ⇒ M = (m · R · T) / (π · V) và m = (π · M · V) / (R · T)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. M = (m · R · T) / (π · V)",
+        "B. M = (π · V) / (m · R · T)",
+        "C. M = (m · π · V) / (R · T)",
+        "D. M = (π · R · T) / (m · V)"
       ],
       "correct_idx": 0,
-      "ans": "A. Công thức chuẩn: π = R · C_M · T = R · (m / (M · V)) · T ⇒ M = (m · R · T) / (π · V) và m = (π · M · V) / (R · T)",
+      "ans": "A. M = (m · R · T) / (π · V)",
       "hint": "Gợi ý: Áp dụng định luật Van't Hoff cho dung dịch loãng chất không điện ly (hoặc đại phân tử sinh học như protein/hemoglobin): π = R · C_M · T (với π là áp suất thẩm thấu tính bằng a…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nÁp dụng định luật Van't Hoff cho dung dịch loãng chất không điện ly (hoặc đại phân tử sinh học như protein/hemoglobin): π = R · C_M · T (với π là áp suất thẩm thấu tính bằng atm; R = 0,082 L·atm/(mol·K); C_M = n/V = m/(M·V) là nồng độ mol/L; T = t°C + 273 là nhiệt độ tuyệt đối tính bằng K). Ví dụ kinh điển trong đề S1.2: Hòa tan 80g hemoglobin vào 1 lít nước ở 4°C (T = 277 K) đo được π = 0,026 atm ⇒ M = (80 × 0,082 × 277) / (0,026 × 1) ≈ 69.889 ≈ 70.000 g/mol.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý nếu chất tan là chất điện ly (như NaCl, CaCl2) thì phải nhân thêm hệ số đẳng trương Van't Hoff (i): π = i · R · C_M · T (với chất điện ly mạnh phân ly hoàn toàn: i = số ion tạo thành, ví dụ NaCl có i = 2, CaCl2 có i = 3). Cũng chú ý đổi đơn vị thể tích V sang Lít (1 L = 1000 mL) và nhiệt độ sang Kelvin.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là ghi chú dạng bài tập áp suất thẩm thấu (tương tự câu 77 đề HTTC, câu 41 Review K117 và câu 85 đề Nghệ An).",
       "is_trap": false,
@@ -5889,13 +6099,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 317,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 317 (Review 2020 • Câu 52). Nguyên tố chiếm 0,25% trọng lượng cơ thể có lớp e thứ 3( ngoài cùng) là 3\n, tính số proton",
+      "q": "Câu 317 (Review 2020 • Câu 52). Một nguyên tố thiết yếu thuộc chu kỳ 3 có 3 electron độc thân ở phân lớp ngoài cùng (3p3), tham gia cấu tạo xương, răng, ATP và acid nucleic có số proton (Z) bằng:",
       "options": [
-        "A. Z = 15 (Phosphor - P, nếu đề gốc hỏi '3e độc thân ở lớp 3 / chu kì 3' như Review K118); Z = 13 (Nhôm - Al, nếu giải đúng từng chữ 'lớp thứ 3 có tổng 3e'); Z = 16 (Lưu huỳnh - S, nếu xét nguyên tố chu kì 3 chiếm 0,25…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 15 (Phosphor - P)",
+        "B. 13 (Nhôm - Al)",
+        "C. 16 (Lưu huỳnh - S)",
+        "D. 19 (Kali - K)"
       ],
       "correct_idx": 0,
-      "ans": "A. Z = 15 (Phosphor - P, nếu đề gốc hỏi '3e độc thân ở lớp 3 / chu kì 3' như Review K118); Z = 13 (Nhôm - Al, nếu giải đúng từng chữ 'lớp thứ 3 có tổng 3e'); Z = 16 (Lưu huỳnh - S, nếu xét nguyên tố chu kì 3 chiếm 0,25% khối lượng cơ thể)",
+      "ans": "A. 15 (Phosphor - P)",
       "hint": "Gợi ý: Phân tích đối chiếu chuẩn Giáo trình Hóa vô cơ Y học ĐHYHN:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tích đối chiếu chuẩn Giáo trình Hóa vô cơ Y học ĐHYHN:\n- Thành phần % khối lượng cơ thể: O (~65%), C (~18%), H (~10%), N (~3%), Ca (~1,5%), P (~1,0%), K (~0,25–0,35%), S (~0,25%), Na (~0,15%), Cl (~0,15%), Mg (~0,05%).\n- Đối chiếu cấu hình electron:\n  + Nếu lớp thứ 3 (ngoài cùng) có tổng 3 electron: 1s2 2s2 2p6 3s2 3p1 → Z = 13 (Al, nguyên tố vi lượng/không thiết yếu).\n  + Nếu phân lớp ngoài cùng 3p có 3 electron (tức có 3e độc thân ở chu kì 3, khớp với Câu 39 Review S1.2 K118: 'Nguyên tử có 3e độc thân, ở chu kì 3 thì là nguyên tử có số p là?'): 1s2 2s2 2p6 3s2 3p3 → Z = 15 (P, chiếm ~1% khối lượng cơ thể, cấu tạo xương răng, ATP, DNA).\n  + Nếu là nguyên tố chu kì 3 chiếm đúng 0,25% trọng lượng cơ thể: Lưu huỳnh S (Z = 16, 1s2 2s2 2p6 3s2 3p4, có 6e lớp ngoài cùng, 2e độc thân).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhi gặp câu này trong phòng thi chính thức, hãy đọc cực kỹ từ khóa: nếu có cụm '3e độc thân ở chu kì 3' → chọn ngay 15 (P); nếu có cụm 'lớp ngoài cùng là lớp thứ 3 có 3e' (không nhắc sinh học) → chọn 13 (Al); nếu chỉ hỏi nguyên tố chiếm 0,25% trọng lượng cơ thể có mặt trong cầu disulfua protein (Cys, Met) → chọn 16 (S).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG LỖI TRỘN DỮ KIỆN CỦA ĐỀ GỐC: Đề gốc ghép lẫn 3 dữ kiện mâu thuẫn nhau theo Hóa vô cơ y học ĐHYHN: (1) Nếu giải thuần túy theo 'lớp e thứ 3 (ngoài cùng) có 3e' → Z = 13 (Al), nhưng Al KHÔNG chiếm 0,25% trọng lượng cơ thể; (2) Nếu đề gốc thực chất là 'có 3e độc thân ở chu kì 3 (phân lớp 3p có 3e)' (như Câu 39 Review K118) → Z = 15 (Phosphor - P), nhưng P chiếm ~1% trọng lượng cơ thể; (3) Nguyên tố chu kì 3 chiếm đúng 0,25% trọng lượng cơ thể là Lưu huỳnh (S, Z = 16, lớp ngoài cùng có 6e, 2e độc thân) hoặc Kali (K, Z = 19, chu kì 4, chiếm ~0,25–0,35%).",
       "is_trap": false,
@@ -5906,10 +6118,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 318,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 318 (Review 2020 • Câu 53). tham gia cấu tạo xương răng, tế bào có mấy proton",
+      "q": "Câu 318 (Review 2020 • Câu 53). Nguyên tố phi kim chiếm ~1% trọng lượng cơ thể, vừa tham gia cấu tạo xương răng (dạng hydroxyapatit) vừa cấu tạo màng tế bào (phospholipid), acid nucleic và ATP có số proton bằng:",
       "options": [
         "A. 15 (Phosphor - P)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. 20 (Canxi - Ca)",
+        "C. 12 (Magie - Mg)",
+        "D. 16 (Lưu huỳnh - S)"
       ],
       "correct_idx": 0,
       "ans": "A. 15 (Phosphor - P)",
@@ -5942,13 +6156,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 320,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 320 (Review 2020 • Câu 55). Cho a. tartric và 2,3,4 trihydroxybutanoic, hỏi có bao nhiêu vị trí carbon bất\nđối",
+      "q": "Câu 320 (Review 2020 • Câu 55). Cho hai phân tử acid tartric (HOOC-CH(OH)-CH(OH)-COOH) và acid 2,3,4-trihydroxybutanoic (HOOC-CH(OH)-CH(OH)-CH2OH). Số vị trí carbon bất đối xứng (C*) của hai chất này lần lượt là:",
       "options": [
-        "A. Cả hai chất đều có 2 vị trí carbon bất đối (C2 và C3). [Nếu đề hỏi số đồng phân quang học: Acid tartric có 3 đồng phân quang học; Acid 2,3,4-trihydroxybutanoic có 4 đồng phân quang học]",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 2 và 2 (tại C2 và C3 ở cả hai phân tử)",
+        "B. 2 và 3",
+        "C. 3 và 4",
+        "D. 1 và 2"
       ],
       "correct_idx": 0,
-      "ans": "A. Cả hai chất đều có 2 vị trí carbon bất đối (C2 và C3). [Nếu đề hỏi số đồng phân quang học: Acid tartric có 3 đồng phân quang học; Acid 2,3,4-trihydroxybutanoic có 4 đồng phân quang học]",
+      "ans": "A. 2 và 2 (tại C2 và C3 ở cả hai phân tử)",
       "hint": "Gợi ý: Phân tích công thức cấu tạo:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tích công thức cấu tạo:\n1. Acid tartric: HOOC-C*H(OH)-C*H(OH)-COOH. Có 2 nguyên tử carbon bất đối (C2 và C3, mỗi C liên kết với 4 nhóm thế khác nhau: -H, -OH, -COOH và phần còn lại của mạch). Tuy nhiên, do phân tử có cấu tạo đối xứng (2 nửa giống hệt nhau), số đồng phân quang học giảm từ 2^2 = 4 xuống còn 3 (gồm 1 đôi đối quang D/L và 1 đồng phân meso không quang hoạt).\n2. Acid 2,3,4-trihydroxybutanoic: HOOC-C*H(OH)-C*H(OH)-CH2OH. Cũng có đúng 2 nguyên tử carbon bất đối là C2 và C3 (C4 là -CH2OH có 2 nguyên tử H giống nhau nên KHÔNG bất đối; C1 là -COOH lai hóa sp2 nên không bất đối). Do phân tử KHÔNG có mặt phẳng đối xứng (một đầu -COOH, một đầu -CH2OH), số đồng phân quang học là 2^2 = 4 đồng phân.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nBẫy kinh điển trong phòng thi: Đọc lướt thấy chữ 'tartric' liền khoanh số 3 hoặc thấy '2,3,4-trihydroxybutanoic' đếm nhầm C4 thành 3 carbon bất đối (C4 gắn 2 nguyên tử H nên không bao giờ là C*!). Luôn đọc kỹ đề hỏi 'số C*' (cả hai đều là 2) hay 'số đồng phân quang học' (lần lượt là 3 và 4).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn. Cần phân biệt cực kỳ rõ ràng giữa 'SỐ VỊ TRÍ CARBON BẤT ĐỐI (C*)' với 'SỐ ĐỒNG PHÂN QUANG HỌC' (đề gốc hỏi số vị trí C bất đối, còn câu 38 Review K118 hỏi số đồng phân quang học).",
       "is_trap": false,
@@ -5978,13 +6194,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 322,
       "part": "Phần V",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 322 (Review 2020 • Câu 57). Lưỡng giới giả nam:",
+      "q": "Câu 322 (Review 2020 • Câu 57). Theo phân loại Di truyền Y học ĐHYHN (dựa trên tuyến sinh dục), đặc điểm chuẩn của Lưỡng giới giả nam (ví dụ Hội chứng tinh hoàn nữ hóa) là:",
       "options": [
-        "A. Người có tuyến sinh dục là TINH HOÀN, karyotype thường là 46,XY (hoặc 47,XXY; khảm...), nhưng hình thái cơ quan sinh dục ngoài ái nam ái nữ hoặc hướng nữ (điển hình: Hội chứng tinh hoàn nữ hóa do đột biến gen thụ th…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Có tuyến sinh dục là TINH HOÀN, karyotype thường 46,XY, nhưng cơ quan sinh dục ngoài ái nam ái nữ hoặc hướng nữ",
+        "B. Có tuyến sinh dục là BUỒNG TRỨNG, karyotype 46,XX, cơ quan sinh dục ngoài bị nam hóa",
+        "C. Có đồng thời cả tổ chức tinh hoàn lẫn buồng trứng trong cơ thể",
+        "D. Bộ NST 45,X kèm không có tuyến sinh dục và phù bạch huyết mu bàn tay chân"
       ],
       "correct_idx": 0,
-      "ans": "A. Người có tuyến sinh dục là TINH HOÀN, karyotype thường là 46,XY (hoặc 47,XXY; khảm...), nhưng hình thái cơ quan sinh dục ngoài ái nam ái nữ hoặc hướng nữ (điển hình: Hội chứng tinh hoàn nữ hóa do đột biến gen thụ thể androgen trên NST X)",
+      "ans": "A. Có tuyến sinh dục là TINH HOÀN, karyotype thường 46,XY, nhưng cơ quan sinh dục ngoài ái nam ái nữ hoặc hướng nữ",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học ĐHYHN (bài Đại cương bệnh học NST / Rối loạn phát triển giới tính), phân loại lưỡng giới dựa vào TUYẾN SINH DỤC (không phải dựa vào hình thái n…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học ĐHYHN (bài Đại cương bệnh học NST / Rối loạn phát triển giới tính), phân loại lưỡng giới dựa vào TUYẾN SINH DỤC (không phải dựa vào hình thái ngoài): (1) Lưỡng giới giả nam: tuyến sinh dục là TINH HOÀN, karyotype thường 46,XY, nhưng do giảm/kháng tác dụng của androgen hoặc rối loạn tổng hợp testosteron nên cơ quan sinh dục ngoài kém nam hóa (ái nam ái nữ hoặc hình thái nữ hoàn toàn như hội chứng tinh hoàn nữ hóa - Morris, không có tử cung và vòi trứng vì tinh hoàn vẫn tiết AMH); (2) Lưỡng giới giả nữ: tuyến sinh dục là BUỒNG TRỨNG, karyotype 46,XX, nhưng cơ quan sinh dục ngoài bị nam hóa (thường do tăng sản thượng thận bẩm sinh); (3) Lưỡng giới thật: có ĐỒNG THỜI cả tổ chức tinh hoàn và buồng trứng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nTại sao mô tả 'nam có tử cung, 46,XY' trong đáp án gốc dễ gây nhầm? Đó chỉ là một thể rất hẹp do thiếu yếu tố ức chế ống Müller (AMH/thụ thể AMH). Trong ngân hàng câu hỏi ĐHYHN (xem cả Review Minh Anh trang 5), đặc điểm kinh điển luôn được hỏi về lưỡng giới giả nam là: 'có tinh hoàn, karyotype thường 46,XY, cơ quan sinh dục ngoài ái nam ái nữ/hướng nữ (hội chứng tinh hoàn nữ hóa)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'hình thái là nam có tử cung, karyotyp là 46,XY' là CHƯA CHUẨN/DỄ GÂY HIỂU NHẦM (đó chỉ mô tả một thể cực hiếm là hội chứng tồn tại ống Müller - PMDS). Theo giáo trình Di truyền Y học ĐHYHN, định nghĩa chuẩn của Lưỡng giới giả nam là: Có tuyến sinh dục là TINH HOÀN, bộ NST thường là 46,XY (hoặc khảm), nhưng cơ quan sinh dục ngoài ái nam ái nữ ở nhiều mức độ hoặc hoàn toàn hướng NỮ (điển hình là Hội chứng tinh hoàn nữ hóa / kháng androgen).\n\n📌 Ghi chú tài liệu gốc: Đ/á: hình thái là nam có tử cung, karyotyp là 46,XY",
       "is_trap": false,
@@ -5995,13 +6213,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 323,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 323 (Review 2020 • Câu 58). Ý nào về thí nghiệm Griffith là đúng:",
+      "q": "Câu 323 (Review 2020 • Câu 58). Kết luận khoa học chính xác nhất từ thí nghiệm của Frederick Griffith (1928) trên phế cầu khuẩn là:",
       "options": [
-        "A. Tìm ra hiện tượng chuyển thể (biến nạp - transformation) ở phế cầu khuẩn",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Phát hiện hiện tượng chuyển thể (biến nạp - transformation) ở phế cầu khuẩn",
+        "B. Chứng minh trực tiếp bằng enzym DNase rằng ADN là vật chất di truyền",
+        "C. Chứng minh ARN là vật chất di truyền của virus khảm thuốc lá",
+        "D. Phát hiện cơ chế tải nạp qua thực khuẩn thể phage T2"
       ],
       "correct_idx": 0,
-      "ans": "A. Tìm ra hiện tượng chuyển thể (biến nạp - transformation) ở phế cầu khuẩn",
+      "ans": "A. Phát hiện hiện tượng chuyển thể (biến nạp - transformation) ở phế cầu khuẩn",
       "hint": "Gợi ý: Năm 1928, Frederick Griffith làm thí nghiệm trên 2 chủng phế cầu khuẩn (Streptococcus pneumoniae): chủng S (có vỏ polysaccharid, gây độc làm chết chuột) và chủng R (không vỏ,…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nNăm 1928, Frederick Griffith làm thí nghiệm trên 2 chủng phế cầu khuẩn (Streptococcus pneumoniae): chủng S (có vỏ polysaccharid, gây độc làm chết chuột) và chủng R (không vỏ, không gây độc). Khi trộn chủng R sống với chủng S đã bị giết chết bằng nhiệt rồi tiêm cho chuột, một số chuột bị chết và từ máu chuột chết phân lập được chủng S sống có độc lực. Griffith kết luận đã có một 'nguyên lý chuyển thể' từ chủng S chết truyền sang biến đổi chủng R thành chủng S (hiện tượng chuyển thể / biến nạp).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý phân biệt vai trò các nhà khoa học: Griffith (1928) chỉ phát hiện ra hiện tượng chuyển thể nhưng CHƯA chứng minh được bản chất chất gây chuyển thể là DNA. Đến năm 1944, Avery, MacLeod và McCarty mới chứng minh bản chất hóa học của nhân tố chuyển thể chính là DNA (nhờ dùng enzyme DNase phá hủy DNA thì mất khả năng chuyển thể, còn RNase hay protease thì không).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Tìm ra hiện tượng chuyển thể / biến nạp) CHÍNH XÁC.\n\n📌 Ghi chú tài liệu gốc: Đ/á: tìm ra hiện tượng chuyển thể",
       "is_trap": false,
@@ -6012,13 +6232,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 324,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 324 (Review 2020 • Câu 59). Trộn chủng R sống vs chủng S chết rồi tiêm cho chuột:",
+      "q": "Câu 324 (Review 2020 • Câu 59). Trong thí nghiệm của Griffith, khi trộn phế cầu khuẩn chủng R sống (không độc) với chủng S đã đun chết bằng nhiệt rồi tiêm cho chuột sẽ thấy kết quả:",
       "options": [
-        "A. Một số chuột bị chết (và trong xác chuột chết phân lập được vi khuẩn chủng S sống)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Một số chuột bị chết và trong xác chuột chết phân lập được vi khuẩn chủng S sống",
+        "B. Tất cả chuột đều sống khỏe mạnh vì chủng S đã bị đun chết",
+        "C. Tất cả chuột đều chết nhưng trong máu chỉ phân lập được chủng R sống",
+        "D. Chuột sống và tạo kháng thể bền vững nhưng không có vi khuẩn trong máu"
       ],
       "correct_idx": 0,
-      "ans": "A. Một số chuột bị chết (và trong xác chuột chết phân lập được vi khuẩn chủng S sống)",
+      "ans": "A. Một số chuột bị chết và trong xác chuột chết phân lập được vi khuẩn chủng S sống",
       "hint": "Gợi ý: Khi trộn chủng R sống (không độc) với chủng S đã đun chết (bản thân không còn khả năng gây bệnh), một tỷ lệ nhỏ vi khuẩn chủng R đã thu nhận DNA mang gen tổng hợp vỏ polysacch…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi trộn chủng R sống (không độc) với chủng S đã đun chết (bản thân không còn khả năng gây bệnh), một tỷ lệ nhỏ vi khuẩn chủng R đã thu nhận DNA mang gen tổng hợp vỏ polysaccharid giải phóng từ xác chủng S chết (hiện tượng biến nạp/chuyển thể), biến đổi thành chủng S sống có độc lực, nhân lên và gây viêm phổi làm chết một số chuột thí nghiệm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nTránh chọn đáp án cực đoan 'Tất cả chuột đều sống' (sai vì có hiện tượng chuyển thể) hoặc nhầm với thí nghiệm chỉ tiêm riêng chủng R sống hay chỉ tiêm riêng chủng S chết (khi đó chuột đều sống).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (1 số chuột bị chết) CHÍNH XÁC theo giáo trình Sinh học – Di truyền ĐHYHN.\n\n📌 Ghi chú tài liệu gốc: Đ/á: 1 số chuột bị chết",
       "is_trap": false,
@@ -6029,13 +6251,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 325,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 325 (Review 2020 • Câu 60). Tiêm chủng S vào chuột:\nD/á: chuột chết",
+      "q": "Câu 325 (Review 2020 • Câu 60). Trong thí nghiệm của Griffith, khi tiêm trực tiếp phế cầu khuẩn chủng S (còn sống, có vỏ polysaccharid) vào chuột sẽ xảy ra kết quả nào?",
       "options": [
-        "A. Chuột chết",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chuột bị nhiễm khuẩn nặng và chết",
+        "B. Chuột vẫn sống khỏe mạnh bình thường",
+        "C. Chủng S tự biến đổi thành chủng R không độc trong cơ thể chuột",
+        "D. Chuột chỉ chết nếu tiêm đồng thời cùng chủng R sống"
       ],
       "correct_idx": 0,
-      "ans": "A. Chuột chết",
+      "ans": "A. Chuột bị nhiễm khuẩn nặng và chết",
       "hint": "Gợi ý: Phế cầu khuẩn chủng S (Smooth - khuẩn lạc trơn láng) có lớp vỏ bao polysaccharid giúp vi khuẩn chống lại sự thực bào của hệ miễn dịch chuột, nên có độc lực mạnh.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhế cầu khuẩn chủng S (Smooth - khuẩn lạc trơn láng) có lớp vỏ bao polysaccharid giúp vi khuẩn chống lại sự thực bào của hệ miễn dịch chuột, nên có độc lực mạnh. Khi tiêm trực tiếp chủng S sống vào chuột, chuột bị nhiễm khuẩn huyết/viêm phổi nặng và chết.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu đề ghi rõ 'tiêm chủng S đã bị đun chết (diệt bằng nhiệt)' hoặc 'tiêm chủng R sống' thì chuột sẽ KHÔNG chết (chuột sống khỏe mạnh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Chuột chết) CHÍNH XÁC (ngầm hiểu là tiêm chủng S sống có độc lực).\n\n📌 Ghi chú tài liệu gốc: D/á: chuột chết",
       "is_trap": false,
@@ -6046,13 +6270,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 326,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 326 (Review 2020 • Câu 61). Virus phagio nhiễm vào vi khuẩn thì:",
+      "q": "Câu 326 (Review 2020 • Câu 61). Trong thí nghiệm Hershey–Chase (1952) khi cho thực khuẩn thể (phage T2) lây nhiễm vào vi khuẩn E. coli, thành phần nào xâm nhập vào bên trong tế bào vi khuẩn?",
       "options": [
-        "A. Vỏ protein ở lại bên ngoài, chỉ có lõi DNA xâm nhập vào bên trong tế bào vi khuẩn",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Chỉ có lõi DNA (đánh dấu 32P) xâm nhập vào trong tế bào vi khuẩn; vỏ protein (35S) ở lại bên ngoài",
+        "B. Chỉ có vỏ protein (35S) xâm nhập vào trong vi khuẩn; lõi DNA ở lại bên ngoài",
+        "C. Cả vỏ protein và lõi DNA đều xâm nhập hoàn toàn vào bào tương vi khuẩn",
+        "D. Cả vỏ protein và lõi DNA đều ở lại bên ngoài, chỉ có enzyme đi vào"
       ],
       "correct_idx": 0,
-      "ans": "A. Vỏ protein ở lại bên ngoài, chỉ có lõi DNA xâm nhập vào bên trong tế bào vi khuẩn",
+      "ans": "A. Chỉ có lõi DNA (đánh dấu 32P) xâm nhập vào trong tế bào vi khuẩn; vỏ protein (35S) ở lại bên ngoài",
       "hint": "Gợi ý: Trong thí nghiệm kinh điển của Alfred Hershey và Martha Chase (1952) sử dụng thể thực khuẩn (phage T2) ký sinh trên vi khuẩn E.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong thí nghiệm kinh điển của Alfred Hershey và Martha Chase (1952) sử dụng thể thực khuẩn (phage T2) ký sinh trên vi khuẩn E. coli: họ đánh dấu vỏ protein bằng đồng vị phóng xạ 35S và đánh dấu lõi DNA bằng 32P. Sau khi cho phage nhiễm vào vi khuẩn rồi khuấy tách vỏ và ly tâm, họ phát hiện phóng xạ 32P (DNA) nằm trong phần cặn chứa tế bào vi khuẩn, còn 35S (vỏ protein) nằm ở phần dịch nổi bên ngoài. Điều này chứng minh DNA mới là vật chất mang thông tin di truyền đi vào tế bào chủ để chỉ huy tổng hợp thế hệ phage mới.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhông nhầm ngược vị trí đồng vị: 32P đánh dấu DNA (vì DNA có nhóm phosphat, không có lưu huỳnh) và đi VÀO trong vi khuẩn; 35S đánh dấu vỏ protein (vì protein có Cys/Met chứa lưu huỳnh, không có phosphor) và ở lại BÊN NGOÀI.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Vỏ ở ngoài, DNA vào trong) CHÍNH XÁC (thí nghiệm Hershey và Chase, 1952).\n\n📌 Ghi chú tài liệu gốc: Đ/á: vỏ ở ngoài, DNA vào trong",
       "is_trap": false,
@@ -6063,13 +6289,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 327,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 327 (Review 2020 • Câu 62). Virus gây bệnh khảm thuốc lá, lấy vỏ chủng a và lõi chủng b, lây nhiễm cho\ncây thuốc lá:",
+      "q": "Câu 327 (Review 2020 • Câu 62). Trong thí nghiệm lắp ráp virus khảm thuốc lá (TMV) lai gồm vỏ protein của chủng A và lõi RNA của chủng B rồi lây nhiễm cho cây thuốc lá, kết quả thu được là:",
       "options": [
-        "A. Gây ra bệnh cảnh của virus chủng b (và thế hệ virus con sinh ra có cả vỏ và lõi đều của chủng b)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Gây bệnh cảnh của chủng B và thế hệ virus con tạo ra có cả vỏ lẫn lõi đều của chủng B",
+        "B. Gây bệnh cảnh của chủng A và virus con thuộc chủng A",
+        "C. Gây bệnh cảnh lai trung gian giữa chủng A và chủng B",
+        "D. Không gây bệnh vì vỏ protein và lõi RNA khác chủng không thể nhân lên"
       ],
       "correct_idx": 0,
-      "ans": "A. Gây ra bệnh cảnh của virus chủng b (và thế hệ virus con sinh ra có cả vỏ và lõi đều của chủng b)",
+      "ans": "A. Gây bệnh cảnh của chủng B và thế hệ virus con tạo ra có cả vỏ lẫn lõi đều của chủng B",
       "hint": "Gợi ý: Virus khảm thuốc lá (TMV) có cấu tạo gồm vỏ protein và lõi RNA (vật chất di truyền là RNA).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVirus khảm thuốc lá (TMV) có cấu tạo gồm vỏ protein và lõi RNA (vật chất di truyền là RNA). Trong thí nghiệm lắp ráp virus lai (vỏ protein của chủng a + lõi RNA của chủng b) rồi lây nhiễm lên lá cây thuốc lá, cây sẽ biểu hiện triệu chứng bệnh đặc trưng của chủng b và các hạt virus thế hệ mới phân lập được từ lá bệnh có cả vỏ protein lẫn lõi RNA đều thuộc chủng b. Thí nghiệm này chứng minh RNA là vật chất mang thông tin di truyền ở một số loài virus.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nVỏ protein của chủng a chỉ đóng vai trò bảo vệ lõi RNA và giúp xâm nhập ban đầu, hoàn toàn không mang thông tin di truyền nên không tạo ra bệnh cảnh của chủng a hay bệnh cảnh trung gian giữa a và b.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Bệnh cảnh của virus b) CHÍNH XÁC (thí nghiệm Fraenkel-Conrat trên virus khảm thuốc lá - TMV).\n\n📌 Ghi chú tài liệu gốc: Đ/á: bệnh cảnh của virus b",
       "is_trap": false,
@@ -6099,13 +6327,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 329,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 329 (Review 2020 • Câu 64). : Vận chuyển thụ động theo cơ chế khuếch tán đơn thuần là",
+      "q": "Câu 329 (Review 2020 • Câu 64). Đặc điểm nào sau đây mô tả ĐÚNG vận chuyển thụ động theo cơ chế khuếch tán đơn thuần qua màng tế bào?",
       "options": [
-        "A. Sự di chuyển của các chất đi thẳng qua lớp kép phospholipid từ nơi có nồng độ cao đến nơi có nồng độ thấp (theo chiều gradient nồng độ), KHÔNG tiêu tốn năng lượng ATP, KHÔNG cần chất mang/protein vận chuyển và KHÔNG…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đi thẳng qua lớp kép lipid xuôi chiều gradient nồng độ, không tốn ATP, không cần protein mang và không làm biến đổi bản chất hóa học",
+        "B. Đi ngược chiều gradient nồng độ và tiêu tốn năng lượng ATP",
+        "C. Bắt buộc phải có kênh protein đặc hiệu và có hiện tượng bão hòa",
+        "D. Luôn làm biến đổi bản chất hóa học của chất được vận chuyển"
       ],
       "correct_idx": 0,
-      "ans": "A. Sự di chuyển của các chất đi thẳng qua lớp kép phospholipid từ nơi có nồng độ cao đến nơi có nồng độ thấp (theo chiều gradient nồng độ), KHÔNG tiêu tốn năng lượng ATP, KHÔNG cần chất mang/protein vận chuyển và KHÔNG làm biến đổi bản chất hóa học của chất được vận chuyển",
+      "ans": "A. Đi thẳng qua lớp kép lipid xuôi chiều gradient nồng độ, không tốn ATP, không cần protein mang và không làm biến đổi bản chất hóa học",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN, khuếch tán đơn thuần (khuếch tán thụ động thuần) có các đặc điểm cốt lõi: (1) Xảy ra xuôi chiều gradient nồng độ (từ cao đến thấp) cho đ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN, khuếch tán đơn thuần (khuếch tán thụ động thuần) có các đặc điểm cốt lõi: (1) Xảy ra xuôi chiều gradient nồng độ (từ cao đến thấp) cho đến khi đạt cân bằng động; (2) Không tiêu tốn năng lượng chuyển hóa (ATP); (3) Không cần sự hỗ trợ của protein màng (vận tải viên); (4) Không làm biến đổi cấu trúc hóa học của chất vận chuyển; (5) Tốc độ phụ thuộc vào kích thước phân tử, độ tan trong lipid, tính ion hóa, nhiệt độ và độ chênh lệch nồng độ. Áp dụng cho các chất khí (O2, CO2, N2) và các phân tử nhỏ, không phân cực hoặc tan trong lipid (ethanol, steroid).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhân biệt với Khuếch tán có trung gian (vận chuyển thụ động có chất mang/kênh protein): vẫn xuôi chiều gradient và không tốn ATP nhưng CẦN protein xuyên màng (có tính đặc hiệu và bão hòa, ví dụ vận chuyển glucose qua GLUT). Còn Vận chuyển chủ động (tích cực) đi NGƯỢC chiều gradient nồng độ và BẮT BUỘC tiêu tốn năng lượng (ATP hoặc gradient ion).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là câu hỏi mở chưa chép các phương án trắc nghiệm (trùng câu 65).",
       "is_trap": false,
@@ -6116,13 +6346,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 330,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 330 (Review 2020 • Câu 65). Vận chuyển thụ động theo cơ chế khuếch tán đơn thuần là",
+      "q": "Câu 330 (Review 2020 • Câu 65). Phát biểu nào sau đây ĐÚNG về vận chuyển thụ động theo cơ chế khuếch tán đơn thuần?",
       "options": [
-        "A. Vận chuyển trực tiếp qua lớp kép lipid theo chiều gradient nồng độ (cao → thấp), không tốn năng lượng ATP, không cần protein vận chuyển và không làm biến đổi bản chất hóa học của chất vận chuyển",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Xảy ra từ nơi nồng độ cao đến nơi nồng độ thấp, không tốn ATP, tốc độ tỷ lệ thuận với độ tan trong lipid và tỷ lệ nghịch với kích thước phân tử",
+        "B. Chỉ vận chuyển các ion mang điện tích mạnh như Na+, K+, Ca2+ trực tiếp qua lớp kép lipid",
+        "C. Tốc độ khuếch tán đạt cực đại bão hòa ngay cả khi tăng gradient nồng độ",
+        "D. Phụ thuộc trực tiếp vào nguồn năng lượng từ thủy phân ATP của ty thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Vận chuyển trực tiếp qua lớp kép lipid theo chiều gradient nồng độ (cao → thấp), không tốn năng lượng ATP, không cần protein vận chuyển và không làm biến đổi bản chất hóa học của chất vận chuyển",
+      "ans": "A. Xảy ra từ nơi nồng độ cao đến nơi nồng độ thấp, không tốn ATP, tốc độ tỷ lệ thuận với độ tan trong lipid và tỷ lệ nghịch với kích thước phân tử",
       "hint": "Gợi ý: Tương tự Câu 64: Đây là hình thức vận chuyển thụ động đơn giản nhất qua màng sinh chất, tốc độ khuếch tán tỷ lệ thuận với gradient nồng độ và độ tan trong lipid, tỷ lệ nghịch…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTương tự Câu 64: Đây là hình thức vận chuyển thụ động đơn giản nhất qua màng sinh chất, tốc độ khuếch tán tỷ lệ thuận với gradient nồng độ và độ tan trong lipid, tỷ lệ nghịch với kích thước phân tử. Các câu trắc nghiệm S1.2 thường hỏi đặc điểm ĐÚNG ('theo gradient nồng độ', 'không cần năng lượng', 'không biến đổi hóa học') hoặc đặc điểm SAI ('cần ATP', 'có sự thay đổi cấu trúc hóa học', 'đi từ nồng độ thấp đến cao').\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu đề hỏi về vận chuyển qua màng có làm biến đổi cấu trúc hóa học của chất vận chuyển (như hệ thống phosphoryl hóa chuyển nhóm ở vi khuẩn) hoặc đi ngược chiều gradient thì đó KHÔNG phải vận chuyển thụ động.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCâu này trùng hoàn toàn với Câu 64 trong file gốc.",
       "is_trap": false,
@@ -6133,13 +6365,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 331,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 331 (Review 2020 • Câu 66). Điểm khác giữa ẩm bào với nội thực bào",
+      "q": "Câu 331 (Review 2020 • Câu 66). Điểm khác biệt bản chất giữa nội thực bào (nhập bào qua trung gian thụ thể) và ẩm bào (pinocytosis) là:",
       "options": [
-        "A. Nội thực bào (nhập bào qua trung gian thụ thể) có các thụ thể (receptor / ổ tiếp nhận) đặc hiệu trên màng tế bào để nhận diện và gắn mồi trước khi lõm màng, còn ẩm bào gắn không đặc hiệu (lõm màng lấy giọt dịch ngoạ…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Nội thực bào có các thụ thể (ổ tiếp nhận) đặc hiệu trên màng để gắn chọn lọc phân tử đích, còn ẩm bào gắn không đặc hiệu",
+        "B. Nội thực bào không tiêu tốn năng lượng ATP còn ẩm bào tiêu tốn ATP",
+        "C. Ẩm bào chỉ xảy ra ở đại thực bào và bạch cầu trung tính còn nội thực bào xảy ra ở mọi tế bào",
+        "D. Nội thực bào đi qua kênh protein xuyên màng mà không cần lõm màng tạo túi"
       ],
       "correct_idx": 0,
-      "ans": "A. Nội thực bào (nhập bào qua trung gian thụ thể) có các thụ thể (receptor / ổ tiếp nhận) đặc hiệu trên màng tế bào để nhận diện và gắn mồi trước khi lõm màng, còn ẩm bào gắn không đặc hiệu (lõm màng lấy giọt dịch ngoại bào và các chất hòa tan bên trong một cách không chọn lọc)",
+      "ans": "A. Nội thực bào có các thụ thể (ổ tiếp nhận) đặc hiệu trên màng để gắn chọn lọc phân tử đích, còn ẩm bào gắn không đặc hiệu",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN (cũng khớp với Câu 13 Review K117 và Review Minh Anh trang 2): Cả ẩm bào (pinocytosis) và nội thực bào qua trung gian thụ thể (receptor-m…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN (cũng khớp với Câu 13 Review K117 và Review Minh Anh trang 2): Cả ẩm bào (pinocytosis) và nội thực bào qua trung gian thụ thể (receptor-mediated endocytosis) đều thuộc cơ chế nhập bào (tiêu tốn năng lượng, biến dạng màng sinh chất tạo túi bọc). Điểm khác biệt bản chất nhất là: Nội thực bào có hệ thống ổ tiếp nhận (thụ thể màng đặc hiệu nằm ở các hố áo clathrin) giúp nhận diện và thu gom đặc hiệu phân tử đích (như LDL, transferrin), trong khi ẩm bào diễn ra không đặc hiệu để đưa dịch và các chất hòa tan vào tế bào.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNgoài ra, thực bào (phagocytosis) cũng có thụ thể nhận diện nhưng đối tượng là các phần tử rắn có kích thước lớn (vi khuẩn, mảnh vỡ tế bào) và chỉ thực hiện ở các tế bào chuyên biệt (đại thực bào, bạch cầu đa nhân trung tính).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là câu hỏi mở chưa chép các phương án trắc nghiệm.",
       "is_trap": false,
@@ -6150,10 +6384,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 332,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 332 (Review 2020 • Câu 67). Thành phần chính của màng tế bào:",
+      "q": "Câu 332 (Review 2020 • Câu 67). Các thành phần hóa học chính cấu tạo nên màng sinh chất tế bào động vật (theo mô hình khảm lỏng Singer – Nicolson) là:",
       "options": [
         "A. Lipid (chủ yếu là phospholipid và cholesterol), Protein và Carbohydrate (glucid)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "B. Chỉ gồm lớp kép phospholipid và acid nucleic (DNA, RNA)",
+        "C. Cellulose, peptidoglycan và protein xuyên màng",
+        "D. Triglycerid trung tính, glycogen và collagen"
       ],
       "correct_idx": 0,
       "ans": "A. Lipid (chủ yếu là phospholipid và cholesterol), Protein và Carbohydrate (glucid)",
@@ -6167,13 +6403,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 333,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 333 (Review 2020 • Câu 68). Quá trình thuần thục RNA:",
+      "q": "Câu 333 (Review 2020 • Câu 68). Sự kiện trọng tâm trong quá trình thuần thục (hoàn thiện) tiền-mRNA ở tế bào nhân thực (Eukaryote) là:",
       "options": [
-        "A. Cắt bỏ các đoạn intron và nối các đoạn exon lại với nhau (kèm theo gắn mũ 5'-m7G và gắn đuôi poly-A ở đầu 3')",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Cắt bỏ các đoạn intron và nối các đoạn exon lại với nhau (kèm gắn mũ 5'-m7G và đuôi 3'-poly-A)",
+        "B. Cắt bỏ các đoạn exon và giữ lại các đoạn intron để dịch mã",
+        "C. Gắn mũ poly-A vào đầu 5' và mũ 7-methylguanosin vào đầu 3'",
+        "D. Diễn ra đồng thời với dịch mã ngay tại bào tương giống sinh vật nhân sơ"
       ],
       "correct_idx": 0,
-      "ans": "A. Cắt bỏ các đoạn intron và nối các đoạn exon lại với nhau (kèm theo gắn mũ 5'-m7G và gắn đuôi poly-A ở đầu 3')",
+      "ans": "A. Cắt bỏ các đoạn intron và nối các đoạn exon lại với nhau (kèm gắn mũ 5'-m7G và đuôi 3'-poly-A)",
       "hint": "Gợi ý: Ở sinh vật nhân thực (Eukaryote), sản phẩm phiên mã sơ cấp là tiền-mRNA (pre-mRNA) chứa xen kẽ các đoạn mã hóa (exon) và đoạn không mã hóa (intron).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ sinh vật nhân thực (Eukaryote), sản phẩm phiên mã sơ cấp là tiền-mRNA (pre-mRNA) chứa xen kẽ các đoạn mã hóa (exon) và đoạn không mã hóa (intron). Quá trình thuần thục (hoàn thiện) mRNA diễn ra trong nhân tế bào gồm 3 biến đổi chính: (1) Gắn mũ 7-methylguanosin ở đầu 5'; (2) Gắn đuôi poly-A ở đầu 3'; (3) Cắt bỏ intron (nhờ phức hợp spliceosome nhận diện vị trí cho 5'-GU và vị trí nhận 3'-AG) và nối các exon lại với nhau (splicing) tạo thành mRNA trưởng thành trước khi ra bào tương dịch mã.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý: Ở sinh vật nhân sơ (Prokaryote), gen không phân mảnh (không có intron) nên KHÔNG có quá trình cắt bỏ intron; phiên mã và dịch mã diễn ra đồng thời ngay trong bào tương.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Cắt bỏ intron) CHÍNH XÁC (nên nắm đầy đủ cả 3 bước hoàn thiện tiền-mRNA ở sinh vật nhân thực).\n\n📌 Ghi chú tài liệu gốc: Đ/á: cắt bỏ intron",
       "is_trap": false,
@@ -6184,13 +6422,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 334,
       "part": "Phần V",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 334 (Review 2020 • Câu 69). Bệnh cholesterol có tính chất gia đình biểu hiện:",
+      "q": "Câu 334 (Review 2020 • Câu 69). Bệnh tăng cholesterol máu có tính chất gia đình biểu hiện đặc trưng bởi sự tăng cao loại lipoprotein nào trong máu?",
       "options": [
-        "A. Tăng LDL (LDL-cholesterol) trong máu",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. LDL (LDL-cholesterol)",
+        "B. HDL (HDL-cholesterol)",
+        "C. Chylomicron đơn độc",
+        "D. Giảm đồng thời cả LDL và VLDL"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng LDL (LDL-cholesterol) trong máu",
+      "ans": "A. LDL (LDL-cholesterol)",
       "hint": "Gợi ý: Tương tự Câu 37: Bệnh tăng cholesterol máu có tính chất gia đình (di truyền trội trên NST thường) do đột biến gen mã hóa thụ thể LDL (LDLR), khiến gan không thu nhận được LDL…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTương tự Câu 37: Bệnh tăng cholesterol máu có tính chất gia đình (di truyền trội trên NST thường) do đột biến gen mã hóa thụ thể LDL (LDLR), khiến gan không thu nhận được LDL từ tuần hoàn, dẫn đến tăng rất cao nồng độ LDL-cholesterol huyết tương, gây u vàng và xơ vữa động mạch sớm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhông nhầm với tăng HDL (HDL là cholesterol 'tốt' giúp vận chuyển ngược cholesterol từ mô về gan, có tác dụng bảo vệ chống xơ vữa động mạch).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCâu này trùng hoàn toàn với Câu 37 trong file gốc. Đáp án gốc (Tăng LDL) CHÍNH XÁC.\n\n📌 Ghi chú tài liệu gốc: Đ/á: tăng LDL",
       "is_trap": false,
@@ -6201,13 +6441,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 335,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 335 (Review 2020 • Câu 70). Kênh Na+/K+ ATPase :",
+      "q": "Câu 335 (Review 2020 • Câu 70). Bơm Na+/K+-ATPase trên màng tế bào hoạt động theo cơ chế nào sau đây?",
       "options": [
-        "A. Bơm 3 ion Na+ từ trong tế bào ra ngoài và 2 ion K+ từ ngoài vào trong tế bào (tiêu tốn 1 phân tử ATP)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bơm chủ động 3 ion Na+ từ trong ra ngoài tế bào và 2 ion K+ từ ngoài vào trong tế bào (tiêu tốn 1 ATP)",
+        "B. Bơm chủ động 3 ion K+ ra ngoài và 2 ion Na+ vào trong tế bào",
+        "C. Bơm chủ động 2 ion Na+ ra ngoài và 3 ion K+ vào trong tế bào",
+        "D. Khuếch tán thụ động 3 ion Na+ vào trong và 2 ion K+ ra ngoài không cần ATP"
       ],
       "correct_idx": 0,
-      "ans": "A. Bơm 3 ion Na+ từ trong tế bào ra ngoài và 2 ion K+ từ ngoài vào trong tế bào (tiêu tốn 1 phân tử ATP)",
+      "ans": "A. Bơm chủ động 3 ion Na+ từ trong ra ngoài tế bào và 2 ion K+ từ ngoài vào trong tế bào (tiêu tốn 1 ATP)",
       "hint": "Gợi ý: Bơm Na+/K+-ATPase là protein xuyên màng thực hiện vận chuyển chủ động nguyên phát (ngược chiều gradient nồng độ): mỗi chu kỳ thủy phân 1 phân tử ATP sẽ bơm 3 ion Na+ từ nội bà…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBơm Na+/K+-ATPase là protein xuyên màng thực hiện vận chuyển chủ động nguyên phát (ngược chiều gradient nồng độ): mỗi chu kỳ thủy phân 1 phân tử ATP sẽ bơm 3 ion Na+ từ nội bào ra ngoại bào và bơm 2 ion K+ từ ngoại bào vào nội bào. Cơ chế này duy trì nồng độ K+ cao trong tế bào, Na+ cao ngoài tế bào, tạo điện thế nghỉ âm ở mặt trong màng tế bào và góp phần điều hòa thể tích tế bào (áp suất thẩm thấu).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nBẫy đảo ngược rất hay gặp trong đề thi S1.2 (như câu 49 đề Nghệ An): ghi ngược thành 'bơm 3 K+ ra ngoài và 2 Na+ vào trong' hoặc 'bơm 2 Na+ ra ngoài và 3 K+ vào trong' → đều SAI! Mẹo nhớ: '3 Na ra (3 chữ cái N-a-+, hoặc Nokia 3210: 3 Na ra, 2 K vào, 1 ATP)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Bơm 3 Na+ ra ngoài và 2 K+ vào trong) CHÍNH XÁC.\n\n📌 Ghi chú tài liệu gốc: Đ/á: bơm 3 Na ra ngoài và 2K vào trong",
       "is_trap": false,
@@ -6218,13 +6460,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 336,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 336 (Review 2020 • Câu 71). Kênh Ca2+ ATPase:\nĐ/á bơm Ca vào trong LNSC nhẵn thì cơ duỗi",
+      "q": "Câu 336 (Review 2020 • Câu 71). Vai trò của bơm Ca2+-ATPase (SERCA) trên màng lưới nội sinh chất nhẵn của tế bào cơ vân là:",
       "options": [
-        "A. Bơm Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn (lưới cơ tương - SR) làm giảm nồng độ Ca2+ bào tương → cơ DUỖI",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn làm giảm Ca2+ bào tương → cơ DUỖI",
+        "B. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn → cơ CO",
+        "C. Giải phóng Ca2+ từ lòng lưới nội sinh chất nhẵn ra bào tương → cơ DUỖI",
+        "D. Vận chuyển thụ động Ca2+ vào lưới nội sinh chất nhẵn không cần ATP"
       ],
       "correct_idx": 0,
-      "ans": "A. Bơm Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn (lưới cơ tương - SR) làm giảm nồng độ Ca2+ bào tương → cơ DUỖI",
+      "ans": "A. Bơm chủ động Ca2+ từ bào tương vào lòng lưới nội sinh chất nhẵn làm giảm Ca2+ bào tương → cơ DUỖI",
       "hint": "Gợi ý: Trong tế bào cơ, lưới nội sinh chất nhẵn (lưới cơ tương) là kho dự trữ ion Ca2+.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong tế bào cơ, lưới nội sinh chất nhẵn (lưới cơ tương) là kho dự trữ ion Ca2+. Khi có xung thần kinh kích thích, kênh Ca2+ mở ra giải phóng ồ ạt Ca2+ từ lưới cơ tương vào bào tương, Ca2+ gắn vào troponin C kích hoạt trượt sợi actin-myosin gây CO CƠ. Sau đó, để kết thúc co cơ, bơm Ca2+-ATPase (SERCA) trên màng lưới nội sinh chất nhẵn hoạt động (dùng ATP) bơm chủ động ion Ca2+ từ bào tương quay trở lại vào trong lòng lưới nội sinh chất nhẵn → nồng độ Ca2+ bào tương giảm mạnh → cơ DUỖI.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nCẩn thận bẫy đảo ngược: Bơm Ca2+ VÀO lưới nội sinh chất nhẵn → cơ DUỖI (KHÔNG phải co cơ). Ngược lại, giải phóng Ca2+ RA bào tương → CO CƠ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐáp án gốc (Bơm Ca2+ vào trong LNSC nhẵn thì cơ duỗi) CHÍNH XÁC.",
       "is_trap": false,
@@ -6235,13 +6479,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 337,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 337 (Review 2020 • Câu 72). Môi trường ưu trương thì hình thái tb như thế nào:\nĐ/á Tan bào",
+      "q": "Câu 337 (Review 2020 • Câu 72). Khi đặt tế bào hồng cầu người vào môi trường ƯU TRƯƠNG, hình thái tế bào sẽ biến đổi như thế nào?",
       "options": [
-        "A. Teo bào (co nguyên sinh / hồng cầu hình gai)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tế bào mất nước dẫn đến TEO BÀO (co nguyên sinh / hồng cầu hình gai)",
+        "B. Tế bào hút nước phồng to và vỡ tung (tan bào / tan máu)",
+        "C. Thể tích và hình thái tế bào giữ nguyên không đổi",
+        "D. Tế bào phân chia nguyên phân nhanh hơn bình thường"
       ],
       "correct_idx": 0,
-      "ans": "A. Teo bào (co nguyên sinh / hồng cầu hình gai)",
+      "ans": "A. Tế bào mất nước dẫn đến TEO BÀO (co nguyên sinh / hồng cầu hình gai)",
       "hint": "Gợi ý: Môi trường ưu trương có nồng độ chất tan (áp suất thẩm thấu) bên ngoài cao hơn bên trong tế bào.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMôi trường ưu trương có nồng độ chất tan (áp suất thẩm thấu) bên ngoài cao hơn bên trong tế bào. Theo quy luật thẩm thấu, nước di chuyển từ nơi có thế nước cao (trong tế bào) ra nơi có thế nước thấp (môi trường ngoài ưu trương). Kết quả là tế bào mất nước, giảm thể tích, màng tế bào nhăn nheo lại gọi là hiện tượng TEO BÀO (ở hồng cầu tạo hình gai, ở tế bào thực vật gọi là co nguyên sinh).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nTrương bào và tan bào (vỡ tế bào) chỉ xảy ra trong môi trường NHƯỢC TRƯƠNG. Trong môi trường đẳng trương (như dung dịch NaCl 0,9% đối với hồng cầu người), lượng nước đi vào và đi ra cân bằng nên hình thái tế bào giữ nguyên bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'Tan bào' là SAI NGƯỢC HOÀN TOÀN! Trong môi trường ưu trương, nước đi từ trong tế bào ra ngoài khiến tế bào mất nước và bị TEO BÀO (co nguyên sinh)!",
       "is_trap": false,
@@ -6252,13 +6498,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 338,
       "part": "Phần V",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 338 (Review 2020 • Câu 73). Môi trường nhược trương thì hình thái tb như thế nào:",
+      "q": "Câu 338 (Review 2020 • Câu 73). Khi đặt tế bào hồng cầu người vào môi trường NHƯỢC TRƯƠNG, hình thái tế bào sẽ biến đổi như thế nào?",
       "options": [
-        "A. Trương bào → Tan bào (vỡ tế bào động vật/hồng cầu do không có thành cellulose)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tế bào hút nước căng phồng (TRƯƠNG BÀO) và vỡ màng (TAN BÀO / tan máu)",
+        "B. Tế bào mất nước, nhăn nheo và teo nhỏ lại (teo bào)",
+        "C. Hình thái tế bào hoàn toàn không thay đổi",
+        "D. Hồng cầu kết tụ thành chuỗi tiền nhưng không thay đổi thể tích"
       ],
       "correct_idx": 0,
-      "ans": "A. Trương bào → Tan bào (vỡ tế bào động vật/hồng cầu do không có thành cellulose)",
+      "ans": "A. Tế bào hút nước căng phồng (TRƯƠNG BÀO) và vỡ màng (TAN BÀO / tan máu)",
       "hint": "Gợi ý: Môi trường nhược trương có nồng độ chất tan (áp suất thẩm thấu) bên ngoài thấp hơn bên trong tế bào.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMôi trường nhược trương có nồng độ chất tan (áp suất thẩm thấu) bên ngoài thấp hơn bên trong tế bào. Nước sẽ thẩm thấu đi từ ngoài vào trong tế bào làm thể tích tế bào tăng lên căng phồng (TRƯƠNG BÀO). Do tế bào động vật (như hồng cầu) không có thành tế bào vững chắc bao bọc, khi nước vào quá nhiều vượt sức chịu đựng của màng sinh chất sẽ làm vỡ màng, giải phóng hemoglobin gọi là hiện tượng TAN BÀO (tan máu / hemolysis).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nTeo bào / co nguyên sinh chỉ xảy ra trong môi trường ƯU TRƯƠNG. Đáp án gốc ở Câu 72 và Câu 73 đã bị người chép review 2020 đảo ngược hoàn toàn cho nhau.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH NGHIÊM TRỌNG: Đáp án gốc ghi 'Teo bào' là SAI NGƯỢC HOÀN TOÀN! Trong môi trường nhược trương, nước đi từ ngoài vào trong tế bào khiến tế bào phồng to gọi là TRƯƠNG BÀO, và ở tế bào động vật không có thành tế bào (như hồng cầu) có thể vỡ tung gọi là TAN BÀO!\n\n📌 Ghi chú tài liệu gốc: Đ/á: Teo bào",
       "is_trap": false,
@@ -6269,13 +6517,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 339,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 339 (Review 2020 • Câu 74). Pr xuyên màng có đặc điểm gì:",
+      "q": "Câu 339 (Review 2020 • Câu 74). Đặc điểm cấu trúc nào sau đây ĐÚNG với protein xuyên màng (protein tích hợp) của màng tế bào?",
       "options": [
-        "A. Nằm xuyên qua toàn bộ bề dày lớp kép phospholipid (1 lần hoặc nhiều lần), có cấu trúc lưỡng cực (vùng xuyên màng kỵ nước thường dạng xoắn α gồm các acid amin không phân cực; 2 đầu thò ra mặt ngoài và mặt trong màng…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Xuyên qua toàn bộ lớp kép lipid, có tính lưỡng cực (vùng xuyên màng kỵ nước, hai đầu ưa nước) và chỉ tách được bằng chất tẩy rửa phá vỡ lớp kép lipid",
+        "B. Chỉ bám lỏng lẻo ở bề mặt màng nhờ liên kết tĩnh điện, dễ tách ra khi thay đổi pH hoặc nồng độ muối",
+        "C. Hoàn toàn chỉ chứa các acid amin phân cực ưa nước trên suốt chiều dài chuỗi",
+        "D. Không bao giờ tham gia tạo kênh ion, bơm màng hay thụ thể tiếp nhận tín hiệu"
       ],
       "correct_idx": 0,
-      "ans": "A. Nằm xuyên qua toàn bộ bề dày lớp kép phospholipid (1 lần hoặc nhiều lần), có cấu trúc lưỡng cực (vùng xuyên màng kỵ nước thường dạng xoắn α gồm các acid amin không phân cực; 2 đầu thò ra mặt ngoài và mặt trong màng ưa nước), gắn chặt vào màng (chỉ tách được bằng chất tẩy rửa phá vỡ lớp kép lipid)",
+      "ans": "A. Xuyên qua toàn bộ lớp kép lipid, có tính lưỡng cực (vùng xuyên màng kỵ nước, hai đầu ưa nước) và chỉ tách được bằng chất tẩy rửa phá vỡ lớp kép lipid",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào ĐHYHN, protein xuyên màng (protein tích hợp - integral membrane protein) chiếm phần lớn (~70%) tổng lượng protein màng, có các đặc điểm: (1) Xu…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN, protein xuyên màng (protein tích hợp - integral membrane protein) chiếm phần lớn (~70%) tổng lượng protein màng, có các đặc điểm: (1) Xuyên qua toàn bộ lớp kép lipid (xuyên 1 lần như glycophorin, thụ thể tyrosin kinase; hoặc xuyên nhiều lần như kênh ion, thụ thể kết cặp G-protein xuyên màng 7 lần); (2) Có tính lưỡng cực: đoạn nằm trong lõi kỵ nước của lớp kép lipid giàu các acid amin kỵ nước (thường xếp thành xoắn α hoặc thùng β), còn 2 đầu tiếp xúc với dịch ngoại bào và bào tương giàu acid amin phân cực ưa nước; (3) Đảm nhiệm chức năng làm kênh vận chuyển, bơm ion, thụ thể tiếp nhận tín hiệu, enzyme màng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhân biệt với Protein ngoại vi (peripheral protein): chỉ bám lỏng lẻo ở bề mặt trong hoặc mặt ngoài màng nhờ liên kết tĩnh điện/hydro với đầu ưa nước của phospholipid hoặc với protein xuyên màng (ví dụ spectrin, ankyrin ở mặt trong màng hồng cầu), dễ dàng tách khỏi màng bằng cách thay đổi pH hoặc nồng độ muối mà không cần phá vỡ lớp kép lipid.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc là câu hỏi mở chưa chép các phương án trắc nghiệm.",
       "is_trap": false,
@@ -6286,13 +6536,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 340,
       "part": "Phần V",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 340 (Review 2020 • Câu 75). Đột biến misence là đột biến gì",
+      "q": "Câu 340 (Review 2020 • Câu 75). Đột biến sai nghĩa (Missense mutation) là dạng đột biến điểm nào sau đây?",
       "options": [
-        "A. Đột biến sai nghĩa (missense mutation): đột biến điểm thay thế 1 cặp nucleotid làm thay đổi 1 bộ ba mã hóa dẫn đến thay thế 1 acid amin này bằng 1 acid amin khác trong chuỗi polypeptid",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thay thế 1 cặp nucleotid làm đổi bộ ba mã hóa dẫn đến thay thế 1 acid amin này bằng 1 acid amin khác trong chuỗi polypeptid",
+        "B. Thay thế 1 cặp nucleotid nhưng bộ ba mới vẫn mã hóa cùng 1 acid amin ban đầu",
+        "C. Thay thế 1 cặp nucleotid biến bộ ba mã hóa acid amin thành mã kết thúc sớm (UAA, UAG, UGA)",
+        "D. Thêm hoặc mất 1 cặp nucleotid làm dịch chuyển toàn bộ khung đọc từ vị trí đột biến trở đi"
       ],
       "correct_idx": 0,
-      "ans": "A. Đột biến sai nghĩa (missense mutation): đột biến điểm thay thế 1 cặp nucleotid làm thay đổi 1 bộ ba mã hóa dẫn đến thay thế 1 acid amin này bằng 1 acid amin khác trong chuỗi polypeptid",
+      "ans": "A. Thay thế 1 cặp nucleotid làm đổi bộ ba mã hóa dẫn đến thay thế 1 acid amin này bằng 1 acid amin khác trong chuỗi polypeptid",
       "hint": "Gợi ý: Trong phân loại đột biến điểm (thay thế 1 cặp base) ở vùng mã hóa của gen cấu trúc: Đột biến sai nghĩa (missense) làm biến đổi codon gốc thành một codon mới mã hóa cho một aci…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong phân loại đột biến điểm (thay thế 1 cặp base) ở vùng mã hóa của gen cấu trúc: Đột biến sai nghĩa (missense) làm biến đổi codon gốc thành một codon mới mã hóa cho một acid amin khác, tạo ra phân tử protein bị thay đổi 1 acid amin (có thể vẫn hoạt động bình thường, giảm chức năng, mất chức năng hoặc thay đổi tính chất lý hóa). Ví dụ kinh điển: Bệnh hồng cầu hình liềm (HbS) do đột biến sai nghĩa GAG → GTG ở codon số 6 chuỗi β-globin, thay Glutamat bằng Valin.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nPhân biệt với các dạng đột biến điểm khác: (1) Đột biến đồng nghĩa / im lặng (silent/synonymous): đổi base nhưng codon mới vẫn mã hóa cùng 1 acid amin (nhờ tính thoái hóa của mã di truyền); (2) Đột biến vô nghĩa (nonsense): biến codon mã hóa acid amin thành mã kết thúc sớm (UAA, UAG, UGA) tạo chuỗi polypeptid ngắn cụt; (3) Đột biến dịch khung (frameshift): do thêm hoặc mất số nucleotid không chia hết cho 3 làm thay đổi toàn bộ khung đọc từ vị trí đột biến trở về sau.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc viết sai chính tả 'misence' (đúng phải là 'Missense' — đột biến sai nghĩa) và chưa có đáp án chốt sẵn.",
       "is_trap": false,
@@ -6303,13 +6555,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 341,
       "part": "Phần V",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 341 (Review 2020 • Câu 76). Loại nhân hemoglobin gặp ở trẻ em 3 tháng tuổi khỏe mạnh:",
+      "q": "Câu 341 (Review 2020 • Câu 76). Ở trẻ em 3 tháng tuổi khỏe mạnh bình thường, các loại Hemoglobin sinh lý hiện diện trong máu là:",
       "options": [
-        "A. HbF (α2γ2) và HbA (α2β2) [cùng một lượng rất nhỏ HbA2 (α2δ2)]; trong đó HbF vẫn còn tỷ lệ đáng kể đặc trưng cho giai đoạn chuyển tiếp trước 6 tháng tuổi",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. HbF (vẫn còn tỷ lệ đáng kể đặc trưng giai đoạn chuyển tiếp), HbA1 và lượng nhỏ HbA2",
+        "B. Chỉ có duy nhất Hb Gower 1 và Hb Gower 2 (hemoglobin phôi)",
+        "C. Chủ yếu là HbS và HbC",
+        "D. Hoàn toàn không còn HbF mà chỉ có HbA1 và HbE"
       ],
       "correct_idx": 0,
-      "ans": "A. HbF (α2γ2) và HbA (α2β2) [cùng một lượng rất nhỏ HbA2 (α2δ2)]; trong đó HbF vẫn còn tỷ lệ đáng kể đặc trưng cho giai đoạn chuyển tiếp trước 6 tháng tuổi",
+      "ans": "A. HbF (vẫn còn tỷ lệ đáng kể đặc trưng giai đoạn chuyển tiếp), HbA1 và lượng nhỏ HbA2",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh và Di truyền ĐHYHN (cũng khớp với Câu 29 Review K118 và Review Minh Anh trang 12): Quá trình chuyển đổi tổng hợp Hemoglobin theo lứa tuổi diễn ra như…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh và Di truyền ĐHYHN (cũng khớp với Câu 29 Review K118 và Review Minh Anh trang 12): Quá trình chuyển đổi tổng hợp Hemoglobin theo lứa tuổi diễn ra như sau: (1) Thời kỳ phôi: Hb Gower 1, Gower 2, Portland; (2) Thời kỳ bào thai và sơ sinh: HbF (α2γ2) chiếm ưu thế (~70–80% lúc mới sinh); (3) Trẻ 3 tháng tuổi khỏe mạnh: đang trong giai đoạn chuyển đổi mạnh từ HbF sang HbA — trong máu có cả HbA (đang tăng nhanh), HbF (vẫn còn tỷ lệ đáng kể ~20–30%, một số đề review ĐHYHN nhấn mạnh HbF là loại đặc trưng gặp ở trẻ 3 tháng tuổi) và một lượng nhỏ HbA2 (α2δ2); (4) Đến 6 tháng tuổi: HbA chiếm ưu thế rõ rệt; (5) Đến 1 tuổi trở lên (người trưởng thành): HbA1 (~95–98%), HbA2 (~2–3%), HbF (< 1–2%).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu câu hỏi trắc nghiệm cho chọn tổ hợp các loại Hb bình thường ở trẻ 3 tháng tuổi (như câu 29 Review K118: 'A1, A2, C, E, F chọn tổ hợp'), ta chọn tổ hợp gồm A1 (HbA), A2 (HbA2) và F (HbF) — loại bỏ HbC, HbE, HbS vì đó là các Hemoglobin bệnh lý do đột biến gen!\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc ghi 'Loại nhân hemoglobin' là diễn đạt chưa chuẩn thuật ngữ (nhân Hem là giống nhau; đúng phải là 'Các loại Hemoglobin gặp ở trẻ em 3 tháng tuổi khỏe mạnh'). Đề chưa có đáp án chốt sẵn.",
       "is_trap": false,
@@ -6794,15 +7048,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 367,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 367 (Hóa Đại cương ISSR • 4.1 (Bài 1)). Tính ΔHs 0của Ca(OH) biết hiệu ứng nhiệtcủa phản ứng:\n2\nCaO + H O → Ca(OH) ; ΔH = –15,26 Kcal/mol\n2 2\nΔH s0của CaO và H2O tương ứng là: –151,8 và –68,3Kcal/mol.",
+      "q": "Câu 367 (Hóa Đại cương ISSR • 4.1). Tính sinh nhiệt tiêu chuẩn ΔH°s của Ca(OH)₂ biết hiệu ứng nhiệt của phản ứng: CaO + H₂O → Ca(OH)₂ là ΔH°pư = −15,26 kcal/mol; và ΔH°s của CaO, H₂O tương ứng là −151,8 và −68,3 kcal/mol.",
       "options": [
-        "A. ΔH°_s(Ca(OH)₂) = -235,36 kcal/mol",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°s(Ca(OH)₂) = +204,84 kcal/mol",
+        "B. ΔH°s(Ca(OH)₂) = −235,36 kcal/mol",
+        "C. ΔH°s(Ca(OH)₂) = −204,84 kcal/mol",
+        "D. ΔH°s(Ca(OH)₂) = +235,36 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔH°_s(Ca(OH)₂) = -235,36 kcal/mol",
+      "correct_idx": 1,
+      "ans": "B. ΔH°s(Ca(OH)₂) = −235,36 kcal/mol",
       "hint": "Gợi ý: Xét phản ứng: CaO + H₂O → Ca(OH)₂ có ΔH°_pư = -15,26 kcal/mol.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng: CaO + H₂O → Ca(OH)₂ có ΔH°_pư = -15,26 kcal/mol. Áp dụng hệ quả định luật Hess: ΔH°_pư = ΔH°_s(Ca(OH)₂) - [ΔH°_s(CaO) + ΔH°_s(H₂O)]. Suy ra: ΔH°_s(Ca(OH)₂) = ΔH°_pư + ΔH°_s(CaO) + ΔH°_s(H₂O) = -15,26 + (-151,8) + (-68,3) = -235,36 kcal/mol. (Đã kiểm chứng chính xác bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp là trừ nhầm dấu (lấy ΔH°_pư trừ đi tổng ΔH°_s chất đầu thay vì cộng, cho ra kết quả dương sai bản chất vì phản ứng tạo Ca(OH)₂ từ các nguyên tố tỏa nhiệt mạnh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính sinh nhiệt tiêu chuẩn ΔH°_s từ hiệu ứng nhiệt phản ứng theo định luật Hess: ΔH°_pư = ΣΔH°_s(sản phẩm) - ΣΔH°_s(chất đầu).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng: CaO + H₂O → Ca(OH)₂ có ΔH°pư = −15,26 kcal/mol.\nÁp dụng hệ quả định luật Hess theo sinh nhiệt tiêu chuẩn (SẢN PHẨM trừ CHẤT ĐẦU):\nΔH°pư = ΔH°s(Ca(OH)₂) − [ΔH°s(CaO) + ΔH°s(H₂O)]\n⇒ ΔH°s(Ca(OH)₂) = ΔH°pư + ΔH°s(CaO) + ΔH°s(H₂O) = −15,26 + (−151,8) + (−68,3) = −235,36 kcal/mol.\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (+204,84 kcal/mol) SAI: do chuyển vế sai dấu, lấy ΔH°pư − [ΔH°s(CaO) + ΔH°s(H₂O)] = −15,26 − (−220,1) = +204,84 kcal/mol.\n- C (−204,84 kcal/mol) SAI: do đảo nhầm dấu của ΔH°pư thành +15,26 kcal/mol rồi cộng với (−220,1). Giá trị này chỉ đúng nếu phản ứng CaO + H₂O → Ca(OH)₂ thu nhiệt +15,26 kcal/mol (trái thực tế tôi vôi tỏa nhiệt).\n- D (+235,36 kcal/mol) SAI: ngược dấu sinh nhiệt; phản ứng tạo Ca(OH)₂ từ các đơn chất bền tỏa nhiệt mạnh nên ΔH°s phải mang dấu âm. Giá trị +235,36 kcal/mol chỉ đúng khi tính nhiệt phân hủy 1 mol Ca(OH)₂ ngược về các đơn chất Ca, O₂, H₂.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6811,15 +7067,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 368,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 368 (Hóa Đại cương ISSR • 4.2 (Bài 2)). Khi đốt cháy 1 mol glucose thấy thoát ra 673Kcal. Tính ΔHs0của glucose biết\nΔHs0của CO và H O tương ứng là: –94,1 và –68,3Kcal/mol.\n2 2",
+      "q": "Câu 368 (Hóa Đại cương ISSR • 4.2). Khi đốt cháy hoàn toàn 1 mol glucose (C₆H₁₂O₆) thấy thoát ra 673 kcal. Tính sinh nhiệt tiêu chuẩn ΔH°s của glucose biết ΔH°s của CO₂ và H₂O tương ứng là −94,1 và −68,3 kcal/mol.",
       "options": [
-        "A. ΔH°_s(C₆H₁₂O₆) = -301,4 kcal/mol",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°s(C₆H₁₂O₆) = −1647,4 kcal/mol",
+        "B. ΔH°s(C₆H₁₂O₆) = +510,6 kcal/mol",
+        "C. ΔH°s(C₆H₁₂O₆) = −301,4 kcal/mol",
+        "D. ΔH°s(C₆H₁₂O₆) = +301,4 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔH°_s(C₆H₁₂O₆) = -301,4 kcal/mol",
+      "correct_idx": 2,
+      "ans": "C. ΔH°s(C₆H₁₂O₆) = −301,4 kcal/mol",
       "hint": "Gợi ý: Phương trình đốt cháy 1 mol glucose: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương trình đốt cháy 1 mol glucose: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l). Vì phản ứng thoát ra 673 kcal nên ΔH°_pư = -673 kcal/mol (phản ứng tỏa nhiệt mang dấu âm). Biết đơn chất bền ΔH°_s(O₂) = 0. Áp dụng định luật Hess: ΔH°_pư = 6·ΔH°_s(CO₂) + 6·ΔH°_s(H₂O) - ΔH°_s(C₆H₁₂O₆) ⇒ ΔH°_s(C₆H₁₂O₆) = 6×(-94,1) + 6×(-68,3) - (-673) = -564,6 - 409,8 + 673 = -301,4 kcal/mol. (Đã kiểm chứng bằng Python: -301,40 kcal/mol).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi kinh điển: quên đặt dấu âm cho ΔH°_pư = -673 kcal/mol (khi đề ghi 'thoát ra 673 kcal'), hoặc quên nhân hệ số cân bằng 6 cho CO₂ và H₂O.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính sinh nhiệt tiêu chuẩn ΔH°_s của glucose từ nhiệt đốt cháy và ΔH°_s của CO₂, H₂O (định luật Hess).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương trình đốt cháy 1 mol glucose: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l).\nVì phản ứng thoát ra 673 kcal nên đây là phản ứng tỏa nhiệt: ΔH°pư = −673 kcal/mol. Đơn chất bền O₂ có ΔH°s(O₂) = 0.\nÁp dụng định luật Hess: ΔH°pư = 6·ΔH°s(CO₂) + 6·ΔH°s(H₂O) − ΔH°s(C₆H₁₂O₆)\n⇒ ΔH°s(C₆H₁₂O₆) = 6×(−94,1) + 6×(−68,3) − (−673) = −564,6 − 409,8 + 673 = −301,4 kcal/mol.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (−1647,4 kcal/mol) SAI: do quên đặt dấu âm cho phản ứng tỏa nhiệt, thay ΔH°pư = +673 kcal/mol nên tính thành −974,4 − 673 = −1647,4. Kết quả này chỉ đúng nếu đề bài cho phản ứng đốt cháy thu vào 673 kcal (vô lý).\n- B (+510,6 kcal/mol) SAI: do quên nhân hệ số cân bằng 6 trước ΔH°s(CO₂) và ΔH°s(H₂O), tính nhầm (−94,1 − 68,3) + 673 = +510,6.\n- D (+301,4 kcal/mol) SAI: do chuyển vế ngược dấu, lấy ΔH°pư − ΣΔH°s(sản phẩm). Giá trị +301,4 kcal/mol chỉ đúng nếu hỏi hiệu ứng nhiệt phân hủy 1 mol glucose về các đơn chất bền C, H₂, O₂.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6828,15 +7086,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 369,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 369 (Hóa Đại cương ISSR • 4.3 (Bài 3)). Tính hiệu ứng nhiệt của phản ứng: C2H4 + H2 → C2H6 biết năng lượng liên\nkết E = 104; E = 147; E = 83; E = 98,8Kcal/mol\nH–H C=C C–C C–H",
+      "q": "Câu 369 (Hóa Đại cương ISSR • 4.3). Tính hiệu ứng nhiệt ΔHpư của phản ứng: C₂H₄ + H₂ → C₂H₆ biết năng lượng các liên kết: E(H–H) = 104; E(C=C) = 147; E(C–C) = 83; E(C–H) = 98,8 kcal/mol.",
       "options": [
-        "A. ΔH_pư = -29,6 kcal/mol",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔHpư = −29,6 kcal/mol",
+        "B. ΔHpư = +29,6 kcal/mol",
+        "C. ΔHpư = +69,2 kcal/mol",
+        "D. ΔHpư = −128,4 kcal/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔH_pư = -29,6 kcal/mol",
+      "ans": "A. ΔHpư = −29,6 kcal/mol",
       "hint": "Gợi ý: Phản ứng: CH₂=CH₂ + H–H → CH₃–CH₃. Các liên kết ở chất đầu: 1 liên kết C=C, 4 liên kết C–H và 1 liên kết H–H.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: CH₂=CH₂ + H–H → CH₃–CH₃. Các liên kết ở chất đầu: 1 liên kết C=C, 4 liên kết C–H và 1 liên kết H–H. Các liên kết ở sản phẩm: 1 liên kết C–C và 6 liên kết C–H. Áp dụng công thức theo năng lượng liên kết (lấy ĐẦU trừ CUỐI): ΔH_pư = [E(C=C) + 4·E(C–H) + E(H–H)] - [E(C–C) + 6·E(C–H)] = E(C=C) + E(H–H) - E(C–C) - 2·E(C–H) = 147 + 104 - 83 - 2×98,8 = 251 - 280,6 = -29,6 kcal/mol. Phản ứng cộng H₂ vào etylen là phản ứng tỏa nhiệt. (Đã kiểm chứng bằng Python: -29,60 kcal/mol).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi phổ biến nhất là nhầm sang công thức sinh nhiệt (lấy CUỐI trừ ĐẦU) dẫn đến sai dấu (+29,6 kcal/mol). Hãy nhớ: phá vỡ liên kết cần THU nhiệt (+ΣE_đầu), hình thành liên kết TỎA nhiệt (-ΣE_cuối).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính hiệu ứng nhiệt phản ứng từ năng lượng liên kết: ΔH_pư = ΣE_lk(chất đầu bị phá vỡ) - ΣE_lk(sản phẩm tạo thành).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: CH₂=CH₂ + H–H → CH₃–CH₃.\n- Liên kết chất đầu (cần năng lượng phá vỡ): 1 liên kết C=C, 4 liên kết C–H và 1 liên kết H–H.\n- Liên kết sản phẩm (giải phóng năng lượng khi tạo thành): 1 liên kết C–C và 6 liên kết C–H.\nÁp dụng công thức theo năng lượng liên kết (ĐẦU trừ CUỐI):\nΔHpư = [E(C=C) + 4·E(C–H) + E(H–H)] − [E(C–C) + 6·E(C–H)] = E(C=C) + E(H–H) − E(C–C) − 2·E(C–H) = 147 + 104 − 83 − 2×98,8 = 251 − 280,6 = −29,6 kcal/mol.\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (+29,6 kcal/mol) SAI: do nhầm sang công thức sinh nhiệt (lấy CUỐI trừ ĐẦU). Phá vỡ liên kết thu nhiệt (+ΣEđầu), hình thành liên kết tỏa nhiệt (−ΣEcuối). Giá trị +29,6 kcal/mol chỉ đúng cho phản ứng nghịch dehydro hóa ethan: C₂H₆ → C₂H₄ + H₂.\n- C (+69,2 kcal/mol) SAI: do đếm thiếu 1 liên kết C–H mới tạo thành, chỉ trừ 1·E(C–H) thay vì 2·E(C–H) (251 − 83 − 98,8 = +69,2).\n- D (−128,4 kcal/mol) SAI: do trừ thừa thành 3·E(C–H) thay vì 2·E(C–H) (251 − 83 − 3×98,8 = −128,4).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6845,15 +7105,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 370,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 370 (Hóa Đại cương ISSR • 4.4 (Bài 4)). Xác định hiệu ứng nhiệt ΔH của phản ứng:\nX\nAl O + 3SO → Al (SO )\n2 3 3 2 4 3\nBiết ΔH 0–399,1 – 94,5 – 821,0 Kcal/mol\nS\nĐáp án: 138,5 Kcal",
+      "q": "Câu 370 (Hóa Đại cương ISSR • 4.4). Xác định hiệu ứng nhiệt tiêu chuẩn ΔH°pư của phản ứng: Al₂O₃ + 3SO₃ → Al₂(SO₄)₃ biết sinh nhiệt tiêu chuẩn ΔH°s của Al₂O₃, SO₃ và Al₂(SO₄)₃ lần lượt là −399,1; −94,5 và −821,0 kcal/mol.",
       "options": [
-        "A. ΔH°_pư = -138,4 kcal/mol (LƯU Ý: Đáp án file ISSR ghi +138,5 kcal là SAI DẤU và lệch làm tròn 0,1!)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°pư = +138,4 kcal/mol",
+        "B. ΔH°pư = −327,4 kcal/mol",
+        "C. ΔH°pư = −1503,6 kcal/mol",
+        "D. ΔH°pư = −138,4 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔH°_pư = -138,4 kcal/mol (LƯU Ý: Đáp án file ISSR ghi +138,5 kcal là SAI DẤU và lệch làm tròn 0,1!)",
+      "correct_idx": 3,
+      "ans": "D. ΔH°pư = −138,4 kcal/mol",
       "hint": "Gợi ý: Xét phản ứng: Al₂O₃ + 3SO₃ → Al₂(SO₄)₃. Áp dụng hệ quả định luật Hess theo sinh nhiệt (CUỐI trừ ĐẦU): ΔH°_pư = ΔH°_s(Al₂(SO₄)₃) - [ΔH°_s(Al₂O₃) + 3·ΔH°_s(SO₃)] = -821,0 - [-39…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng: Al₂O₃ + 3SO₃ → Al₂(SO₄)₃. Áp dụng hệ quả định luật Hess theo sinh nhiệt (CUỐI trừ ĐẦU): ΔH°_pư = ΔH°_s(Al₂(SO₄)₃) - [ΔH°_s(Al₂O₃) + 3·ΔH°_s(SO₃)] = -821,0 - [-399,1 + 3×(-94,5)] = -821,0 - (-399,1 - 283,5) = -821,0 - (-682,6) = -138,4 kcal/mol. Kết quả Python kiểm chứng: -138,40 kcal/mol. ĐỐI CHIẾU FILE ISSR: File gốc ghi 'Đáp án: 138,5 Kcal' là SAI DẤU (thiếu dấu trừ; phản ứng hóa hợp oxit bazơ/lưỡng tính với oxit acid tạo muối phải tỏa nhiệt mạnh ΔH < 0) và sai số tính toán 0,1 kcal.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu trừ ngược (ĐẦU trừ CUỐI) sẽ ra +138,4 kcal/mol (gần với đáp án in sai +138,5 kcal trong file ISSR). Cần tuyệt đối tuân thủ công thức ΔH°_pư = ΣΔH°_s(sản phẩm) - ΣΔH°_s(chất đầu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính hiệu ứng nhiệt phản ứng theo sinh nhiệt ΔH°_s và PHÁT HIỆN LỖI SAI DẤU trong đáp án gợi ý của file ISSR.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: Al₂O₃ + 3SO₃ → Al₂(SO₄)₃.\nÁp dụng hệ quả định luật Hess theo sinh nhiệt tiêu chuẩn (SẢN PHẨM trừ CHẤT ĐẦU):\nΔH°pư = ΔH°s(Al₂(SO₄)₃) − [ΔH°s(Al₂O₃) + 3·ΔH°s(SO₃)] = −821,0 − [−399,1 + 3×(−94,5)] = −821,0 − (−399,1 − 283,5) = −821,0 − (−682,6) = −138,4 kcal/mol.\n(Lưu ý đối chiếu tài liệu ISSR: tài liệu cũ in '138,5 Kcal' bị thiếu dấu trừ và lệch làm tròn 0,1 kcal; phản ứng hóa hợp oxit với SO₃ tạo muối phải tỏa nhiệt ΔH° < 0).\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (+138,4 kcal/mol) SAI: do trừ ngược (CHẤT ĐẦU trừ SẢN PHẨM). Giá trị +138,4 kcal/mol chỉ đúng đối với phản ứng nghịch nhiệt phân muối: Al₂(SO₄)₃ → Al₂O₃ + 3SO₃.\n- B (−327,4 kcal/mol) SAI: do quên nhân hệ số cân bằng 3 trước ΔH°s(SO₃), tính nhầm −821,0 − (−399,1 − 94,5) = −327,4.\n- C (−1503,6 kcal/mol) SAI: do cộng tổng hai vế thay vì lấy sản phẩm trừ chất đầu (−821,0 + (−682,6) = −1503,6).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6862,15 +7124,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 371,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 371 (Hóa Đại cương ISSR • 4.5 (Bài 5)). Tính hiệu ứng nhiệt của phản ứng oxy–hoá glucose ở điều kiện tiêu chuẩn.\nC H O (r) + 6O (k) → 6CO (k) + 6H O(l)\n6 12 6 2 2 2\nBiết ΔH 0– 304,0 – 94,6 – 68,3 (Kcal/mol)\nS\nđáp án: -670 Kcal/ mol",
+      "q": "Câu 371 (Hóa Đại cương ISSR • 4.5). Tính hiệu ứng nhiệt tiêu chuẩn ΔH°pư của phản ứng oxy hóa 1 mol glucose: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l), biết ΔH°s của C₆H₁₂O₆(r), CO₂(k) và H₂O(l) lần lượt là −304,0; −94,6 và −68,3 kcal/mol.",
       "options": [
-        "A. ΔH°_pư = -673,4 kcal/mol (File ISSR làm tròn thành -670 kcal/mol)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°pư = −673,4 kcal/mol",
+        "B. ΔH°pư = +673,4 kcal/mol",
+        "C. ΔH°pư = −1281,4 kcal/mol",
+        "D. ΔH°pư = +141,1 kcal/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. ΔH°_pư = -673,4 kcal/mol (File ISSR làm tròn thành -670 kcal/mol)",
+      "ans": "A. ΔH°pư = −673,4 kcal/mol",
       "hint": "Gợi ý: Phản ứng: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l). Với ΔH°_s(O₂) = 0, áp dụng định luật Hess: ΔH°_pư = [6·ΔH°_s(CO₂) + 6·ΔH°_s(H₂O)] - ΔH°_s(C₆H₁₂O₆) = 6×(-94,6) + 6×(-68,3) - (-304,0) = -567,6 - 409,8 + 304,0 = -673,4 kcal/mol. Kiểm chứng bằng Python: -673,40 kcal/mol. Đáp án gợi ý của file ISSR (-670 kcal/mol) là giá trị làm tròn (thường lấy mốc -670 kcal/mol trong trắc nghiệm S1.2 ĐHYHN).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nKhi làm bài trắc nghiệm S1.2 (như câu 76 đề thi thử CLB SV HTTC & NCKH) có các phương án -670 kJ/mol, 670 kJ/mol, -670 kcal/mol, 670 kcal/mol, cần chú ý ĐƠN VỊ là kcal/mol và DẤU ÂM (tỏa nhiệt) để chọn đúng -670 kcal/mol (giá trị gần nhất với -673,4 kcal/mol).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính hiệu ứng nhiệt phản ứng oxy hóa glucose ở điều kiện tiêu chuẩn từ bảng sinh nhiệt ΔH°_s.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: C₆H₁₂O₆(r) + 6O₂(k) → 6CO₂(k) + 6H₂O(l), với đơn chất bền ΔH°s(O₂) = 0.\nÁp dụng định luật Hess (SẢN PHẨM trừ CHẤT ĐẦU):\nΔH°pư = [6·ΔH°s(CO₂) + 6·ΔH°s(H₂O)] − ΔH°s(C₆H₁₂O₆) = 6×(−94,6) + 6×(−68,3) − (−304,0) = −567,6 − 409,8 + 304,0 = −673,4 kcal/mol.\n(Ghi chú thi trắc nghiệm S1.2 ĐHYHN: nhiều đề làm tròn thành −670 kcal/mol; cần luôn chú ý dấu ÂM và đơn vị kcal/mol).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (+673,4 kcal/mol) SAI: ngược dấu (lấy chất đầu trừ sản phẩm). Giá trị +673,4 kcal/mol chỉ đúng với phản ứng nghịch (quang hợp tổng hợp 1 mol glucose từ 6CO₂ và 6H₂O, là quá trình thu nhiệt).\n- C (−1281,4 kcal/mol) SAI: do quên đổi dấu khi trừ số âm, tính nhầm −977,4 − 304,0 = −1281,4.\n- D (+141,1 kcal/mol) SAI: do quên nhân hệ số cân bằng 6 cho CO₂ và H₂O (−94,6 − 68,3 + 304,0 = +141,1).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6879,15 +7143,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 372,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 372 (Hóa Đại cương ISSR • 4.6 (Bài 6)). Tính hiệu ứng nhiệt của phản ứng thuỷ phân ure thành CO2 và NH3 (phản ứng\nnày thực tế không xảy ra nếu thiếu urease)\nđáp án: 7,3 kcal/mol\n[PHƯƠNG TRÌNH & SỐ LIỆU TRONG ẢNH]: (NH2)2CO (dd) + H2O (l) -> CO2 (dd) + 2NH3 (dd). Biết ΔH°s (kcal/mol): (NH2)2CO = -76,3; H2O = -68,3; CO2 = -98,7; NH3 = -19,3. (Đáp án gốc ghi: 7,3 kcal/mol).",
+      "q": "Câu 372 (Hóa Đại cương ISSR • 4.6). Tính hiệu ứng nhiệt tiêu chuẩn ΔH°pư của phản ứng thủy phân ure: (NH₂)₂CO(dd) + H₂O(l) → CO₂(dd) + 2NH₃(dd), biết ΔH°s (kcal/mol) của (NH₂)₂CO(dd) = −76,3; H₂O(l) = −68,3; CO₂(dd) = −98,7; NH₃(dd) = −19,3.",
       "options": [
-        "A. ΔH°_pư = +7,3 kcal/mol",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°pư = −7,3 kcal/mol",
+        "B. ΔH°pư = +26,6 kcal/mol",
+        "C. ΔH°pư = +7,3 kcal/mol",
+        "D. ΔH°pư = −281,9 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔH°_pư = +7,3 kcal/mol",
+      "correct_idx": 2,
+      "ans": "C. ΔH°pư = +7,3 kcal/mol",
       "hint": "Gợi ý: Phản ứng: (NH₂)₂CO(dd) + H₂O(l) → CO₂(dd) + 2NH₃(dd).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: (NH₂)₂CO(dd) + H₂O(l) → CO₂(dd) + 2NH₃(dd). Áp dụng định luật Hess: ΔH°_pư = [ΔH°_s(CO₂) + 2·ΔH°_s(NH₃)] - [ΔH°_s((NH₂)₂CO) + ΔH°_s(H₂O)] = [-98,7 + 2×(-19,3)] - [-76,3 + (-68,3)] = (-98,7 - 38,6) - (-144,6) = -137,3 + 144,6 = +7,3 kcal/mol. Kiểm chứng bằng Python: +7,30 kcal/mol, khớp tuyệt đối với đáp án 7,3 kcal/mol của file ISSR. Phản ứng thu nhiệt nhẹ (ΔH° > 0) nhưng vẫn diễn ra nhờ xúc tác enzym urease và tăng entropi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp là quên nhân hệ số 2 trước ΔH°_s(NH₃) = -19,3 kcal/mol (sẽ ra +26,6 kcal/mol sai) hoặc nhầm dấu khi mở ngoặc trừ số âm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính hiệu ứng nhiệt phản ứng thủy phân ure thành CO₂ và NH₃ từ sinh nhiệt tiêu chuẩn ΔH°_s.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: (NH₂)₂CO(dd) + H₂O(l) → CO₂(dd) + 2NH₃(dd).\nÁp dụng hệ quả định luật Hess (SẢN PHẨM trừ CHẤT ĐẦU):\nΔH°pư = [ΔH°s(CO₂) + 2·ΔH°s(NH₃)] − [ΔH°s((NH₂)₂CO) + ΔH°s(H₂O)] = [−98,7 + 2×(−19,3)] − [−76,3 + (−68,3)] = −137,3 − (−144,6) = +7,3 kcal/mol.\nPhản ứng thu nhiệt nhẹ (ΔH° > 0) và trên thực tế không xảy ra đáng kể nếu thiếu xúc tác enzyme urease.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (−7,3 kcal/mol) SAI: ngược dấu do lấy chất đầu trừ sản phẩm. Giá trị −7,3 kcal/mol chỉ đúng cho phản ứng nghịch tổng hợp ure từ CO₂(dd) và 2NH₃(dd).\n- B (+26,6 kcal/mol) SAI: do quên nhân hệ số 2 trước ΔH°s(NH₃), tính nhầm (−98,7 − 19,3) − (−144,6) = +26,6.\n- D (−281,9 kcal/mol) SAI: do cộng tổng hai vế (−137,3 + (−144,6) = −281,9) thay vì lấy hiệu.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6896,15 +7162,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 373,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 373 (Hóa Đại cương ISSR • 4.7 (Bài 7)). Xác định hiệu ứng nhiệt ΔH của phản ứng:\nX\nCO + H2 → H2O + C2H5OH\nBiết: ΔHx0 – 67,6 –68,3 – 326,7 Kcal/mol\nĐáp án: - 81,8 Kcal",
+      "q": "Câu 373 (Hóa Đại cương ISSR • 4.7). Xác định hiệu ứng nhiệt tiêu chuẩn ΔH°pư của phản ứng tổng hợp ethanol: 2CO(k) + 4H₂(k) → H₂O(l) + C₂H₅OH(l), biết nhiệt đốt cháy tiêu chuẩn (thiêu nhiệt ΔH°c) của CO(k), H₂(k) và C₂H₅OH(l) lần lượt là −67,6; −68,3 và −326,7 kcal/mol (và ΔH°c(H₂O) = 0).",
       "options": [
-        "A. ΔH°_pư = -81,7 kcal/mol (≈ -81,8 kcal như ISSR; đề gốc thiếu cân bằng và ghi nhầm cột số liệu)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔH°pư = +81,7 kcal/mol",
+        "B. ΔH°pư = −81,7 kcal/mol",
+        "C. ΔH°pư = +190,8 kcal/mol",
+        "D. ΔH°pư = −735,1 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔH°_pư = -81,7 kcal/mol (≈ -81,8 kcal như ISSR; đề gốc thiếu cân bằng và ghi nhầm cột số liệu)",
+      "correct_idx": 1,
+      "ans": "B. ΔH°pư = −81,7 kcal/mol",
       "hint": "Gợi ý: Phát hiện 2 lỗi nghiêm trọng trong đề ISSR: (1) Phương trình `CO + H₂ → H₂O + C₂H₅OH` CHƯA CÂN BẰNG; phương trình cân bằng chuẩn là: `2CO + 4H₂ → H₂O + C₂H₅OH`.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhát hiện 2 lỗi nghiêm trọng trong đề ISSR: (1) Phương trình `CO + H₂ → H₂O + C₂H₅OH` CHƯA CÂN BẰNG; phương trình cân bằng chuẩn là: `2CO + 4H₂ → H₂O + C₂H₅OH`. (2) Các số liệu đề cho (-67,6; -68,3; -326,7 kcal/mol) và ký hiệu `ΔH_x°` thực chất là NHIỆT ĐỐT CHÁY tiêu chuẩn (ΔH°_c) của lần lượt CO (-67,6 kcal/mol), H₂ (-68,3 kcal/mol) và C₂H₅OH (-326,7 kcal/mol) — hoàn toàn KHÔNG phải sinh nhiệt ΔH°_s (vì ΔH°_s của C₂H₅OH lỏng chỉ khoảng -66,4 kcal/mol, còn H₂ là đơn chất có ΔH°_s = 0), và đề in lệch cột số -68,3 sang dưới H₂O (trong khi H₂O đã cháy hoàn toàn nên ΔH°_c(H₂O) = 0). Áp dụng hệ quả định luật Hess theo nhiệt đốt cháy (ĐẦU trừ CUỐI): ΔH°_pư = [2·ΔH°_c(CO) + 4·ΔH°_c(H₂)] - [ΔH°_c(H₂O) + ΔH°_c(C₂H₅OH)] = [2×(-67,6) + 4×(-68,3)] - [0 + (-326,7)] = (-135,2 - 273,2) + 326,7 = -408,4 + 326,7 = -81,7 kcal/mol. Kiểm chứng bằng Python: -81,70 kcal/mol (khớp sát đáp án -81,8 kcal trong giáo trình cũ do làm tròn số liệu đốt cháy).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu thí sinh không cân bằng phương trình hoặc dùng nhầm công thức sinh nhiệt (CUỐI trừ ĐẦU), kết quả sẽ sai hoàn toàn. Luôn nhận diện bảng số liệu: khi đơn chất H₂ có giá trị khác 0 (-68,3 kcal/mol) và chất hữu cơ có giá trị âm hàng trăm kcal/mol (-326,7 kcal/mol) thì đó chắc chắn là nhiệt đốt cháy ΔH°_c!\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính hiệu ứng nhiệt phản ứng từ THIÊU NHIỆT (nhiệt đốt cháy ΔH°_c) và phát hiện 2 lỗi nghiêm trọng của đề ISSR (thiếu cân bằng + ghi nhầm cột số liệu).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương trình đã cân bằng: 2CO(k) + 4H₂(k) → H₂O(l) + C₂H₅OH(l). (Tài liệu ISSR cũ chép thiếu hệ số cân bằng và ghi lệch cột số liệu; chú ý vì H₂ có giá trị −68,3 ≠ 0 và C₂H₅OH có giá trị −326,7 kcal/mol nên bảng số liệu chắc chắn là THIÊU NHIỆT ΔH°c, còn H₂O đã cháy hoàn toàn nên ΔH°c(H₂O) = 0).\nÁp dụng hệ quả định luật Hess theo thiêu nhiệt (CHẤT ĐẦU trừ SẢN PHẨM):\nΔH°pư = [2·ΔH°c(CO) + 4·ΔH°c(H₂)] − [ΔH°c(H₂O) + ΔH°c(C₂H₅OH)] = [2×(−67,6) + 4×(−68,3)] − [0 + (−326,7)] = (−135,2 − 273,2) + 326,7 = −408,4 + 326,7 = −81,7 kcal/mol.\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (+81,7 kcal/mol) SAI: do áp dụng nhầm công thức sinh nhiệt (SẢN PHẨM trừ CHẤT ĐẦU) cho dữ kiện thiêu nhiệt. Giá trị +81,7 kcal/mol chỉ đúng cho phản ứng nghịch phân hủy C₂H₅OH + H₂O → 2CO + 4H₂.\n- C (+190,8 kcal/mol) SAI: do không cân bằng phương trình mà tính trực tiếp (−67,6 − 68,3) − (−326,7) = +190,8.\n- D (−735,1 kcal/mol) SAI: do quên đổi dấu khi trừ −326,7, tính nhầm −408,4 − 326,7 = −735,1.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6913,15 +7181,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 374,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 374 (Hóa Đại cương ISSR • 4.8 (Bài 8)). Tính năng lượng liên kết O – H trong phân tử H2O biết:\nĐáp án : 110 Kcal/mol\n[SỐ LIỆU TRONG ẢNH]: Tính năng lượng liên kết O-H trong phân tử H2O biết: ΔH°s(H2O hơi) = -57,8 kcal/mol; ΔH(H2) = 104,2 kcal/mol; ΔH(O2) = 117,0 kcal/mol. (Đáp án gốc ghi: 110 kcal/mol).",
+      "q": "Câu 374 (Hóa Đại cương ISSR • 4.8). Tính năng lượng liên kết O–H trung bình trong phân tử H₂O(hơi), biết sinh nhiệt tiêu chuẩn ΔH°s(H₂O hơi) = −57,8 kcal/mol và năng lượng phá vỡ liên kết E(H–H) = 104,2 kcal/mol; E(O=O) = 117,0 kcal/mol.",
       "options": [
-        "A. E(O–H) = 110,25 kcal/mol (≈ 110 kcal/mol như ISSR)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. E(O–H) = 220,50 kcal/mol",
+        "B. E(O–H) = 52,45 kcal/mol",
+        "C. E(O–H) = 139,50 kcal/mol",
+        "D. E(O–H) = 110,25 kcal/mol"
       ],
-      "correct_idx": 0,
-      "ans": "A. E(O–H) = 110,25 kcal/mol (≈ 110 kcal/mol như ISSR)",
+      "correct_idx": 3,
+      "ans": "D. E(O–H) = 110,25 kcal/mol",
       "hint": "Gợi ý: Xét phản ứng tạo thành 1 mol hơi nước từ đơn chất: H₂(k) + ½O₂(k) → H₂O(h), có ΔH°_pư = ΔH°_s(H₂O hơi) = -57,8 kcal/mol.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng tạo thành 1 mol hơi nước từ đơn chất: H₂(k) + ½O₂(k) → H₂O(h), có ΔH°_pư = ΔH°_s(H₂O hơi) = -57,8 kcal/mol. Đề cho năng lượng phá vỡ liên kết: E(H–H) = 104,2 kcal/mol và E(O=O) = 117,0 kcal/mol. Trong 1 phân tử H₂O có 2 liên kết O–H. Áp dụng công thức năng lượng liên kết: ΔH°_s(H₂O hơi) = E(H–H) + ½·E(O=O) - 2·E(O–H) ⇒ -57,8 = 104,2 + ½×(117,0) - 2·E(O–H) ⇒ -57,8 = 104,2 + 58,5 - 2·E(O–H) = 162,7 - 2·E(O–H) ⇒ 2·E(O–H) = 162,7 + 57,8 = 220,5 ⇒ E(O–H) = 110,25 kcal/mol. Kiểm chứng bằng Python: 110,25 kcal/mol (đáp án ISSR làm tròn thành 110 kcal/mol).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp: (1) Quên hệ số 1/2 trước E(O=O), hoặc (2) Quên chia 2 ở bước cuối vì 1 phân tử H₂O có 2 liên kết O–H, hoặc (3) Nhầm dấu của ΔH°_s = -57,8 kcal/mol.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính năng lượng liên kết O–H trong phân tử H₂O(hơi) từ sinh nhiệt ΔH°_s(H₂O hơi) và năng lượng phân ly H₂, O₂.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng tạo thành 1 mol hơi nước từ đơn chất: H₂(k) + ½O₂(k) → H₂O(h), có ΔH°pư = ΔH°s(H₂O hơi) = −57,8 kcal/mol.\nTrong 1 phân tử H₂O có 2 liên kết O–H. Áp dụng công thức năng lượng liên kết (ĐẦU trừ CUỐI):\nΔH°s(H₂O hơi) = E(H–H) + ½·E(O=O) − 2·E(O–H)\n⇒ −57,8 = 104,2 + ½×(117,0) − 2·E(O–H) = 162,7 − 2·E(O–H)\n⇒ 2·E(O–H) = 162,7 + 57,8 = 220,5 ⇒ E(O–H) = 110,25 kcal/mol (làm tròn ≈ 110 kcal/mol).\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (220,50 kcal/mol) SAI: do quên chia 2 ở bước cuối. Giá trị 220,50 kcal/mol chỉ đúng nếu đề hỏi TỔNG năng lượng phá vỡ cả 2 liên kết O–H (năng lượng nguyên tử hóa 1 mol H₂O hơi).\n- B (52,45 kcal/mol) SAI: do nhầm dấu của ΔH°s thành +57,8 kcal/mol, tính (162,7 − 57,8)/2 = 52,45. Chỉ đúng nếu phản ứng tạo H₂O hơi thu nhiệt +57,8 kcal/mol.\n- C (139,50 kcal/mol) SAI: do quên nhân hệ số ½ trước E(O=O), tính nhầm (104,2 + 117,0 + 57,8)/2 = 139,50.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6930,15 +7200,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 375,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 375 (Hóa Đại cương ISSR • 4.9 (Bài 9)). Tính năng lượng liên kết C = C trong phân tử C2H4 biết:\nđáp án : 142,5 Kcal/mol\n[SỐ LIỆU TRONG ẢNH]: Tính năng lượng liên kết C=C trong phân tử C2H4 biết: ΔH°s(C2H4) = 12,5 kcal/mol; E(H-H) = 104,2 kcal/mol; E(C-H) = 99,0 kcal/mol; ΔH(C(r)->C(k)) = 171,5 kcal/mol. (Đáp án gốc ghi: 142,5 kcal/mol).",
+      "q": "Câu 375 (Hóa Đại cương ISSR • 4.9). Tính năng lượng liên kết C=C trong phân tử C₂H₄(k), biết ΔH°s(C₂H₄) = +12,5 kcal/mol; E(H–H) = 104,2 kcal/mol; E(C–H) = 99,0 kcal/mol và nhiệt thăng hoa ΔHth(C(r) → C(k)) = 171,5 kcal/mol.",
       "options": [
-        "A. E(C=C) = 142,9 kcal/mol (File ISSR ghi 142,5 kcal/mol do sai số làm tròn)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. E(C=C) = 142,9 kcal/mol",
+        "B. E(C=C) = 167,9 kcal/mol",
+        "C. E(C=C) = 241,9 kcal/mol",
+        "D. E(C=C) = 38,7 kcal/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. E(C=C) = 142,9 kcal/mol (File ISSR ghi 142,5 kcal/mol do sai số làm tròn)",
+      "ans": "A. E(C=C) = 142,9 kcal/mol",
       "hint": "Gợi ý: Xét phản ứng tạo thành 1 mol C₂H₄(k) từ đơn chất bền: 2C(r) + 2H₂(k) → C₂H₄(k), có ΔH°_s(C₂H₄) = +12,5 kcal/mol.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng tạo thành 1 mol C₂H₄(k) từ đơn chất bền: 2C(r) + 2H₂(k) → C₂H₄(k), có ΔH°_s(C₂H₄) = +12,5 kcal/mol. Để tạo thành các nguyên tử khí C(k) và H(k), cần cung cấp nhiệt thăng hoa cho 2 mol C(r) và năng lượng phá vỡ 2 mol liên kết H–H; sau đó các nguyên tử khí kết hợp tạo 1 liên kết C=C và 4 liên kết C–H. Áp dụng chu trình Hess: ΔH°_s(C₂H₄) = 2·ΔH_th(C) + 2·E(H–H) - [E(C=C) + 4·E(C–H)] ⇒ 12,5 = 2×171,5 + 2×104,2 - [E(C=C) + 4×99,0] ⇒ 12,5 = 343,0 + 208,4 - E(C=C) - 396,0 ⇒ 12,5 = 155,4 - E(C=C) ⇒ E(C=C) = 155,4 - 12,5 = 142,9 kcal/mol. Kiểm chứng bằng Python: 142,90 kcal/mol (file ISSR ghi 142,5 kcal/mol là lệch 0,4 kcal/mol do sai số tính nhẩm/nguồn bảng cũ).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi hay gặp là quên cộng bước thăng hoa 2C(r) → 2C(k) (2 × 171,5 kcal/mol), vì công thức năng lượng liên kết chỉ áp dụng trực tiếp khi tất cả các nguyên tử đã ở trạng thái khí.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính năng lượng liên kết C=C trong C₂H₄(k) từ sinh nhiệt ΔH°_s(C₂H₄), nhiệt thăng hoa của C(r) và năng lượng liên kết H–H, C–H.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng tạo thành 1 mol C₂H₄(k) từ các đơn chất bền: 2C(r) + 2H₂(k) → C₂H₄(k), có ΔH°s(C₂H₄) = +12,5 kcal/mol.\nĐể chuyển chất đầu thành nguyên tử khí C(k) và H(k), cần thăng hoa 2 mol C(r) và phá vỡ 2 mol liên kết H–H; sau đó tạo 1 liên kết C=C và 4 liên kết C–H.\nÁp dụng định luật Hess: ΔH°s(C₂H₄) = 2·ΔHth(C) + 2·E(H–H) − [E(C=C) + 4·E(C–H)]\n⇒ 12,5 = 2×171,5 + 2×104,2 − E(C=C) − 4×99,0 = 343,0 + 208,4 − 396,0 − E(C=C) = 155,4 − E(C=C)\n⇒ E(C=C) = 155,4 − 12,5 = 142,9 kcal/mol.\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (167,9 kcal/mol) SAI: do đổi nhầm dấu ΔH°s thành −12,5 kcal/mol nên tính 155,4 + 12,5 = 167,9. Giá trị này chỉ đúng nếu C₂H₄ có sinh nhiệt âm −12,5 kcal/mol.\n- C (241,9 kcal/mol) SAI: do chỉ trừ 3 liên kết C–H thay vì 4 liên kết C–H trong phân tử C₂H₄ (551,4 − 3×99,0 − 12,5 = 241,9).\n- D (38,7 kcal/mol) SAI: do quên nhân hệ số 2 trước E(H–H) (343,0 + 104,2 − 396,0 − 12,5 = 38,7).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6947,15 +7219,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 376,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 376 (Hóa Đại cương ISSR • 5.10 (Bài 10)). [SỐ LIỆU TRONG ẢNH]: Cho phản ứng CaCO3(r) -> CaO(r) + CO2(k). Biết ΔH°s (kcal/mol): -288,5; -151,9; -94,0. S° (cal/mol.K): 22,2; 9,5; 51,1. Yêu cầu: - Xác định chiều tự xảy ra của phản ứng ở điều kiện chuẩn (298K). - Xác định nhiệt độ tại đó CaCO3 bắt đầu bị phân hủy.",
+      "q": "Câu 376 (Hóa Đại cương ISSR • 5.10). Cho phản ứng CaCO₃(r) → CaO(r) + CO₂(k), biết lần lượt ΔH°s (kcal/mol): −288,5; −151,9; −94,0 và S° (cal/mol·K): 22,2; 9,5; 51,1. Xác định chiều tự xảy ra ở điều kiện chuẩn (298 K) và nhiệt độ bắt đầu phân hủy CaCO₃.",
       "options": [
-        "A. Ở 298K: ΔG°₂₉₈ = +31,16 kcal/mol > 0 ⇒ phản ứng KHÔNG tự xảy ra theo chiều thuận (tự xảy ra theo chiều nghịch). Nhiệt độ bắt đầu phân hủy: T > 1109,38 K (tức t > 836,4°C).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ở 298 K: ΔG°₂₉₈ = −31,16 kcal/mol < 0 (tự xảy ra chiều thuận); phân hủy khi T < 1109,4 K",
+        "B. Ở 298 K: ΔG°₂₉₈ = +31,16 kcal/mol > 0 (không tự xảy ra chiều thuận); phân hủy khi T > 836,4 K",
+        "C. Ở 298 K: ΔG°₂₉₈ = +31,16 kcal/mol > 0 (không tự xảy ra chiều thuận); phân hủy khi T > 1109,4 K (≈ 836,4°C)",
+        "D. Ở 298 K: ΔG°₂₉₈ = +54,04 kcal/mol > 0 (không tự xảy ra chiều thuận); phân hủy khi T > 1407,3 K"
       ],
-      "correct_idx": 0,
-      "ans": "A. Ở 298K: ΔG°₂₉₈ = +31,16 kcal/mol > 0 ⇒ phản ứng KHÔNG tự xảy ra theo chiều thuận (tự xảy ra theo chiều nghịch). Nhiệt độ bắt đầu phân hủy: T > 1109,38 K (tức t > 836,4°C).",
+      "correct_idx": 2,
+      "ans": "C. Ở 298 K: ΔG°₂₉₈ = +31,16 kcal/mol > 0 (không tự xảy ra chiều thuận); phân hủy khi T > 1109,4 K (≈ 836,4°C)",
       "hint": "Gợi ý: Phản ứng: CaCO₃(r) → CaO(r) + CO₂(k). (1) Tính ΔH°₂₉₈ = [-151,9 + (-94,0)] - (-288,5) = +42,6 kcal/mol.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: CaCO₃(r) → CaO(r) + CO₂(k). (1) Tính ΔH°₂₉₈ = [-151,9 + (-94,0)] - (-288,5) = +42,6 kcal/mol. (2) Tính ΔS°₂₉₈ = (9,5 + 51,1) - 22,2 = +38,4 cal/mol·K = +0,0384 kcal/mol·K (chú ý quy đổi cal sang kcal bằng cách chia 1000). (3) Tính ΔG°₂₉₈ = ΔH°₂₉₈ - T·ΔS°₂₉₈ = 42,6 - 298 × 0,0384 = 42,6 - 11,4432 = +31,157 kcal/mol > 0 (nếu dùng 298,15 K cho +31,151 kcal/mol). Vì ΔG°₂₉₈ > 0 nên ở điều kiện chuẩn (298K) phản ứng không tự diễn biến theo chiều thuận mà tự xảy ra theo chiều nghịch. (4) Để CaCO₃ bắt đầu phân hủy (ΔG°_T < 0): ΔH° - T·ΔS° < 0 ⇒ T > ΔH° / ΔS° = 42,6 / 0,0384 = 1109,375 K ≈ 1109,4 K (hay t > 1109,375 - 273 = 836,38°C; nếu trừ 273,15 là 836,23°C). (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi nghiêm trọng phổ biến nhất là QUÊN QUY ĐỔI đơn vị giữa ΔH° (kcal/mol) và ΔS° (cal/mol·K), lấy thẳng 42,6 - 298 × 38,4 dẫn đến kết quả sai lệch 1000 lần.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính ΔH°, ΔS°, ΔG° ở 298K để xét chiều phản ứng phân hủy CaCO₃ và xác định nhiệt độ bắt đầu phân hủy (ΔG°_T = 0).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) ΔH°₂₉₈ = [−151,9 + (−94,0)] − (−288,5) = +42,6 kcal/mol.\n2) ΔS°₂₉₈ = (9,5 + 51,1) − 22,2 = +38,4 cal/mol·K = +0,0384 kcal/mol·K (phải chia 1000 để đồng nhất đơn vị kcal).\n3) ΔG°₂₉₈ = ΔH°₂₉₈ − 298·ΔS°₂₉₈ = 42,6 − 298×0,0384 = +31,16 kcal/mol > 0 ⇒ Ở 298 K phản ứng KHÔNG tự xảy ra theo chiều thuận (tự diễn biến theo chiều nghịch).\n4) Để CaCO₃ bắt đầu phân hủy (ΔG°T < 0): 42,6 − T×0,0384 < 0 ⇒ T > 42,6 / 0,0384 = 1109,38 K (tức t > 1109,38 − 273 = 836,4°C).\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: ngược dấu ΔG°₂₉₈ và ngược chiều bất đẳng thức nhiệt độ. Nếu CaCO₃ tự phân hủy ở 298 K thì đá vôi không thể tồn tại bền vững ở nhiệt độ phòng; điều kiện T < Tđảo chỉ đúng với phản ứng có cả ΔH° < 0 và ΔS° < 0.\n- B SAI: nhầm lẫn nghiêm trọng giữa đơn vị độ Celsius (836,4°C) với nhiệt độ tuyệt đối Kelvin (K); 836,4 K chỉ tương đương 563,4°C, ở đó ΔG° vẫn dương (+10,48 kcal/mol).\n- D SAI: do nhầm công thức Gibbs thành ΔG° = ΔH° + T·ΔS° (42,6 + 11,44 = +54,04 kcal/mol).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6964,15 +7238,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 377,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 377 (Hóa Đại cương ISSR • 5.11 (Bài 11)). [SỐ LIỆU TRONG ẢNH]: Tính biến thiên năng lượng tự do của phản ứng (ở 298K): DL-leucin + glycin -> leucylglycin + H2O. Biết ΔH°s (kcal/mol): -154,2; -126,7; -207,1; -68,3. S° (cal/mol.K): 49,5; 21,6; 67,2; 16,7.",
+      "q": "Câu 377 (Hóa Đại cương ISSR • 5.11). Tính biến thiên năng lượng tự do Gibbs chuẩn ở 298 K (ΔG°₂₉₈) của phản ứng: DL-leucin + glycin → leucylglycin + H₂O, biết lần lượt ΔH°s (kcal/mol): −154,2; −126,7; −207,1; −68,3 và S° (cal/mol·K): 49,5; 21,6; 67,2; 16,7.",
       "options": [
-        "A. ΔG°₂₉₈ = +1,686 kcal/mol (≈ +1,7 kcal/mol; phản ứng không tự xảy ra ở 298K)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔG°₂₉₈ = +9,31 kcal/mol (không tự xảy ra chiều thuận ở 298 K)",
+        "B. ΔG°₂₉₈ = +1,69 kcal/mol (≈ +1,7 kcal/mol; không tự xảy ra chiều thuận ở 298 K)",
+        "C. ΔG°₂₉₈ = −1,69 kcal/mol (tự xảy ra chiều thuận ở 298 K)",
+        "D. ΔG°₂₉₈ = +3,81 kcal/mol (không tự xảy ra chiều thuận ở 298 K)"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔG°₂₉₈ = +1,686 kcal/mol (≈ +1,7 kcal/mol; phản ứng không tự xảy ra ở 298K)",
+      "correct_idx": 1,
+      "ans": "B. ΔG°₂₉₈ = +1,69 kcal/mol (≈ +1,7 kcal/mol; không tự xảy ra chiều thuận ở 298 K)",
       "hint": "Gợi ý: Phản ứng: DL-leucin + glycin → leucylglycin + H₂O.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: DL-leucin + glycin → leucylglycin + H₂O. (1) Tính ΔH°₂₉₈ = [-207,1 + (-68,3)] - [-154,2 + (-126,7)] = -275,4 - (-280,9) = +5,5 kcal/mol. (2) Tính ΔS°₂₉₈ = (67,2 + 16,7) - (49,5 + 21,6) = 83,9 - 71,1 = +12,8 cal/mol·K = +0,0128 kcal/mol·K. (3) Tính ΔG°₂₉₈ = ΔH°₂₉₈ - 298 × ΔS°₂₉₈ = 5,5 - 298 × 0,0128 = 5,5 - 3,8144 = +1,6856 kcal/mol ≈ +1,7 kcal/mol > 0. (Đã kiểm chứng bằng Python: +1,686 kcal/mol). Vì ΔG°₂₉₈ > 0 nên ở điều kiện chuẩn 25°C, phản ứng tổng hợp liên kết peptid không tự xảy ra (trong cơ thể cần ghép cặp với thủy phân ATP). Mở rộng: nếu hỏi nhiệt độ đảo chiều (ΔG° < 0) thì T > 5500 / 12,8 = 429,69 K (≈ 156,7°C).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nTrong đề thi thử S1.2 (câu 85 CLB SV HTTC & NCKH), câu này có các đáp án 15,7; 1,7; 1,6; 2,8 (kcal/mol) ⇒ chọn chính xác 1,7 kcal/mol (1,686 làm tròn lên 1,7, không phải 1,6).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính biến thiên năng lượng tự do Gibbs ΔG°₂₉₈ của phản ứng tổng hợp dipeptid leucylglycin từ DL-leucin và glycin.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: DL-leucin + glycin → leucylglycin + H₂O ở 298 K.\n1) ΔH°₂₉₈ = [−207,1 + (−68,3)] − [−154,2 + (−126,7)] = −275,4 − (−280,9) = +5,5 kcal/mol.\n2) ΔS°₂₉₈ = (67,2 + 16,7) − (49,5 + 21,6) = 83,9 − 71,1 = +12,8 cal/mol·K = +0,0128 kcal/mol·K.\n3) ΔG°₂₉₈ = ΔH°₂₉₈ − 298·ΔS°₂₉₈ = 5,5 − 298×0,0128 = 5,5 − 3,8144 = +1,6856 kcal/mol ≈ +1,69 kcal/mol (làm tròn 1 chữ số thập phân là +1,7 kcal/mol).\nVì ΔG°₂₉₈ > 0 nên phản ứng tổng hợp liên kết peptid không tự xảy ra ở 298 K (trong cơ thể phải ghép cặp với năng lượng từ ATP/GTP).\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (+9,31 kcal/mol) SAI: do viết sai dấu thành ΔH° + T·ΔS° = 5,5 + 3,814 = +9,31 kcal/mol (chỉ đúng nếu ΔS° mang dấu âm −12,8 cal/mol·K).\n- C (−1,69 kcal/mol) SAI: ngược dấu; giá trị −1,69 kcal/mol chỉ đúng cho phản ứng nghịch thủy phân dipeptid leucylglycin thành DL-leucin và glycin (phản ứng thủy phân liên kết peptid tự diễn biến về mặt nhiệt động học).\n- D (+3,81 kcal/mol) SAI: đây mới chỉ là giá trị của số hạng T·ΔS° = 298 × 0,0128 = 3,814 kcal/mol, chưa lấy ΔH° trừ đi.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6981,15 +7257,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 378,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 378 (Hóa Đại cương ISSR • 5.12 (Bài 12)). [SỐ LIỆU TRONG ẢNH]: Tính ΔG° của một trong những giai đoạn trao đổi glycogen (sự transphosphoryl hóa): glucose-1-phosphat ⇄ glucose-6-phosphat. Bằng phương pháp hóa học người ta đã xác định được rằng ở pH = 7 và 25°C nếu nồng độ ban đầu của G-1-P hay G-6-P là 0,02 M thì nồng độ lúc cân bằng tương ứng là 0,001 và 0,019 M.",
+      "q": "Câu 378 (Hóa Đại cương ISSR • 5.12). Tính biến thiên năng lượng tự do chuẩn sinh hóa ΔG°' (ở pH = 7 và 25°C) của phản ứng đồng phân hóa glucose-1-phosphat ⇄ glucose-6-phosphat, biết khi nồng độ ban đầu là 0,02 M thì nồng độ lúc cân bằng của G-1-P và G-6-P tương ứng là 0,001 M và 0,019 M (cho R = 1,987 cal/mol·K).",
       "options": [
-        "A. ΔG°' = -1,743 kcal/mol (hay -1743,5 cal/mol ≈ -7,295 kJ/mol)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔG°' = +1,743 kcal/mol (≈ +7,295 kJ/mol)",
+        "B. ΔG°' = −0,757 kcal/mol (≈ −3,168 kJ/mol)",
+        "C. ΔG°' = −0,146 kcal/mol (≈ −0,612 kJ/mol)",
+        "D. ΔG°' = −1,743 kcal/mol (≈ −7,295 kJ/mol)"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔG°' = -1,743 kcal/mol (hay -1743,5 cal/mol ≈ -7,295 kJ/mol)",
+      "correct_idx": 3,
+      "ans": "D. ΔG°' = −1,743 kcal/mol (≈ −7,295 kJ/mol)",
       "hint": "Gợi ý: Phản ứng thuận nghịch: Glucose-1-phosphat (G-1-P) ⇄ Glucose-6-phosphat (G-6-P).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng thuận nghịch: Glucose-1-phosphat (G-1-P) ⇄ Glucose-6-phosphat (G-6-P). Ở trạng thái cân bằng (pH = 7, T = 25 + 273 = 298 K): [G-1-P]_cb = 0,001 M; [G-6-P]_cb = 0,019 M. Hằng số cân bằng: K_cb = [G-6-P]_cb / [G-1-P]_cb = 0,019 / 0,001 = 19. Áp dụng công thức liên hệ giữa ΔG°' và K_cb: ΔG°' = -R · T · ln(K_cb). Với R = 1,987 cal/mol·K: ΔG°' = -1,987 × 298 × ln(19) = -1,987 × 298 × 2,94444 = -1743,48 cal/mol ≈ -1,743 kcal/mol. Nếu tính theo đơn vị kJ/mol (R = 8,314 J/mol·K): ΔG°' = -8,314 × 298 × ln(19) / 1000 = -7,295 kJ/mol. (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi phổ biến: (1) Lập ngược tỷ số K_cb = 0,001 / 0,019 dẫn đến ΔG°' mang dấu dương (+1,743 kcal/mol, sai vì ở cân bằng G-6-P chiếm tới 95% nên phản ứng thuận ưu thế ΔG°' < 0); (2) Dùng nhầm log₁₀ thay vì ln (phải nhớ ln(K) = 2,303·log₁₀(K)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính ΔG°' (pH = 7, 25°C) từ hằng số cân bằng K_cb của phản ứng đồng phân hóa G-1-P ⇄ G-6-P: ΔG°' = -R·T·ln(K_cb).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: G-1-P ⇄ G-6-P ở T = 25 + 273 = 298 K.\nHằng số cân bằng: Kcb = [G-6-P]cb / [G-1-P]cb = 0,019 / 0,001 = 19.\nÁp dụng công thức liên hệ giữa ΔG°' và Kcb:\nΔG°' = −R·T·ln(Kcb) = −1,987 × 298 × ln(19) = −1,987 × 298 × 2,94444 = −1743,5 cal/mol ≈ −1,743 kcal/mol (hay −8,314 × 298 × ln(19) / 1000 ≈ −7,295 kJ/mol).\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (+1,743 kcal/mol) SAI: do lập ngược tỷ số Kcb = 0,001 / 0,019 hoặc quên dấu trừ trước RT·lnK. Giá trị +1,743 kcal/mol chỉ đúng đối với phản ứng nghịch G-6-P → G-1-P.\n- B (−0,757 kcal/mol) SAI: do bấm nhầm log₁₀(19) = 1,2788 thay vì logarit tự nhiên ln(19) = 2,9444 (thiếu hệ số 2,303 trong công thức −2,303·RT·log₁₀K).\n- C (−0,146 kcal/mol) SAI: do quên đổi nhiệt độ từ 25°C sang độ tuyệt đối Kelvin (298 K), thay thẳng T = 25 vào công thức.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -6998,15 +7276,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 379,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 379 (Hóa Đại cương ISSR • 5.13 (Bài 13)). Phản ứng dưới đây có tự diễn biến ở điều kiện chuẩn không?\n[SỐ LIỆU TRONG ẢNH]: Phản ứng dưới đây có tự diễn biến ở điều kiện chuẩn (298K) không? H2S(k) + 1/2 O2(k) -> H2O(h) + S(r). Biết ΔH°s (kcal/mol): H2S = -4,8; O2 = 0; H2O(h) = -57,8; S(r) = 0. S°298 (cal/mol.K): H2S = 49,1; O2 = 49,0; H2O(h) = 45,1; S(r) = 7,6.",
+      "q": "Câu 379 (Hóa Đại cương ISSR • 5.13). Xét phản ứng H₂S(k) + ½O₂(k) → H₂O(h) + S(r) ở điều kiện chuẩn 298 K, biết ΔH°s (kcal/mol) lần lượt là −4,8; 0; −57,8; 0 và S°₂₉₈ (cal/mol·K) lần lượt là 49,1; 49,0; 45,1; 7,6. Kết luận nào sau đây ĐÚNG?",
       "options": [
-        "A. CÓ tự diễn biến (ΔH°₂₉₈ = -53,0 kcal/mol; ΔS°₂₉₈ = -20,9 cal/mol·K; ΔG°₂₉₈ = -46,77 kcal/mol < 0)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Phản ứng CÓ tự diễn biến (ΔH°₂₉₈ = −53,0 kcal/mol; ΔS°₂₉₈ = −20,9 cal/mol·K; ΔG°₂₉₈ = −46,77 kcal/mol < 0)",
+        "B. Phản ứng CÓ tự diễn biến (ΔH°₂₉₈ = −53,0 kcal/mol; ΔS°₂₉₈ = −45,4 cal/mol·K; ΔG°₂₉₈ = −39,47 kcal/mol < 0)",
+        "C. Phản ứng CÓ tự diễn biến (ΔH°₂₉₈ = −53,0 kcal/mol; ΔS°₂₉₈ = −20,9 cal/mol·K; ΔG°₂₉₈ = −59,23 kcal/mol < 0)",
+        "D. Phản ứng KHÔNG tự diễn biến theo chiều thuận (ΔH°₂₉₈ = +53,0 kcal/mol; ΔG°₂₉₈ = +46,77 kcal/mol > 0)"
       ],
       "correct_idx": 0,
-      "ans": "A. CÓ tự diễn biến (ΔH°₂₉₈ = -53,0 kcal/mol; ΔS°₂₉₈ = -20,9 cal/mol·K; ΔG°₂₉₈ = -46,77 kcal/mol < 0)",
+      "ans": "A. Phản ứng CÓ tự diễn biến (ΔH°₂₉₈ = −53,0 kcal/mol; ΔS°₂₉₈ = −20,9 cal/mol·K; ΔG°₂₉₈ = −46,77 kcal/mol < 0)",
       "hint": "Gợi ý: Xét phản ứng: H₂S(k) + ½O₂(k) → H₂O(h) + S(r).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét phản ứng: H₂S(k) + ½O₂(k) → H₂O(h) + S(r). (1) Tính ΔH°₂₉₈ = [ΔH°_s(H₂O h) + ΔH°_s(S r)] - [ΔH°_s(H₂S k) + ½·ΔH°_s(O₂ k)] = (-57,8 + 0) - (-4,8 + 0) = -53,0 kcal/mol. (2) Tính ΔS°₂₉₈ = [S°(H₂O h) + S°(S r)] - [S°(H₂S k) + ½·S°(O₂ k)] = (45,1 + 7,6) - (49,1 + ½×49,0) = 52,7 - 73,6 = -20,9 cal/mol·K = -0,0209 kcal/mol·K (hợp lý vì số mol khí giảm từ 1,5 xuống 1,0 mol). (3) Tính ΔG°₂₉₈ = ΔH°₂₉₈ - 298 × ΔS°₂₉₈ = -53,0 - 298 × (-0,0209) = -53,0 + 6,2282 = -46,772 kcal/mol < 0. Vì ΔG°₂₉₈ < 0 (rất âm) nên phản ứng TỰ DIỄN BIẾN mạnh theo chiều thuận ở điều kiện chuẩn 298K. (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp: quên nhân hệ số 1/2 cho S°(O₂) = 49,0 cal/mol·K, hoặc nhầm đơn chất có S° = 0 (chú ý: chỉ ΔH°_s và ΔG°_s của đơn chất bền mới bằng 0, còn entropi tuyệt đối S°₂₉₈ của mọi chất ở 298K đều > 0!).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXét khả năng tự diễn biến của phản ứng H₂S(k) + ½O₂(k) → H₂O(h) + S(r) ở điều kiện chuẩn (298K) thông qua dấu của ΔG°₂₉₈.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) ΔH°₂₉₈ = (−57,8 + 0) − (−4,8 + 0) = −53,0 kcal/mol.\n2) ΔS°₂₉₈ = (45,1 + 7,6) − (49,1 + ½×49,0) = 52,7 − 73,6 = −20,9 cal/mol·K = −0,0209 kcal/mol·K (hợp lý vì số mol khí giảm từ 1,5 xuống 1,0 mol; lưu ý đơn chất bền có ΔH°s = 0 nhưng entropi tuyệt đối S°₂₉₈ luôn > 0!).\n3) ΔG°₂₉₈ = ΔH°₂₉₈ − 298·ΔS°₂₉₈ = −53,0 − 298×(−0,0209) = −53,0 + 6,228 = −46,77 kcal/mol < 0 ⇒ Phản ứng TỰ DIỄN BIẾN mạnh theo chiều thuận.\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B SAI: do quên nhân hệ số ½ trước S°(O₂) = 49,0 cal/mol·K nên tính sai ΔS° = 52,7 − (49,1 + 49,0) = −45,4 cal/mol·K.\n- C SAI: do sai dấu khi tính −T·ΔS°, lấy −53,0 + 298×(−0,0209) = −59,23 kcal/mol (chỉ đúng nếu ΔS° = +20,9 cal/mol·K).\n- D SAI: tính ngược dấu cả ΔH° và ΔG°; các giá trị dương này chỉ đúng đối với phản ứng nghịch H₂O(h) + S(r) → H₂S(k) + ½O₂(k).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -7015,15 +7295,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 380,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 380 (Hóa Đại cương ISSR • 5.14 (Bài 14)). Bỏ qua sự thay đổi hiệu ứng nhiệt và biến thiên entropi của phản ứng theo nhiệt độ\n[SỐ LIỆU TRONG ẢNH]: NH4OCONH2 -> CO2 + 2NH3. Biết ΔH°s(300K) (kcal/mol): -154,4; -94,1; -11,0. ΔG°s(300K) (kcal/mol): -109,6; -94,4; -3,98. Hỏi: Ở điều kiện này (300K) phản ứng xảy ra theo chiều nào? Ở nhiệt độ nào thì phản ứng diễn ra theo chiều ngược lại? (Bỏ qua sự thay đổi hiệu ứng nhiệt và biến thiên entropi theo nhiệt độ).",
+      "q": "Câu 380 (Hóa Đại cương ISSR • 5.14). Xét phản ứng phân hủy amoni carbamat: NH₄OCONH₂ → CO₂ + 2NH₃ ở 300 K, biết lần lượt ΔH°s(300K) (kcal/mol): −154,4; −94,1; −11,0 và ΔG°s(300K) (kcal/mol): −109,6; −94,4; −3,98 (bỏ qua biến đổi ΔH°, ΔS° theo nhiệt độ). Ở 300 K phản ứng diễn ra theo chiều nào và ở nhiệt độ nào xảy ra theo chiều ngược lại?",
       "options": [
-        "A. Ở 300K: ΔG°₃₀₀ = +7,24 kcal/mol > 0 ⇒ phản ứng tự xảy ra theo chiều NGHỊCH (tạo NH₄OCONH₂). Để phản ứng diễn ra theo chiều THUẬN (ngược lại với chiều tự xảy ra ở 300K): T > 369,93 K (tức t > 96,9°C).",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Ở 300 K tự xảy ra chiều THUẬN (ΔG°₃₀₀ = −7,24 kcal/mol); đảo chiều khi T > 369,9 K",
+        "B. Ở 300 K tự xảy ra chiều NGHỊCH (ΔG°₃₀₀ = +7,24 kcal/mol); đảo sang chiều thuận khi T < 369,9 K",
+        "C. Ở 300 K tự xảy ra chiều NGHỊCH (ΔG°₃₀₀ = +7,24 kcal/mol); đảo sang chiều thuận khi T > 369,9 K (≈ 96,9°C)",
+        "D. Ở 300 K tự xảy ra chiều NGHỊCH (ΔG°₃₀₀ = +11,22 kcal/mol); đảo sang chiều thuận khi T > 388,4 K"
       ],
-      "correct_idx": 0,
-      "ans": "A. Ở 300K: ΔG°₃₀₀ = +7,24 kcal/mol > 0 ⇒ phản ứng tự xảy ra theo chiều NGHỊCH (tạo NH₄OCONH₂). Để phản ứng diễn ra theo chiều THUẬN (ngược lại với chiều tự xảy ra ở 300K): T > 369,93 K (tức t > 96,9°C).",
+      "correct_idx": 2,
+      "ans": "C. Ở 300 K tự xảy ra chiều NGHỊCH (ΔG°₃₀₀ = +7,24 kcal/mol); đảo sang chiều thuận khi T > 369,9 K (≈ 96,9°C)",
       "hint": "Gợi ý: Phản ứng: NH₄OCONH₂ → CO₂ + 2NH₃ ở T = 300 K. (1) Tính ΔG°₃₀₀ = [ΔG°_s(CO₂) + 2·ΔG°_s(NH₃)] - ΔG°_s(NH₄OCONH₂) = [-94,4 + 2×(-3,98)] - (-109,6) = -102,36 + 109,6 = +7,24 kcal/…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: NH₄OCONH₂ → CO₂ + 2NH₃ ở T = 300 K. (1) Tính ΔG°₃₀₀ = [ΔG°_s(CO₂) + 2·ΔG°_s(NH₃)] - ΔG°_s(NH₄OCONH₂) = [-94,4 + 2×(-3,98)] - (-109,6) = -102,36 + 109,6 = +7,24 kcal/mol > 0. Do ΔG°₃₀₀ > 0 nên ở 300 K phản ứng không tự xảy ra theo chiều thuận mà tự diễn biến theo chiều NGHỊCH. (2) Tính ΔH°₃₀₀ = [-94,1 + 2×(-11,0)] - (-154,4) = -116,1 + 154,4 = +38,3 kcal/mol. (3) Từ ΔG° = ΔH° - T·ΔS° suy ra ΔS° = (ΔH° - ΔG°) / T = (38,3 - 7,24) / 300 = 31,06 / 300 = +0,103533 kcal/mol·K = +103,53 cal/mol·K. (4) Để phản ứng xảy ra theo chiều ngược lại (tức chiều thuận, ΔG°_T < 0): ΔH° - T·ΔS° < 0 ⇒ T > ΔH° / ΔS° = 38,3 / 0,103533 = 369,93 K (tức t > 369,93 - 273 = 96,93°C; hoặc 96,78°C nếu trừ 273,15). (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý kỹ đề bài cho T = 300 K (không phải 298 K) khi tính ΔS° = (ΔH° - ΔG°) / 300, và đừng quên hệ số 2 trước NH₃ cho cả ΔH°_s lẫn ΔG°_s.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXác định chiều phản ứng phân hủy amoni carbamat (NH₄OCONH₂) ở 300K từ ΔG°₃₀₀, suy ra ΔS° và tìm nhiệt độ đảo chiều phản ứng.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) Ở T = 300 K: ΔG°₃₀₀ = [−94,4 + 2×(−3,98)] − (−109,6) = −102,36 + 109,6 = +7,24 kcal/mol > 0 ⇒ Phản ứng tự xảy ra theo chiều NGHỊCH.\n2) ΔH°₃₀₀ = [−94,1 + 2×(−11,0)] − (−154,4) = −116,1 + 154,4 = +38,3 kcal/mol.\n3) Suy ra ΔS° = (ΔH° − ΔG°) / 300 = (38,3 − 7,24) / 300 = +0,103533 kcal/mol·K (+103,53 cal/mol·K).\n4) Để phản ứng xảy ra theo chiều ngược lại (chiều thuận, ΔG°T < 0): 38,3 − T×0,103533 < 0 ⇒ T > 38,3 / 0,103533 = 369,93 K (tức t > 96,9°C).\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: ngược dấu ΔG°₃₀₀ do trừ chất đầu trừ sản phẩm; ΔG°₃₀₀ = −7,24 kcal/mol chỉ đúng cho phản ứng viết ngược lại CO₂ + 2NH₃ → NH₄OCONH₂.\n- B SAI: ngược chiều bất đẳng thức nhiệt độ. Vì ΔH° > 0 và ΔS° > 0 nên số hạng (−T·ΔS°) chỉ thắng ΔH° khi T TĂNG vượt mốc 369,9 K; điều kiện T < Tđảo chỉ đúng với phản ứng có ΔH° < 0 và ΔS° < 0.\n- D SAI: do quên nhân hệ số cân bằng 2 cho NH₃ ở cả ΔH°s lẫn ΔG°s (tính nhầm ΔG° = +11,22; ΔH° = +49,3; Tđảo = 388,4 K).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -7032,15 +7314,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 381,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 381 (Hóa Đại cương ISSR • 5.15 (Bài 15)). Bài tập ngoài giáo trình\nnhiệt hóa học\n[SỐ LIỆU TRONG ẢNH]: C2H4 + H2O(h) -> C2H5OH(h). Biết ΔG°s (kcal/mol): 16,3; -54,6; -40,3. S°298 (cal/mol.K): 52,5; 45,1; 54,5. Hỏi: Ở 25°C phản ứng diễn ra theo chiều nào? Tỏa nhiệt hay thu nhiệt?",
+      "q": "Câu 381 (Hóa Đại cương ISSR • 5.15). Cho phản ứng hydrat hóa etylen ở 25°C (298 K): C₂H₄(k) + H₂O(h) → C₂H₅OH(h), biết lần lượt ΔG°s (kcal/mol): 16,3; −54,6; −40,3 và S°₂₉₈ (cal/mol·K): 52,5; 45,1; 54,5. Ở 25°C phản ứng tự diễn biến theo chiều nào và tỏa nhiệt hay thu nhiệt?",
       "options": [
-        "A. Ở 25°C: ΔG°₂₉₈ = -2,0 kcal/mol < 0 ⇒ phản ứng tự diễn biến theo chiều THUẬN. ΔH°₂₉₈ = -14,84 kcal/mol < 0 ⇒ phản ứng TỎA NHIỆT.",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tự diễn biến chiều THUẬN (ΔG°₂₉₈ = −2,0 kcal/mol); phản ứng THU NHIỆT (ΔH°₂₉₈ = +10,84 kcal/mol)",
+        "B. Tự diễn biến chiều THUẬN (ΔG°₂₉₈ = −2,0 kcal/mol); phản ứng TỎA NHIỆT (ΔH°₂₉₈ = −14,84 kcal/mol)",
+        "C. Tự diễn biến chiều NGHỊCH (ΔG°₂₉₈ = +2,0 kcal/mol); phản ứng THU NHIỆT (ΔH°₂₉₈ = +14,84 kcal/mol)",
+        "D. Tự diễn biến chiều NGHỊCH (ΔG°₂₉₈ = +30,6 kcal/mol); phản ứng TỎA NHIỆT (ΔH°₂₉₈ = −14,84 kcal/mol)"
       ],
-      "correct_idx": 0,
-      "ans": "A. Ở 25°C: ΔG°₂₉₈ = -2,0 kcal/mol < 0 ⇒ phản ứng tự diễn biến theo chiều THUẬN. ΔH°₂₉₈ = -14,84 kcal/mol < 0 ⇒ phản ứng TỎA NHIỆT.",
+      "correct_idx": 1,
+      "ans": "B. Tự diễn biến chiều THUẬN (ΔG°₂₉₈ = −2,0 kcal/mol); phản ứng TỎA NHIỆT (ΔH°₂₉₈ = −14,84 kcal/mol)",
       "hint": "Gợi ý: Phản ứng: C₂H₄ + H₂O(h) → C₂H₅OH(h) ở 25°C (T = 298 K).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng: C₂H₄ + H₂O(h) → C₂H₅OH(h) ở 25°C (T = 298 K). (1) Tính ΔG°₂₉₈ = ΔG°_s(C₂H₅OH h) - [ΔG°_s(C₂H₄) + ΔG°_s(H₂O h)] = -40,3 - [16,3 + (-54,6)] = -40,3 - (-38,3) = -2,0 kcal/mol < 0 ⇒ Ở 25°C, phản ứng tự diễn biến theo chiều THUẬN. (2) Tính ΔS°₂₉₈ = S°(C₂H₅OH h) - [S°(C₂H₄) + S°(H₂O h)] = 54,5 - (52,5 + 45,1) = -43,1 cal/mol·K = -0,0431 kcal/mol·K. (3) Từ ΔG° = ΔH° - T·ΔS° ⇒ ΔH°₂₉₈ = ΔG°₂₉₈ + T·ΔS°₂₉₈ = -2,0 + 298 × (-0,0431) = -2,0 - 12,8438 = -14,844 kcal/mol < 0 ⇒ Phản ứng là phản ứng TỎA NHIỆT. (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi hay gặp là chuyển vế sai công thức Gibbs (viết nhầm ΔH° = ΔG° - T·ΔS° thay vì ΔG° + T·ΔS°), hoặc quên đổi ΔS° từ cal/mol·K sang kcal/mol·K.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXác định chiều phản ứng hydrat hóa etylen (C₂H₄ + H₂O(h) → C₂H₅OH(h)) ở 25°C từ ΔG° và suy ra ΔH° (tỏa nhiệt hay thu nhiệt) từ ΔG° và ΔS°.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) ΔG°₂₉₈ = −40,3 − [16,3 + (−54,6)] = −40,3 − (−38,3) = −2,0 kcal/mol < 0 ⇒ Ở 25°C phản ứng tự diễn biến theo chiều THUẬN.\n2) ΔS°₂₉₈ = 54,5 − (52,5 + 45,1) = −43,1 cal/mol·K = −0,0431 kcal/mol·K (giảm entropi vì 2 mol khí kết hợp thành 1 mol khí).\n3) Từ ΔG° = ΔH° − T·ΔS° ⇒ ΔH°₂₉₈ = ΔG°₂₉₈ + T·ΔS°₂₉₈ = −2,0 + 298×(−0,0431) = −2,0 − 12,844 = −14,84 kcal/mol < 0 ⇒ Phản ứng TỎA NHIỆT.\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: do chuyển vế sai công thức Gibbs thành ΔH° = ΔG° − T·ΔS° = −2,0 − (−12,84) = +10,84 kcal/mol. Hơn nữa nếu ΔH° > 0 và ΔS° < 0 thì ΔG° bắt buộc phải luôn > 0, mâu thuẫn với ΔG° = −2,0 kcal/mol.\n- C SAI: ngược dấu cả ΔG° và ΔH°; kết quả này chỉ đúng đối với phản ứng nghịch dehydrat hóa ethanol: C₂H₅OH(h) → C₂H₄(k) + H₂O(h).\n- D SAI: do nhầm dấu của ΔG°s(C₂H₄) thành −16,3 kcal/mol (tính sai ΔG° = −40,3 − (−70,9) = +30,6 kcal/mol).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -7049,15 +7333,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 382,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 382 (Hóa Đại cương ISSR • 5.16 (Bài 16)). Tính ΔS0 của phản ứng xảy ra giữa 100gN với oxy theo phương trình sau:\n298 2\nN2(k) + 2O2(k) → 2NO2(k).\nCho ΔHs0 NO2(k) = 8,09 kcal/mol và ΔG0 tt NO2(k) = 12,4 kcal/mol\n298 298\n(bài này khó đó)\nnhiệt động học",
+      "q": "Câu 382 (Hóa Đại cương ISSR • 5.16). Tính biến thiên entropi tiêu chuẩn ΔS°₂₉₈ của phản ứng xảy ra giữa 100 g N₂ với O₂ theo phương trình: N₂(k) + 2O₂(k) → 2NO₂(k), biết ΔH°s(NO₂ k) = 8,09 kcal/mol và ΔG°tt(NO₂ k) = 12,4 kcal/mol.",
       "options": [
-        "A. ΔS°₂₉₈ (cho 100 g N₂) = -103,31 cal/K (hay -432,24 J/K)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. ΔS°₂₉₈ = −28,93 cal/K",
+        "B. ΔS°₂₉₈ = −51,65 cal/K",
+        "C. ΔS°₂₉₈ = +103,31 cal/K",
+        "D. ΔS°₂₉₈ = −103,31 cal/K (hay −432,24 J/K)"
       ],
-      "correct_idx": 0,
-      "ans": "A. ΔS°₂₉₈ (cho 100 g N₂) = -103,31 cal/K (hay -432,24 J/K)",
+      "correct_idx": 3,
+      "ans": "D. ΔS°₂₉₈ = −103,31 cal/K (hay −432,24 J/K)",
       "hint": "Gợi ý: Bước 1 — Xét theo phương trình (ứng với 1 mol N₂ tạo 2 mol NO₂): Vì N₂(k) và O₂(k) là đơn chất bền nên ΔH°_s = 0 và ΔG°_tt = 0.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBước 1 — Xét theo phương trình (ứng với 1 mol N₂ tạo 2 mol NO₂): Vì N₂(k) và O₂(k) là đơn chất bền nên ΔH°_s = 0 và ΔG°_tt = 0. Do đó: ΔH°_pư = 2 × 8,09 = +16,18 kcal/mol; ΔG°_pư = 2 × 12,4 = +24,80 kcal/mol. Bước 2 — Tính ΔS°_pư (cho 1 mol N₂) ở T = 298 K: ΔS°_pư = (ΔH°_pư - ΔG°_pư) / T = (16,18 - 24,80) / 298 = -8,62 / 298 = -0,028926 kcal/K = -28,926 cal/K (dấu âm hoàn toàn hợp lý vì số mol khí giảm từ 3 mol xuống 2 mol). Bước 3 — Quy đổi cho 100 g N₂: Số mol n(N₂) = 100 / 28 = 3,57143 mol. Vậy biến thiên entropi của phản ứng với 100 g N₂ là: ΔS° = 3,57143 × (-28,926) = -103,31 cal/K (tương đương -103,31 × 4,184 = -432,24 J/K). (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nHai cái bẫy làm câu này được ghi chú '(bài này khó đó)': (1) Quên nhân hệ số 2 cho NO₂ trong phương trình N₂ + 2O₂ → 2NO₂; (2) Quên nhân với số mol thực tế n(N₂) = 100/28 mol mà chỉ dừng ở kết quả cho 1 mol N₂ (-28,93 cal/K).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTính ΔS°₂₉₈ của phản ứng N₂(k) + 2O₂(k) → 2NO₂(k) ứng với lượng chất cụ thể (100 g N₂) từ ΔH°_s và ΔG°_tt của NO₂(k).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) Xét cho 1 mol N₂ phản ứng (tạo 2 mol NO₂): vì N₂ và O₂ là đơn chất bền (ΔH°s = 0, ΔG°tt = 0) nên:\n   ΔH°pư = 2 × 8,09 = +16,18 kcal/mol; ΔG°pư = 2 × 12,4 = +24,80 kcal/mol.\n2) ΔS°pư (cho 1 mol N₂) = (ΔH°pư − ΔG°pư) / 298 = (16,18 − 24,80) / 298 = −0,028926 kcal/K = −28,926 cal/K (âm vì số mol khí giảm từ 3 xuống 2).\n3) Quy đổi cho 100 g N₂: n(N₂) = 100 / 28 = 3,57143 mol ⇒ ΔS°(100 g N₂) = 3,57143 × (−28,926) = −103,31 cal/K (tương đương −432,24 J/K).\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (−28,93 cal/K) SAI: do quên quy đổi theo lượng chất thực tế n(N₂) = 100/28 mol. Giá trị −28,93 cal/K chỉ đúng nếu đề bài hỏi ΔS°₂₉₈ ứng với đúng 1 mol N₂ (28 g N₂).\n- B (−51,65 cal/K) SAI: do quên nhân hệ số 2 cho 2NO₂ trong phương trình (chỉ tính với 1 mol NO₂ rồi nhân 100/28). Giá trị này chỉ đúng cho lượng 50 g N₂ phản ứng.\n- C (+103,31 cal/K) SAI: ngược dấu do tính nhầm (ΔG° − ΔH°)/T. Giá trị +103,31 cal/K chỉ đúng cho phản ứng nghịch phân hủy NO₂ tạo thành 100 g N₂.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -7066,15 +7352,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 383,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 383 (Hóa Đại cương ISSR • 5.17 (Bài 17)). Cho phản ứng sau:\n2C(gr) + 3H2(k) + ½O2(k) → C2H5OH(k)\nS0298 (J/mol.K) 5.74 130.57 205,04 274,2\nΔG0298 tt (kJ/mol) - - - —--------------------------------------168,57\na) Trên phương diện nhiệt động hóa học, hãy cho nhận xét khả năng xảy ra chiều của\nphản ứng ở điều kiện chuẩn và điều kiện thực ở 298K.\nb) Tính nhiệt tạo thành tiêu chuẩn của C2H5OH(k).",
+      "q": "Câu 383 (Hóa Đại cương ISSR • 5.17). Cho phản ứng ở 298 K: 2C(gr) + 3H₂(k) + ½O₂(k) → C₂H₅OH(k), biết S°₂₉₈ (J/mol·K) lần lượt là 5,74; 130,57; 205,04; 274,2 và ΔG°₂₉₈,tt của C₂H₅OH(k) là −168,57 kJ/mol. Nhận xét khả năng tự diễn biến ở điều kiện chuẩn (298 K) và tính nhiệt tạo thành tiêu chuẩn ΔH°tt(C₂H₅OH k).",
       "options": [
-        "A. Sửa lỗi đề: ΔG°_tt(C₂H₅OH k) = -168,57 kJ/mol (đề in thiếu dấu trừ). (a) Điều kiện chuẩn 298K: ΔG° = -168,57 kJ/mol < 0 ⇒ tự xảy ra theo chiều thuận; điều kiện thực: phụ thuộc thương số áp suất Q_p (ΔG = ΔG° + RT·ln…",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tự xảy ra chiều thuận ở ĐKC 298 K; ΔH°tt(C₂H₅OH k) = −237,56 kJ/mol",
+        "B. Tự xảy ra chiều thuận ở ĐKC 298 K; ΔH°tt(C₂H₅OH k) = −99,58 kJ/mol",
+        "C. Không tự xảy ra chiều thuận ở ĐKC 298 K; ΔH°tt(C₂H₅OH k) = +99,58 kJ/mol",
+        "D. Tự xảy ra chiều thuận ở ĐKC 298 K; ΔH°tt(C₂H₅OH k) = −188,58 kJ/mol"
       ],
       "correct_idx": 0,
-      "ans": "A. Sửa lỗi đề: ΔG°_tt(C₂H₅OH k) = -168,57 kJ/mol (đề in thiếu dấu trừ). (a) Điều kiện chuẩn 298K: ΔG° = -168,57 kJ/mol < 0 ⇒ tự xảy ra theo chiều thuận; điều kiện thực: phụ thuộc thương số áp suất Q_p (ΔG = ΔG° + RT·lnQ_p). (b) ΔH°_tt(C₂H₅OH k) = -237,56 kJ/mol.",
+      "ans": "A. Tự xảy ra chiều thuận ở ĐKC 298 K; ΔH°tt(C₂H₅OH k) = −237,56 kJ/mol",
       "hint": "Gợi ý: PHÁT HIỆN LỖI ĐỀ ISSR: Trong bảng dữ liệu, ΔG°₂₉₈,tt của C₂H₅OH(k) bị in mất dấu trừ thành `168,57` kJ/mol; giá trị hóa học chuẩn bắt buộc là **-168,57 kJ/mol** (nếu lấy +168,…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPHÁT HIỆN LỖI ĐỀ ISSR: Trong bảng dữ liệu, ΔG°₂₉₈,tt của C₂H₅OH(k) bị in mất dấu trừ thành `168,57` kJ/mol; giá trị hóa học chuẩn bắt buộc là **-168,57 kJ/mol** (nếu lấy +168,57 kJ/mol sẽ cho ΔH°_tt = +99,58 kJ/mol — hoàn toàn vô lý vì ethanol là hợp chất tỏa nhiệt khi hình thành, giá trị chuẩn sách giáo khoa khoảng -235 kJ/mol). Giải theo giá trị chuẩn ΔG°_tt = -168,57 kJ/mol: (a) Phản ứng 2C(gr) + 3H₂(k) + ½O₂(k) → C₂H₅OH(k) là phản ứng tạo thành 1 mol C₂H₅OH(k) từ đơn chất bền nên ΔG°_pư = ΔG°_tt(C₂H₅OH k) = -168,57 kJ/mol < 0 ⇒ Về mặt nhiệt động học ở điều kiện chuẩn 298K, phản ứng CÓ KHẢ NĂNG tự xảy ra theo chiều thuận. Ở điều kiện thực (298K): ΔG = ΔG° + R·T·ln(P_C2H5OH / (P_H2³ · P_O2^(1/2))) — phản ứng chỉ tự xảy ra theo chiều thuận khi ΔG < 0 (và lưu ý nhiệt động học chỉ cho biết khả năng tự diễn biến, còn thực tế phản ứng từ than chì + H₂ + O₂ có năng lượng hoạt hóa rất lớn nên gần như không xảy ra về mặt động học nếu không có xúc tác/điều kiện thích hợp). (b) Tính ΔS°₂₉₈ = 274,2 - (2×5,74 + 3×130,57 + 0,5×205,04) = 274,2 - (11,48 + 391,71 + 102,52) = 274,2 - 505,71 = -231,51 J/mol·K = -0,23151 kJ/mol·K. Suy ra nhiệt tạo thành tiêu chuẩn: ΔH°_tt(C₂H₅OH k) = ΔG°_tt + T·ΔS° = -168,57 + 298 × (-0,23151) = -168,57 - 68,99 = -237,56 kJ/mol. (Đã kiểm chứng bằng Python).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nNếu tính máy móc theo số in thiếu dấu (+168,57 kJ/mol) thì ý (a) sẽ kết luận sai là phản ứng không tự xảy ra ở điều kiện chuẩn và ý (b) ra ΔH°_tt = +99,58 kJ/mol sai hoàn toàn thực tế hóa học. Ngoài ra cần nhớ quy đổi J/mol·K sang kJ/mol·K (chia 1000) trước khi cộng với ΔG° (kJ/mol).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhân tích khả năng xảy ra phản ứng tổng hợp C₂H₅OH(k) ở điều kiện chuẩn và thực, tính ΔH°_tt(C₂H₅OH k) và PHÁT HIỆN LỖI MẤT DẤU TRỪ trong đề ISSR.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) Khả năng diễn biến: Vì ΔG°pư = ΔG°tt(C₂H₅OH k) = −168,57 kJ/mol < 0 nên về mặt nhiệt động học ở ĐKC 298 K, phản ứng CÓ KHẢ NĂNG tự xảy ra theo chiều thuận (ở điều kiện thực phụ thuộc ΔG = ΔG° + RT·lnQp; về động học cần xúc tác do năng lượng hoạt hóa cao).\n2) Tính ΔS°₂₉₈ = 274,2 − (2×5,74 + 3×130,57 + 0,5×205,04) = 274,2 − 505,71 = −231,51 J/mol·K = −0,23151 kJ/mol·K.\n3) Tính ΔH°tt = ΔG°tt + T·ΔS° = −168,57 + 298×(−0,23151) = −168,57 − 68,99 = −237,56 kJ/mol.\n(Ghi chú tài liệu gốc: bản ISSR cũ in thiếu dấu trừ trước 168,57 kJ/mol — đã đính chính chuẩn hóa).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B (−99,58 kJ/mol) SAI: do chuyển vế sai công thức Gibbs thành ΔH° = ΔG° − T·ΔS° = −168,57 − (−68,99) = −99,58 kJ/mol.\n- C (+99,58 kJ/mol) SAI: do tính máy móc theo lỗi in thiếu dấu trừ (+168,57 kJ/mol) của bản ISSR cũ (+168,57 − 68,99 = +99,58 kJ/mol, vô lý vì tạo ethanol là phản ứng tỏa nhiệt).\n- D (−188,58 kJ/mol) SAI: do quên nhân các hệ số cân bằng 2, 3 và ½ khi tính ΔS° (tính nhầm ΔS° = −67,15 J/mol·K ⇒ ΔH° = −168,57 − 20,01 = −188,58 kJ/mol).",
       "is_trap": true,
       "trap_note": "Phân tích khả năng xảy ra phản ứng tổng hợp C₂H₅OH(k) ở điều kiện chuẩn và thực, tính ΔH°_tt(C₂H₅OH k) và PHÁT HIỆN LỖI MẤT DẤU TRỪ trong đề ISSR."
     },
@@ -7102,15 +7390,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 385,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 385 (Hóa Đại cương ISSR • 6.2 (Bài 2)). Cho phản ứng xảy ra với khí độc CO: 2CO(k) + O2(k)→ 2CO2(k)\nBiết hệ số nhiệt Van’t Hoff của phản ứng là γ = 2. Nếu tăng nhiệt độ của phản ứng từ\n30oC lên 180oC thì tốc độ phản ứng tăng bao nhiêu lần?",
+      "q": "Câu 385 (Hóa Đại cương ISSR • 6.2). Cho phản ứng 2CO(k) + O₂(k) → 2CO₂(k) có hệ số nhiệt Van't Hoff γ = 2. Nếu tăng nhiệt độ của phản ứng từ 30°C lên 180°C thì tốc độ phản ứng tăng bao nhiêu lần?",
       "options": [
-        "A. Tốc độ phản ứng tăng 32.768 lần (2¹⁵ lần)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. 30 lần",
+        "B. 64 lần (2⁶ lần)",
+        "C. 32.768 lần (2¹⁵ lần)",
+        "D. 262.144 lần (2¹⁸ lần)"
       ],
-      "correct_idx": 0,
-      "ans": "A. Tốc độ phản ứng tăng 32.768 lần (2¹⁵ lần)",
+      "correct_idx": 2,
+      "ans": "C. 32.768 lần (2¹⁵ lần)",
       "hint": "Gợi ý: Áp dụng quy tắc thực nghiệm Van't Hoff: v₂ / v₁ = γ^((T₂ - T₁) / 10).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nÁp dụng quy tắc thực nghiệm Van't Hoff: v₂ / v₁ = γ^((T₂ - T₁) / 10). Với γ = 2, T₁ = 30°C, T₂ = 180°C ⇒ ΔT = 180 - 30 = 150°C ⇒ ΔT / 10 = 15. Do đó tốc độ phản ứng tăng lên: v₂ / v₁ = 2¹⁵ = 32.768 lần. (Đã kiểm chứng chính xác bằng Python: 2**15 = 32768).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp là lấy 2 × 15 = 30 lần (nhầm phép lũy thừa thành phép nhân) hoặc tính nhầm ΔT = 180 / 30 = 6.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nQuy tắc Van't Hoff về ảnh hưởng của nhiệt độ đến tốc độ phản ứng: v₂ / v₁ = γ^((T₂ - T₁)/10).\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nÁp dụng quy tắc thực nghiệm Van't Hoff: v₂ / v₁ = γ^((T₂ − T₁)/10).\nThay γ = 2, T₁ = 30°C, T₂ = 180°C ⇒ (T₂ − T₁)/10 = (180 − 30)/10 = 15.\nDo đó tốc độ phản ứng tăng: v₂ / v₁ = 2¹⁵ = 32.768 lần.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (30 lần) SAI: do nhầm phép lũy thừa thành phép nhân tuyến tính 2 × 15 = 30.\n- B (64 lần = 2⁶ lần) SAI: do tính nhầm số mũ bằng tỷ số nhiệt độ 180 / 30 = 6. Giá trị 64 lần chỉ đúng khi tăng nhiệt độ thêm 60°C (từ 30°C lên 90°C).\n- D (262.144 lần = 2¹⁸ lần) SAI: do quên trừ T₁ = 30°C mà lấy luôn 180 / 10 = 18. Giá trị này chỉ đúng khi tăng nhiệt độ từ 0°C lên 180°C.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -7119,15 +7409,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 386,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 386 (Hóa Đại cương ISSR • 6.3 (Bài 3)). Phản ứng bậc 1 ở 500C có k1 = 0,071 min–1. Hỏi sau bao lâu nồng độ ban đầu\n[A0 ] = 0,01 mol/l giảm đi 10 lần",
+      "q": "Câu 386 (Hóa Đại cương ISSR • 6.3). Một phản ứng bậc 1 ở 50°C có hằng số tốc độ k₁ = 0,071 phút⁻¹. Hỏi sau bao lâu thì nồng độ ban đầu [A₀] = 0,01 mol/L giảm đi 10 lần?",
       "options": [
-        "A. t ≈ 32,43 phút (hay 32 phút 26 giây)",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. t ≈ 14,08 phút",
+        "B. t ≈ 32,43 phút",
+        "C. t ≈ 9,76 phút",
+        "D. t ≈ 1,48 phút"
       ],
-      "correct_idx": 0,
-      "ans": "A. t ≈ 32,43 phút (hay 32 phút 26 giây)",
+      "correct_idx": 1,
+      "ans": "B. t ≈ 32,43 phút",
       "hint": "Gợi ý: Đối với phản ứng bậc 1, phương trình động học tích phân là: k₁ · t = ln([A₀] / [A]) ⇒ t = ln([A₀] / [A]) / k₁.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐối với phản ứng bậc 1, phương trình động học tích phân là: k₁ · t = ln([A₀] / [A]) ⇒ t = ln([A₀] / [A]) / k₁. Khi nồng độ ban đầu giảm đi 10 lần thì [A] = [A₀] / 10 ⇒ [A₀] / [A] = 10 (lưu ý: với phản ứng bậc 1, thời gian để nồng độ giảm đi n lần KHÔNG phụ thuộc vào giá trị [A₀] = 0,01 mol/L). Thay k₁ = 0,071 phút⁻¹: t = ln(10) / 0,071 = 2,302585 / 0,071 ≈ 32,43 phút (tương đương 32 phút 26 giây). (Đã kiểm chứng bằng Python: 32,4308 phút).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLỗi thường gặp: (1) Thay nhầm log₁₀(10) = 1 thay vì ln(10) ≈ 2,3026 (sẽ ra 1 / 0,071 = 14,08 phút — sai); (2) Hiểu nhầm 'giảm đi 10 lần' thành 'giảm đi 10%' (tức còn 90%, [A₀]/[A] = 10/9) hoặc cố gắng đưa [A₀] = 0,01 mol/L vào công thức sai.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhương trình động học phản ứng bậc 1: t = (1 / k₁) · ln([A₀] / [A]) và tính độc lập của thời gian giảm nồng độ theo tỷ lệ đối với [A₀].\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương trình động học phản ứng bậc 1: k₁·t = ln([A₀] / [A]) ⇒ t = ln([A₀] / [A]) / k₁.\nKhi nồng độ giảm đi 10 lần thì [A₀] / [A] = 10 (với phản ứng bậc 1, thời gian giảm nồng độ theo một tỷ lệ cố định KHÔNG phụ thuộc vào giá trị [A₀] = 0,01 mol/L).\nThay k₁ = 0,071 phút⁻¹: t = ln(10) / 0,071 = 2,302585 / 0,071 ≈ 32,43 phút (tức 32 phút 26 giây).\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (14,08 phút) SAI: do thay nhầm log₁₀(10) = 1 thay vì ln(10) ≈ 2,3026 (1 / 0,071 = 14,08 phút). Giá trị 1/k₁ = 14,08 phút chỉ đúng khi hỏi thời gian để nồng độ giảm đi e ≈ 2,718 lần (còn 36,8%).\n- C (9,76 phút) SAI: đây là chu kỳ bán hủy t₁/₂ = ln(2) / 0,071 = 9,76 phút, chỉ đúng khi đề hỏi thời gian để nồng độ giảm đi 2 lần (còn 50%).\n- D (1,48 phút) SAI: do hiểu nhầm 'giảm đi 10 lần' thành 'giảm đi 10%' (tức còn 90%, [A₀]/[A] = 10/9 ⇒ ln(10/9)/0,071 = 1,48 phút).",
       "is_trap": false,
       "trap_note": ""
     },
@@ -12304,15 +12596,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 659,
       "part": "Phần VIII",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 659 (Kiểm định MinhAnh • Mục 1). Kiểm định toàn bộ nội dung tóm tắt Lec 8 (Trang 1-2): (1) Thành phần chính màng TB: protein, lipid (phospholipid + sphingolipid), cholesterol (25-30%, cao nhất trong các loại màng), carbohydrate; tỷ lệ P/L ≈ 1; lipid nhiều nhất là phosphatidylcholine; (2) Lưới NSC nhẵn: dạng ống lớn nhỏ chia nhánh, nhiều ở tuyến bã, phosphatidylcholine 55%, cholesterol 10%, tỷ lệ P/L ≈ 2; Lưới NSC hạt: dạng túi dẹt & ống nhỏ, cholesterol 6%; (3) Bơm H+ ở tiêu thể giữ pH < 4,8; (4) Sợi vi thể gồm actin (G cầu, F sợi) và myosin.",
+      "q": "Câu 659 (Ôn tập trọng tâm Lec 8 • Sinh học tế bào). Theo giáo trình Sinh học tế bào ĐHYHN, phát biểu nào sau đây là ĐÚNG về cấu trúc màng tế bào và các bào quan?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 8 (SINH HỌC TẾ BÀO):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Tỷ lệ cholesterol cao (25–30%) trên màng sinh chất làm tăng tối đa tính lỏng linh động của lớp lipid kép ở nhiệt độ sinh lý 37°C",
+        "B. Lưới nội sinh chất hạt có tỷ lệ cholesterol cao hơn lưới nội sinh chất nhẵn (10% so với 6%) và có dạng ống chia nhánh phát triển mạnh ở tế bào tuyến bã",
+        "C. Màng tế bào có tỷ lệ cholesterol cao nhất trong các màng sinh học (25–30%), làm ổn định màng ở nhiệt độ sinh lý; tiêu thể duy trì pH lòng < 4,8 nhờ bơm H⁺-ATPase",
+        "D. Sợi vi thể (microfilament) được cấu tạo bởi hỗn hợp trực tiếp của cả hai đơn phân actin và myosin cùng trùng hợp thành một chuỗi sợi duy nhất"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 8 (SINH HỌC TẾ BÀO):\n1. Màng tế bào: Gồm 4 thành phần chính là phospholipid (nhiều nhất là phosphatidylcholine), cholesterol (25–30% thành phần lipid, cao nhất trong các loại màng sinh chất), protein và carbohydrate; tỷ lệ Protein/Lipid (P/L) ≈ 1.\n2. Tính chất lipid màng: Cả phospholipid và cholesterol đều là phân tử lưỡng cực (có đầu ưa nước, đuôi kỵ nước). Phospholipid tạo khung lớp lipid kép, tạo tính lỏng linh động; cholesterol làm ổn định màng sinh chất.\n3. Lưới nội sinh chất (LNSC): LNSC nhẵn (SER) dạng ống chia nhánh, phát triển mạnh ở tế bào tuyến bã/tổng hợp steroid/gan, có phosphatidylcholine 55%, cholesterol 10%, P/L ≈ 2; LNSC hạt (RER) dạng túi dẹt và ống nhỏ gắn ribosome, chuyên tổng hợp protein tiết, có cholesterol 6%.\n4. Tiêu thể (Lysosome): Chứa các enzym thủy phân acid hoạt động tối ưu ở pH acid (< 4,8–5,0) được duy trì nhờ bơm H+-ATPase trên màng tiêu thể.\n5. Sợi vi thể (Microfilament): Thành phần cấu trúc là actin (G-actin dạng cầu trùng hợp thành F-actin dạng sợi), phối hợp với protein vận động myosin trong co cơ và vận động tế bào.",
+      "correct_idx": 2,
+      "ans": "C. Màng tế bào có tỷ lệ cholesterol cao nhất trong các màng sinh học (25–30%), làm ổn định màng ở nhiệt độ sinh lý; tiêu thể duy trì pH lòng < 4,8 nhờ bơm H⁺-ATPase",
       "hint": "Gợi ý: Màng sinh chất có cấu trúc khảm lỏng: lớp kép phospholipid tạo hàng rào bán thấm và tính linh động nhờ chuyển động quay, trượt ngang của các phân tử lipid.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMàng sinh chất có cấu trúc khảm lỏng: lớp kép phospholipid tạo hàng rào bán thấm và tính linh động nhờ chuyển động quay, trượt ngang của các phân tử lipid. Cholesterol chen vào giữa các đuôi acid béo của phospholipid với nhóm -OH ưa nước hướng ra ngoài và nhân steroid cứng kỵ nước nằm sâu bên trong, giúp điều hòa tính lỏng (ngăn màng quá lỏng ở nhiệt độ sinh lý và ngăn đông đặc ở nhiệt độ thấp). So sánh giữa các bào quan, màng tế bào có tỷ lệ cholesterol cao nhất (25–30%) để chịu lực cơ học, trong khi LNSC nhẵn (10%) và LNSC hạt (6%) có ít cholesterol hơn giúp màng mềm dẻo thuận lợi cho nảy chồi túi vận chuyển. Tại tiêu thể, bơm H+-ATPase sử dụng năng lượng ATP bơm proton H+ từ bào tương (pH ~7,2) vào lòng tiêu thể để duy trì pH < 4,8, vừa kích hoạt enzym thủy phân acid vừa bảo vệ tế bào nếu tiêu thể bị rò rỉ nhẹ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy trắc nghiệm về cholesterol: Đề thi ĐHYHN thường đưa phương án nhiễu 'Tỷ lệ cholesterol cao làm tăng tính lỏng linh động của màng' -> Đây là phát biểu SAI (ở nhiệt độ sinh lý 37°C, cholesterol làm giảm tính lỏng linh động và tăng độ ổn định màng). Phát biểu tăng tính lỏng chỉ đúng ở nhiệt độ rất thấp khi cholesterol ngăn các đuôi acid béo no xếp chặt kết tinh.\n2. Bẫy so sánh LNSC nhẵn vs màng tế bào: Đề hay đánh tráo 'LNSC nhẵn có phosphatidylcholine 18% và P/L ≈ 1 giống màng tế bào' -> SAI; đúng là LNSC nhẵn có phosphatidylcholine 55%, cholesterol 10% và P/L ≈ 2.\n3. Bẫy về sợi vi thể: Nếu đề hỏi 'Thành phần cấu tạo nên sợi vi thể' thì đáp án chuẩn là actin (G-actin, F-actin); chỉ chọn 'actin và myosin' khi đề hỏi về hệ thống sợi co rút (như ở tế bào cơ hoặc vòng co rút phân chia tế bào chất).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 8 - Sinh học tế bào, trang 1–2): Nội dung tóm tắt cơ bản chính xác theo giáo trình Sinh học tế bào ĐHYHN, không có lỗi ngược chiều nghiêm trọng nhưng cần chuẩn hóa thuật ngữ ở 2 điểm.\n- CÁC ĐIỂM ĐÚNG: (1) Thành phần chính màng tế bào gồm protein, lipid (phospholipid, sphingolipid, cholesterol) và carbohydrate; tỷ lệ P/L ≈ 1; (2) Cholesterol chiếm 25–30% thành phần lipid màng tế bào, cao nhất trong các loại màng sinh chất; phospholipid và cholesterol đều có đầu ưa nước và đuôi kỵ nước (tính lưỡng cực); (3) Phosphatidylcholine là phospholipid chiếm tỷ lệ nhiều nhất ở màng tế bào; (4) Hình dạng lưới nội sinh chất (LNSC): nhẵn dạng ống lớn nhỏ chia nhánh (nhiều ở tuyến bã, phosphatidylcholine ~55%, cholesterol ~10%, tỷ lệ P/L ≈ 2), hạt dạng túi dẹt và ống nhỏ (cholesterol ~6%); (5) Bơm H+-ATPase trên màng tiêu thể (lysosome) duy trì pH lòng tiêu thể < 4,8 (~4,5–5,0).\n- CÁC ĐIỂM CẦN CHUẨN HÓA/ĐÍNH CHÍNH: (1) Mục 'Cấu trúc sợi vi thể: gồm actin và myosin' dễ gây hiểu nhầm rằng bản thân sợi vi thể được cấu tạo từ cả hai loại protein này; thực tế sợi vi thể (vi sợi - microfilament) được cấu tạo chủ yếu từ actin (đơn phân G-actin hình cầu trùng hợp thành chuỗi xoắn kép F-actin hình sợi), còn myosin là protein vận động (sợi dày) tương tác với sợi actin để tạo lực co rút/vận động tế bào. (2) Vai trò cholesterol cần bổ sung rõ: tỷ lệ cholesterol cao làm ổn định màng và giảm tính lỏng linh động quá mức của lớp lipid kép (không làm tăng tính lỏng).\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 8):\n• Màng tế bào gồm protein, lipid (phospholipid nhiều nhất là phosphatidylcholine; cholesterol 25–30%, cao nhất trong các loại màng sinh chất) và carbohydrate; tỷ lệ P/L ≈ 1. Cholesterol là phân tử lưỡng cực chen vào giữa các đuôi acid béo giúp ổn định màng, hạn chế tính lỏng linh động quá mức ở 37°C.\n• Tiêu thể (lysosome) chứa các enzyme thủy phân acid hoạt động tối ưu ở pH < 4,8 (~4,5–5,0) nhờ bơm H⁺-ATPase trên màng tiêu thể.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: ở nhiệt độ sinh lý 37°C, cholesterol làm GIẢM tính lỏng linh động quá mức và tăng độ ổn định cơ học của màng. Phát biểu 'cholesterol tăng tính lỏng' chỉ đúng ở nhiệt độ rất thấp khi cholesterol ngăn các đuôi acid béo no xếp chặt kết tinh.\n- B SAI: đảo ngược đặc điểm giữa LNSC hạt và LNSC nhẵn. Thông số 'cholesterol 10%, phosphatidylcholine 55%, P/L ≈ 2, dạng ống lớn nhỏ chia nhánh, nhiều ở tế bào tuyến bã/tổng hợp steroid' đúng với LNSC NHẴN (SER); còn LNSC HẠT (RER) có dạng túi dẹt & ống nhỏ gắn ribosome và chỉ chứa ~6% cholesterol.\n- D SAI: sợi vi thể (microfilament) được cấu tạo từ actin (đơn phân G-actin dạng cầu trùng hợp thành F-actin dạng sợi); myosin là protein vận động (sợi dày) tương tác với sợi actin. Diễn đạt 'gồm actin và myosin' chỉ đúng khi mô tả hệ thống sợi co rút (tế bào cơ, vòng co rút phân chia bào tương).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 8 - Sinh học tế bào, trang 1–2): Nội dung tóm tắt cơ bản chính xác theo giáo trình Sinh học tế bào ĐHYHN, không có lỗi ngược chiều nghiêm trọng nhưng cần chuẩn hóa thuật ngữ ở 2 điểm.\n- CÁC ĐIỂM ĐÚNG: (1) Thành phần chính màng tế bào gồm protein, lipid (phospholipid, sphingolipid, cholesterol) và carbohydrate; tỷ lệ P/L ≈ 1; (2) Cholesterol chiếm 25–30% thành phần lipid màng tế bào, cao nhất trong các loại màng sinh chất; phospholipid và cholesterol đều có đầu ưa nước và đuôi kỵ nước (tính lưỡng cực); (3) Phosphatidylcholine là phospholipid chiếm tỷ lệ nhiều nhất ở màng tế bào; (4) Hình dạng lưới nội sinh chất (LNSC): nhẵn dạng ống lớn nhỏ chia nhánh (nhiều ở tuyến bã, phosphatidylcholine ~55%, cholesterol ~10%, tỷ lệ P/L ≈ 2), hạt dạng túi dẹt và ống nhỏ (cholesterol ~6%); (5) Bơm H+-ATPase trên màng tiêu thể (lysosome) duy trì pH lòng tiêu thể < 4,8 (~4,5–5,0).\n- CÁC ĐIỂM CẦN CHUẨN HÓA/ĐÍNH CHÍNH: (1) Mục 'Cấu trúc sợi vi thể: gồm actin và myosin' dễ gây hiểu nhầm rằng bản thân sợi vi thể được cấu tạo từ cả hai loại protein này; thực tế sợi vi thể (vi sợi - microfilament) được cấu tạo chủ yếu từ actin (đơn phân G-actin hình cầu trùng hợp thành chuỗi xoắn kép F-actin hình sợi), còn myosin là protein vận động (sợi dày) tương tác với sợi actin để tạo lực co rút/vận động tế bào. (2) Vai trò cholesterol cần bổ sung rõ: tỷ lệ cholesterol cao làm ổn định màng và giảm tính lỏng linh động quá mức của lớp lipid kép (không làm tăng tính lỏng)."
     },
@@ -12321,15 +12615,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 660,
       "part": "Phần VIII",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 660 (Kiểm định MinhAnh • Mục 2). Kiểm định toàn bộ nội dung tóm tắt Lec 9 (Trang 2-3): (1) Đặc điểm không phải vận chuyển thụ động thuần: có sự thay đổi cấu trúc hóa học; khuếch tán đơn thuần theo gradient nồng độ; (2) Nội thực bào khác ẩm bào ở chỗ có receptor nhận diện mồi; (3) Bơm Na+/K+-ATPase bơm 3 Na+ ra ngoài, 2 K+ vào trong; Bơm Ca2+-ATPase bơm Ca2+ vào LNSC nhẵn thì cơ duỗi; (4) LỖI CẦN KIỂM ĐỊNH: File ghi 'Tốc độ vận chuyển qua màng: glycerol > urea > ethanol > CO2 > O2'; (5) Môi trường ưu trương -> tế bào teo bào; nhược trương -> trương bào/tan bào.",
+      "q": "Câu 660 (Ôn tập trọng tâm Lec 9 • Vận chuyển vật chất qua màng). Thứ tự giảm dần tốc độ khuếch tán đơn thuần trực tiếp qua lớp lipid kép của màng tế bào (từ NHANH NHẤT đến CHẬM NHẤT) theo giáo trình ĐHYHN là:",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 9 (VẬN CHUYỂN VẬT CHẤT QUA MÀNG TẾ BÀO):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. O₂ > CO₂ > ethanol > urea > glycerol",
+        "B. Glycerol > urea > ethanol > CO₂ > O₂",
+        "C. CO₂ > O₂ > glycerol > ethanol > urea",
+        "D. Ethanol > O₂ > CO₂ > glycerol > urea"
       ],
       "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 9 (VẬN CHUYỂN VẬT CHẤT QUA MÀNG TẾ BÀO):\n1. Tốc độ khuếch tán đơn thuần qua lớp lipid kép (từ nhanh nhất đến chậm nhất): **O2 (32 Da) > CO2 (44 Da) > ethanol (46 Da) > urea (60 Da) > glycerol (92 Da)**.\n2. Vận chuyển thụ động: Không tiêu tốn ATP, theo chiều gradient nồng độ (cao -> thấp), không làm biến đổi bản chất hóa học của chất được vận chuyển.\n3. Vận chuyển chủ động nguyên phát: Bơm **Na+/K+-ATPase** bơm 3 Na+ ra ngoài và 2 K+ vào trong (tốn 1 ATP); bơm **Ca2+-ATPase** trên màng LNSC nhẵn bơm Ca2+ vào lòng LNSC nhẵn làm cơ duỗi (ngược lại, giải phóng Ca2+ ra bào tương gây co cơ).\n4. Nhập bào: Nội thực bào qua trung gian thụ thể khác ẩm bào ở đặc điểm có các ổ tiếp nhận (receptor) đặc hiệu nhận diện mồi.\n5. Thẩm thấu: Môi trường ưu trương -> tế bào teo bào (co nguyên sinh); môi trường nhược trương -> tế bào trương bào, có thể vỡ gây tan bào.",
+      "ans": "A. O₂ > CO₂ > ethanol > urea > glycerol",
       "hint": "Gợi ý: Khả năng khuếch tán trực tiếp qua lớp lipid kép phụ thuộc chủ yếu vào 2 yếu tố: kích thước (khối lượng phân tử) và tính không phân cực (ưa lipid).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhả năng khuếch tán trực tiếp qua lớp lipid kép phụ thuộc chủ yếu vào 2 yếu tố: kích thước (khối lượng phân tử) và tính không phân cực (ưa lipid). Các phân tử khí nhỏ và không phân cực như O2 (32 Da) và CO2 (44 Da) hòa tan dễ dàng trong lõi kỵ nước của màng nên đi qua nhanh nhất. Ethanol (46 Da) có gốc ethyl kỵ nước và chỉ 1 nhóm -OH nên qua màng nhanh hơn urea (60 Da, phân cực mạnh hơn). Glycerol (92 Da) vừa có khối lượng phân tử lớn nhất trong 5 chất vừa mang 3 nhóm -OH rất phân cực nên bị lõi kỵ nước của lớp lipid kép cản trở mạnh nhất, do đó tốc độ vận chuyển qua màng chậm nhất. Với bơm Na+/K+-ATPase và Ca2+-ATPase, cả hai đều vận chuyển ion ngược chiều gradient nồng độ nhờ thủy phân trực tiếp ATP, tạo điện thế màng và kiểm soát nồng độ Ca2+ bào tương cho chu kỳ co – duỗi cơ.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Vì sao dãy 'glycerol > urea > ethanol > CO2 > O2' trong tài liệu Minh Anh bị sai? Sinh viên đã nhầm lẫn chiều sắp xếp của **khối lượng phân tử** (glycerol 92 Da > urea 60 Da > ethanol 46 Da > CO2 44 Da > O2 32 Da) hoặc nhầm chiều tăng dần **tính phân cực** với tốc độ vận chuyển qua màng. Dãy này CHỈ ĐÚNG nếu đề bài hỏi sắp xếp giảm dần theo khối lượng phân tử (Dalton) hoặc theo thời gian cần thiết để đi qua màng (chất nào chậm nhất xếp trước).\n2. Bẫy trắc nghiệm ĐHYHN kinh điển: Đề rất hay hỏi 'Chất nào vận chuyển qua màng chậm nhất?' -> Đáp án là **Glycerol (92 Da)**; còn 'Chất nào thấm qua màng nhanh nhất?' -> Đáp án là **O2 (32 Da)**.\n3. Bẫy môi trường ưu trương/nhược trương: Một số tài liệu review cũ (như Review 2020) bị ghi ngược 'ưu trương -> tan bào, nhược trương -> teo bào'; cần nhớ bản chất nước luôn đi về nơi có nồng độ chất tan cao hơn (ưu trương hút nước ra khỏi tế bào -> teo bào; nhược trương đẩy nước vào tế bào -> trương bào/tan bào).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 9 - Vận chuyển vật chất qua màng tế bào, trang 2–3): PHÁT HIỆN 1 LỖI SAI KIẾN THỨC NGHIÊM TRỌNG (NGƯỢC CHIỀU) và 2 lỗi dùng chưa chuẩn thuật ngữ.\n- LỖI SAI NGHIÊM TRỌNG ĐÃ ĐÍNH CHÍNH: File gốc ghi 'Tốc độ vận chuyển qua màng: glycerol > urea > ethanol > CO2 > O2' -> SAI NGƯỢC HOÀN TOÀN! Thứ tự ĐÚNG PHẢI LÀ: **O2 > CO2 > ethanol > urea > glycerol** (O2 đi qua màng nhanh nhất, glycerol đi qua màng chậm nhất).\n- ĐÍNH CHÍNH THUẬT NGỮ: File gọi 'Kênh Na+/K+ ATPase' và 'Kênh Ca2+ ATPase' -> Chuẩn hóa phải gọi là **Bơm Na+/K+-ATPase** và **Bơm Ca2+-ATPase** (vận chuyển chủ động nguyên phát tiêu tốn ATP, không phải kênh khuếch tán thụ động).\n- CÁC ĐIỂM ĐÚNG: (1) Vận chuyển thụ động không cần năng lượng, theo gradient nồng độ và không làm thay đổi cấu trúc hóa học của chất vận chuyển; (2) Nội thực bào (qua trung gian thụ thể) khác ẩm bào ở chỗ có receptor đặc hiệu nhận diện mồi; (3) Bơm Na+/K+-ATPase bơm 3 Na+ ra ngoài và 2 K+ vào trong; bơm Ca2+-ATPase bơm Ca2+ vào lòng LNSC nhẵn (lưới cơ tương) làm giảm Ca2+ bào tương giúp cơ duỗi; (4) Môi trường ưu trương làm tế bào mất nước -> teo bào; môi trường nhược trương làm nước vào tế bào -> trương bào (và vỡ/tan bào ở tế bào động vật).\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 9):\nTốc độ khuếch tán đơn thuần qua lõi kỵ nước của lớp lipid kép tỷ lệ nghịch với kích thước (khối lượng phân tử) và độ phân cực:\n• O₂ (32 Da, không phân cực) > CO₂ (44 Da, không phân cực) > ethanol (46 Da, gốc ethyl kỵ nước + 1 nhóm −OH) > urea (60 Da, phân cực mạnh) > glycerol (92 Da, 3 nhóm −OH rất phân cực nên đi qua chậm nhất).\n• Kiến thức liên quan Lec 9: Vận chuyển thụ động theo gradient nồng độ, không tốn ATP, không đổi cấu trúc hóa học; bơm Na⁺/K⁺-ATPase bơm 3 Na⁺ ra / 2 K⁺ vào; bơm Ca²⁺-ATPase bơm Ca²⁺ vào LNSC nhẵn làm cơ duỗi; môi trường ưu trương gây teo bào, nhược trương gây trương bào/tan bào.\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B SAI: đây là lỗi ghi ngược kinh điển trong một số bản tóm tắt sinh viên. Dãy 'glycerol > urea > ethanol > CO₂ > O₂' chỉ đúng khi sắp xếp giảm dần theo KHỐI LƯỢNG PHÂN TỬ (92 > 60 > 46 > 44 > 32 Da) hoặc theo thời gian cần thiết để đi qua màng.\n- C SAI: đặt sai vị trí glycerol (phân tử lớn nhất và phân cực mạnh nhất nên phải chậm nhất) lên trước ethanol và urea, đồng thời đảo ngược O₂ với CO₂ theo bảng chuẩn Lec 9.\n- D SAI: ethanol có nhóm −OH phân cực và khối lượng lớn hơn hai phân tử khí không phân cực O₂ và CO₂ nên không thể khuếch tán qua lớp lipid kép nhanh hơn O₂ và CO₂.",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 9 - Vận chuyển vật chất qua màng tế bào, trang 2–3): PHÁT HIỆN 1 LỖI SAI KIẾN THỨC NGHIÊM TRỌNG (NGƯỢC CHIỀU) và 2 lỗi dùng chưa chuẩn thuật ngữ.\n- LỖI SAI NGHIÊM TRỌNG ĐÃ ĐÍNH CHÍNH: File gốc ghi 'Tốc độ vận chuyển qua màng: glycerol > urea > ethanol > CO2 > O2' -> SAI NGƯỢC HOÀN TOÀN! Thứ tự ĐÚNG PHẢI LÀ: **O2 > CO2 > ethanol > urea > glycerol** (O2 đi qua màng nhanh nhất, glycerol đi qua màng chậm nhất).\n- ĐÍNH CHÍNH THUẬT NGỮ: File gọi 'Kênh Na+/K+ ATPase' và 'Kênh Ca2+ ATPase' -> Chuẩn hóa phải gọi là **Bơm Na+/K+-ATPase** và **Bơm Ca2+-ATPase** (vận chuyển chủ động nguyên phát tiêu tốn ATP, không phải kênh khuếch tán thụ động).\n- CÁC ĐIỂM ĐÚNG: (1) Vận chuyển thụ động không cần năng lượng, theo gradient nồng độ và không làm thay đổi cấu trúc hóa học của chất vận chuyển; (2) Nội thực bào (qua trung gian thụ thể) khác ẩm bào ở chỗ có receptor đặc hiệu nhận diện mồi; (3) Bơm Na+/K+-ATPase bơm 3 Na+ ra ngoài và 2 K+ vào trong; bơm Ca2+-ATPase bơm Ca2+ vào lòng LNSC nhẵn (lưới cơ tương) làm giảm Ca2+ bào tương giúp cơ duỗi; (4) Môi trường ưu trương làm tế bào mất nước -> teo bào; môi trường nhược trương làm nước vào tế bào -> trương bào (và vỡ/tan bào ở tế bào động vật)."
     },
@@ -12338,15 +12634,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 661,
       "part": "Phần VIII",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 661 (Kiểm định MinhAnh • Mục 3). Kiểm định toàn bộ nội dung tóm tắt Lec 17 (Trang 3): (1) TB gốc không có đặc điểm: biệt hóa hoàn toàn; (2) Theo nguồn gốc phân lập chia 5 loại: phôi, nhũ nhi, trưởng thành, vạn năng cảm ứng (iPSC), ung thư; (3) Ứng dụng TB gốc ung thư: tìm nguyên nhân ung thư, đánh giá phương pháp điều trị, tìm khác biệt giữa TB thường và TB ung thư, tạo vaccine.",
+      "q": "Câu 661 (Ôn tập trọng tâm Lec 17 • Tế bào gốc, Chu kỳ tế bào & Apoptosis). Theo giáo trình Sinh học tế bào ĐHYHN, phát biểu nào sau đây là ĐÚNG?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 17 (TẾ BÀO GỐC, CHU KỲ TẾ BÀO & APOPTOSIS):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Đặc điểm bắt buộc của tế bào gốc là đã biệt hóa hoàn toàn thành tế bào trưởng thành chuyên biệt",
+        "B. Phân chia tế bào và chết tế bào theo chương trình (apoptosis) là hai quá trình độc lập hoàn toàn, không có mối liên hệ điều hòa nào",
+        "C. Theo nguồn gốc phân lập, tế bào gốc được chia thành 4 loại: toàn năng, vạn năng, đa năng và đơn năng",
+        "D. Theo nguồn gốc phân lập, tế bào gốc được chia thành 5 loại (phôi, nhũ nhi, trưởng thành, iPSC, ung thư); phân chia tế bào và apoptosis liên kết điều hòa chặt chẽ để duy trì cân bằng mô"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 17 (TẾ BÀO GỐC, CHU KỲ TẾ BÀO & APOPTOSIS):\n1. Đặc tính cơ bản của tế bào gốc (TBG): Chưa biệt hóa hoàn toàn, có khả năng tự làm mới (tự đổi mới) và khả năng biệt hóa thành các loại tế bào chuyên biệt.\n2. Phân loại TBG theo nguồn gốc phân lập (5 loại): TBG phôi, TBG nhũ nhi (cuống rốn/thai), TBG trưởng thành, TBG vạn năng cảm ứng (iPSC), TBG ung thư.\n3. Ứng dụng của TBG ung thư: Tìm nguyên nhân/cơ chế sinh ung thư, phân biệt TB bình thường và TB ung thư, đánh giá hiệu quả điều trị, nghiên cứu tạo vaccine/liệu pháp nhắm đích.\n4. Chu kỳ tế bào: Gian kỳ (G1, S nhân đôi ADN, G2) và pha phân bào M; kiểm soát bởi các điểm kiểm soát (checkpoint G1/S, G2/M, M), phức hợp Cyclin-CDK và gen ức chế u (p53, Rb). Tế bào thần kinh trưởng thành dừng ở pha G0 (hoặc G1 không phân chia).\n5. Chết tế bào theo chương trình (Apoptosis): Quá trình chủ động có kiểm soát (caspase), màng tế bào sần sùi phồng rộp tạo thể thực bào nhưng không vỡ màng, không gây viêm; phối hợp chặt chẽ với phân bào để duy trì hình thái và cân bằng số lượng tế bào.",
+      "correct_idx": 3,
+      "ans": "D. Theo nguồn gốc phân lập, tế bào gốc được chia thành 5 loại (phôi, nhũ nhi, trưởng thành, iPSC, ung thư); phân chia tế bào và apoptosis liên kết điều hòa chặt chẽ để duy trì cân bằng mô",
       "hint": "Gợi ý: Tế bào gốc giữ vai trò nguồn dự trữ tái tạo mô nhờ phân chia đối xứng hoặc bất đối xứng (tạo 1 tế bào gốc mới và 1 tế bào tiền thân đi vào biệt hóa); do đó nếu đã biệt hóa hoà…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTế bào gốc giữ vai trò nguồn dự trữ tái tạo mô nhờ phân chia đối xứng hoặc bất đối xứng (tạo 1 tế bào gốc mới và 1 tế bào tiền thân đi vào biệt hóa); do đó nếu đã biệt hóa hoàn toàn, tế bào sẽ mất tính gốc. Trong chu kỳ tế bào, các cơ chế sửa chữa ADN hoạt động tại các điểm kiểm soát (đặc biệt qua protein p53 dừng chu kỳ ở G1/S để sửa chữa ADN); nếu tổn thương ADN quá nặng không thể sửa chữa, p53 sẽ kích hoạt con đường apoptosis để loại bỏ tế bào đột biến, ngăn ngừa phát sinh ung thư. Như vậy, phân chia tế bào và chết tế bào theo chương trình là hai quá trình đối lập về kết quả số lượng nhưng liên kết chặt chẽ với nhau để đảm bảo cân bằng nội môi.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy phân loại tế bào gốc: Đề thi hay trộn lẫn 2 tiêu chí phân loại. Phân loại theo **nguồn gốc phân lập** gồm 5 loại (phôi, nhũ nhi, trưởng thành, iPSC, ung thư); còn phân loại theo **tiềm năng biệt hóa** gồm 4 mức (toàn năng/totipotent, vạn năng/pluripotent, đa năng/multipotent, đơn năng/unipotent).\n2. Bẫy về apoptosis trong đề ĐHYHN: Phát biểu 'Sự phân chia tế bào và sự chết tế bào có chương trình là hai quá trình trái ngược hoàn toàn nhau, không liên quan gì nhau' là **SAI** — chúng có mối liên hệ điều hòa chặt chẽ (ví dụ: tế bào bị lỗi phân bào sẽ bị đẩy vào apoptosis; apoptosis giúp tạo hình ngón tay/ngón chân trong phôi thai và loại bỏ tế bào lympho tự phản ứng trong hệ miễn dịch).\n3. Lưu ý câu hỏi về tế bào không phân chia ở người: Trong đề thi thử ĐHYHN, tế bào thần kinh là đáp án kinh điển cho tế bào chỉ tồn tại ở pha G1/G0 mà không bao giờ phân chia.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 17 - Tế bào gốc, chu kỳ tế bào & chết tế bào theo chương trình, trang 3): Nội dung tóm tắt đúng với slide ĐHYHN, chỉ có 1 lỗi đánh máy nhỏ và bị bỏ trống phần chu kỳ tế bào – apoptosis.\n- CÁC ĐIỂM ĐÚNG: (1) Tế bào gốc không có đặc điểm 'biệt hóa hoàn toàn'; (2) Theo nguồn gốc phân lập, tế bào gốc được chia thành 5 loại: tế bào gốc phôi (ESC), tế bào gốc nhũ nhi/thai, tế bào gốc trưởng thành, tế bào gốc vạn năng cảm ứng (iPSC) và tế bào gốc ung thư (CSC); (3) Ứng dụng nghiên cứu tế bào gốc ung thư gồm tìm nguyên nhân gây ung thư, đánh giá phương pháp điều trị, tìm khác biệt giữa tế bào bình thường và tế bào ung thư, tạo vaccine.\n- ĐÍNH CHÍNH & BỔ SUNG: Sửa lỗi đánh máy 'TG ung thư' thành **TB ung thư**. Bổ sung kiến thức trọng tâm bị bỏ trống trong mục tiêu học tập: chu kỳ tế bào (G1, S, G2, M, pha G0 ở tế bào thần kinh/cơ tim) và đặc điểm chết tế bào theo chương trình (apoptosis).\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 17):\n• Tế bào gốc chưa biệt hóa hoàn toàn, có khả năng tự đổi mới và biệt hóa. Theo nguồn gốc phân lập có 5 loại: TBG phôi (ESC), TBG nhũ nhi (cuống rốn/thai), TBG trưởng thành, TBG vạn năng cảm ứng (iPSC) và TBG ung thư (CSC — ứng dụng tìm cơ chế sinh ung thư, phân biệt TB thường/TB ung thư, đánh giá điều trị, tạo vaccine).\n• Chu kỳ tế bào (G1, S, G2, M; kiểm soát bởi Cyclin-CDK, p53, Rb; nơron trưởng thành dừng ở G0/G1) và chết tế bào theo chương trình (apoptosis — có kiểm soát, không vỡ màng, không gây viêm) liên kết chặt chẽ để loại bỏ tế bào tổn thương ADN không sửa được và duy trì cân bằng số lượng tế bào.\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: tế bào gốc KHÔNG có đặc điểm 'biệt hóa hoàn toàn'. Phát biểu 'biệt hóa hoàn toàn' chỉ đúng với các tế bào chuyên hóa tận cùng đã mất khả năng phân chia như nơron trưởng thành hay hồng cầu trưởng thành.\n- B SAI: phân chia tế bào và apoptosis tuy đối lập về kết quả số lượng tế bào nhưng liên hệ điều hòa mật thiết (qua p53 tại điểm kiểm soát G1/S, trong tạo hình phôi thai và chọn lọc lympho). Phát biểu độc lập/hỗn loạn không kiểm soát chỉ gặp khi cơ chế kiểm soát chu kỳ tế bào bị phá vỡ trong ung thư.\n- C SAI: nhầm lẫn tiêu chí phân loại! 4 mức toàn năng (totipotent), vạn năng (pluripotent), đa năng (multipotent), đơn năng (unipotent) chỉ đúng khi phân loại tế bào gốc theo TIỀM NĂNG BIỆT HÓA, không phải theo nguồn gốc phân lập.",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 17 - Tế bào gốc, chu kỳ tế bào & chết tế bào theo chương trình, trang 3): Nội dung tóm tắt đúng với slide ĐHYHN, chỉ có 1 lỗi đánh máy nhỏ và bị bỏ trống phần chu kỳ tế bào – apoptosis.\n- CÁC ĐIỂM ĐÚNG: (1) Tế bào gốc không có đặc điểm 'biệt hóa hoàn toàn'; (2) Theo nguồn gốc phân lập, tế bào gốc được chia thành 5 loại: tế bào gốc phôi (ESC), tế bào gốc nhũ nhi/thai, tế bào gốc trưởng thành, tế bào gốc vạn năng cảm ứng (iPSC) và tế bào gốc ung thư (CSC); (3) Ứng dụng nghiên cứu tế bào gốc ung thư gồm tìm nguyên nhân gây ung thư, đánh giá phương pháp điều trị, tìm khác biệt giữa tế bào bình thường và tế bào ung thư, tạo vaccine.\n- ĐÍNH CHÍNH & BỔ SUNG: Sửa lỗi đánh máy 'TG ung thư' thành **TB ung thư**. Bổ sung kiến thức trọng tâm bị bỏ trống trong mục tiêu học tập: chu kỳ tế bào (G1, S, G2, M, pha G0 ở tế bào thần kinh/cơ tim) và đặc điểm chết tế bào theo chương trình (apoptosis)."
     },
@@ -12355,15 +12653,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 662,
       "part": "Phần VIII",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 662 (Kiểm định MinhAnh • Mục 4). Kiểm định toàn bộ nội dung tóm tắt Lec 18 (Trang 3-4): (1) Gen cấu trúc nhân thực gồm exon và intron, intron dài hơn exon, số intron = số exon - 1; LỖI CẦN KIỂM ĐỊNH: File ghi 'Vị trí nhận nối của intron: 5'GU' và 'Vị trí cho nối của intron: 3'AG' (kiểm tra chiều cho/nhận nối donor 5'GU vs acceptor 3'AG!); Bộ ba đầu exon AUG, cuối exon UAA/UAG/UGA; (2) Đa hình gen vs đột biến gen; SNP < Indel < CNP (CNV); Đột biến missense (sai nghĩa) -> khác 1 acid amin (file ghi nhầm 'khác 1 protein'!); (3) Điện di gel polyacrylamide (<500 bp), gel agarose (500–10000 bp), agarose lỗ to (>10000 bp), nhuộm ethidium bromide; (4) Đột biến vùng mã hóa gen cấu trúc -> tạo protein bất thường.",
+      "q": "Câu 662 (Ôn tập trọng tâm Lec 18 • Đột biến gen & Bệnh phân tử). Theo giáo trình Di truyền Y học ĐHYHN, nhận định nào sau đây là ĐÚNG về cấu trúc gen nhân thực, cắt nối intron và đột biến điểm?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 18 (ĐỘT BIẾN GEN & BỆNH PHÂN TỬ):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Trong cắt nối tiền-mRNA (splicing), đầu 5'GU của intron là vị trí nhận nối (acceptor site) và đầu 3'AG là vị trí cho nối (donor site)",
+        "B. Đầu 5'GU của intron là vị trí cho nối (donor site), đầu 3'AG là vị trí nhận nối (acceptor site); đột biến sai nghĩa (missense) làm thay đổi 1 acid amin trong chuỗi polypeptid",
+        "C. Đột biến sai nghĩa (missense) ở vùng mã hóa luôn làm tạo ra chuỗi polypeptid bị cắt cụt sớm hoặc thay đổi toàn bộ khung đọc từ vị trí đột biến",
+        "D. Điện di ADN có kích thước 500–10.000 bp dùng gel polyacrylamide, còn ADN nhỏ hơn 500 bp dùng gel agarose lỗ to"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 18 (ĐỘT BIẾN GEN & BỆNH PHÂN TỬ):\n1. Cấu trúc gen nhân thực: Gồm các exon xen kẽ intron; số intron = số exon - 1; intron thường dài hơn exon. Quy tắc cắt nối intron (GU–AG): đầu **5'GU là vị trí CHO nối (donor site)**, đầu **3'AG là vị trí NHẬN nối (acceptor site)**. Khung đọc mở bắt đầu bằng bộ ba mở đầu AUG (ở exon đầu) và kết thúc bằng UAA/UAG/UGA (ở exon cuối).\n2. Đa hình gen vs Đột biến gen: Đa hình gen là biến dị alen có tần số ≥ 1% trong quần thể, không có tương quan đơn thuần gây bệnh; kích thước tăng dần: **SNP < Indel < CNP (CNV)**.\n3. Phân loại đột biến điểm vùng mã hóa: Đồng nghĩa (silent — không đổi aa), **Sai nghĩa (missense — thay thế 1 acid amin trong chuỗi polypeptid)**, Vô nghĩa (nonsense — tạo bộ ba kết thúc sớm làm chuỗi polypeptid bị cụt), Dịch khung (frameshift — thêm/mất số nucleotide không chia hết cho 3).\n4. Kỹ thuật điện di ADN: Gel polyacrylamide (< 500 bp), gel agarose thường (500–10.000 bp), gel agarose lỗ to (> 10.000 bp); phát hiện băng ADN bằng thuốc nhuộm huỳnh quang ethidium bromide dưới tia UV.\n5. Hậu quả đột biến: Đột biến vùng mã hóa gen cấu trúc -> tạo protein bất thường (bệnh chất lượng protein như HbS); đột biến vùng điều hòa/cắt nối -> thiếu hoặc thừa số lượng protein (như β-thalassemia).",
+      "correct_idx": 1,
+      "ans": "B. Đầu 5'GU của intron là vị trí cho nối (donor site), đầu 3'AG là vị trí nhận nối (acceptor site); đột biến sai nghĩa (missense) làm thay đổi 1 acid amin trong chuỗi polypeptid",
       "hint": "Gợi ý: Trong quá trình cắt nối pre-mRNA (splicing) do phức hợp spliceosome thực hiện, liên kết phosphodiester tại đầu 5' của intron (chứa dinucleotide bảo thủ **5'GU**) bị cắt trước…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong quá trình cắt nối pre-mRNA (splicing) do phức hợp spliceosome thực hiện, liên kết phosphodiester tại đầu 5' của intron (chứa dinucleotide bảo thủ **5'GU**) bị cắt trước tiên để đầu 5' này 'cho' (tấn công/gắn vào) điểm nhánh Adenosine (branch point A) bên trong intron tạo cấu trúc vòng thòng lọng (lariat) — vì vậy 5'GU được gọi là **vị trí cho nối (donor site)**. Sau đó, đầu 3'-OH tự do của exon phía trước tấn công vào đầu 3' của intron (chứa dinucleotide bảo thủ **3'AG**) để giải phóng intron và nối 2 exon lại với nhau — do đó 3'AG là **vị trí nhận nối (acceptor site)**. Với đột biến missense, sự thay đổi 1 cặp nucleotide làm thay đổi 1 codon dẫn tới thay thế duy nhất 1 acid amin (ví dụ Glu6 -> Val6 trong chuỗi β-globin gây bệnh hồng cầu hình liềm HbS), làm thay đổi cấu trúc/chức năng protein chứ không tạo ra một phân tử protein hoàn toàn khác loại.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Vì sao ghi '5'GU là nhận nối, 3'AG là cho nối' bị sai? Sinh viên bị nhầm chiều 5'->3' của quá trình cắt nối. Luôn nhớ quy tắc **5' CHO (GU = Donor) – 3' NHẬN (AG = Acceptor)** (trên mạch mã hóa DNA tương ứng là 5'GT – 3'AG).\n2. Vì sao ghi 'missense -> khác 1 protein' bị sai? 'Khác 1 protein' là diễn đạt sai bản chất; đột biến missense chỉ làm **khác 1 acid amin** trong chuỗi polypeptid. Trường hợp làm mất hoàn toàn protein hoặc tạo chuỗi cụt bất thường không có chức năng là đột biến vô nghĩa (nonsense) hoặc dịch khung (frameshift).\n3. Bẫy phân biệt đột biến vùng mã hóa vs vùng điều hòa: Trong câu hỏi trắc nghiệm ĐHYHN, 'đột biến vùng mã hóa gen cấu trúc' tương ứng đáp án **tạo protein bất thường** (bất thường chất lượng), còn 'thiếu/thừa protein' (bất thường số lượng, như β-thalassemia) thường do đột biến vùng điều hòa (promoter), vùng cắt nối intron hoặc đột biến vô nghĩa làm phân hủy mRNA.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 18 - Đột biến gen & Đại cương bệnh phân tử, trang 3–4): PHÁT HIỆN 2 LỖI SAI KIẾN THỨC NGHIÊM TRỌNG và 2 điểm cần chuẩn hóa chính xác.\n- LỖI SAI NGHIÊM TRỌNG #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Vị trí nhận nối của intron: 5'GU' và 'Vị trí cho nối của intron: 3'AG' -> SAI NGƯỢC HOÀN TOÀN! ĐÚNG PHẢI LÀ: **Đầu 5'GU là vị trí CHO nối (5' donor site), đầu 3'AG là vị trí NHẬN nối (3' acceptor site)**.\n- LỖI SAI NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Đột biết missense: sai nghĩa --> khác 1 protein' -> SAI CHÍNH TẢ VÀ SAI KIẾN THỨC! ĐÚNG PHẢI LÀ: **Đột biến sai nghĩa (missense) làm thay đổi 1 acid amin** trong chuỗi polypeptid (chứ không phải tạo ra 'khác 1 protein').\n- CHUẨN HÓA KHÁC: (1) Sửa 'đơn hình gen' thành **đa hình gen** (SNP < Indel < CNP/CNV); (2) Bộ ba mở đầu AUG nằm ở exon đầu tiên (bắt đầu khung đọc mở sau 5'-UTR) và bộ ba kết thúc UAA/UAG/UGA nằm ở exon cuối cùng (trước 3'-UTR), không phải mọi exon đều bắt đầu bằng AUG và kết thúc bằng stop codon.\n- CÁC ĐIỂM ĐÚNG: (1) Gen cấu trúc nhân thực phân mảnh gồm exon và intron, intron thường dài hơn exon, số intron = số exon - 1; (2) Đa hình gen là biến dị alen phổ biến (≥1%) không có tương quan đơn thuần gây bệnh; (3) Gel polyacrylamide điện di ADN < 500 bp, gel agarose 500–10.000 bp, agarose lỗ to > 10.000 bp, nhuộm bằng ethidium bromide; (4) Đột biến vùng mã hóa gen cấu trúc thường tạo protein bất thường.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 18):\n• Gen cấu trúc nhân thực gồm exon xen kẽ intron (số intron = số exon − 1; intron thường dài hơn exon). Trong cắt nối splicing theo quy tắc GU–AG: đầu 5'GU là vị trí CHO nối (5' donor site — cắt trước tạo vòng lariat gắn vào điểm nhánh A), đầu 3'AG là vị trí NHẬN nối (3' acceptor site).\n• Đột biến sai nghĩa (missense) đổi 1 codon thành codon mã hóa acid amin khác nên làm thay thế 1 acid amin trong chuỗi polypeptid (ví dụ Glu6 → Val6 ở chuỗi β-globin trong bệnh HbS). Đa hình gen (≥ 1% quần thể) có kích thước tăng dần: SNP < Indel < CNP (CNV).\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: bị đảo ngược chiều 5'→3' của quy tắc splicing. Luôn ghi nhớ: 5'GU = CHO nối (Donor), 3'AG = NHẬN nối (Acceptor).\n- C SAI: tạo chuỗi polypeptid cắt cụt sớm chỉ đúng với đột biến VÔ NGHĨA (nonsense — tạo codon kết thúc sớm UAA/UAG/UGA), còn thay đổi toàn bộ khung đọc chỉ đúng với đột biến DỊCH KHUNG (frameshift — thêm/mất số nucleotide không chia hết cho 3).\n- D SAI: đảo ngược khoảng kích thước gel điện di. Đúng chuẩn: gel polyacrylamide dùng cho ADN < 500 bp; gel agarose thường cho 500–10.000 bp; gel agarose lỗ to (điện di trường xung) cho > 10.000 bp; nhuộm phát hiện bằng ethidium bromide dưới tia UV.",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 18 - Đột biến gen & Đại cương bệnh phân tử, trang 3–4): PHÁT HIỆN 2 LỖI SAI KIẾN THỨC NGHIÊM TRỌNG và 2 điểm cần chuẩn hóa chính xác.\n- LỖI SAI NGHIÊM TRỌNG #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Vị trí nhận nối của intron: 5'GU' và 'Vị trí cho nối của intron: 3'AG' -> SAI NGƯỢC HOÀN TOÀN! ĐÚNG PHẢI LÀ: **Đầu 5'GU là vị trí CHO nối (5' donor site), đầu 3'AG là vị trí NHẬN nối (3' acceptor site)**.\n- LỖI SAI NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Đột biết missense: sai nghĩa --> khác 1 protein' -> SAI CHÍNH TẢ VÀ SAI KIẾN THỨC! ĐÚNG PHẢI LÀ: **Đột biến sai nghĩa (missense) làm thay đổi 1 acid amin** trong chuỗi polypeptid (chứ không phải tạo ra 'khác 1 protein').\n- CHUẨN HÓA KHÁC: (1) Sửa 'đơn hình gen' thành **đa hình gen** (SNP < Indel < CNP/CNV); (2) Bộ ba mở đầu AUG nằm ở exon đầu tiên (bắt đầu khung đọc mở sau 5'-UTR) và bộ ba kết thúc UAA/UAG/UGA nằm ở exon cuối cùng (trước 3'-UTR), không phải mọi exon đều bắt đầu bằng AUG và kết thúc bằng stop codon.\n- CÁC ĐIỂM ĐÚNG: (1) Gen cấu trúc nhân thực phân mảnh gồm exon và intron, intron thường dài hơn exon, số intron = số exon - 1; (2) Đa hình gen là biến dị alen phổ biến (≥1%) không có tương quan đơn thuần gây bệnh; (3) Gel polyacrylamide điện di ADN < 500 bp, gel agarose 500–10.000 bp, agarose lỗ to > 10.000 bp, nhuộm bằng ethidium bromide; (4) Đột biến vùng mã hóa gen cấu trúc thường tạo protein bất thường."
     },
@@ -12372,15 +12672,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 663,
       "part": "Phần VIII",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 663 (Kiểm định MinhAnh • Mục 5). Kiểm định toàn bộ nội dung tóm tắt Lec 19 & Ngoài mục tiêu (Trang 5-6): (1) Down chuyển đoạn t(14;21): lâm sàng giống Down cổ điển, nguyên nhân do bố/mẹ mang chuyển đoạn cân bằng, tỷ lệ sinh con 1/3 bình thường : 1/3 lành mang chuyển đoạn : 1/3 Down chuyển đoạn; (2) Sơ sinh Turner: thừa da gáy, phù bạch huyết mu tay/chân; (3) Độ thấm hoàn toàn = 100%; (4) Lưỡng giới giả nam (có tinh hoàn, 46,XY; hội chứng tinh hoàn nữ hóa do giảm thụ thể androgen gen lặn Xq), lưỡng giới giả nữ (46,XX), lưỡng giới thật (cả tinh hoàn & buồng trứng); (5) Duchenne chẩn đoán ADN; Gen trội trên X bố bệnh -> 100% con gái bệnh; (6) NST Philadelphia t(9;22)(q34;q11) làm NST 22 mất đoạn nhánh dài (22q-); (7) Thí nghiệm Griffith/Avery (phế cầu S/R), Virus khảm thuốc lá (vỏ protein, lõi ARN), Bất đồng Rh (mẹ Rh-, con Rh+), Phage dạng nòng nọc.",
+      "q": "Câu 663 (Ôn tập trọng tâm Lec 19 • Bệnh học NST & Di truyền học). Theo giáo trình Di truyền Y học ĐHYHN, phát biểu nào sau đây là ĐÚNG?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 19 (BỆNH HỌC NST & THÍ NGHIỆM KINH ĐIỂN):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Bố hoặc mẹ mang NST chuyển đoạn cân bằng t(14;21) có tỷ lệ sinh con sống sót lý thuyết là 1/3 bình thường : 1/3 lành mang chuyển đoạn cân bằng : 1/3 Down chuyển đoạn; hội chứng tinh hoàn nữ hóa (46,XY) là lưỡng giới giả nam",
+        "B. Trong thí nghiệm Avery–MacLeod–McCarty, trộn phế cầu chủng R sống với ADN chủng S kèm enzyme deoxyribonuclease (DNase) vẫn tạo ra hiện tượng chuyển thể thành chủng S",
+        "C. Hội chứng tinh hoàn nữ hóa (có tinh hoàn, karyotype 46,XY, cơ quan sinh dục ngoài dạng nữ) thuộc nhóm lưỡng giới giả nữ",
+        "D. Người mang chuyển đoạn cân bằng t(21;21) sinh con sống sót với tỷ lệ 1/3 bình thường : 1/3 lành mang chuyển đoạn : 1/3 mắc hội chứng Down"
       ],
       "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 19 (BỆNH HỌC NST & THÍ NGHIỆM KINH ĐIỂN):\n1. Down chuyển đoạn t(14;21): Lâm sàng giống Down cổ điển; nguyên nhân do bố hoặc mẹ mang NST chuyển đoạn cân bằng `45,XX/XY,t(14;21)`; tỷ lệ sinh con sống sót lý thuyết: **1/3 bình thường : 1/3 lành mang chuyển đoạn cân bằng : 1/3 Down chuyển đoạn**.\n2. Hội chứng Turner (45,X): Dấu hiệu gợi ý sơ sinh là thừa da gáy, phù bạch huyết mu bàn tay và mu bàn chân; chẩn đoán sơ bộ bằng vật thể Barr (-), chẩn đoán xác định bằng Karyotype nhuộm băng.\n3. Lưỡng giới: Lưỡng giới giả nam (có tinh hoàn, thường 46,XY; ví dụ hội chứng tinh hoàn nữ hóa do đột biến gen lặn trên Xq gây kháng androgen); Lưỡng giới giả nữ (có buồng trứng, thường 46,XX); Lưỡng giới thật (có cả mô tinh hoàn và mô buồng trứng; 46,XX hoặc 46,XY hoặc khảm 46,XX/46,XY).\n4. Di truyền đơn gen & NST Philadelphia: Độ thấm hoàn toàn = 100%; loạn dưỡng cơ Duchenne (lặn X) chẩn đoán bằng phân tích ADN; gen trội trên X bố bệnh truyền cho 100% con gái và 0% con trai; NST Philadelphia `t(9;22)(q34;q11)` làm NST 22 mất đoạn nhánh dài (`22q-`).\n5. Thí nghiệm chứng minh VCDT: Griffith (phế cầu R sống + S chết -> chuột chết, hiện tượng chuyển thể); Avery-MacLeod-McCarty (R sống + ADN chủng S + **RNase** -> vẫn chuyển thể thành S; dùng **DNase** -> không chuyển thể); Hershey-Chase (phage đánh dấu 32P ở DNA đi vào vi khuẩn, 35S ở vỏ protein ở lại ngoài); Fraenkel-Conrat trên virus khảm thuốc lá (vỏ chủng A + lõi ARN chủng B -> bệnh cảnh chủng B). Bất đồng nhóm máu Rh: mẹ Rh(-), con Rh(+).",
+      "ans": "A. Bố hoặc mẹ mang NST chuyển đoạn cân bằng t(14;21) có tỷ lệ sinh con sống sót lý thuyết là 1/3 bình thường : 1/3 lành mang chuyển đoạn cân bằng : 1/3 Down chuyển đoạn; hội chứng tinh hoàn nữ hóa (46,XY) là lưỡng giới giả nam",
       "hint": "Gợi ý: Ở người mang chuyển đoạn cân bằng Robertson t(14;21) có karyotype 45 NST (1 NST 14 tự do, 1 NST 21 tự do và 1 NST chuyển đoạn t(14;21)), quá trình giảm phân tạo 6 loại giao tử…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ người mang chuyển đoạn cân bằng Robertson t(14;21) có karyotype 45 NST (1 NST 14 tự do, 1 NST 21 tự do và 1 NST chuyển đoạn t(14;21)), quá trình giảm phân tạo 6 loại giao tử nhưng sau thụ tinh với giao tử bình thường chỉ có 3 loại hợp tử sống sót: (1) nhận NST 14 và 21 tự do -> con bình thường 46 NST; (2) nhận NST t(14;21) -> con lành mang chuyển đoạn cân bằng 45 NST; (3) nhận NST t(14;21) và 21 tự do -> con bị Down chuyển đoạn 46 NST (thừa vật liệu NST 21). Ba loại hợp tử còn lại (monosomy 21, trisomy 14, monosomy 14) đều gây chết phôi sớm. Trong thí nghiệm Avery-MacLeod-McCarty, chỉ khi dùng DNase phá hủy DNA thì hiện tượng chuyển thể mới biến mất, còn dùng RNase hay protease thì chuyển thể vẫn diễn ra bình thường, qua đó khẳng định DNA là nhân tố chuyển thể.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy 'nuclease' trong thí nghiệm Avery-MacLeod-McCarty: Nếu đề thi hỏi môi trường nuôi cấy tạo ra hiện tượng chuyển thể (hoặc xuất hiện chủng S), phải chọn **chủng R + ADN tinh khiết của chủng S + ribonuclease (RNase)**; ngược lại nếu đề hỏi trường hợp **không** xảy ra chuyển thể thì chọn **deoxyribonuclease (DNase)**.\n2. Bẫy lưỡng giới giả nam vs lưỡng giới giả nữ: Định danh 'nam' hay 'nữ' trong lưỡng giới giả luôn căn cứ vào **tuyến sinh dục (và karyotype)**, KHÔNG căn cứ vào hình thái cơ quan sinh dục ngoài. Do đó người có tinh hoàn (46,XY) nhưng hình thái ngoài là nữ (hội chứng tinh hoàn nữ hóa) là **lưỡng giới giả nam**, không phải lưỡng giới giả nữ.\n3. Bẫy tỷ lệ Down chuyển đoạn: Nếu bố mẹ mang chuyển đoạn cân bằng giữa hai NST 21 — `t(21;21)` — thì 100% con sống sót sẽ bị Down (vì không có giao tử mang đúng 1 NST 21 tự do), khác hoàn toàn với tỷ lệ 1/3 của `t(14;21)`.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 19 - Đại cương bệnh học NST & Ngoài mục tiêu, trang 5–6): Phần lớn kiến thức chính xác, nhưng có 3 điểm diễn đạt thiếu chính xác/dễ gây sập bẫy trắc nghiệm cần đính chính và 1 mục bị bỏ trống.\n- CÁC ĐIỂM ĐÃ ĐÍNH CHÍNH/BỔ SUNG: (1) Mục Down chuyển đoạn t(14;21): File ghi 'bố hoặc mẹ mang gene' và tỷ lệ con '1/3 bình thường, 1/3 mang gene chuyển đoạn, 1/3 mang NST chuyển đoạn' -> ĐÍNH CHÍNH: Bố hoặc mẹ là người **mang NST chuyển đoạn cân bằng** `45,XX/XY,t(14;21)` (không phải 'mang gene'), và tỷ lệ sinh con sống sót theo lý thuyết là **1/3 bình thường : 1/3 lành mang NST chuyển đoạn cân bằng : 1/3 mắc hội chứng Down chuyển đoạn** (`46,t(14;21),+21`). (2) Mục 14 ghi 'Đột biến điểm có thể hay đổi khung' -> Sửa lỗi đánh máy thành **có thể gây dịch khung/đổi khung đọc** (chỉ khi là thêm/mất 1 cặp base, không xảy ra ở thay thế cặp base). (3) Mục Ngoài mục tiêu (Thí nghiệm Avery-MacLeod-McCarty): File ghi chung chung 'Cho R vào ADN S và nuclease -> S chiếm 1/10^6' -> ĐÍNH CHÍNH: Phải ghi rõ là **ribonuclease (RNase)** thì vẫn xảy ra chuyển thể (R biến thành S), còn nếu dùng **deoxyribonuclease (DNase)** thì DNA bị phân hủy và **KHÔNG xảy ra chuyển thể**! (4) Bổ sung mục 5 bị bỏ trống: Chẩn đoán xác định hội chứng Turner bằng lập công thức NST (Karyotype nhuộm băng: 45,X hoặc thể khảm/cấu trúc X bất thường), sàng lọc sơ bộ bằng vật thể Barr âm tính.\n- CÁC ĐIỂM ĐÚNG: Triệu chứng sơ sinh Turner (thừa da gáy, phù bạch huyết mu tay/chân); độ thấm hoàn toàn = 100%; phân loại lưỡng giới giả nam (có tinh hoàn, 46,XY; hội chứng tinh hoàn nữ hóa do giảm thụ thể androgen gen lặn Xq), lưỡng giới giả nữ (có buồng trứng, 46,XX), lưỡng giới thật (có cả mô tinh hoàn và buồng trứng); Duchenne chẩn đoán ADN; gen trội trên X bố bệnh -> 100% con gái bệnh; NST Philadelphia t(9;22)(q34;q11) tạo 22q-; virus khảm thuốc lá (vỏ protein, lõi ARN); bất đồng Rh (mẹ Rh-, con Rh+); cấu trúc phage dạng nòng nọc.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 19):\n• Người mang chuyển đoạn cân bằng Robertson t(14;21) tạo 6 loại hợp tử nhưng 3 loại chết phôi sớm (monosomy 21, trisomy 14, monosomy 14), chỉ còn 3 loại sống sót với tỷ lệ lý thuyết 1/3 bình thường : 1/3 lành mang chuyển đoạn cân bằng : 1/3 Down chuyển đoạn.\n• Phân loại lưỡng giới giả dựa trên tuyến sinh dục (và bộ NST): người có tinh hoàn (46,XY) nhưng cơ quan sinh dục ngoài dạng nữ do đột biến gen lặn trên Xq gây kháng thụ thể androgen (hội chứng tinh hoàn nữ hóa) là LƯỠNG GIỚI GIẢ NAM.\n• Điểm nhớ kèm: sơ sinh Turner (45,X) thừa da gáy, phù bạch huyết mu tay/chân; NST Philadelphia t(9;22)(q34;q11) tạo 22q−; bất đồng Rh xảy ra khi mẹ Rh(−), con Rh(+).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B SAI: DNase phân hủy DNA của chủng S nên KHÔNG xảy ra chuyển thể (chứng minh DNA là vật chất di truyền). Hiện tượng chuyển thể chỉ vẫn xảy ra khi dùng ribonuclease (RNase) hoặc protease.\n- C SAI: lưỡng giới giả nữ chỉ đúng với người có BUỒNG TRỨNG và karyotype 46,XX nhưng cơ quan sinh dục ngoài bị nam hóa (ví dụ tăng sản thượng thận bẩm sinh thiếu 21-hydroxylase).\n- D SAI: với chuyển đoạn tương đồng t(21;21), người mang chỉ tạo giao tử chứa NST t(21;21) hoặc giao tử khuyết NST 21; hợp tử monosomy 21 chết sớm nên 100% con sống sót sẽ bị hội chứng Down. Tỷ lệ 1/3 chỉ đúng với chuyển đoạn không tương đồng như t(14;21).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 19 - Đại cương bệnh học NST & Ngoài mục tiêu, trang 5–6): Phần lớn kiến thức chính xác, nhưng có 3 điểm diễn đạt thiếu chính xác/dễ gây sập bẫy trắc nghiệm cần đính chính và 1 mục bị bỏ trống.\n- CÁC ĐIỂM ĐÃ ĐÍNH CHÍNH/BỔ SUNG: (1) Mục Down chuyển đoạn t(14;21): File ghi 'bố hoặc mẹ mang gene' và tỷ lệ con '1/3 bình thường, 1/3 mang gene chuyển đoạn, 1/3 mang NST chuyển đoạn' -> ĐÍNH CHÍNH: Bố hoặc mẹ là người **mang NST chuyển đoạn cân bằng** `45,XX/XY,t(14;21)` (không phải 'mang gene'), và tỷ lệ sinh con sống sót theo lý thuyết là **1/3 bình thường : 1/3 lành mang NST chuyển đoạn cân bằng : 1/3 mắc hội chứng Down chuyển đoạn** (`46,t(14;21),+21`). (2) Mục 14 ghi 'Đột biến điểm có thể hay đổi khung' -> Sửa lỗi đánh máy thành **có thể gây dịch khung/đổi khung đọc** (chỉ khi là thêm/mất 1 cặp base, không xảy ra ở thay thế cặp base). (3) Mục Ngoài mục tiêu (Thí nghiệm Avery-MacLeod-McCarty): File ghi chung chung 'Cho R vào ADN S và nuclease -> S chiếm 1/10^6' -> ĐÍNH CHÍNH: Phải ghi rõ là **ribonuclease (RNase)** thì vẫn xảy ra chuyển thể (R biến thành S), còn nếu dùng **deoxyribonuclease (DNase)** thì DNA bị phân hủy và **KHÔNG xảy ra chuyển thể**! (4) Bổ sung mục 5 bị bỏ trống: Chẩn đoán xác định hội chứng Turner bằng lập công thức NST (Karyotype nhuộm băng: 45,X hoặc thể khảm/cấu trúc X bất thường), sàng lọc sơ bộ bằng vật thể Barr âm tính.\n- CÁC ĐIỂM ĐÚNG: Triệu chứng sơ sinh Turner (thừa da gáy, phù bạch huyết mu tay/chân); độ thấm hoàn toàn = 100%; phân loại lưỡng giới giả nam (có tinh hoàn, 46,XY; hội chứng tinh hoàn nữ hóa do giảm thụ thể androgen gen lặn Xq), lưỡng giới giả nữ (có buồng trứng, 46,XX), lưỡng giới thật (có cả mô tinh hoàn và buồng trứng); Duchenne chẩn đoán ADN; gen trội trên X bố bệnh -> 100% con gái bệnh; NST Philadelphia t(9;22)(q34;q11) tạo 22q-; virus khảm thuốc lá (vỏ protein, lõi ARN); bất đồng Rh (mẹ Rh-, con Rh+); cấu trúc phage dạng nòng nọc."
     },
@@ -12389,15 +12691,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 664,
       "part": "Phần VIII",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 664 (Kiểm định MinhAnh • Mục 6). Kiểm định toàn bộ nội dung tóm tắt Lec 10 (Trang 6-7): (1) Catalase xúc tác H2O2 -> H2O + O2; Racemase đồng phân hóa D-L; (2) Apoenzyme mang đặc tính cơ bản của enzyme; (3) Allopurinol ức chế cạnh tranh thuận nghịch xanthine oxidase trị gout; (4) Vitamin tan trong dầu: A, D, E, K; Vitamin người tự tổng hợp được: D, K (và kiểm định vai trò vi khuẩn ruột với vitamin K, tiền chất niacin từ Trp).",
+      "q": "Câu 664 (Ôn tập trọng tâm Lec 10 • Enzyme, Coenzyme & Vitamin). Theo giáo trình Hóa sinh ĐHYHN, phát biểu nào sau đây là ĐÚNG?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 10 (ENZYME – COENZYME – VITAMIN):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Coenzyme (phần không phải protein) quyết định tính đặc hiệu cơ chất của enzyme, còn apoenzyme chỉ vận chuyển điện tử hoặc nhóm hóa học",
+        "B. Allopurinol điều trị gout theo cơ chế ức chế không cạnh tranh đối với xanthine oxidase nên làm giảm Vmax và không đổi Km",
+        "C. Apoenzyme (phần protein) quyết định đặc tính cơ bản và tính đặc hiệu cơ chất; allopurinol ức chế cạnh tranh xanthine oxidase (tăng Km, không đổi Vmax) điều trị bệnh gout",
+        "D. Vitamin tan trong dầu gồm nhóm B và C; cơ thể người tự tổng hợp hoàn toàn được vitamin C và vitamin K tại tế bào gan"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 10 (ENZYME – COENZYME – VITAMIN):\n1. Phân loại & ví dụ enzyme: Catalase (Oxidoreductase) xúc tác `2H2O2 -> 2H2O + O2`; Racemase (Isomerase) đồng phân hóa D-L (ví dụ D-alanine <-> L-alanine); Synthetase (Ligase) gắn 2 phân tử có sử dụng năng lượng ATP.\n2. Cấu tạo enzyme: Holoenzyme = Apoenzyme (phần protein, quyết định đặc tính cơ bản và tính đặc hiệu cơ chất) + Cofactor/Coenzyme (phần không phải protein, trực tiếp tham gia vận chuyển nhóm hóa học/điện tử).\n3. Ức chế enzyme: Ức chế cạnh tranh làm **tăng Km, không đổi Vmax**; ví dụ kinh điển là **allopurinol** ức chế cạnh tranh xanthine oxidase làm giảm tổng hợp acid uric trong điều trị bệnh gout.\n4. Vitamin: Tan trong dầu gồm **A, D, E, K** (còn nhóm B và C tan trong nước). Nguồn nội sinh ở người: **Vitamin D** (tự tổng hợp tại da từ 7-dehydrocholesterol nhờ tia UV), **Vitamin K** (do vi khuẩn đường ruột tổng hợp), và một phần **Vitamin B3 (Niacin)** từ Tryptophan.",
+      "correct_idx": 2,
+      "ans": "C. Apoenzyme (phần protein) quyết định đặc tính cơ bản và tính đặc hiệu cơ chất; allopurinol ức chế cạnh tranh xanthine oxidase (tăng Km, không đổi Vmax) điều trị bệnh gout",
       "hint": "Gợi ý: Apoenzyme có cấu trúc không gian bậc 3/bậc 4 tạo nên trung tâm hoạt động có hình dạng và nhóm chức bổ sung đặc hiệu với cơ chất, vì vậy nó quyết định bản chất và tính đặc hiệu…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nApoenzyme có cấu trúc không gian bậc 3/bậc 4 tạo nên trung tâm hoạt động có hình dạng và nhóm chức bổ sung đặc hiệu với cơ chất, vì vậy nó quyết định bản chất và tính đặc hiệu của enzyme (trong khi cùng một coenzyme như NAD+ có thể kết hợp với hàng trăm apoenzyme khác nhau). Allopurinol là chất tương đồng cấu trúc của hypoxanthine nên cạnh tranh gắn vào trung tâm hoạt động của xanthine oxidase, ngăn chặn quá trình oxy hóa hypoxanthine -> xanthine -> acid uric; vì là ức chế cạnh tranh nên khi tăng nồng độ cơ chất đủ lớn vẫn đạt được Vmax, nhưng ái lực biểu kiến giảm (Km tăng). Về vitamin, nhóm tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ muối mật và có khả năng tích lũy trong gan/mô mỡ nên có thể gây ngộ độc nếu dùng quá liều.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy phân biệt Racemase vs Isomerase vs Mutase: Khi đề hỏi enzyme chuyển D-alanine thành L-alanine, cả Isomerase (tên lớp lớn) và **Racemase** (tên phân lớp cụ thể) đều liên quan, nhưng phải chọn đáp án chính xác nhất là **Racemase** (còn Mutase là enzyme chuyển nhóm chức nội phân tử, ví dụ G1P <-> G6P).\n2. Bẫy về Vitamin K ở trẻ sơ sinh: Mặc dù giáo trình xếp vitamin K vào nhóm có nguồn tự tổng hợp nội sinh (nhờ vi khuẩn chí đường ruột), nhưng ở **trẻ sơ sinh** đường ruột còn vô khuẩn và sữa mẹ ít vitamin K nên trẻ rất dễ thiếu vitamin K gây xuất huyết não – màng não (do đó bắt buộc tiêm dự phòng vitamin K1 sau sinh).\n3. Bẫy đo hoạt độ enzyme: Khi đo hoạt độ enzyme, nồng độ cơ chất phải dư thừa bão hòa (để tốc độ phản ứng chỉ phụ thuộc nồng độ enzyme), các yếu tố pH, nhiệt độ, nồng độ cơ chất bão hòa phải giữ ổn định.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 10 - Enzyme, Coenzyme, Vitamin, trang 6–7): Nội dung tóm tắt đúng với trọng tâm thi ĐHYHN, cần bổ sung giải thích cơ chế chính xác cho 2 ý về vitamin tự tổng hợp và cơ chế allopurinol.\n- CÁC ĐIỂM ĐÚNG: (1) Catalase xúc tác phản ứng phân hủy 2H2O2 -> 2H2O + O2; (2) Racemase là enzyme đồng phân hóa chuyển dạng D <-> L; (3) Apoenzyme (phần protein) quyết định đặc tính cơ bản và tính đặc hiệu cơ chất của enzyme; (4) Allopurinol ức chế cạnh tranh thuận nghịch xanthine oxidase dùng trong điều trị gout; (5) Vitamin tan trong dầu gồm A, D, E, K.\n- ĐIỂM CẦN LÀM RÕ/BỔ SUNG: Ý 'Vitamin người tự tổng hợp được: D, K' đúng với đáp án trắc nghiệm truyền thống ĐHYHN, nhưng cần nêu rõ: **Vitamin D3** do da người tự tổng hợp dưới tia UV, còn **Vitamin K2** thực chất do **hệ vi khuẩn đường ruột** tổng hợp (nguồn nội sinh), ngoài ra cơ thể người còn tổng hợp được một phần **Vitamin B3 (Niacin)** từ acid amin Tryptophan.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 10):\n• Holoenzyme = Apoenzyme (protein, cấu trúc bậc 3/4 tạo trung tâm hoạt động nên quyết định bản chất và tính đặc hiệu cơ chất) + Cofactor/Coenzyme (trực tiếp tham gia vận chuyển nhóm hóa học/điện tử).\n• Allopurinol có cấu trúc tương đồng hypoxanthine nên ức chế CẠNH TRANH thuận nghịch xanthine oxidase (tăng Km biểu kiến, không đổi Vmax), ngăn tạo acid uric trong điều trị gout.\n• Điểm nhớ kèm: Catalase phân hủy 2H₂O₂ → 2H₂O + O₂; Racemase đồng phân hóa D–L; vitamin tan trong dầu là A, D, E, K; nguồn nội sinh gồm vitamin D₃ (da tổng hợp nhờ tia UV), vitamin K₂ (hệ vi khuẩn đường ruột tổng hợp) và một phần vitamin B3 (niacin từ tryptophan).\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: đảo ngược chức năng của apoenzyme và coenzyme. Cùng một coenzyme (như NAD⁺) có thể kết hợp với nhiều apoenzyme khác nhau; chính apoenzyme mới quyết định tính đặc hiệu cơ chất.\n- B SAI: giảm Vmax và không đổi Km chỉ đúng với ức chế KHÔNG CẠNH TRANH thuần túy (chất ức chế gắn vị trí khác trung tâm hoạt động, ví dụ ion kim loại nặng), không phải cơ chế của allopurinol.\n- D SAI: nhóm B và C là các vitamin TAN TRONG NƯỚC (A, D, E, K mới tan trong dầu). Ngoài ra, người thiếu enzyme L-gulonolactone oxidase nên không tự tổng hợp được vitamin C, còn vitamin K nội sinh do hệ vi khuẩn đường ruột tổng hợp (trẻ sơ sinh ruột vô khuẩn rất dễ thiếu vitamin K gây xuất huyết não).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 10 - Enzyme, Coenzyme, Vitamin, trang 6–7): Nội dung tóm tắt đúng với trọng tâm thi ĐHYHN, cần bổ sung giải thích cơ chế chính xác cho 2 ý về vitamin tự tổng hợp và cơ chế allopurinol.\n- CÁC ĐIỂM ĐÚNG: (1) Catalase xúc tác phản ứng phân hủy 2H2O2 -> 2H2O + O2; (2) Racemase là enzyme đồng phân hóa chuyển dạng D <-> L; (3) Apoenzyme (phần protein) quyết định đặc tính cơ bản và tính đặc hiệu cơ chất của enzyme; (4) Allopurinol ức chế cạnh tranh thuận nghịch xanthine oxidase dùng trong điều trị gout; (5) Vitamin tan trong dầu gồm A, D, E, K.\n- ĐIỂM CẦN LÀM RÕ/BỔ SUNG: Ý 'Vitamin người tự tổng hợp được: D, K' đúng với đáp án trắc nghiệm truyền thống ĐHYHN, nhưng cần nêu rõ: **Vitamin D3** do da người tự tổng hợp dưới tia UV, còn **Vitamin K2** thực chất do **hệ vi khuẩn đường ruột** tổng hợp (nguồn nội sinh), ngoài ra cơ thể người còn tổng hợp được một phần **Vitamin B3 (Niacin)** từ acid amin Tryptophan."
     },
@@ -12406,15 +12710,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 665,
       "part": "Phần VIII",
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
-      "q": "Câu 665 (Kiểm định MinhAnh • Mục 7). Kiểm định toàn bộ nội dung tóm tắt Lec 11 (Trang 7-8): (1) Liên kết giàu năng lượng enol/acyl phosphate; (2) Bản chất phosphoryl-oxy hóa là vận chuyển điện tử và dự trữ năng lượng dạng ATP; (3) Bơm H+ qua màng trong ty thể ở phức hợp I, III, IV; 1 NADH bơm 10 H+; Thứ tự truyền e; (4) Chất ức chế: Rotenone (phức hợp I: NADH -> CoQ), Antimycin A (phức hợp III: Cyt b -> Cyt c1), CN-/CO (phức hợp IV: Cyt a3 -> O2); (5) Chu trình Krebs: enzyme điều hòa đầu tiên là citrate synthase; các phản ứng dehydrogenase (khử 2H) là phản ứng số 3, 4, 6 (FAD), 8.",
+      "q": "Câu 665 (Ôn tập trọng tâm Lec 11 • Oxy hóa khử sinh học & Chu trình Krebs). Theo giáo trình Hóa sinh ĐHYHN, phát biểu nào sau đây là ĐÚNG về chuỗi vận chuyển điện tử ty thể và chu trình Krebs?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 11 (OXY HÓA KHỬ SINH HỌC & CHU TRÌNH KREBS):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Các phức hợp bơm H⁺ qua màng trong ty thể gồm phức hợp I, II và IV; 1 phân tử NADH bơm tổng cộng 6 H⁺",
+        "B. Rotenone ức chế phức hợp III (Cyt b → Cyt c₁), còn Antimycin A ức chế phức hợp I (NADH → CoQ)",
+        "C. Phản ứng số 4 chu trình Krebs (α-ketoglutarate → succinyl-CoA) chỉ cần duy nhất 1 coenzyme là FAD giống phản ứng số 6",
+        "D. Chỉ các phức hợp I, III và IV bơm H⁺ qua màng trong ty thể (1 NADH bơm 10 H⁺); CN⁻ và CO ức chế phức hợp IV; các phản ứng khử 2H (dehydrogenase) của chu trình Krebs là số 3, 4, 6 (FAD) và 8"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 11 (OXY HÓA KHỬ SINH HỌC & CHU TRÌNH KREBS):\n1. Liên kết giàu năng lượng (~P): Enol phosphate (PEP), Acyl phosphate (1,3-BPG), Anhydrid/Pyrophosphate (ATP), Amid phosphate (Creatine phosphate), Thioester (Acetyl-CoA).\n2. Chuỗi vận chuyển điện tử (trên màng trong ty thể): Thứ tự từ NADH: `NADH -> Phức hợp I (FMN -> Fe-S) -> CoQ -> Phức hợp III (Cyt b -> Fe-S -> Cyt c1) -> Cyt c -> Phức hợp IV (Cyt a -> Cyt a3 / Cu) -> O2`.\n3. Bơm proton H+: Chỉ phức hợp **I (4 H+), III (4 H+), IV (2 H+)** bơm H+ ra khoảng gian màng ty thể -> **1 NADH bơm tổng cộng 10 H+** (1 FADH2 qua phức hợp II chỉ bơm 6 H+). Phức hợp V (ATP synthase) dùng động lực proton tổng hợp ATP.\n4. Chất ức chế chuỗi hô hấp: **Rotenone** ức chế Phức hợp I (NADH -> CoQ); **Antimycin A** ức chế Phức hợp III (Cyt b -> Cyt c1); **CN-, CO** ức chế Phức hợp IV (Cyt a3 -> O2, gây tử vong dù máu vẫn giàu O2, da hồng, toan lactic).\n5. Chu trình Krebs (TCA): Diễn ra trong chất nền ty thể; 3 enzyme điều hòa là **citrate synthase** (đầu tiên), isocitrate DH, α-ketoglutarate DH; 4 phản ứng khử 2H (dehydrogenase) là phản ứng **3 (NAD+), 4 (NAD+, cần 5 coenzyme), 6 (FAD), 8 (NAD+)**.",
+      "correct_idx": 3,
+      "ans": "D. Chỉ các phức hợp I, III và IV bơm H⁺ qua màng trong ty thể (1 NADH bơm 10 H⁺); CN⁻ và CO ức chế phức hợp IV; các phản ứng khử 2H (dehydrogenase) của chu trình Krebs là số 3, 4, 6 (FAD) và 8",
       "hint": "Gợi ý: Quá trình phosphoryl-oxy hóa ghép cặp hai quá trình: dòng điện tử đi từ các coenzyme khử (NADH, FADH2) qua các phức hợp I–IV tới chất nhận cuối cùng là O2 (tạo H2O), giải phón…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nQuá trình phosphoryl-oxy hóa ghép cặp hai quá trình: dòng điện tử đi từ các coenzyme khử (NADH, FADH2) qua các phức hợp I–IV tới chất nhận cuối cùng là O2 (tạo H2O), giải phóng năng lượng tự do dùng để bơm H+ từ chất nền ra khoảng gian màng ty thể (tạo gradient điện hóa H+). Dòng H+ quay trở lại chất nền qua phức hợp V (ATP synthase) thúc đẩy phản ứng ADP + Pi -> ATP. Trong chu trình Krebs, phản ứng số 3 (isocitrate -> α-ketoglutarate), số 4 (α-ketoglutarate -> succinyl-CoA, xúc tác bởi phức hợp α-ketoglutarate dehydrogenase cần 5 coenzyme: TPP, acid lipoic, CoA, FAD, NAD+) và số 8 (malate -> oxaloacetate) tạo NADH; riêng phản ứng số 6 (succinate -> fumarate) tạo FADH2 gắn trực tiếp vào phức hợp II nên chỉ bơm 6 H+.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy phức hợp bơm H+: Trong nhiều bản review của sinh viên (như Review 2020 câu 3) thường ghi nhầm 'Phức hợp I, II, IV bơm H+' -> **SAI**, phải là **I, III và IV** (Phức hợp II không đủ biến thiên thế năng oxy hóa khử để bơm H+).\n2. Bẫy ngộ độc Cyanua (CN-) và CO: CN- ức chế phức hợp IV ngăn tế bào sử dụng O2 -> máu tĩnh mạch vẫn còn nhiều oxyhemoglobin nên da niêm mạc nạn nhân vẫn có màu hồng (không tím tái sớm), đồng thời tế bào buộc phải chuyển sang đường phân yếm khí làm tăng mạnh acid lactic máu.\n3. Bẫy phản ứng số 4 chu trình Krebs: Đề hay hỏi 'Phản ứng 4 cần bao nhiêu coenzyme?' -> Đáp án là **5 coenzyme** (TPP, Lipoate, CoA-SH, FAD, NAD+), giống hệt phức hợp pyruvate dehydrogenase.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 11 - Oxy hóa khử sinh học & Chu trình Krebs, trang 7–8): Kiến thức cốt lõi chính xác theo giáo trình ĐHYHN, chỉ có 1 lỗi diễn đạt nhỏ về vị trí Cytochrome c trong sơ đồ chuỗi truyền điện tử.\n- ĐIỂM CẦN ĐÍNH CHÍNH NHỎ: Trong mục thứ tự truyền điện tử, file ghi 'Phức hợp (FMN -> Fe-S)' (thiếu số I) và gộp 'Phức hợp III (Cyt b -> Fe-S -> Cyt c)' -> ĐÍNH CHÍNH: Phải ghi là **Phức hợp I (FMN -> Fe-S)** và **Phức hợp III (Cyt b -> Fe-S -> Cyt c1)**, sau đó điện tử mới truyền từ Cyt c1 sang **Cyt c** (là protein vận chuyển điện tử di động nằm ở mặt ngoài màng trong ty thể, không thuộc phức hợp III).\n- CÁC ĐIỂM ĐÚNG: (1) Liên kết giàu năng lượng gồm enol phosphate (PEP), acyl phosphate (1,3-BPG); (2) Bản chất phosphoryl-oxy hóa là vận chuyển điện tử gắn liền tổng hợp dự trữ năng lượng dạng ATP; (3) 4 phức hợp nằm trên màng trong ty thể; bơm H+ ra khoảng gian màng ở phức hợp **I, III, IV** (phức hợp II không bơm H+); 1 NADH bơm **10 H+**; (4) Chất ức chế: Rotenone (Phức hợp I: NADH -> CoQ), Antimycin A (Phức hợp III: Cyt b -> Cyt c1), CN-/CO (Phức hợp IV: Cyt a3 -> O2); (5) Chu trình Krebs: enzyme điều hòa đầu tiên là citrate synthase; 4 phản ứng dehydrogenase (khử 2H) là phản ứng số **3, 4, 6 (FAD), 8**.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 11):\n• Chuỗi hô hấp trên màng trong ty thể: NADH → Phức hợp I (FMN → Fe–S, bơm 4 H⁺) → CoQ → Phức hợp III (Cyt b → Fe–S → Cyt c₁, bơm 4 H⁺) → Cyt c (di động) → Phức hợp IV (Cyt a → Cyt a₃/Cu, bơm 2 H⁺) → O₂. Tổng cộng 1 NADH bơm 10 H⁺.\n• CN⁻ và CO ức chế phức hợp IV (ngăn Cyt a₃ truyền điện tử cho O₂ → tế bào không sử dụng được O₂, máu tĩnh mạch còn đỏ, toan lactic nặng).\n• Chu trình Krebs trong chất nền ty thể có enzyme điều hòa đầu tiên là citrate synthase và 4 phản ứng dehydrogenase là số 3 (NAD⁺), 4 (NAD⁺, phức hợp 5 coenzyme), 6 (FAD) và 8 (NAD⁺).\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: phức hợp II (succinate dehydrogenase) KHÔNG bơm H⁺ qua màng trong ty thể; chỉ phức hợp I, III và IV bơm H⁺. Con số 6 H⁺ chỉ đúng với 1 phân tử FADH₂ (đi qua phức hợp II → III [4 H⁺] → IV [2 H⁺]).\n- B SAI: bị đảo ngược vị trí tác dụng của hai chất độc kinh điển. Đúng là Rotenone (và amobarbital) ức chế Phức hợp I (NADH → CoQ), còn Antimycin A ức chế Phức hợp III (Cyt b → Cyt c₁).\n- C SAI: phản ứng số 4 (α-ketoglutarate dehydrogenase) cần tới 5 coenzyme (TPP, acid lipoic, CoA-SH, FAD, NAD⁺, giống phức hợp pyruvate dehydrogenase) và tạo NADH; chỉ phản ứng số 6 (succinate → fumarate) mới tạo FADH₂ trực tiếp từ FAD.",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 11 - Oxy hóa khử sinh học & Chu trình Krebs, trang 7–8): Kiến thức cốt lõi chính xác theo giáo trình ĐHYHN, chỉ có 1 lỗi diễn đạt nhỏ về vị trí Cytochrome c trong sơ đồ chuỗi truyền điện tử.\n- ĐIỂM CẦN ĐÍNH CHÍNH NHỎ: Trong mục thứ tự truyền điện tử, file ghi 'Phức hợp (FMN -> Fe-S)' (thiếu số I) và gộp 'Phức hợp III (Cyt b -> Fe-S -> Cyt c)' -> ĐÍNH CHÍNH: Phải ghi là **Phức hợp I (FMN -> Fe-S)** và **Phức hợp III (Cyt b -> Fe-S -> Cyt c1)**, sau đó điện tử mới truyền từ Cyt c1 sang **Cyt c** (là protein vận chuyển điện tử di động nằm ở mặt ngoài màng trong ty thể, không thuộc phức hợp III).\n- CÁC ĐIỂM ĐÚNG: (1) Liên kết giàu năng lượng gồm enol phosphate (PEP), acyl phosphate (1,3-BPG); (2) Bản chất phosphoryl-oxy hóa là vận chuyển điện tử gắn liền tổng hợp dự trữ năng lượng dạng ATP; (3) 4 phức hợp nằm trên màng trong ty thể; bơm H+ ra khoảng gian màng ở phức hợp **I, III, IV** (phức hợp II không bơm H+); 1 NADH bơm **10 H+**; (4) Chất ức chế: Rotenone (Phức hợp I: NADH -> CoQ), Antimycin A (Phức hợp III: Cyt b -> Cyt c1), CN-/CO (Phức hợp IV: Cyt a3 -> O2); (5) Chu trình Krebs: enzyme điều hòa đầu tiên là citrate synthase; 4 phản ứng dehydrogenase (khử 2H) là phản ứng số **3, 4, 6 (FAD), 8**."
     },
@@ -12423,15 +12729,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 666,
       "part": "Phần VIII",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 666 (Kiểm định MinhAnh • Mục 8). Kiểm định toàn bộ nội dung tóm tắt Lec 12 (Trang 8-9): (1) GLUT4 phụ thuộc insulin; ái lực cao GLUT3, GLUT1; trung bình GLUT4; thấp GLUT2; (2) Coenzyme LDH là NADH+H+; Ức chế đường phân khi định lượng glucose máu dùng NaF (ion F- ức chế enolase); (3) Kiểm định câu 'Hb có ái lực với O2 cao hơn bình thường do thiếu/bất thường diphosphoglycerat mutase (2,3-BPG)'; (4) PFK-1 xúc tác F6P -> F1,6BP; Hồng cầu tạo 2 ATP và sản phẩm cuối là lactate; Con đường pentose phosphate cung cấp NADPH và ribose-5-phosphate; (5) Insulin hạ đường huyết nhờ tăng thu nhận glucose và hoạt hóa glycogen synthase bằng khử phosphoryl hóa (dephosphorylation); Chất giao điểm 3 con đường là G6P; (6) ĐTĐ typ 2 đặc điểm.",
+      "q": "Câu 666 (Ôn tập trọng tâm Lec 12 • Chuyển hóa Carbohydrate). Theo giáo trình Hóa sinh ĐHYHN, phát biểu nào sau đây là ĐÚNG về vận chuyển glucose, 2,3-BPG và phản ứng đồng phân hóa G1P ⇄ G6P?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 12 (CHUYỂN HÓA CARBOHYDRATE):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Thiếu hụt 2,3-BPG mutase làm giảm 2,3-BPG khiến Hb có ái lực với O₂ cao hơn bình thường; với phản ứng thuận nghịch G1P ⇄ G6P, muốn tăng lượng sản phẩm G6P cần thêm cơ chất G1P",
+        "B. Với phản ứng thuận nghịch G1P ⇄ G6P, muốn tăng lượng sản phẩm G6P ở trạng thái cân bằng chỉ cần thêm enzyme phosphoglucomutase hoặc tăng nhiệt độ phù hợp",
+        "C. Tăng hoạt độ 2,3-BPG mutase làm tăng nồng độ 2,3-BPG trong hồng cầu sẽ làm tăng ái lực của Hb với O₂ (đường cong phân ly lệch trái)",
+        "D. GLUT2 ở cơ vân và mô mỡ phụ thuộc insulin và có ái lực cao nhất với glucose, còn GLUT4 ở gan và tế bào β tụy có ái lực thấp nhất"
       ],
       "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 12 (CHUYỂN HÓA CARBOHYDRATE):\n1. Vận chuyển glucose (GLUT): **GLUT4** phụ thuộc insulin (cơ, mô mỡ); ái lực cao (Km thấp): **GLUT3** (não), **GLUT1** (hồng cầu, não); ái lực trung bình: **GLUT4**; ái lực thấp (Km cao): **GLUT2** (gan, tế bào β tụy).\n2. Đường phân & 2,3-BPG: Enzyme điều hòa chủ chốt là **PFK-1** (chuyển F-6-P -> F-1,6-BP, bị ức chế bởi ATP, citrate; hoạt hóa bởi AMP, F-2,6-BP). Ion **F- (NaF)** ức chế **enolase** giúp chống đường phân khi định lượng glucose máu. Hồng cầu không có ty thể nên tạo 2 ATP/glucose và sản phẩm cuối là **lactate** (LDH dùng coenzyme NADH+H+). **Thiếu hụt** 2,3-BPG mutase làm giảm 2,3-BPG -> Hb có ái lực với O2 **cao hơn bình thường**.\n3. Con đường Pentose phosphate: Không tạo ATP; vai trò chính là cung cấp **NADPH** (tổng hợp acid béo, cholesterol, bảo vệ màng hồng cầu qua glutathione) và **ribose-5-phosphate** (tổng hợp purine, pyrimidine).\n4. Chuyển hóa Glycogen & Cân bằng phản ứng: **Glucose-6-phosphate (G6P)** là chất giao điểm của đường phân, tân tạo đường và chuyển hóa glycogen. Insulin hoạt hóa glycogen synthase tại gan bằng **khử phosphoryl hóa (dephosphorylation)**. Phản ứng `G1P <-> G6P` muốn tăng lượng sản phẩm G6P phải **thêm G1P**.\n5. Đái tháo đường typ 2: Thường gặp sau 40 tuổi, khởi phát âm thầm/triệu chứng ôn hòa, không phụ thuộc insulin ngoại sinh (giai đoạn đầu), ít xuất hiện thể ceton niệu, insulin máu giai đoạn đầu bình thường hoặc tăng do đề kháng insulin.",
+      "ans": "A. Thiếu hụt 2,3-BPG mutase làm giảm 2,3-BPG khiến Hb có ái lực với O₂ cao hơn bình thường; với phản ứng thuận nghịch G1P ⇄ G6P, muốn tăng lượng sản phẩm G6P cần thêm cơ chất G1P",
       "hint": "Gợi ý: GLUT2 ở gan và tế bào β tụy có Km cao (ái lực thấp) giúp tế bào chỉ hấp thu mạnh glucose khi đường huyết tăng cao sau ăn, qua đó đóng vai trò cảm biến kích thích tiết insulin.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nGLUT2 ở gan và tế bào β tụy có Km cao (ái lực thấp) giúp tế bào chỉ hấp thu mạnh glucose khi đường huyết tăng cao sau ăn, qua đó đóng vai trò cảm biến kích thích tiết insulin. Tại hồng cầu, nhánh Rapoport–Luebering dùng enzyme 2,3-BPG mutase chuyển 1,3-BPG thành 2,3-BPG; phân tử 2,3-BPG mang điện tích âm gắn vào khoang trung tâm của deoxy-Hb giúp ổn định dạng T và làm giảm ái lực của Hb với O2 (dễ nhả O2 cho mô). Do đó nếu thiếu 2,3-BPG mutase, nồng độ 2,3-BPG giảm -> Hb giữ chặt O2 (ái lực cao hơn bình thường). Với phản ứng `G1P <-> G6P`, hằng số cân bằng K chỉ phụ thuộc nhiệt độ; vì phản ứng tỏa nhiệt nhẹ ($\\Delta G^0 < 0$), tăng nhiệt độ không giúp tăng hiệu suất mà chỉ thêm cơ chất G1P mới đẩy cân bằng sang phải tạo thêm G6P.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy câu 'G1P -> G6P tăng lượng sản phẩm': Trong đề Review 1.2-2020 (câu 11), nhiều sinh viên chọn nhầm 'tăng nhiệt độ phù hợp' hoặc 'dùng enzym phosphoglucomutase' -> Cả hai chỉ tăng **tốc độ** phản ứng. Chỉ khi đề hỏi 'tăng **tốc độ** phản ứng' thì thêm enzyme/tăng nhiệt độ phù hợp mới đúng; còn hỏi 'tăng **lượng sản phẩm**' thì bắt buộc chọn **thêm G1P**.\n2. Bẫy 'Hb có ái lực với O2 cao hơn bình thường': Nếu hoạt độ 2,3-BPG mutase **tăng** (tăng 2,3-BPG ở người sống vùng núi cao hoặc thiếu máu mạn), ái lực của Hb với O2 sẽ **giảm** (đường cong phân ly lệch phải). Chỉ khi **thiếu/giảm** 2,3-BPG mutase thì ái lực với O2 mới tăng.\n3. Bẫy điều hòa PFK-1: Chất hoạt hóa dị lập thể mạnh nhất của PFK-1 là **Fructose-2,6-bisphosphate (F-2,6-BP)**, KHÔNG phải F-1,6-BP (F-1,6-BP là chất hoạt hóa tiền hướng của Pyruvate kinase).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 12 - Chuyển hóa Carbohydrate, trang 8–9): PHÁT HIỆN 1 LỖI SAI HÓA LÝ, 1 CÂU THIẾU TỪ GÂY HIỂU NGƯỢC NGHĨA và 1 lỗi chính tả.\n- LỖI SAI #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Cho phản ứng G1P --> G6P. Tăng lượng sản phẩm cần tăng nhiệt độ phù hợp.' -> **SAI!** Phản ứng `G1P <-> G6P` (phosphoglucomutase) là phản ứng thuận nghịch; tăng nhiệt độ phù hợp (hay thêm enzyme) chỉ làm tăng tốc độ đạt cân bằng chứ không làm tăng lượng sản phẩm ở cân bằng. Để tăng lượng sản phẩm G6P, đáp án đúng là **thêm cơ chất G1P** (dịch chuyển cân bằng theo nguyên lý Le Chatelier).\n- LỖI THIẾU TỪ NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Hb có ái lực với O2 cao hơn bình thường do diphosphoglycerat mutase' -> Thiếu từ **thiếu hụt**! ĐÚNG PHẢI LÀ: **Thiếu hụt** enzyme diphosphoglycerate mutase làm giảm tạo 2,3-BPG -> Hb tăng ái lực với O2 (khó nhả O2 cho mô).\n- LỖI CHÍNH TẢ NHỎ: Sửa 'phosphofructosekinase' và 'F-1,6-P' thành **phosphofructokinase-1 (PFK-1)** và **fructose-1,6-bisphosphate (F-1,6-BP)**.\n- CÁC ĐIỂM ĐÚNG: (1) GLUT4 phụ thuộc insulin; ái lực cao GLUT3, GLUT1; trung bình GLUT4; thấp GLUT2; (2) Coenzyme LDH là NADH+H+; định lượng glucose máu dùng NaF (ion F- ức chế enolase); (3) Hồng cầu không có ty thể nên đường phân tạo 2 ATP thuần và sản phẩm cuối là lactate; (4) Con đường pentose phosphate tạo NADPH và ribose-5-phosphate; (5) Insulin tăng thu nhận glucose và hoạt hóa glycogen synthase ở gan bằng khử phosphoryl hóa (dephosphorylation); (6) Chất giao điểm 3 con đường là G6P; (7) Đặc điểm lâm sàng ĐTĐ typ 2.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 12):\n• 2,3-BPG gắn vào deoxy-Hb (dạng T) làm giảm ái lực của Hb với O₂ để dễ nhả O₂ cho mô. Do đó khi THIẾU HỤT enzyme 2,3-BPG mutase, nồng độ 2,3-BPG giảm → Hb giữ chặt O₂ (ái lực với O₂ cao hơn bình thường).\n• Với cân bằng G1P ⇄ G6P (ΔG°' < 0, tỏa nhiệt nhẹ), theo nguyên lý Le Chatelier muốn tăng LƯỢNG sản phẩm G6P ở cân bằng phải thêm cơ chất G1P (hoặc lấy bớt G6P).\n• Điểm nhớ kèm: GLUT4 phụ thuộc insulin (cơ, mỡ); GLUT3 & GLUT1 ái lực cao, GLUT2 ái lực thấp (gan, β tụy); NaF (ion F⁻) ức chế enolase bảo quản mẫu glucose máu; PFK-1 là enzyme điều hòa chủ chốt (hoạt hóa mạnh nhất bởi F-2,6-BP); G6P là chất giao điểm 3 con đường; insulin hoạt hóa glycogen synthase bằng khử phosphoryl hóa.\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B SAI: enzyme xúc tác và tăng nhiệt độ phù hợp chỉ làm tăng TỐC ĐỘ đạt cân bằng chứ không làm tăng lượng sản phẩm G6P ở cân bằng (đây là lỗi sai hóa lý phổ biến trong một số bản tóm tắt ôn thi). Phương án này chỉ đúng nếu đề hỏi cách làm tăng TỐC ĐỘ phản ứng.\n- C SAI: ngược tác dụng sinh lý của 2,3-BPG. Tăng 2,3-BPG (gặp ở người sống vùng núi cao, thiếu máu mạn) làm GIẢM ái lực của Hb với O₂, đẩy đường cong phân ly lệch PHẢI để tăng nhả O₂ cho mô.\n- D SAI: đảo ngược vai trò của GLUT2 và GLUT4. Đúng là GLUT4 ở cơ/mô mỡ phụ thuộc insulin (ái lực trung bình), GLUT2 ở gan/tế bào β tụy có ái lực thấp (Km cao) làm cảm biến đường huyết, còn ái lực cao là GLUT3 (não) và GLUT1 (hồng cầu, não).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 12 - Chuyển hóa Carbohydrate, trang 8–9): PHÁT HIỆN 1 LỖI SAI HÓA LÝ, 1 CÂU THIẾU TỪ GÂY HIỂU NGƯỢC NGHĨA và 1 lỗi chính tả.\n- LỖI SAI #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Cho phản ứng G1P --> G6P. Tăng lượng sản phẩm cần tăng nhiệt độ phù hợp.' -> **SAI!** Phản ứng `G1P <-> G6P` (phosphoglucomutase) là phản ứng thuận nghịch; tăng nhiệt độ phù hợp (hay thêm enzyme) chỉ làm tăng tốc độ đạt cân bằng chứ không làm tăng lượng sản phẩm ở cân bằng. Để tăng lượng sản phẩm G6P, đáp án đúng là **thêm cơ chất G1P** (dịch chuyển cân bằng theo nguyên lý Le Chatelier).\n- LỖI THIẾU TỪ NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Hb có ái lực với O2 cao hơn bình thường do diphosphoglycerat mutase' -> Thiếu từ **thiếu hụt**! ĐÚNG PHẢI LÀ: **Thiếu hụt** enzyme diphosphoglycerate mutase làm giảm tạo 2,3-BPG -> Hb tăng ái lực với O2 (khó nhả O2 cho mô).\n- LỖI CHÍNH TẢ NHỎ: Sửa 'phosphofructosekinase' và 'F-1,6-P' thành **phosphofructokinase-1 (PFK-1)** và **fructose-1,6-bisphosphate (F-1,6-BP)**.\n- CÁC ĐIỂM ĐÚNG: (1) GLUT4 phụ thuộc insulin; ái lực cao GLUT3, GLUT1; trung bình GLUT4; thấp GLUT2; (2) Coenzyme LDH là NADH+H+; định lượng glucose máu dùng NaF (ion F- ức chế enolase); (3) Hồng cầu không có ty thể nên đường phân tạo 2 ATP thuần và sản phẩm cuối là lactate; (4) Con đường pentose phosphate tạo NADPH và ribose-5-phosphate; (5) Insulin tăng thu nhận glucose và hoạt hóa glycogen synthase ở gan bằng khử phosphoryl hóa (dephosphorylation); (6) Chất giao điểm 3 con đường là G6P; (7) Đặc điểm lâm sàng ĐTĐ typ 2."
     },
@@ -12440,15 +12748,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 667,
       "part": "Phần VIII",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 667 (Kiểm định MinhAnh • Mục 9). Kiểm định toàn bộ nội dung tóm tắt Lec 13 (Trang 9-11): (1) Nhũ tương hóa lipid nhờ muối mật; sau ăn 2-3h huyết tương đục do chylomicron; (2) Công thức ATP oxy hóa acid béo chẵn 2n C: kiểm định công thức 17n-7 ATP (theo giáo trình Hóa sinh ĐHYHN cũ tính 1 NADH = 3 ATP, 1 FADH2 = 2 ATP -> 12n + 5(n-1) - 2 = 17n - 7 ATP vs chuẩn hiện đại 2,5/1,5 -> 14n - 6 ATP!); (3) Thể ketone sinh ở gan; vận chuyển acetyl-CoA ra bào tương nhờ hệ tricarboxylat (citrate) và carnitine; enzyme điều hòa tổng hợp acid béo là acetyl-CoA carboxylase; beta-oxy hóa ở ty thể; (4) HDL tốt; Bệnh Tangier thiếu HDL; Hội chứng Zellweger rối loạn peroxisome (ứ đọng acid béo chuỗi rất dài); Tăng cholesterol gia đình tăng LDL.",
+      "q": "Câu 667 (Ôn tập trọng tâm Lec 13 • Chuyển hóa Lipid). Theo giáo trình Hóa sinh ĐHYHN, phát biểu nào sau đây là ĐÚNG về β-oxy hóa acid béo, thể ketone và rối loạn chuyển hóa lipid?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 13 (CHUYỂN HÓA LIPID):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Trong các thể ketone được tổng hợp tại gan, acetone là nguồn cung cấp năng lượng chính cho não và cơ tim khi đói kéo dài",
+        "B. β-oxy hóa hoàn toàn acid béo bão hòa mạch chẵn 2n carbon tạo (17n − 7) ATP theo hệ số truyền thống ĐHYHN (hoặc 14n − 6 ATP theo hệ số hiện đại); hội chứng Zellweger do rối loạn peroxisome gây ứ đọng acid béo chuỗi rất dài",
+        "C. Bệnh Tangier đặc trưng bởi đột biến thụ thể LDL làm tăng mạnh LDL máu, còn tăng cholesterol máu có tính gia đình đặc trưng bởi thiếu hụt HDL",
+        "D. Enzyme điều hòa tốc độ chủ chốt của tổng hợp acid béo ở bào tương là CPT-I, và acetyl-CoA khuếch tán tự do trực tiếp từ chất nền ty thể ra bào tương"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 13 (CHUYỂN HÓA LIPID):\n1. Tiêu hóa & hấp thu: Muối mật nhũ tương hóa lipid; sau ăn nhiều mỡ 2–3 giờ huyết tương đục do tăng **chylomicron** (vận chuyển triglyceride ngoại sinh).\n2. β-oxy hóa acid béo bão hòa mạch chẵn (2n carbon) ở ty thể: Gồm `(n - 1)` vòng β-oxy hóa, mỗi vòng cắt 2C từ đầu carboxyl tạo `n` Acetyl-CoA, `(n - 1)` NADH, `(n - 1)` FADH2 và tiêu tốn 2 liên kết cao năng (tương đương 2 ATP) ở bước hoạt hóa.\n   - **Hệ số truyền thống ĐHYHN (1 NADH = 3 ATP, 1 FADH2 = 2 ATP)**: `12n + 5(n - 1) - 2 = 17n - 7 ATP` (ví dụ: Palmitic C16, n=8 -> **129 ATP**; Stearic C18, n=9 -> **146 ATP**).\n   - **Hệ số hiện đại (1 NADH = 2,5 ATP, 1 FADH2 = 1,5 ATP)**: `10n + 4(n - 1) - 2 = 14n - 6 ATP` (ví dụ: Palmitic C16 -> **106 ATP**; Stearic C18 -> **120 ATP**).\n3. Thể ketone & Tổng hợp acid béo: Thể ketone sinh ra ở **gan** nhưng cung cấp năng lượng cho mô ngoài gan (acetoacetate, β-hydroxybutyrate; acetone không sinh năng lượng). Vận chuyển acetyl-CoA từ ty thể ra bào tương qua hệ **tricarboxylate (citrate)** và **carnitine**. Enzyme điều hòa tổng hợp acid béo là **acetyl-CoA carboxylase** (dùng coenzyme NADPH trong tổng hợp acid béo).\n4. Rối loạn chuyển hóa lipid: **HDL** (tốt, vận chuyển ngược cholesterol); **Bệnh Tangier** (thiếu HDL); **Hội chứng Zellweger** (rối loạn peroxisome, ứ đọng acid béo chuỗi rất dài); **Tăng cholesterol máu có tính gia đình** (khiếm khuyết thụ thể LDL -> tăng LDL máu).",
+      "correct_idx": 1,
+      "ans": "B. β-oxy hóa hoàn toàn acid béo bão hòa mạch chẵn 2n carbon tạo (17n − 7) ATP theo hệ số truyền thống ĐHYHN (hoặc 14n − 6 ATP theo hệ số hiện đại); hội chứng Zellweger do rối loạn peroxisome gây ứ đọng acid béo chuỗi rất dài",
       "hint": "Gợi ý: Trong β-oxy hóa, mỗi phân tử acid béo 2n carbon phải được hoạt hóa ở bào tương thành acyl-CoA nhờ acyl-CoA synthetase, phản ứng thủy phân ATP thành AMP + PPi (tiêu tốn 2 liên…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong β-oxy hóa, mỗi phân tử acid béo 2n carbon phải được hoạt hóa ở bào tương thành acyl-CoA nhờ acyl-CoA synthetase, phản ứng thủy phân ATP thành AMP + PPi (tiêu tốn 2 liên kết giàu năng lượng, tính là -2 ATP). Sau khi vào chất nền ty thể nhờ hệ vận chuyển carnitine, acid béo trải qua (n-1) vòng cắt nối tiếp 2C tạo (n-1) FADH2, (n-1) NADH và n phân tử acetyl-CoA đi vào chu trình Krebs. Theo hệ số P/O truyền thống trong giáo trình Hóa sinh ĐHYHN (NADH = 3 ATP, FADH2 = 2 ATP, mỗi acetyl-CoA qua Krebs = 3 NADH + 1 FADH2 + 1 GTP = 12 ATP), tổng năng lượng thuần là `12n + 5(n-1) - 2 = 17n - 7 ATP`. Theo hệ số P/O hiện đại (NADH = 2,5 ATP, FADH2 = 1,5 ATP, mỗi acetyl-CoA = 10 ATP), tổng năng lượng thuần là `10n + 4(n-1) - 2 = 14n - 6 ATP`. Về tổng hợp acid béo ở bào tương, vì màng trong ty thể không thấm trực tiếp với acetyl-CoA nên acetyl-CoA ngưng tụ với oxaloacetate thành citrate ra bào tương qua chất vận chuyển tricarboxylate rồi tách lại thành acetyl-CoA nhờ ATP-citrate lyase.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Bẫy chọn đáp án tính ATP acid béo (17n-7 vs 14n-6): Trong các đề thi ĐHYHN truyền thống (ví dụ đề thi thử HĐH Nghệ An câu 53 hỏi oxy hóa acid stearic C18), bộ đáp án là `129, 131, 146, 148` -> chọn **146 ATP** theo công thức `17n - 7`. Nếu đề thi cập nhật theo giáo trình mới đưa bộ đáp án `106, 108, 120, 122` thì chọn **120 ATP** theo công thức `14n - 6`. Cần nhìn bộ đáp án để xác định hệ số quy đổi mà đề áp dụng.\n2. Bẫy về thể ketone làm nguồn năng lượng: Đề hay hỏi giữa **Acetoacetate** và **Acetone** chất nào làm nguồn năng lượng cho mô cơ thể -> Chỉ chọn **Acetoacetate** (và β-hydroxybutyrate), vì **Acetone** là sản phẩm khử carboxyl tự phát, bay hơi qua phổi/thải qua nước tiểu, không được mô chuyển hóa tạo năng lượng.\n3. Bẫy hội chứng Zellweger: Nhiều đề ghi nhiễu là 'ứ đọng acid béo thiết yếu' hoặc 'không tổng hợp được acid amin' -> **SAI**; bản chất là khiếm khuyết hình thành **peroxisome** dẫn đến ứ đọng **acid béo chuỗi rất dài (VLCFA, >22C)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 13 - Chuyển hóa Lipid, trang 9–11): Các ý cốt lõi về chuyển hóa lipid chính xác, cần giải thích tường minh hai hệ số tính ATP (17n - 7 vs 14n - 6), làm rõ vai trò citrate shuttle vs carnitine, và ghi nhận lỗi dàn trang chèn 6 hình acid amin của Lec 14 vào giữa Lec 13.\n- CHUẨN HÓA CÔNG THỨC ATP OXY HÓA ACID BÉO BÃO HÒA MẠCH CHẴN 2n C: Công thức `17n - 7 ATP` trong file đúng theo **hệ số cũ của giáo trình Hóa sinh ĐHYHN truyền thống** (1 NADH = 3 ATP, 1 FADH2 = 2 ATP, 1 Acetyl-CoA = 12 ATP), trong khi theo **hệ số Hóa sinh hiện đại** (1 NADH = 2,5 ATP, 1 FADH2 = 1,5 ATP, 1 Acetyl-CoA = 10 ATP) công thức là **`14n - 6 ATP`**.\n- ĐIỂM CẦN LÀM RÕ: Mục vận chuyển acetyl-CoA từ ty thể ra bào tương có 2 cơ chế là hệ thống vận chuyển tricarboxylate (**citrate**, là con đường chủ yếu) và **carnitine** (acetyl-carnitine, con đường phụ; cần phân biệt với vai trò chính của carnitine là vận chuyển acyl-CoA mạch dài từ bào tương VÀO ty thể để β-oxy hóa).\n- CÁC ĐIỂM ĐÚNG: (1) Nhũ tương hóa lipid nhờ muối mật; sau ăn 2–3h huyết tương đục do chylomicron; (2) Thể ketone tổng hợp ở gan; (3) Enzyme chủ chốt điều hòa tổng hợp acid béo là acetyl-CoA carboxylase; (4) β-oxy hóa diễn ra ở chất nền ty thể tạo acetyl-CoA; (5) HDL là lipoprotein 'tốt'; bệnh Tangier thiếu HDL; hội chứng Zellweger rối loạn peroxisome gây ứ đọng acid béo chuỗi rất dài (VLCFA); tăng cholesterol máu có tính gia đình tăng LDL máu.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 13):\n• β-oxy hóa acid béo bão hòa 2n carbon trải qua (n − 1) vòng cắt 2C tạo n Acetyl-CoA, (n − 1) NADH, (n − 1) FADH₂ và tốn 2 liên kết cao năng hoạt hóa:\n  – Hệ số truyền thống ĐHYHN (NADH = 3 ATP, FADH₂ = 2 ATP): 12n + 5(n − 1) − 2 = 17n − 7 ATP (Palmitic C16 = 129 ATP; Stearic C18 = 146 ATP).\n  – Hệ số hiện đại (NADH = 2,5 ATP, FADH₂ = 1,5 ATP): 10n + 4(n − 1) − 2 = 14n − 6 ATP (Palmitic C16 = 106 ATP; Stearic C18 = 120 ATP).\n• Hội chứng Zellweger là rối loạn hình thành peroxisome khiến acid béo chuỗi rất dài (VLCFA, > 22C) không được β-oxy hóa ở peroxisome và bị ứ đọng.\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: acetone là sản phẩm khử carboxyl tự phát, bay hơi qua phổi và thải qua nước tiểu, KHÔNG cung cấp năng lượng cho mô. Phát biểu 'nguồn năng lượng cho não và cơ tim khi đói' chỉ đúng với acetoacetate và β-hydroxybutyrate.\n- C SAI: bị đảo ngược hai bệnh lý. Bệnh Tangier đặc trưng bởi THIẾU HỤT HDL (do khiếm khuyết protein vận chuyển ABCA1); còn tăng cholesterol máu có tính gia đình mới do đột biến thụ thể LDL gây tăng mạnh LDL máu.\n- D SAI: enzyme điều hòa chủ chốt tổng hợp acid béo là acetyl-CoA carboxylase (CPT-I là enzyme điều hòa vận chuyển acyl-CoA VÀO ty thể để β-oxy hóa); đồng thời màng trong ty thể không thấm acetyl-CoA nên phải vận chuyển ra bào tương chủ yếu dưới dạng citrate (hệ tricarboxylate).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 13 - Chuyển hóa Lipid, trang 9–11): Các ý cốt lõi về chuyển hóa lipid chính xác, cần giải thích tường minh hai hệ số tính ATP (17n - 7 vs 14n - 6), làm rõ vai trò citrate shuttle vs carnitine, và ghi nhận lỗi dàn trang chèn 6 hình acid amin của Lec 14 vào giữa Lec 13.\n- CHUẨN HÓA CÔNG THỨC ATP OXY HÓA ACID BÉO BÃO HÒA MẠCH CHẴN 2n C: Công thức `17n - 7 ATP` trong file đúng theo **hệ số cũ của giáo trình Hóa sinh ĐHYHN truyền thống** (1 NADH = 3 ATP, 1 FADH2 = 2 ATP, 1 Acetyl-CoA = 12 ATP), trong khi theo **hệ số Hóa sinh hiện đại** (1 NADH = 2,5 ATP, 1 FADH2 = 1,5 ATP, 1 Acetyl-CoA = 10 ATP) công thức là **`14n - 6 ATP`**.\n- ĐIỂM CẦN LÀM RÕ: Mục vận chuyển acetyl-CoA từ ty thể ra bào tương có 2 cơ chế là hệ thống vận chuyển tricarboxylate (**citrate**, là con đường chủ yếu) và **carnitine** (acetyl-carnitine, con đường phụ; cần phân biệt với vai trò chính của carnitine là vận chuyển acyl-CoA mạch dài từ bào tương VÀO ty thể để β-oxy hóa).\n- CÁC ĐIỂM ĐÚNG: (1) Nhũ tương hóa lipid nhờ muối mật; sau ăn 2–3h huyết tương đục do chylomicron; (2) Thể ketone tổng hợp ở gan; (3) Enzyme chủ chốt điều hòa tổng hợp acid béo là acetyl-CoA carboxylase; (4) β-oxy hóa diễn ra ở chất nền ty thể tạo acetyl-CoA; (5) HDL là lipoprotein 'tốt'; bệnh Tangier thiếu HDL; hội chứng Zellweger rối loạn peroxisome gây ứ đọng acid béo chuỗi rất dài (VLCFA); tăng cholesterol máu có tính gia đình tăng LDL máu."
     },
@@ -12457,15 +12767,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 668,
       "part": "Phần VIII",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 668 (Kiểm định MinhAnh • Mục 10). Kiểm định toàn bộ nội dung tóm tắt Lec 14 (Trang 10-14) kèm 6 hình công thức cấu tạo acid amin (Val, Leu, Ile, His, Gln, Trp): (1) Phân loại 20 aa, protein hấp thụ 280nm nhờ aa thơm; (2) Bậc cấu trúc protein (bậc 2: liên kết H, xoắn alpha cách 4 aa; bậc 3, bậc 4; liên kết peptide có ở mọi protein); Hb trẻ 3 tháng tuổi chủ yếu HbF -> 6 tháng HbA ưu thế; (3) Chu trình urea: LỖI CẦN KIỂM ĐỊNH: File ghi 'Arginase tìm thấy chủ yếu tại não, thận' là SAI (chủ yếu tại GAN!); Nguyên liệu chu trình urea: 3 ATP (tương đương 4 liên kết cao năng); (4) Chuyển hóa Hem: Hemopexin vận chuyển heme tự do, Albumin vận chuyển bilirubin, Biliverdin là sản phẩm đầu tiên, Stercobilin tạo màu phân; LỖI CẦN KIỂM ĐỊNH: File ghi 'Chì ức chế enzyme ALA synthase' là SAI (chì ức chế ALA dehydratase và ferrochelatase!) và kiểm định câu 'Vàng da trước gan urobilinogen máu/nước tiểu giảm' (thực tế urobilinogen nước tiểu TĂNG trong vàng da trước gan!).",
+      "q": "Câu 668 (Ôn tập trọng tâm Lec 14 • Chuyển hóa Protein & Hemoglobin). Theo giáo trình Hóa sinh ĐHYHN, nhận định nào sau đây là ĐÚNG về chu trình urea, ngộ độc chì và phân biệt các loại vàng da?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 14 (AMINO ACID, PROTEIN & HEMOGLOBIN):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. Arginase phân bố chủ yếu tại não và thận để giải độc NH₃ thông qua chu trình urea hoàn chỉnh",
+        "B. Trong ngộ độc chì (Pb²⁺), ion chì ức chế trực tiếp enzyme ALA synthase — enzyme điều hòa bước đầu tổng hợp heme",
+        "C. Trong vàng da trước gan (tan máu), urobilinogen ở ruột tăng nhưng urobilinogen trong nước tiểu giảm mạnh hoặc mất hoàn toàn",
+        "D. Arginase hoạt động chủ yếu tại gan; ion chì (Pb²⁺) ức chế ALA dehydratase và ferrochelatase; trong vàng da trước gan, urobilinogen phân và nước tiểu đều TĂNG còn bilirubin liên hợp niệu âm tính"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 14 (AMINO ACID, PROTEIN & HEMOGLOBIN):\n1. 6 công thức acid amin trọng tâm trong tài liệu: **Val** (nhánh isopropyl, không phân cực), **Leu** (nhánh isobutyl, không phân cực, thuần ketogenic), **Ile** (nhánh sec-butyl, 2 C bất đối), **His** (vòng imidazole, đệm sinh lý nhờ N3), **Gln** (nhóm amid, phân cực không tích điện), **Trp** (nhân thơm indole, hấp thụ UV 280 nm). 8 aa thiết yếu ở người lớn: Met, Val, Thr, Ile, Phe, Trp, Leu, Lys.\n2. Cấu trúc & chức năng protein: Liên kết peptide có ở mọi protein; bậc 2 giữ bởi liên kết hydro (xoắn α liên kết H giữa aa thứ n và n+4; nếp gấp β song song/đối song); bậc 3 do tương tác kỵ nước, cầu S-S, ion, H của gốc R; bậc 4 gồm nhiều tiểu đơn vị (Hb gồm 4 tiểu đơn vị, gắn 4 O2). Trẻ 3 tháng tuổi HbF còn cao, 6 tháng HbA chiếm ưu thế.\n3. Chu trình Urea: Xảy ra ở **ty thể** (tạo carbamoyl phosphate, citrulline) và **bào tương** (tạo argininosuccinate, arginine, urea). Nguyên liệu: 3 ATP (4 liên kết cao năng), NH4+, Asp, CO2, ornithine mồi, 5 enzyme. **Arginase** (cần Mn2+) hoạt động chủ yếu tại **GAN** để thủy phân arginine thành urea và ornithine. Aa tạo Succinyl-CoA: **Ile, Met, Thr, Val**.\n4. Chuyển hóa Heme & Vàng da:\n   - Vận chuyển: **Hemopexin** (heme tự do), **Haptoglobin** (hemoglobin tự do), **Albumin** (bilirubin tự do). Sản phẩm đầu tiên thoái hóa heme là **biliverdin**; sắc tố màu phân là **stercobilin**.\n   - Ngộ độc chì: Chì ức chế **ALA dehydratase** và **Ferrochelatase** (gây tích tụ ALA và protoporphyrin IX).\n   - Phân biệt 3 loại vàng da: **Trước gan (tan máu)** -> tăng bilirubin tự do máu, bilirubin niệu (-), **urobilinogen phân và nước tiểu TĂNG**; **Tại gan** -> tăng cả bilirubin tự do & liên hợp máu, bilirubin niệu (+), urobilinogen nước tiểu tăng; **Sau gan (tắc mật hoàn toàn)** -> tăng mạnh bilirubin liên hợp máu, bilirubin niệu (+), **không có urobilinogen ở phân (bạc màu) và nước tiểu**.",
+      "correct_idx": 3,
+      "ans": "D. Arginase hoạt động chủ yếu tại gan; ion chì (Pb²⁺) ức chế ALA dehydratase và ferrochelatase; trong vàng da trước gan, urobilinogen phân và nước tiểu đều TĂNG còn bilirubin liên hợp niệu âm tính",
       "hint": "Gợi ý: Thứ nhất, **gan** là cơ quan duy nhất biểu hiện đầy đủ 5 enzyme của chu trình urea, đặc biệt là **arginase I** nồng độ rất cao để biến NH3 độc thành urea không độc thải qua th…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nThứ nhất, **gan** là cơ quan duy nhất biểu hiện đầy đủ 5 enzyme của chu trình urea, đặc biệt là **arginase I** nồng độ rất cao để biến NH3 độc thành urea không độc thải qua thận; não hoàn toàn không có chu trình urea mà giải độc NH3 bằng phản ứng tổng hợp glutamine (khi suy gan, glutamine tích tụ cao ở não gây phù não/hôn mê gan). Thứ hai, trong tổng hợp heme, **ALA synthase** bị điều hòa ức chế ngược bởi sản phẩm cuối là heme; còn ion chì (Pb2+) gắn vào nhóm thiol (-SH) làm ức chế trực tiếp **ALA dehydratase** (ngăn ngưng tụ 2 ALA thành porphobilinogen) và **Ferrochelatase** (ngăn gắn Fe2+ vào protoporphyrin IX tạo heme). Thứ ba, trong vàng da trước gan do tan máu, gan vẫn khỏe mạnh nên tăng tốc liên hợp lượng lớn bilirubin tự do rồi đổ mạnh xuống mật -> ruột; vi khuẩn ruột khử tạo rất nhiều urobilinogen và stercobilinogen, phần lớn thải ra phân (phân sẫm màu) và khoảng 10–20% tái hấp thu qua chu trình gan-ruột vào máu rồi đào thải qua thận làm **urobilinogen nước tiểu tăng cao**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Vì sao 'Arginase chủ yếu ở não, thận' sai? Thận chỉ có lượng nhỏ arginase II (ở ty thể) tham gia chuyển hóa polyamine/proline chứ không dùng cho chu trình urea toàn thân; não hầu như không có hoạt động chu trình urea. Khi đề hỏi cơ quan tổng hợp urea hoặc nơi arginase hoạt động chính, đáp án duy nhất đúng là **GAN**.\n2. Vì sao 'Chì ức chế ALA synthase' sai? **ALA synthase** chỉ bị ức chế bởi **heme** (điều hòa ngược âm tính) và **glucose** (đó là lý do truyền glucose điều trị cơn porphyria cấp từng cơn). Khi ngộ độc chì, vì thiếu heme nên ALA synthase ngược lại còn tăng hoạt động, làm ALA càng ứ đọng nhiều hơn; chì chỉ ức chế **ALA dehydratase** và **Ferrochelatase**.\n3. Vì sao 'Vàng da trước gan: urobilinogen nước tiểu giảm' sai? Urobilinogen nước tiểu chỉ **giảm hoặc mất hoàn toàn** trong **vàng da sau gan (tắc mật hoàn toàn)** vì mật không xuống được ruột; còn trong vàng da trước gan (tan máu), urobilinogen nước tiểu **TĂNG**, chỉ có **bilirubin liên hợp trong nước tiểu là âm tính** (do bilirubin tự do gắn albumin không lọc qua cầu thận).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 14 - Chuyển hóa Amino acid, Protein & Hemoglobin, trang 10–14): PHÁT HIỆN **3 LỖI SAI KIẾN THỨC CỰC KỲ NGUY HIỂM** (Arginase, Ngộ độc chì, Vàng da trước gan) cần đính chính tuyệt đối; đồng thời ghi nhận đủ 6 công thức cấu tạo acid amin vẽ rải rác ở trang 10–11 (**Val, Leu, Ile, His, Gln, Trp**).\n- LỖI SAI NGHIÊM TRỌNG #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Arginase tìm thấy chủ yếu tại não, thận' -> **SAI HOÀN TOÀN!** Arginase hoạt động chủ yếu tại **GAN** (gan là cơ quan duy nhất ở người có chu trình urea hoàn chỉnh; ngoài ra arginase gan người là homotrimer 3 tiểu đơn vị cần Mn2+, một số tài liệu cũ ghi 4 tiểu đơn vị).\n- LỖI SAI NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Chì ức chế enzyme ALA synthase trong tổng hợp heme' -> **SAI HOÀN TOÀN!** Chì (Pb2+) ức chế hai enzyme là **ALA dehydratase** và **Ferrochelatase** (không ức chế ALA synthase).\n- LỖI SAI NGHIÊM TRỌNG #3 ĐÃ ĐÍNH CHÍNH: File ghi 'Vàng da trước gan: Urobilinogen ở ruột tăng, ở máu và nước tiểu giảm' -> **SAI!** Trong vàng da trước gan (tan máu), bilirubin xuống ruột tăng mạnh tạo nhiều urobilinogen ở ruột -> tái hấp thu vào máu tăng -> **urobilinogen trong nước tiểu TĂNG** (không phải giảm).\n- CÁC ĐIỂM ĐÚNG: (1) 6 hình công thức acid amin vẽ chuẩn xác: **Valine (Val), Leucine (Leu), Isoleucine (Ile), Histidine (His — đệm sinh lý nhờ N3), Glutamine (Gln), Tryptophan (Trp — nhân thơm)**; (2) Protein hấp thụ cực đại ở 280 nm nhờ aa thơm (Trp, Tyr); (3) Cấu trúc protein bậc 1–4, liên kết peptide có ở mọi protein, bậc 2 nhờ liên kết H (xoắn α cách 4 aa), albumin là protein thuần, collagen/elastin là protein cấu trúc, protein không có chức năng chính là dự trữ năng lượng; (4) Hb trẻ 3 tháng còn nhiều HbF, 6 tháng HbA ưu thế, 1 tuổi như người lớn; (5) 8 aa thiết yếu (Met, Val, Thr, Ile, Phe, Trp, Leu, Lys), Leu thuần ketogenic; (6) Chu trình urea (ty thể + bào tương, 3 ATP/4 liên kết cao năng, 5 enzyme), aa tạo Succinyl-CoA (Ile, Met, Thr, Val), ALT chuyển nhóm amin từ Ala sang α-KG, khử amin oxy hóa Glu tạo α-KG; (7) Hemopexin vận chuyển heme tự do, albumin vận chuyển bilirubin tự do, sản phẩm đầu thoái hóa heme là biliverdin, stercobilin tạo màu phân, hoạt hóa aa ở bào tương, porphyria do thiếu enzyme tổng hợp hem.\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 14):\n• Gan là cơ quan duy nhất ở người có chu trình urea hoàn chỉnh (diễn ra ở ty thể + bào tương, tiêu tốn 3 ATP / 4 liên kết cao năng, gồm 5 enzyme), trong đó Arginase I tập trung chủ yếu tại GAN để thủy phân arginine thành urea và ornithine.\n• Ion chì (Pb²⁺) gắn nhóm −SH làm ức chế trực tiếp 2 enzyme của tổng hợp heme là ALA dehydratase và ferrochelatase (gây ứ đọng ALA và protoporphyrin IX).\n• Trong vàng da trước gan (tan máu), bilirubin tự do gắn albumin tăng mạnh trong máu (không lọc qua cầu thận nên bilirubin niệu âm tính), gan khỏe mạnh tăng liên hợp đổ xuống ruột tạo nhiều urobilinogen/stercobilinogen → phân sẫm màu và urobilinogen tái hấp thu thải ra nước tiểu TĂNG.\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: đây là lỗi sai nghiêm trọng trong một số bản tóm tắt ôn thi. Não không có chu trình urea mà giải độc NH₃ nhờ phản ứng tổng hợp glutamine; thận chỉ có lượng nhỏ arginase II cho chuyển hóa polyamine/proline. Nơi diễn ra chu trình urea và tập trung arginase chính là GAN.\n- B SAI: ALA synthase chỉ bị ức chế ngược bởi sản phẩm cuối HEME và bởi GLUCOSE (cơ sở truyền glucose điều trị cơn porphyria cấp); trong ngộ độc chì, thiếu heme thậm chí còn làm tăng phản xạ hoạt tính ALA synthase.\n- C SAI: urobilinogen phân và nước tiểu giảm mạnh hoặc mất hoàn toàn (phân bạc màu) chỉ đúng với vàng da SAU GAN (tắc mật hoàn toàn) khi mật không xuống được ruột; đồng thời vàng da sau gan có bilirubin liên hợp máu tăng mạnh và bilirubin niệu dương tính.",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 14 - Chuyển hóa Amino acid, Protein & Hemoglobin, trang 10–14): PHÁT HIỆN **3 LỖI SAI KIẾN THỨC CỰC KỲ NGUY HIỂM** (Arginase, Ngộ độc chì, Vàng da trước gan) cần đính chính tuyệt đối; đồng thời ghi nhận đủ 6 công thức cấu tạo acid amin vẽ rải rác ở trang 10–11 (**Val, Leu, Ile, His, Gln, Trp**).\n- LỖI SAI NGHIÊM TRỌNG #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Arginase tìm thấy chủ yếu tại não, thận' -> **SAI HOÀN TOÀN!** Arginase hoạt động chủ yếu tại **GAN** (gan là cơ quan duy nhất ở người có chu trình urea hoàn chỉnh; ngoài ra arginase gan người là homotrimer 3 tiểu đơn vị cần Mn2+, một số tài liệu cũ ghi 4 tiểu đơn vị).\n- LỖI SAI NGHIÊM TRỌNG #2 ĐÃ ĐÍNH CHÍNH: File ghi 'Chì ức chế enzyme ALA synthase trong tổng hợp heme' -> **SAI HOÀN TOÀN!** Chì (Pb2+) ức chế hai enzyme là **ALA dehydratase** và **Ferrochelatase** (không ức chế ALA synthase).\n- LỖI SAI NGHIÊM TRỌNG #3 ĐÃ ĐÍNH CHÍNH: File ghi 'Vàng da trước gan: Urobilinogen ở ruột tăng, ở máu và nước tiểu giảm' -> **SAI!** Trong vàng da trước gan (tan máu), bilirubin xuống ruột tăng mạnh tạo nhiều urobilinogen ở ruột -> tái hấp thu vào máu tăng -> **urobilinogen trong nước tiểu TĂNG** (không phải giảm).\n- CÁC ĐIỂM ĐÚNG: (1) 6 hình công thức acid amin vẽ chuẩn xác: **Valine (Val), Leucine (Leu), Isoleucine (Ile), Histidine (His — đệm sinh lý nhờ N3), Glutamine (Gln), Tryptophan (Trp — nhân thơm)**; (2) Protein hấp thụ cực đại ở 280 nm nhờ aa thơm (Trp, Tyr); (3) Cấu trúc protein bậc 1–4, liên kết peptide có ở mọi protein, bậc 2 nhờ liên kết H (xoắn α cách 4 aa), albumin là protein thuần, collagen/elastin là protein cấu trúc, protein không có chức năng chính là dự trữ năng lượng; (4) Hb trẻ 3 tháng còn nhiều HbF, 6 tháng HbA ưu thế, 1 tuổi như người lớn; (5) 8 aa thiết yếu (Met, Val, Thr, Ile, Phe, Trp, Leu, Lys), Leu thuần ketogenic; (6) Chu trình urea (ty thể + bào tương, 3 ATP/4 liên kết cao năng, 5 enzyme), aa tạo Succinyl-CoA (Ile, Met, Thr, Val), ALT chuyển nhóm amin từ Ala sang α-KG, khử amin oxy hóa Glu tạo α-KG; (7) Hemopexin vận chuyển heme tự do, albumin vận chuyển bilirubin tự do, sản phẩm đầu thoái hóa heme là biliverdin, stercobilin tạo màu phân, hoạt hóa aa ở bào tương, porphyria do thiếu enzyme tổng hợp hem."
     },
@@ -12474,15 +12786,17 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 669,
       "part": "Phần VIII",
       "topic": "Di truyền Phân tử & Biểu hiện Gen",
-      "q": "Câu 669 (Kiểm định MinhAnh • Mục 11). Kiểm định toàn bộ nội dung tóm tắt Lec 15 & 16 (Trang 14-15): (1) LỖI CẦN KIỂM ĐỊNH: File ghi 'Nucleic acid có mạch nhánh: tRNA' (thực chất tRNA là mạch đơn tự cuộn gập hình lá chẻ ba, không phải polymer phân nhánh hóa học — giải thích rõ theo giáo trình ĐHYHN!); (2) A, G là purin (không phải pyrimidine); (3) Nguyên liệu tổng hợp pyrimidine (carbamoyl phosphate, Asp, PRPP); DNA pol III tổng hợp mạch dẫn và đoạn Okazaki; RNA pol tổng hợp kéo dài RNA; (4) Thụ thể kết cặp G-protein (GPCR): họ thụ thể bề mặt lớn nhất, bất hoạt khi gắn GDP, hoạt động khi gắn GTP; Gs gồm tiểu đơn vị alpha, beta, gamma; Gα-GTP hoạt hóa adenylyl cyclase (AC).",
+      "q": "Câu 669 (Ôn tập trọng tâm Lec 15 & 16 • Nucleic acid & Tín hiệu tế bào). Theo giáo trình Hóa sinh và Sinh học tế bào ĐHYHN, phát biểu nào sau đây là ĐÚNG?",
       "options": [
-        "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 15 & 16 (NUCLEIC ACID & TÍN HIỆU TẾ BÀO):",
-        "B. [Câu hỏi tự luận / Bài tập tính toán hoặc Chuyên đề — Chọn A để xác nhận & xem giải thích chi tiết]"
+        "A. tRNA là loại nucleic acid tự nhiên có cấu trúc hóa học mạch phân nhánh cộng hóa trị nhờ các liên kết 2'–5' phosphodiester bền vững",
+        "B. tRNA là chuỗi đơn không phân nhánh cộng hóa trị tự cuộn gập nhờ liên kết hydro tạo hình lá chẻ ba; nguồn nitơ tạo carbamoyl phosphate trong tổng hợp pyrimidine (CPS-II) là glutamine; G-protein bất hoạt khi gắn GDP và hoạt động khi gắn GTP",
+        "C. Trong tổng hợp vòng pyrimidine, carbamoyl phosphate được tạo thành tại bào tương nhờ CPS-II sử dụng nguồn nitơ trực tiếp từ NH₄⁺ tự do giống chu trình urea",
+        "D. Thụ thể kết cặp G-protein (GPCR) hoạt động khi tiểu đơn vị Gα gắn GDP và bất hoạt khi Gα gắn GTP; phức hợp Gαs-GDP hoạt hóa adenylyl cyclase"
       ],
-      "correct_idx": 0,
-      "ans": "A. CHUẨN HÓA KIẾN THỨC TRỌNG TÂM ĐHYHN — LEC 15 & 16 (NUCLEIC ACID & TÍN HIỆU TẾ BÀO):\n1. Cấu trúc DNA & RNA: Đều là chuỗi polynucleotide không phân nhánh cộng hóa trị; DNA chứa đường 2'-deoxyribose (base A, G, C, T), RNA chứa đường ribose (base A, G, C, U). **A, G là purine** (nhân đôi); **C, T, U là pyrimidine** (nhân đơn). **tRNA** là phân tử RNA **mạch đơn** (~75 nucleotide) tự cuộn gập nhờ liên kết hydro nội phân tử tạo cấu trúc hình **lá chẻ ba (cloverleaf)** gồm đầu 3'-CCA gắn acid amin đặc hiệu và thùy tròn mang bộ ba đối mã (anticodon).\n2. Chuyển hóa Nucleic acid: Nguyên liệu tổng hợp vòng pyrimidine là **Carbamoyl phosphate** (tạo ở bào tương nhờ CPS-II từ **Glutamine**, CO2, 2 ATP), **Aspartate** và **PRPP** (gắn ribose-5-P tạo OMP). Trong nhân đôi DNA ở nhân sơ, **DNA polymerase III** tổng hợp mạch nhanh và các đoạn Okazaki (DNA pol I thay mồi, Ligase nối đoạn Okazaki); **RNA polymerase** xúc tác phiên mã tổng hợp và kéo dài RNA.\n3. Tín hiệu tế bào (GPCR): Thụ thể kết cặp G-protein (7 lần xuyên màng) là họ thụ thể bề mặt lớn nhất. G-protein gồm 3 tiểu đơn vị α, β, γ: **bất hoạt khi Gα gắn GDP**, **hoạt động khi Gα gắn GTP**. Phức hợp **Gαs-GTP** hoạt hóa **adenylyl cyclase (AC)** chuyển ATP -> cAMP -> hoạt hóa Protein kinase A (PKA).",
+      "correct_idx": 1,
+      "ans": "B. tRNA là chuỗi đơn không phân nhánh cộng hóa trị tự cuộn gập nhờ liên kết hydro tạo hình lá chẻ ba; nguồn nitơ tạo carbamoyl phosphate trong tổng hợp pyrimidine (CPS-II) là glutamine; G-protein bất hoạt khi gắn GDP và hoạt động khi gắn GTP",
       "hint": "Gợi ý: Về mặt hóa học, mạch chính của mọi phân tử RNA (kể cả tRNA) là một chuỗi đơn liên tục các ribonucleotide liên kết cộng hóa trị qua cầu nối 3'-5' phosphodiester, hoàn toàn khôn…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVề mặt hóa học, mạch chính của mọi phân tử RNA (kể cả tRNA) là một chuỗi đơn liên tục các ribonucleotide liên kết cộng hóa trị qua cầu nối 3'-5' phosphodiester, hoàn toàn không có mạch nhánh cộng hóa trị như glycogen hay amylopectin. Tuy nhiên, trong phân tử tRNA có các đoạn trình tự bổ sung ngắn tự bắt cặp theo nguyên tắc bổ sung (A–U, G–C) bằng liên kết hydro nội phân tử tạo ra các thân xoắn kép xen kẽ các thùy tròn không bắt cặp, nhìn trên mặt phẳng 2D giống hình lá chẻ ba có nhiều nhánh/thùy (cấu trúc 3D hình chữ L). Về sinh tổng hợp pyrimidine, khác với purine được lắp ráp từng nguyên tử lên khung PRPP ngay từ đầu, vòng pyrimidine được tổng hợp hoàn chỉnh trước thành acid orotic (từ carbamoyl phosphate của CPS-II dùng glutamine và aspartate) rồi mới gắn vào PRPP để tạo OMP. Trong truyền tin qua GPCR, khi phối tử (hormone/chất dẫn truyền) gắn vào thụ thể, thụ thể đóng vai trò yếu tố trao đổi guanine nucleotide (GEF) thúc đẩy Gα giải phóng GDP và gắn GTP, tách khỏi phức hợp Gβγ để đi hoạt hóa enzyme đích (adenylyl cyclase đối với Gs, hoặc phospholipase C đối với Gq).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n1. Vì sao ghi 'Nucleic acid có mạch nhánh: tRNA' bị sai? Nếu xét cấu trúc hóa học sơ cấp (liên kết cộng hóa trị), KHÔNG có nucleic acid tự nhiên nào phân nhánh (trừ dạng trung gian lariat tạm thời của intron trong quá trình splicing có liên kết 2'-5' phosphodiester). Phát biểu tRNA có cấu trúc 'nhánh/thùy' chỉ đúng khi mô tả **cấu trúc không gian bậc 2 hình lá chẻ ba** do cuộn gập bằng liên kết hydro nội phân tử; trong đề thi ĐHYHN cần chọn mô tả chuẩn: 'tRNA là polynucleotide ~75 nu cuộn xoắn ở một số đoạn theo NTBS tạo thùy tròn, 1 đầu tự do mang aa và 1 thùy mang bộ ba đối mã'.\n2. Bẫy CPS-I vs CPS-II: Nếu đề hỏi nguồn N của **carbamoyl phosphate trong chu trình urea** (CPS-I, ở ty thể) thì đáp án là **NH4+ tự do**; nhưng nếu hỏi nguồn N của **carbamoyl phosphate trong tổng hợp pyrimidine** (CPS-II, ở bào tương) thì đáp án là **Glutamine**.\n3. Bẫy chất truyền tin thứ 2 (Lec 16): Phospholipase C (qua Gq) thủy phân PIP2 tạo **DAG** (diacylglycerol — đề thi thử hay gõ nhầm thành DAP để làm phương án sai!) và **IP3** (kích thích giải phóng Ca2+ từ LNSC), gây ra hai nhánh đáp ứng phối hợp khác nhau (DAG hoạt hóa PKC, IP3 giải phóng Ca2+).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÁNH GIÁ CHUNG (Lec 15 & 16 - Nucleic acid & Tín hiệu tế bào, trang 14–15): PHÁT HIỆN 1 LỖI SAI KHÁI NIỆM HÓA HỌC (tRNA mạch nhánh) và 1 chi tiết chưa chính xác về nguồn N tổng hợp pyrimidine.\n- LỖI SAI #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Nucleic acid có mạch nhánh: tRNA' -> **SAI VỀ BẢN CHẤT HÓA HỌC!** Các nucleic acid tự nhiên đều là chuỗi polynucleotide **mạch thẳng không phân nhánh cộng hóa trị** (nối nhau bằng liên kết 3'-5' phosphodiester). **tRNA** thực chất là **mạch đơn** tự cuộn gập nhờ liên kết hydro nội phân tử giữa các cặp base bổ sung tạo cấu trúc không gian bậc 2 hình **lá chẻ ba (cloverleaf)** (và bậc 3 hình chữ L), không phải polymer phân nhánh cộng hóa trị.\n- LỖI CHI TIẾT #2 ĐÃ ĐÍNH CHÍNH: File ghi nguyên liệu tổng hợp pyrimidine gồm 'Carbamoyl phosphate (NH4+, CO2, ATP)' -> **CẦN ĐÍNH CHÍNH!** Carbamoyl phosphate dùng cho tổng hợp pyrimidine được xúc tác bởi **CPS-II ở bào tương**, sử dụng nguồn nitơ từ **Glutamine** (không phải NH4+ tự do như CPS-I ở ty thể trong chu trình urea!).\n- CÁC ĐIỂM ĐÚNG: (1) A, G là base purine (không phải pyrimidine); DNA chứa đường deoxyribose, RNA chứa đường ribose; (2) Tổng hợp pyrimidine cần carbamoyl phosphate, Aspartate, PRPP; (3) DNA polymerase III tổng hợp cả mạch dẫn (chuỗi nhanh) và các đoạn Okazaki ở sinh vật nhân sơ; RNA polymerase xúc tác tổng hợp, kéo dài chuỗi RNA; (4) Thụ thể kết cặp G-protein (GPCR) là họ thụ thể bề mặt lớn nhất, bất hoạt khi gắn GDP, hoạt động khi gắn GTP; protein Gs gồm 3 tiểu đơn vị α, β, γ, trong đó phức hợp Gαs-GTP hoạt hóa adenylyl cyclase (AC).\n\n📌 Ghi chú tài liệu gốc: Tài liệu tóm tắt kiến thức ôn tập (Minh Anh) — cần kiểm định toàn diện và đính chính các lỗi sai kiến thức.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN — LEC 15 & 16):\n• Mọi nucleic acid tự nhiên (DNA, mRNA, rRNA, tRNA) đều là chuỗi polynucleotide mạch thẳng không phân nhánh cộng hóa trị (liên kết 3'–5' phosphodiester). tRNA là mạch đơn (~75 nu) tự cuộn gập nhờ liên kết hydro nội phân tử tạo cấu trúc bậc 2 hình lá chẻ ba (cloverleaf) và bậc 3 hình chữ L.\n• Tổng hợp vòng pyrimidine dùng nguyên liệu carbamoyl phosphate (tạo ở bào tương nhờ CPS-II từ GLUTAMINE, CO₂ và 2 ATP), aspartate và PRPP.\n• GPCR là họ thụ thể bề mặt lớn nhất (7 lần xuyên màng); G-protein (α, β, γ) bất hoạt khi Gα gắn GDP và hoạt động khi Gα trao đổi GDP lấy GTP; Gαs-GTP hoạt hóa adenylyl cyclase (tạo cAMP → hoạt hóa PKA).\n⇒ Chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A SAI: về mặt liên kết hóa học sơ cấp, tRNA KHÔNG phân nhánh cộng hóa trị; hình lá chẻ ba chỉ là cấu trúc không gian bậc 2 nhờ bắt cặp bổ sung nội phân tử (liên kết 2'–5' phosphodiester chỉ gặp ở cấu trúc trung gian tạm thời hình thòng lọng lariat của intron khi cắt nối splicing).\n- C SAI: sử dụng nguồn nitơ trực tiếp từ NH₄⁺ tự do chỉ đúng với enzyme CPS-I nằm trong TY THỂ gan tham gia chu trình urea; còn CPS-II ở bào tương tổng hợp pyrimidine sử dụng nguồn nitơ từ GLUTAMINE.\n- D SAI: đảo ngược hoàn toàn trạng thái bật/tắt của G-protein! Phức hợp Gα-GDP là trạng thái nghỉ (bất hoạt), còn Gα-GTP mới là trạng thái hoạt động để kích thích đích (adenylyl cyclase với Gs hoặc phospholipase C với Gq).",
       "is_trap": true,
       "trap_note": "ĐÁNH GIÁ CHUNG (Lec 15 & 16 - Nucleic acid & Tín hiệu tế bào, trang 14–15): PHÁT HIỆN 1 LỖI SAI KHÁI NIỆM HÓA HỌC (tRNA mạch nhánh) và 1 chi tiết chưa chính xác về nguồn N tổng hợp pyrimidine.\n- LỖI SAI #1 ĐÃ ĐÍNH CHÍNH: File ghi 'Nucleic acid có mạch nhánh: tRNA' -> **SAI VỀ BẢN CHẤT HÓA HỌC!** Các nucleic acid tự nhiên đều là chuỗi polynucleotide **mạch thẳng không phân nhánh cộng hóa trị** (nối nhau bằng liên kết 3'-5' phosphodiester). **tRNA** thực chất là **mạch đơn** tự cuộn gập nhờ liên kết hydro nội phân tử giữa các cặp base bổ sung tạo cấu trúc không gian bậc 2 hình **lá chẻ ba (cloverleaf)** (và bậc 3 hình chữ L), không phải polymer phân nhánh cộng hóa trị.\n- LỖI CHI TIẾT #2 ĐÃ ĐÍNH CHÍNH: File ghi nguyên liệu tổng hợp pyrimidine gồm 'Carbamoyl phosphate (NH4+, CO2, ATP)' -> **CẦN ĐÍNH CHÍNH!** Carbamoyl phosphate dùng cho tổng hợp pyrimidine được xúc tác bởi **CPS-II ở bào tương**, sử dụng nguồn nitơ từ **Glutamine** (không phải NH4+ tự do như CPS-I ở ty thể trong chu trình urea!).\n- CÁC ĐIỂM ĐÚNG: (1) A, G là base purine (không phải pyrimidine); DNA chứa đường deoxyribose, RNA chứa đường ribose; (2) Tổng hợp pyrimidine cần carbamoyl phosphate, Aspartate, PRPP; (3) DNA polymerase III tổng hợp cả mạch dẫn (chuỗi nhanh) và các đoạn Okazaki ở sinh vật nhân sơ; RNA polymerase xúc tác tổng hợp, kéo dài chuỗi RNA; (4) Thụ thể kết cặp G-protein (GPCR) là họ thụ thể bề mặt lớn nhất, bất hoạt khi gắn GDP, hoạt động khi gắn GTP; protein Gs gồm 3 tiểu đơn vị α, β, γ, trong đó phức hợp Gαs-GTP hoạt hóa adenylyl cyclase (AC)."
     },
@@ -12650,11 +12964,11 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "options": [
         "A. Naphthol, lactic acid, morphine",
         "B. Alanine, pyridoxal, lactic acid",
-        "C. Naphthol, morphine, pyridoxal (Lưu ý: Pyridoxal và Naphthol có nhân thơm hoạt hóa, Morphine có nhân phenol).",
+        "C. Naphthol, morphine, pyridoxal.",
         "D. Alanine, morphine, pyridoxal."
       ],
       "correct_idx": 2,
-      "ans": "C. Naphthol, morphine, pyridoxal",
+      "ans": "C. Naphthol, morphine, pyridoxal.",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng ghép đôi với thuốc thử diazonium (Ar-N2+) tạo phẩm màu azo là phản ứng thế ái điện tử vào nhân thơm giàu mật độ electron (nhân thơm được hoạt hóa bởi nhóm đẩy điện tử mạnh như -OH phenol hoặc -NH2):\n- α-Naphthol: có nhóm -OH gắn trực tiếp vào vòng naphthalen (nhân thơm hoạt hóa mạnh), phản ứng dễ dàng ở vị trí para (C4) tạo phẩm màu azo đỏ/cam.\n- Morphine: có nhóm -OH phenol ở vị trí C3 trên vòng thơm, tham gia phản ứng ghép đôi diazo đặc trưng.\n- Pyridoxal (dạng vitamin B6): có nhóm -OH gắn trực tiếp vào nhân dị vòng thơm pyridin (3-hydroxypyridin), giúp nhân hoạt hóa và phản ứng với muối diazonium tạo hợp chất màu azo (ứng dụng định tính vitamin B6).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A, B, D đều sai vì chứa Alanine (α-amino acid mạch thẳng, không có vòng thơm) hoặc Lactic acid (α-hydroxy acid mạch thẳng, không có vòng thơm) nên không thể tham gia phản ứng ghép đôi tạo phẩm màu azo với muối diazonium.\n- Lưu ý: Alanine có thể phản ứng với acid nitrơ (HNO2) giải phóng khí N2, còn Lactic acid định tính bằng phản ứng tạo phức vàng với FeCl3 (thuốc thử Uffelmann).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nFile gốc có đính kèm ghi chú giải thích ngay trong phương án C; giữ nguyên nội dung câu hỏi và làm rõ bản chất hóa học.\nGhi chú tài liệu gốc: File gốc có ghi chú lưu ý ngay trong phương án C."
     },

@@ -872,17 +872,17 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 48,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 48 (Câu 47 - K117 - đợt 1). Xq của viêm quanh chóp cấp tính",
+      "q": "Câu 48 (Câu 47 - K117 - đợt 1). Đặc điểm hình ảnh X-quang của viêm quanh chóp cấp tính (giai đoạn đã hủy xương / áp xe quanh chóp cấp) so với viêm quanh chóp mạn tính là:",
       "options": [
-        "A. Có hình ảnh tổn thương lớn hơn các viêm quanh chóp khác",
-        "B. Ranh rới rõ với phần mô xung quanh, vùng mờ quanh chóp (Không có một chữ nào là thấu quang đâu nha)",
-        "C. Đặc điểm X-quang của Viêm quanh chóp không triệu chứng (U hạt quanh chóp hoặc Nang chân răng)",
-        "D. Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ"
+        "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng (có thể lan rộng khi có áp xe cấp)",
+        "B. Vùng tổn thương ranh giới RÕ nét, tròn đều với viền xương đặc cản quang bao quanh",
+        "C. Luôn có hình ảnh tiêu chân răng hình cắt cụt kèm dày cứng xương ổ răng lan tỏa",
+        "D. Hình ảnh cản quang đồng nhất bao quanh hoàn toàn chóp răng"
       ],
       "correct_idx": 0,
-      "ans": "A. Có hình ảnh tổn thương lớn hơn các viêm quanh chóp khác",
+      "ans": "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng (có thể lan rộng khi có áp xe cấp)",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: A. Có hình ảnh tổn thương lớn hơn các viêm quanh chóp khác.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Bệnh lý tủy và vùng quanh chóp (ĐHYHN):\n- Khi phân tích 2 lựa chọn trong câu hỏi này:\n  + Phương án B ('Ranh giới rõ với phần mô xung quanh') là đặc điểm X-quang kinh điển của tổn thương quanh chóp MẠN TÍNH (Viêm quanh chóp không triệu chứng: u hạt quanh chóp có hình tròn/bầu dục ranh giới rõ; nang chân răng có ranh giới rất rõ kèm viền xương đặc cản quang bao quanh), hoàn toàn SAI đối với viêm quanh chóp cấp tính.\n  + Do đó, phương án A là đáp án đúng của câu hỏi này (mô tả hình ảnh tổn thương áp xe quanh chóp cấp/đợt cấp lan rộng ra mô xương vùng chóp lớn hơn so với giai đoạn viêm quanh chóp khu trú ở dây chằng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Ranh giới rõ với phần mô xung quanh'): Sai vì trong viêm cấp tính, sự hủy xương diễn ra nhanh và lan tỏa nên ranh giới với xương lành xung quanh luôn MỜ (không rõ). Phương án B sẽ ĐÚNG khi hỏi về 'Đặc điểm X-quang của Viêm quanh chóp không triệu chứng (U hạt quanh chóp hoặc Nang chân răng)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gắn liền với câu 45. Trong câu 46 này, phương án B bị viết thành 'Ranh giới RÕ với phần mô xung quanh' (đây là đặc điểm của Viêm quanh chóp mạn / Nang chân răng / U hạt quanh chóp, nên B chắc chắn SAI đối với viêm cấp tính). Vì B sai hoàn toàn ở chữ 'Ranh giới rõ', nên đáp án đúng của câu 46 là A."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH RĂNG HÀM MẶT ĐHYHN):\nTrong viêm quanh chóp cấp tính, giai đoạn rất sớm X-quang có thể chỉ thấy giãn nhẹ dây chằng quanh chóp; khi quá trình viêm hủy xương tiến triển nhanh (áp xe quanh chóp cấp hoặc đợt cấp của viêm quanh chóp mạn), X-quang cho thấy vùng thấu quang quanh chóp có RANH GIỚI MỜ, KHÔNG RÕ RÀNG với mô xương lành xung quanh do sự hủy xương diễn ra cấp tính và lan tỏa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Vùng tổn thương ranh giới RÕ nét với viền xương đặc cản quang: Sai với viêm cấp tính. Đây là đặc điểm X-quang kinh điển của tổn thương quanh chóp MẠN TÍNH (viêm quanh chóp không triệu chứng: u hạt quanh chóp ranh giới rõ, nang chân răng có viền xương đặc cản quang bao quanh). Sẽ đúng nếu đề hỏi X-quang nang chân răng / u hạt quanh chóp.\n- C. Tiêu chân răng hình cắt cụt kèm dày cứng xương: Sai. Không phải dấu hiệu đặc trưng của viêm quanh chóp cấp tính.\n- D. Hình ảnh cản quang đồng nhất quanh chóp: Sai. Hình ảnh cản quang quanh chóp gặp trong viêm xương tụ đặc (condensing osteitis) do kích thích mạn tính mức độ nhẹ hoặc u xi-măng lành tính, không phải viêm quanh chóp cấp."
     },
     {
       "id": "q_49",
@@ -1469,15 +1469,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 82,
       "part": "Phần III",
       "topic": "Lec 6: Chấn thương hàm mặt",
-      "q": "Câu 82 (Câu 76 - K117 - đợt 1). Nguyên nhân gây nguy cơ liền xương kém",
+      "q": "Câu 82 (Câu 76 - K117 - đợt 1). Theo Giáo trình Răng Hàm Mặt ĐHYHN, 3 nhóm nguyên nhân chính gây nguy cơ liền xương kém trong gãy xương hàm bao gồm các yếu tố sau, NGOẠI TRỪ:",
       "options": [
-        "A. Nắn chỉnh kém, sai kỹ thuật",
-        "B. Vỡ vụn / Gãy phức tạp",
-        "C. Nhiễm trùng",
-        "D. Bệnh toàn thân → CHỌN ¾"
+        "A. Nắn chỉnh kém, sai kỹ thuật và cố định không vững",
+        "B. Gãy vỡ vụn / Gãy phức tạp",
+        "C. Nhiễm trùng tại ổ gãy",
+        "D. Bệnh toàn thân và suy dinh dưỡng"
       ],
-      "correct_idx": 0,
-      "ans": "Chọn 3 đáp án: a) Nắn chỉnh kém, sai kỹ thuật; c) Nhiễm trùng; d) Bệnh toàn thân (Loại trừ b)",
+      "correct_idx": 1,
+      "ans": "B. Gãy vỡ vụn / Gãy phức tạp",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: Chọn 3 đáp án: a) Nắn chỉnh kém, sai kỹ thuật; c) Nhiễm trùng; d) Bệnh toàn thân (Loại trừ b).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Chấn thương hàm mặt - Biến chứng chậm liền xương và khớp giả trong gãy xương hàm):\nBa nhóm nguyên nhân chính làm xương hàm liền xương kém (chậm liền xương, liền xương xấu hoặc tạo khớp giả) được liệt kê trực tiếp trong bài giảng gồm:\n1. Nguyên nhân do điều trị / kỹ thuật (a): Nắn chỉnh không đúng giải phẫu (hai đầu xương gãy không áp sát nhau hoặc có mô mềm/mảnh cơ chèn vào giữa khe gãy) và cố định xương không đủ vững chắc hoặc tháo cố định quá sớm.\n2. Nhiễm trùng tại ổ gãy (c): Do đường gãy thông vào khoang miệng qua dây chằng răng, do răng trên đường gãy bị hoại tử tủy/vỡ hoặc có dị vật/mảnh xương chết gây viêm xương tủy ổ gãy làm phá hủy can xương.\n3. Bệnh lý toàn thân và dinh dưỡng (d): Bệnh nhân già yếu, suy dinh dưỡng, thiếu protein/vitamin C/D/Calci, đái tháo đường, bệnh chuyển hóa xương, đang điều trị corticoid kéo dài hoặc xạ trị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Vỡ vụn / Gãy phức tạp'): Bị loại trừ khi đề yêu cầu chọn đúng 3 nhóm nguyên nhân chuẩn trong bài giảng (vì vùng hàm mặt có hệ thống mạch máu nuôi dưỡng rất phong phú, nếu gãy phức tạp/nhiều mảnh nhưng được nắn chỉnh đúng kỹ thuật, giữ màng xương, cố định vững chắc bằng nẹp vít và kiểm soát nhiễm trùng tốt thì xương vẫn liền tốt).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc: 'Nguyên nhân gây nguy cơ liền xương kém: a) Nắn chỉnh kém, sai kỹ thuật; b) Vỡ vụn / Gãy phức tạp; c) Nhiễm trùng; d) Bệnh toàn thân -> CHỌN 3/4'. HIỆU ĐÍNH: Trong cột raw_answer ghi 'B' (ý của người ghi note là LOẠI TRỪ B, vì trong note ghi rõ 3 nguyên nhân trong SGK là: 1. Nắn chỉnh + cố định không đầy đủ [a]; 2. Nhiễm trùng [c]; 3. Bệnh toàn thân [d]). ĐÃ SỬA: Ghi rõ 3 đáp án cần chọn là a, c, d (loại trừ b)."
     },
@@ -1571,16 +1571,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 88,
       "part": "Phần III",
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
-      "q": "Câu 88 (Câu 82 - K117 - đợt 1). Các đường gây viêm nhiễm hàm mặt",
+      "q": "Câu 88 (Câu 82 - K117 - đợt 1). Theo Giáo trình Răng Hàm Mặt ĐHYHN, 3 con đường lan truyền chính gây viêm nhiễm phần mềm vùng hàm mặt gồm những đường nào sau đây?\n(1) Đường từ xương và màng xương\n(2) Đường từ da và niêm mạc\n(3) Đường bạch mạch và tĩnh mạch\n(4) Đường trực tiếp\n(5) Đường gián tiếp",
       "options": [
-        "A. Đường từ xương và màng xương",
-        "B. Đường từ da và niêm mạc",
-        "C. Đường bạch mạch và tĩnh mạch",
-        "D. Đường trực tiếp",
-        "E. Đường gián tiếp → CHỌN 3/6"
+        "A. (1), (3) và (4)",
+        "B. (1), (2) và (3)",
+        "C. (2), (4) và (5)",
+        "D. (1), (4) và (5)"
       ],
       "correct_idx": 0,
-      "ans": "A. Đường từ xương và màng xương; C. Đường bạch mạch và tĩnh mạch; D. Đường trực tiếp (Chọn A, C, D)",
+      "ans": "A. (1), (3) và (4)",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: A. Đường từ xương và màng xương; C. Đường bạch mạch và tĩnh mạch; D. Đường trực tiếp (Chọn A, C, D).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - Cơ chế bệnh sinh và đường lan truyền):\nVi khuẩn từ ổ nhiễm khuẩn nguyên phát (răng, nha chu, niêm mạc, chấn thương) xâm nhập và lan truyền gây viêm nhiễm phần mềm vùng hàm mặt qua 3 con đường giải phẫu chính:\n1. Đường qua xương và màng xương (A - hay gặp nhất): Nhiễm khuẩn từ ống tủy răng chết đi qua lỗ chóp răng gây viêm quanh chóp cấp -> mủ phá hủy vỏ xương ổ răng (mặt ngoài hoặc mặt trong tùy vị trí chóp răng so với đường bám cơ) -> bóc tách màng xương (áp xe dưới màng xương) -> phá thủng màng xương lan vào mô liên kết phần mềm quanh hàm.\n2. Đường bạch mạch và tĩnh mạch (C): Vi khuẩn theo đường bạch huyết gây viêm hạch cấp/áp xe hóa hạch dưới hàm, dưới cằm, cảnh; hoặc theo hệ tĩnh mạch mặt (không có van) gây viêm tắc tĩnh mạch mặt, viêm tắc tĩnh mạch xoang hang và nhiễm khuẩn huyết.\n3. Đường trực tiếp (D): Vi khuẩn xâm nhập trực tiếp vào các khoang giải phẫu qua vết thương chấn thương xuyên thủng, gãy xương hàm hở, hoặc do kim gây tê vùng (ví dụ gây tê gai Spix không đảm bảo vô khuẩn đưa trực tiếp vi khuẩn vào khoang chân bướm hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Đường từ da và niêm mạc') và E ('Đường gián tiếp'): Không phải là tên của 3 con đường lan truyền chuẩn được đóng khung trong bài giảng Viêm nhiễm vùng hàm mặt ĐHYHN (riêng 'Trực tiếp, Gián tiếp, Mạch máu - bạch huyết' là đáp án của câu 43 về đường vào của vi khuẩn trong viêm quanh chóp răng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi về các đường lan truyền gây viêm nhiễm vùng hàm mặt (chọn 3 đáp án đúng). Không cần sửa đề, giữ nguyên đáp án A, C, D."
     },
@@ -1748,15 +1747,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 98,
       "part": "Phần III",
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
-      "q": "Câu 98 (Câu 92 - K117 - đợt 1). Triệu chứng của áp xe di trú tiền đình dưới",
+      "q": "Câu 98 (Câu 92 - K117 - đợt 1). Ba triệu chứng kinh điển xác lập chẩn đoán áp xe di trú tiền đình hàm dưới (áp xe Bouisson) bao gồm các dấu hiệu sau, NGOẠI TRỪ:",
       "options": [
-        "A. Má sưng đỏ,",
-        "B. Khít hàm dữ dội,",
-        "C. Rãnh tiền đình đầy,",
-        "D. Mủ dưới lợi trùm răng không → CHỌN ¾"
+        "A. Má sưng đỏ lan tỏa",
+        "B. Khít hàm dữ dội",
+        "C. Rãnh tiền đình hàm dưới (vùng răng 4–6) đầy phồng",
+        "D. Ấn có mủ chảy ra dưới lợi trùm răng khôn hàm dưới"
       ],
-      "correct_idx": 1,
-      "ans": "b) Khít hàm dữ dội; c) Rãnh tiền đình đầy; d) Mủ dưới lợi trùm răng khôn (Chọn b, c, d)",
+      "correct_idx": 0,
+      "ans": "A. Má sưng đỏ lan tỏa",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: b) Khít hàm dữ dội; c) Rãnh tiền đình đầy; d) Mủ dưới lợi trùm răng khôn (Chọn b, c, d).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\nBa triệu chứng kinh điển xác lập chẩn đoán Áp xe di trú tiền đình hàm dưới (Áp xe Bouisson) là:\n- (b) Khít hàm dữ dội (do nhiễm trùng khởi phát từ vùng răng khôn hàm dưới kích thích các cơ nâng hàm).\n- (c) Rãnh tiền đình hàm dưới (vùng răng 4, 5, 6) đầy phồng, niêm mạc căng đỏ, sờ có ổ mủ.\n- (d) Có mủ chảy ra từ dưới lợi trùm răng khôn (răng số 8 hàm dưới) khi ấn vào vùng răng nguyên nhân hoặc ấn vào ổ áp xe tiền đình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Má sưng đỏ'): Bị loại trừ khi chọn 3/4 triệu chứng đặc trưng vì trong áp xe di trú tiền đình, mủ đi dọc phía trên bó cơ mút để tụ lại dưới niêm mạc rãnh tiền đình trong miệng, chứ không tụ mủ ở tổ chức mỡ dưới da má như trong 'Áp xe vùng má'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc (seq_id 91 / STT 92.0): 'Triệu chứng của áp xe di trú tiền đình dưới: a) Má sưng đỏ; b) Khít hàm dữ dội; c) Rãnh tiền đình đầy; d) Mủ dưới lợi trùm răng khôn -> CHỌN 3/4'. Không cần sửa đề, giữ nguyên đáp án b, c, d hoàn toàn thống nhất với phân tích ở câu 89 và 90."
     },

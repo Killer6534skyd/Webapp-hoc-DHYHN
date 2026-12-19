@@ -1312,12 +1312,12 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "q": "Câu 68 (Case 1 K vú T2N1M0 - Câu 2/2 - tr.3, tr.23, tr.26, tr.31). Bệnh nhân nữ 51 tuổi (K vú T2N1M0) nêu trên sau khi điều trị hóa chất phác đồ TC được 2 chu kỳ thì xuất hiện biến chứng hạ bạch cầu hạt mức độ nặng (độ 4). Bác sĩ điều trị xử trí và thêm chỉ định dùng thuốc kích thích tăng bạch cầu (G-CSF) dự phòng từ chu kỳ thứ 3 trở đi. Việc làm này thể hiện nguyên tắc nào trong điều trị ung thư?",
       "options": [
         "A. Lập kế hoạch xạ trị",
-        "B. Theo dõi, xử trí kịp thời tác dụng không mong muốn và bổ sung kế hoạch điều trị (Lưu ý cách chọn theo 2 bản đề: ở tr.3 & tr.26 chọn 'Bổ sung kế hoạch điều trị' dựa theo mục 4 trang 3 PDF; ở tr.23 & tr.31 chọn 'Theo dõi, bổ sung, dự phòng biến chứng điều trị')",
+        "B. Theo dõi, xử trí kịp thời tác dụng không mong muốn và bổ sung kế hoạch điều trị",
         "C. Xác định mục tiêu điều trị ban đầu",
         "D. Chẩn đoán giai đoạn bệnh"
       ],
       "correct_idx": 1,
-      "ans": "B. Theo dõi và xử trí kịp thời tác dụng không mong muốn / Bổ sung kế hoạch điều trị (Lưu ý phân tích cả 2 phương án B và C trong đề gốc)",
+      "ans": "B. Theo dõi, xử trí kịp thời tác dụng không mong muốn và bổ sung kế hoạch điều trị",
       "hint": "Gợi ý: Xem đoạn trích Giáo trình ĐHYHN ở trang 3 PDF ('4. Bổ sung kế hoạch điều trị: Trong quá trình thực hiện, nếu thấy trong kế hoạch có những điểm chưa phù hợp hoặc bệnh có diễn biến bất thường thì phải bổ sung vào kế hoạch điều trị') kết hợp với nguyên tắc 'Theo dõi và xử trí kịp thời tác dụng không mong muốn'.",
       "exp": "Phân tích chi tiết để bạn làm chủ câu hỏi này trong mọi ca thi: (1) Nếu trong câu hỏi phương án B ghi đầy đủ là 'Theo dõi, bổ sung, dự phòng biến chứng điều trị' (như đề tr.23 Câu 27 và tr.31 Câu 24) thì chọn ngay đáp án này; (2) Nếu đề tách riêng thành 2 ý 'B. Theo dõi và xử trí kịp thời tác dụng không mong muốn của điều trị' và 'C. Bổ sung kế hoạch điều trị' (như đề tr.3 và tr.26): việc bác sĩ điều chỉnh phác đồ bằng cách THÊM chỉ định thuốc dự phòng G-CSF vào kế hoạch của các chu kỳ tiếp theo (từ chu kỳ 3) sau khi thấy diễn biến bất thường ở chu kỳ 2 được dẫn chiếu tới mục '4. Bổ sung kế hoạch điều trị' (ảnh chụp giáo trình đính kèm ngay trang 3 PDF), trong khi ở bản K117 tr.31 Câu 24 lại chọn 'B. Theo dõi và xử trí kịp thời tác dụng không mong muốn của điều trị'. Hiểu rõ bản chất cả hai sẽ giúp bạn đối chiếu chính xác với bộ phương án trên màn hình thi.",
       "ref_label": "Quyết định 3128/QĐ-BYT năm 2020 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư vú)",
@@ -1505,13 +1505,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
       "q": "Câu 78 (Case K cổ tử cung 27 tuổi chưa có con - Câu 1/4 - K117 tr.33 Câu 36). Bệnh nhân nữ tên H, 27 tuổi, lấy chồng được 1 năm, chưa có con, vào viện vì ra dịch âm đạo vàng, mùi hôi. Khám phụ khoa: âm đạo mềm nhẵn, cổ tử cung không có tổn thương u sùi đại thể. Xét nghiệm HPV dương tính týp 31 (nguy cơ cao), xét nghiệm tế bào học cổ tử cung (Pap test) có kết quả biến đổi tế bào vảy không điển hình chưa rõ ý nghĩa (ASCUS). Hướng xử trí tiếp theo trong tình huống bệnh án này (để có chẩn đoán mô bệnh học ở câu tiếp theo) là:",
       "options": [
-        "A. Soi cổ tử cung và Sinh thiết cổ tử cung tại vùng nghi ngờ (Lưu ý: Nếu đề không có bước sinh thiết hoặc chỉ hỏi theo dõi nhiễm HPV ở BN trẻ chưa có tổn thương như tr.17–18 thì chọn Theo dõi tái khám sau 3–6 tháng)",
+        "A. Soi cổ tử cung và sinh thiết cổ tử cung tại vùng nghi ngờ",
         "B. Cắt tử cung toàn bộ giữ hai buồng trứng ngay lập tức",
         "C. Cho thuốc kháng virus đặc hiệu diệt sạch HPV sau đó tái khám",
         "D. Xạ trị áp sát cổ tử cung"
       ],
       "correct_idx": 0,
-      "ans": "A. Sinh thiết cổ tử cung (qua soi cổ tử cung) — Lưu ý: Theo phác đồ Bộ Y tế (QĐ 2402/QĐ-BYT) và ASCCP, bộ đôi Co-testing có 'ASCUS + HPV nguy cơ cao dương tính (týp 31)' có chỉ định Soi cổ tử cung và Sinh thiết",
+      "ans": "A. Soi cổ tử cung và sinh thiết cổ tử cung tại vùng nghi ngờ",
       "hint": "Gợi ý: Nhìn câu 37 ngay bên dưới trong đề K117 trang 33: '37. BN được sinh thiết, kết quả HSIL' — điều đó khẳng định 100% đáp án của câu 36 trong chùm bệnh án này là 'B. Sinh thiết'!",
       "exp": "Theo Hướng dẫn dự phòng và kiểm soát Ung thư cổ tử cung của Bộ Y tế (Quyết định 2402/QĐ-BYT) và Hiệp hội Soi cổ tử cung Hoa Kỳ (ASCCP): Khi xét nghiệm tế bào học là ASCUS đi kèm với xét nghiệm HPV nguy cơ cao dương tính (như HPV týp 31), nguy cơ tiềm ẩn tổn thương nội biểu mô độ cao (CIN 2+) tăng lên rõ rệt, do đó chỉ định tiếp theo là SOI CỔ TỬ CUNG và SINH THIẾT tổn thương nghi ngờ để chẩn đoán mô bệnh học (hoàn toàn khớp với dữ kiện dẫn sang Câu 37: 'BN được sinh thiết, kết quả HSIL').",
       "ref_label": "Quyết định 2402/QĐ-BYT & Giáo trình Ung thư học Đại học Y Hà Nội",
@@ -1545,13 +1545,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
       "q": "Câu 80 (Case K cổ tử cung 27 tuổi chưa có con - Câu 3/4 - tr.14 & K117 tr.33 Câu 38). Kết quả giải phẫu bệnh mảnh bệnh phẩm khoét chóp cổ tử cung của bệnh nhân H (27 tuổi, chưa có con): Ung thư biểu mô vảy xâm nhập dưới màng đáy mô đệm sâu 2 mm (≤ 3 mm, tức giai đoạn vi xâm nhập FIGO IA1), diện cắt chóp âm tính (-), không xâm lấn khoang mạch - bạch huyết, không hạch, không xâm lấn parametrium. Hướng xử trí tiếp theo cho bệnh nhân là:",
       "options": [
-        "A. Cho bệnh nhân ra viện theo dõi định kỳ, hẹn tái khám sau 3 tháng (vì khoét chóp diện cắt âm tính đã đủ điều trị triệt căn bảo tồn sinh sản cho giai đoạn IA1)",
+        "A. Cho bệnh nhân ra viện theo dõi định kỳ, hẹn tái khám sau 3 tháng",
         "B. Phẫu thuật cắt tử cung toàn bộ + vét hạch chậu ngay",
         "C. Phẫu thuật cắt cổ tử cung tận gốc + vét hạch chậu",
         "D. Hóa xạ trị đồng thời vùng tiểu khung"
       ],
       "correct_idx": 0,
-      "ans": "A. Theo dõi, tái khám định kỳ sau 3 tháng",
+      "ans": "A. Cho bệnh nhân ra viện theo dõi định kỳ, hẹn tái khám sau 3 tháng",
       "hint": "Gợi ý: Ung thư cổ tử cung xâm nhập mô đệm sâu 2 mm (≤ 3 mm) thuộc giai đoạn vi xâm nhập FIGO IA1 (nguy cơ di căn hạch < 1%). Khi đã khoét chóp có diện cắt âm tính (-) ở phụ nữ trẻ chưa có con, không cần mổ thêm mà chỉ theo dõi định kỳ 3 tháng/lần.",
       "exp": "Theo Phân độ FIGO 2018 và Phác đồ điều trị Ung thư cổ tử cung của Bộ Y tế / NCCN: Khối u xâm nhập mô đệm sâu 2 mm (≤ 3 mm) được xếp vào giai đoạn vi xâm nhập IA1. Ở giai đoạn IA1 không có xâm nhập mạch - bạch huyết (LVSI âm tính) và bệnh nhân trẻ tuổi (27 tuổi) mong muốn bảo tồn khả năng sinh sản: nếu mảnh KHOÉT CHÓP CỔ TỬ CUNG đã đạt diện cắt âm tính (-), thì chính thủ thuật khoét chóp đó đã là điều trị triệt căn đầy đủ! Bệnh nhân không cần cắt tử cung và không cần vét hạch chậu, chỉ cần theo dõi chặt chẽ định kỳ (tái khám, làm Pap/HPV định kỳ từ 3–6 tháng).",
       "ref_label": "Quyết định 2402/QĐ-BYT & Giáo trình Ung thư học Đại học Y Hà Nội",
@@ -1605,15 +1605,15 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "num": 83,
       "part": "Phần IV",
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
-      "q": "Câu 83 (Case K cổ tử cung phụ nữ mãn kinh - Câu 2/3 - tr.12 Câu 33.2). Trên bệnh nhân nữ nêu trên, kết quả khám và sinh thiết phát hiện tổn thương Carcinoma cổ tử cung giai đoạn vi xâm nhập rất nhỏ (kích thước / độ sâu xâm lấn 0,3 cm = 3 mm, tức giai đoạn IA1). Trong 2 lựa chọn dưới đây của đề thi (Khoét chóp vs Cắt tử cung toàn bộ), phương án được chọn là:",
+      "q": "Câu 83 (Case K cổ tử cung phụ nữ mãn kinh - Câu 2/3 - tr.12 Câu 33.2). Trên bệnh nhân nữ nêu trên, kết quả khám và sinh thiết phát hiện tổn thương carcinoma cổ tử cung giai đoạn vi xâm nhập (độ sâu xâm lấn 0,3 cm = 3 mm, giai đoạn IA1). Hướng xử trí bước đầu phù hợp nhất là:",
       "options": [
-        "A. Khoét chóp cổ tử cung (để chẩn đoán đánh giá toàn bộ độ sâu xâm lấn và diện cắt, đồng thời điều trị nếu diện cắt âm tính; lưu ý ở phụ nữ đã mãn kinh không còn nhu cầu sinh con, sau khoét chóp xác định IA1 có thể cắt tử cung toàn bộ đơn giản nhóm A)",
+        "A. Khoét chóp cổ tử cung để đánh giá toàn bộ độ sâu xâm lấn, diện cắt và điều trị (có thể cân nhắc cắt tử cung đơn giản nhóm A ở phụ nữ đã mãn kinh)",
         "B. Phẫu thuật cắt tử cung tận gốc Wertheim-Meigs kèm vét hạch chậu và xạ trị tiểu khung",
         "C. Hóa xạ trị đồng thời triệt căn",
         "D. Hóa chất toàn thân đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Khoét chóp cổ tử cung (theo đáp án khoanh tại trang 12 Câu 33.2; hoặc Cắt tử cung toàn bộ đơn giản nếu đã khoét chóp chẩn đoán xác định IA1 ở người mãn kinh)",
+      "ans": "A. Khoét chóp cổ tử cung để đánh giá toàn bộ độ sâu xâm lấn, diện cắt và điều trị (có thể cân nhắc cắt tử cung đơn giản nhóm A ở phụ nữ đã mãn kinh)",
       "hint": "Gợi ý: Với tổn thương vi xâm nhập ≤ 3 mm (0,3 cm - giai đoạn IA1), bước bắt buộc để chẩn đoán xác định chính xác độ sâu xâm lấn là Khoét chóp cổ tử cung.",
       "exp": "Theo hướng dẫn của Bộ Y tế và FIGO: Chẩn đoán giai đoạn vi xâm nhập IA1 (xâm lấn mô đệm ≤ 3 mm = 0,3 cm) bắt buộc phải dựa trên mảnh bệnh phẩm KHOÉT CHÓP CỔ TỬ CUNG. Nếu diện cắt chóp âm tính và không xâm lấn mạch bạch huyết, khoét chóp cổ tử cung đã đạt hiệu quả điều trị khỏi (hoặc ở phụ nữ đã mãn kinh không còn nhu cầu sinh sản có thể thực hiện cắt tử cung hoàn toàn đơn giản ngoài cân - Extrafascial hysterectomy mà không cần vét hạch chậu).",
       "ref_label": "Quyết định 2402/QĐ-BYT & Giáo trình Ung thư học Đại học Y Hà Nội",
@@ -2916,13 +2916,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Dự phòng, Sàng lọc & Chẩn đoán Ung thư",
       "q": "Câu 151 (Đề cương S3.7 - Câu 6.8a & 6.8b). Theo quy trình theo dõi định kỳ sau điều trị triệt căn trong Giáo trình Ung thư học ĐHYHN (Handout Tập 1 tr.62): Một bệnh nhân nữ chẩn đoán Ung thư vú pT2N0M0 đã hoàn tất điều trị và theo dõi 2 năm đầu ổn định (không tái phát). Bước sang năm thứ 3 (từ năm thứ 3 đến hết năm thứ 5), lịch hẹn khám lại định kỳ cho bệnh nhân này là bao lâu một lần?",
       "options": [
-        "A. Khám định kỳ mỗi 6 tháng / lần (Lưu ý quy tắc 3 mốc: 2 năm đầu khám mỗi 2–3 tháng/lần; từ năm thứ 3 đến năm thứ 5 khám mỗi 6 tháng/lần; từ sau 5 năm khám mỗi 1 năm/lần)",
+        "A. Khám định kỳ mỗi 6 tháng / lần",
         "B. Khám định kỳ mỗi 1 tuần / lần",
         "C. Khám định kỳ mỗi 5 năm / lần",
         "D. Không cần khám lại nữa vì sau 2 năm đã khỏi bệnh hoàn toàn"
       ],
       "correct_idx": 0,
-      "ans": "A. 6 tháng / lần (trong giai đoạn từ năm thứ 3 đến năm thứ 5 sau điều trị)",
+      "ans": "A. Khám định kỳ mỗi 6 tháng / lần",
       "hint": "Gợi ý: Nhớ mốc thời gian theo dõi sau điều trị ung thư trong Handout S3.7 Tập 1 tr.62: (1) Trong 2–3 năm đầu (nguy cơ tái phát cao nhất): khám 2–3 tháng/lần; (2) Từ năm thứ 3 đến hết năm thứ 5: khám 6 tháng/lần; (3) Sau 5 năm: khám 1 năm/lần.",
       "exp": "Theo Handout S3.7 Tập 1 ĐHYHN (Mục Theo dõi sau điều trị, tr.62): Khoảng 80–85% các trường hợp tái phát ung thư xảy ra trong vòng 2–3 năm đầu sau điều trị triệt căn. Do đó phác đồ lịch tái khám chuẩn được chia theo 3 giai đoạn:\n• Trong 2 năm đầu (hoặc 3 năm đầu): Tái khám dày mỗi 2 – 3 tháng / lần.\n• Từ năm thứ 3 đến hết năm thứ 5 (như tình huống bệnh nhân K vú pT2N0M0 đã theo dõi ổn định hết 2 năm đầu): Giãn khoảng cách tái khám thành MỖI 6 THÁNG / LẦN.\n• Sau 5 năm không tái phát (được coi là khỏi bệnh về mặt lâm sàng): Duy trì khám kiểm tra định kỳ MỖI 1 NĂM / LẦN để phát hiện tái phát muộn hoặc ung thư nguyên phát thứ hai.",
       "ref_label": "Giáo trình Ung thư học Đại học Y Hà Nội (Handout Module S3.7 Tập 1 & Tập 2) & Hướng dẫn Bộ Y tế"
@@ -3178,13 +3178,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Chăm sóc Giảm nhẹ & Điều trị Đau",
       "q": "Câu 165 (Đề cương S3.7 - Câu 10.6f & Câu 11.4 - Case Morphin Câu 2/2). Khi chỉ định điều trị đau kéo dài bằng Morphin (hoặc các thuốc Opioid khác) cho bệnh nhân ung thư, tác dụng không mong muốn nào sau đây PHỔ BIẾN NHẤT, KHÔNG CÓ HIỆN TƯỢNG DUNG NẠP theo thời gian nên bắt buộc bác sĩ phải kê đơn thuốc dự phòng song song ngay từ ngày đầu tiên, và phác đồ thuốc nhuận tràng dự phòng chuẩn là gì?",
       "options": [
-        "A. TÁO BÓN là tác dụng phụ cần lưu tâm dự phòng nhất (vì không tự hết khi dùng Morphin lâu dài); dự phòng và điều trị bằng thuốc nhuận tràng kích thích nhu động ruột (như Senna, Bisacodyl) kết hợp thuốc nhuận tràng thẩm thấu/làm mềm phân (như Lactulose, Sorbitol) — tránh dùng chất tạo khối phân (bulk-forming)",
+        "A. Táo bón; dự phòng bằng thuốc nhuận tràng kích thích nhu động ruột (Senna, Bisacodyl) ± nhuận tràng thẩm thấu/làm mềm phân (Lactulose, Sorbitol)",
         "B. Suy hô hấp là tác dụng phụ phổ biến nhất ở mọi liều uống thông thường",
         "C. Tiêu chảy phân nước cấp tính là tác dụng phụ thường gặp nhất của Morphin",
         "D. Rụng tóc và suy tủy xương là tác dụng phụ đặc hiệu của Morphin"
       ],
       "correct_idx": 0,
-      "ans": "A. Táo bón (cần kê đơn thuốc nhuận tràng kích thích nhu động ruột như Bisacodyl/Senna ± nhuận tràng thẩm thấu Lactulose/Sorbitol dự phòng ngay khi bắt đầu dùng Morphin)",
+      "ans": "A. Táo bón; dự phòng bằng thuốc nhuận tràng kích thích nhu động ruột (Senna, Bisacodyl) ± nhuận tràng thẩm thấu/làm mềm phân (Lactulose, Sorbitol)",
       "hint": "Gợi ý: Các tác dụng phụ khác của Morphin như buồn ngủ/ngủ gà và buồn nôn thường giảm dần và tự hết sau 3–7 ngày nhờ hiện tượng dung nạp (tolerance); RIÊNG TÁO BÓN (do Morphin gắn thụ thể μ tại đám rối thần kinh ruột làm giảm nhu động và tăng tái hấp thu nước) KHÔNG BAO GIỜ có hiện tượng dung nạp!",
       "exp": "Theo Handout S3.7 Tập 2 (tr.26 & Bài Chăm sóc giảm nhẹ các triệu chứng khác, tr.33) và Quyết định 183/QĐ-BYT:\n1. Trong các tác dụng phụ của Morphin (táo bón, buồn nôn/nôn, ngủ gà, khô miệng, ngứa, bí tiểu, ức chế hô hấp), TÁO BÓN là tác dụng phụ phổ biến nhất (gặp ở > 90% bệnh nhân) và là tác dụng phụ DUY NHẤT không có hiện tượng dung nạp trong suốt quá trình dùng Opioid. Do đó nguyên tắc bắt buộc: 'Bàn tay kê đơn Opioid phải đồng thời kê đơn thuốc nhuận tràng' (trừ khi bệnh nhân đang tiêu chảy hoặc có tắc ruột cơ học).\n2. Thuốc lựa chọn để dự phòng và điều trị táo bón do Opioid (Câu 11.4): Dùng nhóm nhuận tràng KÍCH THÍCH NHU ĐỘNG RUỘT (Bisacodyl, Senna) đơn thuần hoặc phối hợp với nhóm nhuận tràng THẨM THẤU (Lactulose, Sorbitol, Polyethylene glycol - PEG). Lưu ý: Không dùng nhóm nhuận tràng tạo khối/chất xơ (Psyllium, Methylcellulose) cho bệnh nhân ung thư suy kiệt uống ít nước vì dễ gây kết sỏi phân làm tắc ruột!",
       "ref_label": "Giáo trình Ung thư học Đại học Y Hà Nội (Handout Module S3.7 Tập 1 & Tập 2) & Hướng dẫn Bộ Y tế",
@@ -3492,13 +3492,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
       "q": "Câu 181 (Đề cương S3.7 - Câu 14.1b - Bẫy 6 - Case Đếm YTNC K cổ tử cung Câu 2/2). [Biến thể 2 - Đề Review S3.7] Cũng câu hỏi đếm trong danh sách 10 yếu tố, nhưng đề thay yếu tố 'Sinh con đầu lòng muộn' bằng yếu tố 'Đời sống kinh tế thấp, vệ sinh sinh dục kém', tức là 10 yếu tố gồm: (1) QHTD sớm; (2) QHTD nhiều bạn tình; (3) Đời sống thấp, vệ sinh kém; (4) Sinh đẻ nhiều lần; (5) Có kinh sớm; (6) Mãn kinh muộn; (7) Nhiễm HPV; (8) Mắc STDs; (9) Suy giảm miễn dịch; (10) Hút thuốc lá. Khi đó có bao nhiêu yếu tố nguy cơ của Ung thư cổ tử cung?",
       "options": [
-        "A. 8 yếu tố (Vì trong danh sách chỉ còn 2 yếu tố của K vú là 'Có kinh sớm' và 'Mãn kinh muộn' → 10 - 2 = 8 yếu tố!)",
+        "A. 8 yếu tố",
         "B. 7 yếu tố",
         "C. 5 yếu tố",
         "D. 10 yếu tố"
       ],
       "correct_idx": 0,
-      "ans": "A. 8 yếu tố (Lấy 10 trừ đi 2 yếu tố của K vú là 'Có kinh sớm' và 'Mãn kinh muộn' = 8 yếu tố)",
+      "ans": "A. 8 yếu tố",
       "hint": "Gợi ý: Đây chính là lý do tại sao trong các bản review sinh viên cãi nhau giữa đáp án 7 và 8! Thực chất cả hai đều đúng tùy theo đề của ca thi đó cài 3 yếu tố K vú (10 - 3 = 7) hay chỉ cài 2 yếu tố K vú (10 - 2 = 8).",
       "exp": "Theo Bẫy 6 Đề cương S3.7: Trong ngân hàng câu hỏi của Bộ môn có 2 biến thể danh sách 10 yếu tố:\n• Nếu danh sách có 3 yếu tố của K vú (Có kinh sớm + Mãn kinh muộn + Sinh con đầu lòng muộn) → Chọn 7.\n• Nếu danh sách chỉ có 2 yếu tố của K vú (Có kinh sớm + Mãn kinh muộn) và yếu tố còn lại là 'Đời sống kinh tế thấp, vệ sinh bộ phận sinh dục kém' (vốn là yếu tố nguy cơ đúng của K cổ tử cung trong Handout S3.7 Tập 2 tr.56) → Lấy 10 - 2 = Chọn 8!\nNhờ quy tắc loại trừ các yếu tố của K vú này, bạn sẽ luôn khoanh đúng 100% dù gặp bất kỳ biến thể nào trong phòng thi.",
       "ref_label": "Quyết định 2402/QĐ-BYT & Giáo trình Ung thư học Đại học Y Hà Nội",
@@ -3691,13 +3691,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Dự phòng, Sàng lọc & Chẩn đoán Ung thư",
       "q": "Câu 191 (Đề cương S3.7 - Câu 15.4a & 15.4b). Khi nói về triệu chứng lâm sàng, phân loại Lauren và cận lâm sàng của Ung thư dạ dày theo Giáo trình Ung thư học ĐHYHN, nhận định nào sau đây là ĐÚNG?",
       "options": [
-        "A. Xuất huyết tiêu hóa trong K dạ dày thường biểu hiện bằng đi ngoài phân đen (và nôn ra máu/dịch màu cà phê); 'Nóng rát sau xương ức' KHÔNG phải là triệu chứng muộn điển hình của K dạ dày (mà là của GERD); K dạ dày thể biệt hóa (típ ruột theo Lauren) liên quan chặt chẽ với nhiễm H. pylori và tiến triển qua chuỗi tổn thương tiền ung thư (viêm teo → dị sản ruột → loạn sản); và phương tiện tốt nhất đánh giá độ sâu xâm lấn (T) trước khi cắt hớt niêm mạc (EMR/ESD) là SIÊU ÂM NỘI SOI (EUS)",
-        "B. Dấu hiệu 'Hình ảnh thấu kính hai mặt lồi trên phim X-quang dạ dày cản quang Baryt' và 'Tăng tiết nước bọt' là triệu chứng điển hình của Hội chứng hẹp môn vị (SAI — đây là 2 phương án NGOẠI TRỪ trong câu hỏi về hẹp môn vị!)",
+        "A. Xuất huyết tiêu hóa trong K dạ dày thường biểu hiện đi ngoài phân đen; típ ruột (Lauren) liên quan H. pylori theo chuỗi tiền ung thư; đánh giá độ sâu xâm lấn (T) trước EMR/ESD tốt nhất bằng siêu âm nội soi (EUS)",
+        "B. Dấu hiệu 'Hình ảnh thấu kính hai mặt lồi trên X-quang dạ dày cản quang' và 'Tăng tiết nước bọt' là triệu chứng điển hình của hội chứng hẹp môn vị",
         "C. Chụp X-quang xương sọ giúp đánh giá chính xác lớp cơ niêm của dạ dày để chỉ định ESD",
         "D. Ung thư dạ dày không bao giờ gây đi ngoài phân đen"
       ],
       "correct_idx": 0,
-      "ans": "A. K dạ dày gây xuất huyết tiêu hóa (đi ngoài phân đen); típ ruột liên quan H. pylori & chuỗi tiền ung thư; đánh giá độ sâu xâm lấn T trước EMR/ESD bằng Siêu âm nội soi (EUS)",
+      "ans": "A. Xuất huyết tiêu hóa trong K dạ dày thường biểu hiện đi ngoài phân đen; típ ruột (Lauren) liên quan H. pylori theo chuỗi tiền ung thư; đánh giá độ sâu xâm lấn (T) trước EMR/ESD tốt nhất bằng siêu âm nội soi (EUS)",
       "hint": "Gợi ý: Tổng hợp 4 câu hỏi K dạ dày trong đề thi S3.7: (1) Triệu chứng XHTH do K dạ dày → Đi ngoài phân đen; (2) Đâu KHÔNG phải triệu chứng muộn của K dạ dày → Nóng rát sau xương ức; (3) Đâu KHÔNG thuộc hội chứng hẹp môn vị → Hình thấu kính trên phim Baryt / Tăng tiết nước bọt (hẹp môn vị trên X-quang có hình ảnh tuyết rơi và đáy chậu có 3 mức: dịch vị, baryt, hơi; lâm sàng nôn ra thức ăn cũ bữa trước gây mất nước, lắc óc ách lúc đói); (4) Đánh giá độ sâu xâm lấn thành dạ dày (T1a khu trú niêm mạc) trước khi cắt hớt niêm mạc nội soi (EMR/ESD) → Siêu âm nội soi (EUS).",
       "exp": "Theo Giáo trình Ung thư học ĐHYHN và Quyết định 2742/QĐ-BYT năm 2020 (Hướng dẫn chẩn đoán và điều trị Ung thư dạ dày):\n1. Về triệu chứng lâm sàng: Xuất huyết tiêu hóa mạn tính hoặc cấp tính trong K dạ dày biểu hiện điển hình bằng ĐI NGOÀI PHÂN ĐEN (melena) và nôn ra máu bầm đen; Hội chứng hẹp môn vị (u vùng hang - môn vị) gồm đau thượng vị sau ăn, nôn ra thức ăn cũ của hôm trước có mùi chua nồng, dấu hiệu Bouveret (+), lắc óc ách lúc đói (+), X-quang dạ dày có hình ảnh 'tuyết rơi' và hình đáy chậu rộng có 3 lớp (chứ KHÔNG có hình thấu kính và không gây tăng tiết nước bọt).\n2. Về mô bệnh học (Phân loại Lauren): Típ ruột (thể biệt hóa) có liên quan chặt chẽ với nhiễm Helicobacter pylori mạn tính và tiến triển theo chuỗi Correa (Viêm dạ dày mạn → Viêm dạ dày teo → Dị sản ruột → Loạn sản → Ung thư biểu mô tuyến).\n3. Về chẩn đoán độ sâu xâm lấn (T): SIÊU ÂM NỘI SOI (Endoscopic Ultrasound - EUS) cho phép phân biệt rõ 5 lớp thành dạ dày, là phương tiện tốt nhất để xác định u còn khu trú ở lớp niêm mạc (T1a) chưa di căn hạch nhằm chỉ định Cắt hớt niêm mạc qua nội soi (EMR / ESD).",
       "ref_label": "Quyết định 2742/QĐ-BYT năm 2020 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư dạ dày)",
@@ -4056,13 +4056,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Dịch tễ học & Nguyên nhân Ung thư",
       "q": "Câu 210 (Tổng hợp RV tr.27–28 - K Phổi Câu 2, Câu 5 & Câu 6). Khi nói về Ung thư phế quản - phổi theo Giáo trình Ung thư học ĐHYHN (tr.27–28 Tổng hợp RV), cặp nhận định nào sau đây là ĐÚNG?",
       "options": [
-        "A. (1) Ung thư phổi ở người hút thuốc lá thường gặp ở vùng trung tâm phế quản lớn với thể mô bệnh học phổ biến là Ung thư biểu mô vảy và Ung thư phổi tế bào nhỏ (trong khi K biểu mô tuyến hay gặp ở ngoại vi và cả ở người không hút thuốc); (2) Trên phim CLVT ngực của K phổi, nhận định SAI là 'Kết hợp với tế bào học đã đủ để chẩn đoán xác định bệnh' (vì chẩn đoán xác định bắt buộc phải dựa vào MÔ BỆNH HỌC sinh thiết u!); (3) Ở giai đoạn I – IIIA (còn mổ được), Phẫu thuật đóng vai trò chủ đạo kết hợp Hóa trị / Xạ trị bổ trợ theo giai đoạn",
+        "A. K phổi ở người hút thuốc hay gặp ở trung tâm (vảy, tế bào nhỏ); CLVT ngực kết hợp tế bào học chưa đủ thay thế mô bệnh học để chẩn đoán xác định; giai đoạn I–IIIA mổ được lấy phẫu thuật làm nền tảng",
         "B. Chụp CLVT ngực kết hợp tế bào học đờm đã là tiêu chuẩn vàng thay thế hoàn toàn mô bệnh học trong mọi ca ung thư phổi",
         "C. Hút thuốc lá chỉ gây ung thư biểu mô tuyến ở ngoại vi phổi mà không liên quan gì đến ung thư biểu mô vảy hay tế bào nhỏ",
         "D. Ung thư phổi không tế bào nhỏ giai đoạn I luôn điều trị bằng chăm sóc giảm nhẹ đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Hút thuốc lá liên quan chặt chẽ nhất tới u trung tâm (UTBM vảy và UT phổi tế bào nhỏ); CLVT ngực không thay thế được Mô bệnh học (câu sai về CT phổi là 'kết hợp tế bào học để chẩn đoán xác định'); giai đoạn I–IIIA điều trị đa mô thức lấy Phẫu thuật làm nền tảng kết hợp Hóa/Xạ trị",
+      "ans": "A. K phổi ở người hút thuốc hay gặp ở trung tâm (vảy, tế bào nhỏ); CLVT ngực kết hợp tế bào học chưa đủ thay thế mô bệnh học để chẩn đoán xác định; giai đoạn I–IIIA mổ được lấy phẫu thuật làm nền tảng",
       "hint": "Gợi ý: Xem trang 27–28 Tổng hợp RV: (1) Ghi chú viết tay bên cạnh Câu 2: 'Thuốc lá thường gặp ở vùng trung tâm phế quản gốc hơn ngoại vi, hay gặp UT biểu mô vảy, TB nhỏ hơn'; (2) Câu 6 tr.28: 'Câu nào KHÔNG ĐÚNG về CT phổi trong UT phổi?' → Chọn 'A. Kết hợp với tế bào học để chẩn đoán xác định bệnh' (vì tiêu chuẩn vàng chẩn đoán xác định phải là MÔ BỆNH HỌC!).",
       "exp": "Theo Giáo trình Ung thư học ĐHYHN và Quyết định 4825/QĐ-BYT (tổng hợp tại tr.27–28 Tổng hợp RV):\n1. Mối liên quan giữa thuốc lá và mô bệnh học K phổi: Khói thuốc lá tác động trực tiếp mạnh nhất lên niêm mạc các phế quản lớn trung tâm, gây dị sản vảy dẫn đến UNG THƯ BIỂU MÔ VẢY và UNG THƯ PHỔI TẾ BÀO NHỎ (SCLC); còn Ung thư biểu mô tuyến thường nằm ở vùng ngoại vi phổi và là thể hay gặp nhất ở phụ nữ / người không hút thuốc lá.\n2. Vai trò của chụp CLVT ngực (Câu 6 tr.28): CLVT ngực giúp xác định vị trí, kích thước u, đánh giá xâm lấn trung thất/thành ngực, đánh giá hạch vùng và hướng dẫn sinh thiết xuyên thành ngực; nhưng CLVT kết hợp tế bào học KHÔNG đủ để chẩn đoán xác định bệnh (bắt buộc phải có MÔ BỆNH HỌC).\n3. Điều trị đa mô thức K phổi không tế bào nhỏ (NSCLC) theo giai đoạn (Bảng slide tr.28): Giai đoạn I, II và IIIA (mổ được): Phẫu thuật cắt thùy phổi + vét hạch trung thất là vũ khí triệt căn chính, phối hợp Hóa trị bổ trợ (giai đoạn IB nguy cơ cao, II, IIIA) và Xạ trị bổ trợ (khi N2 hoặc diện cắt dương tính); Giai đoạn IIIB, IIIC: Hóa xạ trị đồng thời + Miễn dịch củng cố.",
       "ref_label": "Quyết định 4825/QĐ-BYT năm 2018 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư phổi không tế bào nhỏ)",
@@ -4077,13 +4077,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Dự phòng, Sàng lọc & Chẩn đoán Ung thư",
       "q": "Câu 211 (Tổng hợp RV tr.29 - K Trực tràng Câu 2, Câu 3 & Câu 4). Khi nói về triệu chứng lâm sàng, chẩn đoán phân biệt và vai trò của Nội soi ống cứng trong Ung thư trực tràng theo Giáo trình Ung thư học ĐHYHN (tr.29 Tổng hợp RV), nhận định nào sau đây là ĐÚNG?",
       "options": [
-        "A. (1) Rối loạn lưu thông ruột (thay đổi thói quen đại tiện, mót rặn, ỉa máu nhầy mũi) là dấu hiệu sớm báo động của ung thư trực tràng; (2) Nội soi trực tràng ống cứng (Rigid proctosigmoidoscopy) được thực hiện cho trực tràng và đoạn thấp đại tràng sigma giúp đo chính xác khoảng cách từ cực dưới u tới rìa hậu môn; (3) Bệnh lý lành tính thường gặp nhất cần chẩn đoán phân biệt với K trực tràng khi đi ngoài ra máu là Bệnh Trĩ",
-        "B. Hội chứng ỉa lỏng gặp phổ biến ở ung thư đại tràng trái hơn ung thư đại tràng phải (SAI — ỉa lỏng hay gặp ở K đại tràng PHẢI, còn K đại tràng TRÁI hay gây táo bón và tắc ruột!)",
+        "A. Rối loạn lưu thông ruột là dấu hiệu sớm báo động K trực tràng; nội soi ống cứng giúp đo chính xác khoảng cách cực dưới u tới rìa hậu môn; chẩn đoán phân biệt lành tính hay gặp nhất là bệnh trĩ",
+        "B. Hội chứng ỉa lỏng gặp phổ biến ở ung thư đại tràng trái hơn ung thư đại tràng phải",
         "C. Thăm trực tràng bằng ngón tay là thủ thuật không quan trọng và không cần thiết",
         "D. Nội soi trực tràng ống cứng giúp xác định chính xác độ sâu xâm lấn qua từng lớp cơ của thành trực tràng thay cho siêu âm nội soi"
       ],
       "correct_idx": 0,
-      "ans": "A. Rối loạn lưu thông ruột là dấu hiệu sớm báo động K trực tràng; Nội soi ống cứng dùng cho trực tràng & đoạn thấp đại tràng sigma (đo chính xác khoảng cách u tới rìa hậu môn); Chẩn đoán phân biệt phổ biến nhất là Bệnh Trĩ",
+      "ans": "A. Rối loạn lưu thông ruột là dấu hiệu sớm báo động K trực tràng; nội soi ống cứng giúp đo chính xác khoảng cách cực dưới u tới rìa hậu môn; chẩn đoán phân biệt lành tính hay gặp nhất là bệnh trĩ",
       "hint": "Gợi ý: Xem trang 29 Tổng hợp RV: (1) Câu 2: Chọn A 'Rối loạn lưu thông là dấu hiệu sớm báo động ung thư trực tràng' (Câu B sai vì đau hạ vị là triệu chứng muộn; Câu C sai vì ỉa lỏng gặp ở K đại tràng PHẢI chứ không phải trái; Câu D sai vì thăm trực tràng cực kỳ quan trọng); (2) Câu 3: Chọn D 'Nội soi ống cứng được thực hiện cho trực tràng và đoạn thấp đại tràng sigma'; (3) Câu 4: Chẩn đoán phân biệt K trực tràng → Chọn C 'Trĩ' (vì Crohn và Viêm loét đại trực tràng là các yếu tố nguy cơ tiền ung thư).",
       "exp": "Theo Giáo trình Ung thư học ĐHYHN (Bài Ung thư đại trực tràng, chụp và chú giải tại tr.29 Tổng hợp RV):\n1. Đặc điểm lâm sàng (Câu 2 tr.29): Rối loạn lưu thông tiêu hóa và hội chứng trực tràng (mót rặn, cảm giác đi ngoài không hết phân, khuôn phân dẹt nhỏ như bút chì, ỉa máu tươi lẫn nhầy mũi) là dấu hiệu sớm báo động của Ung thư trực tràng. Lưu ý phân biệt: Ung thư đại tràng PHẢI thường thể sùi, lòng đại tràng rộng nên hay gây thiếu máu mạn tính, ỈA LỎNG và sờ thấy u hố chậu phải; còn Ung thư đại tràng TRÁI thường thể thâm nhiễm vòng nhẫn chít hẹp nên hay gây TÁO BÓN và BÁN TẮC / TẮC RUỘT.\n2. Đặc điểm của Nội soi ống cứng (Câu 3 tr.29): Nội soi ống cứng được áp dụng cho trực tràng và đoạn thấp đại tràng sigma (tới 20–25 cm), có ưu điểm vượt trội hơn ống mềm ở chỗ thước đo cứng không bị uốn cong nên ĐO ĐƯỢC CHÍNH XÁC KHOẢNG CÁCH từ bờ dưới khối u tới rìa hậu môn (thông số quyết định phẫu thuật cắt trước thấp bảo tồn cơ thắt hay phẫu thuật Miles!). Nội soi ống cứng chỉ nhìn bề mặt lòng ruột nên KHÔNG đánh giá được độ sâu xâm lấn thành trực tràng (phải dùng EUS hoặc MRI).\n3. Chẩn đoán phân biệt (Câu 4 tr.29): Đứng trước bệnh nhân đi ngoài ra máu tươi, chẩn đoán phân biệt quan trọng và dễ bị bỏ sót nhầm lẫn nhất trên lâm sàng là BỆNH TRĨ.",
       "ref_label": "Quyết định 2549/QĐ-BYT năm 2018 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư đại trực tràng)",
@@ -4198,13 +4198,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
       "q": "Câu 217 (Tổng hợp RV tr.31–32 - K Vú Câu 3 & Câu 4). Theo Giáo trình Ung thư học Đại học Y Hà Nội (tr.31–32 Tổng hợp RV): (1) Xạ trị bổ trợ trong ung thư tuyến vú được chỉ định cho các trường hợp nguy cơ tái phát tại chỗ - tại vùng cao sau đây, NGOẠI TRỪ trường hợp nào? (2) Đối với phụ nữ từ 50 tuổi trở lên, lịch khám chuyên khoa và chụp X-quang tuyến vú (Mammography) để sàng lọc K vú định kỳ là bao nhiêu lần/năm?",
       "options": [
-        "A. (1) Chỉ định xạ trị bổ trợ K vú NGOẠI TRỪ là 'Thụ thể nội tiết âm tính đơn thuần' (vì thụ thể nội tiết âm tính là yếu tố cân nhắc hóa chất/không dùng nội tiết, còn các chỉ định của xạ trị bổ trợ K vú gồm: sau phẫu thuật bảo tồn, u giai đoạn T3–T4, di căn hạch nách, diện cắt dương tính, độ mô học III, u xâm lấn mạch máu - bạch huyết, u đa ổ); (2) Phụ nữ ≥ 50 tuổi khám định kỳ và sàng lọc X-quang vú 1 lần/năm (1–2 năm/lần)",
-        "B. (1) NGOẠI TRỪ là sau phẫu thuật bảo tồn tuyến vú; (2) Chụp X-quang vú 10 lần/năm",
-        "C. (1) NGOẠI TRỪ là khi có di căn nhiều hạch nách; (2) Chụp X-quang vú 4 lần/năm",
-        "D. (1) NGOẠI TRỪ là khi diện cắt phẫu thuật còn tế bào u (diện cắt dương tính); (2) Chụp X-quang vú mỗi tuần 1 lần"
+        "A. (1) Ngoại trừ: Thụ thể nội tiết âm tính đơn thuần; (2) Phụ nữ ≥ 50 tuổi khám chuyên khoa và sàng lọc X-quang vú 1 lần/năm (1–2 năm/lần)",
+        "B. (1) Ngoại trừ: Sau phẫu thuật bảo tồn tuyến vú; (2) Chụp X-quang vú 10 lần/năm",
+        "C. (1) Ngoại trừ: Khi có di căn nhiều hạch nách; (2) Chụp X-quang vú 4 lần/năm",
+        "D. (1) Ngoại trừ: Khi diện cắt phẫu thuật còn tế bào u (diện cắt dương tính); (2) Chụp X-quang vú mỗi tuần 1 lần"
       ],
       "correct_idx": 0,
-      "ans": "A. (1) Xạ trị bổ trợ K vú NGOẠI TRỪ: Thụ thể nội tiết âm tính; (2) Sàng lọc K vú ở phụ nữ > 50 tuổi: 1 lần/năm",
+      "ans": "A. (1) Ngoại trừ: Thụ thể nội tiết âm tính đơn thuần; (2) Phụ nữ ≥ 50 tuổi khám chuyên khoa và sàng lọc X-quang vú 1 lần/năm (1–2 năm/lần)",
       "hint": "Gợi ý: Xem danh sách chỉ định xạ trị bổ trợ K vú trên trang 31 Tổng hợp RV: Sau PT bảo tồn, giai đoạn T3–T4, di căn hạch, diện cắt (+), độ mô học III, u xâm lấn mạch máu - bạch huyết, u đa ổ, đã điều trị tân bổ trợ. Còn 'Thụ thể nội tiết âm tính' không phải là chỉ định độc lập của xạ trị!",
       "exp": "Theo Handout S3.7 Tập 2 (Bài Ung thư vú, tổng hợp tại tr.31–32 Tổng hợp RV) và Quyết định 3128/QĐ-BYT:\n1. Các chỉ định của Xạ trị bổ trợ trong Ung thư vú (liều 45–50 Gy + boost diện u):\n• Tất cả các trường hợp sau phẫu thuật bảo tồn tuyến vú.\n• Sau phẫu thuật cắt tuyến vú triệt căn có nguy cơ tái phát tại chỗ - tại vùng cao: Khối u T3 (> 5 cm) hoặc T4 (xâm lấn thành ngực/da), có di căn hạch nách, diện cắt phẫu thuật dương tính hoặc sát u, độ mô học III, xâm lấn mạch máu - bạch huyết (LVSI +), u đa ổ.\n• Do đó, 'D. Thụ thể nội tiết âm tính' là đáp án NGOẠI TRỪ trong Câu 3 tr.31.\n2. Khuyến cáo sàng lọc K vú theo nhóm tuổi (Bảng tr.32 Tổng hợp RV):\n• Từ 40–49 tuổi: Tự khám vú 1 lần/tháng sau sạch kinh 5 ngày.\n• Từ ≥ 50 tuổi: Tự khám vú 1 lần/tháng sau sạch kinh 5 ngày; khám lâm sàng chuyên khoa định kỳ 1 LẦN/NĂM và chụp X-quang tuyến vú sàng lọc 1–2 năm/lần (đặc biệt 1 lần/năm ở nhóm nguy cơ cao).",
       "ref_label": "Quyết định 3128/QĐ-BYT năm 2020 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư vú)",
@@ -4217,13 +4217,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
       "q": "Câu 218 (Tổng hợp RV tr.32 - Case B K vú di căn não Câu 1/3). Bệnh nhân nữ 45 tuổi vào viện vì Ung thư vú đã có di căn não, kích thước khối u vú nguyên phát là 3 cm, độ mô học 3, thụ thể nội tiết âm tính. Hỏi: (1) Khối u vú kích thước 3 cm của bệnh nhân thuộc mức T mấy, và theo phân loại TNM thì khối u mức T3 trong ung thư vú có kích thước là bao nhiêu? (2) Trong các thông tin của bệnh nhân (Di căn, Tuổi 45, Thụ thể âm tính, Kích thước u 3 cm), đâu KHÔNG phải là yếu tố nguy cơ gây bệnh ung thư vú?",
       "options": [
-        "A. (1) U 3 cm thuộc mức T2 (> 2 cm đến ≤ 5 cm), còn khối u T3 trong ung thư vú là khối u có kích thước > 5 cm; (2) Nếu đề hỏi 'Đâu KHÔNG phải yếu tố nguy cơ của K vú?' thì chọn 'Di căn' (vì di căn là giai đoạn tiến triển của bệnh chứ không phải yếu tố nguy cơ gây bệnh); nếu đề hỏi 'Đâu KHÔNG phải yếu tố tiên lượng xấu?' thì chọn 'Tuổi 45'",
+        "A. (1) U 3 cm thuộc T2, còn T3 là khối u > 5 cm; (2) Không phải yếu tố nguy cơ gây bệnh là 'Di căn'",
         "B. (1) Khối u T3 có kích thước từ 2 – 5 cm; (2) Tuổi 45 là giai đoạn di căn xa",
         "C. (1) Khối u T3 có kích thước < 1 cm; (2) Độ mô học 3 là yếu tố bảo vệ",
         "D. (1) Khối u T3 có kích thước 3 – 6 cm; (2) Thụ thể nội tiết âm tính là yếu tố tiên lượng tốt nhất"
       ],
       "correct_idx": 0,
-      "ans": "A. T3 trong K vú có kích thước > 5 cm (còn u 3 cm là T2); Nếu hỏi 'Yếu tố nguy cơ, TRỪ' → chọn 'Di căn'; nếu hỏi 'Yếu tố tiên lượng xấu, TRỪ' → chọn 'Tuổi > 45'",
+      "ans": "A. (1) U 3 cm thuộc T2, còn T3 là khối u > 5 cm; (2) Không phải yếu tố nguy cơ gây bệnh là 'Di căn'",
       "hint": "Gợi ý: Xem chú thích viết tay cực kỳ rõ ràng trên trang 32 Tổng hợp RV: (1) T3 trong ung thư vú là > 5 cm (Phương án B); (2) Ở câu 2: '+ Nếu đề hỏi yếu tố nguy cơ, TRỪ → chọn A (Di căn); + Nếu đề hỏi yếu tố tiên lượng xấu, TRỪ → chọn B (Tuổi > 45 tuổi)'.",
       "exp": "Theo Phân loại TNM Ung thư vú (AJCC 8th Edition) và phân tích Case B tại tr.32 Tổng hợp RV:\n1. Kích thước khối u nguyên phát (T): T1 ≤ 2 cm; T2: > 2 cm đến ≤ 5 cm (khối u 3 cm của bệnh nhân thuộc T2); T3: > 5 cm; T4: xâm lấn thành ngực hoặc da vú.\n2. Phân biệt 2 khái niệm trong Câu 2 tr.32:\n• Yếu tố nguy cơ (Risk factor): là yếu tố làm tăng khả năng mắc bệnh (như tuổi ≥ 40–45, đột biến BRCA, tiền sử xạ trị ngực...). 'Di căn' là hậu quả/giai đoạn bệnh chứ không phải yếu tố nguy cơ.\n• Yếu tố tiên lượng xấu (Poor prognostic factor): là đặc điểm của bệnh nhân/khối u dự báo bệnh tiến triển nhanh, dễ tái phát và tử vong (như đã có di căn, độ mô học 3, thụ thể nội tiết âm tính, kích thước u lớn, tuổi quá trẻ < 35). Ở phụ nữ 45 tuổi thì tuổi này không phải là yếu tố tiên lượng xấu.",
       "ref_label": "Quyết định 3128/QĐ-BYT năm 2020 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư vú)",
@@ -4257,17 +4257,17 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "num": 220,
       "part": "Phần VII",
       "topic": "Lâm sàng Ung thư Vú & Ung thư Cổ tử cung",
-      "q": "Câu 220 (Tổng hợp RV tr.32 - Case B K vú di căn não Câu 3/3). Đối với bệnh nhân nữ 45 tuổi Ung thư vú đã có di căn não, độ mô học 3, thụ thể nội tiết âm tính (ER-, PR-) nêu trên, hướng điều trị phù hợp là gì (lưu ý loại trừ các phương án có điều trị nội tiết)?",
+      "q": "Câu 220 (Tổng hợp RV tr.32 - Case B K vú di căn não Câu 3/3). Đối với bệnh nhân nữ 45 tuổi ung thư vú đã có di căn não, độ mô học 3, thụ thể nội tiết âm tính (ER−, PR−) nêu trên, hướng điều trị phù hợp nhất là:",
       "options": [
-        "A. Kết hợp điều trị toàn thân (Hóa chất ± thuốc đích) và Xạ trị tại vùng sọ não (Hóa - Xạ trị phối hợp + điều trị triệu chứng chống phù não bằng Dexamethason; loại trừ mọi phương án có 'Điều trị nội tiết' vì thụ thể nội tiết của bệnh nhân âm tính!)",
-        "B. Hóa chất + Điều trị nội tiết",
-        "C. Hóa chất + Phẫu thuật cắt vú + Xạ bổ trợ + Điều trị nội tiết",
-        "D. Xạ trị + Điều trị nội tiết"
+        "A. Kết hợp điều trị toàn thân (hóa chất ± điều trị đích) và xạ trị vùng sọ não (kèm chống phù não)",
+        "B. Hóa chất kết hợp điều trị nội tiết",
+        "C. Hóa chất, phẫu thuật cắt vú, xạ trị bổ trợ và điều trị nội tiết",
+        "D. Xạ trị kết hợp điều trị nội tiết"
       ],
       "correct_idx": 0,
-      "ans": "A. Phối hợp Hóa trị toàn thân và Xạ trị não (Trong 4 phương án A, B, C, D ở tr.32, cả 3 phương án A, C, D đều sai vì có chữ 'Điều trị nội tiết' trong khi đề bài đã cho 'thụ thể nội tiết âm tính', nên chọn B: Hóa - Xạ trị!)",
+      "ans": "A. Kết hợp điều trị toàn thân (hóa chất ± điều trị đích) và xạ trị vùng sọ não (kèm chống phù não)",
       "hint": "Gợi ý: Nhìn vào 4 đáp án của Câu 4 trang 32 Tổng hợp RV: A. Hóa chất + điều trị nội tiết / B. Hóa xạ trị đồng thời (phối hợp Hóa trị và Xạ trị) / C. Hóa chất + phẫu thuật + xạ bổ trợ + nội tiết / D. Xạ trị + điều trị nội tiết. Vì đề bài cho rõ 'thụ thể nội tiết ÂM TÍNH' nên A, C, D đều bị loại ngay lập tức, chỉ còn duy nhất đáp án B!",
-      "exp": "Theo Quyết định 3128/QĐ-BYT và phân tích câu hỏi tại tr.32 Tổng hợp RV:\n• Bệnh nhân ung thư vú giai đoạn IV có di căn não và thụ thể nội tiết âm tính (ER-, PR-) cần được điều trị phối hợp giữa kiểm soát tại chỗ ди căn não (Xạ trị toàn não WBRT hoặc Xạ phẫu định vị SRS ± phẫu thuật thần kinh nếu ổ đơn độc lớn, kèm Corticoid Dexamethason chống phù não) và điều trị toàn thân bằng Hóa chất (± Đích/Miễn dịch).\n• Vì khối u có thụ thể nội tiết âm tính nên bệnh nhân KHÔNG có chỉ định điều trị nội tiết → Loại trừ ngay 3 phương án A, C, D (đều chứa 'điều trị nội tiết'), đáp án đúng là B (phối hợp Hóa trị và Xạ trị).",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ — QĐ 3128/QĐ-BYT):\nBệnh nhân ung thư vú giai đoạn IV có di căn não và thụ thể nội tiết âm tính (ER−, PR−) cần điều trị phối hợp giữa kiểm soát tại chỗ di căn não (xạ trị toàn não WBRT hoặc xạ phẫu định vị SRS ± phẫu thuật nếu ổ đơn độc lớn, kèm Dexamethason chống phù não) và điều trị toàn thân bằng hóa chất (± thuốc đích/miễn dịch tùy tình trạng HER2/PD-L1).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B, C, D SAI: cả ba phương án đều có 'điều trị nội tiết', nhưng khối u của bệnh nhân có ER(−) và PR(−) nên hoàn toàn KHÔNG có chỉ định điều trị nội tiết (điều trị nội tiết chỉ đúng khi thụ thể nội tiết dương tính ER+ và/hoặc PR+). Ngoài ra ở C, phẫu thuật cắt vú triệt căn không phải chỉ định tiêu chuẩn ban đầu ở giai đoạn IV di căn não.",
       "ref_label": "Quyết định 3128/QĐ-BYT năm 2020 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị Ung thư vú)",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3128-QD-BYT-2020-Huong-dan-chan-doan-va-dieu-tri-ung-thu-vu-447926.aspx",
       "is_trap": true,
@@ -4562,13 +4562,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 2: Nguyên nhân và cơ chế",
       "q": "Câu 236 (Câu 15 - K117 - đợt 2). Cơ chế tạo ra oncogen, trừ:",
       "options": [
-        "A. ADN bị tổn thương do tác nhân ung thư",
-        "B. Do genome của virus bơm vào",
+        "A. ADN bị tổn thương do tác nhân sinh ung thư",
+        "B. Do genome của virus sinh ung thư bơm/tích hợp vào tế bào chủ",
         "C. Đột biến các gen phát triển và biệt hóa tế bào bình thường (proto-oncogene)",
-        "D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình (Vì 3 cơ chế tạo ra oncogen theo bài giảng ĐHYHN là: [1] ADN bị tổn thương do tác nhân sinh ung thư; [2] Do genome của virus bơm/tích hợp vào tế bào; [3] Biến đổi từ các gen phát triển tế bào bình thường - proto-oncogene)."
+        "D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình"
       ],
       "correct_idx": 3,
-      "ans": "D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình (Vì 3 cơ chế tạo ra oncogen theo bài giảng ĐHYHN là: [1] ADN bị tổn thương do tác nhân sinh ung thư; [2] Do genome của virus bơm/tích hợp vào tế bào; [3] Biến đổi từ các gen phát triển tế bào bình thường - proto-oncogene).",
+      "ans": "D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình",
       "hint": "Gợi ý (Lec 2: Nguyên nhân và cơ chế): Đối chiếu chuẩn kiến thức Lec 2: Nguyên nhân và cơ chế ĐHYHN. Đáp án chuẩn: D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình (Vì 3 cơ chế tạo ra oncogen theo bài giảng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 2: Nguyên nhân và cơ chế sinh ung thư - mục Cơ chế ở mức độ phân tử: Gen sinh ung thư - Oncogene), các gen sinh ung thư (oncogene) có vai trò thúc đẩy tế bào phân chia không kiểm soát và được tạo ra bởi 3 nguồn/cơ chế chính:\n1. **Từ các gen tiền ung thư (proto-oncogene / c-onc)** vốn là các gen bình thường quy định sự tăng trưởng, phân chia và biệt hóa tế bào; khi bị đột biến điểm, khuếch đại gen hoặc chuyển đoạn nhiễm sắc thể sẽ biến thành oncogene hoạt động liên tục.\n2. **Do ADN bị tổn thương** trực tiếp bởi các tác nhân sinh ung thư vật lý (tia xạ, tia UV), hóa học (hóa chất gây đột biến) làm thay đổi cấu trúc di truyền.\n3. **Do genome của virus sinh ung thư (retrovirus hoặc virus ADN)** xâm nhập và bơm gen sinh ung thư của virus (v-onc) hoặc chèn vùng khởi động mạnh vào bộ gen tế bào vật chủ.\nNgược lại, các gen sửa chữa ADN (DNA repair genes như BRCA1/2, MMR) và gen thúc đẩy chết theo chương trình (như p53) thuộc nhóm bảo vệ bộ gen và **gen kháng ung thư (tumor suppressor genes)**; sự tăng hoạt hóa các gen này giúp ngăn ngừa ung thư chứ không tạo ra oncogene.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. ADN bị tổn thương do tác nhân ung thư (SAI vì là cơ chế đúng tạo ra oncogen): Tác nhân hóa học, vật lý gây đột biến điểm (như đột biến gen *RAS* tại codon 12, 13, 61) biến proto-oncogene thành oncogene. Phương án A sẽ ĐÚNG khi hỏi về vai trò của hóa chất và tia xạ trong việc hoạt hóa oncogene.\n- B. Do genome của virus bơm vào (SAI vì là cơ chế đúng tạo ra oncogen): Các virus sinh ung thư mang v-onc (như Rous sarcoma virus mang gen *v-src*) hoặc tích hợp bộ gen vào gần proto-oncogene của tế bào chủ làm hoạt hóa chúng. Phương án B sẽ ĐÚNG khi hỏi về cơ chế sinh ung thư của virus.\n- C. Đột biến từ gen phát triển tế bào (proto-oncogene) (SAI vì là cơ chế đúng tạo ra oncogen): Đây là nguồn gốc nội sinh phổ biến nhất tạo nên các oncogene ở người (như *MYC, RAS, HER2/neu, ABL*). Phương án C sẽ ĐÚNG khi hỏi về bản chất nguồn gốc của các oncogene tế bào (c-onc).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi gốc trong review bị thiếu phương án C, D và chưa điền đáp án. HIỆU ĐÍNH & PHỤC DỰNG đầy đủ 4 phương án theo đúng bài giảng Lec 2 (Nguyên nhân và cơ chế sinh ung thư - ĐHYHN, mục Cơ chế tạo ra Oncogen): Trong bài giảng của Bộ môn Ung thư ĐHYHN, có 3 cơ chế hình thành/hoạt hóa gen sinh ung thư (oncogene): (1) Do hệ gen (genome) của virus sinh ung thư xâm nhập và tích hợp vào ADN tế bào chủ (viral oncogene - v-onc); (2) Do ADN tế bào bị tổn thương bởi các tác nhân vật lý, hóa học, sinh học làm biến đổi cấu trúc gen; (3) Do đột biến hoặc khuếch đại/chuyển đoạn các gen phát triển tế bào bình thường (proto-oncogene / c-onc) thành oncogene hoạt động quá mức. Phục dựng 4 phương án: A. ADN bị tổn thương do các tác nhân sinh ung thư; B. Do genome của virus xâm nhập vào tế bào chủ; C. Đột biến các gen phát triển và biệt hóa tế bào bình thường (proto-oncogene); D. Tăng hoạt hóa các gen sửa chữa ADN và gen chết theo chương trình. Đáp án chuẩn sau phục dựng là D."
     },
@@ -4798,13 +4798,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 3: Dịch tễ học",
       "q": "Câu 249 (Câu 28 - K118 - đợt 1). tỷ lệ tử vong, câu nào ko đúng",
       "options": [
-        "A. là tỷ lệ tử vong/1.000.000 người",
-        "B. ở 1 vài nước tỷ lệ tử vong của tất cả bệnh ung thư nam > nữ",
-        "C. phản ánh cho toàn bộ dân cư hay cho từng giới tính",
-        "D. Phụ thuộc vào tỷ lệ mới mắc và chất lượng chẩn đoán, điều trị (SAI vì đây là phát biểu đúng): Với các ung thư có tiên lượng rất xấu (như K tụy, K gan, K phổi), tỷ lệ tử vong gần sát với tỷ lệ mới mắc; với các ung thư điều trị hiệu quả (như K giáp, K vú, K tinh hoàn), tỷ lệ tử vong thấp hơn nhiều so với tỷ lệ mới mắc."
+        "A. Là tỷ lệ tử vong tính trên 1.000.000 người",
+        "B. Ở nhiều quốc gia, tỷ lệ tử vong chung của tất cả các bệnh ung thư ở nam cao hơn nữ",
+        "C. Phản ánh cho toàn bộ dân cư hoặc tính riêng cho từng giới tính, nhóm tuổi",
+        "D. Phụ thuộc vào tỷ lệ mới mắc và chất lượng chẩn đoán, hiệu quả điều trị của từng loại ung thư"
       ],
       "correct_idx": 0,
-      "ans": "A. Là tỷ lệ tử vong / 1.000.000 người",
+      "ans": "A. Là tỷ lệ tử vong tính trên 1.000.000 người",
       "hint": "Gợi ý (Lec 3: Dịch tễ học): Đối chiếu chuẩn kiến thức Lec 3: Dịch tễ học ĐHYHN. Đáp án chuẩn: A. Là tỷ lệ tử vong / 1.000.000 người.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 3: Dịch tễ học ung thư), **Tỷ lệ tử vong do ung thư (Cancer Mortality Rate)** được định nghĩa là số người chết vì bệnh ung thư trong một quần thể nhất định trong khoảng thời gian 1 năm, tính trên **100.000 dân** (chứ không phải trên 1.000.000 người). Chỉ số này có thể tính chung cho toàn bộ dân cư, hoặc tính riêng cho từng giới (nam/nữ), từng nhóm tuổi và từng loại ung thư cụ thể. Ở hầu hết các quốc gia trên thế giới và tại Việt Nam, tổng tỷ lệ tử vong do tất cả các loại ung thư ở nam giới cao hơn ở nữ giới.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Ở một vài nước tỷ lệ tử vong của tất cả bệnh ung thư nam > nữ (SAI vì đây là phát biểu đúng): Theo số liệu dịch tễ học ung thư toàn cầu (GLOBOCAN) và Việt Nam, tỷ lệ tử vong chung do ung thư ở nam giới luôn cao hơn nữ giới do nam giới phơi nhiễm nhiều hơn với thuốc lá, rượu bia, viêm gan virus và mắc các loại K tiên lượng xấu (gan, phổi, thực quản, dạ dày).\n- C. Phản ánh cho toàn bộ dân cư hay cho từng giới tính (SAI vì đây là phát biểu đúng): Tỷ lệ tử vong có thể được trình bày cho toàn bộ dân số chung hoặc phân tầng theo giới tính (nam, nữ), nhóm tuổi và vị trí giải phẫu của u.\n- D. Phụ thuộc vào tỷ lệ mới mắc và chất lượng chẩn đoán, điều trị (SAI vì đây là phát biểu đúng): Với các ung thư có tiên lượng rất xấu (như K tụy, K gan, K phổi), tỷ lệ tử vong gần sát với tỷ lệ mới mắc; với các ung thư điều trị hiệu quả (như K giáp, K vú, K tinh hoàn), tỷ lệ tử vong thấp hơn nhiều so với tỷ lệ mới mắc.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc có 3 phương án a, b, c (trùng nội dung với câu 27 ở đợt thi khác). Phục dựng thêm phương án D ('Tỷ lệ tử vong phụ thuộc vào cả tỷ lệ mới mắc và hiệu quả điều trị của từng loại ung thư'). Đáp án VẪN GIỮ NGUYÊN là A."
     },
@@ -4906,13 +4906,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 4: Dự phòng ung thư",
       "q": "Câu 255 (Câu 34 - K118 - đợt 1). UT nào có test sàng lọc trên LS",
       "options": [
-        "A. UT ĐTT",
-        "B. UT tiền liệt tuyến",
-        "C. UT vú",
-        "D. Cả A và C (Ung thư đại trực tràng và Ung thư vú đều có test sàng lọc chuẩn trên lâm sàng làm giảm tỷ lệ tử vong; nếu đề gốc cho chọn nhiều đáp án thì chọn A và C)."
+        "A. Ung thư đại trực tràng",
+        "B. Ung thư tuyến tiền liệt",
+        "C. Ung thư vú",
+        "D. Cả A và C đều đúng"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả A và C (Ung thư đại trực tràng và Ung thư vú đều có test sàng lọc chuẩn trên lâm sàng làm giảm tỷ lệ tử vong; nếu đề gốc cho chọn nhiều đáp án thì chọn A và C).",
+      "ans": "D. Cả A và C đều đúng",
       "hint": "Gợi ý (Lec 4: Dự phòng ung thư): Đối chiếu chuẩn kiến thức Lec 4: Dự phòng ung thư ĐHYHN. Đáp án chuẩn: D. Cả A và C (Ung thư đại trực tràng và Ung thư vú đều có test sàng lọc chuẩn trên lâm sàng làm giảm tỷ lệ tử .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 4: Dự phòng ung thư - mục Sàng lọc phát hiện sớm ung thư):\n1. **Ung thư vú (C)**: Có bộ ba phương pháp sàng lọc kinh điển trên lâm sàng gồm Tự khám vú hàng tháng (cho phụ nữ từ 20-30 tuổi), Khám vú lâm sàng định kỳ bởi thầy thuốc và **Chụp X-quang tuyến vú (Mammography)** định kỳ cho phụ nữ từ 40 tuổi trở lên. Sàng lọc K vú giúp giảm 25 - 30% tỷ lệ tử vong.\n2. **Ung thư đại trực tràng (A)**: Có test sàng lọc chuẩn trên lâm sàng là **Xét nghiệm tìm máu tiềm ẩn trong phân (FOBT - Fecal Occult Blood Test / FIT)** định kỳ mỗi năm cho người từ 50 tuổi trở lên, phối hợp với thăm trực tràng và nội soi đại trực tràng ống mềm.\n3. Đối với **Ung thư tuyến tiền liệt (B)**: Tuy có xét nghiệm kháng nguyên đặc hiệu tuyến tiền liệt (PSA) kết hợp thăm trực tràng bằng ngón tay (DRE), nhưng do đặc điểm K tuyến tiền liệt ở người cao tuổi thường tiến triển rất chậm, việc sàng lọc đại trà bằng PSA dẫn đến chẩn đoán và điều trị quá mức mà không làm giảm rõ rệt tỷ lệ tử vong chung trong cộng đồng, nên không được xếp ngang hàng với bộ 3 sàng lọc chuẩn (K cổ tử cung, K vú, K đại trực tràng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. UT tiền liệt tuyến (SAI nếu xét tiêu chuẩn sàng lọc quần thể làm giảm tử vong): Xét nghiệm PSA tăng trong cả phì đại lành tính tuyến tiền liệt (BPH) và viêm tuyến tiền liệt. Phương án B sẽ ĐÚNG khi hỏi về dấu ấn ung thư (tumor marker) hiếm hoi có thể dùng hỗ trợ phát hiện sớm ở nhóm nam giới nguy cơ cao hoặc theo dõi tái phát sau điều trị K tuyến tiền liệt.\n- Chỉ chọn riêng A hoặc riêng C sẽ thiếu sót vì cả K đại trực tràng và K vú đều là hai mô hình sàng lọc ung thư kinh điển trong bài giảng ĐHYHN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc trong review có 3 phương án A. UT đại trực tràng, B. UT tiền liệt tuyến, C. UT vú và đáp án ghi 'AC'. Phục dựng đầy đủ 4 phương án cho chuẩn cấu trúc trắc nghiệm 1 đáp án đúng của ĐHYHN: Nếu đề gốc là câu hỏi chọn 1 đáp án có phương án D ('Cả A và C đều đúng' hoặc 'Tất cả các đáp án trên') hoặc nếu câu hỏi là 'Ung thư nào sau đây có chương trình sàng lọc hiệu quả rộng rãi trên lâm sàng? A. Ung thư đại trực tràng; B. Ung thư tuyến tiền liệt; C. Ung thư vú; D. Cả A và C (hoặc Tất cả)'. Lưu ý trong bài giảng Lec 4 (Dự phòng ung thư - ĐHYHN), các bệnh ung thư có test sàng lọc áp dụng trên lâm sàng bao gồm: Ung thư vú (Mammography), Ung thư cổ tử cung (Pap test/HPV), Ung thư đại trực tràng (FOBT/Nội soi), và bài giảng cũng nhắc tới PSA + thăm trực tràng trong sàng lọc Ung thư tuyến tiền liệt ở nam giới >50 tuổi (tuy nhiên hiệu quả sàng lọc đại trà quần thể chỉ được khẳng định mạnh mẽ ở K vú, K cổ tử cung và K đại trực tràng). Đã hiệu đính bổ sung phương án D ('Cả A và C đều đúng') để câu hỏi hoàn chỉnh."
     },
@@ -5140,13 +5140,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 7: Phẫu thuật",
       "q": "Câu 268 (Câu 47 - K118 - đợt 1). Phẫu thuật nào sau đây không dùng để chẩn đoán:",
       "options": [
-        "A. pt nối nối j đấy (đáp án)",
-        "B. PT vú để chẩn đoán",
-        "C. PT nội soi DD trong K DD",
+        "A. Phẫu thuật nối vị - tràng trong ung thư dạ dày gây hẹp môn vị",
+        "B. Phẫu thuật sinh thiết mở khối u vú để chẩn đoán mô bệnh học",
+        "C. Phẫu thuật nội soi ổ bụng thăm dò chẩn đoán giai đoạn trong ung thư dạ dày",
         "D. Phẫu thuật mở ngực/nội soi lồng ngực sinh thiết u trung thất"
       ],
       "correct_idx": 0,
-      "ans": "A. Phẫu thuật nối vị tràng (trong ung thư dạ dày giai đoạn muộn gây hẹp môn vị)",
+      "ans": "A. Phẫu thuật nối vị - tràng trong ung thư dạ dày gây hẹp môn vị",
       "hint": "Gợi ý (Lec 7: Phẫu thuật): Đối chiếu chuẩn kiến thức Lec 7: Phẫu thuật ĐHYHN. Đáp án chuẩn: A. Phẫu thuật nối vị tràng (trong ung thư dạ dày giai đoạn muộn gây hẹp môn vị).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 7: Phẫu thuật trong ung thư), vai trò của phẫu thuật trong ung thư bao gồm: (1) Phẫu thuật dự phòng, (2) Phẫu thuật chẩn đoán (sinh thiết mở, sinh thiết trọn u, nội soi ổ bụng/lồng ngực thăm dò chẩn đoán và xếp giai đoạn), (3) Phẫu thuật điều trị triệt căn, (4) Phẫu thuật điều trị tạm thời / giảm nhẹ triệu chứng, (5) Phẫu thuật giảm tổng khối tế bào u (cytoreductive surgery) và phẫu thuật tái tạo/phục hồi.\n- Trong đó, **Phẫu thuật nối vị tràng (gastrojejunostomy)** là phương pháp **phẫu thuật điều trị tạm thời (palliative surgery)** nhằm lập lại lưu thông đường tiêu hóa cho bệnh nhân ung thư hang - môn vị dạ dày giai đoạn muộn không còn khả năng cắt bỏ khối u nhưng bị biến chứng hẹp môn vị, hoàn toàn KHÔNG phải là phẫu thuật dùng để chẩn đoán.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Phẫu thuật u vú để chẩn đoán (sinh thiết mở / sinh thiết cắt trọn kèm cắt lạnh tức thì) (SAI vì dùng để chẩn đoán): Giúp lấy bệnh phẩm làm mô bệnh học chẩn đoán xác định bản chất lành hay ác tính khi các phương pháp kim nhỏ/kim lõi chưa kết luận được.\n- C. Phẫu thuật nội soi ổ bụng trong K dạ dày (SAI vì dùng để chẩn đoán và đánh giá giai đoạn): Nội soi ổ bụng chẩn đoán giúp quan sát trực tiếp bề mặt thanh mạc dạ dày, phúc mạc, gan và lấy dịch ổ bụng làm tế bào học để phát hiện di căn phúc mạc kín đáo mà CT không thấy được.\n- D. Phẫu thuật mở/nội soi lồng ngực sinh thiết u trung thất (SAI vì dùng để chẩn đoán): Là phương pháp phẫu thuật chẩn đoán lấy mô bệnh học các khối u sâu trong trung thất.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc trong review có phương án A bị ghi nháp ('A. pt nối nối j đấy (đáp án); B. PT vú để chẩn đoán; C. PT nội soi DD trong K DD'). HIỆU ĐÍNH & PHỤC DỰNG đầy đủ 4 phương án theo đúng bài giảng Lec 7 (Phẫu thuật trong ung thư - ĐHYHN, mục Vai trò của phẫu thuật trong chẩn đoán và điều trị tạm thời):\nA. Phẫu thuật nối vị tràng trong ung thư dạ dày biến chứng hẹp môn vị\nB. Phẫu thuật sinh thiết mở / lấy trọn u vú để chẩn đoán mô bệnh học\nC. Phẫu thuật nội soi ổ bụng thăm dò đánh giá giai đoạn trong ung thư dạ dày\nD. Phẫu thuật mở ngực/nội soi lồng ngực sinh thiết u trung thất\nĐáp án VẪN GIỮ NGUYÊN là A."
     },
@@ -5156,15 +5156,15 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 7: Phẫu thuật",
-      "q": "Câu 269 (Câu 48 - K118 - đợt 1). Phẫu thuật triệt căn trừ",
+      "q": "Câu 269 (Câu 48 - K118 - đợt 1). Các tình huống sau đây có thể cân nhắc phẫu thuật triệt căn, TRỪ:",
       "options": [
-        "A. K phổi di căn hạch thượng đòn",
-        "B. U ctc giai đoạn iib",
-        "C. K vú tái phát hạch nách đơn độc",
-        "D. Cả A và B (Cả K phổi di căn hạch thượng đòn [N3 - GĐ IIIB/IIIC] và Ung thư cổ tử cung giai đoạn IIB đều KHÔNG có chỉ định phẫu thuật triệt căn; nếu đề chọn nhiều đáp án thì chọn A và B)."
+        "A. Ung thư phổi di căn hạch thượng đòn (N3)",
+        "B. Ung thư cổ tử cung giai đoạn IIB",
+        "C. Ung thư vú tái phát hạch nách đơn độc có thể cắt trọn",
+        "D. Cả A và B"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả A và B (Cả K phổi di căn hạch thượng đòn [N3 - GĐ IIIB/IIIC] và Ung thư cổ tử cung giai đoạn IIB đều KHÔNG có chỉ định phẫu thuật triệt căn; nếu đề chọn nhiều đáp án thì chọn A và B).",
+      "ans": "D. Cả A và B",
       "hint": "Gợi ý (Lec 7: Phẫu thuật): Đối chiếu chuẩn kiến thức Lec 7: Phẫu thuật ĐHYHN. Đáp án chuẩn: D. Cả A và B (Cả K phổi di căn hạch thượng đòn [N3 - GĐ IIIB/IIIC] và Ung thư cổ tử cung giai đoạn IIB đều KHÔ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 7: Phẫu thuật trong ung thư, Bài 14: Ung thư phổi & Bài CBA 1: Ung thư cổ tử cung):\n- **Nguyên tắc chỉ định phẫu thuật triệt căn**: Chỉ đặt ra khi khối u còn khu trú tại chỗ - tại vùng, có khả năng cắt bỏ hoàn toàn khối u đạt diện cắt âm tính (R0) cùng hệ thống hạch vùng mà chưa vượt quá giới hạn giải phẫu cho phép phẫu thuật.\n1. **Đối với K phổi di căn hạch thượng đòn (A)**: Hạch thượng đòn (cùng bên hoặc đối bên) trong ung thư phổi được xếp là **N3** (tương ứng **Giai đoạn IIIB hoặc IIIC**). Ở giai đoạn N3, tế bào u đã lan tràn vượt quá khả năng vét hạch trung thất qua phẫu thuật lồng ngực, nên **chống chỉ định phẫu thuật triệt căn**; phác đồ điều trị chuẩn là **Hóa - xạ trị đồng thời triệt căn** (tiếp theo bằng Durvalumab củng cố).\n2. **Đối với Ung thư cổ tử cung giai đoạn IIB (B)**: U đã phá vỡ vỏ cổ tử cung xâm lấn vào tổ chức liên kết cạnh cổ tử cung (parametre / dây chằng rộng). Nếu cố tình phẫu thuật sẽ không đạt được diện cắt âm tính an toàn (R0) và nguy cơ tai biến niệu quản, bàng quang rất cao, đồng thời phải xạ trị bổ trợ sau mổ làm cộng gộp biến chứng nặng nề. Vì vậy, từ giai đoạn **IIB trở đi (IIB, III, IVA)**, phác đồ chuẩn mực là **Hóa - xạ trị đồng thời triệt căn** (xạ ngoài khung chậu kết hợp Cisplatin hàng tuần + xạ áp sát), **không có chỉ định phẫu thuật triệt căn**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- C. K vú tái phát hạch nách đơn độc (SAI vì CÓ chỉ định phẫu thuật triệt căn): Tái phát tại vùng hạch nách cùng bên đơn độc (isolated ipsilateral axillary recurrence) khi chưa có di căn xa vẫn được xem là bệnh lý tại vùng có khả năng điều trị triệt căn bằng **phẫu thuật vét hạch nách triệt căn** kết hợp xạ trị tại vùng và điều trị toàn thân.\n- A sẽ ĐÚNG (có chỉ định phẫu thuật triệt căn) nếu là K phổi không tế bào nhỏ giai đoạn I, II hoặc IIIA (N1, một số N2 đơn trạm).\n- B sẽ ĐÚNG (có chỉ định phẫu thuật cắt tử cung rộng rãi Wertheim-Meigs + vét hạch chậu) nếu là K cổ tử cung giai đoạn sớm **IA, IB1, IB2, IIA1** (kích thước u $\\le 4$ cm, chưa xâm lấn parametre).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc trong review có 3 phương án (A. K phổi di căn hạch thượng đòn; B. U CTC giai đoạn IIB; C. K vú tái phát hạch nách đơn độc) và đáp án ghi 'AB'. Phục dựng thành câu hỏi chuẩn 4 phương án A, B, C, D của Bộ môn Ung thư ĐHYHN:\n- Trong hệ thống TNM ung thư phổi (AJCC 8th), di căn hạch thượng đòn thuộc nhóm **N3** -> xếp vào **Giai đoạn IIIB hoặc IIIC**, là giai đoạn KHÔNG còn chỉ định phẫu thuật triệt căn (chỉ định chuẩn là Hóa xạ trị đồng thời).\n- Trong ung thư cổ tử cung **Giai đoạn IIB** (u đã xâm lấn dây chằng rộng / параметre nhưng chưa tới thành khung chậu), theo phác đồ Bộ môn Ung thư ĐHYHN và NCCN/FIGO, **KHÔNG có chỉ định phẫu thuật triệt căn** (chỉ định chuẩn là **Hóa xạ trị đồng thời triệt căn**; phẫu thuật Wertheim-Meigs chỉ áp dụng đến giai đoạn IB1, IB2, IIA1).\n- Như vậy cả A và B đều KHÔNG có chỉ định phẫu thuật triệt căn! Trong đề thi gốc 4 lựa chọn, phương án D là 'Cả A và B đều đúng (đều không có chỉ định phẫu thuật triệt căn)', hoặc đề chỉ có 1 trong 2 ý A hoặc B đi cùng 3 ý đúng về phẫu thuật triệt căn. Đã bổ sung phương án D ('Cả A và B') để chuẩn hóa hoàn toàn."
     },
@@ -5498,17 +5498,17 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 9: Các phương pháp điều trị nội khoa",
-      "q": "Câu 288 (Câu 67 - K118 - đợt 2). Câu về điều trị đích chọn câu sai?",
+      "q": "Câu 288 (Câu 67 - K118 - đợt 2). Về thuốc điều trị đích (targeted therapy) trong ung thư theo giáo trình ĐHYHN, phát biểu nào sau đây là SAI?",
       "options": [
-        "A. Kháng thể đơn dòng",
-        "B. Kháng tyrosine kinase",
-        "C. Ờm t chọn ý này",
-        "D. A+B"
+        "A. Bao gồm nhóm kháng thể đơn dòng (đuôi -mab) gắn đặc hiệu vào thụ thể hoặc phối tử bề mặt",
+        "B. Bao gồm nhóm thuốc phân tử nhỏ ức chế tyrosine kinase (TKI, đuôi -nib) tác động nội bào",
+        "C. Tác động không chọn lọc lên mọi tế bào phân chia nhanh của cơ thể giống hệt hóa chất độc tế bào cổ điển",
+        "D. Nhắm vào các phân tử đích đặc hiệu liên quan đến tăng trưởng, truyền tín hiệu hoặc tân tạo mạch khối u"
       ],
       "correct_idx": 2,
-      "ans": "C (nếu câu hỏi tìm ý SAI và phương án C là phát biểu sai như: 'Thuốc điều trị đích tấn công không chọn lọc vào mọi tế bào phân chia nhanh và không có tác dụng phụ'); HOẶC D. Cả A và B (nếu câu hỏi tìm ý ĐÚNG về 2 nhóm thuốc điều trị đích là Kháng thể đơn dòng [A] và Kháng Tyrosine kinase phân tử nhỏ [B]).",
+      "ans": "C. Tác động không chọn lọc lên mọi tế bào phân chia nhanh của cơ thể giống hệt hóa chất độc tế bào cổ điển",
       "hint": "Gợi ý (Lec 9: Các phương pháp điều trị nội khoa): Đối chiếu chuẩn kiến thức Lec 9: Các phương pháp điều trị nội khoa ĐHYHN. Đáp án chuẩn: C (nếu câu hỏi tìm ý SAI và phương án C là phát biểu sai như: 'Thuốc điều trị đích tấn công không chọn lọc vào.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 9: Các phương pháp điều trị nội khoa ung thư - mục Điều trị đích / Targeted therapy):\n- **Định nghĩa và nguyên lý**: Điều trị đích là việc sử dụng các thuốc tác động **đặc hiệu và chọn lọc** vào các phân tử đích (thụ thể yếu tố tăng trưởng, các protein truyền tín hiệu nội bào, gen đột biến sinh ung thư hoặc các yếu tố tân tạo mạch máu nuôi u) vốn có vai trò quyết định đối với sự sinh trưởng, phân chia và tồn tại của tế bào ung thư, nhờ đó ít gây tổn thương cho các tế bào lành hơn so với hóa chất độc tế bào cổ điển.\n- **Phân loại 2 nhóm thuốc điều trị đích chính**:\n  1. **Kháng thể đơn dòng (Monoclonal Antibodies - mAbs, tận cùng bằng đuôi `-mab`)** (A): Có trọng lượng phân tử lớn, dùng đường tiêm truyền tĩnh mạch, gắn đặc hiệu với phần ngoại bào của thụ thể trên màng tế bào u hoặc phối tử lưu hành (ví dụ: *Trastuzumab* kháng HER2 trong K vú/dạ dày; *Cetuximab* kháng EGFR trong K đại trực tràng/đầu cổ; *Bevacizumab* kháng VEGF chống sinh mạch; *Rituximab* kháng CD20 trong u lympho).\n  2. **Thuốc phân tử nhỏ ức chế Tyrosine Kinase (Tyrosine Kinase Inhibitors - TKIs, tận cùng bằng đuôi `-nib`)** (B): Có trọng lượng phân tử nhỏ, dùng đường uống, xuyên qua màng tế bào để ức chế vùng hoạt tính enzyme tyrosine kinase nội bào (ví dụ: *Gefitinib, Erlotinib, Osimertinib* kháng EGFR trong K phổi không tế bào nhỏ; *Imatinib* kháng BCR-ABL trong CML và c-KIT trong GIST; *Sorafenib, Lenvatinib* trong K gan).\n- **Điểm sai thường hỏi trong đề (C)**: Thuốc điều trị đích KHÔNG phải là thuốc tấn công không chọn lọc vào ADN/thoi vô sắc của mọi tế bào phân chia nhanh như hóa chất, và đa số thuốc đích đòi hỏi phải xét nghiệm dấu ấn sinh học phân tử (đột biến gen *EGFR, ALK, KRAS, BRAF* hoặc biểu hiện *HER2*) trước khi điều trị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Kháng thể đơn dòng (Là phát biểu ĐÚNG về nhóm thuốc đích ngoại bào): Đuôi `-mab`, tác động ngoài màng tế bào.\n- B. Kháng tyrosine kinase (Là phát biểu ĐÚNG về nhóm thuốc đích nội bào): Đuôi `-nib`, phân tử nhỏ dùng đường uống tác động trong bào tương.\n- D. A+B (Là phát biểu ĐÚNG tổng hợp cả 2 nhóm thuốc điều trị đích).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc trong review có phương án C bị sinh viên ghi nháp ('C. Ờm t chọn ý này'). Phục dựng đầy đủ 4 phương án chuẩn xác theo bài giảng Lec 9 (Các phương pháp điều trị nội khoa ung thư - ĐHYHN, mục Điều trị đích / Targeted therapy):\n'Phát biểu nào sau đây về các nhóm thuốc điều trị đích trong ung thư là SAI (hoặc ĐÚNG)?'\nLưu ý: Trong bài giảng Điều trị đích của Bộ môn Ung thư ĐHYHN, thuốc điều trị đích được chia thành **2 nhóm chính**:\n1. **Nhóm kháng thể đơn dòng (Monoclonal antibodies - đuôi -mab)** tác động lên thụ thể trên bề mặt màng tế bào hoặc yếu tố tăng trưởng ngoại bào (như Trastuzumab, Cetuximab, Bevacizumab, Rituximab) (A).\n2. **Nhóm phân tử nhỏ ức chế enzyme Tyrosine Kinase nội bào (Tyrosine Kinase Inhibitors - TKIs - đuôi -nib)** xuyên qua màng tế bào tác động vào vùng tyrosine kinase trong bào tương (như Erlotinib, Gefitinib, Osimertinib, Imatinib, Sorafenib) (B).\nVì có phương án D là 'A+B', nên:\n- Nếu câu hỏi gốc hỏi **'Các nhóm thuốc điều trị đích chính trong ung thư bao gồm:'** -> Đáp án chuẩn là **D. Cả A và B (Kháng thể đơn dòng và Thuốc ức chế Tyrosine kinase)**.\n- Còn nếu câu hỏi gốc hỏi **'Phát biểu nào sau đây về điều trị đích là SAI?'** và phương án C là một phát biểu sai (ví dụ: *'C. Thuốc điều trị đích tác động không chọn lọc lên tất cả các tế bào đang phân chia nhanh giống như hóa chất độc tế bào'* hoặc *'C. Không cần xét nghiệm đột biến gen/thụ thể trước khi chỉ định điều trị đích'*) -> Thì đáp án cần chọn là **C**. Đã trình bày rõ cả hai nội dung để hoàn toàn đầy đủ."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 9: Các phương pháp điều trị nội khoa ung thư), điều trị đích (targeted therapy) tác động ĐẶC HIỆU VÀ CHỌN LỌC vào các phân tử đích (thụ thể yếu tố tăng trưởng, protein truyền tín hiệu nội bào, gen đột biến sinh ung thư, yếu tố tân tạo mạch) nên ít gây tổn thương tế bào lành hơn hóa chất độc tế bào cổ điển. Do đó phát biểu C ('tác động không chọn lọc... giống hệt hóa chất cổ điển') là SAI.\n⇒ Chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC ĐÚNG (NÊN KHÔNG CHỌN):\n- A ĐÚNG: kháng thể đơn dòng (như Trastuzumab kháng HER2, Cetuximab kháng EGFR, Bevacizumab kháng VEGF) là một trong 2 nhóm thuốc điều trị đích chính.\n- B ĐÚNG: thuốc phân tử nhỏ ức chế tyrosine kinase (như Erlotinib, Osimertinib kháng EGFR; Imatinib kháng BCR-ABL) là nhóm thuốc điều trị đích chính thứ hai.\n- D ĐÚNG: mô tả chính xác nguyên lý sinh học của điều trị đích (phát biểu C chỉ đúng khi mô tả cơ chế của hóa chất độc tế bào kinh điển)."
     },
     {
       "id": "q_289",
@@ -5516,17 +5516,17 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 9: Các phương pháp điều trị nội khoa",
-      "q": "Câu 289 (Câu 68 - K118 - đợt 2). Câu về điều trị miễn dịch, chọn câu đúng:",
+      "q": "Câu 289 (Câu 68 - K118 - đợt 2). Về điều trị miễn dịch trong ung thư theo giáo trình ĐHYHN, phát biểu nào sau đây là ĐÚNG?",
       "options": [
-        "A. Đã có các nghiên cứu điều trị miễn dịch mang lại triển vọng lớn cho ung thư",
-        "B. Cái pebulizumab trong slide ý",
-        "C. Lympho B vai trò chủ đạo",
-        "D. Trong điều trị ung thư, miễn dịch đáp ứng mạnh"
+        "A. Các nghiên cứu về điều trị miễn dịch (đặc biệt thuốc ức chế điểm kiểm soát miễn dịch) đã mang lại triển vọng lớn trong điều trị nhiều loại ung thư",
+        "B. Pembrolizumab là kháng thể đơn dòng kích hoạt thụ thể PD-1 để làm bất hoạt tế bào lympho T",
+        "C. Tế bào lympho B đóng vai trò chủ đạo trực tiếp tiêu diệt tế bào khối u trong đáp ứng miễn dịch chống ung thư",
+        "D. Trong ung thư, hệ miễn dịch tự nhiên của cơ thể luôn đáp ứng mạnh và tiêu diệt hoàn toàn tế bào u mà không bị ức chế"
       ],
       "correct_idx": 0,
-      "ans": "A. Đã có các nghiên cứu điều trị miễn dịch mang lại triển vọng lớn cho điều trị ung thư (HOẶC B. Pembrolizumab là kháng thể đơn dòng ức chế chốt kiểm soát miễn dịch PD-1 trên bề mặt tế bào lympho T — tùy thuộc nội dung cụ thể của câu B trong đề gốc).",
+      "ans": "A. Các nghiên cứu về điều trị miễn dịch (đặc biệt thuốc ức chế điểm kiểm soát miễn dịch) đã mang lại triển vọng lớn trong điều trị nhiều loại ung thư",
       "hint": "Gợi ý (Lec 9: Các phương pháp điều trị nội khoa): Đối chiếu chuẩn kiến thức Lec 9: Các phương pháp điều trị nội khoa ĐHYHN. Đáp án chuẩn: A. Đã có các nghiên cứu điều trị miễn dịch mang lại triển vọng lớn cho điều trị ung thư (HOẶC B. Pembrolizumab.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình và Slide bài giảng Ung thư học ĐHYHN (Bài 9: Các phương pháp điều trị nội khoa ung thư - mục Điều trị miễn dịch):\n1. **Bản chất đáp ứng miễn dịch chống ung thư**: Đáp ứng miễn dịch chống khối u chủ yếu là **miễn dịch qua trung gian tế bào**, trong đó **tế bào lympho T gây độc ($CD8^+$ CTLs)** đóng vai trò chủ đạo trong việc nhận diện kháng nguyên u (qua phức hợp MHC lớp I) và tiêu diệt trực tiếp tế bào ung thư. Tuy nhiên, tế bào ung thư trốn thoát sự tiêu diệt này bằng cách tăng biểu hiện phối tử **PD-L1 (Programmed Death-Ligand 1)** gắn vào thụ thể **PD-1** trên bề mặt tế bào lympho T, phát tín hiệu ức chế làm tế bào T bị bất hoạt ('kiệt sức').\n2. **Cơ chế của Pembrolizumab và triển vọng của điều trị miễn dịch (A & B)**: Sự ra đời của các thuốc ức chế chốt kiểm soát miễn dịch (Immune Checkpoint Inhibitors - giải Nobel Y học 2018 của Allison và Honjo), tiêu biểu là **Pembrolizumab** (kháng thể đơn dòng kháng PD-1), Nivolumab (kháng PD-1), Atezolizumab/Durvalumab (kháng PD-L1) và Ipilimumab (kháng CTLA-4), giúp chặn liên kết PD-1/PD-L1, khôi phục hoạt tính của tế bào lympho T để tấn công tiêu diệt khối u. Các nghiên cứu lâm sàng đã chứng minh liệu pháp miễn dịch mang lại triển vọng to lớn, kéo dài thời gian sống thêm lâu dài cho nhiều bệnh ung thư giai đoạn tiến triển/di căn (như K phổi không tế bào nhỏ, K hắc tố, K thận, K đầu cổ, K vú bộ ba âm tính, u có MSI-H/dMMR).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- C. Lympho B vai trò chủ đạo (SAI): Lympho B phụ trách miễn dịch dịch thể (sản xuất kháng thể), không đóng vai trò chủ đạo trong việc tiêu diệt trực tiếp các tế bào khối u đặc. Phương án C sẽ ĐÚNG khi sửa 'Lympho B' thành '**Tế bào lympho T (đặc biệt là lympho T gây độc CD8+)** đóng vai trò chủ đạo trong miễn dịch chống ung thư'.\n- D. Trong bệnh nhân ung thư, miễn dịch tự nhiên đáp ứng mạnh (SAI): Ở bệnh nhân ung thư trên lâm sàng, khối u đã hình thành được vi môi trường ức chế miễn dịch (tiết TGF-$\\beta$, IL-10, huy động tế bào Treg và biểu hiện PD-L1) khiến hệ miễn dịch bị ức chế và không tự tiêu diệt được khối u nếu không có can thiệp điều trị miễn dịch.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc trong review có phương án B bị ghi nháp ('B. Cái pebulizumab trong slide ý') và chưa điền đáp án. HIỆU ĐÍNH & PHỤC DỰNG đầy đủ 4 phương án theo đúng slide bài giảng Lec 9 (Các phương pháp điều trị nội khoa ung thư - ĐHYHN, mục Điều trị miễn dịch):\nA. Đã có nhiều nghiên cứu chứng minh điều trị miễn dịch (như thuốc ức chế chốt kiểm soát miễn dịch PD-1/PD-L1) mang lại triển vọng lớn và cải thiện sống thêm rõ rệt cho nhiều loại ung thư.\nB. Pembrolizumab là kháng thể đơn dòng gắn trực tiếp vào kháng nguyên CD20 của tế bào lympho B (hoặc nếu câu B trong slide là 'Pembrolizumab là thuốc ức chế điểm kiểm soát miễn dịch kháng PD-1 giúp hoạt hóa tế bào lympho T tiêu diệt tế bào u').\nC. Tế bào lympho B đóng vai trò chủ đạo trong đáp ứng miễn dịch chống khối u.\nD. Tự nhiên hệ miễn dịch của bệnh nhân ung thư luôn nhận diện và đáp ứng tiêu diệt khối u rất mạnh mẽ.\nPhân tích: Trong 4 phương án:\n- C SAI vì tế bào đóng vai trò chủ đạo trong miễn dịch chống ung thư là **Tế bào lympho T (đặc biệt là lympho T gây độc CD8+)** và tế bào NK (miễn dịch qua trung gian tế bào), không phải lympho B.\n- D SAI vì ở bệnh nhân ung thư, tế bào u có cơ chế trốn thoát miễn dịch (qua trục PD-1/PD-L1, CTLA-4) làm suy yếu/ức chế đáp ứng miễn dịch chống u.\n- Giữa A và B: Phương án A là câu nhận định đúng tổng quát; còn nếu phương án B trong đề gốc là phát biểu đúng cụ thể về thuốc **Pembrolizumab** trong slide bài giảng ('Pembrolizumab là kháng thể đơn dòng ức chế thụ thể PD-1 trên tế bào lympho T, ngăn cản sự gắn kết với PD-L1 của tế bào u') thì B (hoặc A) là đáp án đúng. Ta giải thích rõ cả A và B để bao quát trọn vẹn."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 9: Điều trị nội khoa ung thư — mục Điều trị miễn dịch), các nghiên cứu về liệu pháp miễn dịch (đặc biệt các thuốc ức chế điểm kiểm soát miễn dịch như kháng PD-1/PD-L1, kháng CTLA-4) đã tạo bước đột phá và mang lại triển vọng lớn cho nhiều ung thư (u hắc tố ác tính, ung thư phổi không tế bào nhỏ, ung thư thận, ung thư đầu cổ...).\n⇒ Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- B SAI: Pembrolizumab là kháng thể đơn dòng ỨC CHẾ (phong bế) thụ thể PD-1 nhằm ngăn chặn tín hiệu ức chế PD-1/PD-L1, qua đó GIẢI PHÓNG và hoạt hóa tế bào lympho T tiêu diệt u (chứ không kích hoạt PD-1 để bất hoạt lympho T).\n- C SAI: vai trò chủ đạo trong đáp ứng miễn dịch chống khối u thuộc về miễn dịch qua trung gian tế bào với lympho T gây độc CD8⁺ (CTLs) và tế bào NK; lympho B chỉ đóng vai trò chính trong miễn dịch dịch thể tạo kháng thể.\n- D SAI: thực tế tế bào ung thư có nhiều cơ chế trốn thoát miễn dịch (tăng biểu hiện PD-L1, giảm MHC lớp I, vi môi trường ức chế miễn dịch) nên đáp ứng miễn dịch tự nhiên thường yếu hoặc bị ức chế."
     },
     {
       "id": "q_290",
@@ -5899,13 +5899,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "Lec 11: Điều trị đau",
       "q": "Câu 310 (Câu 89 - K118 - đợt 3). Morphin có TDP gây táo bón cho bệnh nhân, ưu tiên SD thuốc gì?",
       "options": [
-        "A. Thuốc nhuận tràng tẩy",
-        "B. Thuốc nhuận tràng thẩm thấu",
-        "C. Thuốc nhuận tràng kích thích",
-        "D. Thuốc gì gì đặc hiệu í"
+        "A. Thuốc nhuận tràng tẩy mạnh",
+        "B. Thuốc nhuận tràng thẩm thấu đơn thuần",
+        "C. Thuốc nhuận tràng kích thích nhu động ruột (Senna, Bisacodyl)",
+        "D. Thuốc làm mềm phân đơn thuần hoặc thụt tháo thường quy"
       ],
       "correct_idx": 2,
-      "ans": "C. Thuốc nhuận tràng kích thích (tăng nhu động ruột, như Senna / Bisacodyl; thường phối hợp thêm thuốc làm mềm phân/nhuận tràng thẩm thấu)",
+      "ans": "C. Thuốc nhuận tràng kích thích nhu động ruột (Senna, Bisacodyl)",
       "hint": "Gợi ý (Lec 11: Điều trị đau): Đối chiếu chuẩn kiến thức Lec 11: Điều trị đau ĐHYHN. Đáp án chuẩn: C. Thuốc nhuận tràng kích thích (tăng nhu động ruột, như Senna / Bisacodyl; thường phối hợp thêm thuốc làm mềm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 11: Điều trị đau trong ung thư - mục Dự phòng và xử trí tác dụng phụ của Morphin), **táo bón** là tác dụng không mong muốn phổ biến nhất của Morphin và **KHÔNG có hiện tượng dung nạp (không tự hết theo thời gian)** trong suốt quá trình dùng thuốc. Vì vậy, nguyên tắc bắt buộc là phải **kê thuốc nhuận tràng dự phòng ngay từ khi bắt đầu cho bệnh nhân dùng Morphin**.\n- **Cơ chế gây táo bón của Morphin**: Morphin gắn vào các **thụ thể $\\mu$-opioid tại đám rối thần kinh ruột (đám rối Auerbach và Meissner)** làm **giảm mạnh nhu động co bóp đẩy phân của ruột**, tăng trương lực cơ thắt hậu môn - môn vị và tăng tái hấp thu nước, điện giải ở đại tràng làm phân khô cứng.\n- **Thuốc ưu tiên lựa chọn**: Do cơ chế chính là giảm nhu động ruột, thuốc ưu tiên hàng đầu là **Thuốc nhuận tràng kích thích làm tăng nhu động ruột (Stimulant laxatives: Senna / Phan tả diệp, Bisacodyl)** (C) (trên lâm sàng thường phối hợp cùng thuốc làm mềm phân như Docusate hoặc nhuận tràng thẩm thấu như Sorbitol/Lactulose). Lưu ý: Không dùng thuốc nhuận tràng tạo khối (bulk-forming như psyllium/chất xơ) vì ruột đang giảm nhu động sẽ gây tắc ruột do bã phân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Thuốc nhuận tràng tẩy mạnh (Drastic/saline cathartics liều tẩy như Magie sulfat liều cao) (SAI): Gây mất nước, rối loạn điện giải và đau quặn bụng nặng ở bệnh nhân ung thư suy kiệt.\n- B. Thuốc nhuận tràng thẩm thấu đơn thuần (SAI nếu chọn làm cơ chế ưu tiên số 1 so với nhuận tràng kích thích): Nhuận tràng thẩm thấu (Lactulose, Macrogol/PEG, Sorbitol) giữ nước trong lòng ruột nhưng không trực tiếp đánh vào cơ chế liệt nhu động đám rối thần kinh ruột của Morphin như nhóm kích thích nhu động (Bisacodyl, Senna); nhóm thẩm thấu thường dùng phối hợp bổ sung.\n- D. Thuốc đối kháng thụ thể $\\mu$-opioid ngoại vi (như Methylnaltrexone, Naloxegol): Chỉ dùng khi táo bón do opioid kháng trị hoàn toàn với các thuốc nhuận tràng kích thích và thẩm thấu thông thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 3):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Hiệu đính phương án D thành 'Thuốc làm mềm phân đơn thuần hoặc thụt tháo thường quy'. Đáp án VẪN GIỮ NGUYÊN là C."
     },
@@ -5951,11 +5951,11 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 12: Triệu chứng ngoài đau",
-      "q": "Câu 313 (Câu 92 - K118 - đợt 3). Thang điểm EOGC bệnh nhân nằm liệt giường gì gì đó thì mức độ mấy?",
+      "q": "Câu 313 (Câu 92 - K118 - đợt 3). Theo thang điểm đánh giá toàn trạng ECOG PS, bệnh nhân tàn phế hoàn toàn, không thể tự chăm sóc bản thân, phải nằm liệt giường 100% thời gian trong ngày thuộc mức độ nào?",
       "options": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
+        "A. Mức độ 1 (ECOG PS = 1)",
+        "B. Mức độ 2 (ECOG PS = 2)",
+        "C. Mức độ 3 (ECOG PS = 3)",
         "D. Mức độ 4 (ECOG PS = 4)"
       ],
       "correct_idx": 3,
@@ -6097,15 +6097,15 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "Lec 14: UT phổi",
-      "q": "Câu 321 (Câu 99 - K118 - đợt 1). Câu nào sau đây không đúng về CT phổi trong UT phổi (tb học, vị trí u, ….)",
+      "q": "Câu 321 (Câu 99 - K118 - đợt 1). Nhận định nào sau đây KHÔNG đúng về vai trò của chụp cắt lớp vi tính (CLVT) lồng ngực trong ung thư phổi?",
       "options": [
-        "A. Kết hợp với tế bào học để chẩn đoán xác định bệnh",
-        "B. Xác định vị trí u",
-        "C. Hỗ trợ sinh thiết",
-        "D. Đánh giá xâm lấn trung thất và hạch vùng (SAI vì đây là vai trò ĐÚNG của CT phổi): Giúp xếp giai đoạn lâm sàng cT và cN."
+        "A. Kết hợp với tế bào học đã đủ làm tiêu chuẩn vàng chẩn đoán xác định bệnh",
+        "B. Xác định vị trí, kích thước và hình thái khối u",
+        "C. Hỗ trợ định vị dẫn đường sinh thiết lõi xuyên thành ngực",
+        "D. Đánh giá mức độ xâm lấn trung thất và di căn hạch vùng"
       ],
       "correct_idx": 0,
-      "ans": "A. Kết hợp với tế bào học để chẩn đoán xác định bệnh",
+      "ans": "A. Kết hợp với tế bào học đã đủ làm tiêu chuẩn vàng chẩn đoán xác định bệnh",
       "hint": "Gợi ý (Lec 14: UT phổi): Đối chiếu chuẩn kiến thức Lec 14: UT phổi ĐHYHN. Đáp án chuẩn: A. Kết hợp với tế bào học để chẩn đoán xác định bệnh.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài 5: Chẩn đoán bệnh ung thư & Bài 14: Ung thư phổi):\n- **Tiêu chuẩn vàng bắt buộc để chẩn đoán xác định bệnh ung thư phổi** là kết quả **Mô bệnh học (Histopathology)** qua mảnh sinh thiết u phổi (qua nội soi phế quản ống mềm, sinh thiết xuyên thành ngực dưới hướng dẫn của CT, hoặc sinh thiết hạch/tổn thương di căn).\n- **Chụp cắt lớp vi tính (CT) lồng ngực** kết hợp với **Tế bào học (Cytology)** (như tế bào học đờm, tế bào học dịch màng phổi hoặc chọc hút kim nhỏ FNA) chỉ có giá trị định hướng chẩn đoán rất cao, **CHƯA ĐỦ để thay thế mô bệnh học làm tiêu chuẩn vàng chẩn đoán xác định** và phân type mô học/sinh học phân tử để điều trị đặc hiệu! Hơn nữa, bản thân CT phổi là phương pháp chẩn đoán hình ảnh giúp xác định vị trí, kích thước, mức độ xâm lấn của u (B), đánh giá hạch trung thất (D) và định vị hướng dẫn cho kim sinh thiết xuyên thành ngực lấy mảnh mô làm mô bệnh học (C), chứ CT + tế bào học không phải là tiêu chuẩn chẩn đoán xác định bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Xác định vị trí u (SAI vì đây là vai trò ĐÚNG của CT phổi): CT lồng ngực có tiêm thuốc cản quang giúp xác định chính xác vị trí giải phẫu (thùy, phân thùy phổi, u trung tâm hay ngoại vi), kích thước 3 chiều và bờ tua gai của khối u.\n- C. Hỗ trợ sinh thiết (SAI vì đây là vai trò ĐÚNG của CT phổi): Đối với các khối u phổi ở ngoại vi (nội soi phế quản không tới được), chụp CT lồng ngực được dùng để hướng dẫn định vị đường đi cho kim **sinh thiết lõi xuyên thành ngực (core needle biopsy)** nhằm lấy mảnh bệnh phẩm làm mô bệnh học.\n- D. Đánh giá xâm lấn trung thất và hạch vùng (SAI vì đây là vai trò ĐÚNG của CT phổi): Giúp xếp giai đoạn lâm sàng cT và cN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc có 3 phương án a, b, c. Phục dựng thêm phương án D ('Đánh giá mức độ xâm lấn trung thất và di căn hạch trung thất') để đủ 4 lựa chọn chuẩn. Đáp án VẪN GIỮ NGUYÊN là A."
     },
@@ -6376,7 +6376,7 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "part": "Phần VIII",
       "part_title": "PHẦN VIII: BỘ CÂU HỎI & CASE LÂM SÀNG REVIEW S3.7 K117–K118 THEO BÀI GIẢNG (123 CÂU)",
       "topic": "CBA 2: UT vòm",
-      "q": "Câu 336 (Câu 107 - Ý 3/3 - K118 - đợt 1). Kết quả sinh thiết là carcinoma. MRI: u xâm lấn hốc mũi, cơ chân bướm, xương nền sọ, thành sau gì gì đấy, hạch như mô tả trên thôi. Siêu âm hạch cổ: có hạch kích thước như MRI mô tả Chẩn đoán giai đoạn?",
+      "q": "Câu 336 (Câu 107 - Ý 3/3 - K118 - đợt 1). Kết quả sinh thiết vòm mũi họng là carcinoma. MRI cho thấy khối u xâm lấn hốc mũi, cơ chân bướm, xương nền sọ và thành sau họng; hạch cổ hai bên kích thước lớn nhất 4 cm, chưa có di căn xa. Chẩn đoán giai đoạn TNM là:",
       "options": [
         "A. T2N1M0",
         "B. T3N2M0",
@@ -6384,10 +6384,10 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
         "D. T4N2M0"
       ],
       "correct_idx": 1,
-      "ans": "B. cT3N2M0",
+      "ans": "B. T3N2M0",
       "hint": "Gợi ý (CBA 2: UT vòm): Đối chiếu chuẩn kiến thức CBA 2: UT vòm ĐHYHN. Đáp án chuẩn: Câu 1: A. Nội soi vòm họng và siêu âm vùng cổ\nCâu 2: D. Sinh thiết u vòm\nCâu 3: B. cT3N2M0.",
       "stem_id": "case_s37_k117_118_r110",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình Ung thư học ĐHYHN (Bài CBA 2: Ung thư vòm mũi họng):\n**Câu 3 (B. T3N2M0)**:\n   - **T**: Trên MRI, khối u xâm lấn hốc mũi (mức T1), cơ chân bướm (mức T2) và **xâm lấn xương nền sọ (mức T3)** $\\rightarrow$ xếp loại **T3**.\n   - **N**: Hạch cổ nhóm I, II **cả 2 bên**, kích thước lớn nhất $4\\text{ cm}$ ($\\le 6\\text{ cm}$), hạch thượng đòn âm tính $\\rightarrow$ xếp loại **N2**.\n   - **M**: Chưa có di căn xa $\\rightarrow$ **M0**.\n   - Kết luận giai đoạn: **T3N2M0 (Giai đoạn III)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (T2N1M0): Sai vì đã xâm lấn xương nền sọ (T3) và hạch cổ 2 bên (N2).\n- C sai (T3N1M0): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. T3N2M0).\n- D sai (T4N2M0): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. T3N2M0).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCase lâm sàng 3 câu hỏi (1, 2, 3) về Ung thư vòm mũi họng (tương tự câu 106 ở đợt thi K118). Không cần chỉnh sửa. Đáp án VẪN GIỮ NGUYÊN là 1-A, 2-D, 3-B."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH UNG THƯ HỌC ĐHYHN - AJCC 8):\n- Mức T: Khối u xâm lấn hốc mũi (T1), cơ chân bướm (T2) và xâm lấn XƯƠNG NỀN SỌ → xếp loại T3.\n- Mức N: Hạch cổ hai bên trên hố thượng đòn, kích thước lớn nhất 4 cm (≤ 6 cm) → xếp loại N2.\n- Mức M: Chưa có di căn xa → M0.\n⇒ Chẩn đoán giai đoạn: T3N2M0 (Giai đoạn III).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. T2N1M0: Sai vì u đã xâm lấn xương nền sọ (T3, không còn ở T2) và có hạch cổ HAI bên (N2, không còn N1).\n- C. T3N1M0: Sai mức N vì N1 chỉ áp dụng cho hạch cổ MỘT bên ≤ 6 cm (hoặc hạch sau hầu ≤ 6 cm), còn hạch cổ hai bên ≤ 6 cm là N2.\n- D. T4N2M0: Sai mức T vì T4 đòi hỏi u xâm lấn nội sọ, dây thần kinh sọ, hạ hầu, ổ mắt, tuyến mang tai hoặc lan rộng ngoài bờ ngoài cơ chân bướm ngoài."
     },
     {
       "id": "q_337",
@@ -6397,13 +6397,13 @@ COURSE_BANKS_DATA['s37_s38_ung_thu'] = {
       "topic": "CBA 2: UT vòm",
       "q": "Câu 337 (Câu 108 - K118 - đợt 1). K vòm thể nào phổ biến nhất?",
       "options": [
-        "A. Vảy sừng hoá",
-        "B. Vảy ko sừng hoá",
-        "C. Không biết hoá",
+        "A. Ung thư biểu mô vảy sừng hóa (WHO type I)",
+        "B. Ung thư biểu mô vảy không sừng hóa, thể biệt hóa (WHO type II)",
+        "C. Ung thư biểu mô vảy không sừng hóa, thể không biệt hóa (WHO type III)",
         "D. Ung thư biểu mô tuyến"
       ],
       "correct_idx": 2,
-      "ans": "C. Ung thư biểu mô vảy không sừng hóa, thể không biệt hóa (Undifferentiated carcinoma - WHO type III)",
+      "ans": "C. Ung thư biểu mô vảy không sừng hóa, thể không biệt hóa (WHO type III)",
       "hint": "Gợi ý (CBA 2: UT vòm): Đối chiếu chuẩn kiến thức CBA 2: UT vòm ĐHYHN. Đáp án chuẩn: C. Ung thư biểu mô vảy không sừng hóa, thể không biệt hóa (Undifferentiated carcinoma - WHO type III).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Ung thư học ĐHYHN (Bài CBA 2: Ung thư vòm mũi họng - mục Giải phẫu bệnh theo phân loại của Tổ chức Y tế Thế giới WHO), ung thư biểu mô vòm mũi họng (Nasopharyngeal carcinoma - NPC) được chia thành 3 type mô bệnh học chính:\n- **Type I**: Ung thư biểu mô vảy sừng hóa (Keratinizing squamous cell carcinoma) — chiếm tỷ lệ thấp tại Việt Nam (< 5%), ít liên quan EBV và ít nhạy cảm với tia xạ hơn.\n- **Type II**: Ung thư biểu mô vảy không sừng hóa, thể biệt hóa (Non-keratinizing differentiated carcinoma) — chiếm khoảng 10 - 15%.\n- **Type III**: **Ung thư biểu mô vảy không sừng hóa, thể không biệt hóa (Undifferentiated carcinoma of nasopharyngeal type - UCNT)** — là thể mô bệnh học **PHỔ BIẾN NHẤT tại Việt Nam và các vùng dịch tễ Đông Nam Á / Nam Trung Quốc (chiếm tới 80 - 85% tổng số ca bệnh)**, có mối liên hệ chặt chẽ nhất với nhiễm virus **EBV** và **rất nhạy cảm với tia xạ cũng như hóa chất**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Vảy sừng hóa (WHO type I) (SAI): Tại Việt Nam thể vảy sừng hóa rất ít gặp (< 5%); phương án A chỉ ĐÚNG ở các vùng không lưu hành dịch tễ (như Bắc Mỹ, châu Âu) nơi K vòm chủ yếu liên quan đến thuốc lá và rượu.\n- B. Vảy không sừng hóa thể biệt hóa (WHO type II) (SAI): Chỉ đứng thứ hai (khoảng 10 - 15%), ít gặp hơn nhiều so với thể không biệt hóa (type III).\n- D. Ung thư biểu mô tuyến (SAI): Rất hiếm gặp ở vòm mũi họng (thường gặp ở hốc mũi và các xoang cạnh mũi hơn).",
       "is_trap": true,

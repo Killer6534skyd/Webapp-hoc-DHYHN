@@ -67,7 +67,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Gồm nước và các chất hòa tan dạng lỏng",
         "B. Gồm nước và các chất hòa tan dạng gel",
         "C. Chứa nhiều riboxom như các tế bào khác",
-        "D. [Bổ sung: Chứa đầy đủ các bào quan có màng bao bọc như ty thể, bộ máy Golgi]"
+        "D. Chứa đầy đủ các bào quan có màng bao bọc như ty thể, bộ máy Golgi"
       ],
       "correct_idx": 1,
       "ans": "B. Gồm nước và các chất hòa tan dạng gel",
@@ -157,7 +157,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Đại thực bào + Bạch cầu ái toan",
         "B. Đại thực bào + Tế bào lympho",
         "C. Bạch cầu đa nhân trung tính + Tế bào lympho",
-        "D. [Bổ sung: Tế bào lympho T + Tế bào lympho B]"
+        "D. Tế bào lympho T + Tế bào lympho B"
       ],
       "correct_idx": 0,
       "ans": "A. Đại thực bào + Bạch cầu ái toan",
@@ -175,7 +175,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. C3a và C5a",
         "B. C2a và C3a",
         "C. C3a và C3b",
-        "D. [Bổ sung: C3b và C5b]"
+        "D. C3b và C5b"
       ],
       "correct_idx": 0,
       "ans": "A. C3a và C5a",
@@ -210,8 +210,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Hầu hết kết hợp với thụ thể trên bề mặt tế bào mast và bạch cầu ái kiềm",
         "B. Chiếm phần lớn trong thành phần huyết tương",
-        "C. [Bổ sung: Đi qua được hàng rào nhau thai]",
-        "D. [Bổ sung: Hoạt hóa bổ thể mạnh theo con đường cổ điển]"
+        "C. Đi qua được hàng rào nhau thai",
+        "D. Hoạt hóa bổ thể mạnh theo con đường cổ điển"
       ],
       "correct_idx": 0,
       "ans": "A. Hầu hết kết hợp với thụ thể trên bề mặt tế bào mast và bạch cầu ái kiềm",
@@ -320,8 +320,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Bám vào màng tế bào nhờ lực hút tĩnh điện không đặc hiệu",
         "B. Sự kết hợp đặc hiệu giữa kháng nguyên bề mặt của virus (gp120) với thụ thể trên bề mặt tế bào (CD4)",
-        "C. [Bổ sung: Nhờ hoạt động thực bào của tế bào chủ]",
-        "D. [Bổ sung: Nhờ enzym sao chép ngược trên vỏ virus]"
+        "C. Nhờ hoạt động thực bào của tế bào chủ",
+        "D. Nhờ enzym sao chép ngược trên vỏ virus"
       ],
       "correct_idx": 1,
       "ans": "B. Sự kết hợp đặc hiệu giữa kháng nguyên bề mặt của virus (gp120) với thụ thể trên bề mặt tế bào (CD4)",
@@ -432,7 +432,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Xét nghiệm phân (tìm trứng và ấu trùng giun sán)",
         "B. ELISA tìm kháng thể",
         "C. Chụp cộng hưởng từ MRI",
-        "D. [Bổ sung: Cấy máu tìm vi khuẩn]"
+        "D. Cấy máu tìm vi khuẩn"
       ],
       "correct_idx": 0,
       "ans": "A. Xét nghiệm phân (tìm trứng và ấu trùng giun sán)",
@@ -485,8 +485,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Chỉ xuất hiện sau 3–4 tuần dùng thuốc và không bao giờ tái phát ở vị trí cũ",
         "B. Biểu hiện bằng dát đỏ/tím sẫm hoặc bọng nước, để lại vết tăng sắc tố sau viêm và luôn tái phát đúng tại các vị trí cũ khi tiếp xúc lại với thuốc đó",
-        "C. [Bổ sung: Là phản ứng quá mẫn typ I qua trung gian kháng thể IgE]",
-        "D. [Bổ sung: Gây bong trợt thượng bì trên 30% diện tích cơ thể]"
+        "C. Là phản ứng quá mẫn typ I qua trung gian kháng thể IgE",
+        "D. Gây bong trợt thượng bì trên 30% diện tích cơ thể"
       ],
       "correct_idx": 1,
       "ans": "B. Biểu hiện bằng dát đỏ/tím sẫm hoặc bọng nước, để lại vết tăng sắc tố sau viêm và luôn tái phát đúng tại các vị trí cũ khi tiếp xúc lại với thuốc đó",
@@ -982,8 +982,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Cefuroxim",
         "B. Rifampicin (Rifampin)",
-        "C. [Bổ sung: Penicillin G]",
-        "D. [Bổ sung: Gentamicin]"
+        "C. Penicillin G",
+        "D. Gentamicin"
       ],
       "correct_idx": 1,
       "ans": "B. Rifampicin (Rifampin)",
@@ -1109,7 +1109,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Thuốc tẩy uế có cơ chế không đặc hiệu còn thuốc sát khuẩn có cơ chế đặc hiệu",
         "B. Thuốc tẩy uế là một phần của thuốc sát khuẩn",
         "C. Thuốc sát khuẩn ít độc với mô sống (dùng trên da, niêm mạc), còn thuốc tẩy uế gây độc/tổn thương mô sống (chỉ dùng cho đồ vật, dụng cụ, môi trường)",
-        "D. [Bổ sung: Thuốc sát khuẩn diệt được mọi bào tử vi khuẩn còn thuốc tẩy uế thì không]"
+        "D. Thuốc sát khuẩn diệt được mọi bào tử vi khuẩn còn thuốc tẩy uế thì không"
       ],
       "correct_idx": 2,
       "ans": "C. Thuốc sát khuẩn ít độc với mô sống (dùng trên da, niêm mạc), còn thuốc tẩy uế gây độc/tổn thương mô sống (chỉ dùng cho đồ vật, dụng cụ, môi trường)",
@@ -1236,7 +1236,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: REVIEW S2.2 NHIỄM TRÙNG - MIỄN DỊCH (2020 - 2021)",
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
-      "q": "Câu 65 (Phần I). [Câu 65 (Đánh số 66 lần 1 trong đề gốc)] Vi sinh vật ký sinh nội bào có những cơ chế nào để né tránh (thoát khỏi) sự tiêu diệt của hệ miễn dịch trong hiện tượng thực bào?",
+      "q": "Câu 65 (Phần I). [Câu 65] Vi sinh vật ký sinh nội bào có những cơ chế nào để né tránh (thoát khỏi) sự tiêu diệt của hệ miễn dịch trong hiện tượng thực bào?",
       "options": [
         "A. Ức chế sự hòa màng giữa lysosome và phagosome (ngăn tạo thành phagolysosome)",
         "B. Đề kháng với các enzym thủy phân (lysozym) và các gốc oxy hóa trong phagolysosome",
@@ -1254,7 +1254,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: REVIEW S2.2 NHIỄM TRÙNG - MIỄN DỊCH (2020 - 2021)",
       "topic": "Ký sinh trùng & Nấm Y học",
-      "q": "Câu 66 (Phần I). [Câu 66 (Đánh số 66 lần 2 trong đề gốc)] Theo định nghĩa Ký sinh trùng học, vật chủ chính (vật chủ vĩnh viễn) là vật chủ mang ký sinh trùng ở giai đoạn nào?",
+      "q": "Câu 66 (Phần I). [Câu 66] Theo định nghĩa Ký sinh trùng học, vật chủ chính (vật chủ vĩnh viễn) là vật chủ mang ký sinh trùng ở giai đoạn nào?",
       "options": [
         "A. Ký sinh trùng ở thể sinh sản vô tính",
         "B. Ký sinh trùng ở thể trưởng thành hoặc thực hiện sinh sản hữu tính (hữu giới)",
@@ -1930,7 +1930,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: REVIEW [EC] 2122 MODULE S2.2",
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
-      "q": "Câu 103 (Phần II). [Câu 29b (Câu 'Trung.' 1 trong đề gốc)] [Câu bổ sung 1]: Trong các biện pháp vệ sinh phòng dịch tại cộng đồng dưới đây, biện pháp nào ngăn chặn dịch Viêm não Nhật Bản hiệu quả?",
+      "q": "Câu 103 (Phần II). Trong các biện pháp vệ sinh phòng dịch tại cộng đồng dưới đây, biện pháp nào ngăn chặn dịch Viêm não Nhật Bản hiệu quả?",
       "options": [
         "A. Vệ sinh môi trường thông thường",
         "B. Tiêu diệt muỗi (và phòng chống muỗi đốt)",
@@ -2020,7 +2020,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: REVIEW [EC] 2122 MODULE S2.2",
       "topic": "Miễn dịch học",
-      "q": "Câu 108 (Phần II). [Câu 33b (Câu 'Trung.' 2 trong đề gốc)] [Câu bổ sung 2]: Tác nhân/phức hợp nào sau đây làm hoạt hóa bổ thể theo con đường cổ điển, TRỪ:",
+      "q": "Câu 108 (Phần II). Tác nhân/phức hợp nào sau đây làm hoạt hóa bổ thể theo con đường cổ điển, TRỪ:",
       "options": [
         "A. Phức hợp kháng nguyên - kháng thể (với IgM hoặc IgG)",
         "B. Các phân tử lạ (polysaccharid) trên bề mặt vi sinh vật / bề mặt tế bào",
@@ -2092,7 +2092,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần II",
       "part_title": "PHẦN II: REVIEW [EC] 2122 MODULE S2.2",
       "topic": "Sinh lý bệnh & Dị ứng",
-      "q": "Câu 112 (Phần II). [Câu 36b (Câu 'Trung.' 3 trong đề gốc)] [Câu bổ sung 3]: Yếu tố bệnh nguyên nào sau đây tồn tại trong suốt quá trình bệnh sinh?",
+      "q": "Câu 112 (Phần II). Yếu tố bệnh nguyên nào sau đây tồn tại trong suốt quá trình bệnh sinh?",
       "options": [
         "A. Vi khuẩn",
         "B. Bỏng",
@@ -2837,13 +2837,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 153 (Phần III). [Câu 20] Loài muỗi truyền ký sinh trùng sốt rét Plasmodium falciparum kháng thuốc ở vùng rừng núi Việt Nam là:",
       "options": [
-        "A. Anopheles subpictus (Đề gốc ghi nhầm là Aedes subpictus)",
-        "B. Anopheles dirus (Đề gốc ghi nhầm là Aedes dirus)",
-        "C. [Bổ sung: Anopheles sinensis]",
-        "D. [Bổ sung: Anopheles vagus]"
+        "A. Anopheles subpictus",
+        "B. Anopheles dirus",
+        "C. Anopheles sinensis",
+        "D. Anopheles vagus"
       ],
       "correct_idx": 1,
-      "ans": "B. Anopheles dirus (Đề gốc ghi nhầm là Aedes dirus)",
+      "ans": "B. Anopheles dirus",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Tại Việt Nam, Anopheles dirus là vector truyền sốt rét chính ở vùng rừng núi (từ 20 vĩ độ Bắc trở vào đến miền Trung, Tây Nguyên, Đông Nam Bộ) và có vai trò đặc biệt quan trọng ...",
       "exp": "Tại Việt Nam, Anopheles dirus là vector truyền sốt rét chính ở vùng rừng núi (từ 20 vĩ độ Bắc trở vào đến miền Trung, Tây Nguyên, Đông Nam Bộ) và có vai trò đặc biệt quan trọng trong việc duy trì, lan truyền chủng Plasmodium falciparum kháng thuốc.\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH LỖI SAI TRONG ĐỀ GỐC: Trong file PDF gốc (Câu 20 trang 3), người đánh máy đã gõ sai tên giống muỗi từ 'Anopheles' thành 'Aedes' ('A. Aedes subpictus, B. Aedes dirus'). Về mặt Ký sinh trùng học, muỗi Aedes KHÔNG truyền bệnh sốt rét và cũng không có loài nào tên là 'Aedes subpictus' hay 'Aedes dirus' — đây chính là các loài thuộc giống Anopheles (Anopheles subpictus và Anopheles dirus). Sau khi sửa tên giống thành Anopheles, đáp án đúng là B. Anopheles dirus.",
       "is_trap": true,
@@ -3383,9 +3383,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 183 (Phần III). [Câu 50] Người phụ nữ có vùng âm đạo ra nhiều khí hư, dịch màu vàng xanh, có bọt, mùi hôi kèm ngứa rát âm đạo là do đã nhiễm tác nhân ký sinh trùng nào?",
       "options": [
         "A. Trichomonas vaginalis",
-        "B. [Bổ sung: Entamoeba histolytica]",
-        "C. [Bổ sung: Giardia lamblia]",
-        "D. [Bổ sung: Balantidium coli]"
+        "B. Entamoeba histolytica",
+        "C. Giardia lamblia",
+        "D. Balantidium coli"
       ],
       "correct_idx": 0,
       "ans": "A. Trichomonas vaginalis",
@@ -3585,10 +3585,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Thời gian bán thải (t1/2) ngắn",
         "B. Các dẫn xuất bán tổng hợp có hiệu lực và sinh khả dụng cao hơn",
         "C. Chỉ định cho điều trị P. falciparum kháng cloroquin",
-        "D. [Bổ sung: Diệt được thể ngủ (hypnozoite) ở gan nên dùng chống tái phát xa]"
+        "D. Diệt được thể ngủ (hypnozoite) ở gan nên dùng chống tái phát xa"
       ],
       "correct_idx": 3,
-      "ans": "D. [Bổ sung: Diệt được thể ngủ (hypnozoite) ở gan nên dùng chống tái phát xa]",
+      "ans": "D. Diệt được thể ngủ (hypnozoite) ở gan nên dùng chống tái phát xa",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Artemisinin có t1/2 rất ngắn (~1-2 giờ), các dẫn xuất (Artesunat, Dihydroartemisinin) có sinh khả dụng và hiệu lực cao hơn, được chỉ định điều trị P.",
       "exp": "Artemisinin có t1/2 rất ngắn (~1-2 giờ), các dẫn xuất (Artesunat, Dihydroartemisinin) có sinh khả dụng và hiệu lực cao hơn, được chỉ định điều trị P. falciparum kháng thuốc. Thuốc chỉ diệt thể vô tính trong hồng cầu, không diệt được thể ngủ ở gan.\n\n• Ghi chú hiệu đính:\nTrong đề gốc bị khuyết phương án D (mà cả A, B, C đều là các khẳng định ĐÚNG về Artemisinin). Đã bổ sung phương án D để hoàn chỉnh câu hỏi TRỪ."
     },
@@ -3709,9 +3709,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 201 (Phần III). [Câu 68] Các giai đoạn phát triển kế tiếp nhau của một quá trình bệnh sinh (đặc biệt là bệnh nhiễm trùng) theo thứ tự thời gian là:",
       "options": [
         "A. Tiềm tàng (Ủ bệnh) → Khởi phát → Toàn phát → Kết thúc",
-        "B. [Bổ sung: Khởi phát → Tiềm tàng → Toàn phát → Kết thúc]",
-        "C. [Bổ sung: Toàn phát → Khởi phát → Tiềm tàng → Kết thúc]",
-        "D. [Bổ sung: Nhiễm trùng → Sốt → Viêm → Khỏi bệnh]"
+        "B. Khởi phát → Tiềm tàng → Toàn phát → Kết thúc",
+        "C. Toàn phát → Khởi phát → Tiềm tàng → Kết thúc",
+        "D. Nhiễm trùng → Sốt → Viêm → Khỏi bệnh"
       ],
       "correct_idx": 0,
       "ans": "A. Tiềm tàng (Ủ bệnh) → Khởi phát → Toàn phát → Kết thúc",
@@ -3728,8 +3728,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Virus lây lan qua đường hô hấp",
         "B. Virus có vật liệu di truyền là ARN nên đột biến và tạo biến chủng mới rất nhanh",
-        "C. [Bổ sung: Virus có kích thước quá lớn]",
-        "D. [Bổ sung: Virus có nha bào bền vững ngoài môi trường]"
+        "C. Virus có kích thước quá lớn",
+        "D. Virus có nha bào bền vững ngoài môi trường"
       ],
       "correct_idx": 1,
       "ans": "B. Virus có vật liệu di truyền là ARN nên đột biến và tạo biến chủng mới rất nhanh",
@@ -3763,9 +3763,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 204 (Phần III). [Câu 71] Ký sinh trùng nào sau đây có giai đoạn ấu trùng phát triển tự do và có thể tìm thấy trong đất (ký sinh trùng truyền qua đất - Soil-transmitted helminths):",
       "options": [
         "A. Ancylostoma duodenale (Giun móc)",
-        "B. [Bổ sung: Trichomonas vaginalis]",
-        "C. [Bổ sung: Plasmodium falciparum]",
-        "D. [Bổ sung: Brugia malayi]"
+        "B. Trichomonas vaginalis",
+        "C. Plasmodium falciparum",
+        "D. Brugia malayi"
       ],
       "correct_idx": 0,
       "ans": "A. Ancylostoma duodenale (Giun móc)",
@@ -3782,11 +3782,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Viêm gân, đứt gân Achille",
         "B. Tác dụng lên hệ thần kinh trung ương (nhức đầu, chóng mặt, kích động, co giật)",
-        "C. [Bổ sung: Rối loạn tiêu hóa (buồn nôn, nôn, tiêu chảy)]",
-        "D. [Bổ sung: Độc tính gây điếc không hồi phục trên tiền đình - ốc tai]"
+        "C. Rối loạn tiêu hóa (buồn nôn, nôn, tiêu chảy)",
+        "D. Độc tính gây điếc không hồi phục trên tiền đình - ốc tai"
       ],
       "correct_idx": 3,
-      "ans": "D. [Bổ sung: Độc tính gây điếc không hồi phục trên tiền đình - ốc tai]",
+      "ans": "D. Độc tính gây điếc không hồi phục trên tiền đình - ốc tai",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Nhóm Fluoroquinolon gây viêm/đứt gân Achille, tổn thương sụn tiếp hợp (A), kích thích thần kinh trung ương (B), rối loạn tiêu hóa (C) và nhạy cảm ánh sáng.",
       "exp": "Nhóm Fluoroquinolon gây viêm/đứt gân Achille, tổn thương sụn tiếp hợp (A), kích thích thần kinh trung ương (B), rối loạn tiêu hóa (C) và nhạy cảm ánh sáng. Độc tính trên tiền đình - ốc tai (D) là tác dụng không mong muốn đặc trưng của nhóm Aminoglycosid và Vancomycin.\n\n• Ghi chú hiệu đính:\nTrong đề gốc chỉ mới liệt kê 2 phương án A và B (cả hai đều là TDKMM ĐÚNG của Quinolon). Đã bổ sung phương án C và D theo đúng câu hỏi chuẩn trong ngân hàng đề (xem File 2 Câu 9 và File 3 Câu 8). Đáp án đúng cần chọn cho câu hỏi TRỪ là D."
     },
@@ -3800,8 +3800,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Carbenicillin",
         "B. Oxacillin",
-        "C. [Bổ sung: Penicillin G]",
-        "D. [Bổ sung: Amoxicillin]"
+        "C. Penicillin G",
+        "D. Amoxicillin"
       ],
       "correct_idx": 0,
       "ans": "A. Carbenicillin",
@@ -3928,8 +3928,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Streptomycin",
         "B. Spectinomycin",
-        "C. [Bổ sung: Neomycin]",
-        "D. [Bổ sung: Cefuroxim]"
+        "C. Neomycin",
+        "D. Cefuroxim"
       ],
       "correct_idx": 0,
       "ans": "A. Streptomycin",
@@ -3945,9 +3945,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 214 (Phần IV). [Câu 10] Các kháng sinh sau đây tác dụng ức chế tổng hợp vách (thành) tế bào vi khuẩn, TRỪ:",
       "options": [
         "A. Nhóm Cyclin (Tetracyclin, Doxycyclin)",
-        "B. [Bổ sung: Nhóm Penicillin]",
-        "C. [Bổ sung: Nhóm Cephalosporin]",
-        "D. [Bổ sung: Vancomycin]"
+        "B. Nhóm Penicillin",
+        "C. Nhóm Cephalosporin",
+        "D. Vancomycin"
       ],
       "correct_idx": 0,
       "ans": "A. Nhóm Cyclin (Tetracyclin, Doxycyclin)",
@@ -3963,9 +3963,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 215 (Phần IV). [Câu 11] Kháng sinh nhóm Beta-lactam nào sau đây có cấu trúc rất bền vững, hầu như không bị phá hủy bởi các enzym beta-lactamase thông thường và ESBL?",
       "options": [
         "A. Imipenem (nhóm Carbapenem)",
-        "B. [Bổ sung: Ampicillin]",
-        "C. [Bổ sung: Amoxicillin]",
-        "D. [Bổ sung: Penicillin G]"
+        "B. Ampicillin",
+        "C. Amoxicillin",
+        "D. Penicillin G"
       ],
       "correct_idx": 0,
       "ans": "A. Imipenem (nhóm Carbapenem)",
@@ -4045,8 +4045,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Carbenicillin",
         "B. Oxacillin",
-        "C. [Bổ sung: Cloxacillin]",
-        "D. [Bổ sung: Methicillin]"
+        "C. Cloxacillin",
+        "D. Methicillin"
       ],
       "correct_idx": 0,
       "ans": "A. Carbenicillin",
@@ -4065,8 +4065,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Lớp Chân giả (Rhizopoda / Sarcodina)",
         "B. Lớp Trùng roi (Flagellata)",
-        "C. [Bổ sung: Lớp Trùng lông (Ciliata)]",
-        "D. [Bổ sung: Lớp Bào tử trùng (Sporozoa)]"
+        "C. Lớp Trùng lông (Ciliata)",
+        "D. Lớp Bào tử trùng (Sporozoa)"
       ],
       "correct_idx": 0,
       "ans": "A. Lớp Chân giả (Rhizopoda / Sarcodina)",
@@ -4083,8 +4083,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Streptococcus pneumoniae (Phế cầu khuẩn)",
         "B. Staphylococcus epidermidis (Tụ cầu trắng / Tụ cầu coagulase âm tính)",
-        "C. [Bổ sung: Escherichia coli]",
-        "D. [Bổ sung: Salmonella typhi]"
+        "C. Escherichia coli",
+        "D. Salmonella typhi"
       ],
       "correct_idx": 1,
       "ans": "B. Staphylococcus epidermidis (Tụ cầu trắng / Tụ cầu coagulase âm tính)",
@@ -4133,12 +4133,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: REVIEW S2.2 ĐỘI MÁU PHÂN HIỆU (RV2.2)",
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
-      "q": "Câu 224 (Phần IV). [Câu 18] [Đề gốc]: Thuốc tác dụng lên enzyme protease (hoặc enzyme sao chép ngược):",
+      "q": "Câu 224 (Phần IV). [Câu 18] Thuốc ức chế enzym sao chép ngược (Reverse Transcriptase) của HIV và HBV là:",
       "options": [
         "A. Tenofovir",
-        "B. Ribavirin (Đề gốc ghi: ripavavir)",
-        "C. [Bổ sung: Lopinavir / Ritonavir]",
-        "D. [Bổ sung: Oseltamivir]"
+        "B. Ribavirin",
+        "C. Lopinavir / Ritonavir",
+        "D. Oseltamivir"
       ],
       "correct_idx": 0,
       "ans": "A. Tenofovir",
@@ -4193,8 +4193,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Cần sự hoạt hóa hỗ trợ của tế bào lympho Th",
         "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid (hoặc Lipopolysaccharid)",
-        "C. [Bổ sung: Tạo ra trí nhớ miễn dịch rất mạnh và chuyển lớp kháng thể sang IgG, IgA]",
-        "D. [Bổ sung: Phải được trình diện trên phân tử MHC lớp II]"
+        "C. Tạo ra trí nhớ miễn dịch rất mạnh và chuyển lớp kháng thể sang IgG, IgA",
+        "D. Phải được trình diện trên phân tử MHC lớp II"
       ],
       "correct_idx": 1,
       "ans": "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid (hoặc Lipopolysaccharid)",
@@ -4251,8 +4251,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Plasmodium vivax",
         "B. Plasmodium falciparum",
-        "C. [Bổ sung: Plasmodium malariae]",
-        "D. [Bổ sung: Plasmodium ovale]"
+        "C. Plasmodium malariae",
+        "D. Plasmodium ovale"
       ],
       "correct_idx": 1,
       "ans": "B. Plasmodium falciparum",
@@ -4306,9 +4306,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 233 (Phần IV). [Câu 27] Hàng rào niêm mạc có tác dụng bảo vệ trong miễn dịch tự nhiên nhờ cơ chế nào sau đây?",
       "options": [
         "A. Tiết chất nhầy (mucin) bao phủ ngăn cản sự bám dính và xâm nhập của vi sinh vật (kèm hệ thống lông chuyển, lysozym, sIgA)",
-        "B. [Bổ sung: Có lớp tế bào sừng hóa dày không thấm nước]",
-        "C. [Bổ sung: Luôn có pH kiềm mạnh ở mọi vị trí]",
-        "D. [Bổ sung: Không có hệ vi sinh vật cộng sinh]"
+        "B. Có lớp tế bào sừng hóa dày không thấm nước",
+        "C. Luôn có pH kiềm mạnh ở mọi vị trí",
+        "D. Không có hệ vi sinh vật cộng sinh"
       ],
       "correct_idx": 0,
       "ans": "A. Tiết chất nhầy (mucin) bao phủ ngăn cản sự bám dính và xâm nhập của vi sinh vật (kèm hệ thống lông chuyển, lysozym, sIgA)",
@@ -4544,12 +4544,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 246 (Phần IV). [Câu 41] Trong các loại ký sinh trùng đã học, ký sinh trùng nào chưa có ổ lưu hành nội địa ở Việt Nam (trừ trường hợp ngoại lai)?",
       "options": [
         "A. Ascaris lumbricoides (Giun đũa)",
-        "B. [Bổ sung: Schistosoma spp. (Sán máng người) / Leishmania spp.]",
-        "C. [Bổ sung: Strongyloides stercoralis (Giun lươn)]",
-        "D. [Bổ sung: Trichinella spiralis (Giun xoắn)]"
+        "B. Schistosoma spp. (Sán máng người) / Leishmania spp.",
+        "C. Strongyloides stercoralis (Giun lươn)",
+        "D. Trichinella spiralis (Giun xoắn)"
       ],
       "correct_idx": 1,
-      "ans": "B. [Bổ sung: Schistosoma spp. (Sán máng người) / Leishmania spp.]",
+      "ans": "B. Schistosoma spp. (Sán máng người) / Leishmania spp.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Bệnh sán máng ở người (Schistosoma) và bệnh trùng roi đường máu/nội tạng (Leishmania) hiện chưa có ổ lưu hành nội địa tại Việt Nam, trong khi giun đũa (Ascaris lumbricoides) là ...",
       "exp": "Bệnh sán máng ở người (Schistosoma) và bệnh trùng roi đường máu/nội tạng (Leishmania) hiện chưa có ổ lưu hành nội địa tại Việt Nam, trong khi giun đũa (Ascaris lumbricoides) là bệnh ký sinh trùng phổ biến nhất ở Việt Nam.\n\n• Ghi chú hiệu đính:\nTrong đề gốc Câu 41 chỉ mới gõ 'A. acaris' rồi bị bỏ dở (và thiếu số Câu 42). Lưu ý: Ascaris lumbricoides (giun đũa) là ký sinh trùng PHỔ BIẾN NHẤT ở Việt Nam nên A không thể là đáp án đúng! Đối chiếu với Câu 1 của File 2 và Câu 47 của File 3, đáp án đúng của câu hỏi này là B. Schistosoma spp. (hoặc Leishmania spp.)."
     },
@@ -4559,7 +4559,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: REVIEW S2.2 ĐỘI MÁU PHÂN HIỆU (RV2.2)",
       "topic": "Vi sinh Y học",
-      "q": "Câu 247 (Phần IV). [Câu 43 (Trong đề gốc nhảy từ 41 sang 43)] Khi một virus ôn hòa (hoặc provirus) xâm nhập vào tế bào cảm thụ, gắn (tích hợp) acid nucleic của nó vào bộ gen (genome) của tế bào vật chủ và nhân lên cùng với nhiễm sắc thể tế bào chủ mà chưa phá hủy tế bào ngay thì gọi là hình thức nhiễm trùng gì?",
+      "q": "Câu 247 (Phần IV). [Câu 43] Khi một virus ôn hòa (hoặc provirus) xâm nhập vào tế bào cảm thụ, gắn (tích hợp) acid nucleic của nó vào bộ gen (genome) của tế bào vật chủ và nhân lên cùng với nhiễm sắc thể tế bào chủ mà chưa phá hủy tế bào ngay thì gọi là hình thức nhiễm trùng gì?",
       "options": [
         "A. Nhiễm trùng cấp tính",
         "B. Nhiễm trùng mạn tính",
@@ -4577,12 +4577,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: REVIEW S2.2 ĐỘI MÁU PHÂN HIỆU (RV2.2)",
       "topic": "Ký sinh trùng & Nấm Y học",
-      "q": "Câu 248 (Phần IV). [Câu 45 (Trong đề gốc nhảy từ 43 sang 45)] Trong các loài muỗi Anopheles truyền sốt rét ở Việt Nam, loài nào phân bố rộng và xuất hiện phổ biến ở vùng đồi núi, trung du suốt dọc chiều dài đất nước?",
+      "q": "Câu 248 (Phần IV). [Câu 45] Trong các loài muỗi Anopheles truyền sốt rét ở Việt Nam, loài nào phân bố rộng và xuất hiện phổ biến ở vùng đồi núi, trung du suốt dọc chiều dài đất nước?",
       "options": [
         "A. Anopheles minimus",
         "B. Anopheles dirus",
-        "C. [Bổ sung: Anopheles sundaicus]",
-        "D. [Bổ sung: Anopheles subpictus]"
+        "C. Anopheles sundaicus",
+        "D. Anopheles subpictus"
       ],
       "correct_idx": 0,
       "ans": "A. Anopheles minimus",
@@ -4673,8 +4673,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Phấn hoa (cùng bụi nhà, nấm mốc, lông vũ động vật)",
         "B. Thức ăn (tôm, cua, hải sản, trứng, sữa)",
-        "C. [Bổ sung: Thuốc tiêm tĩnh mạch]",
-        "D. [Bổ sung: Nọc côn trùng đốt]"
+        "C. Thuốc tiêm tĩnh mạch",
+        "D. Nọc côn trùng đốt"
       ],
       "correct_idx": 0,
       "ans": "A. Phấn hoa (cùng bụi nhà, nấm mốc, lông vũ động vật)",
@@ -4726,9 +4726,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 256 (Phần IV). [Câu 53] Thách thức lớn nhất của virus SARS-CoV-2 (COVID-19) đối với việc điều trị và dự phòng đặc hiệu của chúng ta là gì?",
       "options": [
         "A. Virus biến đổi (đột biến tạo biến chủng mới) rất nhanh",
-        "B. [Bổ sung: Virus không bị tiêu diệt bởi cồn 70°]",
-        "C. [Bổ sung: Virus có kích thước quá lớn]",
-        "D. [Bổ sung: Virus chỉ lây qua đường máu]"
+        "B. Virus không bị tiêu diệt bởi cồn 70°",
+        "C. Virus có kích thước quá lớn",
+        "D. Virus chỉ lây qua đường máu"
       ],
       "correct_idx": 0,
       "ans": "A. Virus biến đổi (đột biến tạo biến chủng mới) rất nhanh",
@@ -4817,8 +4817,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Thu hút bạch cầu đến ổ viêm (hóa hướng động nhờ C5a) và opsonin hóa giúp tăng thực bào (nhờ C3b)",
         "B. Làm tan phức hợp KT-KN nhưng làm giảm dịch rỉ viêm",
-        "C. [Bổ sung: Ức chế sự thoát mạch của bạch cầu]",
-        "D. [Bổ sung: Ngăn cản đại thực bào nhận diện vi khuẩn]"
+        "C. Ức chế sự thoát mạch của bạch cầu",
+        "D. Ngăn cản đại thực bào nhận diện vi khuẩn"
       ],
       "correct_idx": 0,
       "ans": "A. Thu hút bạch cầu đến ổ viêm (hóa hướng động nhờ C5a) và opsonin hóa giúp tăng thực bào (nhờ C3b)",
@@ -4923,7 +4923,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: REVIEW S2.2 ĐỘI MÁU PHÂN HIỆU (RV2.2)",
       "topic": "Ký sinh trùng & Nấm Y học",
-      "q": "Câu 267 (Phần IV). [Câu 64] [Khôi phục câu hỏi bị khuyết câu dẫn trong đề gốc]: Bệnh ký sinh trùng Toxoplasma gondii (hoặc Sán dây/Giun xoắn) lây truyền sang người qua các con đường nào sau đây?",
+      "q": "Câu 267 (Phần IV). [Câu 64] Bệnh ký sinh trùng Toxoplasma gondii (hoặc Sán dây/Giun xoắn) lây truyền sang người qua các con đường nào sau đây?",
       "options": [
         "A. Ăn thịt động vật nấu chưa chín (thịt tái/sống chứa nang giả hoặc nang ấu trùng)",
         "B. Ăn rau sống, hoa quả, uống nước nhiễm mầm bệnh (nang trứng/trứng)",
@@ -4944,9 +4944,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 268 (Phần IV). [Câu 65] Thuốc kháng virus cúm Amantadin (và Rimantadin) có cơ chế tác dụng là:",
       "options": [
         "A. Ức chế kênh ion protein M2 của virus cúm A (ngăn cản quá trình acid hóa và cởi vỏ của virus)",
-        "B. [Bổ sung: Ức chế enzym Neuraminidase]",
-        "C. [Bổ sung: Ức chế enzym sao chép ngược]",
-        "D. [Bổ sung: Ức chế enzym Protease]"
+        "B. Ức chế enzym Neuraminidase",
+        "C. Ức chế enzym sao chép ngược",
+        "D. Ức chế enzym Protease"
       ],
       "correct_idx": 0,
       "ans": "A. Ức chế kênh ion protein M2 của virus cúm A (ngăn cản quá trình acid hóa và cởi vỏ của virus)",
@@ -4981,8 +4981,8 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Primaquin",
         "B. Quinin",
-        "C. [Bổ sung: Cloroquin]",
-        "D. [Bổ sung: Artesunat]"
+        "C. Cloroquin",
+        "D. Artesunat"
       ],
       "correct_idx": 0,
       "ans": "A. Primaquin",
@@ -5000,7 +5000,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Cephalosporin",
         "B. Sulbactam",
         "C. Acid clavulanic",
-        "D. [Bổ sung: Aminoglycosid]"
+        "D. Aminoglycosid"
       ],
       "correct_idx": 0,
       "ans": "A. Cephalosporin",
@@ -5031,12 +5031,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần IV",
       "part_title": "PHẦN IV: REVIEW S2.2 ĐỘI MÁU PHÂN HIỆU (RV2.2)",
       "topic": "Vi sinh Y học",
-      "q": "Câu 273 (Phần IV). [Câu 70] [Đề gốc]: Lạc khuẩn (hoặc Khuẩn lạc - Colony) là:",
+      "q": "Câu 273 (Phần IV). [Câu 70] Lạc khuẩn (hoặc Khuẩn lạc - Colony) là:",
       "options": [
         "A. Một đám (quần thể) tế bào vi khuẩn giống hệt nhau được hình thành từ 1 tế bào vi khuẩn ban đầu trên bề mặt môi trường đặc",
-        "B. [Bổ sung: Hiện tượng vi khuẩn di chuyển từ ruột sang cơ quan khác]",
-        "C. [Bổ sung: Sự mất cân bằng hệ vi khuẩn chí đường ruột khi dùng kháng sinh]",
-        "D. [Bổ sung: Một tế bào vi khuẩn đơn lẻ nhìn dưới kính hiển vi]"
+        "B. Hiện tượng vi khuẩn di chuyển từ ruột sang cơ quan khác",
+        "C. Sự mất cân bằng hệ vi khuẩn chí đường ruột khi dùng kháng sinh",
+        "D. Một tế bào vi khuẩn đơn lẻ nhìn dưới kính hiển vi"
       ],
       "correct_idx": 0,
       "ans": "A. Một đám (quần thể) tế bào vi khuẩn giống hệt nhau được hình thành từ 1 tế bào vi khuẩn ban đầu trên bề mặt môi trường đặc",
@@ -5831,13 +5831,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 315 (Phần VI). [Câu 31] Giun hình ống (Giun tròn - Nematoda) là loài có đặc điểm sinh dục như thế nào?",
       "options": [
         "A. Lưỡng tính vì có cơ quan sinh dục đực và cái riêng biệt trên mỗi cá thể.",
-        "B. Đơn tính (Phân tính) vì có cá thể đực và cá thể cái riêng biệt (Đề gốc gõ nhầm vế sau là: 'trên mỗi cá thể').",
+        "B. Đơn tính (Phân tính) vì có cá thể đực và cá thể cái riêng biệt.",
         "C. Lưỡng tính vì không có con đực và cái riêng biệt.",
         "D. Không phân biệt được lưỡng tính hay đơn tính.",
         "E. Đa số là loài lưỡng tính."
       ],
       "correct_idx": 1,
-      "ans": "B. Đơn tính (Phân tính) vì có cá thể đực và cá thể cái riêng biệt (Đề gốc gõ nhầm vế sau là: 'trên mỗi cá thể').",
+      "ans": "B. Đơn tính (Phân tính) vì có cá thể đực và cá thể cái riêng biệt.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Đặc điểm sinh học cơ bản của Lớp Giun tròn (Nematoda) là ĐƠN TÍNH (phân tính): luôn có cá thể giun đực và cá thể giun cái riêng biệt.",
       "exp": "Đặc điểm sinh học cơ bản của Lớp Giun tròn (Nematoda) là ĐƠN TÍNH (phân tính): luôn có cá thể giun đực và cá thể giun cái riêng biệt. Nhìn hình thái bên ngoài rất dễ phân biệt: giun cái luôn to và dài hơn giun đực, đuôi giun cái thẳng và nhọn; còn giun đực nhỏ hơn, đuôi cong về phía bụng (hoặc xòe ra thành túi giao hợp như ở giun móc) và có gai giao hợp.\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH LỖI ĐÁNH MÁY TRONG PHƯƠNG ÁN B VÀ ĐÁP ÁN GỐC D:\nTrong file gốc, người soạn câu hỏi đã copy-paste nhầm vế sau của câu A xuống câu B ('B. Đơn tính vì có cơ quan sinh dục đực và cái riêng biệt trên mỗi cá thể' — mâu thuẫn tự thân vì nếu cả đực và cái cùng nằm trên mỗi cá thể thì gọi là lưỡng tính như sán lá/sán dây!) và chọn đáp án D ('Không phân biệt được lưỡng tính hay đơn tính').\nVề mặt Ký sinh trùng Y học, khẳng định 'Giun tròn không phân biệt được lưỡng tính hay đơn tính' (D) là SAI HOÀN TOÀN! Tất cả các loài Giun tròn ký sinh ở người (Giun đũa, Giun tóc, Giun móc, Giun kim, Giun chỉ...) đều là loài ĐƠN TÍNH (Phân tính - Dioecious), phân biệt rất rõ con đực và con cái riêng biệt! Sau khi hiệu đính phương án B thành 'B. Đơn tính vì có cơ quan sinh dục đực và cái nằm trên hai cá thể đực và cái riêng biệt', đáp án đúng chuẩn chuyên môn là B.",
       "is_trap": true,
@@ -6397,10 +6397,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 345 (Phần VI). [Câu 61] Nhận định Đúng/Sai: 'Bạch cầu ái toan trong bệnh giun đũa có tỷ lệ tăng cao nhất khi giun đũa đã trưởng thành ở trong lòng ruột'.",
       "options": [
         "A. Đúng",
-        "B. Sai (Tăng cao nhất ở giai đoạn ấu trùng chu du qua phổi)"
+        "B. Sai"
       ],
       "correct_idx": 1,
-      "ans": "B. Sai (Tăng cao nhất ở giai đoạn ấu trùng chu du qua phổi)",
+      "ans": "B. Sai",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Bạch cầu ái toan trong máu tăng cao nhất (có thể tới 20–40%) vào giai đoạn ẤU TRÙNG giun đũa di chuyển trong mô và phổi (giai đoạn hội chứng Loeffler, tuần thứ 1–2 sau nhiễm).",
       "exp": "Bạch cầu ái toan trong máu tăng cao nhất (có thể tới 20–40%) vào giai đoạn ẤU TRÙNG giun đũa di chuyển trong mô và phổi (giai đoạn hội chứng Loeffler, tuần thứ 1–2 sau nhiễm). Khi giun đã về nằm yên trong lòng ruột non ở giai đoạn trưởng thành, tỷ lệ bạch cầu ái toan giảm dần về mức nhẹ hoặc bình thường.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án B (Sai).",
       "is_trap": true,
@@ -6699,16 +6699,16 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 361 (Phần VI). [Câu 77] Nhiệt độ ngoại cảnh thích hợp nhất để trứng giun tóc phát triển đến giai đoạn có ấu trùng là:",
       "options": [
-        "A. Nhiệt độ từ 10°C - 15°C.",
-        "B. Nhiệt độ từ 15°C - 20°C.",
-        "C. Nhiệt độ từ 25°C - 30°C (Đề gốc gõ 200C-250C ở C và 250C-300C ở D, chọn C).",
-        "D. Nhiệt độ từ 25°C - 30°C.",
-        "E. Nhiệt độ từ 30°C - 35°C."
+        "A. Nhiệt độ từ 10°C – 15°C.",
+        "B. Nhiệt độ từ 15°C – 20°C.",
+        "C. Nhiệt độ từ 20°C – 25°C.",
+        "D. Nhiệt độ từ 25°C – 30°C.",
+        "E. Nhiệt độ từ 30°C – 35°C."
       ],
-      "correct_idx": 2,
-      "ans": "C. Nhiệt độ từ 25°C - 30°C (Đề gốc gõ 200C-250C ở C và 250C-300C ở D, chọn C).",
+      "correct_idx": 3,
+      "ans": "D. Nhiệt độ từ 25°C – 30°C.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Trứng giun tóc cần nhiệt độ ấm áp (tối ưu từ 25°C – 30°C, hoặc khoảng 20°C – 28°C), độ ẩm cao và bóng râm để phát triển thành trứng có ấu trùng sau 2–4 tuần.",
-      "exp": "Trứng giun tóc cần nhiệt độ ấm áp (tối ưu từ 25°C – 30°C, hoặc khoảng 20°C – 28°C), độ ẩm cao và bóng râm để phát triển thành trứng có ấu trùng sau 2–4 tuần.\n\n• Ghi chú hiệu đính:\nĐã sửa lỗi ký hiệu độ C ('100C', '250C' -> '10°C', '25°C'). Ở vùng nhiệt đới, nhiệt độ thích hợp cho trứng giun tóc và giun đũa phát triển ở ngoại cảnh là khoảng 25°C – 30°C (hoặc 20°C – 30°C)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Giáo trình Ký sinh trùng Y học ĐHYHN, trứng giun tóc (Trichuris trichiura) mới theo phân ra ngoại cảnh chưa có khả năng lây nhiễm; ở điều kiện nhiệt độ ấm áp tối ưu từ 25°C – 30°C, độ ẩm cao và bóng râm, trứng phát triển thành trứng có ấu trùng (giai đoạn nhiễm) sau khoảng 2–4 tuần.\n⇒ Chọn D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI (VÀ KHI NÀO ĐÚNG):\n- A (10°C – 15°C) và B (15°C – 20°C) SAI: nhiệt độ quá thấp khiến quá trình phân chia phôi chậm lại đáng kể hoặc ngừng phát triển (ở < 12–15°C trứng hầu như không phát triển thành ấu trùng dù vẫn tồn tại được).\n- C (20°C – 25°C) SAI: trứng vẫn có thể phát triển nhưng tốc độ chậm hơn so với khoảng tối ưu 25°C – 30°C ở vùng khí hậu nhiệt đới.\n- E (30°C – 35°C) SAI: nhiệt độ cao hơn ngưỡng tối ưu (đặc biệt khi khô hanh hoặc > 35–40°C) dễ làm trứng mất nước và giảm tỷ lệ sống sót."
     },
     {
       "id": "q_362",
@@ -7187,12 +7187,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Lao động/luyện tập quá sức làm giảm chức năng miễn dịch",
         "B. Suy dinh dưỡng gây suy giảm miễn dịch",
         "C. Vệ sinh kém là yếu tố chính gây suy giảm miễn dịch trong suy dinh dưỡng",
-        "D. [Cả A và B đều đúng; nếu câu dẫn hỏi riêng về chế độ dinh dưỡng thì chọn B]"
+        "D. Cả A và B đều đúng"
       ],
-      "correct_idx": 1,
-      "ans": "B. Suy dinh dưỡng gây suy giảm miễn dịch",
+      "correct_idx": 3,
+      "ans": "D. Cả A và B đều đúng",
       "hint": "Gợi ý (Miễn dịch học): Suy dinh dưỡng gây suy giảm miễn dịch trực tiếp do thiếu hụt protein/vi chất làm teo tuyến ức và giảm tổng hợp tế bào miễn dịch/bổ thể (chứ không phải do vệ sinh kém như câu C).",
-      "exp": "Suy dinh dưỡng gây suy giảm miễn dịch trực tiếp do thiếu hụt protein/vi chất làm teo tuyến ức và giảm tổng hợp tế bào miễn dịch/bổ thể (chứ không phải do vệ sinh kém như câu C).\n\n• Ghi chú hiệu đính:\nTương tự Câu 73 của Phần 1 và Câu 35 của Phần 3. Đáp án giữ nguyên là B (hoặc cả A và B tùy câu dẫn)."
+      "exp": "Theo bài giảng Miễn dịch học ĐHYHN, cả lao động/luyện tập thể lực quá sức kéo dài (gây tăng cortisol và suy giảm tạm thời đáp ứng miễn dịch tế bào, IgA niêm mạc) VÀ suy dinh dưỡng (thiếu protein - năng lượng và vi chất gây teo tuyến ức, giảm sản xuất lympho T, bổ thể và kháng thể) đều là những yếu tố gây suy giảm miễn dịch. Do đó D (Cả A và B đều đúng) là đáp án chính xác nhất.\n\n• Phân tích các phương án khác:\n- A và B: Đều đúng nhưng mỗi ý đứng riêng lẻ chưa bao quát đủ cả hai yếu tố (chọn riêng B nếu đề chỉ hỏi riêng về chế độ dinh dưỡng).\n- C. Vệ sinh kém là yếu tố chính gây suy giảm miễn dịch trong suy dinh dưỡng: Sai vì bản chất suy giảm miễn dịch trong suy dinh dưỡng là do thiếu hụt trực tiếp protein, năng lượng và các vi chất thiết yếu (kẽm, sắt, vitamin A...), còn vệ sinh kém chỉ làm tăng nguy cơ phơi nhiễm mầm bệnh."
     },
     {
       "id": "q_388",
@@ -7203,9 +7203,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 388 (Phần VII). [Chủ đề I - Câu 13] [Vi khuẩn & Miễn dịch] Đặc điểm của hệ thống bổ thể, TRỪ:",
       "options": [
         "A. Bền với nhiệt (Chịu được nhiệt độ cao)",
-        "B. [Bổ sung: Tham gia phản ứng viêm và loại bỏ phức hợp miễn dịch]",
-        "C. [Bổ sung: Tạo phức hợp tấn công màng làm thủng tế bào]",
-        "D. [Bổ sung: Không có tính đặc hiệu loài]"
+        "B. Tham gia phản ứng viêm và loại bỏ phức hợp miễn dịch",
+        "C. Tạo phức hợp tấn công màng làm thủng tế bào",
+        "D. Không có tính đặc hiệu loài"
       ],
       "correct_idx": 0,
       "ans": "A. Bền với nhiệt (Chịu được nhiệt độ cao)",
@@ -7490,7 +7490,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: REVIEW [K118] S2.2 LẦN 1 (5 CHỦ ĐỀ)",
       "topic": "Ký sinh trùng & Nấm Y học",
-      "q": "Câu 404 (Phần VII). [Chủ đề III - Câu 15] [Ký sinh trùng - Câu 15 để trống trong đề gốc, bổ sung câu hỏi KST còn lại từ đề K118]: Ký sinh trùng nào có giai đoạn ấu trùng phát triển và tìm thấy trong đất?",
+      "q": "Câu 404 (Phần VII). [Chủ đề III - Câu 15] [Ký sinh trùng] Ký sinh trùng nào có giai đoạn ấu trùng phát triển và tìm thấy trong đất?",
       "options": [
         "A. Ancylostoma duodenale (Giun móc)",
         "B. Trichomonas vaginalis",
@@ -7762,7 +7762,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần VII",
       "part_title": "PHẦN VII: REVIEW [K118] S2.2 LẦN 1 (5 CHỦ ĐỀ)",
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
-      "q": "Câu 419 (Phần VII). [Chủ đề IV - Câu 14] [Kiểm soát nhiễm khuẩn - Câu 14 để trống trong đề gốc, bổ sung câu hỏi cặp đôi với Câu 13 từ đề K118]: Yếu tố nào quan trọng nhất trong quy trình rửa tay thường quy?",
+      "q": "Câu 419 (Phần VII). [Chủ đề IV - Câu 14] [Kiểm soát nhiễm khuẩn] Yếu tố nào quan trọng nhất trong quy trình rửa tay thường quy?",
       "options": [
         "A. Dung dịch sát khuẩn",
         "B. Thời gian",

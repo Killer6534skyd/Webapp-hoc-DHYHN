@@ -637,7 +637,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 34,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ",
-      "q": "Câu 34 (Câu 34 - K117 - đợt 1). Sàng lọc thị giác sớm ở trẻ sơ sinh? (Hic thực ra câu ni ở slide vòng đời người nha :))",
+      "q": "Câu 34 (Câu 34 - K117 - đợt 1). Theo lịch trình chăm sóc sức khỏe trẻ nhỏ trong bài giảng Vòng đời người (ĐHYHN), thời điểm khuyến cáo thực hiện sàng lọc thị giác sớm cho trẻ là khi nào?",
       "options": [
         "A. 0-7 ngày",
         "B. 2-4 tuần",
@@ -645,7 +645,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. 4-6 tháng"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. 2-4 tuần",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bảng các mốc chăm sóc sức khỏe giai đoạn Trẻ sơ sinh và Trẻ nhỏ (0 - 12 tháng) trong bài giảng 'Vòng đời người theo nguyên lý YHGĐ' (Lec 20+21 - ĐHYHN):\n- 0 - 7 ngày tuổi: Khám sau sinh, sàng lọc sơ sinh (máu gót chân), tiêm chủng (Viêm gan B, BCG).\n- 2 - 4 tuần tuổi: Sàng lọc thị giác sớm (kiểm tra phản xạ ánh sáng đồng tử, ánh đồng tử đỏ để phát hiện đục thủy tinh thể bẩm sinh, u nguyên bào võng mạc, lác bẩm sinh...).\n- 2 - 3 tháng tuổi: Đánh giá sự tương tác giao tiếp (mỉm cười xã hội, hóng chuyện) với bố mẹ.\n- 4 tháng tuổi: Sàng lọc thính giác và đánh giá phản xạ định hướng âm thanh.\n- 5 - 8 tháng tuổi: Theo dõi các mốc phát triển vận động (lẫy, ngồi, bò).\n- 9 - 12 tháng tuổi: Trẻ bắt đầu tập đứng, tập đi -> chú ý tư vấn phòng tránh tai nạn thương tích.\n- 12 tháng tuổi: Đánh giá sự phát triển ngôn ngữ và tương tác xã hội.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (0-7 ngày) sai: Đây là mốc chăm sóc y tế thiết yếu ngay sau sinh, sàng lọc máu gót chân và tiêm chủng sơ sinh.\n- C (2-4 tháng) sai: Mốc 2-3 tháng tập trung đánh giá tương tác cảm xúc với bố mẹ, mốc 4 tháng đánh giá sàng lọc thính giác.\n- D (4-6 tháng) sai: Mốc 5-8 tháng tập trung theo dõi phát triển vận động và hướng dẫn ăn dặm (từ tròn 6 tháng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc có bình luận vui của sinh viên trong ngoặc. ĐÃ SỬA: Lược bỏ bình luận ngoài lề và chuẩn hóa câu dẫn: 'Theo lịch trình chăm sóc sức khỏe trẻ nhỏ trong bài giảng Vòng đời người (ĐHYHN), thời điểm khuyến cáo thực hiện sàng lọc thị giác sớm cho trẻ là khi nào?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -2642,13 +2642,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 149,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 16: Sâu răng",
-      "q": "Câu 149 (Câu 127 - K117 - PHTH). Triệu chứng sâu ngà tiến triển:\nA. a + b + c\nB. a + b + d\nC. b + d + e\nD. a + c + d",
+      "q": "Câu 149 (Câu 127 - K117 - PHTH). Các triệu chứng của sâu ngà tiến triển bao gồm:\na. Lỗ sâu đáy vàng, nhiều ngà mềm, ngà mủn\nb. Ê buốt khi có kích thích, hết kích thích thì hết ê buốt ngay\nc. Ê buốt kéo dài sau khi ngừng kích thích\nd. Thử nghiệm tủy dương tính, ngưỡng kích thích bình thường\ne. Thử nghiệm tủy dương tính, giảm ngưỡng nhạy cảm\nChọn tổ hợp đáp án đúng:",
       "options": [
-        "A. Lỗ sâu đáy vàng, nhiều ngà mềm, ngà mủn",
-        "B. Ê buốt khi có kích thích, hết kích thích hết ê buốt",
-        "C. Ê buốt kéo dài sau kích thích",
-        "D. Thử nghiệm tủy dương tính, không gì gì ấy",
-        "E. Thử nghiệm tủy dương tính, giảm ngưỡng nhạy cảm"
+        "A. a + b + c",
+        "B. a + b + d",
+        "C. b + d + e",
+        "D. a + c + d"
       ],
       "correct_idx": 1,
       "ans": "B. a + b + d",
@@ -2941,13 +2940,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Răng hàm mặt - Lec 17: Viêm quanh răng",
       "q": "Câu 165 (Câu 138 - K118 - đợt 2). X quang tiêu xương ổ răng, ngoại trừ:",
       "options": [
-        "A. Giãn DC nha chu",
-        "B. Đo KT vùng giáp cement đến mào đỉnh xương ổ răng",
-        "C. Thay đổi hình dáng ??",
-        "D. Xuất hiện mào đỉnh"
+        "A. Giãn rộng khoảng dây chằng nha chu",
+        "B. Đo khoảng cách từ đường nối men – xê măng (cổ giải phẫu) đến mào đỉnh xương ổ răng tăng",
+        "C. Thay đổi hình dáng và mất tính liên tục lớp vỏ xương đặc (lamina dura) ở đỉnh mào xương ổ răng",
+        "D. Xuất hiện mào đỉnh xương ổ răng sắc nét, tăng cản quang và dày lên"
       ],
       "correct_idx": 3,
-      "ans": "D. Xuất hiện mào đỉnh xương ổ răng (Lưu ý: Nếu câu D trong đề gốc là một dấu hiệu đúng như 'Tiêu xương vùng chẽ chân răng' thì đáp án NGOẠI TRỪ khi hỏi riêng về xương ổ răng là A - Giãn dây chằng nha chu)",
+      "ans": "D. Xuất hiện mào đỉnh xương ổ răng sắc nét, tăng cản quang và dày lên",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: D. Xuất hiện mào đỉnh xương ổ răng (Lưu ý: Nếu câu D trong đề gốc là một dấu hiệu đúng như 'Tiêu xương vùng ch.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên phim X-quang của bệnh nhân Viêm quanh răng, quá trình tiêu xương ổ răng diễn ra qua các giai đoạn từ sớm đến muộn với các dấu hiệu đặc trưng:\n1. Giai đoạn sớm: Mất tính liên tục, mờ hoặc tiêu mất lớp vỏ xương đặc (lá cứng - lamina dura) tại đỉnh mào vách xương ổ răng gian răng, làm thay đổi hình dáng và giảm mật độ cản quang của mào xương ổ răng (mào xương trở nên phẳng hoặc lõm hình chén thay vì phẳng sắc nét hoặc hơi lồi), kèm theo giãn rộng khoảng dây chằng nha chu hình chêm ở vùng cổ răng.\n2. Giai đoạn rõ rệt: Chiều cao xương ổ răng bị giảm xuống; mức độ tiêu xương được định lượng trên X-quang bằng cách đo khoảng cách từ đường nối men - xê măng (CEJ - vùng giáp men-cement) đến đỉnh mào xương ổ răng còn lại (bình thường khoảng cách này chỉ từ 1–2 mm; khi > 2 mm là khẳng định có tiêu xương ổ răng).\n3. Ở răng nhiều chân: Xuất hiện hình ảnh thấu quang mất xương tại vùng chẽ chân răng.\nDo đó, không bao giờ có hiện tượng 'Xuất hiện mào đỉnh xương ổ răng' như một dấu hiệu bệnh lý của tiêu xương (vì mào xương ổ răng bình thường đã có sẵn và bị tiêu hủy dần trong bệnh viêm quanh răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Giãn dây chằng nha chu vùng cổ răng), B (Đo khoảng cách từ đường nối men - cement đến đỉnh mào xương ổ răng > 2 mm), và C (Thay đổi hình dáng/mật độ đỉnh mào xương ổ răng) đều là những tiêu chuẩn X-quang ĐÚNG được trình bày trong bài giảng Viêm quanh răng của ĐHYHN để đánh giá tổn thương mô nha chu và tiêu xương ổ răng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nĐề gốc bị KHUYẾT ĐÁP ÁN (`raw_answer` trống) và câu chữ phương án C, D bị ghi dấu hỏi chấm ('???'). HIỆU ĐÍNH & PHỤC DỰNG ĐỀ GỐC THEO BÀI GIẢNG VIÊM QUANH RĂNG ĐHYHN:\nCâu hỏi: 'Dấu hiệu X-quang của tiêu xương ổ răng trong bệnh viêm quanh răng, NGOẠI TRỪ:'\n- A. Giãn rộng khoảng dây chằng nha chu (ở vùng cổ răng)\n- B. Đo kích thước (khoảng cách) từ vùng giáp men - cement (cổ giải phẫu CEJ) đến mào đỉnh xương ổ răng (> 2 mm)\n- C. Thay đổi hình dáng và mật độ mào xương ổ răng (mờ hoặc mất lá cứng lamina dura ở đỉnh vách xương gian răng)\n- D. Xuất hiện mào đỉnh xương ổ răng rõ nét (hoặc Mào đỉnh xương ổ răng cao ngang đường nối men - cement).\nPHÂN TÍCH PHỤC DỰNG: Trong bài giảng ĐHYHN, các dấu hiệu X-quang dùng để đánh giá tiêu xương ổ răng gồm: (1) Mờ/mất lá cứng ở mào xương gian răng, thay đổi hình dáng mào xương ổ răng (C đúng); (2) Giãn dây chằng nha chu hình chêm ở cổ răng (A đúng); (3) Giảm chiều cao vách xương ổ răng, được đo bằng khoảng cách từ đường nối men - cement (CEJ) đến đỉnh mào xương ổ răng (B đúng). Còn phương án D ('Xuất hiện mào đỉnh') là phương án SAI (NGOẠI TRỪ) vì mào đỉnh xương ổ răng vốn là cấu trúc giải phẫu bình thường, khi bị viêm quanh răng thì mào đỉnh bị TIÊU MẤT / MỜ ĐI chứ không phải mới 'xuất hiện'. (Lưu ý bổ sung: nếu đề hỏi 'Hình ảnh nào là dấu hiệu trực tiếp của tiêu xương ổ răng, TRỪ' thì 'Giãn dây chằng nha chu' là tổn thương của dây chằng chứ chưa phải mất xương; nhưng trong cấu trúc 4 câu A, B, C, D của K118 đợt 2 có câu D 'Xuất hiện mào đỉnh', đáp án NGOẠI TRỪ chính xác là D)."
     },
@@ -2958,13 +2957,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Răng hàm mặt - Lec 17: Viêm quanh răng",
       "q": "Câu 166 (Câu 139 - K118 - đợt 2). Đặc điểm của viêm quanh răng",
       "options": [
-        "A. Xảy ở các răng đối xứng 2 cung hàm",
-        "B. Tăng nhạy cảm do hở lợi và mòn ximent",
-        "C. Tổn thương ổ răng là từ cổ gp -> mào đỉnh",
-        "D. Hẹp lợi ??"
+        "A. Luôn chỉ xảy ra ở các răng đối xứng hai cung hàm",
+        "B. Chỉ gây tăng nhạy cảm ngà do mòn men cơ học mà không mất bám dính",
+        "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu (CEJ) đến mào đỉnh xương ổ răng",
+        "D. Phì đại lợi đơn thuần không kèm mất bám dính và không tiêu xương ổ răng"
       ],
       "correct_idx": 2,
-      "ans": "C. Tổn thương tiêu xương ổ răng được đo từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (Hoặc B. Tăng nhạy cảm răng do tụt lợi và mòn xê măng nếu câu C trong đề gốc ghi sai mốc giải phẫu)",
+      "ans": "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu (CEJ) đến mào đỉnh xương ổ răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: C. Tổn thương tiêu xương ổ răng được đo từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (Hoặc B. Tăng nhạy cảm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh Viêm quanh răng (Periodontitis):\n1. Về đánh giá tổn thương mất bám dính và tiêu xương ổ răng (Ý C - tương đương đáp án câu 134): Mốc giải phẫu cố định duy nhất để đo độ mất bám dính lâm sàng (CAL - Clinical Attachment Loss) và đo mức độ tiêu xương ổ răng trên X-quang là CỔ RĂNG GIẢI PHẪU (tức đường nối men - xê măng, CEJ). Độ tiêu xương ổ răng được tính từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (chứ không tính từ bờ lợi tự do hay cổ răng lâm sàng vì bờ lợi thay đổi khi phì đại hoặc tụt lợi).\n2. Về triệu chứng cơ năng kèm theo (Ý B): Khi viêm quanh răng gây tiêu xương ổ răng và tụt lợi (lộ chân răng), lớp xê măng (cementum) ở cổ răng rất mỏng (chỉ 20–50 micromet) dễ bị mòn đi khi chải răng, làm lộ các ống ngà chân răng ra môi trường miệng, gây triệu chứng TĂNG NHẠY CẢM NGÀ (ê buốt chân răng khi ăn uống nóng, lạnh, chua, ngọt hoặc khi chải răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A ('Xảy ra ở các răng đối xứng 2 cung hàm') sai đối với bệnh viêm quanh răng mạn tính thông thường (vì tổn thương phụ thuộc vào vị trí tích tụ mảng bám, cao răng, sang chấn khớp cắn tại chỗ nên không đối xứng); chỉ đúng đối với thể đặc biệt là Viêm quanh răng tấn công khu trú ở tuổi thanh thiếu niên (tổn thương đối xứng ở răng hàm lớn thứ nhất và răng cửa).\n- D ('Hẹp lợi') sai vì chiều rộng lợi dính hẹp không phải là đặc điểm chẩn đoán hay nguyên nhân gây viêm quanh răng (đặc điểm chính của viêm quanh răng là hình thành túi nha chu bệnh lý, mất bám dính và tiêu xương ổ răng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nĐề gốc bị KHUYẾT ĐÁP ÁN (`raw_answer` trống), là câu hỏi cùng cặp với câu 134 ('Đặc điểm viêm quanh răng'). HIỆU ĐÍNH & PHỤC DỰNG ĐỀ GỐC:\nĐối chiếu trực tiếp với câu 134 (K118 đợt 1) và nội dung bài giảng Viêm quanh răng ĐHYHN:\n- A. Xảy ra ở các răng đối xứng 2 cung hàm (Sai đối với viêm quanh răng mạn tính nói chung).\n- B. Tăng nhạy cảm ngà do tụt lợi và mòn/lộ xê măng chân răng.\n- C. Tổn thương tiêu xương ổ răng được xác định từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng.\n- D. Hẹp lợi dính là nguyên nhân trực tiếp gây bệnh (Sai).\nPHÂN TÍCH ĐÁP ÁN: Ở câu 134 (cùng đề K118), đáp án chuẩn là 'Đo tiêu xương ổ răng từ cổ răng (cổ giải phẫu) đến mào đỉnh xương ổ răng' (tương ứng phương án C của câu 139 này). Bên cạnh đó, phương án B ('Tăng nhạy cảm do tụt lợi/hở lợi và mòn xê măng làm lộ ngà chân răng') cũng là một triệu chứng cơ năng đúng của viêm quanh răng khi có tụt lợi. Do đó trong phần đáp án, ta chốt C (đồng bộ 100% với câu 134) và lưu ý thêm phương án B nếu câu C trong đề thật bị sửa thành câu sai (ví dụ: 'đo từ cổ lâm sàng đến mào đỉnh')."
     },
