@@ -2,6 +2,26 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.6] - 2026-12-20
+
+### 🧠 Mở Rộng Học Phần S2.8 Thần Kinh – Hành Vi (Y3): +463 Câu Hỏi & Bảo Toàn Toàn Bộ 20 Hình Ảnh CĐHA / Giải Phẫu (`412 → 875 Câu`, `12 → 45 Case`)
+- **Nạp mới 6 bộ đề chuẩn hóa ĐHYHN** từ `Tong_Hop_Giai_Chi_Tiet_10_Tai_Lieu_Module_S28_DHYHN.xlsx` nối tiếp vào [`data/courses/s28_than_kinh_hanh_vi.js`](data/courses/s28_than_kinh_hanh_vi.js) (`#413`–`#875`), nâng tổng quy mô toàn hệ thống lên **22 Học phần • 5.896 Câu hỏi • 368 Chùm Case**:
+  - `Phần VIII`: **EC-2425 Review S2.8** (`96` câu, `#413`–`#508`, `6` chùm Case).
+  - `Phần IX`: **K119 ALC Chữa** (`69` câu, `#509`–`#577`, `4` chùm Case).
+  - `Phần X`: **K120 S2.8** (`86` câu thực, `#578`–`#663`, `7` chùm Case — bỏ 3 số khuyết `#54, #69, #70` trong đề gốc).
+  - `Phần XI`: **K121 S2.8** (`52` câu, `#664`–`#715`, `4` chùm Case).
+  - `Phần XII`: **K119 Review Độc lập** (`90` câu, `#716`–`#805`, `9` chùm Case).
+  - `Phần XIII`: **K118 37HMU** (`70` câu thực, `#806`–`#875`, `3` chùm Case — bỏ mục `#25` bị để trống trong đề gốc) và chuyển phần trống tự biên soạn sang `Phần XIV`.
+  - Đối chiếu chống trùng lặp: các bộ `K118_SVTN`, `K118_DOIMAU`, `SVTN-1..48` và `K117_ISSR_EXTRA` đã có từ `Phần IV`, `Phần V`, `Phần VII` không bị nạp trùng.
+- **Bảo toàn & nhúng nguyên bản 20 hình ảnh gốc (JPEG/PNG base64 offline-ready):**
+  - Nhúng đầy đủ ảnh MRA đa giác Willis (`M1 MCA`), CLVT cột sống cổ cửa sổ xương, MRI C6 Brown-Séquard, MRI T2W sagittal cột sống thắt lưng, MRI T2W axial não thất III, MRI DWI/T2W nhồi máu MCA trái, sơ đồ cắt ngang tủy sống (`A–K` và `1–11`), sơ đồ dẫn truyền thị giác `A–E`, sơ đồ mạch đốt sống–thân nền tư thế Towne (`1–6`) và ảnh khám vận nhãn 3 hướng (`liệt dây VI trái`) vào **53 câu hỏi có hình ảnh** (gồm **39 câu mới** và **14 câu tương ứng tại `Phần V` & `Phần VII`** như `q_251`–`q_254`, `q_278`–`q_279`, `q_286`, `q_335`, `q_358`–`q_361`, `q_385`, `q_392`).
+- **Chuẩn hóa y khoa & dữ liệu theo [`STANDARDS_GUIDE.md`](STANDARDS_GUIDE.md):**
+  - Hoàn thiện đủ 4 phương án A–D chuẩn giáo trình ĐHYHN cho toàn bộ câu khuyết phương án (`K119_ALC`, `K120_S28 #80`, `K121_S28 #17, #36, #56, #59`), sửa lỗi OCR (`parkínon` → `Parkinson`) và đính chính các câu bẫy đáp án gốc (`is_trap: true` + `trap_note`, gồm `K119_ALC #5, #18, #19, #54.1, #57` cùng các câu bẫy đổi đáp án ĐHYHN ở `EC2425`, `K120`, `K121`, `K119_90Q`, `K118_37HMU`).
+  - Nhóm chuẩn **33 chùm Case lâm sàng mới** (`clusters` + `stem_id`) với giải thích tách riêng hoàn toàn cho từng tiểu câu và phân tích đầy đủ từng phương án sai.
+  - Bảo toàn 100% `id`, `num` cũ (`q_1`–`q_412`) và `storageNamespace`; cập nhật đồng bộ `index.html`, `sw.js`, `package.json`, `README.md`, `js/analytics.js`, `assets/banner-v250.svg`.
+
+---
+
 ## [v2.5.5] - 2026-12-20
 
 ### 🧩 Tách Riêng Giải Thích Câu Hỏi Thân Chung, Làm Sạch Đáp Án & Sửa Dính Chữ Toàn Hệ Thống (1.802 Câu Hỏi / 21 Học Phần)

@@ -368,7 +368,7 @@ function openKeyboardShortcutsHelpModal() {
       '<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">' +
         '<div class="font-extrabold text-teal-900 text-sm">🌐 Điều hướng Toàn cục</div>' +
         '<ul class="space-y-1.5 text-slate-700">' +
-          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Ctrl + K</kbd>: Tìm kiếm xuyên toàn bộ 22 Học phần (5.433 câu)</li>' +
+          '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Ctrl + K</kbd>: Tìm kiếm xuyên toàn bộ 22 Học phần (5.896 câu)</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">G</kbd>: Mở Pop-up Danh sách &amp; Chọn nhanh Câu hỏi (mọi lúc)</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">Alt + 1..7</kbd>: Chuyển nhanh giữa 7 Tab chức năng</li>' +
           '<li><kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">M</kbd>: Mở Cổng chọn 22 Học phần • <kbd class="px-1.5 py-0.5 rounded bg-white border font-mono font-bold">L</kbd>: Tra cứu Lâm sàng</li>' +
