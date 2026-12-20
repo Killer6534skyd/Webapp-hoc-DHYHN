@@ -2,6 +2,26 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.5] - 2026-12-20
+
+### 🧩 Tách Riêng Giải Thích Câu Hỏi Thân Chung, Làm Sạch Đáp Án & Sửa Dính Chữ Toàn Hệ Thống (1.802 Câu Hỏi / 21 Học Phần)
+- **Tách riêng hoàn toàn đáp án và giải thích của từng tiểu câu trong chùm thân chung (`stem_id`):**
+  - Gỡ toàn bộ giải thích dùng chung (`_e` / `_sharedExps`) và viết lại giải thích độc lập cho từng câu con trên **hơn 205 chùm Case thân chung (> 600 tiểu câu)** tại 17 học phần (`s312_3_di_ung`, `s312_6_tmh`, `s312_2_lao`, `s312_4_da_lieu`, `s39_yhct`, `s311_csskbd`, `s312_1_phcn`, `s211_sinh_duc_sinh_san`, `s36_gmhs_hscc`, `s37_s38_ung_thu`, `s28_than_kinh_hanh_vi`, `s312_8_ptthtm`, `s312_7_rhm`, `s22_ntmd`, `s312_5_mat`, `s310_truyen_nhiem`, `s38_tam_than`).
+  - Mỗi tiểu câu chỉ hiển thị **đúng đáp án và giải thích của riêng câu đó** (không còn lẫn đáp án/giải thích các câu cùng chùm; độ tương đồng Jaccard giữa mọi cặp câu cùng chùm `< 0,45`).
+- **Gỡ giải thích thêm & ghi chú trong dòng đáp án (`q.ans`) và phương án (`q.options`):**
+  - Chuẩn hóa **100% `q.ans === q.options[q.correct_idx]`** trên toàn bộ **5.433/5.433 câu hỏi** (cả ở dữ liệu gốc và khóa cứng trong [`sanitizeSingleQuestionAnswer`](data/courses-bootstrap.js)).
+  - Làm sạch **> 300 phương án lựa chọn** bị dính giải thích phụ trong ngoặc, ghi chú sinh viên (`(chắc là cái này)`, `(đề khác: ...)`, `C. blabla`, `là HOÀN TOÀN CHÍNH XÁC`), phương án 1 chữ cái (`A. A`/`B. B`/`C. C`/`D. D`), phương án dính nhiều lựa chọn (`A. 6H B. 3HR...`) và các phương án nhiễu bị chép nhầm; mọi chi tiết chuyên môn đều được chuyển gọn vào `q.exp`.
+  - **Đính chính thêm 18 khóa đáp án sai (`correct_idx`)** theo giáo trình ĐHYHN & Bộ Y tế (`s12:q_362`, `s39:q_73`, `s311:q_124`, `s312_1:q_8,q_9,q_23,q_28`, `s312_3:q_12,q_15,q_81,q_132`, `s312_4:q_3,q_137`, `s312_6:q_80`, `s312_7:q_22,q_61,q_62`, `s312_8:q_84`) và tái cấu trúc chuẩn 4 câu `s312_1:q_16–q_19`.
+- **Sửa triệt để lỗi dính chữ & ký tự OCR:** Tách toàn bộ cụm từ tiếng Việt bị dính chữ (`TPTnướctiểu`, `Côngthứcmáu`, `NằmgiườngbộtTalc`, `Đặcđiểmtổnthương`, `Xơcứngbìhệthống`, `NhữngCoenzym`, `giảiép`, `tạngvà`, `CNXHkhông`, `chứngMendelson`, `DƯỠNGẨM`...), lỗi thiếu khoảng trắng sau dấu câu và các ký tự OCR ngoại lai lẫn trong văn bản.
+- **Bảo toàn 100%** `id`, `num`, tổng số câu và `storageNamespace` (không ảnh hưởng tiến độ ôn tập / SRS trong `localStorage`). Bundle đơn file gọn hơn (`15,99 MB → 14,81 MB`).
+
+### 🛡️ Nâng Cấp Bộ Kiểm Định Tự Động ([`scripts/validate-project.js`](scripts/validate-project.js))
+- Bắt buộc `q.ans === q.options[q.correct_idx]` trên toàn bộ 5.433 câu hỏi.
+- Cấm mọi cặp câu cùng `stem_id` dùng chung/trùng lặp giải thích (`Jaccard ≥ 0,45`) hoặc gộp nhiều tiêu đề `Câu/Ý`.
+- Chặn tự động từ tiếng Việt dính chữ (`V+C+V`), phương án dính nhiều lựa chọn (`B. 3HR...`) và ghi chú phụ trong phương án.
+
+---
+
 ## [v2.5.4] - 2026-12-19
 
 ### 🩺 Tổng Rà Soát & Chuẩn Hóa Chất Lượng Y Khoa Toàn Hệ Thống (617 Câu Hỏi / 20 Học Phần)

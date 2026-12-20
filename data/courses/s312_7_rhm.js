@@ -56,7 +56,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Hay gặp do thời gian mọc ngắn"
       ],
       "correct_idx": 0,
-      "ans": "a. Ít gặp do thời gian mọc dài",
+      "ans": "A. Ít gặp do thời gian mọc dài",
       "hint": "Gợi ý (Lec 1: Bộ răng + Tai biến mọc răng): Đối chiếu chuẩn kiến thức Lec 1: Bộ răng + Tai biến mọc răng ĐHYHN. Đáp án chuẩn: a. Ít gặp do thời gian mọc dài.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Bộ răng và Tai biến mọc răng):\n- Về mặt sinh lý, quá trình mọc răng vĩnh viễn diễn ra chậm rãi, thời gian mọc một răng kéo dài trung bình khoảng 6 tháng và toàn bộ quá trình thay răng kéo dài nhiều năm (từ 6 tuổi đến 12-13 tuổi, trừ răng khôn). Nhờ thời gian mọc dài, quá trình tiêu xương ổ răng, tiêu chân răng sữa và mở lợi diễn ra từ từ nên mô lợi và toàn thân thích nghi tốt.\n- Hơn nữa, 20 răng vĩnh viễn thay thế đã có các răng sữa tương ứng giữ chỗ trước đó trên cung hàm và định hướng ống dẫn mọc răng (gubernacular canal).\n- Do đó, tai biến và biến chứng toàn thân/viêm nhiễm tại chỗ khi mọc răng vĩnh viễn (trừ răng khôn) rất ít gặp so với mọc răng sữa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Ít gặp do thời gian mọc ngắn'): Sai vì thời gian mọc răng vĩnh viễn thực tế là dài (khoảng 6 tháng/răng), không phải ngắn.\n- Phương án c ('Hay gặp do thời gian mọc dài'): Sai về tần suất chung của biến chứng viêm nhiễm/toàn thân khi mọc răng vĩnh viễn; tuy nhiên 'Hay gặp do thời gian mọc dài và thiếu chỗ' sẽ ĐÚNG nếu câu hỏi hỏi riêng về 'Tai biến mọc răng khôn (răng số 8) hàm dưới' hoặc 'Biến chứng mọc răng sữa' (răng sữa mọc trong thời gian ngắn 24-30 tháng cho 20 răng nên hay gặp rối loạn toàn thân và tại chỗ).\n- Phương án d ('Hay gặp do thời gian mọc ngắn'): Sai đối với răng vĩnh viễn; mệnh đề 'Hay gặp' sẽ ĐÚNG khi nói về tai biến mọc răng sữa ở trẻ nhỏ (từ tháng thứ 6 đến 30 tháng tuổi) hoặc tai biến viêm quanh thân răng ở răng số 8 mọc lệch/ngầm.",
       "is_trap": true,
@@ -86,13 +86,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 1: Bộ răng + Tai biến mọc răng",
       "q": "Câu 3 (Câu 3 - K117 - đợt 1). Biến chứng cơ học mọc răng vĩnh viễn",
       "options": [
-        "A. Răng hàm lớn thứ nhất mọc đổ ra trc",
+        "A. Răng hàm lớn thứ nhất mọc đổ ra trước",
         "B. Răng mọc chen chúc, mọc lệch",
         "C. Còn răng sữa trên cung hàm",
-        "D. Thiếu răng vĩnh viễn (chọn 3 đa)"
+        "D. Thiếu răng vĩnh viễn"
       ],
       "correct_idx": 0,
-      "ans": "a. Răng hàm lớn thứ nhất mọc đổ ra trước; b. Răng mọc chen chúc, mọc lệch; c. Còn răng sữa trên cung hàm (Chọn a, b, c)",
+      "ans": "A. Răng hàm lớn thứ nhất mọc đổ ra trước",
       "hint": "Gợi ý (Lec 1: Bộ răng + Tai biến mọc răng): Đối chiếu chuẩn kiến thức Lec 1: Bộ răng + Tai biến mọc răng ĐHYHN. Đáp án chuẩn: a. Răng hàm lớn thứ nhất mọc đổ ra trước; b. Răng mọc chen chúc, mọc lệch; c. Còn răng sữa trên cung hàm (Chọn.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bộ răng và tai biến mọc răng' (Viện Đào tạo RHM - ĐHYHN), các biến chứng cơ học trong quá trình mọc răng vĩnh viễn bao gồm 3 nhóm chính:\n- (a) Răng hàm lớn thứ nhất (R6) mọc đổ ra trước (di gần) khi mất sớm răng sữa số 5 (Răng E) mà không có bộ phận giữ khoảng, gây kẹt răng số 5 vĩnh viễn.\n- (b) Răng mọc chen chúc, mọc lệch (lệch ngoài tiền đình, lệch trong phía lưỡi/vòm miệng) do thiếu khoảng trên cung hàm.\n- (c) Còn răng sữa trên cung hàm (răng sữa chậm thay/không tiêu chân) cản trở vị trí mọc đúng của răng vĩnh viễn.\nDo đó cả 3 ý a, b, c đều là các biến chứng cơ học của mọc răng vĩnh viễn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án d ('Thiếu răng vĩnh viễn'): Sai vì thiếu răng vĩnh viễn (bẩm sinh không hình thành mầm răng do rối loạn giai đoạn lá răng/nụ răng trong thời kỳ phôi thai, thường gặp ở răng số 8, răng cửa bên hàm trên R2, răng hàm nhỏ thứ hai R5) là bất thường về số lượng răng bẩm sinh, không phải là biến chứng cơ học sinh ra trong quá trình răng mọc. Phương án này sẽ ĐÚNG nếu câu hỏi hỏi về 'Các bất thường bẩm sinh về số lượng của bộ răng' hoặc 'Nguyên nhân làm răng sữa tồn tại lâu trên cung hàm ở người trưởng thành'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi nhiều lựa chọn (chọn 3 đáp án đúng trong 4 phương án a, b, c, d). Nội dung câu hỏi và đáp án gốc (a, b, c) hoàn toàn khớp với bài giảng RHM ĐHYHN. Không cần chỉnh sửa."
     },
@@ -111,7 +111,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "correct_idx": 1,
       "ans": "B. Viêm tấy sàn miệng",
       "hint": "Gợi ý (Lec 1: Bộ răng + Tai biến mọc răng): Đối chiếu chuẩn kiến thức Lec 1: Bộ răng + Tai biến mọc răng ĐHYHN. Đáp án chuẩn: B. Viêm tấy sàn miệng.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Tai biến mọc răng vĩnh viễn (đặc biệt là răng hàm lớn thứ ba hàm dưới - răng số 8) gây ra các biến chứng viêm nhiễm theo mức độ từ nhẹ đến nặng: khởi đầu là viêm quanh thân răng (pericoronitis) -> viêm lợi loét hoại tử -> viêm mô tế bào khu trú (áp xe má, áp xe cơ cắn, áp xe di trú tiền đình Буisson).\n- Khi nhiễm khuẩn từ răng khôn hàm dưới vượt qua giới hạn giải phẫu (đặc biệt do chân răng 8 nằm dưới đường chéo trong / gờ hàm móng hoặc mủ phá vỡ mặt trong xương hàm dưới lan vào khoang dưới hàm, dưới lưỡi hai bên), nó gây ra biến chứng nhiễm trùng NẶNG NHẤT và nguy hiểm đến tính mạng là 'Viêm tấy sàn miệng' (Viêm mô tế bào hoại thư lan tỏa sàn miệng - Phlegmon sàn miệng Ludwig's angina).\n- Bệnh cảnh tiến triển tối cấp với hoại tử cơ, sinh hơi, nhiễm trùng nhiễm độc toàn thân nặng và chèn ép đường thở cấp tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Viêm mô tế bào'): Chưa phải là đáp án đặc hiệu nhất cho mức độ 'nặng/nguy kịch' so với viêm tấy sàn miệng, vì viêm mô tế bào thông thường (như viêm mô tế bào thanh dịch vùng má) là biến chứng lan rộng mức độ vừa và đáp ứng tốt với kháng sinh. A sẽ ĐÚNG khi hỏi 'Biến chứng phần mềm hay gặp nhất của tai biến mọc răng khôn'.\n- Phương án C ('Viêm amydal'): Sai vì viêm quanh thân răng số 8 có thể gây triệu chứng giả viêm họng/viêm amidan (nuốt đau, sưng trụ trước màn hầu), chứ bản thân viêm amidan không phải là biến chứng nhiễm trùng nặng điển hình của mọc răng. C sẽ ĐÚNG khi hỏi về 'Chẩn đoán phân biệt với viêm quanh thân răng khôn hàm dưới thể cấp tính lan ra trụ trước màn hầu'.\n- Phương án D ('Không đáp án nào đúng'): Sai vì B đã đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi gốc hỏi về 'Biến chứng do mọc răng vĩnh viễn nặng'. Cần lưu ý ngữ cảnh bài giảng RHM ĐHYHN phân biệt biến chứng nhiễm trùng lan rộng thông thường (viêm mô tế bào khu trú) với biến chứng nhiễm trùng nặng đe dọa tính mạng (Viêm tấy sàn miệng / Phlegmon sàn miệng Ludwig do tai biến mọc răng khôn hàm dưới). Giữ nguyên đáp án B."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Tai biến mọc răng vĩnh viễn (đặc biệt là răng hàm lớn thứ ba hàm dưới - răng số 8) gây ra các biến chứng viêm nhiễm theo mức độ từ nhẹ đến nặng: khởi đầu là viêm quanh thân răng (pericoronitis) -> viêm lợi loét hoại tử -> viêm mô tế bào khu trú (áp xe má, áp xe cơ cắn, áp xe di trú tiền đình Bouisson).\n- Khi nhiễm khuẩn từ răng khôn hàm dưới vượt qua giới hạn giải phẫu (đặc biệt do chân răng 8 nằm dưới đường chéo trong / gờ hàm móng hoặc mủ phá vỡ mặt trong xương hàm dưới lan vào khoang dưới hàm, dưới lưỡi hai bên), nó gây ra biến chứng nhiễm trùng NẶNG NHẤT và nguy hiểm đến tính mạng là 'Viêm tấy sàn miệng' (Viêm mô tế bào hoại thư lan tỏa sàn miệng - Phlegmon sàn miệng Ludwig's angina).\n- Bệnh cảnh tiến triển tối cấp với hoại tử cơ, sinh hơi, nhiễm trùng nhiễm độc toàn thân nặng và chèn ép đường thở cấp tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Viêm mô tế bào'): Chưa phải là đáp án đặc hiệu nhất cho mức độ 'nặng/nguy kịch' so với viêm tấy sàn miệng, vì viêm mô tế bào thông thường (như viêm mô tế bào thanh dịch vùng má) là biến chứng lan rộng mức độ vừa và đáp ứng tốt với kháng sinh. A sẽ ĐÚNG khi hỏi 'Biến chứng phần mềm hay gặp nhất của tai biến mọc răng khôn'.\n- Phương án C ('Viêm amydal'): Sai vì viêm quanh thân răng số 8 có thể gây triệu chứng giả viêm họng/viêm amidan (nuốt đau, sưng trụ trước màn hầu), chứ bản thân viêm amidan không phải là biến chứng nhiễm trùng nặng điển hình của mọc răng. C sẽ ĐÚNG khi hỏi về 'Chẩn đoán phân biệt với viêm quanh thân răng khôn hàm dưới thể cấp tính lan ra trụ trước màn hầu'.\n- Phương án D ('Không đáp án nào đúng'): Sai vì B đã đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi gốc hỏi về 'Biến chứng do mọc răng vĩnh viễn nặng'. Cần lưu ý ngữ cảnh bài giảng RHM ĐHYHN phân biệt biến chứng nhiễm trùng lan rộng thông thường (viêm mô tế bào khu trú) với biến chứng nhiễm trùng nặng đe dọa tính mạng (Viêm tấy sàn miệng / Phlegmon sàn miệng Ludwig do tai biến mọc răng khôn hàm dưới). Giữ nguyên đáp án B."
     },
     {
       "id": "q_5",
@@ -126,7 +126,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Túi quanh răng có độ sâu thăm khám > 3mm"
       ],
       "correct_idx": 1,
-      "ans": "B. Là quá trình liên tục (Hoặc nếu đề gốc viết đúng thuật ngữ nha chu ở ý C là 'Tiêu xương dọc/chéo hình thành túi trong xương' / 'Tiêu xương ngang hình thành túi trên xương' thì chọn C)",
+      "ans": "B. Là quá trình liên tục",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: B. Là quá trình liên tục (Hoặc nếu đề gốc viết đúng thuật ngữ nha chu ở ý C là 'Tiêu xương dọc/chéo hình thành.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuẩn theo Giáo trình Nha chu - Viện Đào tạo RHM - Đại học Y Hà Nội:\n1. Bản chất của Viêm quanh răng mạn tính (Chronic Periodontitis):\n- Là bệnh nhiễm khuẩn mạn tính gây phá hủy các mô nâng đỡ răng (lợi, dây chằng quanh răng, xương ổ răng và xê măng chân răng).\n- Dấu hiệu lâm sàng quan trọng nhất (tiêu chuẩn vàng để chẩn đoán phân biệt với viêm lợi) là sự mất bám dính lâm sàng và hình thành TÚI QUANH RĂNG thực sự có độ sâu thăm khám > 3mm (không phải viêm lợi).\n2. Phân biệt cơ chế tiêu xương và phân loại túi quanh răng (Điểm cốt lõi cần đính chính từ note cũ):\n- Túi quanh răng trên xương (Suprabony pocket): Đáy túi nằm ở phía thân răng so với đỉnh mào xương ổ răng; tương ứng trên X-quang là hình ảnh TIÊU XƯƠNG NGANG (chiều cao mào xương ổ giảm đều song song với đường nối men - xê măng).\n- Túi quanh răng trong xương (Infrabony / Intrabony pocket): Đáy túi nằm ở phía chóp răng so với đỉnh mào xương ổ răng kế cận (thành túi có thành xương ổ răng); tương ứng trên X-quang là hình ảnh TIÊU XƯƠNG DỌC hay TIÊU XƯƠNG CHÉO (thường gặp khi có thêm sang chấn khớp cắn hoặc nhồi nhét thức ăn kẽ răng).\n3. Do trong đề recall ý A sai ('Viêm lợi là quan trọng nhất' -> sai, túi quanh răng > 3mm mới quan trọng nhất) và ý C ghép sai cặp ('Tiêu xương ngang hình thành túi trong xương'), nên phương án B ('Là quá trình liên tục' - mô tả tính chất tiến triển mạn tính không tự khỏi của VQR mạn từ viêm lợi -> phá hủy dây chằng -> tiêu xương -> lung lay mất răng) là phương án đúng trong đề nguyên bản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Viêm lợi là quan trọng nhất'): Sai vì viêm lợi chỉ là tổn thương khu trú ở mô lợi bề mặt, chưa có phá hủy dây chằng và xương ổ răng; dấu hiệu quan trọng nhất của viêm quanh răng phải là 'Túi quanh răng có độ sâu thăm khám > 3mm' (kèm mất bám dính và tiêu xương ổ răng). Phương án A chỉ ĐÚNG khi nói về 'Giai đoạn khởi đầu bắt buộc trước khi chuyển thành viêm quanh răng' (mọi VQR đều khởi đầu từ viêm lợi, nhưng không phải mọi viêm lợi đều thành VQR).\n- Phương án C ('Tiêu xương ngang hình thành túi trong xương'): Sai vì tiêu xương ngang chỉ hình thành túi quanh răng TRÊN xương (suprabony pocket). Phương án C sẽ ĐÚNG khi sửa thành 'Tiêu xương dọc (hoặc tiêu xương chéo) hình thành túi trong xương' hoặc 'Tiêu xương ngang hình thành túi quanh răng trên xương'.",
       "is_trap": true,
@@ -162,7 +162,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Túi quanh răng >3mm"
       ],
       "correct_idx": 3,
-      "ans": "d. Túi quanh răng >3mm",
+      "ans": "D. Túi quanh răng >3mm",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: d. Túi quanh răng >3mm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Viêm lợi - Viêm quanh răng (ĐHYHN):\n- Trong các dấu hiệu lâm sàng của bệnh vùng quanh răng, 'Túi quanh răng > 3mm' là dấu hiệu đặc trưng và quan trọng nhất để khẳng định bệnh đã chuyển từ giai đoạn Viêm lợi (Gingivitis - tổn thương có hồi phục, độ sâu thăm khám <= 3mm) sang giai đoạn Viêm quanh răng (Periodontitis - tổn thương phá hủy không hồi phục hệ thống bám dính quanh răng).\n- Khi biểu mô kết nối (junctional epithelium) bị phá hủy và di chuyển về phía chóp răng, rãnh lợi bình thường (1-3mm) biến thành túi quanh răng bệnh lý (> 3mm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Tiêu xương ổ răng'): Là dấu hiệu cận lâm sàng trên X-quang (mờ/mất lá cứng lamina dura ở đỉnh vách xương gian răng, giảm chiều cao mào xương ổ > 2mm so với ranh giới men - xê măng), đứng sau dấu hiệu lâm sàng túi quanh răng > 3mm khi khám chẩn đoán. ĐÚNG khi hỏi về 'Triệu chứng X-quang quan trọng nhất của viêm quanh răng'.\n- Phương án b ('Chảy máu lợi') và c ('Lợi phù nề, sưng đỏ'): Sai vì đây là các triệu chứng của Viêm lợi (xuất hiện ở cả viêm lợi đơn thuần lẫn viêm quanh răng), không có giá trị quyết định để khẳng định đã có viêm quanh răng. b và c sẽ ĐÚNG khi hỏi về 'Triệu chứng lâm sàng sớm nhất và phổ biến nhất của bệnh viêm lợi mảng bám'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi tương đồng với câu 6 nhưng mở rộng thêm các triệu chứng của viêm lợi (chảy máu lợi, lợi phù nề sưng đỏ). Không cần sửa đề, giữ nguyên đáp án D."
     },
@@ -196,7 +196,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Đặc điểm giải phẫu răng"
       ],
       "correct_idx": 3,
-      "ans": "d. Đặc điểm giải phẫu răng",
+      "ans": "D. Đặc điểm giải phẫu răng",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: d. Đặc điểm giải phẫu răng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Viêm lợi và Viêm quanh răng' (ĐHYHN), các yếu tố nguy cơ toàn thân và dịch tễ của bệnh Viêm quanh răng được chia thành 2 nhóm:\n1. Các yếu tố nguy cơ không thay đổi được: Tuổi (a), Giới tính (b), Chủng tộc và Yếu tố di truyền / tính đa hình gen (c).\n2. Các yếu tố nguy cơ thay đổi được: Vi khuẩn mảng bám đặc hiệu, Hút thuốc lá, Đái tháo đường, Béo phì, Loãng xương, HIV/AIDS, Căng thẳng thần kinh (Stress).\nTrong khi đó, 'Đặc điểm giải phẫu răng' (bất thường hình thể răng, răng mọc lệch lạc, chen chúc, rãnh cổ răng...) được xếp vào nhóm 'Các yếu tố thuận lợi tại chỗ giúp tích tụ mảng bám' trong bài Viêm lợi, không nằm trong danh mục các yếu tố nguy cơ hệ thống của Viêm quanh răng trong slide bài giảng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Tuổi'), b ('Giới'), c ('Chủng tộc, di truyền'): Đều là các yếu tố nguy cơ không thay đổi được của bệnh viêm quanh răng (tỷ lệ và mức độ nặng của VQR tăng theo tuổi do tích lũy tổn thương mô nha chu; nam giới thường có tỷ lệ mắc cao hơn nữ giới do thói quen vệ sinh răng miệng và hút thuốc; yếu tố đa hình gen IL-1 làm tăng đáp ứng viêm phá hủy xương).\n- Phương án d ('Đặc điểm giải phẫu răng'): Sẽ ĐÚNG khi câu hỏi hỏi về 'Các yếu tố thuận lợi tại chỗ làm tăng tích tụ mảng bám gây viêm lợi'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc chính xác theo bảng phân loại 'Các yếu tố nguy cơ của bệnh viêm quanh răng' trong bài giảng Lec 2 (Viện Đào tạo RHM - ĐHYHN). Giữ nguyên đáp án D."
     },
@@ -247,7 +247,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Răng chen chúc"
       ],
       "correct_idx": 1,
-      "ans": "b. Vi khuẩn mảng bám",
+      "ans": "B. Vi khuẩn mảng bám",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: b. Vi khuẩn mảng bám.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Nguyên nhân trực tiếp và quyết định gây ra Viêm lợi mảng bám (Plaque-induced gingivitis) là 'Vi khuẩn trong mảng bám răng' (và các độc tố, enzyme, sản phẩm chuyển hóa của chúng kích hoạt phản ứng viêm tại mô lợi).\n- Mối liên hệ nhân quả này đã được chứng minh kinh điển: khi ngừng vệ sinh răng miệng để mảng bám tích tụ thì 100% xuất hiện viêm lợi sau 10-21 ngày; khi loại bỏ mảng bám thì viêm lợi thoái lui hoàn toàn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Cao răng'), c ('Vết trám sai kỹ thuật' - trám thừa/hở bờ dưới lợi), d ('Răng chen chúc'): Đều SAI khi hỏi về nguyên nhân trực tiếp, bởi vì bản thân cao răng (mảng bám đã khoáng hóa), miếng trám thừa hay răng chen chúc không trực tiếp tiết độc tố gây viêm lợi mà chúng đóng vai trò là 'Các yếu tố thuận lợi tại chỗ (Local predisposing/retentive factors)' tạo bề mặt thô ráp hoặc ngóc ngách giữ mảng bám vi khuẩn và cản trở việc làm sạch mảng bám. Các phương án a, c, d sẽ ĐÚNG khi hỏi về 'Các yếu tố thuận lợi tại chỗ làm tích tụ mảng bám trong bệnh viêm lợi'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi phân biệt giữa 'Nguyên nhân trực tiếp' (vi khuẩn mảng bám) và 'Yếu tố thuận lợi tại chỗ' (cao răng, vết trám sai kỹ thuật, răng chen chúc) của Viêm lợi mảng bám. Không cần sửa đề, giữ nguyên đáp án B."
     },
@@ -259,8 +259,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 13 (Câu 14 - K117 - đợt 1). Đâu là yếu tố hình thành mảng bám nhiều",
       "options": [
         "A. Răng mọc chen chúc",
-        "B. Răng hàn...",
-        "C. Răng bị vỡ thân răng trên lợi...",
+        "B. Răng hàn đúng kỹ thuật và đánh bóng nhẵn",
+        "C. Răng bị vỡ thân răng trên lợi đã mài nhẵn",
         "D. Miếng trám ở mặt nhai đúng kỹ thuật"
       ],
       "correct_idx": 0,
@@ -276,9 +276,9 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 14 (Câu 15 - K117 - đợt 1). Dự phòng viêm quanh răng",
       "options": [
         "A. Lấy cao răng, làm sạch mảng bám",
-        "B. Đánh răng 3 lần/ ngày",
-        "C. Điều trị viêm lợi (không biết phải không)",
-        "D. Điều trị viêm lợi"
+        "B. Đánh răng 3 lần/ngày",
+        "C. Điều trị viêm lợi",
+        "D. Sử dụng kháng sinh dự phòng kéo dài"
       ],
       "correct_idx": 0,
       "ans": "A. Lấy cao răng, làm sạch mảng bám",
@@ -295,10 +295,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Loại bỏ mảng bám",
         "B. Lấy cao răng",
         "C. Chải răng ngay sau ăn",
-        "D. Điều trị bắt buộc tại phòng khám khi bệnh nhân đã có cao răng gây viêm lợi/viêm quanh răng"
+        "D. Điều trị phẫu thuật nha chu định kỳ"
       ],
       "correct_idx": 0,
-      "ans": "a. Loại bỏ mảng bám",
+      "ans": "A. Loại bỏ mảng bám",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: a. Loại bỏ mảng bám.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Vì nguyên nhân trực tiếp gây Viêm lợi là vi khuẩn trong mảng bám răng (Dental plaque), nên phương pháp dự phòng (phòng ngừa) viêm lợi hiệu quả và căn bản nhất là 'Loại bỏ mảng bám răng' hàng ngày (bằng biện pháp cơ học như chải răng đúng phương pháp Bass cải tiến và dùng chỉ tơ nha khoa làm sạch kẽ răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Lấy cao răng'): Sai khi hỏi về biện pháp phòng ngừa hàng đầu đối với sự khởi phát viêm lợi, vì cao răng là mảng bám đã vôi hóa (cần can thiệp chuyên khoa định kỳ), trong khi nếu loại bỏ mảng bám tốt hàng ngày thì mảng bám sẽ không thể vôi hóa thành cao răng và không gây viêm lợi. Phương án b sẽ ĐÚNG khi hỏi về 'Điều trị bắt buộc tại phòng khám khi bệnh nhân đã có cao răng gây viêm lợi/viêm quanh răng'.\n- Phương án c ('Chải răng ngay sau ăn'): Không chính xác bằng 'Loại bỏ mảng bám' (hơn nữa ngay sau khi ăn thực phẩm có tính acid, men răng đang mềm tạm thời, chải răng quá mạnh ngay lập tức có thể gây mòn răng, và nếu chải răng không đúng kỹ thuật/không dùng chỉ nha khoa thì vẫn không loại bỏ hết mảng bám kẽ răng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi rõ ràng, chuẩn xác theo bài giảng Viêm lợi - Viêm quanh răng ĐHYHN. Giữ nguyên đáp án A."
     },
@@ -311,8 +311,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Làm giảm mảng bám",
         "B. Loại bỏ một số yếu tố nguy cơ sâu răng",
-        "C. Phương pháp quan trọng nhất và hiệu quả nhất để dự phòng bệnh Viêm lợi và Viêm quanh răng",
-        "D. Viêm lợi là quan trọng nhất"
+        "C. Nhổ sớm các răng sữa",
+        "D. Uống kháng sinh dự phòng"
       ],
       "correct_idx": 1,
       "ans": "B. Loại bỏ một số yếu tố nguy cơ sâu răng",
@@ -331,10 +331,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Tất cả các răng trên cung hàm",
         "B. 4 răng: 14, 16, 34, 36",
         "C. Không có ý nào đúng",
-        "D. Viêm lợi là quan trọng nhất"
+        "D. 6 răng cửa hàm trên và hàm dưới"
       ],
       "correct_idx": 2,
-      "ans": "c. Không có ý nào đúng",
+      "ans": "C. Không có ý nào đúng",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: c. Không có ý nào đúng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Chỉ số Vệ sinh răng miệng đơn giản (OHI-S = DI-S + CI-S, gồm chỉ số mảng bám đơn giản và chỉ số cao răng đơn giản) không khám toàn bộ tất cả các răng trên cung hàm mà chỉ khám đại diện ở 6 mặt răng của 6 răng đại diện cho 6 vùng lục phân (sextants) trên hai hàm (4 vùng răng hàm và 2 vùng răng cửa: kinh điển là các răng 16, 11, 26, 36, 31, 46 hoặc bộ 6 răng đại diện 16, 21, 24, 36, 41, 44 theo Ramfjord ghi trong bài giảng).\n- Do cả phương án a ('Tất cả các răng trên cung hàm') và phương án b ('4 răng: 14, 16, 34, 36') đều sai về số lượng và vị trí răng khám, nên đáp án chính xác là 'c. Không có ý nào đúng'.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Tất cả các răng trên cung hàm'): Sai đối với chỉ số vệ sinh răng miệng ĐƠN GIẢN (OHI-S). Phương án a chỉ ĐÚNG khi khám lập biểu đồ nha chu chi tiết toàn hàm cho bệnh nhân điều trị chuyên sâu hoặc tính chỉ số mảng bám toàn hàm (như chỉ số O'Leary).\n- Phương án b ('4 răng: 14, 16, 34, 36'): Sai vì thiếu hoàn toàn đại diện của vùng răng cửa và cung hàm bên trái hàm trên/bên phải hàm dưới.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc về Chỉ số Vệ sinh răng miệng đơn giản (OHI-S: Simplified Oral Hygiene Index của Greene và Vermillion) bị bỏ trống đáp án (`raw_answer: ''`). ĐÃ SỬA: Bổ sung đáp án chuẩn là 'c. Không có ý nào đúng' vì chỉ số OHI-S khám trên 6 răng đại diện (16, 11, 26, 36, 31, 46 theo chuẩn quốc tế hoặc 6 răng đại diện 6 vùng lục phân như 16, 21, 24, 36, 41, 44 theo phân vùng Ramfjord trong tài liệu giảng dạy), tuyệt đối không phải tất cả các răng (a) và cũng không phải 4 răng (b)."
     },
@@ -381,8 +381,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Viêm lợi mạn tính mức độ nặng",
         "B. Viêm quanh răng mạn tính mức độ nặng",
-        "C. X-quang cận chóp",
-        "D. Xét nghiệm máu"
+        "C. Viêm tủy răng cấp",
+        "D. Áp xe quanh chóp cấp"
       ],
       "correct_idx": 0,
       "ans": "A. Viêm lợi mạn tính mức độ nặng",
@@ -390,7 +390,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_7_rhm_r23",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo chuẩn Viện Đào tạo RHM - ĐHYHN:\n1. Chẩn đoán (Câu 1 -> Chọn A: Viêm lợi mạn tính mức độ nặng):\n- Bệnh nhân có các triệu chứng điển hình của viêm lợi do mảng bám/cao răng mức độ nặng: lợi sưng đỏ rực, phù nề, chảy máu tự nhiên, cao răng độ 3.\n- Điểm mấu chốt quyết định chẩn đoán là 'Độ sâu thăm khám (PPD) = 3 mm': Theo tiêu chuẩn chẩn đoán của Bộ môn Nha chu - ĐHYHN, rãnh lợi có độ sâu <= 3 mm vẫn nằm trong giới hạn của Viêm lợi (chưa hình thành túi quanh răng bệnh lý > 3 mm). Do đó chẩn đoán xác định là Viêm lợi mạn tính mức độ nặng (chứ chưa phải Viêm quanh răng mạn tính).\n2. Cận lâm sàng cần làm (Câu 2 -> Chọn C: X-quang cận chóp):\n- Trên lâm sàng bác sĩ đã thăm khám và đo độ sâu rãnh lợi (3 mm). Bước cận lâm sàng tiếp theo cần làm trong khám nha chu là chụp phim X-quang (X-quang cận chóp) để đánh giá tình trạng đỉnh mào xương ổ răng và lá cứng (lamina dura), khẳng định chắc chắn chưa có tiêu xương ổ răng (phân biệt xác định giữa viêm lợi và viêm quanh răng).\n- Lưu ý thêm: Nếu bệnh nhân có chảy máu lợi tự nhiên rầm rộ không tương xứng với cao răng hoặc kèm thiếu máu, xuất huyết dưới da thì cần làm thêm Công thức máu/Đông máu cơ bản để sàng lọc bệnh máu (như Lơ-xê-mi cấp), nhưng ở đây cao răng độ 3 rất nhiều giải thích được tình trạng viêm lợi nặng chảy máu.\n3. Điều trị (Câu 3 -> Chọn C, D và A nếu buộc chọn 3/4):\n- Nguyên tắc điều trị bắt buộc là loại bỏ nguyên nhân tại chỗ: Lấy cao răng và làm nhẵn bề mặt răng (C), kết hợp hướng dẫn Vệ sinh răng miệng (D) và kiểm soát mảng bám.\n- Phương án B ('Nội nha' - điều trị tủy) chắc chắn SAI vì đây là bệnh lý mô quanh răng, tủy răng hoàn toàn bình thường. Do đó nếu câu hỏi thiết kế chọn 3 trong 4 đáp án A, B, C, D thì chọn A, C, D (hoặc nếu đề thi thật có 5-6 đáp án bao gồm 'Dùng nước súc miệng sát khuẩn / chấm thuốc chống viêm tại lợi' thì chọn Lấy cao răng + Vệ sinh răng miệng + Thuốc sát khuẩn tại chỗ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Viêm quanh răng mạn tính mức độ nặng'): Sai vì độ sâu thăm khám mới dừng ở 3 mm. Phương án B chỉ ĐÚNG khi đề bài cho độ sâu thăm khám túi quanh răng > 3 mm (ví dụ 5-6 mm trở lên đối với mức độ nặng), mất bám dính lâm sàng nhiều và X-quang có tiêu xương ổ răng rõ.\n- C sai (X-quang cận chóp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm lợi mạn tính mức độ nặng).\n- D sai (Xét nghiệm máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm lợi mạn tính mức độ nặng)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Viêm lợi, viêm quanh răng), bệnh nhân có tình trạng lợi sưng đỏ, chảy máu tự nhiên kèm cao răng độ 3, nhưng **độ sâu thăm khám rãnh lợi = 3 mm** (≤ 3 mm, chưa hình thành túi quanh răng bệnh lý > 3 mm và chưa có mất bám dính lâm sàng). Do đó chẩn đoán xác định là **Viêm lợi mạn tính mức độ nặng** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm quanh răng mạn tính mức độ nặng): Sai vì tiêu chuẩn chẩn đoán viêm quanh răng bắt buộc phải có túi quanh răng độ sâu thăm khám > 3 mm (mức độ nặng thường ≥ 5–6 mm) kèm mất bám dính và tiêu xương ổ răng.\n- Phương án C (Viêm tủy răng cấp): Sai vì bệnh nhân không có cơn đau tủy tự phát hay lỗ sâu tiến triển, tổn thương khu trú tại mô lợi do cao răng độ 3.\n- Phương án D (Áp xe quanh chóp cấp): Sai vì không có biểu hiện răng đau trồi cao, lung lay, gõ dọc đau dữ dội hay ổ mủ vùng chóp."
     },
     {
       "id": "q_21",
@@ -401,36 +401,36 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Đo chiều cao túi lợi",
         "B. Thử nghiệm tuỷ",
-        "C. Xquang cận chóp",
+        "C. X-quang cận chóp",
         "D. Xét nghiệm máu"
       ],
       "correct_idx": 2,
-      "ans": "C. Xquang cận chóp",
+      "ans": "C. X-quang cận chóp",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm lợi mạn tính mức độ nặng); 2. C (X-quang cận chóp); 3. C, D (Lấy cao răng, Vệ sinh răng miệng; nếu .",
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_7_rhm_r23",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo chuẩn Viện Đào tạo RHM - ĐHYHN:\n1. Chẩn đoán (Câu 1 -> Chọn A: Viêm lợi mạn tính mức độ nặng):\n- Bệnh nhân có các triệu chứng điển hình của viêm lợi do mảng bám/cao răng mức độ nặng: lợi sưng đỏ rực, phù nề, chảy máu tự nhiên, cao răng độ 3.\n- Điểm mấu chốt quyết định chẩn đoán là 'Độ sâu thăm khám (PPD) = 3 mm': Theo tiêu chuẩn chẩn đoán của Bộ môn Nha chu - ĐHYHN, rãnh lợi có độ sâu <= 3 mm vẫn nằm trong giới hạn của Viêm lợi (chưa hình thành túi quanh răng bệnh lý > 3 mm). Do đó chẩn đoán xác định là Viêm lợi mạn tính mức độ nặng (chứ chưa phải Viêm quanh răng mạn tính).\n2. Cận lâm sàng cần làm (Câu 2 -> Chọn C: X-quang cận chóp):\n- Trên lâm sàng bác sĩ đã thăm khám và đo độ sâu rãnh lợi (3 mm). Bước cận lâm sàng tiếp theo cần làm trong khám nha chu là chụp phim X-quang (X-quang cận chóp) để đánh giá tình trạng đỉnh mào xương ổ răng và lá cứng (lamina dura), khẳng định chắc chắn chưa có tiêu xương ổ răng (phân biệt xác định giữa viêm lợi và viêm quanh răng).\n- Lưu ý thêm: Nếu bệnh nhân có chảy máu lợi tự nhiên rầm rộ không tương xứng với cao răng hoặc kèm thiếu máu, xuất huyết dưới da thì cần làm thêm Công thức máu/Đông máu cơ bản để sàng lọc bệnh máu (như Lơ-xê-mi cấp), nhưng ở đây cao răng độ 3 rất nhiều giải thích được tình trạng viêm lợi nặng chảy máu.\n3. Điều trị (Câu 3 -> Chọn C, D và A nếu buộc chọn 3/4):\n- Nguyên tắc điều trị bắt buộc là loại bỏ nguyên nhân tại chỗ: Lấy cao răng và làm nhẵn bề mặt răng (C), kết hợp hướng dẫn Vệ sinh răng miệng (D) và kiểm soát mảng bám.\n- Phương án B ('Nội nha' - điều trị tủy) chắc chắn SAI vì đây là bệnh lý mô quanh răng, tủy răng hoàn toàn bình thường. Do đó nếu câu hỏi thiết kế chọn 3 trong 4 đáp án A, B, C, D thì chọn A, C, D (hoặc nếu đề thi thật có 5-6 đáp án bao gồm 'Dùng nước súc miệng sát khuẩn / chấm thuốc chống viêm tại lợi' thì chọn Lấy cao răng + Vệ sinh răng miệng + Thuốc sát khuẩn tại chỗ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Đo chiều cao túi lợi'): Sai vì trong phần khám lâm sàng đề bài đã nêu rõ 'độ sâu thăm khám 3 mm' (tức là đã đo rồi). Phương án B ('Thử nghiệm tủy'): Sai vì không có triệu chứng đau tủy hay tổn thương sâu răng/tủy ngược dòng.\n- D sai (Xét nghiệm máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Xquang cận chóp)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, trên lâm sàng bệnh nhân đã được thăm khám và đo độ sâu rãnh lợi (3 mm). Cận lâm sàng cần làm tiếp theo trong thăm khám nha chu là chụp **X-quang cận chóp** (C) nhằm đánh giá đỉnh mào xương ổ răng và lá cứng (lamina dura), khẳng định chắc chắn chưa có tiêu xương ổ răng để phân biệt dứt khoát viêm lợi mạn tính với viêm quanh răng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Đo chiều cao túi lợi): Sai vì trên lâm sàng đã thực hiện đo độ sâu thăm khám (3 mm).\n- Phương án B (Thử nghiệm tủy): Sai vì không có dấu hiệu đau tủy, sâu răng hay bệnh lý nội nha - nha chu kết hợp.\n- Phương án D (Xét nghiệm máu): Sai về lựa chọn ưu tiên hàng đầu vì cao răng độ 3 giải thích rõ tình trạng viêm lợi nặng; xét nghiệm công thức máu/đông máu chỉ ưu tiên khi chảy máu lợi tự nhiên rầm rộ không tương xứng mảng bám hoặc kèm xuất huyết toàn thân nghi bệnh máu (bạch cầu cấp, giảm tiểu cầu)."
     },
     {
       "id": "q_22",
       "num": 22,
       "part": "Phần I",
       "topic": "Lec 2: Viêm lợi, viêm quanh răng",
-      "q": "Câu 22 (Câu 21 - Ý 3/3 - K117 - PH). Điều trị gì? (Chọn 3/5 hsy 3/6 đáp án)",
+      "q": "Câu 22 (Câu 21 - Ý 3/3 - K117 - PH). Điều trị nguyên nhân cơ bản cần thực hiện cho bệnh nhân là:",
       "options": [
         "A. Phẫu thuật nạo túi quanh răng",
         "B. Nội nha",
-        "C. Lấy cao răng",
-        "D. Vệ sinh răng miệng"
+        "C. Lấy cao răng và hướng dẫn vệ sinh răng miệng",
+        "D. Nhổ răng"
       ],
-      "correct_idx": 1,
-      "ans": "C, D (Lấy cao răng, Vệ sinh răng miệng; nếu đề bắt buộc chọn 3 trong 4 ý A, B, C, D thì chọn A, C, D - tuyệt đối loại trừ B. Nội nha)",
+      "correct_idx": 2,
+      "ans": "C. Lấy cao răng và hướng dẫn vệ sinh răng miệng",
       "hint": "Gợi ý (Lec 2: Viêm lợi, viêm quanh răng): Đối chiếu chuẩn kiến thức Lec 2: Viêm lợi, viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm lợi mạn tính mức độ nặng); 2. C (X-quang cận chóp); 3. C, D (Lấy cao răng, Vệ sinh răng miệng; nếu .",
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_7_rhm_r23",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo chuẩn Viện Đào tạo RHM - ĐHYHN:\n1. Chẩn đoán (Câu 1 -> Chọn A: Viêm lợi mạn tính mức độ nặng):\n- Bệnh nhân có các triệu chứng điển hình của viêm lợi do mảng bám/cao răng mức độ nặng: lợi sưng đỏ rực, phù nề, chảy máu tự nhiên, cao răng độ 3.\n- Điểm mấu chốt quyết định chẩn đoán là 'Độ sâu thăm khám (PPD) = 3 mm': Theo tiêu chuẩn chẩn đoán của Bộ môn Nha chu - ĐHYHN, rãnh lợi có độ sâu <= 3 mm vẫn nằm trong giới hạn của Viêm lợi (chưa hình thành túi quanh răng bệnh lý > 3 mm). Do đó chẩn đoán xác định là Viêm lợi mạn tính mức độ nặng (chứ chưa phải Viêm quanh răng mạn tính).\n2. Cận lâm sàng cần làm (Câu 2 -> Chọn C: X-quang cận chóp):\n- Trên lâm sàng bác sĩ đã thăm khám và đo độ sâu rãnh lợi (3 mm). Bước cận lâm sàng tiếp theo cần làm trong khám nha chu là chụp phim X-quang (X-quang cận chóp) để đánh giá tình trạng đỉnh mào xương ổ răng và lá cứng (lamina dura), khẳng định chắc chắn chưa có tiêu xương ổ răng (phân biệt xác định giữa viêm lợi và viêm quanh răng).\n- Lưu ý thêm: Nếu bệnh nhân có chảy máu lợi tự nhiên rầm rộ không tương xứng với cao răng hoặc kèm thiếu máu, xuất huyết dưới da thì cần làm thêm Công thức máu/Đông máu cơ bản để sàng lọc bệnh máu (như Lơ-xê-mi cấp), nhưng ở đây cao răng độ 3 rất nhiều giải thích được tình trạng viêm lợi nặng chảy máu.\n3. Điều trị (Câu 3 -> Chọn C, D và A nếu buộc chọn 3/4):\n- Nguyên tắc điều trị bắt buộc là loại bỏ nguyên nhân tại chỗ: Lấy cao răng và làm nhẵn bề mặt răng (C), kết hợp hướng dẫn Vệ sinh răng miệng (D) và kiểm soát mảng bám.\n- Phương án B ('Nội nha' - điều trị tủy) chắc chắn SAI vì đây là bệnh lý mô quanh răng, tủy răng hoàn toàn bình thường. Do đó nếu câu hỏi thiết kế chọn 3 trong 4 đáp án A, B, C, D thì chọn A, C, D (hoặc nếu đề thi thật có 5-6 đáp án bao gồm 'Dùng nước súc miệng sát khuẩn / chấm thuốc chống viêm tại lợi' thì chọn Lấy cao răng + Vệ sinh răng miệng + Thuốc sát khuẩn tại chỗ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Nội nha'): Sai hoàn toàn vì không có viêm tủy hay hoại tử tủy; chỉ ĐÚNG khi bệnh nhân bị 'Viêm quanh răng biến chứng viêm tủy ngược dòng' hoặc 'Sang thương nội nha - nha chu kết hợp'.\n- A sai (Phẫu thuật nạo túi quanh răng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nội nha).\n- C sai (Lấy cao răng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nội nha).\n- D sai (Vệ sinh răng miệng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nội nha)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, nguyên tắc điều trị cơ bản và bắt buộc đối với viêm lợi mạn tính mức độ nặng do mảng bám - cao răng độ 3 là loại bỏ triệt để nguyên nhân tại chỗ bằng **Lấy cao răng và hướng dẫn vệ sinh răng miệng** (C) (kết hợp làm nhẵn bề mặt răng và có thể dùng thêm dung dịch súc miệng sát khuẩn như Chlorhexidine 0,12% ngắn ngày để kiểm soát viêm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Phẫu thuật nạo túi quanh răng): Sai vì độ sâu rãnh lợi là 3 mm, chưa có túi quanh răng bệnh lý > 3 mm hay tiêu xương ổ răng cần phẫu thuật nha chu.\n- Phương án B (Nội nha): Sai hoàn toàn vì đây là bệnh lý mô lợi do cao răng, mô tủy răng hoàn toàn bình thường; nội nha chỉ chỉ định khi có viêm tủy không hồi phục, tủy hoại tử hoặc sang thương nội nha - nha chu.\n- Phương án D (Nhổ răng): Sai vì viêm lợi mạn tính là tổn thương có thể hồi phục hoàn toàn sau khi lấy sạch cao răng và kiểm soát mảng bám, tuyệt đối không nhổ răng."
     },
     {
       "id": "q_23",
@@ -440,12 +440,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 23 (Câu 22 - K117 - PH). Liên quan của nội tiết đến răng là:",
       "options": [
         "A. Tuyến cận giáp liên quan vitamin D, ảnh hưởng mức độ cứng rắn của răng",
-        "B. Cường tuyến yên -> răng nhỏ",
-        "C. Cường giáp -> răng mọc nhanh hơn",
-        "D. Thiểu năng tuyến giáp -> Răng mọc chậm"
+        "B. Cường tuyến yên gây răng nhỏ",
+        "C. Cường giáp làm răng mọc nhanh hơn",
+        "D. Thiểu năng tuyến giáp làm răng mọc chậm"
       ],
       "correct_idx": 3,
-      "ans": "D. Thiểu năng tuyến giáp -> Răng mọc chậm",
+      "ans": "D. Thiểu năng tuyến giáp làm răng mọc chậm",
       "hint": "Gợi ý (Lec 3: Liên quan răng miệng và toàn thân): Đối chiếu chuẩn kiến thức Lec 3: Liên quan răng miệng và toàn thân ĐHYHN. Đáp án chuẩn: D. Thiểu năng tuyến giáp -> Răng mọc chậm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Liên quan giữa bệnh răng miệng và bệnh toàn thân):\n- Hormone tuyến giáp (Thyroxin - T3, T4) đóng vai trò thúc đẩy quá trình chuyển hóa cơ bản, biệt hóa mô và cốt hóa xương - răng.\n- Trong bệnh Thiểu năng tuyến giáp (Suy giáp bẩm sinh / Myxoedema trẻ em): sự phát triển thể chất và xương hàm bị đình trệ, dẫn đến biểu hiện đặc trưng tại răng miệng là: Răng sữa và răng vĩnh viễn mọc chậm, răng sữa chậm rụng (tồn tại lâu trên cung hàm), xương hàm kém phát triển (hàm nhỏ), lưỡi to (macroglossia) do phù niêm gây khớp cắn hở hoặc răng thưa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Tuyến cận giáp liên quan vitamin D, ảnh hưởng mức độ cứng rắn của răng'): Sai vì hormone tuyến cận giáp (Parathormone - PTH) trực tiếp điều hòa nồng độ Calci và Phospho trong máu (chứ không phải là vitamin D; hơn nữa khi răng đã mọc hoàn thiện trong miệng thì cường cận giáp làm huy động Calci từ xương ổ răng gây mất lá cứng lamina dura và tiêu xương hàm kiểu hình ảnh kính mờ/u hạt tế bào khổng lồ, chứ không rút được Calci từ men răng đã trưởng thành). A chỉ ĐÚNG khi sửa thành 'Tuyến cận giáp tiết Parathormone điều hòa chuyển hóa Calci - Phospho; rối loạn ở thời kỳ hình thành mầm răng gây thiểu sản men răng và rối loạn canxi hóa ngà răng'.\n- Phương án B ('Cường tuyến yên -> răng nhỏ'): Sai ngược chiều. Cường tuyến yên (tăng tiết GH) gây bệnh Khổng lồ (Gigantism) hoặc To đầu chi (Acromegaly) làm xương hàm dưới phát triển quá mức (vẩu hàm dưới), răng mọc SỚM và kích thước răng TO (macrodontia), các răng thưa nhau; ngược lại SUY tuyến yên mới gây răng mọc chậm và răng NHỎ.\n- Phương án C ('Cường giáp -> răng mọc nhanh hơn'): Theo bài giảng ĐHYHN, cường giáp (Basedow) làm tăng chuyển hóa canxi, tiêu xương ổ răng sớm, răng dễ bị sâu và mủn/dễ vỡ (ở trẻ em nếu cường giáp sớm có thể thay răng sớm, nhưng đặc trưng trong slide ĐHYHN đối chiếu cặp: Cường giáp -> răng mủn dễ vỡ, tiêu xương ổ răng; Suy giáp -> răng mọc chậm).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi thuộc bài Lec 3: Liên quan giữa bệnh răng miệng và bệnh toàn thân (phần Bệnh nội tiết). Nội dung câu hỏi và đáp án D hoàn toàn chính xác. Không cần sửa đề."
     },
@@ -475,8 +475,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Thường ở giai đoạn 2",
         "B. Cắt lợi phì đại sau khi đẻ",
-        "C. Hạt ở dưới hàm…",
-        "D. Tuyến cận giáp liên quan vitamin D, ảnh hưởng mức độ cứng rắn của răng"
+        "C. Sưng hạch dưới hàm mạn tính không liên quan thai kỳ",
+        "D. Chỉ xảy ra sau khi sinh con"
       ],
       "correct_idx": 0,
       "ans": "A. Thường ở giai đoạn 2",
@@ -524,13 +524,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 3: Liên quan răng miệng và toàn thân",
       "q": "Câu 28 (Câu 27 - K117 - đợt 1 - Lec 3: Liên quan răng miệng và toàn thân). Theo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Liên quan bệnh răng miệng và bệnh toàn thân), biểu hiện sớm và thường gặp ở vùng răng miệng của bệnh Bạch cầu cấp (Leukemia cấp) là:",
       "options": [
-        "A. Chảy máu lợi tự nhiên (kèm phì đại lợi lan tỏa và loét hoại tử niêm mạc miệng - lợi)",
+        "A. Chảy máu lợi tự nhiên",
         "B. Lợi săn chắc, màu hồng nhạt và không chảy máu khi thăm khám",
         "C. Chỉ định nhổ răng hàng loạt và cắt lợi phì đại ngay lập tức khi chưa kiểm soát huyết học",
         "D. Răng mọc sớm và men răng cứng chắc hơn bình thường"
       ],
       "correct_idx": 0,
-      "ans": "a. Chảy máu lợi",
+      "ans": "A. Chảy máu lợi tự nhiên",
       "hint": "Gợi ý (Lec 3: Liên quan răng miệng và toàn thân): Đối chiếu chuẩn kiến thức Lec 3: Liên quan răng miệng và toàn thân ĐHYHN. Đáp án chuẩn: a. Chảy máu lợi.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Liên quan giữa bệnh răng miệng và bệnh toàn thân - mục Bệnh lý huyết học):\n- Bệnh Bạch cầu cấp (Acute Leukemia - Lơ-xê-mi cấp) thường có những biểu hiện rất sớm và điển hình ở khoang miệng (đôi khi khiến bệnh nhân đến khám Răng Hàm Mặt đầu tiên), bao gồm:\n  1. Chảy máu lợi tự nhiên, kéo dài, khó cầm (do giảm tiểu cầu nặng từ sự suy tủy xương).\n  2. Phì đại lợi (quá sản lợi lan tỏa): Lợi sưng to, bở, màu ĐỎ SẪM hoặc tím sẫm, che phủ một phần hoặc toàn bộ thân răng (do sự thâm nhiễm ồ ạt các tế bào bạch cầu non ác tính - blast vào mô liên kết lợi, đặc biệt hay gặp trong Lơ-xê-mi cấp dòng tủy thể M4, M5).\n  3. Loét và hoại tử niêm mạc miệng, họng, lợi (do giảm bạch cầu hạt trưởng thành có chức năng bảo vệ, gây suy giảm miễn dịch nặng).\n  4. Toàn thân: Sốt nhiễm trùng, thiếu máu da xanh niêm mạc nhợt, xuất huyết dưới da, gan lách hạch to, suy nhược cơ thể.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án nhiễu thường gặp trong đề thi cho câu này (như: 'Lợi săn chắc màu hồng nhạt', 'Chỉ định nhổ răng hoặc cắt lợi phì đại ngay lập tức', 'Răng mọc nhanh') đều SAI vì trong bệnh Bạch cầu cấp, lợi bở màu đỏ sẫm và TUYỆT ĐỐI CHỐNG CHỈ ĐỊNH can thiệp phẫu thuật/nhổ răng khi chưa kiểm soát bệnh huyết học do nguy cơ chảy máu không cầm và nhiễm khuẩn huyết tử vong.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi recall chỉ ghi phương án đúng a ('Chảy máu lợi'). Giữ nguyên đáp án A và bổ sung đầy đủ tam chứng biểu hiện răng miệng của bệnh Bạch cầu cấp (Lơ-xê-mi cấp) theo giáo trình ĐHYHN."
     },
@@ -602,7 +602,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Viêm quanh chóp không triệu chứng"
       ],
       "correct_idx": 2,
-      "ans": "c. Viêm tủy có hồi phục",
+      "ans": "C. Viêm tủy có hồi phục",
       "hint": "Gợi ý (Lec 4: Sâu răng): Đối chiếu chuẩn kiến thức Lec 4: Sâu răng ĐHYHN. Đáp án chuẩn: c. Viêm tủy có hồi phục.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n- Sâu ngà sâu và Viêm tủy có hồi phục (còn gọi là tiền viêm tủy / xung huyết tủy) là hai giai đoạn kế tiếp nhau trực tiếp trên lâm sàng và có triệu chứng rất giống nhau (cùng có lỗ sâu ngà sâu, chưa hở tủy, gõ không đau, thử tủy cùng dương tính, cùng đau/ê buốt khi có kích thích nóng, lạnh, chua, ngọt).\n- Do đó, chẩn đoán phân biệt quan trọng nhất của Sâu ngà sâu là 'Viêm tủy có hồi phục'.\n- Tiêu chuẩn vàng để phân biệt 2 bệnh lý này trên lâm sàng là tính chất và thời gian tồn tại của cơn đau:\n  + Sâu ngà sâu: Chỉ ê buốt khi có kích thích tác động vào lỗ sâu, và HẾT NGAY LẬP TỨC sau khi loại bỏ kích thích; thử lạnh buốt nhẹ và hết ngay.\n  + Viêm tủy có hồi phục: Đau/ê buốt khi có kích thích nhưng sau khi loại bỏ kích thích, cảm giác đau/ê buốt VẪN KÉO DÀI thêm vài phút (thường 3 - 5 phút) mới hết, hoặc thỉnh thoảng có cơn đau tự nhiên rất ngắn thoáng qua vài phút.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Tủy hoại tử'): Mặc dù trong một số trường hợp lỗ sâu lớn không đau cũng cần kiểm tra độ sống tủy để loại trừ tủy hoại tử, nhưng khi đặt cạnh 'Viêm tủy có hồi phục' trong câu hỏi chọn 1 đáp án đúng nhất về chẩn đoán phân biệt của Sâu ngà sâu (vốn có triệu chứng ê buốt khi kích thích - tức là tủy còn sống), thì Viêm tủy có hồi phục (c) là đáp án chính xác nhất. Phương án a sẽ ĐÚNG nhất khi hỏi 'Chẩn đoán phân biệt với Viêm quanh chóp không triệu chứng' (như câu 48, 49).\n- Phương án b ('Áp xe quanh chóp mạn') và d ('Viêm quanh chóp không triệu chứng'): Sai vì đây là các bệnh lý vùng quanh chóp (tủy đã chết, có lỗ rò ở lợi hoặc có vùng thấu quang quanh chóp trên phim X-quang), dùng để chẩn đoán phân biệt với nhau hoặc với Tủy hoại tử.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc: 'Chẩn đoán phân biệt sâu ngà sâu với: a. Tủy hoại tử; b. Áp xe quanh chóp mạn; c. Viêm tủy có hồi phục; d. Viêm quanh chóp không triệu chứng'. Đáp án gốc C hoàn toàn chính xác (và đối chiếu chéo hoàn hảo với câu 42: 'Chẩn đoán phân biệt Viêm tủy có hồi phục với: b. Sâu ngà sâu'). Không cần sửa đề, giữ nguyên đáp án C."
     },
@@ -630,10 +630,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 4: Sâu răng",
       "q": "Câu 34 (Câu 33 - K117 - đợt 2). Phân biệt sâu răng với mòn cổ răng",
       "options": [
-        "A. TC ở cổ răng",
+        "A. Tổn thương ở cổ răng",
         "B. Đáy nhiều ngà mềm, ngà mủn",
-        "C. TC ở cổ răng' - Tổn thương ở cổ răng",
-        "D. Điểm giống nhau giữa sâu răng loại V theo Black và tiêu cổ răng hình chêm"
+        "C. Bờ tổn thương sắc nhọn, hình chêm, đáy cứng nhẵn",
+        "D. Thường gặp ở mặt ngoài các răng hàm nhỏ và răng nanh"
       ],
       "correct_idx": 1,
       "ans": "B. Đáy nhiều ngà mềm, ngà mủn",
@@ -653,7 +653,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. X-quang có ổ thấu quang quanh chóp răng ranh giới rõ đường kính > 1 cm"
       ],
       "correct_idx": 0,
-      "ans": "A. Tổn thương đáy màu nâu, đối xứng 2 bên",
+      "ans": "A. Tổn thương thiểu sản men có đáy cứng nhẵn màu nâu/vàng, thường xuất hiện đối xứng hai bên trên nhóm răng cùng thời kỳ khoáng hóa",
       "hint": "Gợi ý (Lec 4: Sâu răng): Đối chiếu chuẩn kiến thức Lec 4: Sâu răng ĐHYHN. Đáp án chuẩn: A. Tổn thương đáy màu nâu, đối xứng 2 bên.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Sâu răng):\n- Thiểu sản men răng là sự hình thành không hoàn toàn hoặc khiếm khuyết khuôn hữu cơ của men răng trong giai đoạn hình thành mầm răng (do rối loạn chuyển hóa calci, sốt phát ban, nhiễm trùng, thiếu vitamin A, D, C hoặc nhiễm Fluor ở thời kỳ trẻ nhỏ).\n- Vì yếu tố tác động toàn thân xảy ra tại một thời điểm nhất định của quá trình tạo men, nên tất cả các nhóm răng đang cùng khoáng hóa ở thời điểm đó ở cả hai bên cung hàm đều bị ảnh hưởng như nhau.\n- Do đó, đặc điểm điển hình của thiểu sản men giúp phân biệt với sâu răng là: Tổn thương có tính chất ĐỐI XỨNG 2 BÊN cung hàm (trên các răng cùng tên) và nằm trên các đường đồng mức phát triển của thân răng, đáy tổn thương thường cứng (trừ khi đã bị sâu răng bội nhiễm thêm trên nền thiểu sản men), có màu vàng nâu hoặc nâu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án khác (nếu có trong đề thi như: 'Tổn thương đơn độc ở 1 răng hàm', 'Đáy có nhiều ngà mủn mềm, tiến triển nhanh', 'Đau kéo dài sau kích thích'): Đều SAI đối với thiểu sản men đơn thuần và chỉ ĐÚNG đối với bệnh Sâu răng hoặc Viêm tủy răng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi phân biệt Sâu răng với Thiểu sản men răng (Enamel hypoplasia). Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -681,13 +681,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 4: Sâu răng",
       "q": "Câu 37 (Câu 36 - K117 - đợt 2 - Lec 4: Sâu răng). Theo bài giảng Bệnh Sâu răng (Viện Đào tạo Răng Hàm Mặt - ĐHYHN), nước bọt đóng vai trò bảo vệ chống sâu răng thông qua các cơ chế nào sau đây?",
       "options": [
-        "A. Làm sạch cơ học tự nhiên; Cung cấp ion Ca2+, PO4 3-, F- giúp tái khoáng hóa và hệ đệm Bicarbonat/Phosphat trung hòa acid; Tạo màng Pellicle bảo vệ men răng; Chứa các yếu tố kháng khuẩn (IgA tiết, Lysozyme, Lactoferrin, Histatin)",
+        "A. Làm sạch cơ học, cung cấp ion tái khoáng hóa và hệ đệm trung hòa acid, tạo màng Pellicle bảo vệ men răng và chứa các yếu tố kháng khuẩn",
         "B. Làm giảm pH môi trường miệng xuống dưới 4,5 liên tục để thúc đẩy quá trình hủy khoáng men răng",
         "C. Cung cấp nguồn đường Sucrose nội sinh giúp vi khuẩn Streptococcus mutans lên men tạo acid lactic",
         "D. Hòa tan lớp màng mỏng mắc phải (Pellicle) và ngăn cản sự lắng đọng Fluor lên bề mặt men răng"
       ],
       "correct_idx": 0,
-      "ans": "Các vai trò bảo vệ chống sâu răng của nước bọt gồm: (1) Làm sạch cơ học tự nhiên (rửa trôi thức ăn và vi khuẩn); (2) Cung cấp các ion Ca2+, PO4 3-, F- giúp tái khoáng hóa men răng và hệ đệm Bicarbonat (HCO3-), Phosphat giúp trung hòa acid duy trì pH; (3) Tạo lớp màng mỏng mắc phải (Pellicle) từ glycoprotein bảo vệ bề mặt men răng; (4) Chứa các yếu tố kháng khuẩn đặc hiệu và không đặc hiệu (IgA tiết, IgG, IgM, Lysozyme, Lactoferrin, Histatin, Peroxidase).",
+      "ans": "A. Làm sạch cơ học, cung cấp ion tái khoáng hóa và hệ đệm trung hòa acid, tạo màng Pellicle bảo vệ men răng và chứa các yếu tố kháng khuẩn",
       "hint": "Gợi ý (Lec 4: Sâu răng): Đối chiếu chuẩn kiến thức Lec 4: Sâu răng ĐHYHN. Đáp án chuẩn: Các vai trò bảo vệ chống sâu răng của nước bọt gồm: (1) Làm sạch cơ học tự nhiên (rửa trôi thức ăn và vi khuẩn.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Sâu răng - Cơ chế bệnh sinh và các yếu tố bảo vệ):\nNước bọt đóng vai trò là yếu tố bảo vệ nội sinh quan trọng nhất chống lại quá trình hủy khoáng gây sâu răng thông qua 4 cơ chế chính:\n1. Tác dụng làm sạch cơ học tự nhiên: Lưu lượng dòng chảy nước bọt liên tục giúp rửa trôi các mảnh vụn thức ăn, đường và vi khuẩn trôi nổi trên bề mặt răng (khi giảm tiết nước bọt như sau xạ trị vùng đầu cổ hoặc hội chứng Sjogren, sâu răng tiến triển ồ ạt ở cổ răng và rìa cắn).\n2. Tác dụng đệm (Buffer capacity) và Tái khoáng hóa (Remineralization):\n   - Hệ đệm Bicarbonat (HCO3-/H2CO3) và hệ đệm Phosphat trong nước bọt giúp trung hòa acid do vi khuẩn lên men đường tạo ra, đưa pH mảng bám trở lại trên ngưỡng pH tới hạn (pH > 5,5).\n   - Nước bọt bão hòa các ion Calci (Ca2+), Phosphat (PO4 3-) và Fluor (F-) giúp cung cấp nguyên liệu cho quá trình tái khoáng hóa các tổn thương sâu răng sớm.\n3. Tạo lớp màng mỏng bảo vệ (Acquired Pellicle): Các glycoprotein và mucin trong nước bọt tạo thành lớp màng mỏng bao phủ bề mặt men răng, đóng vai trò hàng rào bán thấm bảo vệ men răng khỏi sự tấn công trực tiếp của acid và giảm ma sát khi ăn nhai.\n4. Tác dụng kháng khuẩn và miễn dịch: Nước bọt chứa các kháng thể miễn dịch (IgA tiết - sIgA, IgG, IgM) cùng các protein kháng khuẩn tự nhiên (Lysozyme phá vỡ vách tế bào vi khuẩn, Lactoferrin gắn sắt làm vi khuẩn thiếu sắt, Sialoperoxidase) giúp ức chế sự bám dính và phát triển của vi khuẩn gây sâu răng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Nếu trong đề thi có các phương án phủ định như 'Làm giảm pH môi trường miệng', 'Thúc đẩy quá trình hủy khoáng', hoặc 'Cung cấp đường cho vi khuẩn': Đó là các phương án SAI (dùng để chọn khi đề hỏi 'Vai trò của nước bọt trong bệnh sâu răng, TRỪ').\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi recall chỉ có chủ đề 'Vai trò của nước bọt' (trong bài Sâu răng) và phần ghi chú 4 vai trò. ĐÃ SỬA: Tổng hợp đầy đủ và chuẩn xác 4 vai trò bảo vệ chống sâu răng của nước bọt theo đúng Giáo trình Răng Hàm Mặt - ĐHYHN làm đáp án chuẩn."
     },
@@ -705,7 +705,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "E. Ức chế mảng bám hình thành"
       ],
       "correct_idx": 0,
-      "ans": "A, B, C, D (A. Kết hợp với hydroxy apatit tạo fluor apatit giúp men răng bền vững trong môi trường acid; B. Ức chế chuyển hoá vi khuẩn; C. Ức chế quá trình lên men đường của vi khuẩn; D. Tăng tạo khoáng, giảm huỷ khoáng)",
+      "ans": "A. Kết hợp với hydroxy apatit tạo fluor apatit giúp men răng bền vững trong môi trường acid",
       "hint": "Gợi ý (Lec 4: Sâu răng): Đối chiếu chuẩn kiến thức Lec 4: Sâu răng ĐHYHN. Đáp án chuẩn: A, B, C, D (A. Kết hợp với hydroxy apatit tạo fluor apatit giúp men răng bền vững trong môi trường acid; B. Ức.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Sâu răng), cơ chế tác dụng chống sâu răng của Fluor bao gồm 4 cơ chế chính:\n1. (A) Thay thế nhóm hydroxyl (-OH) trong tinh thể Hydroxyapatite Ca10(PO4)6(OH)2 của men răng để tạo thành tinh thể Fluorapatite Ca10(PO4)6F2 có cấu trúc mạng tinh thể chặt chẽ hơn, ít hòa tan trong acid hơn (pH tới hạn hủy khoáng của Hydroxyapatite là 5,5 trong khi của Fluorapatite giảm xuống còn 4,5), giúp men răng bền vững trong môi trường acid.\n2. (D) Thúc đẩy quá trình tái khoáng hóa (tăng tạo khoáng) tại các vùng men răng chớm hủy khoáng thông qua việc thu hút ion Ca2+ và PO4 3- từ nước bọt lắng đọng lại trên bề mặt men răng, đồng thời ức chế quá trình hủy khoáng.\n3. (B & C) Tác động trực tiếp lên vi khuẩn gây sâu răng (đặc biệt là Streptococcus mutans): Trong môi trường acid của mảng bám, F- kết hợp với H+ tạo thành HF khuếch tán qua màng tế bào vi khuẩn vào bào tương, sau đó phân ly giải phóng F- gây ức chế enzyme Enolase trong chu trình đường phân (glycolysis) và ức chế bơm proton H+-ATPase, từ đó ức chế quá trình chuyển hóa của vi khuẩn (B) và ức chế quá trình lên men đường sinh acid của vi khuẩn (C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án E ('Ức chế mảng bám hình thành'): Sai ở nồng độ Fluor dự phòng thông thường (trong nước uống, kem đánh răng), vì Fluor chủ yếu tác động lên quá trình khoáng hóa men răng và chuyển hóa nội bào của vi khuẩn chứ không ngăn cản hoàn toàn việc hình thành mảng bám sinh học (biofilm). Phương án E sẽ ĐÚNG hơn khi nói về tác dụng của chất sát khuẩn mảng bám đặc hiệu như 'Chlorhexidine gluconate 0,12% - 0,2%' hoặc biện pháp chải răng cơ học.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCâu hỏi nhiều lựa chọn (chọn 4/5 đáp án đúng) về cơ chế tác dụng dự phòng sâu răng của Fluor. Nội dung câu hỏi và đáp án gốc (A, B, C, D) hoàn toàn chính xác. Không cần sửa đề."
     },
@@ -719,7 +719,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. GIC",
         "B. Dùng MTA trước, sau đó che lại bằng vĩnh viễn",
         "C. Composite",
-        "D. GIC' đơn thuần"
+        "D. Nhổ răng và trồng răng giả"
       ],
       "correct_idx": 1,
       "ans": "B. Dùng MTA trước, sau đó che lại bằng vĩnh viễn",
@@ -734,12 +734,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 40 (Câu 39 - K118 - PH). Điều trị sâu men:",
       "options": [
         "A. Vệ sinh răng",
-        "B. VerNi fluor",
+        "B. Vecni fluor",
         "C. Trám composite",
-        "D. Hàn GIP"
+        "D. Hàn GIC"
       ],
       "correct_idx": 1,
-      "ans": "B. VerNi fluor",
+      "ans": "B. Vecni fluor",
       "hint": "Gợi ý (Lec 4: Sâu răng): Đối chiếu chuẩn kiến thức Lec 4: Sâu răng ĐHYHN. Đáp án chuẩn: B. VerNi fluor.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Sâu răng):\n- Tổn thương Sâu men (giai đoạn sớm, mới có sự hủy khoáng dưới bề mặt tạo vết trắng đục như phấn hoặc nâu ở mặt nhẵn mà lớp bề mặt men chưa bị sập vỡ thành xoang sâu rộng) là tổn thương CÓ KHẢ NĂNG HỒI PHỤC (tái khoáng hóa).\n- Nguyên tắc điều trị hiện đại (Nha khoa xâm lấn tối thiểu) đối với sâu men là KHÔNG khoan tạo lỗ hàn mà điều trị bảo tồn bằng liệu pháp Tái khoáng hóa sử dụng Fluor tại chỗ nồng độ cao — điển hình nhất là bôi 'Vecni Fluor (Fluoride varnish - như NaF 5%)' (hoặc gel Fluor APF 1,23%) đối với sâu men mặt nhẵn, hoặc 'Trám bít hố rãnh (Pit and fissure sealant)' đối với sâu men khu trú ở hố rãnh mặt nhai.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Vệ sinh răng'): Chỉ là biện pháp hỗ trợ làm sạch mảng bám, không cung cấp hàm lượng Fluor nồng độ cao đặc hiệu như Vecni Fluor để tái khoáng hóa nhanh tổn thương sâu men.\n- Phương án C ('Trám composite') và D ('Hàn GIC'): Sai đối với sâu men chưa tạo lỗ vì phải khoan cắt mô răng lành hoặc can thiệp phục hồi khi chưa cần thiết. C và D sẽ ĐÚNG khi tổn thương đã tiến triển thành 'Sâu ngà' (đã hình thành lỗ sâu thực sự trên bề mặt răng không thể tự tái khoáng hóa hoàn toàn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCâu hỏi về điều trị Sâu men (tổn thương sâu răng sớm chưa tạo lỗ sâu thực sự / đốm trắng - white spot lesion). Không cần sửa đề, giữ nguyên đáp án B."
     },
@@ -748,15 +748,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 41,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 41 (Câu 40 - K117 - đợt 1). Các yếu tố vật lý kích thích gây viêm tủy, trừ: k có đ.án",
+      "q": "Câu 41 (Câu 40 - K117 - đợt 1). Các yếu tố vật lý kích thích gây viêm tủy, trừ:",
       "options": [
         "A. Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ",
         "B. Nạo sâu túi quanh răng",
         "C. Lực chỉnh nha quá mạnh vượt quá sức chịu đựng sinh lý của dây chằng quanh răng",
-        "D. Sử dụng các chất làm sạch ngà (alcohol, chloroform, Hydroxy peroxyd và các acid khác)"
+        "D. Sử dụng các chất làm sạch ngà hóa học như alcohol, chloroform, H2O2 và acid"
       ],
       "correct_idx": 3,
-      "ans": "d. Sử dụng các chất làm sạch ngà (alcohol, chloroform, Hydroxy peroxyd và các acid khác)",
+      "ans": "D. Sử dụng các chất làm sạch ngà hóa học như alcohol, chloroform, H2O2 và acid",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: d. Sử dụng các chất làm sạch ngà (alcohol, chloroform, Hydroxy peroxyd và các acid khác).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài 5: Bệnh lý tủy răng và vùng quanh chóp - mục Nguyên nhân gây viêm tủy):\nNguyên nhân gây viêm tủy răng được chia thành các nhóm: nguyên nhân vi khuẩn (phổ biến nhất), nguyên nhân vật lý (cơ học, nhiệt học) và nguyên nhân hóa học (thường do điều trị - iatrogenic).\n- Phương án a ('Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ'): Thuộc yếu tố VẬT LÝ (kết hợp sang chấn cơ học cắt đứt đuôi nguyên bào ngà và kích thích nhiệt độ do ma sát làm tăng nhiệt độ buồng tủy; khi nhiệt độ tủy tăng quá 5,5°C sẽ gây hoại tử tủy).\n- Phương án b ('Nạo sâu túi quanh răng'): Thuộc yếu tố VẬT LÝ - CƠ HỌC trong điều trị nha chu (dụng cụ nạo sâu làm tổn thương mạch máu đi vào ống tủy phụ hoặc bó mạch thần kinh vùng chóp răng, hoặc làm lộ ống ngà chân răng).\n- Phương án c ('Lực chỉnh nha quá mạnh vượt quá sức chịu đựng sinh lý của dây chằng quanh răng'): Thuộc yếu tố VẬT LÝ - CƠ HỌC (lực kéo/nén quá mạnh làm chèn ép, đứt hoặc tắc nghẽn bó mạch thần kinh đi qua lỗ chóp răng vào nuôi tủy, gây thiếu máu cục bộ và viêm/hoại tử tủy).\n- Phương án d ('Sử dụng các chất làm sạch ngà như alcohol, chloroform, H2O2 và các acid khác'): Thuộc nhóm yếu tố HÓA HỌC (Chemical irritants) gây ngộ độc nguyên bào ngà và mô tủy qua ống ngà, KHÔNG phải yếu tố vật lý. Vì đề hỏi 'Các yếu tố vật lý kích thích gây viêm tủy, TRỪ' nên d là đáp án hoàn toàn chính xác.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án a, b, c: Sai vì đều là các yếu tố vật lý (cơ học / nhiệt học) thực sự gây viêm tủy do thủ thuật điều trị nha khoa. Chúng sẽ ĐÚNG khi câu hỏi yêu cầu liệt kê 'Các yếu tố vật lý (cơ học, nhiệt độ) gây tổn thương tủy răng trong thực hành nha khoa'.\n- Phương án d: Sẽ ĐÚNG là yếu tố thuộc nhóm khi câu hỏi hỏi về 'Các yếu tố HÓA HỌC kích thích gây viêm tủy răng'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc (seq_id 39 / STT 40.0): 'Các yếu tố vật lý kích thích gây viêm tủy, trừ: a. Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ; b. Nạo sâu túi quanh răng; c. Lực chỉnh nha quá mạnh vượt quá sức chịu đựng sinh lý của dây chằng quanh răng; d. Sử dụng các chất làm sạch ngà (alcohol, chloroform, Hydroxy peroxyd và các acid khác)'. HIỆU ĐÍNH THEO YÊU CẦU: Trong câu hỏi gốc có chữ 'k có đ.án' do sinh viên lúc làm bài bối rối, nhưng thực tế đáp án D ('Sử dụng các chất làm sạch ngà: alcohol, chloroform, H2O2 và các acid khác') là hoàn toàn RÕ RÀNG và CHÍNH XÁC. Lý do: Trong phân loại nguyên nhân gây viêm tủy của Giáo trình Nội nha - ĐHYHN, nguyên nhân gây viêm tủy gồm 3 nhóm: (1) Vi khuẩn, (2) Yếu tố VẬT LÝ (Cơ học, Nhiệt độ, Điện, Áp suất), và (3) Yếu tố HÓA HỌC. Các chất alcohol, chloroform, H2O2 và acid thuộc nhóm yếu tố HÓA HỌC chứ không phải yếu tố vật lý!"
     },
@@ -790,7 +790,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. đau kiểu mạch đạp, lan lên nửa đầu"
       ],
       "correct_idx": 1,
-      "ans": "b. Đau sau khi hết kích thích kéo dài 3-5p",
+      "ans": "B. Đau sau khi hết kích thích kéo dài 3-5p",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: b. Đau sau khi hết kích thích kéo dài 3-5p.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Bệnh lý tủy răng):\n- Triệu chứng cơ năng điển hình nhất của Viêm tủy có hồi phục (Reversible pulpitis) là:\n  + Cơn đau xuất hiện khi có tác nhân kích thích (nóng, lạnh, chua, ngọt) và sau khi đã loại bỏ kích thích, cơn đau/ê buốt còn KÉO DÀI THÊM VÀI PHÚT (thường là 3 - 5 phút) rồi mới dịu đi (khác với sâu ngà sâu là hết ngay lập tức sau khi bỏ kích thích).\n  + Hoặc thỉnh thoảng có cơn đau tự nhiên rất ngắn, thoáng qua vài phút, cường độ nhẹ, khoảng cách giữa các cơn đau rất thưa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Khoảng cách giữa các cơn đau ngắn'), c ('Đau nhiều về đêm'), d ('Đau kiểu mạch đập, lan lên nửa đầu'): Cả 3 phương án này đều SAI đối với viêm tủy có hồi phục vì đây là các triệu chứng kinh điển của 'Viêm tủy KHÔNG hồi phục có triệu chứng (Viêm tủy cấp)' (đau tự phát thành từng cơn dữ dội kéo dài hàng chục phút đến hàng giờ, khoảng cách giữa các cơn đau ngắn dần, đau tăng mạnh về đêm và khi nằm đầu thấp do tăng áp lực máu tĩnh mạch trong buồng tủy cứng kín, đau nhói theo nhịp mạch đập và lan lên thái dương/nửa đầu cùng bên).",
       "is_trap": true,
@@ -809,7 +809,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Viêm quanh chóp mạn"
       ],
       "correct_idx": 1,
-      "ans": "b. Sâu ngà sâu",
+      "ans": "B. Sâu ngà sâu",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: b. Sâu ngà sâu.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Bệnh lý tủy răng):\n- Chẩn đoán phân biệt quan trọng nhất của Viêm tủy có hồi phục là 'Sâu ngà sâu' (và ngược lại), vì cả hai đều có lỗ sâu ngà lớn, chưa hở tủy, tủy còn sống và đau khi có kích thích.\n- Ngoài ra, Viêm tủy có hồi phục còn cần phân biệt với Viêm tủy không hồi phục (dựa vào tính chất cơn đau tự phát kéo dài và đau về đêm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Sâu ngà nông'): Ít khi nhầm lẫn vì lỗ sâu ngà nông nằm ngay sát đường ranh giới men - ngà, rất nông và triệu chứng ê buốt rất nhẹ.\n- Phương án c ('Viêm quanh chóp cấp') và d ('Viêm quanh chóp mạn'): Sai vì trong viêm quanh chóp, tủy răng đã hoại tử (thử tủy âm tính), răng không còn ê buốt với kích thích lạnh/ngọt mà thay bằng đau liên tục tại răng tổn thương, cảm giác răng trồi cao, gõ dọc đau dữ dội (thể cấp) hoặc có lỗ rò/thấu quang quanh chóp (thể mạn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi đối xứng hoàn toàn với câu 30 (seq_id 30). Không cần sửa đề, giữ nguyên đáp án B ('b. Sâu ngà sâu')."
     },
@@ -827,7 +827,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "E. Từ mạch máu, bạch huyết"
       ],
       "correct_idx": 2,
-      "ans": "c. Trực tiếp; d. Gián tiếp; e. Từ mạch máu, bạch huyết (Chọn c, d, e)",
+      "ans": "C. Trực tiếp",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: c. Trực tiếp; d. Gián tiếp; e. Từ mạch máu, bạch huyết (Chọn c, d, e).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Bệnh lý tủy và vùng quanh chóp (ĐHYHN), vi khuẩn xâm nhập vào vùng quanh chóp chân răng theo các con đường:\n1. Đường trực tiếp (c): Từ buồng tủy và ống tủy bị viêm/hoại tử đi trực tiếp qua lỗ chóp răng (foramen apicale) hoặc các ống tủy phụ ra vùng quanh chóp; hoặc trực tiếp từ vết thương chấn thương hở chóp răng.\n2. Đường gián tiếp (d): Lan truyền ngược dòng từ túi quanh răng sâu theo dây chằng nha chu xuống vùng chóp răng.\n3. Đường mạch máu và bạch huyết (e): Vi khuẩn lưu hành trong máu hoặc bạch huyết từ một ổ nhiễm khuẩn khác trong cơ thể đến khu trú tại mô quanh chóp đang bị tổn thương/xung huyết (hiện tượng thu hút vi khuẩn đường máu - Anachoresis).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Từ niêm mạc miệng, lợi') và b ('Xương - màng xương'): Đây là cách phân loại các đường lan truyền từ răng/niêm mạc ra gây 'Viêm nhiễm vùng hàm mặt (Viêm mô tế bào / Áp xe phần mềm hàm mặt)' trong bài Lec 7 (như ở câu 81), không phải đường vào của vi khuẩn gây viêm quanh chóp răng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi về đường xâm nhập của vi khuẩn gây Viêm quanh chóp (chọn 3 đáp án). Cần phân biệt câu 43 này (Đường vào của vi khuẩn trong VIÊM QUANH CHÓP: c. Trực tiếp [qua ống tủy/mô nha chu/chấn thương], d. Gián tiếp, e. Đường máu/bạch huyết - hiện tượng anachoresis) với câu 81 (Các đường gây VIÊM NHIỄM HÀM MẶT: A. Đường từ xương và màng xương, C. Đường bạch mạch và tĩnh mạch, D. Đường trực tiếp). Giữ nguyên đáp án c, d, e theo đáp án gốc của bộ đề."
     },
@@ -840,8 +840,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Tuỷ hoại tử",
         "B. Sâu răng",
-        "C. Viêm tủy răng thường là hậu quả trực tiếp của bệnh lý nào",
-        "D. Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ"
+        "C. Mòn cổ răng hình chêm",
+        "D. Thiểu sản men răng"
       ],
       "correct_idx": 0,
       "ans": "A. Tuỷ hoại tử",
@@ -857,8 +857,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Hình ảnh kích thước lớn hơn nhiều so với tổn thương khác",
         "B. Hình ranh giới mờ",
-        "C. Nang chân răng (Radicular cyst)",
-        "D. Viêm quanh chóp cấp (chỉ giãn dây chằng)"
+        "C. Hình ảnh nang chân răng ranh giới sắc nét",
+        "D. Hình ảnh cản quang đồng nhất quanh chóp"
       ],
       "correct_idx": 1,
       "ans": "B. Hình ranh giới mờ",
@@ -874,13 +874,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
       "q": "Câu 48 (Câu 47 - K117 - đợt 1). Đặc điểm hình ảnh X-quang của viêm quanh chóp cấp tính (giai đoạn đã hủy xương / áp xe quanh chóp cấp) so với viêm quanh chóp mạn tính là:",
       "options": [
-        "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng (có thể lan rộng khi có áp xe cấp)",
+        "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng",
         "B. Vùng tổn thương ranh giới RÕ nét, tròn đều với viền xương đặc cản quang bao quanh",
         "C. Luôn có hình ảnh tiêu chân răng hình cắt cụt kèm dày cứng xương ổ răng lan tỏa",
         "D. Hình ảnh cản quang đồng nhất bao quanh hoàn toàn chóp răng"
       ],
       "correct_idx": 0,
-      "ans": "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng (có thể lan rộng khi có áp xe cấp)",
+      "ans": "A. Vùng thấu quang quanh chóp ranh giới MỜ, không rõ ràng",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: A. Có hình ảnh tổn thương lớn hơn các viêm quanh chóp khác.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH RĂNG HÀM MẶT ĐHYHN):\nTrong viêm quanh chóp cấp tính, giai đoạn rất sớm X-quang có thể chỉ thấy giãn nhẹ dây chằng quanh chóp; khi quá trình viêm hủy xương tiến triển nhanh (áp xe quanh chóp cấp hoặc đợt cấp của viêm quanh chóp mạn), X-quang cho thấy vùng thấu quang quanh chóp có RANH GIỚI MỜ, KHÔNG RÕ RÀNG với mô xương lành xung quanh do sự hủy xương diễn ra cấp tính và lan tỏa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Vùng tổn thương ranh giới RÕ nét với viền xương đặc cản quang: Sai với viêm cấp tính. Đây là đặc điểm X-quang kinh điển của tổn thương quanh chóp MẠN TÍNH (viêm quanh chóp không triệu chứng: u hạt quanh chóp ranh giới rõ, nang chân răng có viền xương đặc cản quang bao quanh). Sẽ đúng nếu đề hỏi X-quang nang chân răng / u hạt quanh chóp.\n- C. Tiêu chân răng hình cắt cụt kèm dày cứng xương: Sai. Không phải dấu hiệu đặc trưng của viêm quanh chóp cấp tính.\n- D. Hình ảnh cản quang đồng nhất quanh chóp: Sai. Hình ảnh cản quang quanh chóp gặp trong viêm xương tụ đặc (condensing osteitis) do kích thích mạn tính mức độ nhẹ hoặc u xi-măng lành tính, không phải viêm quanh chóp cấp."
     },
@@ -897,7 +897,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Độ dẫn truyền thần kinh tủy răng"
       ],
       "correct_idx": 2,
-      "ans": "C. Hồng cầu chảy trong lòng mạch",
+      "ans": "C. Lưu lượng hồng cầu chảy trong lòng mạch tủy răng",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: C. Hồng cầu chảy trong lòng mạch.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Bệnh lý tủy răng - Các thử nghiệm đánh giá độ sống của tủy):\n- Các thử nghiệm tủy truyền thống như thử nhiệt (nóng, lạnh) và thử điện (EPT) thực chất chỉ đánh giá gián tiếp qua ĐÁP ỨNG THẦN KINH cảm giác của tủy (nên có thể dương tính giả hoặc âm tính giả ở răng sang chấn vừa mới xảy ra hoặc răng chưa đóng chóp).\n- Phương pháp LDF (Laser Doppler Flowmetry - Đo lưu lượng dòng chảy mao mạch bằng hiệu ứng Doppler Laser) là phương pháp khách quan đánh giá trực tiếp TUẦN HOÀN MÁU của tủy răng: chùm tia laser chiếu qua men và ngà răng vào buồng tủy, khi gặp các tế bào HỒNG CẦU ĐANG DI CHUYỂN (chảy) TRONG LÒNG MAO MẠCH TỦY sẽ bị tán xạ và thay đổi tần số (hiệu ứng Doppler), đầu thu sẽ ghi nhận tín hiệu này để khẳng định tủy răng còn tuần hoàn máu (còn sống) hay đã ngừng tuần hoàn (hoại tử).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Mức độ viêm xương ổ răng'): Sai vì đánh giá xương ổ răng dùng phim X-quang hoặc CT Conebeam.\n- Phương án B ('Mức độ viêm tủy'): LDF chủ yếu xác định sự sống còn của mạch máu tủy (tủy sống hay tủy chết, đặc biệt hữu ích sau chấn thương răng), không định lượng trực tiếp mức độ viêm mô học.\n- Phương án D ('Độ dẫn truyền TK tủy răng'): Sai vì đo đáp ứng dẫn truyền thần kinh cảm giác của tủy (sợi A-delta) là nguyên lý của 'Thử nghiệm tủy bằng điện (Electric Pulp Test - EPT)' và 'Thử nghiệm nhiệt (nóng/lạnh)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi về nguyên lý của phương pháp LDF (Laser Doppler Flowmetry - Đo lưu lượng máu bằng Laser Doppler) trong chẩn đoán độ sống tủy răng. Không cần sửa đề, giữ nguyên đáp án C."
     },
@@ -944,11 +944,11 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Thử nghiệm tủy",
         "B. Chụp Xquang",
-        "C. Tủy hoại tử",
-        "D. Viêm quanh chóp không triệu chứng"
+        "C. Khám màu sắc thân răng",
+        "D. Đo độ sâu túi quanh răng"
       ],
       "correct_idx": 0,
-      "ans": "a. Thử nghiệm tủy",
+      "ans": "A. Thử nghiệm tủy",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: a. Thử nghiệm tủy.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Khác biệt bản chất giữa 'Viêm tủy không hồi phục' (đặc biệt là thể không triệu chứng) và 'Tủy hoại tử' là tình trạng sống còn của mô tủy:\n  + Trong Viêm tủy không hồi phục: Mô tủy vẫn còn sống (đang bị viêm cấp hoặc mạn), nên khi làm 'Thử nghiệm tủy' (thử nhiệt nóng/lạnh hoặc thử điện) sẽ cho kết quả DƯƠNG TÍNH (+) (thường đáp ứng đau mạnh và kéo dài).\n  + Trong Tủy hoại tử: Mô tủy đã chết hoàn toàn, các sợi thần kinh cảm giác đã bị phân hủy, nên khi làm 'Thử nghiệm tủy' sẽ cho kết quả ÂM TÍNH (-).\n- Vì vậy, 'Thử nghiệm tủy' (a) là công cụ quyết định để phân biệt hai bệnh lý này.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Chụp Xquang'): Sai vì cả Viêm tủy không hồi phục và Tủy hoại tử đơn thuần đều là tổn thương khu trú bên trong buồng tủy và ống tủy, chưa gây tiêu xương vùng quanh chóp nên trên phim X-quang cận chóp vùng chóp răng đều chưa thấy ổ tiêu xương khác biệt. Phương án b sẽ ĐÚNG khi phân biệt 'Tủy hoại tử' với 'Viêm quanh chóp không triệu chứng' (như câu 48, 49).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi phân biệt giữa Viêm tủy không hồi phục (tủy còn sống) và Tủy hoại tử (tủy đã chết). Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -979,10 +979,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Viêm tủy không hồi phục",
         "B. Viêm tủy có hồi phục",
         "C. Tủy hoại tử",
-        "D. Mài răng có sử dụng tay khoan siêu tốc được tưới nước không đầy đủ"
+        "D. Viêm quanh chóp mạn tính"
       ],
       "correct_idx": 0,
-      "ans": "a. Viêm tủy không hồi phục",
+      "ans": "A. Viêm tủy không hồi phục",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: a. Viêm tủy không hồi phục.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Bệnh nhân đến khám vì vỡ răng gây hở tủy (do sâu răng làm yếu thành răng gây vỡ hoặc chấn thương vỡ thân răng lộ tủy tiếp xúc với môi trường miệng): Mô tủy lộ ra ngoài bị nhiễm khuẩn trực tiếp từ nước bọt và kích thích cơ học/nhiệt học liên tục nên nhanh chóng rơi vào tình trạng viêm tủy cấp tính không thể tự phục hồi -> Chẩn đoán là 'Viêm tủy không hồi phục' (a).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Viêm tủy có hồi phục'): Sai vì đã vỡ răng hở tủy. Phương án b chỉ ĐÚNG khi vỡ thân răng mới dừng lại ở lớp men - ngà (chưa hở tủy), gây ê buốt khi kích thích kéo dài vài phút.\n- Phương án c ('Tủy hoại tử'): Sai tại thời điểm bệnh nhân đến khám vì vỡ răng hở tủy cấp (tủy đang lộ đỏ tươi và rất đau); c chỉ ĐÚNG khi chấn thương hoặc vỡ răng đã xảy ra từ rất lâu trước đó, tủy đã chết hoàn toàn chuyển màu xám đen, không còn chảy máu và thử tủy âm tính.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi tương tự câu 51. Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -993,13 +993,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
       "q": "Câu 55 (Câu 54 - K117 - đợt 1). BN hở tủy tự nhiên thì chẩn đoán có thể nhất là:",
       "options": [
-        "A. VT không hồi phục",
-        "B. VT có hồi phục",
-        "C. VT hoại tử",
-        "D. VT hoại tử' - Tủy hoại tử"
+        "A. Viêm tủy không hồi phục",
+        "B. Viêm tủy có hồi phục",
+        "C. Tủy hoại tử",
+        "D. Viêm quanh chóp mạn tính"
       ],
       "correct_idx": 0,
-      "ans": "A. VT không hồi phục",
+      "ans": "A. Viêm tủy không hồi phục",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: A. VT không hồi phục.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- 'Hở tủy tự nhiên' (Carious pulp exposure - hở tủy do tiến triển của bệnh sâu răng làm mủn và thủng trần buồng tủy) là dấu hiệu thực thể khẳng định vi khuẩn và độc tố đã xâm nhập trực tiếp vào mô tủy trước khi điểm hở xuất hiện.\n- Do đó, chẩn đoán phù hợp nhất khi phát hiện hở tủy tự nhiên (trên răng tủy còn sống) là 'Viêm tủy không hồi phục' (A) (có thể ở thể có triệu chứng hoặc thể không triệu chứng như viêm tủy mạn loét / viêm tủy mạn quá sản - polyp tủy).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('VT có hồi phục'): Sai hoàn toàn vì Viêm tủy có hồi phục không bao giờ có hở tủy tự nhiên.\n- Phương án C ('VT hoại tử' - Tủy hoại tử): Ít phù hợp hơn A nếu đề chỉ nêu 'hở tủy tự nhiên' trong bài Viêm tủy (tuy nhiên cần kết hợp thử nghiệm tủy hoặc thăm khám điểm hở tủy: nếu điểm hở chảy máu và đau là Viêm tủy không hồi phục; nếu buồng tủy khô hoại tử mùi thối, thăm không đau là Tủy hoại tử).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi tương tự câu 51, 52 (nhấn mạnh 'hở tủy tự nhiên' - tức hở tủy do tiến triển của lỗ sâu răng phá hủy hết lớp ngà trần tủy chứ không phải do tai biến mũi khoan). Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -1013,10 +1013,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Là phương pháp cấp cứu nội nha",
         "B. Chỉ khi đã dùng kháng sinh",
         "C. Thường gây các biến chứng khác",
-        "D. Áp xe quanh chóp cấp tính có mủ chảy liên tục qua ống tủy buộc phải để trống dẫn lưu ngắn hạn (< 72 giờ)"
+        "D. Luôn áp dụng cho mọi trường hợp viêm quanh chóp mạn"
       ],
       "correct_idx": 2,
-      "ans": "C. Thường gây các biến chứng khác (Lưu ý: Nếu đề gốc hỏi điều kiện khi buộc phải mở tủy để trống dẫn lưu mủ trong áp xe quanh chóp cấp < 72h thì chọn B. Chỉ khi đã dùng kháng sinh toàn thân)",
+      "ans": "C. Thường gây các biến chứng khác",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: C. Thường gây các biến chứng khác (Lưu ý: Nếu đề gốc hỏi điều kiện khi buộc phải mở tủy để trống dẫn lưu mủ tr.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Bệnh lý tủy và vùng quanh chóp - Nguyên tắc điều trị nội nha):\n1. Bản chất của thủ thuật 'Mở tủy để trống' (Leaving the tooth open for drainage - để buồng tủy thông thương với khoang miệng mà không hàn tạm kín):\n- Trong Viêm quanh chóp không triệu chứng (cũng như Viêm tủy không hồi phục), hệ vi khuẩn trong ống tủy ban đầu khu trú và hạn chế về chủng loại. Nếu mở tủy để trống thông với môi trường miệng, nước bọt, mảnh vụn thức ăn và vô số chủng vi khuẩn mới từ khoang miệng (đặc biệt là Enterococcus faecalis, nấm Candida...) sẽ xâm nhập sâu vào ống tủy và vùng quanh chóp.\n- Hậu quả là 'Thường gây các biến chứng khác' (C): Gây bội nhiễm thứ phát nặng nề, tạo màng sinh học (biofilm) kháng trị ở vùng chóp, kích hoạt đợt bùng phát cấp tính (flare-up / áp xe cấp) và làm giảm tỷ lệ thành công của điều trị nội nha.\n2. Trường hợp ngoại lệ duy nhất trong lịch sử lâm sàng (Giải thích tại sao có note B): Chỉ trong 'Áp xe quanh chóp cấp tính' khi mở tủy mà dịch mủ và máu chảy ra liên tục qua ống tủy không thể làm khô ngay trong buổi hẹn đầu tiên, bác sĩ mới có thể cân nhắc để trống dẫn lưu trong thời gian rất ngắn (tối đa không quá 24 - 48/72 giờ) và BẮT BUỘC phải dùng kháng sinh toàn thân bao vây (B), sau đó phải hẹn bệnh nhân quay lại bơm rửa và đóng kín buồng tủy ngay.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Là phương pháp cấp cứu nội nha'): Sai đối với Viêm quanh chóp không triệu chứng (vì bệnh lý này mạn tính, không phải cấp cứu nội nha, và ngay cả trong cấp cứu nội nha hiện đại người ta cũng khuyến cáo bơm rửa sạch, đặt Ca(OH)2 và hàn tạm kín chứ hạn chế tối đa để trống).\n- Phương án B ('Chỉ khi đã dùng kháng sinh'): Chỉ ĐÚNG khi đề bài hỏi về tình huống 'Áp xe quanh chóp cấp tính có mủ chảy liên tục qua ống tủy buộc phải để trống dẫn lưu ngắn hạn (< 72 giờ)'.",
       "is_trap": true,
@@ -1027,11 +1027,11 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 57,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 57 (Câu 56 - K117 - PH). Bệnh nhân điều trị viêm tủy k hồi phục đã hàn đến chóp, dẫn lưu bằng ống (gì đấy)",
+      "q": "Câu 57 (Câu 56 - K117 - PH). Trong điều trị viêm tủy không hồi phục, việc để trống dẫn lưu buồng tủy thông với môi trường miệng:",
       "options": [
         "A. Sẽ có thêm biến chứng",
         "B. Hỗ trợ thêm phần trích rạch dẫn lưu qua áp xe",
-        "C. Chỉ chỉ định khi..",
+        "C. Chỉ chỉ định khi bệnh nhân đau nhiều",
         "D. Chỉ chỉ định khi dùng kháng sinh"
       ],
       "correct_idx": 0,
@@ -1044,7 +1044,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 58,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 58 (Câu 57 - K117 - đợt 1). Một răng bị viêm tủy không hồi phục được điều trị tủy bằng dẫn lưu buồng tủy thông (gì đấy)",
+      "q": "Câu 58 (Câu 57 - K117 - đợt 1). Một răng bị viêm tủy không hồi phục được điều trị tủy bằng phương pháp dẫn lưu buồng tủy thông với khoang miệng:",
       "options": [
         "A. Là một chỉ định được khuyến cáo trong cấp cứu nội nha",
         "B. Là phương pháp điều trị có biến chứng khác",
@@ -1083,13 +1083,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Viêm tuỷ hồi phục",
         "B. Viêm kẽ răng",
         "C. Viêm tuỷ không hồi phục",
-        "D. Viêm quanh chóp có triệu chứng (K117 - đợt 1: Sâu ngà tiến triển)"
+        "D. Viêm quanh chóp có triệu chứng"
       ],
       "correct_idx": 0,
       "ans": "A. Viêm tuỷ hồi phục",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm tủy hồi phục); 2. Thử nghiệm tủy (B ở đề 1 / A ở đề 2); 3. B (Che tủy gián tiếp).",
       "stem_id": "case_s312_7_rhm_r61",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Chẩn đoán (Chọn A: Viêm tủy hồi phục):\n- Cơ năng: Bệnh nhân đau khi ăn (kích thích cơ học/nhiệt học/hóa học), cơn đau kéo dài ngắn 3 - 5 phút rồi hết -> Đây là thời gian đau kinh điển của Viêm tủy có hồi phục (nếu là sâu ngà đơn thuần thì hết đau ngay khi ngừng kích thích; nếu là viêm tủy không hồi phục thì cơn đau kéo dài hàng chục phút đến hàng giờ và đau tự phát về đêm).\n- Thực thể & X-quang: Cổ răng 17 (mặt xa tiếp giáp R18 bị giắt thức ăn) có lỗ sâu đến ngà sâu nhưng chưa thông buồng tủy, răng không lung lay.\n2. Thử nghiệm cần làm tiếp theo (Chọn Thử nghiệm tủy):\n- Bệnh nhân đã được chụp X-quang phát hiện lỗ sâu ngà cổ R17. Để xác định chắc chắn tình trạng đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cận lâm sàng quan trọng nhất cần thực hiện là 'Thử nghiệm tủy' (thử lạnh hoặc thử điện: trong viêm tủy có hồi phục, thử tủy dương tính, đau buốt và kéo dài 3-5 phút sau khi bỏ nguồn kích thích).\n3. Điều trị (Chọn B: Che tủy gián tiếp):\n- Vì lỗ sâu ngà sâu chưa thông buồng tủy và tủy đang ở giai đoạn Viêm tủy có hồi phục, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật 'Che tủy gián tiếp' (Indirect pulp capping): làm sạch ngà mủn, đặt lớp vật liệu sinh học bảo vệ tủy (Ca(OH)2 hoặc MTA) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn phục hồi kín khít thân răng (và tái tạo lại điểm tiếp xúc mặt bên R17-18 để chống giắt thức ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C ('Viêm tủy không hồi phục'): Sai vì cơn đau chỉ kéo dài 3-5 phút và lỗ sâu chưa thông buồng tủy.\n- B sai (Viêm kẽ răng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm tuỷ hồi phục).\n- D sai (Viêm quanh chóp có triệu chứng (K117 - đợt 1: Sâu ngà tiến triển)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm tuỷ hồi phục)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Viêm tủy, viêm quanh chóp răng), bệnh nhân đau khi ăn (có kích thích) và cơn đau kéo dài ngắn **3–5 phút** rồi tự hết, kết hợp phim X-quang có lỗ sâu ngà sâu ở cổ răng 17 chưa thông buồng tủy và răng không lung lay. Đây là bệnh cảnh kinh điển của **Viêm tủy hồi phục** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm kẽ răng): Sai; dù có giắt thức ăn kẽ R17–18 nhưng triệu chứng đau thành cơn 3–5 phút kèm lỗ sâu ngà sâu cổ R17 trên X-quang đặc hiệu cho phản ứng tủy hồi phục.\n- Phương án C (Viêm tủy không hồi phục): Sai vì viêm tủy không hồi phục gây cơn đau tự phát (nhất là về đêm), đau kéo dài hàng chục phút đến hàng giờ sau khi ngừng kích thích và thường có lỗ sâu sát/thông buồng tủy.\n- Phương án D (Viêm quanh chóp có triệu chứng): Sai vì gõ dọc không đau trội hơn gõ ngang, răng không trồi cao/lung lay và chưa có tổn thương quanh chóp trên X-quang."
     },
     {
       "id": "q_61",
@@ -1098,34 +1098,34 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
       "q": "Câu 61 (Câu 59 - Ý 2/4 - K117 - PH). Cận lâm sàng/ thử nghiệm cần làm:",
       "options": [
-        "A. Xquang cận chóp",
-        "B. Thử nghiệm tuỷ",
-        "C. Thử nghiệm tủy (B ở đề 1 / A ở đề 2)",
-        "D. Viêm tủy không hồi phục"
+        "A. X-quang cận chóp",
+        "B. Thử nghiệm tủy",
+        "C. Thử nghiệm cắn",
+        "D. Xét nghiệm công thức máu"
       ],
-      "correct_idx": 2,
-      "ans": "Thử nghiệm tủy (B ở đề 1 / A ở đề 2)",
+      "correct_idx": 1,
+      "ans": "B. Thử nghiệm tủy",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm tủy hồi phục); 2. Thử nghiệm tủy (B ở đề 1 / A ở đề 2); 3. B (Che tủy gián tiếp).",
       "stem_id": "case_s312_7_rhm_r61",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Chẩn đoán (Chọn A: Viêm tủy hồi phục):\n- Cơ năng: Bệnh nhân đau khi ăn (kích thích cơ học/nhiệt học/hóa học), cơn đau kéo dài ngắn 3 - 5 phút rồi hết -> Đây là thời gian đau kinh điển của Viêm tủy có hồi phục (nếu là sâu ngà đơn thuần thì hết đau ngay khi ngừng kích thích; nếu là viêm tủy không hồi phục thì cơn đau kéo dài hàng chục phút đến hàng giờ và đau tự phát về đêm).\n- Thực thể & X-quang: Cổ răng 17 (mặt xa tiếp giáp R18 bị giắt thức ăn) có lỗ sâu đến ngà sâu nhưng chưa thông buồng tủy, răng không lung lay.\n2. Thử nghiệm cần làm tiếp theo (Chọn Thử nghiệm tủy):\n- Bệnh nhân đã được chụp X-quang phát hiện lỗ sâu ngà cổ R17. Để xác định chắc chắn tình trạng đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cận lâm sàng quan trọng nhất cần thực hiện là 'Thử nghiệm tủy' (thử lạnh hoặc thử điện: trong viêm tủy có hồi phục, thử tủy dương tính, đau buốt và kéo dài 3-5 phút sau khi bỏ nguồn kích thích).\n3. Điều trị (Chọn B: Che tủy gián tiếp):\n- Vì lỗ sâu ngà sâu chưa thông buồng tủy và tủy đang ở giai đoạn Viêm tủy có hồi phục, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật 'Che tủy gián tiếp' (Indirect pulp capping): làm sạch ngà mủn, đặt lớp vật liệu sinh học bảo vệ tủy (Ca(OH)2 hoặc MTA) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn phục hồi kín khít thân răng (và tái tạo lại điểm tiếp xúc mặt bên R17-18 để chống giắt thức ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Xquang cận chóp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Thử nghiệm tủy (B ở đề 1 / A ở đề 2)).\n- B sai (Thử nghiệm tuỷ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Thử nghiệm tủy (B ở đề 1 / A ở đề 2)).\n- D sai (Viêm tủy không hồi phục): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Thử nghiệm tủy (B ở đề 1 / A ở đề 2))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, bệnh nhân đã được chụp phim X-quang thấy lỗ sâu ngà cổ R17. Để đánh giá chính xác khả năng sống và mức độ đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cần làm nhất là **Thử nghiệm tủy** (thử lạnh hoặc thử điện) (B): trong viêm tủy có hồi phục, thử tủy dương tính, bệnh nhân đau buốt và cơn đau tồn tại khoảng 3–5 phút rồi hết sau khi bỏ kích thích.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (X-quang cận chóp): Sai vì đề bài đã cho kết quả phim X-quang thấy lỗ sâu đến ngà ở cổ răng 17, phim không đánh giá trực tiếp được tình trạng sống hay mức độ viêm của mô tủy.\n- Phương án C (Thử nghiệm cắn): Sai vì thử nghiệm cắn chủ yếu dùng phát hiện hội chứng nứt răng (cracked tooth syndrome) hoặc viêm vùng quanh chóp, không đánh giá trực tiếp ngưỡng đáp ứng tủy.\n- Phương án D (Xét nghiệm công thức máu): Sai vì đây là tổn thương sâu răng - viêm tủy khu trú, không có chỉ định xét nghiệm máu để chẩn đoán tình trạng tủy."
     },
     {
       "id": "q_62",
       "num": 62,
       "part": "Phần II",
       "topic": "Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "q": "Câu 62 (Câu 59 - Ý 3/4 - K117 - PH). Đề khác:",
+      "q": "Câu 62 (Câu 59 - Ý 3/4 - K117 - PH). Thử nghiệm cận lâm sàng cần ưu tiên thực hiện tiếp theo để đánh giá tình trạng tủy răng 17 là:",
       "options": [
-        "A. Thử nghiệm tuỷ",
+        "A. Thử nghiệm tủy",
         "B. Thử nghiệm cắn",
         "C. Đo độ sâu thăm khám",
-        "D. Viêm tủy không hồi phục"
+        "D. Xét nghiệm sinh hóa máu"
       ],
-      "correct_idx": 1,
-      "ans": "B. Thử nghiệm cắn",
+      "correct_idx": 0,
+      "ans": "A. Thử nghiệm tủy",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm tủy hồi phục); 2. Thử nghiệm tủy (B ở đề 1 / A ở đề 2); 3. B (Che tủy gián tiếp).",
       "stem_id": "case_s312_7_rhm_r61",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Chẩn đoán (Chọn A: Viêm tủy hồi phục):\n- Cơ năng: Bệnh nhân đau khi ăn (kích thích cơ học/nhiệt học/hóa học), cơn đau kéo dài ngắn 3 - 5 phút rồi hết -> Đây là thời gian đau kinh điển của Viêm tủy có hồi phục (nếu là sâu ngà đơn thuần thì hết đau ngay khi ngừng kích thích; nếu là viêm tủy không hồi phục thì cơn đau kéo dài hàng chục phút đến hàng giờ và đau tự phát về đêm).\n- Thực thể & X-quang: Cổ răng 17 (mặt xa tiếp giáp R18 bị giắt thức ăn) có lỗ sâu đến ngà sâu nhưng chưa thông buồng tủy, răng không lung lay.\n2. Thử nghiệm cần làm tiếp theo (Chọn Thử nghiệm tủy):\n- Bệnh nhân đã được chụp X-quang phát hiện lỗ sâu ngà cổ R17. Để xác định chắc chắn tình trạng đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cận lâm sàng quan trọng nhất cần thực hiện là 'Thử nghiệm tủy' (thử lạnh hoặc thử điện: trong viêm tủy có hồi phục, thử tủy dương tính, đau buốt và kéo dài 3-5 phút sau khi bỏ nguồn kích thích).\n3. Điều trị (Chọn B: Che tủy gián tiếp):\n- Vì lỗ sâu ngà sâu chưa thông buồng tủy và tủy đang ở giai đoạn Viêm tủy có hồi phục, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật 'Che tủy gián tiếp' (Indirect pulp capping): làm sạch ngà mủn, đặt lớp vật liệu sinh học bảo vệ tủy (Ca(OH)2 hoặc MTA) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn phục hồi kín khít thân răng (và tái tạo lại điểm tiếp xúc mặt bên R17-18 để chống giắt thức ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Che tủy trực tiếp'): Sai vì lỗ sâu chưa hở tủy; che tủy trực tiếp chỉ chỉ định khi có điểm hở tủy cơ học vô khuẩn kích thước nhỏ (< 1mm).\n- C sai (Đo độ sâu thăm khám): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thử nghiệm cắn).\n- D sai (Viêm tủy không hồi phục): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Thử nghiệm cắn)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐể xác định dứt khoát ranh giới giữa sâu ngà sâu (hết buốt ngay khi ngừng kích thích), viêm tủy có hồi phục (buốt kéo dài ngắn 3–5 phút) và viêm tủy không hồi phục (đau dữ dội kéo dài nhiều phút) trên răng 17 đã có phim X-quang sâu ngà cổ răng, nghiệm pháp đánh giá sinh lực tủy ưu tiên nhất là **Thử nghiệm tủy** (A) bằng nhiệt (thử lạnh) hoặc dòng điện.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Thử nghiệm cắn): Sai; thử cắn dùng phát hiện đường nứt thân/chân răng khi bệnh nhân đau nhói lúc nhả hàm, không phải thử nghiệm chính đánh giá viêm tủy do lỗ sâu cổ răng.\n- Phương án C (Đo độ sâu thăm khám): Sai; đo độ sâu túi nha chu giúp đánh giá viêm lợi/viêm quanh răng, không đánh giá được khả năng hồi phục của mô tủy.\n- Phương án D (Xét nghiệm sinh hóa máu): Sai vì không có giá trị trong chẩn đoán bệnh lý sâu răng hay viêm tủy."
     },
     {
       "id": "q_63",
@@ -1143,7 +1143,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "ans": "B. Che gián tiếp",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: 1. A (Viêm tủy hồi phục); 2. Thử nghiệm tủy (B ở đề 1 / A ở đề 2); 3. B (Che tủy gián tiếp).",
       "stem_id": "case_s312_7_rhm_r61",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Chẩn đoán (Chọn A: Viêm tủy hồi phục):\n- Cơ năng: Bệnh nhân đau khi ăn (kích thích cơ học/nhiệt học/hóa học), cơn đau kéo dài ngắn 3 - 5 phút rồi hết -> Đây là thời gian đau kinh điển của Viêm tủy có hồi phục (nếu là sâu ngà đơn thuần thì hết đau ngay khi ngừng kích thích; nếu là viêm tủy không hồi phục thì cơn đau kéo dài hàng chục phút đến hàng giờ và đau tự phát về đêm).\n- Thực thể & X-quang: Cổ răng 17 (mặt xa tiếp giáp R18 bị giắt thức ăn) có lỗ sâu đến ngà sâu nhưng chưa thông buồng tủy, răng không lung lay.\n2. Thử nghiệm cần làm tiếp theo (Chọn Thử nghiệm tủy):\n- Bệnh nhân đã được chụp X-quang phát hiện lỗ sâu ngà cổ R17. Để xác định chắc chắn tình trạng đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cận lâm sàng quan trọng nhất cần thực hiện là 'Thử nghiệm tủy' (thử lạnh hoặc thử điện: trong viêm tủy có hồi phục, thử tủy dương tính, đau buốt và kéo dài 3-5 phút sau khi bỏ nguồn kích thích).\n3. Điều trị (Chọn B: Che tủy gián tiếp):\n- Vì lỗ sâu ngà sâu chưa thông buồng tủy và tủy đang ở giai đoạn Viêm tủy có hồi phục, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật 'Che tủy gián tiếp' (Indirect pulp capping): làm sạch ngà mủn, đặt lớp vật liệu sinh học bảo vệ tủy (Ca(OH)2 hoặc MTA) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn phục hồi kín khít thân răng (và tái tạo lại điểm tiếp xúc mặt bên R17-18 để chống giắt thức ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Che trực tiếp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Che gián tiếp).\n- C sai (Nội nha): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Che gián tiếp).\n- D sai (Trám răng hồi phục): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Che gián tiếp)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, trên răng 17 bị viêm tủy có hồi phục với lỗ sâu ngà sâu chưa thông buồng tủy, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật **Che tủy gián tiếp** (B): nạo sạch ngà mủn, đặt lớp vật liệu sinh học (như Ca(OH)₂ hoặc MTA/Biodentine) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn kín thân răng và tái lập điểm tiếp xúc kẽ R17–18 chống giắt thức ăn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Che trực tiếp): Sai vì lỗ sâu chưa hở buồng tủy; che tủy trực tiếp chỉ chỉ định khi có điểm hở tủy cơ học nhỏ (< 1 mm) vô khuẩn trên tủy sống chưa nhiễm trùng nặng.\n- Phương án C (Nội nha): Sai vì mô tủy vẫn còn khả năng hồi phục, chưa cần lấy tủy; điều trị tủy chỉ chỉ định khi viêm tủy không hồi phục hoặc tủy hoại tử.\n- Phương án D (Trám răng hồi phục): Sai nếu trám trực tiếp không qua lớp lót che tủy sinh học trên đáy lỗ sâu sát tủy đang viêm hồi phục, vì vật liệu hàn/acid etching có thể kích thích tủy tiến triển sang viêm không hồi phục."
     },
     {
       "id": "q_64",
@@ -1158,12 +1158,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. abces quanh răng"
       ],
       "correct_idx": 1,
-      "ans": "B và C (B. Viêm tủy không hồi phục; C. Viêm quanh răng mạn tính)",
+      "ans": "B. viêm tủy không hồi phục",
       "hint": "Gợi ý (Lec 5: Viêm tuỷ, viêm quanh chóp răng): Đối chiếu chuẩn kiến thức Lec 5: Viêm tuỷ, viêm quanh chóp răng ĐHYHN. Đáp án chuẩn: 1. B và C (B. Viêm tủy không hồi phục; C. Viêm quanh răng mạn tính); 2. A (Thử nghiệm tủy); 3. A (Điều trị tủy.",
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_7_rhm_r62",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng (Sang thương phối hợp Viêm tủy không hồi phục và Viêm quanh răng mạn tính) theo chuẩn Viện Đào tạo RHM - ĐHYHN:\nCâu 1 - Chẩn đoán (Chọn 2 đáp án đúng là B và C):\n- Chẩn đoán 1 - 'B. Viêm tủy không hồi phục':\n  + Cơ năng: Bệnh nhân đau nhiều tại răng 37, đau tăng khi ăn và cơn đau kéo dài tới 15 phút sau khi ngừng kích thích (trong khi viêm tủy có hồi phục chỉ kéo dài 3-5 phút).\n  + X-quang: Hình ảnh mất khoáng sâu ĐẾN TỦY (tổn thương sâu răng đã xâm phạm trực tiếp vào buồng tủy). Khi lỗ sâu đã ăn thông vào buồng tủy kèm cơn đau kéo dài 15 phút, mô tủy đã bị viêm nhiễm khuẩn không thể hồi phục.\n- Chẩn đoán 2 - 'C. Viêm quanh răng mạn tính':\n  + Khám nha chu thấy kẽ răng mắc nhiều thức ăn và độ sâu thăm khám túi quanh răng tại răng 37 là 6 mm (lớn hơn ngưỡng tiêu chuẩn > 3 mm của viêm quanh răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Viêm tủy có hồi phục'): Sai vì cơn đau kéo dài 15 phút và X-quang đã mất khoáng sâu đến sát/thông tủy. Phương án A chỉ ĐÚNG ở Case câu 58 (đau 3-5 phút, lỗ sâu mới đến ngà chưa thông buồng tủy).\n- C sai (viêm quanh răng mạn tính): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. viêm tủy không hồi phục).\n- D sai (abces quanh răng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. viêm tủy không hồi phục)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, bệnh nhân đau nhiều răng 37, đau tăng khi ăn và **cơn đau kéo dài tới 15 phút** sau khi ngừng kích thích kèm phim X-quang cho thấy hình ảnh **mất khoáng sâu đến tủy** -> chẩn đoán xác định **Viêm tủy không hồi phục** (B). (Lưu ý trong câu hỏi gốc nhiều lựa chọn 2/4, bệnh nhân còn có túi lợi sâu 6 mm > 3 mm nên đồng mắc thêm **Viêm quanh răng mạn tính** - C; trong định dạng chọn 1 đáp án chính ưu tiên chọn B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Viêm tủy có hồi phục): Sai vì cơn đau kéo dài 15 phút (viêm tủy hồi phục chỉ 3–5 phút) và X-quang đã có mất khoáng thông vào buồng tủy.\n- Phương án C (Viêm quanh răng mạn tính): Là chẩn đoán phối hợp đi kèm (túi lợi 6 mm), nhưng không giải thích trực tiếp cơn đau tủy kéo dài 15 phút và hình ảnh sâu đến tủy.\n- Phương án D (Áp xe quanh răng): Sai vì không có triệu chứng sưng phồng lợi có mủ, lung lay dữ dội hay rò mủ từ túi quanh răng."
     },
     {
       "id": "q_65",
@@ -1175,7 +1175,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. thử nghiệm tủy",
         "B. chụp CT",
         "C. panorama",
-        "D. Viêm tủy có hồi phục"
+        "D. Xét nghiệm công thức máu"
       ],
       "correct_idx": 0,
       "ans": "A. thử nghiệm tủy",
@@ -1183,7 +1183,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_7_rhm_r62",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng (Sang thương phối hợp Viêm tủy không hồi phục và Viêm quanh răng mạn tính) theo chuẩn Viện Đào tạo RHM - ĐHYHN:\nCâu 2 - Cận lâm sàng / Thử nghiệm cần làm nhất để chẩn đoán xác định (Chọn A: Thử nghiệm tủy):\n- Để khẳng định chắc chắn tình trạng đáp ứng của tủy răng 37 (xác nhận tủy còn sống đang viêm không hồi phục chứ chưa hoại tử hoàn toàn), cần thực hiện 'Thử nghiệm tủy' (nhiệt hoặc điện: đáp ứng đau dữ dội và kéo dài sau khi ngắt kích thích).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Chụp CT') và C ('Panorama'): Sai vì bệnh nhân đã có phim X-quang tại chỗ thấy rõ mất khoáng đến tủy; Panorama có độ phân giải tại răng kém hơn phim cận chóp và không đánh giá được độ sống của tủy.\n- D sai (Viêm tủy có hồi phục): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. thử nghiệm tủy)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, trên răng 37 đã có phim X-quang thấy mất khoáng sâu đến tủy, để chẩn đoán xác định trạng thái sinh lý của mô tủy (khẳng định tủy còn sống đang viêm không hồi phục chứ chưa chuyển sang hoại tử tủy hoàn toàn), nghiệm pháp cần làm nhất là **Thử nghiệm tủy** (thử lạnh/nhiệt hoặc thử điện) (A): đáp ứng dương tính mạnh, gây cơn đau dữ dội kéo dài sau khi ngừng kích thích.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chụp CT): Sai vì không cần thiết để đánh giá độ sống tủy trên răng đã chụp X-quang thấy rõ lỗ sâu đến tủy; CT/CBCT chỉ dùng khi cần khảo sát cấu trúc ống tủy phức tạp, gãy chân răng hoặc tổn thương xương lan rộng.\n- Phương án C (Panorama): Sai vì phim toàn cảnh có độ phân giải thấp tại từng răng so với phim cận chóp và hoàn toàn không đánh giá được khả năng sống của mô tủy.\n- Phương án D (Xét nghiệm công thức máu): Sai vì không có giá trị chẩn đoán phân biệt viêm tủy không hồi phục với tủy hoại tử."
     },
     {
       "id": "q_66",
@@ -1195,7 +1195,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Điều trị tủy",
         "B. che tủy trực tiếp",
         "C. che tủy gián tiếp",
-        "D. Viêm tủy có hồi phục"
+        "D. Nhổ răng ngay"
       ],
       "correct_idx": 0,
       "ans": "A. Điều trị tủy",
@@ -1203,7 +1203,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_7_rhm_r62",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng (Sang thương phối hợp Viêm tủy không hồi phục và Viêm quanh răng mạn tính) theo chuẩn Viện Đào tạo RHM - ĐHYHN:\nCâu 3 - Điều trị (Chọn A: Điều trị tủy):\n- Do răng 37 bị Viêm tủy không hồi phục có lỗ sâu mất khoáng thông đến tủy, phương pháp điều trị bắt buộc đối với phần tủy răng là 'Điều trị tủy' (Nội nha: lấy bỏ toàn bộ mô tủy viêm ở buồng tủy và ống tủy, tạo hình, bơm rửa sạch và hàn kín hệ thống ống tủy, kết hợp xử lý túi quanh răng 6 mm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Che tủy trực tiếp') và C ('Che tủy gián tiếp'): Sai hoàn toàn (chống chỉ định) vì răng đã bị viêm tủy không hồi phục do sâu răng thông tủy; nếu đắp thuốc che tủy lên mô tủy đã nhiễm khuẩn sẽ gây hoại tử tủy và áp xe quanh chóp cấp.\n- D sai (Viêm tủy có hồi phục): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Điều trị tủy)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, răng 37 có lỗ sâu mất khoáng thông vào buồng tủy và cơn đau kéo dài 15 phút sau kích thích đã được xác định là viêm tủy không hồi phục. Do mô tủy đã nhiễm khuẩn và tổn thương không thể phục hồi, điều trị bắt buộc là **Điều trị tủy** (Nội nha: lấy bỏ toàn bộ mô tủy viêm ở buồng và ống tủy, tạo hình, bơm rửa khử khuẩn và trám bít kín hệ thống ống tủy, đồng thời kết hợp điều trị nha chu cho túi 6 mm) (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Che tủy trực tiếp): Sai (chống chỉ định) vì tủy đã bị viêm không hồi phục do sâu răng thông tủy; che tủy trực tiếp chỉ áp dụng cho hở tủy cơ học nhỏ vô khuẩn ở tủy lành.\n- Phương án C (Che tủy gián tiếp): Sai (chống chỉ định) vì sâu đã thông vào tủy và viêm không hồi phục; che gián tiếp chỉ dùng cho sâu ngà sâu hoặc viêm tủy có hồi phục chưa hở tủy.\n- Phương án D (Nhổ răng ngay): Sai vì răng 37 vẫn có thể bảo tồn tốt bằng điều trị nội nha kết hợp điều trị nha chu."
     },
     {
       "id": "q_67",
@@ -1214,11 +1214,11 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Tụ máu sau nhãn cầu",
         "B. Kẹt cơ thẳng trên",
-        "C. Kẹt cơ…",
-        "D. Kẹt tổ chức mở sau nhãn cầu"
+        "C. Kẹt cơ thẳng dưới vào đường gãy sàn ổ mắt",
+        "D. Kẹt tổ chức mỡ sau nhãn cầu"
       ],
       "correct_idx": 2,
-      "ans": "C. Kẹt cơ thẳng dưới (hoặc cơ chéo dưới) vào đường gãy sàn ổ mắt (Lưu ý: Nếu phương án C trong đề là một cơ khác không phải cơ thẳng dưới/chéo dưới còn D là 'Kẹt tổ chức mỡ quanh nhãn cầu và cơ vận nhãn vào đường gãy sàn ổ mắt' thì chọn phương án mô tả kẹt vào sàn ổ mắt)",
+      "ans": "C. Kẹt cơ thẳng dưới vào đường gãy sàn ổ mắt",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: C. Kẹt cơ thẳng dưới (hoặc cơ chéo dưới) vào đường gãy sàn ổ mắt (Lưu ý: Nếu phương án C trong đề là một cơ kh.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài 6: Chấn thương vùng hàm mặt - Gãy xương gò má - cung tiếp):\nXương gò má cấu tạo nên thành ngoài và phần lớn sàn ổ mắt (bờ dưới ổ mắt). Trong gãy xương gò má có di lệch, triệu chứng SONG THỊ (nhìn đôi - Diplopia, đặc biệt là song thị dọc khi nhìn lên trên) là dấu hiệu lâm sàng rất quan trọng, xảy ra do các cơ chế giải phẫu sau:\n1. Cơ chế quan trọng và đặc trưng nhất (gây song thị thực sự kéo dài cần phẫu thuật giải phóng): Vỡ sàn ổ mắt (bờ dưới ổ mắt) làm 'Kẹt cơ thẳng dưới (m. rectus inferior), cơ chéo dưới (m. obliquus inferior) và tổ chức mỡ quanh nhãn cầu' tụt kẹt vào trong đường gãy thông xuống xoang hàm trên, làm hạn chế vận nhãn khi liếc lên trên (C).\n2. Gãy rời mấu trán của xương gò má (khớp trán - gò má ở bờ ngoài ổ mắt) di lệch xuống dưới kéo theo dây chằng mi ngoài và củ Whitnall bám vào đó, làm hạ thấp trục nhãn cầu bên chấn thương (lệch trục ngang hai đồng tử).\n3. Phù nề hoặc tụ máu trong ổ mắt gây đẩy lồi hoặc lệch nhãn cầu tạm thời trong giai đoạn đầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Kẹt cơ thẳng trên'): Sai hoàn toàn về giải phẫu vì cơ thẳng trên nằm ở trần ổ mắt (xương trán), không liên quan đến xương gò má và sàn ổ mắt. B chỉ ĐÚNG trong 'Gãy trần ổ mắt / Vỡ tầng sọ trước (xương trán)'.\n- Phương án A ('Tụ máu sau nhãn cầu') và D ('Kẹt tổ chức mỡ sau nhãn cầu'): Ít đặc hiệu hơn cơ chế kẹt cơ thẳng dưới/chéo dưới tại sàn ổ mắt (tụ máu sau nhãn cầu chủ yếu gây lồi mắt cấp tính và chèn ép thị thần kinh gây giảm thị lực - hội chứng đỉnh ổ mắt).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc (seq_id 60 / STT 61.0): 'Nguyên nhân song thị trong chấn thương gò má là: A. Tụ máu sau nhãn cầu; B. Kẹt cơ thẳng trên; C. Kẹt cơ...; D. Kẹt tổ chức mỡ sau nhãn cầu' với raw_answer là '?'. HIỆU ĐÍNH: Trong câu hỏi này, phương án C bị sinh viên ghi lửng là 'C. Kẹt cơ...' (thực chất trong đề gốc là 'C. Kẹt cơ thẳng dưới / cơ chéo bé vào đường gãy sàn ổ mắt' - tương ứng với câu 61 kế tiếp!). Ngoài ra, nếu trong một đề khác phương án D viết là 'Kẹt tổ chức mỡ quanh nhãn cầu và cơ vận nhãn dưới vào đường gãy sàn ổ mắt' thì chọn C hoặc D tùy câu chữ đầy đủ. ĐÃ SỬA: Hoàn thiện phương án C thành 'C. Kẹt cơ thẳng dưới (và cơ chéo dưới) do vỡ bờ dưới / sàn ổ mắt' và giải thích đầy đủ 3 cơ chế gây song thị trong gãy xương hàm - gò má theo Giáo trình Chấn thương Hàm Mặt ĐHYHN."
     },
@@ -1227,15 +1227,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 68,
       "part": "Phần III",
       "topic": "Lec 6: Chấn thương hàm mặt",
-      "q": "Câu 68 (Câu 62 - K117 - PH). Bệnh nhân gãy xoang … có triệu chứng song thị dọc do",
+      "q": "Câu 68 (Câu 62 - K117 - PH). Bệnh nhân gãy phức hợp gò má - sàn ổ mắt (xoang hàm) có triệu chứng song thị dọc do:",
       "options": [
         "A. Tụ máu nội nhãn",
         "B. Rách cơ",
-        "C. tụt hốc mắt, kẹt do vỡ bờ dưới xương ổ mắt",
-        "D. Tụ máu nội nhãn' - xuất huyết tiền phòng/dịch kính"
+        "C. Tụt hốc mắt, kẹt cơ do vỡ bờ dưới xương ổ mắt",
+        "D. Xuất huyết tiền phòng, dịch kính"
       ],
       "correct_idx": 2,
-      "ans": "C. Tụt hốc mắt, kẹt do vỡ bờ dưới xương ổ mắt",
+      "ans": "C. Tụt hốc mắt, kẹt cơ do vỡ bờ dưới xương ổ mắt",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: C. Tụt hốc mắt, kẹt do vỡ bờ dưới xương ổ mắt.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Chấn thương hàm mặt):\n- Trong gãy phức hợp gò má - ổ mắt (hoặc gãy sàn ổ mắt kiểu Blow-out fracture liên quan trần xoang hàm trên), khi bờ dưới và sàn xương ổ mắt bị vỡ sập xuống lòng xoang hàm trên:\n  + Tổ chức mỡ quanh nhãn cầu và nhãn cầu bị tụt xuống dưới (gây lõm mắt - enophthalmos và hạ thấp nhãn cầu).\n  + Cơ thẳng dưới và cơ chéo dưới bị kẹt cứng vào khe gãy ở sàn ổ mắt, làm nhãn cầu bên tổn thương không thể xoay lên trên đồng bộ với mắt lành khi bệnh nhân nhìn lên -> Gây ra triệu chứng 'Song thị dọc' (Vertical diplopia) rất điển hình (nghiệm pháp cưỡng bức nhãn cầu - Forced duction test dương tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Tụ máu nội nhãn' - xuất huyết tiền phòng/dịch kính): Sai vì tụ máu nội nhãn gây giảm hoặc mất thị lực (nhìn mờ/mù) của chính mắt đó chứ không gây song thị hai mắt.\n- Phương án B ('Rách cơ'): Rất hiếm khi cơ vận nhãn bị đứt rách trực tiếp mà chủ yếu là bị kẹt (incarceration/entrapment) cùng bao cân cơ và mỡ ổ mắt vào khe xương gãy ở sàn ổ mắt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc rõ ràng, củng cố trực tiếp cho câu 60: 'Bệnh nhân gãy xương gò má / xoang hàm có triệu chứng song thị dọc do: C. Tụt hốc mắt, kẹt do vỡ bờ dưới xương ổ mắt'. Không cần sửa đề, giữ nguyên đáp án C."
     },
@@ -1248,8 +1248,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Gãy răng và xương răng hàm dưới",
         "B. Gãy qua ống thần kinh răng dưới",
-        "C. Tụ máu sau nhãn cầu",
-        "D. Kẹt cơ thẳng trên"
+        "C. Gãy mỏm vẹt xương hàm dưới",
+        "D. Gãy xương chính mũi"
       ],
       "correct_idx": 1,
       "ans": "B. Gãy qua ống thần kinh răng dưới",
@@ -1283,7 +1283,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Gãy vùng cằm",
         "B. Gãy từ răng 33-34",
         "C. Gãy ống dưới hàm",
-        "D. Tụ máu sau nhãn cầu"
+        "D. Gãy xương gò má cung tiếp"
       ],
       "correct_idx": 2,
       "ans": "C. Gãy ống dưới hàm",
@@ -1317,7 +1317,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Khớp cắn răng trước đường gãy chạm trước",
         "B. Khớp cắn răng sau đường gãy chạm trước",
         "C. Khớp cắn răng bên đường gãy chạm trước",
-        "D. Tụ máu sau nhãn cầu"
+        "D. Đau vùng trước tai, hạn chế há miệng"
       ],
       "correct_idx": 0,
       "ans": "A. Khớp cắn răng trước đường gãy chạm trước",
@@ -1353,7 +1353,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Cắn chạm phía trước",
         "B. Cắn chạm phía sau",
         "C. Cắn chạm 2 bên đoạn gãy",
-        "D. Tụ máu sau nhãn cầu"
+        "D. Khớp cắn hoàn toàn bình thường"
       ],
       "correct_idx": 1,
       "ans": "B. Cắn chạm phía sau",
@@ -1370,7 +1370,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Răng chạm sớm 2 răng cuối",
         "B. Răng chạm sớm sau chỗ gãy",
         "C. Răng chạm sớm trước chỗ gãy",
-        "D. Gãy cổ lồi cầu / Gãy cành cao / Gãy góc hàm"
+        "D. Không có rối loạn khớp cắn"
       ],
       "correct_idx": 1,
       "ans": "B. Răng chạm sớm sau chỗ gãy",
@@ -1389,10 +1389,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. 2 răng trong cùng bên tổn thương cắn sớm",
         "B. Sưng má",
         "C. Chảy máu lợi",
-        "D. Tụ máu sau nhãn cầu"
+        "D. Tê vùng gò má và cánh mũi"
       ],
       "correct_idx": 0,
-      "ans": "a. 2 răng trong cùng bên tổn thương cắn sớm",
+      "ans": "A. 2 răng trong cùng bên tổn thương cắn sớm",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: a. 2 răng trong cùng bên tổn thương cắn sớm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Trong chấn thương hàm mặt, các triệu chứng phần mềm như sưng nề vùng má (b) hay chảy máu lợi/niêm mạc (c) có thể gặp trong mọi chấn thương đụng giập phần mềm hoặc sang chấn răng đơn thuần mà không có gãy xương.\n- Ngược lại, 'Sai khớp cắn' (biểu hiện điển hình là các răng hàm trong cùng bên tổn thương chạm sớm ở thì 1, gây khớp cắn 2 thì và khớp cắn hở vùng răng cửa - phương án a) là dấu hiệu thực thể đặc hiệu và có giá trị định hướng cao nhất trên lâm sàng để chẩn đoán Gãy xương hàm dưới có di lệch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Sưng má') và c ('Chảy máu lợi'): Sai vì là các dấu hiệu không đặc hiệu (gặp trong chấn thương phần mềm má, viêm lợi, đụng giập lợi). Chúng chỉ đóng vai trò là triệu chứng gợi ý vị trí va đập ban đầu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc (seq_id 70 / STT 71.0): 'Dấu hiệu quan trọng để chẩn đoán Gãy xương hàm dưới là: a. 2 răng trong cùng bên tổn thương cắn sớm; b. Sưng má; c. Chảy máu lợi'. Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -1409,7 +1409,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Đi qua ống hàm dưới"
       ],
       "correct_idx": 3,
-      "ans": "d. Đi qua ống hàm dưới",
+      "ans": "D. Đi qua ống hàm dưới",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: d. Đi qua ống hàm dưới.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Mất cảm giác (tê bì) nửa môi dưới và cằm sau chấn thương gãy xương hàm dưới (Dấu hiệu Vincent dương tính) là bằng chứng lâm sàng trực tiếp cho thấy đường gãy xương đã đi qua 'Ống hàm dưới (Ống thần kinh răng dưới - Canalis mandibulae)' làm chèn ép, căng giãn hoặc đứt bó mạch - thần kinh răng dưới nằm bên trong ống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Vùng cằm'): Sai vì vùng cằm nằm giữa hai lỗ cằm (phía trước ống hàm dưới), đường gãy vùng cằm không đi qua ống hàm dưới nên không gây tê môi dưới.\n- Phương án b ('Ngành lên') và c ('Góc hàm'): Chưa chính xác bằng d vì nếu gãy ngành lên ở cao (trên lỗ gai Spix - như gãy cổ lồi cầu, gãy mỏm vẹt) hoặc gãy rìa góc hàm dưới ống thần kinh thì không làm tổn thương dây thần kinh răng dưới; chỉ khi đường gãy ở góc hàm/cành ngang thực sự 'đi qua ống hàm dưới' (d) mới gây mất cảm giác môi dưới.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi lâm sàng củng cố kiến thức về dấu hiệu Vincent (tương tự câu 62, 63, 64). Lưu ý trong 4 phương án có cả 'b. Ngành lên', 'c. Góc hàm', 'd. Đi qua ống hàm dưới'. Vì dây thần kinh răng dưới nằm trong ống hàm dưới chạy qua cả góc hàm và cành ngang (còn phần cao ngành lên trên lỗ gai Spix thì chưa vào ống), nên đáp án bao quát và bản chất giải phẫu nhất là 'd. Đi qua ống hàm dưới'. Giữ nguyên đáp án D."
     },
@@ -1440,7 +1440,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Gãy theo đường Lamda",
         "B. Khớp cắn sai kiểu chạm răng 2 bên",
         "C. Di lệch trong ngoài, trên dưới",
-        "D. Gãy cổ lồi cầu 2 bên / Gãy góc hàm hoặc cành ngang 2 bên"
+        "D. Đau vùng cằm và rách niêm mạc ngách tiền đình dưới"
       ],
       "correct_idx": 1,
       "ans": "B. Khớp cắn sai kiểu chạm răng 2 bên",
@@ -1455,12 +1455,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 81 (Câu 75 - K117 - PH). Gãy dưới cằm không có triệu chứng",
       "options": [
         "A. Di lệch trên dưới, trong ngoài",
-        "B. chạm 2 răng sớm",
-        "C. Gãy cành ngang / Gãy góc hàm / Gãy cành cao xương hàm dưới",
-        "D. Tụ máu sau nhãn cầu"
+        "B. Chạm 2 răng sớm",
+        "C. Sưng nề bầm tím vùng cằm",
+        "D. Khớp cắn lệch lạc đường giữa"
       ],
       "correct_idx": 1,
-      "ans": "b. chạm 2 răng sớm",
+      "ans": "B. Chạm 2 răng sớm",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: b. chạm 2 răng sớm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- Gãy vùng cằm / dưới cằm có thể có di lệch bậc thang theo chiều trên - dưới hoặc trong - ngoài tại vị trí đường gãy (a), nhưng KHÔNG có triệu chứng 'chạm 2 răng hàm trong cùng sớm' (b) (vốn là dấu hiệu đặc trưng của gãy cành ngang, góc hàm, cành cao hoặc lồi cầu làm sập chiều cao phía sau xương hàm dưới).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Di lệch trên dưới, trong ngoài'): Đúng đối với gãy vùng bên cằm hoặc gãy vát chéo vùng cằm.\n- Phương án b ('Chạm 2 răng sớm'): Sẽ ĐÚNG khi hỏi về triệu chứng của 'Gãy cành ngang / Gãy góc hàm / Gãy cành cao xương hàm dưới'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi tương tự câu 73. Không cần sửa đề, giữ nguyên đáp án B ('b. Chạm 2 răng sớm')."
     },
@@ -1490,11 +1490,11 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Đảm bảo chức năng và thẩm mỹ",
         "B. Đảm bảo ăn nhai",
-        "C. Tụ máu sau nhãn cầu",
-        "D. Kẹt cơ thẳng trên"
+        "C. Chỉ cần giữ nguyên thẩm mỹ ngoài mặt",
+        "D. Nhổ bỏ toàn bộ răng trên đường gãy"
       ],
       "correct_idx": 0,
-      "ans": "A. Đảm bảo chức năng và thẩm mỹ (Nếu câu hỏi cho phép chọn nhiều đáp án thì chọn cả A và B)",
+      "ans": "A. Đảm bảo chức năng và thẩm mỹ",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: A. Đảm bảo chức năng và thẩm mỹ (Nếu câu hỏi cho phép chọn nhiều đáp án thì chọn cả A và B).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Chấn thương hàm mặt):\nMục tiêu cốt lõi của điều trị gãy xương hàm dưới (và gãy xương hàm mặt nói chung) bao gồm:\n1. Phục hồi giải phẫu và THẨM MỸ cho khuôn mặt.\n2. Phục hồi CHỨC NĂNG (trong đó quan trọng nhất là trả lại khớp cắn đúng như trước khi chấn thương để đảm bảo chức năng ăn nhai, vận động khớp thái dương hàm và phát âm).\nVì vậy phương án A ('Đảm bảo chức năng và thẩm mỹ') là phát biểu đầy đủ và chuẩn xác nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Đảm bảo ăn nhai'): Đúng nhưng chỉ là một phần nằm trong mục tiêu 'Đảm bảo chức năng' của phương án A. Nếu câu hỏi chỉ chọn 1 đáp án đúng nhất thì chọn A; nếu chọn 2 đáp án thì chọn cả A và B.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi về mục tiêu điều trị gãy xương hàm dưới. Trong bài giảng ĐHYHN, 2 mục tiêu lớn nhất của điều trị gãy xương hàm dưới là: (1) Phục hồi chức năng (ăn nhai - khớp cắn đúng, phát âm, nuốt) và (2) Phục hồi thẩm mỹ (cân đối khuôn mặt). Nếu là câu hỏi chọn 1 đáp án bao quát nhất thì chọn A ('Đảm bảo chức năng và thẩm mỹ'); nếu câu hỏi chọn cả 2 ý đúng thì chọn A và B. ĐÃ SỬA: Làm rõ cả hai trường hợp."
     },
@@ -1511,7 +1511,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Chống chỉ định phẫu thuật"
       ],
       "correct_idx": 1,
-      "ans": "B. Cố định 1 hàm; D. Chống chỉ định phẫu thuật (Chọn B và D)",
+      "ans": "B. Cố định 1 hàm",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: B. Cố định 1 hàm; D. Chống chỉ định phẫu thuật (Chọn B và D).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Chấn thương hàm mặt - Đặc điểm và điều trị gãy xương hàm ở trẻ em):\nỞ trẻ em, xương hàm có những đặc điểm giải phẫu - sinh lý rất khác biệt so với người lớn:\n- Trong lòng xương hàm chứa rất nhiều MẦM RĂNG VĨNH VIỄN đang phát triển.\n- Xương hàm dưới có các trung tâm tăng trưởng sụn (đặc biệt là lồi cầu) quyết định sự phát triển của khuôn mặt.\n- Răng trên cung hàm là răng sữa hoặc răng hỗn hợp (thân răng thấp, cổ răng thắt, chân răng sữa đang tiêu hoặc chân răng vĩnh viễn chưa đóng chóp) nên rất khó buộc chỉ thép cố định hai hàm kiểu Ivy/Stout và trẻ nhỏ không hợp tác khi khóa cứng hai hàm.\n- Xương trẻ em có màng xương dày, giàu mạch máu, thường gãy kiểu cành tươi và tốc độ liền xương rất nhanh.\nTừ các đặc điểm trên, hai nguyên tắc đặc thù trong điều trị gãy xương hàm ở trẻ em được nhấn mạnh trong bài giảng là:\n1. Ưu tiên điều trị bảo tồn bằng 'Cố định 1 hàm' (B) (sử dụng máng nhựa/nẹp acrylic ôm cung răng hàm dưới cố định bằng chỉ thép vòng quanh xương hàm dưới - circummandibular wiring, giúp trẻ vẫn há miệng ăn uống được).\n2. 'Hạn chế tối đa / Chống chỉ định phẫu thuật kết hợp xương bằng nẹp vít kim loại qua xương' (D) (vì khoan bắt vít vào thân xương hàm trẻ em sẽ làm tổn thương các mầm răng vĩnh viễn nằm đầy trong xương hàm và làm rối loạn các trung tâm tăng trưởng xương hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Nắn chỉnh xương hàm') và C ('Tháo cố định sớm'): Mặc dù trong điều trị vẫn có nắn chỉnh và thời gian cố định ở trẻ em ngắn hơn người lớn (khoảng 2-3 tuần), nhưng khi đề yêu cầu chọn 2/4 nguyên tắc đặc trưng phân biệt điều trị trẻ em với người lớn theo đúng 2 gạch đầu dòng trong slide bài giảng của Bộ môn (1. Cố định 1 hàm; 2. Chống chỉ định kết hợp xương/phẫu thuật) thì B và D là cặp đáp án chuẩn (đối chiếu hoàn toàn trùng khớp với câu 78).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi (seq_id 77 và 78) về Nguyên tắc điều trị gãy xương hàm ở trẻ em (chọn 2/4 đáp án). Giữ nguyên đáp án B và D theo đúng bài giảng Chấn thương hàm mặt ĐHYHN."
     },
@@ -1528,7 +1528,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Phẫu thuật"
       ],
       "correct_idx": 0,
-      "ans": "A. Chống chỉ định Kết hợp xương; C. Cố định 1 bên hàm (Chọn A và C)",
+      "ans": "A. Chống chỉ định Kết hợp xương",
       "hint": "Gợi ý (Lec 6: Chấn thương hàm mặt): Đối chiếu chuẩn kiến thức Lec 6: Chấn thương hàm mặt ĐHYHN. Đáp án chuẩn: A. Chống chỉ định Kết hợp xương; C. Cố định 1 bên hàm (Chọn A và C).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\nHai nguyên tắc đặc thù khi điều trị gãy xương hàm ở trẻ em là:\n1. 'Chống chỉ định Kết hợp xương' (A): Không khoan xương đặt nẹp vít hoặc xuyên đinh nội tủy vì trong lòng xương hàm trẻ em chứa đầy các mầm răng vĩnh viễn và các trung tâm phát triển xương; nếu khoan vít sẽ làm hỏng mầm răng vĩnh viễn và gây biến dạng khuôn mặt khi trẻ lớn lên.\n2. 'Cố định 1 hàm' (C): Dùng máng nhựa cố định trên 1 hàm (thay vì cố định liên hàm 2 hàm bằng cung Tiguerstedt như ở người lớn) vì răng sữa thân ngắn dễ tuột nút buộc và trẻ em không chịu được việc khóa chặt 2 hàm lâu ngày.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án D ('Phẫu thuật'): Sai vì trẻ em ưu tiên tuyệt đối điều trị bảo tồn không phẫu thuật; phẫu thuật kết hợp xương bằng nẹp vít là phương pháp tiêu chuẩn cho 'Gãy xương hàm có di lệch ở người trưởng thành'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCâu hỏi tương tự câu 77 (chọn 2/4 đáp án). Giữ nguyên đáp án A và C."
     },
@@ -1559,10 +1559,10 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Viêm mô tế bào",
         "B. Viêm sàn miệng",
         "C. Viêm tấy lan tỏa",
-        "D. Viêm mô tế bào' thông thường / khu trú"
+        "D. Viêm lợi viền cấp tính"
       ],
       "correct_idx": 2,
-      "ans": "c. Viêm tấy lan tỏa",
+      "ans": "C. Viêm tấy lan tỏa",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: c. Viêm tấy lan tỏa.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Viêm nhiễm vùng hàm mặt):\nCác biến chứng nặng, nguy hiểm đến tính mạng của viêm nhiễm vùng hàm mặt bao gồm:\n1. Viêm mô tế bào lan tỏa / Viêm tấy lan tỏa (Phlegmon lan tỏa sàn miệng Ludwig, viêm tấy lan tỏa quanh hàm - cổ - trung thất) (c).\n2. Viêm tắc tĩnh mạch xoang hang (Cavernous sinus thrombosis).\n3. Áp xe não, viêm màng não.\n4. Nhiễm khuẩn huyết (Sepsis) và sốc nhiễm khuẩn.\nTrong 3 lựa chọn a, b, c thì 'c. Viêm tấy lan tỏa' (Phlegmon lan tỏa, đặc trưng bởi hoại tử tổ chức rộng không có giới hạn, không tạo ổ mủ khu trú mà dịch đục thối kèm sinh hơi và nhiễm độc toàn thân tối cấp) là biến chứng nặng nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Viêm mô tế bào' thông thường / khu trú): Là thể lâm sàng phổ biến nhất của viêm nhiễm vùng hàm mặt (giai đoạn viêm thanh dịch hoặc áp xe khu trú), tiên lượng tốt khi điều trị kháng sinh và trích rạch dẫn lưu.\n- Phương án b ('Viêm sàn miệng' đơn thuần): Chưa đặc hiệu cho biến chứng tối cấp bằng thuật ngữ 'Viêm tấy lan tỏa (Phlegmon lan tỏa)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi về biến chứng nặng của viêm nhiễm vùng hàm mặt. Không cần sửa đề, giữ nguyên đáp án C ('c. Viêm tấy lan tỏa')."
     },
@@ -1632,7 +1632,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Áp xe má"
       ],
       "correct_idx": 0,
-      "ans": "A. Viêm tủy xương hàm; C. Áp xe mang tai; D. Áp xe má (Chọn A, C, D)",
+      "ans": "A. Viêm tủy xương hàm",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: A. Viêm tủy xương hàm; C. Áp xe mang tai; D. Áp xe má (Chọn A, C, D).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài: Viêm nhiễm vùng hàm mặt):\nBốn chẩn đoán phân biệt của Áp xe vùng cơ cắn (Masseteric abscess) bao gồm:\n1. Áp xe vùng má (D).\n2. Áp xe tuyến nước bọt mang tai (C).\n3. Viêm tủy xương hàm dưới vùng góc hàm - cành lên (A).\n4. Viêm hạch / áp xe hạch trước nắp tai.\nDo đó trong 4 phương án A, B, C, D, chọn 3 đáp án đúng là A, C, D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Viêm hạch dưới hàm'): Sai đối với áp xe cơ cắn vì hạch dưới hàm nằm ở tam giác dưới hàm phía dưới bờ nền xương hàm dưới. Phương án B sẽ ĐÚNG khi hỏi về 'Chẩn đoán phân biệt của Áp xe vùng dưới hàm' (như câu 87).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCâu hỏi (seq_id 84 / STT 85.0): Sinh viên gõ nhầm 'Áp xe cơ cắn' thành 'Áp xe cằm chẩn đoán phân biệt 3/4: A. Viêm tủy xương hàm; B. Viêm hạch dưới hàm; C. Áp xe mang tai; D. Áp xe má'. ĐÃ SỬA: Hiệu đính tên bệnh trong đề thành 'Áp xe vùng cơ cắn' và giữ nguyên 3 đáp án đúng là A, C, D (loại trừ B. Viêm hạch dưới hàm - vốn là chẩn đoán phân biệt của Áp xe vùng dưới hàm)."
     },
@@ -1643,13 +1643,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 92 (Câu 86 - K117 - đợt 2 - Lec 7: Viêm nhiễm vùng hàm mặt). Theo Giáo trình Răng Hàm Mặt - ĐHYHN, Áp xe cơ cắn (Masseteric space abscess) cần được chẩn đoán phân biệt với các bệnh lý nào sau đây (chọn tổ hợp 3 bệnh đúng)?",
       "options": [
-        "A. (1) Áp xe vùng má; (2) Áp xe tuyến nước bọt mang tai; (3) Viêm tủy xương hàm dưới vùng góc hàm - cành lên (hoặc viêm hạch/áp xe quanh hạch trước nắp tai)",
+        "A. Áp xe vùng má; Áp xe tuyến nước bọt mang tai; Viêm tủy xương hàm dưới vùng góc hàm - cành lên",
         "B. (1) Nang nhái sàn miệng; (2) Viêm tuyến lệ cấp; (3) Viêm xoang trán cấp",
         "C. (1) Sâu men răng cửa hàm trên; (2) Thiểu sản men răng; (3) Mòn cổ răng hình chêm",
         "D. (1) Gãy xương chính mũi; (2) Viêm tai giữa thanh dịch; (3) Polyp dây thanh"
       ],
       "correct_idx": 0,
-      "ans": "Chọn 3 đáp án thuộc danh mục chẩn đoán phân biệt của Áp xe cơ cắn: (1) Áp xe vùng má; (2) Áp xe tuyến nước bọt mang tai; (3) Viêm tủy xương hàm dưới (vùng góc hàm - cành lên) [hoặc Viêm hạch / áp xe quanh hạch trước nắp tai]",
+      "ans": "A. Áp xe vùng má; Áp xe tuyến nước bọt mang tai; Viêm tủy xương hàm dưới vùng góc hàm - cành lên",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: Chọn 3 đáp án thuộc danh mục chẩn đoán phân biệt của Áp xe cơ cắn: (1) Áp xe vùng má; (2) Áp xe tuyến nước bọt.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt):\nÁp xe vùng cơ cắn được giới hạn bởi mặt ngoài cành lên xương hàm dưới và cơ cắn (từ cung tiếp đến góc hàm), cần chẩn đoán phân biệt với:\n1. Áp xe vùng má: Sưng khu trú ở má (phía trước cơ cắn), rãnh mũi má mờ, ít khít hàm hơn.\n2. Áp xe tuyến mang tai: Sưng vùng mang tai (lan ra sau cành lên xương hàm dưới, đẩy dái tai lên), vuốt dọc ống Sténon thấy mủ chảy ra ở lỗ ống tuyến đối diện cổ răng hàm lớn thứ hai hàm trên (R6/R7 trên).\n3. Viêm tủy xương hàm dưới (vùng góc hàm - cành lên): Có dấu hiệu tê môi dưới Vincent, nhiều lỗ rò mủ và hình ảnh tiêu xương - xương chết trên X-quang.\n4. Viêm hạch hoặc áp xe quanh hạch trước nắp tai: Khởi đầu là hạch tròn di động trước nắp tai sau đó sưng lan ra xung quanh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án nhiễu thứ 4 trong đề thi thường là 'Viêm hạch dưới hàm' (thuộc chẩn đoán phân biệt của Áp xe vùng dưới hàm) hoặc 'Áp xe xương hàm' (thuật ngữ sai như ở câu 83).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi gốc (seq_id 85 / STT 86.0) chính là bản ghi đúng tên bệnh của câu 83, 84: 'Abces cơ cắn cần chẩn đoán phân biệt với: (chọn 3/4): A. Abces má...' bị bỏ trống phần đáp án. ĐÃ SỬA: Bổ sung đầy đủ bộ 3 đáp án chuẩn theo Giáo trình RHM ĐHYHN (Abces má, Abces tuyến mang tai, Viêm tủy xương hàm / Viêm hạch trước nắp tai)."
     },
@@ -1660,13 +1660,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 93 (Câu 87 - K117 - PH - Lec 7: Viêm nhiễm vùng hàm mặt). Áp xe vùng dưới lưỡi (Sublingual space abscess) cần chẩn đoán phân biệt với các bệnh lý nào sau đây?",
       "options": [
-        "A. Áp xe quanh hàm trong, nang nhái sàn miệng (Ranula), viêm ống tuyến Wharton (sỏi ống Wharton)",
+        "A. Áp xe quanh hàm trong, nang nhái sàn miệng, viêm ống tuyến Wharton",
         "B. Áp xe hố thái dương, viêm xoang sàng cấp và viêm xương chũm cấp",
         "C. Áp xe vùng má, viêm tuyến mang tai do quai bị và viêm khớp thái dương hàm",
         "D. Sâu ngà nông răng cửa trên, viêm lợi viền nhẹ và thiểu sản men răng"
       ],
       "correct_idx": 0,
-      "ans": "a. Áp xe quanh hàm trong, nang nhái sàn miệng, viêm ống Wharton",
+      "ans": "A. Áp xe quanh hàm trong, nang nhái sàn miệng, viêm ống tuyến Wharton",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: a. Áp xe quanh hàm trong, nang nhái sàn miệng, viêm ống Wharton.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt):\n- Giải phẫu: Khoang dưới lưỡi nằm ở tầng trên cơ hàm móng (phần trước sàn miệng), giới hạn phía trên là niêm mạc sàn miệng, phía dưới là cơ hàm móng, phía ngoài là mặt trong xương hàm dưới (trên đường chéo trong), phía trong là các cơ lưỡi. Khi bị áp xe dưới lưỡi, nếp dưới lưỡi sưng phồng cao như mào gà đẩy lưỡi lệch sang bên lành, bệnh nhân đau nhiều khi nói và nuốt.\n- Theo giáo trình ĐHYHN, Áp xe vùng dưới lưỡi cần chẩn đoán phân biệt với 5 bệnh lý tại sàn miệng gồm:\n  1. Áp xe nông quanh hàm phía trong (áp xe dưới màng xương mặt trong xương hàm dưới).\n  2. Viêm ống tuyến Wharton (do sỏi ống tuyến dưới hàm): Có cơn đau quặn nước bọt liên quan bữa ăn, sờ thấy sỏi cứng dọc ống Wharton và vuốt dọc ống tuyến có mủ chảy ra ở gai dưới lưỡi.\n  3. Nang nhái sàn miệng (Ranula) hoặc Nang dạng bì (Dermoid cyst) sàn miệng bị bội nhiễm.\n  4. Viêm tấy lan tỏa sàn miệng (Phlegmon sàn miệng Ludwig): Tổn thương lan tỏa cả hai bên sàn miệng cứng như gỗ, hoại thư sinh hơi và nhiễm độc toàn thân nặng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án khác nếu liệt kê các bệnh lý ngoài sàn miệng (như áp xe má, áp xe mang tai, áp xe hố nanh) đều SAI vì không nằm ở vùng sàn miệng - dưới lưỡi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi về chẩn đoán phân biệt của Áp xe vùng dưới lưỡi (Sublingual space abscess). Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -1677,13 +1677,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 94 (Câu 88 - K117 - PH - Lec 7: Viêm nhiễm vùng hàm mặt). Theo Giáo trình Răng Hàm Mặt - ĐHYHN, Áp xe vùng dưới hàm (Submandibular space abscess) cần được chẩn đoán phân biệt với 3 bệnh lý nào sau đây?",
       "options": [
-        "A. (1) Viêm cấp / Áp xe tuyến nước bọt dưới hàm; (2) Viêm hạch mủ (áp xe hóa hạch) dưới hàm; (3) Áp xe vùng dưới lưỡi (hoặc u nang vùng dưới hàm bội nhiễm)",
+        "A. Viêm cấp hoặc áp xe tuyến nước bọt dưới hàm; Viêm hạch mủ dưới hàm; Áp xe vùng dưới lưỡi",
         "B. (1) Áp xe tuyến nước bọt mang tai; (2) Áp xe hố nanh hàm trên; (3) Áp xe vùng thái dương",
         "C. (1) Viêm tủy răng có hồi phục; (2) Mòn ngà răng; (3) Thiểu sản men răng",
         "D. (1) Trật khớp thái dương hàm ra trước; (2) Gãy xương gò má cung tiếp; (3) Gãy Le Fort I"
       ],
       "correct_idx": 0,
-      "ans": "Chọn 3 đáp án đúng: (1) Viêm cấp / Áp xe tuyến nước bọt dưới hàm; (2) Viêm hạch mủ (áp xe hóa hạch) dưới hàm; (3) Áp xe vùng dưới lưỡi",
+      "ans": "A. Viêm cấp hoặc áp xe tuyến nước bọt dưới hàm; Viêm hạch mủ dưới hàm; Áp xe vùng dưới lưỡi",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: Chọn 3 đáp án đúng: (1) Viêm cấp / Áp xe tuyến nước bọt dưới hàm; (2) Viêm hạch mủ (áp xe hóa hạch) dưới hàm; .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - mục Áp xe vùng dưới hàm):\n- Giải phẫu: Khoang dưới hàm nằm ở dưới cơ hàm móng, trong tam giác dưới hàm (giới hạn bởi bờ dưới xương hàm dưới và hai bụng cơ nhị thân). Nguyên nhân thường do biến chứng viêm quanh chóp hoặc tai biến mọc răng của các răng hàm lớn hàm dưới (R6, R7, R8 - có chóp chân răng nằm dưới đường chéo trong / đường bám cơ hàm móng).\n- Áp xe vùng dưới hàm cần chẩn đoán phân biệt với 3 bệnh lý chính:\n  1. Viêm tuyến / Áp xe tuyến nước bọt dưới hàm: Thường có tiền sử sỏi tuyến dưới hàm (sưng đau tăng lên khi ăn), khám trong miệng vuốt dọc ống Wharton thấy mủ chảy ra tại lỗ ống tuyến ở gai dưới lưỡi, sờ bằng hai tay thấy tuyến dưới hàm to ranh giới rõ.\n  2. Viêm hạch cấp hóa mủ vùng dưới hàm: Giai đoạn đầu sờ thấy khối hạch tròn, di động, ranh giới rõ nằm dưới góc hàm/cành ngang, không dính vào bờ nền xương hàm dưới, sau đó mới viêm quanh hạch.\n  3. Áp xe vùng dưới lưỡi: Khối sưng chủ yếu làm phồng nếp niêm mạc sàn miệng trong khoang miệng đẩy lưỡi lên trên và sang bên lành, trong khi vùng da dưới hàm bên ngoài ít sưng hơn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án nhiễu thứ 4 trong đề thi thường là 'Áp xe tuyến mang tai' hoặc 'Áp xe hố nanh' -> SAI vì khác vùng giải phẫu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi recall (seq_id 87 / STT 88.0): 'Áp xe dưới hàm phân biệt với những bệnh gì (3/4)' bị bỏ trống đáp án. ĐÃ SỬA: Bổ sung đầy đủ 3 đáp án đúng chuẩn theo Giáo trình RHM ĐHYHN."
     },
@@ -1695,12 +1695,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 95 (Câu 89 - K117 - PH). Áp xe dưới hàm toàn phát có, chọn ¾:",
       "options": [
         "A. Sốt toàn thân, hội chứng nhiễm trùng",
-        "B. Da dưới hàm căng bóng, đỏ sẫm, nổi mNn",
+        "B. Da dưới hàm căng bóng, đỏ sẫm, nổi mụn hoặc ấn lõm",
         "C. Sưng đỏ và lan toả xung quanh",
         "D. Khít hàm, nuốt khó"
       ],
       "correct_idx": 0,
-      "ans": "a. Sốt toàn thân, hội chứng nhiễm trùng; b. Da dưới hàm căng bóng, đỏ sẫm, nổi mụn/lõm ngón tay; d. Khít hàm, nuốt khó (Chọn a, b, d)",
+      "ans": "A. Sốt toàn thân, hội chứng nhiễm trùng",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: a. Sốt toàn thân, hội chứng nhiễm trùng; b. Da dưới hàm căng bóng, đỏ sẫm, nổi mụn/lõm ngón tay; d. Khít hàm, .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt):\nỞ giai đoạn toàn phát (giai đoạn tụ mủ) của Áp xe vùng dưới hàm, bệnh nhân có đầy đủ các triệu chứng:\n1. Toàn thân (a): Sốt cao 38,5 - 39,5°C, mệt mỏi, mạch nhanh, hội chứng nhiễm trùng rõ, xét nghiệm máu bạch cầu đa nhân trung tính tăng cao.\n2. Cơ năng (d): Đau nhức liên tục vùng dưới hàm lan lên tai, KHÍT HÀM (do viêm kích thích cơ chân bướm trong ở gần đó), NUỐT KHÓ và nuốt đau (do phù nề lan vào thành bên họng và sàn miệng sau).\n3. Thực thể tại chỗ (b): Khối sưng làm mất rãnh dưới hàm và xóa mờ bờ dưới xương hàm dưới; da vùng dưới hàm CĂNG BÓNG, ĐỎ SẪM hoặc tím, nóng, ấn đau chói, có dấu hiệu ấn lõm hoặc dấu hiệu chuyển sóng (ba động) ở trung tâm ổ mủ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án c ('Sưng đỏ và lan tỏa xung quanh' không giới hạn): Sai vì Áp xe vùng dưới hàm là một viêm nhiễm KHU TRÚ trong khoang dưới hàm (giới hạn phía trên tới phần thấp của má, phía trước tới vùng dưới cằm, phía sau tới vùng bên cổ trước cơ ức đòn chũm). Còn đặc điểm sưng lan tỏa rộng cả hai bên không có giới hạn rõ rệt là của 'Viêm tấy lan tỏa sàn miệng (Phlegmon Ludwig)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi về triệu chứng của Áp xe vùng dưới hàm giai đoạn toàn phát (chọn 3/4 đáp án). Giữ nguyên đáp án a, b, d theo đúng bài giảng RHM ĐHYHN."
     },
@@ -1712,12 +1712,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 96 (Câu 90 - K117 - PH). Áp xe di trú tiền đình hàm dưới có đặc điểm, chọn ¾:",
       "options": [
         "A. Sưng đỏ má",
-        "B. Có dịch mủ lợi chùm",
+        "B. Có dịch mủ lợi trùm",
         "C. Khít hàm, nuốt khó",
         "D. Đầy dịch rãnh tiền đình"
       ],
       "correct_idx": 1,
-      "ans": "b. Có dịch mủ lợi trùm; c. Khít hàm, nuốt khó; d. Đầy dịch rãnh tiền đình (Chọn b, c, d - Lưu ý: Trong một số đáp án chấm máy nếu tính 'Sưng đỏ má' [a] mà bỏ 'nuốt khó' trong [c] thì chọn a, b, d; nhưng về mặt triệu chứng học kinh điển của Áp xe di trú Bouisson do răng 8 hàm dưới thì b, c, d là 3 dấu hiệu đặc trưng nhất)",
+      "ans": "B. Có dịch mủ lợi trùm",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: b. Có dịch mủ lợi trùm; c. Khít hàm, nuốt khó; d. Đầy dịch rãnh tiền đình (Chọn b, c, d - Lưu ý: Trong một số .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài 1: Tai biến mọc răng khôn & Bài 7: Viêm nhiễm vùng hàm mặt):\nÁp xe di trú tiền đình hàm dưới (Áp xe Bouisson) là một thể lâm sàng rất đặc biệt của biến chứng viêm quanh thân răng hàm lớn thứ ba hàm dưới (răng số 8), có cơ chế và triệu chứng đặc trưng:\n1. Cơ chế bệnh sinh: Khi viêm quanh thân răng số 8 hàm dưới có mủ, do phía sau cơ mút bám vào đường chéo ngoài của xương hàm dưới ngay sát răng số 8, mủ từ túi quanh thân răng 8 lách vào phía trên chỗ bám của cơ mút rồi trượt (di trú) dọc theo rãnh hành lang (ngách tiền đình) hàm dưới ra phía trước tới tận vùng răng hàm nhỏ (R4, R5) hoặc răng số 6 hàm dưới (nơi cơ mút bám cao hơn hoặc tận hết) và tạo thành ổ áp xe tại ngách tiền đình vùng R4 - R6.\n2. Tam chứng triệu chứng lâm sàng đặc trưng nhất giúp chẩn đoán xác định Áp xe Bouisson:\n- (b) Tại răng nguyên nhân (Răng số 8 hàm dưới): Lợi trùm sưng nề đỏ, ấn thấy có dịch mủ chảy ra từ dưới lợi trùm.\n- (c) Cơ năng: Khít hàm (há miệng hạn chế rất rõ do phản xạ co cứng cơ cắn và cơ chân bướm trong quanh vùng răng 8) kèm đau khi nuốt.\n- (d) Tại vị trí ổ áp xe di trú tới: Ngách tiền đình (rãnh tiền đình) hàm dưới vùng răng hàm nhỏ - răng số 6 sưng nề, đầy phồng lên, ấn đau chói và có dấu hiệu tụ mủ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Sưng đỏ má'): Trong áp xe di trú tiền đình Bouisson, vì ổ mủ nằm ở phía TRONG chỗ bám của cơ mút (tức là nằm ngay dưới niêm mạc ngách tiền đình trong khoang miệng chứ chưa vượt qua cơ mút ra khoang mỡ má), nên triệu chứng nổi bật nhất là đầy phồng ngách tiền đình trong miệng (d), còn da má bên ngoài chỉ nề nhẹ chứ không sưng đỏ căng bóng rầm rộ ở giữa má như trong 'Áp xe vùng má thực sự (Buccal space abscess)'. Do đó khi chọn 3/4 triệu chứng đặc trưng nhất của Áp xe di trú tiền đình dưới thì loại trừ a và chọn b, c, d.",
       "is_trap": true,
@@ -1731,12 +1731,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "q": "Câu 97 (Câu 91 - K117 - PH). Áp xe tiền đình có triệu chứng (chọn 3/4)",
       "options": [
         "A. Khít hàm đau",
-        "B. Sưng ở răng số 8 ( răng nguyên nhân)",
+        "B. Sưng ở răng số 8",
         "C. Sưng má , áp xe",
         "D. Sưng nề ngách tiền đình"
       ],
       "correct_idx": 0,
-      "ans": "a. Khít hàm đau; b. Sưng ở răng số 8 (răng nguyên nhân); d. Sưng nề ngách tiền đình (Chọn a, b, d)",
+      "ans": "A. Khít hàm đau",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: a. Khít hàm đau; b. Sưng ở răng số 8 (răng nguyên nhân); d. Sưng nề ngách tiền đình (Chọn a, b, d).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\nTrong Áp xe di trú tiền đình hàm dưới (Áp xe Bouisson) do biến chứng mọc răng số 8:\n- (a) Bệnh nhân có triệu chứng khít hàm và đau nhức vùng góc hàm - tiền đình.\n- (b) Khám tại răng nguyên nhân (răng số 8 hàm dưới) thấy lợi trùm sưng đỏ, ấn ra mủ.\n- (d) Khám tại vùng răng hàm nhỏ / răng số 6 cùng bên thấy ngách tiền đình sưng nề, đầy phồng lên tạo ổ áp xe dưới niêm mạc tiền đình (dùng que thăm có thể luồn theo đường rò từ ổ áp xe vùng R4-R5 ra phía sau tới túi quanh thân răng số 8).\nVì ổ mủ nằm ở mặt trong cơ mút (phía niêm mạc tiền đình) nên chọn a, b, d và loại trừ 'c. Sưng má, áp xe'.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án c ('Sưng má, áp xe'): Sai đối với áp xe tiền đình vì ổ áp xe nằm ở ngách tiền đình trong miệng (phía trong cơ mút), không phải ổ áp xe nằm trong khoang má (phía ngoài cơ mút). Phương án c sẽ ĐÚNG khi hỏi về 'Áp xe vùng má (Buccal space abscess)' (khi mủ từ răng hàm đi ra phía ngoài chỗ bám cơ mút vào khoang má gây sưng to đỏ vùng má và tạo ổ áp xe má).",
       "is_trap": true,
@@ -1764,15 +1764,15 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "num": 99,
       "part": "Phần III",
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
-      "q": "Câu 99 (Câu 93 - K117 - PH). Đường rạch áp xe má:\nA. a+b+c\nB. a+b+d\nC. b+c+d\nD. a+c+d",
+      "q": "Câu 99 (Câu 93 - K117 - PH). Đường rạch dẫn lưu áp xe vùng má gồm các đường nào sau đây? (a) Trong miệng; (b) Ngoài miệng; (c) Dưới hàm; (d) Sau hàm.",
       "options": [
-        "A. Trong miệng",
-        "B. Ngoài miệng",
-        "C. Dưới hàm",
-        "D. Sau hàm"
+        "A. a + b + c",
+        "B. a + b + d",
+        "C. b + c + d",
+        "D. a + c + d"
       ],
       "correct_idx": 0,
-      "ans": "A. a+b+c (a. Trong miệng; b. Ngoài miệng; c. Dưới hàm)",
+      "ans": "A. a + b + c",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: A. a+b+c (a. Trong miệng; b. Ngoài miệng; c. Dưới hàm).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - Điều trị phẫu thuật dẫn lưu Áp xe vùng má):\nTùy thuộc vào vị trí tụ mủ và mức độ lan rộng của ổ áp xe vùng má, có 3 đường rạch dẫn lưu được mô tả trong giáo trình:\n1. Đường rạch trong miệng (a - thường được ưu tiên nhất vì tránh để lại sẹo ngoài da mặt): Khi ổ mủ khu trú và phồng rõ về phía niêm mạc má trong miệng; rạch niêm mạc má theo chiều nằm ngang (song song với ống tuyến mang tai Sténon và các nhánh thần kinh mặt để không cắt đứt ống Sténon) ở phần thấp của chỗ phồng.\n2. Đường rạch ngoài miệng trực tiếp tại má (b - hạn chế dùng vì để lại sẹo thẩm mỹ): Chỉ dùng khi ổ mủ đã tụ ngay sát dưới da vùng má, da má đã mỏng đỏ sắp vỡ; rạch một đường nhỏ ở điểm thấp nhất của ổ mủ theo nếp nhăn tự nhiên của da mặt và song song với các nhánh dây thần kinh số VII.\n3. Đường rạch vùng dưới hàm (c): Khi ổ áp xe vùng má lớn, lan thấp xuống phần dưới má sát bờ nền xương hàm dưới; rạch da ở vùng dưới hàm (dưới bờ nền xương hàm dưới khoảng 1,5 - 2 cm và song song với bờ nền xương hàm để tránh làm tổn thương nhánh bờ hàm dưới của dây thần kinh mặt VII và bó mạch mặt), sau đó dùng pince Kocher/Pan không mấu bóc tách đi lên vào ổ áp xe má để tháo mủ và đặt dẫn lưu ở vị trí thấp nhất theo trọng lực.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án d ('Sau hàm') -> dẫn đến các tổ hợp B, C, D sai: Đường rạch 'Sau hàm' (sau góc hàm / dọc bờ trước cơ ức đòn chũm) không dùng cho áp xe vùng má (mà dùng trong dẫn lưu áp xe tuyến mang tai hoặc áp xe khoang cạnh họng / sau hàm).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi về các đường rạch dẫn lưu Áp xe vùng má (Buccal space abscess). Không cần sửa đề, giữ nguyên đáp án A ('A. a+b+c': Trong miệng, Ngoài miệng, Dưới hàm)."
     },
@@ -1789,7 +1789,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Điều trị răng nguyên nhân"
       ],
       "correct_idx": 1,
-      "ans": "b. Dùng kháng sinh toàn thân; c. Dẫn lưu mủ; d. Điều trị răng nguyên nhân (Chọn b, c, d)",
+      "ans": "B. Dùng kháng sinh toàn thân",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: b. Dùng kháng sinh toàn thân; c. Dẫn lưu mủ; d. Điều trị răng nguyên nhân (Chọn b, c, d).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - Nguyên tắc điều trị áp xe vùng hàm mặt):\nPhác đồ điều trị chuẩn một trường hợp Áp xe vùng má (giai đoạn đã tụ mủ) bao gồm 3 trụ cột bắt buộc:\n1. Điều trị nội khoa toàn thân (b): Dùng kháng sinh toàn thân liều cao (thường phối hợp nhóm Beta-lactam như Amoxicillin/Cephalosporin với Metronidazol để diệt cả vi khuẩn hiếu khí và kỵ khí), kết hợp thuốc giảm đau, hạ sốt, chống viêm, bù nước điện giải và nâng cao thể trạng.\n2. Điều trị ngoại khoa tại ổ áp xe (c): Chích rạch và đặt dẫn lưu mủ khi ổ áp xe đã hình thành rõ.\n3. Giải quyết nguyên nhân (d): Điều trị bảo tồn (mở tủy dẫn lưu / điều trị nội nha) hoặc nhổ bỏ răng nguyên nhân gây nhiễm trùng để tránh tái phát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a ('Chườm lạnh trước và sau chích rạch'): Sai vì chườm lạnh chỉ có tác dụng co mạch giảm sưng đau ở giai đoạn vừa mới chấn thương phần mềm hoặc ngay sau phẫu thuật nhổ răng thông thường, còn trong viêm nhiễm khi đã chuyển sang giai đoạn tụ mủ / sau chích rạch dẫn lưu áp xe thì không chườm lạnh (vì chườm lạnh gây co mạch làm giảm lưu lượng máu và bạch cầu đến ổ viêm, cản trở thoát dịch mủ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi về điều trị Áp xe vùng má (chọn 3/4 đáp án đúng). Không cần sửa đề, giữ nguyên đáp án b, c, d."
     },
@@ -1806,7 +1806,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Vết rạch thấp, tránh mạch máu thần kinh"
       ],
       "correct_idx": 1,
-      "ans": "B. Rạch đủ rộng; C. Dẫn lưu hở, rửa dẫn lưu hàng ngày; D. Vết rạch thấp, tránh mạch máu thần kinh (Chọn B, C, D)",
+      "ans": "B. Rạch đủ rộng",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: B. Rạch đủ rộng; C. Dẫn lưu hở, rửa dẫn lưu hàng ngày; D. Vết rạch thấp, tránh mạch máu thần kinh (Chọn B, C, .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - Nguyên tắc trích rạch và dẫn lưu ổ áp xe):\nCác nguyên tắc kỹ thuật bắt buộc khi thực hiện trích rạch dẫn lưu áp xe vùng má gồm:\n1. (B) Đường mở vào ổ áp xe phải đủ rộng và phá vỡ hết các vách ngăn trong ổ mủ (bằng pince Kocher/Pan không mấu theo phương pháp Hilton) để mủ thoát ra dễ dàng, tránh ứ đọng tái phát.\n2. (D) Vị trí đường rạch phải đặt ở phần THẤP NHẤT của ổ áp xe (để dẫn lưu theo trọng lực), đảm bảo thẩm mỹ (ưu tiên trong miệng hoặc theo nếp lằn da dưới hàm) và tuyệt đối tránh làm tổn thương các mạch máu lớn (động mạch, tĩnh mạch mặt), các nhánh của dây thần kinh mặt (dây VII) và ống tuyến nước bọt mang tai (ống Sténon).\n3. (C) Sau khi tháo mủ, bắt buộc phải đặt dẫn lưu (lam cao su hoặc ống dẫn lưu) cố định tại mép vết rạch để giữ vết thương dẫn lưu hở và tiến hành bơm rửa ổ áp xe hàng ngày bằng dung dịch sát khuẩn cho tới khi hết hẳn dịch mủ (thường rút dẫn lưu sau 48-72 giờ khi hết mủ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Dẫn lưu ngay khi ổ mủ mới bắt đầu hình thành / giai đoạn viêm tấy chưa hóa lỏng hoàn toàn'): Sai vì ở giai đoạn viêm mô tế bào thanh dịch hoặc khi ổ viêm mới chớm tụ mủ chưa khu trú và chưa hóa lỏng (chưa có dấu hiệu chuyển sóng), việc rạch sớm sẽ không tháo được mủ mà chỉ chảy máu, đồng thời làm phá vỡ hàng rào khu trú tự nhiên khiến nhiễm trùng lan rộng hơn. Phương án A chỉ ĐÚNG khi diễn đạt là 'Chỉ định chích rạch dẫn lưu khi ổ áp xe đã tụ mủ khu trú hoàn toàn (khám có dấu hiệu chuyển sóng hoặc chọc dò có mủ)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCâu hỏi gốc (seq_id 94 / STT 95.0): 'Điều trị abces vùng má (chọn 3/4): A. Dẫn lưu ngay khi ổ mủ hình thành; B. Rạch đủ rộng; C. Dẫn lưu hở, rửa dẫn lưu hàng ngày; D. Vết rạch thấp, tránh mạch máu thần kinh'.\nHIỆU ĐÍNH LƯU Ý: Trong note gốc của sinh viên ghi 'BCD (Note: Đợi mủ hoá lỏng mới dẫn lưu đc?)'. Hãy phân tích thật kỹ 4 mệnh đề này theo đúng Giáo trình Phẫu thuật Miệng & Hàm Mặt - ĐHYHN:\n- Nguyên tắc trích rạch dẫn lưu áp xe hàm mặt trong giáo trình gồm:\n  + Thời điểm rạch: Chỉ định trích rạch dẫn lưu NGAY KHI ĐÃ HÌNH THÀNH Ổ MỦ (tức là đã chuyển từ giai đoạn viêm mô tế bào thanh dịch sang giai đoạn tụ mủ / áp xe, khám có dấu hiệu chuyển sóng hoặc chọc dò có mủ -> A thực chất là mệnh đề ĐÚNG của nguyên tắc chỉ định rạch áp xe!).\n  + Kỹ thuật rạch và dẫn lưu: Đường rạch phải ở VỊ TRÍ THẤP NHẤT của ổ mủ theo trọng lực, đi theo nếp tự nhiên và TRÁNH LÀM TỔN THƯƠNG MẠCH MÁU, THẦN KINH (nhánh thần kinh mặt VII, động tĩnh mạch mặt) và ống tuyến Sténon (D đúng). Sau khi rạch da/niêm mạc (đối với ngoài mặt rạch da vừa đủ ở chỗ thấp rồi dùng pince không mấu làm rộng đường vào ổ mủ theo phương pháp Hilton), phải đặt lam cao su hoặc ống dẫn lưu và BƠM RỬA Ổ ÁP XE HÀNG NGÀY bằng dung dịch sát khuẩn/nước muối sinh lý cho đến khi hết mủ (C đúng).\n  + Còn giữa A và B: Nếu đề bài coi 'A. Dẫn lưu ngay khi ổ mủ hình thành' là sai (do người ra đề muốn nói giai đoạn đầu mới chớm hình thành/chưa hóa lỏng hoàn toàn thì chưa rạch ngay mà phải đợi ổ mủ khu trú hóa lỏng rõ) thì chọn B, C, D như đáp án gốc của sinh viên; ngược lại trong một số tài liệu ngoại khoa câu B ('Rạch đủ rộng' ở ngoài da mặt gây sẹo xấu thay vì rạch nhỏ theo phương pháp Hilton) mới là ý cần cân nhắc. Tuy nhiên trong slide bài giảng Viêm nhiễm hàm mặt ĐHYHN, 4 nguyên tắc kỹ thuật chích rạch áp xe là: (1) Chỉ rạch khi ổ mủ đã khu trú/hóa lỏng rõ; (2) Đường rạch đủ rộng để thoát mủ tốt; (3) Vết rạch ở vị trí thấp nhất, thẩm mỹ và tránh mạch máu, thần kinh; (4) Đặt dẫn lưu và bơm rửa qua dẫn lưu hàng ngày. Do đó trong câu hỏi này chọn B, C, D là hoàn toàn khớp với đáp án bộ đề."
     },
@@ -1817,13 +1817,13 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 102 (Câu 42 - K117 - PH - Lec 7: Viêm nhiễm vùng hàm mặt). Theo Giáo trình Răng Hàm Mặt - ĐHYHN, Viêm tủy xương hàm (Osteomyelitis of the jaw) cần được chẩn đoán phân biệt với những nhóm bệnh lý nào sau đây?",
       "options": [
-        "A. Viêm mô tế bào/áp xe phần mềm quanh hàm; Viêm tuyến nước bọt mang tai/dưới hàm; Viêm xương hàm đặc hiệu (Lao, Giang mai, Actinomycosis); Khối u lành và ác tính xương hàm (Ameloblastoma, Sarcoma xương, K biểu mô xâm lấn xương); Hoại tử xương hàm do tia xạ hoặc Bisphosphonates",
+        "A. Viêm mô tế bào/áp xe phần mềm quanh hàm; Viêm tuyến nước bọt mang tai/dưới hàm; Viêm xương hàm đặc hiệu; Khối u lành và ác tính xương hàm; Hoại tử xương hàm do tia xạ hoặc Bisphosphonates",
         "B. Chỉ cần phân biệt đơn thuần với Sâu men răng mới chớm và Viêm lợi mảng bám nhẹ",
         "C. Chỉ cần phân biệt với Mòn cổ răng hình chêm và Răng đổi màu do Tetracyclin",
         "D. Chỉ cần phân biệt với Viêm mũi dị ứng thời tiết và Viêm họng cấp do virus"
       ],
       "correct_idx": 0,
-      "ans": "Viêm tủy xương hàm cần chẩn đoán phân biệt với: (1) Viêm mô tế bào / Áp xe phần mềm quanh hàm (giai đoạn cấp); (2) Viêm tuyến nước bọt mang tai hoặc dưới hàm; (3) Các viêm xương hàm đặc hiệu (Lao xương hàm, Giang mai xương hàm, Nấm Actinomycosis) và viêm xương tủy đường máu không có tổn thương răng; (4) Các khối u lành tính và ác tính của xương hàm (U nguyên bào tạo men, Sarcoma xương, Ung thư biểu mô xâm lấn xương hàm); (5) Hoại tử xương hàm do tia xạ (Osteoradionecrosis) hoặc do thuốc (Bisphosphonates).",
+      "ans": "A. Viêm mô tế bào/áp xe phần mềm quanh hàm; Viêm tuyến nước bọt mang tai/dưới hàm; Viêm xương hàm đặc hiệu; Khối u lành và ác tính xương hàm; Hoại tử xương hàm do tia xạ hoặc Bisphosphonates",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: Viêm tủy xương hàm cần chẩn đoán phân biệt với: (1) Viêm mô tế bào / Áp xe phần mềm quanh hàm (giai đoạn cấp);.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 7: Viêm nhiễm vùng hàm mặt - mục Viêm tủy xương hàm):\nTùy theo giai đoạn lâm sàng (cấp tính hay mạn tính), Viêm tủy xương hàm cần được chẩn đoán phân biệt với các nhóm bệnh lý sau:\n1. Trong giai đoạn cấp tính:\n- Viêm quanh chóp cấp tính / Áp xe quanh chóp cấp và Viêm mô tế bào / Áp xe phần mềm quanh hàm: Trong viêm mô tế bào đơn thuần, tổn thương chỉ khu trú ở một răng nguyên nhân, ít khi làm lung lay cả một nhóm răng kế cận, không có dấu hiệu tê môi dưới Vincent điển hình và sau khi chích rạch dẫn lưu + điều trị răng nguyên nhân thì bệnh thoái lui nhanh, X-quang không có mảnh xương chết.\n- Viêm cấp tuyến nước bọt mang tai hoặc tuyến dưới hàm: Sưng đau khu trú tại vùng tuyến, vuốt dọc ống tuyến Sténon hoặc Wharton thấy mủ chảy ra tại lỗ ống tuyến, răng và xương hàm bình thường.\n2. Trong giai đoạn mạn tính (khi có sưng dày xương hàm, rò mủ kéo dài và tiêu xương trên X-quang):\n- U lành tính hoặc U ác tính của xương hàm (Đặc biệt là Sarcoma xương - Osteosarcoma, Ung thư biểu mô niêm mạc miệng xâm lấn xương hàm, hoặc U nguyên bào tạo men bội nhiễm): Phân biệt quyết định bằng hình ảnh X-quang (hình ảnh tia mặt trời/tiêu xương ác tính mà không có xương chết điển hình) và Sinh thiết làm Giải phẫu bệnh.\n- Viêm xương hàm đặc hiệu: Lao xương hàm, Giang mai xương hàm, bệnh nấm tia (Actinomycosis - mủ có các hạt vàng lưu huỳnh).\n- Hoại tử xương hàm do tia xạ (Osteoradionecrosis): Khai thác tiền sử có xạ trị điều trị ung thư vùng đầu mặt cổ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Bất kỳ phương án nào nằm ngoài 5 nhóm bệnh lý trên (ví dụ: 'Sâu ngà sâu', 'Viêm lợi mảng bám', 'Mòn cổ răng') trong câu hỏi trắc nghiệm 'Viêm tủy xương hàm chẩn đoán phân biệt với các bệnh sau, TRỪ' sẽ là đáp án cần chọn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi recall (seq_id 95 / STT 42.0): 'Viêm tuỷ xương hàm chẩn đoán phân biệt với bệnh gì?' chỉ có câu hỏi mở và phần note 5 bệnh lý trong giáo trình. ĐÃ SỬA: Tổng hợp đầy đủ và chuẩn xác 5 chẩn đoán phân biệt của Viêm tủy xương hàm (Osteomyelitis of the jaws) theo Giáo trình Răng Hàm Mặt - ĐHYHN làm đáp án chuẩn."
     },
@@ -1834,18 +1834,18 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 103 (Câu 96 - Ý 1/3 - K117 - PH). Triệu chứng quan trọng nhất để chẩn đoán?",
       "options": [
-        "A. Sờ thấy hạt cứng tại vùng R6 dưới (dọc ống Wharton)",
+        "A. Sờ thấy hạt cứng tại vùng R6 dưới",
         "B. Sờ thấy khối cứng ở vùng R6 dưới",
         "C. Sờ thấy hạch dưới hàm",
         "D. Lợi vùng răng 6 dưới sưng đỏ đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Sờ thấy hạt cứng tại vùng R6 dưới (dọc ống Wharton)",
+      "ans": "A. Sờ thấy hạt cứng tại vùng R6 dưới",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton); 2. D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm .",
       "is_trap": true,
       "_t": 2,
       "stem_id": "case_s312_7_rhm_r99",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng 'Viêm tuyến nước bọt dưới hàm / Viêm ống Wharton do sỏi' theo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n1. Cơ chế bệnh sinh và Chẩn đoán lâm sàng (Câu 1 -> Chọn A):\n- Tuyến nước bọt dưới hàm tiết nước bọt giàu chất nhầy (mucin) và nồng độ Calci cao, đồng thời ống tiết Wharton dài (~5 cm), lòng ống hẹp và chạy chếch từ dưới lên trên ngược chiều trọng lực để đổ vào gai dưới lưỡi (cạnh phanh lưỡi), nên 80 - 90% sỏi tuyến nước bọt gặp ở tuyến dưới hàm và ống Wharton.\n- Triệu chứng cơ năng kinh điển: 'Thoát vị nước bọt' và 'Cơn đau quặn nước bọt' — bệnh nhân sưng phồng và đau tức vùng dưới hàm mỗi khi ăn (hoặc nhìn/nghĩ đến đồ ăn chua, cứng làm phản xạ tiết nước bọt tăng mạnh nhưng bị viên sỏi làm tắc nghẽn lòng ống Wharton), sau khi nghỉ ăn một lúc nước bọt rỉ dần qua khe sỏi thì khối sưng xẹp xuống và hết đau.\n- Khi có bội nhiễm vi khuẩn ngược dòng từ miệng vào ống tuyến bị ứ đọng sẽ gây Viêm ống Wharton và Viêm tuyến dưới hàm cấp có mủ (vuốt dọc ống tuyến thấy mủ chảy ra ở lỗ gai dưới lưỡi).\n- Triệu chứng thực thể quan trọng nhất để xác định chẩn đoán sỏi ống Wharton là khám sàn miệng bằng hai tay (bimanual palpation) dọc theo đường đi của ống Wharton thấy 'Hạt cứng (viên sỏi) nằm trong ống Wharton ở sàn miệng cạnh vùng răng số 6 hàm dưới' (A).\n2. Cận lâm sàng (Câu 2 -> Chọn D: Phim cắn hàm dưới & A: Siêu âm sàn miệng):\n- Để phát hiện viên sỏi nằm trong ống Wharton ở phần mềm sàn miệng, phim X-quang quy ước có giá trị cao nhất và kinh điển nhất trong Răng Hàm Mặt là 'Phim X-quang cắn hàm dưới (Mandibular occlusal film - tia X đi từ dưới cằm vuông góc lên bản phim ngậm trong mặt phẳng cắn)' (D): thấy rõ hình ảnh hạt cản quang nằm ở phần mềm sàn miệng phía trong xương hàm dưới mà không bị chồng bóng xương hàm.\n- Kết hợp với 'Siêu âm phần mềm sàn miệng - vùng dưới hàm' (A): thấy hình ảnh cấu trúc tăng âm kèm bóng cản âm phía sau và giãn ống tuyến Wharton phía sau sỏi, đồng thời đánh giá tình trạng nhu mô tuyến dưới hàm.\n3. Điều trị (Câu 3 -> Chọn B: Lấy sỏi tuyến / C: Dẫn lưu mủ ống tuyến):\n- Trong giai đoạn đang viêm cấp có mủ: Điều trị nội khoa kháng sinh, chống viêm, giảm đau, thuốc kích thích tiết nước bọt nhẹ và dẫn lưu mủ qua ống tuyến (C).\n- Điều trị triệt để nguyên nhân đối với sỏi nằm trong ống Wharton (ngang vùng R6 dưới): Thực hiện phẫu thuật rạch dọc thành trên ống Wharton qua đường trong miệng để 'Lấy sỏi ống tuyến' (B) (bảo tồn tuyến dưới hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C ('Sờ thấy hạch dưới hàm'): Sai vì hạch viêm chỉ là phản ứng thứ phát, không phải triệu chứng đặc hiệu chẩn đoán sỏi ống Wharton.\n- B sai (Sờ thấy khối cứng ở vùng R6 dưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sờ thấy hạt cứng tại vùng R6 dưới (dọc ống Wharton)).\n- D sai (Lợi vùng răng 6 dưới sưng đỏ đơn thuần): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sờ thấy hạt cứng tại vùng R6 dưới (dọc ống Wharton))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội (Bài: Viêm nhiễm vùng hàm mặt - Sỏi tuyến nước bọt), bệnh cảnh sưng đau vùng dưới hàm xuất hiện khi ăn (cơn đau quặn nước bọt / thoát vị nước bọt), nghỉ thì hết đau kèm vuốt dọc ống tuyến có mủ là biểu hiện kinh điển của viêm ống Wharton do sỏi (80–90% sỏi tuyến nước bọt gặp ở tuyến dưới hàm và ống Wharton do ống dài, hẹp, chạy chếch lên trên và dịch tiết giàu nhầy, giàu calci). Triệu chứng thực thể quan trọng nhất để xác lập chẩn đoán là khám sàn miệng hai tay (bimanual palpation) **sờ thấy hạt cứng tại vùng răng 6 dưới dọc ống Wharton** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Sờ thấy khối cứng ở vùng R6 dưới): Chưa đặc hiệu bằng mô tả 'hạt cứng' di động theo đường đi ống Wharton (khối cứng dính xương ổ vùng R6 dễ nhầm với lồi xương torus, u xương hoặc viêm quanh chóp mạn).\n- Phương án C (Sờ thấy hạch dưới hàm): Sai vì hạch viêm chỉ là phản ứng thứ phát gặp trong nhiều bệnh lý viêm nhiễm răng miệng, không đặc hiệu cho sỏi ống tuyến.\n- Phương án D (Lợi vùng răng 6 dưới sưng đỏ đơn thuần): Sai vì đây chỉ là dấu hiệu viêm lợi khu trú, không phản ánh tắc nghẽn sỏi trong ống Wharton."
     },
     {
       "id": "q_104",
@@ -1860,12 +1860,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Cắn hàm dưới"
       ],
       "correct_idx": 3,
-      "ans": "D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm sàn miệng) [nếu chọn 2/4 thì chọn A và D; nếu chọn 1 phim X-quang đặc hiệu nhất cho sỏi ống Wharton thì chọn D. Cắn hàm dưới]",
+      "ans": "D. Cắn hàm dưới",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton); 2. D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm .",
       "is_trap": true,
       "_t": 2,
       "stem_id": "case_s312_7_rhm_r99",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng 'Viêm tuyến nước bọt dưới hàm / Viêm ống Wharton do sỏi' theo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n1. Cơ chế bệnh sinh và Chẩn đoán lâm sàng (Câu 1 -> Chọn A):\n- Tuyến nước bọt dưới hàm tiết nước bọt giàu chất nhầy (mucin) và nồng độ Calci cao, đồng thời ống tiết Wharton dài (~5 cm), lòng ống hẹp và chạy chếch từ dưới lên trên ngược chiều trọng lực để đổ vào gai dưới lưỡi (cạnh phanh lưỡi), nên 80 - 90% sỏi tuyến nước bọt gặp ở tuyến dưới hàm và ống Wharton.\n- Triệu chứng cơ năng kinh điển: 'Thoát vị nước bọt' và 'Cơn đau quặn nước bọt' — bệnh nhân sưng phồng và đau tức vùng dưới hàm mỗi khi ăn (hoặc nhìn/nghĩ đến đồ ăn chua, cứng làm phản xạ tiết nước bọt tăng mạnh nhưng bị viên sỏi làm tắc nghẽn lòng ống Wharton), sau khi nghỉ ăn một lúc nước bọt rỉ dần qua khe sỏi thì khối sưng xẹp xuống và hết đau.\n- Khi có bội nhiễm vi khuẩn ngược dòng từ miệng vào ống tuyến bị ứ đọng sẽ gây Viêm ống Wharton và Viêm tuyến dưới hàm cấp có mủ (vuốt dọc ống tuyến thấy mủ chảy ra ở lỗ gai dưới lưỡi).\n- Triệu chứng thực thể quan trọng nhất để xác định chẩn đoán sỏi ống Wharton là khám sàn miệng bằng hai tay (bimanual palpation) dọc theo đường đi của ống Wharton thấy 'Hạt cứng (viên sỏi) nằm trong ống Wharton ở sàn miệng cạnh vùng răng số 6 hàm dưới' (A).\n2. Cận lâm sàng (Câu 2 -> Chọn D: Phim cắn hàm dưới & A: Siêu âm sàn miệng):\n- Để phát hiện viên sỏi nằm trong ống Wharton ở phần mềm sàn miệng, phim X-quang quy ước có giá trị cao nhất và kinh điển nhất trong Răng Hàm Mặt là 'Phim X-quang cắn hàm dưới (Mandibular occlusal film - tia X đi từ dưới cằm vuông góc lên bản phim ngậm trong mặt phẳng cắn)' (D): thấy rõ hình ảnh hạt cản quang nằm ở phần mềm sàn miệng phía trong xương hàm dưới mà không bị chồng bóng xương hàm.\n- Kết hợp với 'Siêu âm phần mềm sàn miệng - vùng dưới hàm' (A): thấy hình ảnh cấu trúc tăng âm kèm bóng cản âm phía sau và giãn ống tuyến Wharton phía sau sỏi, đồng thời đánh giá tình trạng nhu mô tuyến dưới hàm.\n3. Điều trị (Câu 3 -> Chọn B: Lấy sỏi tuyến / C: Dẫn lưu mủ ống tuyến):\n- Trong giai đoạn đang viêm cấp có mủ: Điều trị nội khoa kháng sinh, chống viêm, giảm đau, thuốc kích thích tiết nước bọt nhẹ và dẫn lưu mủ qua ống tuyến (C).\n- Điều trị triệt để nguyên nhân đối với sỏi nằm trong ống Wharton (ngang vùng R6 dưới): Thực hiện phẫu thuật rạch dọc thành trên ống Wharton qua đường trong miệng để 'Lấy sỏi ống tuyến' (B) (bảo tồn tuyến dưới hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('X-quang cận chóp'): Sai vì tia X đi từ ngoài má xuyên qua thân xương hàm dưới chỉ chụp được răng và xương quanh chóp, không thấy được viên sỏi nằm sâu trong phần mềm sàn miệng. Phương án C ('Hóa sinh máu'): Không có giá trị chẩn đoán xác định sỏi ống tuyến.\n- A sai (Siêu âm sàn miệng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cắn hàm dưới)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, để phát hiện viên sỏi cản quang nằm trong lòng ống Wharton ở phần mềm sàn miệng, phim X-quang quy ước đặc hiệu và có giá trị nhất là **Phim X-quang cắn hàm dưới** (Mandibular occlusal film) (D): tia X đi vuông góc từ dưới cằm lên bản phim ngậm trong mặt phẳng cắn giúp tách hoàn toàn hình ảnh phần mềm sàn miệng khỏi bóng cản quang của xương hàm dưới, thấy rõ viên sỏi dọc ống Wharton. (Trên lâm sàng có thể phối hợp thêm Siêu âm sàn miệng để đánh giá sỏi ít cản quang và nhu mô tuyến).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Siêu âm sàn miệng): Là cận lâm sàng hỗ trợ rất tốt (đặc biệt khi sỏi không cản quang hoặc đánh giá mức độ giãn ống tuyến/nhu mô tuyến), nhưng trong câu hỏi chọn 1 phương tiện X-quang kinh điển chẩn đoán xác định sỏi ống Wharton thì phim cắn hàm dưới (D) là đáp án chuẩn.\n- Phương án B (X-quang cận chóp): Sai vì hướng tia đi từ ngoài vào chỉ khảo sát răng và vùng chóp răng, không bọc lộ được phần mềm sàn miệng chứa ống Wharton.\n- Phương án C (Hóa sinh máu): Sai vì không có giá trị chẩn đoán xác định vị trí hay kích thước sỏi ống tuyến nước bọt."
     },
     {
       "id": "q_105",
@@ -1880,12 +1880,12 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Theo dõi không can thiệp"
       ],
       "correct_idx": 1,
-      "ans": "B (Lấy sỏi tuyến) hoặc C (Dẫn lưu mủ tuyến trong đợt cấp, sau đó lấy sỏi ống tuyến)",
+      "ans": "B. Rạch ống tuyến lấy sỏi",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt cứng tại vùng R6 dưới dọc ống Wharton); 2. D (Phim X-quang cắn hàm dưới) và/hoặc A (Siêu âm .",
       "is_trap": true,
       "_t": 2,
       "stem_id": "case_s312_7_rhm_r99",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng 'Viêm tuyến nước bọt dưới hàm / Viêm ống Wharton do sỏi' theo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n1. Cơ chế bệnh sinh và Chẩn đoán lâm sàng (Câu 1 -> Chọn A):\n- Tuyến nước bọt dưới hàm tiết nước bọt giàu chất nhầy (mucin) và nồng độ Calci cao, đồng thời ống tiết Wharton dài (~5 cm), lòng ống hẹp và chạy chếch từ dưới lên trên ngược chiều trọng lực để đổ vào gai dưới lưỡi (cạnh phanh lưỡi), nên 80 - 90% sỏi tuyến nước bọt gặp ở tuyến dưới hàm và ống Wharton.\n- Triệu chứng cơ năng kinh điển: 'Thoát vị nước bọt' và 'Cơn đau quặn nước bọt' — bệnh nhân sưng phồng và đau tức vùng dưới hàm mỗi khi ăn (hoặc nhìn/nghĩ đến đồ ăn chua, cứng làm phản xạ tiết nước bọt tăng mạnh nhưng bị viên sỏi làm tắc nghẽn lòng ống Wharton), sau khi nghỉ ăn một lúc nước bọt rỉ dần qua khe sỏi thì khối sưng xẹp xuống và hết đau.\n- Khi có bội nhiễm vi khuẩn ngược dòng từ miệng vào ống tuyến bị ứ đọng sẽ gây Viêm ống Wharton và Viêm tuyến dưới hàm cấp có mủ (vuốt dọc ống tuyến thấy mủ chảy ra ở lỗ gai dưới lưỡi).\n- Triệu chứng thực thể quan trọng nhất để xác định chẩn đoán sỏi ống Wharton là khám sàn miệng bằng hai tay (bimanual palpation) dọc theo đường đi của ống Wharton thấy 'Hạt cứng (viên sỏi) nằm trong ống Wharton ở sàn miệng cạnh vùng răng số 6 hàm dưới' (A).\n2. Cận lâm sàng (Câu 2 -> Chọn D: Phim cắn hàm dưới & A: Siêu âm sàn miệng):\n- Để phát hiện viên sỏi nằm trong ống Wharton ở phần mềm sàn miệng, phim X-quang quy ước có giá trị cao nhất và kinh điển nhất trong Răng Hàm Mặt là 'Phim X-quang cắn hàm dưới (Mandibular occlusal film - tia X đi từ dưới cằm vuông góc lên bản phim ngậm trong mặt phẳng cắn)' (D): thấy rõ hình ảnh hạt cản quang nằm ở phần mềm sàn miệng phía trong xương hàm dưới mà không bị chồng bóng xương hàm.\n- Kết hợp với 'Siêu âm phần mềm sàn miệng - vùng dưới hàm' (A): thấy hình ảnh cấu trúc tăng âm kèm bóng cản âm phía sau và giãn ống tuyến Wharton phía sau sỏi, đồng thời đánh giá tình trạng nhu mô tuyến dưới hàm.\n3. Điều trị (Câu 3 -> Chọn B: Lấy sỏi tuyến / C: Dẫn lưu mủ ống tuyến):\n- Trong giai đoạn đang viêm cấp có mủ: Điều trị nội khoa kháng sinh, chống viêm, giảm đau, thuốc kích thích tiết nước bọt nhẹ và dẫn lưu mủ qua ống tuyến (C).\n- Điều trị triệt để nguyên nhân đối với sỏi nằm trong ống Wharton (ngang vùng R6 dưới): Thực hiện phẫu thuật rạch dọc thành trên ống Wharton qua đường trong miệng để 'Lấy sỏi ống tuyến' (B) (bảo tồn tuyến dưới hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Cắt tuyến lấy sỏi'): Sai đối với sỏi nằm ở phần trước/giữa ống Wharton (ngang mức R6 hàm dưới) ở bệnh nhân mới bị lần đầu vì nguyên tắc là bảo tồn tuyến, chỉ rạch ống tuyến lấy sỏi. Phương án 'Phẫu thuật cắt bỏ toàn bộ tuyến dưới hàm' chỉ ĐÚNG khi sỏi nằm sâu trong nhu mô tuyến dưới hàm (hoặc cực sau sát rốn tuyến không lấy qua đường trong miệng được) hoặc tuyến dưới hàm đã bị viêm mạn tính xơ hóa, teo đét mất chức năng hoàn toàn và tái phát nhiều đợt.\n- C sai (Dẫn lưu mủ tuyến trong đợt cấp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Rạch ống tuyến lấy sỏi).\n- D sai (Theo dõi không can thiệp): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Rạch ống tuyến lấy sỏi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, đối với sỏi nằm ở đoạn trước hoặc đoạn giữa ống Wharton (ngang vùng răng 6 hàm dưới, ngay dưới niêm mạc sàn miệng), sau khi kiểm soát đợt viêm mủ cấp bằng kháng sinh và chống viêm, phương pháp điều trị triệt để nguyên nhân theo nguyên tắc bảo tồn tuyến là **Rạch ống tuyến lấy sỏi** (B) qua đường trong miệng (khâu sợi chỉ giữ phía sau viên sỏi để tránh sỏi tụt ngược về rốn tuyến rồi rạch dọc thành trên ống Wharton lấy sỏi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Cắt tuyến dưới hàm lấy sỏi): Sai đối với sỏi nằm ở ống tuyến vùng R6 vì làm mất tuyến nước bọt không cần thiết; cắt toàn bộ tuyến dưới hàm chỉ chỉ định khi sỏi nằm sâu trong nhu mô tuyến/sát rốn tuyến không lấy qua đường miệng được hoặc tuyến đã viêm xơ hóa mạn tính mất chức năng.\n- Phương án C (Dẫn lưu mủ tuyến trong đợt cấp): Chỉ là xử trí tạm thời kiểm soát nhiễm trùng cấp, chưa giải quyết căn nguyên tắc nghẽn do viên sỏi.\n- Phương án D (Theo dõi không can thiệp): Sai vì sỏi gây tắc nghẽn và viêm mủ tái phát dẫn tới xơ teo tuyến dưới hàm hoặc áp xe sàn miệng."
     },
     {
       "id": "q_106",
@@ -1894,16 +1894,16 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 106 (Câu 97 - Ý 1/3 - K117 - đợt 1). Triệu chứng quan trọng nhất để chẩn đoán?",
       "options": [
-        "A. Vuốt dọc ống wharton thấy mủ chảy ra ở …",
+        "A. Vuốt dọc ống Wharton thấy mủ chảy ra ở gai dưới lưỡi",
         "B. Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới",
         "C. Sờ thấy khối cứng dưới hàm đối diện với chân răng 6 hàm dưới",
-        "D. Panorama"
+        "D. Sờ thấy hạch viêm vùng cổ sau"
       ],
       "correct_idx": 2,
       "ans": "C. Sờ thấy khối cứng dưới hàm đối diện với chân răng 6 hàm dưới",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. C (Sờ thấy khối/hạt cứng ở sàn miệng đối diện với chân răng 6 hàm dưới - hoặc A nếu hỏi dấu hiệu chẩn đoán .",
       "stem_id": "case_s312_7_rhm_r100",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình Răng Hàm Mặt - ĐHYHN:\nCâu 1 (Triệu chứng chẩn đoán):\n- Dấu hiệu 'Vuốt dọc ống Wharton thấy mủ chảy ra ở lỗ ống tuyến tại gai dưới lưỡi' (A) là triệu chứng khẳng định có tình trạng viêm mủ ống tuyến Wharton / tuyến dưới hàm (đã được nêu trên đề bài).\n- Dấu hiệu khám bằng hai tay (1 ngón trong sàn miệng, 1 tay ngoài vùng dưới hàm) 'Sờ thấy hạt/khối cứng (viên sỏi) nằm dọc đường đi ống Wharton đối diện vùng răng số 6 hàm dưới' (C) là triệu chứng thực thể quan trọng nhất để xác định nguyên nhân SỎI ỐNG TUYẾN WHARTON.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới' - tức gắn liền vào xương ổ răng chân R6): Sai vì đó là mô tả của u xương, lồi rắn xương (torus) hoặc viêm quanh chóp mạn răng 6 dưới, còn ống Wharton nằm ở phần mềm sàn miệng phía trong (đối diện với mặt trong xương ổ răng vùng R6 dưới).\n- A sai (Vuốt dọc ống wharton thấy mủ chảy ra ở …): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sờ thấy khối cứng dưới hàm đối diện với chân răng 6 hàm dưới).\n- D sai (Panorama): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sờ thấy khối cứng dưới hàm đối diện với chân răng 6 hàm dưới)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, ở bệnh nhân có cơn đau quặn nước bọt khi ăn và vuốt dọc ống tuyến có mủ, nghiệm pháp thăm khám sàn miệng bằng hai tay (một ngón trong miệng, một tay ngoài vùng dưới hàm) **sờ thấy khối cứng dưới hàm đối diện với chân răng 6 hàm dưới** (C) dọc theo đường đi ống Wharton là dấu hiệu thực thể đặc hiệu và quan trọng nhất giúp chẩn đoán xác định sỏi ống tuyến Wharton.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Vuốt dọc ống Wharton thấy mủ chảy ra ở gai dưới lưỡi): Chỉ xác nhận tình trạng viêm mủ ống tuyến/tuyến dưới hàm (dữ kiện đã có trong bệnh sử), chưa khẳng định nguyên nhân do sỏi.\n- Phương án B (Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới): Sai về vị trí giải phẫu vì khối cứng dính sát xương ổ vùng chân R6 gợi ý u xương, lồi rắn xương (torus) hoặc viêm quanh chóp mạn hơn là sỏi nằm trong phần mềm sàn miệng đối diện mặt trong R6.\n- Phương án D (Sờ thấy hạch viêm vùng cổ sau): Sai vì không liên quan đặc hiệu đến vị trí ống Wharton."
     },
     {
       "id": "q_107",
@@ -1912,16 +1912,16 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
       "q": "Câu 107 (Câu 97 - Ý 2/3 - K117 - đợt 1). Đề xuất gì (2/4)",
       "options": [
-        "A. Paranoma",
-        "B. SA phần mềm",
+        "A. Panorama",
+        "B. Siêu âm phần mềm",
         "C. XQ cánh cắn",
-        "D. Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới"
+        "D. Xét nghiệm công thức máu đơn thuần"
       ],
       "correct_idx": 1,
-      "ans": "B và C (B. Siêu âm phần mềm; C. X-quang phim cắn hàm dưới)",
+      "ans": "B. Siêu âm phần mềm",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. C (Sờ thấy khối/hạt cứng ở sàn miệng đối diện với chân răng 6 hàm dưới - hoặc A nếu hỏi dấu hiệu chẩn đoán .",
       "stem_id": "case_s312_7_rhm_r100",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình Răng Hàm Mặt - ĐHYHN:\nCâu 2 (Cận lâm sàng - chọn 2 đáp án đúng là B và C):\n- Hai phương pháp chẩn đoán hình ảnh chuẩn xác nhất để xác định vị trí, kích thước sỏi ống Wharton và tình trạng tuyến dưới hàm là:\n  + (B) Siêu âm phần mềm vùng dưới hàm - sàn miệng.\n  + (C) Chụp X-quang phim cắn hàm dưới (Mandibular occlusal film - sinh viên chép đề nhầm tên thành 'cánh cắn', đối chiếu câu 96 và 98 là 'Phim cắn hàm dưới').\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Panorama'): Ít giá trị đối với sỏi nằm ở phần trước/giữa ống Wharton trên sàn miệng vì trên phim Panorama, hình ảnh viên sỏi bị chồng lấp hoàn toàn vào thân xương hàm dưới cản quang mạnh. Panorama chỉ thấy được những viên sỏi rất lớn nằm ở cực sau hoặc trong tuyến dưới hàm dưới bờ nền xương hàm dưới.\n- C sai (XQ cánh cắn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. SA phần mềm).\n- D sai (Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. SA phần mềm)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, hai cận lâm sàng chẩn đoán hình ảnh có giá trị hàng đầu để phát hiện sỏi ống Wharton và đánh giá mức độ giãn ống tuyến - viêm nhu mô tuyến dưới hàm là **Siêu âm phần mềm** (B) (phát hiện được cả sỏi cản quang và ít cản quang có bóng cản âm, không nhiễm tia X) kết hợp với **X-quang phim cắn hàm dưới** (C — bản ghi nhớ sinh viên hay viết nhầm thành 'cánh cắn'). Trong câu hỏi chọn 1 đáp án chính, chọn **B. Siêu âm phần mềm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Panorama): Sai vì hình ảnh thân xương hàm dưới chồng lấp lên sàn miệng làm che khuất các viên sỏi nhỏ trong ống Wharton.\n- Phương án C (X-quang cánh cắn): Trong đề gốc nhiều lựa chọn 2/4 ý này nhằm chỉ phim cắn hàm dưới (occlusal film) là đáp án đi cùng siêu âm; lưu ý phim cánh cắn (bitewing) thực chất chỉ chụp thân răng tìm sâu mặt bên, còn phim chuẩn cho sỏi ống Wharton là phim cắn hàm dưới.\n- Phương án D (Xét nghiệm công thức máu đơn thuần): Sai vì chỉ phản ánh tình trạng nhiễm trùng không đặc hiệu, không xác định được vị trí và kích thước sỏi."
     },
     {
       "id": "q_108",
@@ -1932,14 +1932,14 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Lấy sỏi tuyến",
         "B. Dẫn lưu, rửa ống tuyến",
-        "C. Sờ thấy khối/hạt cứng ở sàn miệng dưới hàm đối diện với chân răng 6 hàm dưới",
-        "D. Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới"
+        "C. Cắt toàn bộ tuyến dưới hàm ngay lập tức",
+        "D. Chỉ dùng giảm đau theo dõi"
       ],
       "correct_idx": 0,
-      "ans": "A (Lấy sỏi tuyến) [và B. Dẫn lưu, rửa ống tuyến trong giai đoạn cấp]",
+      "ans": "A. Lấy sỏi tuyến",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. C (Sờ thấy khối/hạt cứng ở sàn miệng đối diện với chân răng 6 hàm dưới - hoặc A nếu hỏi dấu hiệu chẩn đoán .",
       "stem_id": "case_s312_7_rhm_r100",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình Răng Hàm Mặt - ĐHYHN:\nCâu 3 (Điều trị):\n- Điều trị nguyên nhân triệt để là lấy bỏ viên sỏi làm tắc ống tuyến ('A. Lấy sỏi tuyến' qua đường rạch niêm mạc sàn miệng vào ống Wharton); trong giai đoạn đang viêm mủ cấp tính cần phối hợp kháng sinh, chống viêm và dẫn lưu mủ / bơm rửa ống tuyến (B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Dẫn lưu, rửa ống tuyến): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lấy sỏi tuyến).\n- C sai (Sờ thấy khối/hạt cứng ở sàn miệng dưới hàm đối diện với chân răng 6 hàm dưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lấy sỏi tuyến).\n- D sai (Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lấy sỏi tuyến)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, điều trị triệt để nguyên nhân gây tắc nghẽn và viêm mủ tái phát trong sỏi ống tuyến Wharton là **Lấy sỏi tuyến** (A) bằng phẫu thuật rạch ống Wharton qua đường trong miệng để lấy bỏ hoàn toàn viên sỏi và bảo tồn tuyến nước bọt dưới hàm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Dẫn lưu, rửa ống tuyến): Chỉ là biện pháp hỗ trợ kiểm soát mủ trong giai đoạn viêm cấp tính, không loại bỏ được viên sỏi gây tắc nên bệnh sẽ tái phát ngay khi ngừng kháng sinh.\n- Phương án C (Cắt toàn bộ tuyến dưới hàm ngay lập tức): Sai với sỏi nằm ở đoạn ống Wharton ngang R6 vì cần bảo tồn tuyến; chỉ cắt tuyến khi sỏi trong nhu mô tuyến hoặc tuyến xơ hóa mất chức năng.\n- Phương án D (Chỉ dùng giảm đau theo dõi): Sai vì không giải quyết được nhiễm trùng mủ và tắc nghẽn cơ học."
     },
     {
       "id": "q_109",
@@ -1950,14 +1950,14 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6",
         "B. Sờ thấy hạch dưới hàm",
-        "C. Chụp phim Panorama",
-        "D. Xét nghiệm sinh hóa máu"
+        "C. Khít hàm dữ dội",
+        "D. Răng số 6 lung lay độ 3"
       ],
       "correct_idx": 0,
       "ans": "A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6); 2. A và C (A. Siêu âm; C. Phim cắn hàm dưới); 3. A (Lấy sỏ.",
       "stem_id": "case_s312_7_rhm_r101",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\nCâu 1 -> Chọn A ('Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6'):\n- Bệnh cảnh đau sưng vùng dưới hàm tăng lên khi ăn (nhất là đồ cứng/chua) và giảm khi nghỉ ngơi là hội chứng tắc nghẽn cơ học ống tiết nước bọt đặc trưng của Sỏi ống tuyến Wharton. Khám sàn miệng bằng 2 tay sờ thấy hạt cứng trong lòng ống Wharton ngang mức răng 6 hàm dưới giúp chẩn đoán xác định.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Sờ thấy hạch dưới hàm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6).\n- C sai (Chụp phim Panorama): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6).\n- D sai (Xét nghiệm sinh hóa máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, trên lâm sàng bệnh nhân có triệu chứng đau sưng dưới hàm tăng khi ăn đồ cứng và giảm khi nghỉ (thoát vị nước bọt do tắc nghẽn cơ học) kèm mủ chảy khi vuốt dọc ống tuyến. Triệu chứng thực thể quan trọng nhất khẳng định nguyên nhân sỏi ống tuyến là thăm khám bằng hai tay **sờ thấy hạt cứng ở ống tuyến Wharton cạnh răng 6** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Sờ thấy hạch dưới hàm): Sai vì hạch viêm chỉ là phản ứng không đặc hiệu của các ổ viêm vùng hàm mặt.\n- Phương án C (Khít hàm dữ dội): Sai vì khít hàm nặng thường gợi ý áp xe khoang cơ cắn, áp xe chân bướm hàm hoặc biến chứng răng khôn, không phải triệu chứng đặc hiệu của sỏi ống Wharton.\n- Phương án D (Răng số 6 lung lay độ 3): Sai vì đây là triệu chứng bệnh lý nha chu/quanh chóp của răng 6, không phải sỏi ống tuyến nước bọt."
     },
     {
       "id": "q_110",
@@ -1972,28 +1972,28 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Sinh hóa máu"
       ],
       "correct_idx": 0,
-      "ans": "A và C (A. Siêu âm; C. Phim cắn hàm dưới)",
+      "ans": "A. Siêu âm",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6); 2. A và C (A. Siêu âm; C. Phim cắn hàm dưới); 3. A (Lấy sỏ.",
       "stem_id": "case_s312_7_rhm_r101",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\nCâu 2 -> Chọn 2 đáp án là A ('Siêu âm') và C ('Phim cắn hàm dưới'):\n- Phim X-quang cắn hàm dưới (Occlusal film) cho phép tách biệt hoàn toàn phần mềm sàn miệng ra khỏi bóng cản quang của thân xương hàm dưới, giúp phát hiện sỏi cản quang trong ống Wharton với độ nhạy rất cao.\n- Siêu âm giúp đánh giá cả sỏi cản quang lẫn sỏi ít cản quang, mức độ giãn ống tuyến và tình trạng viêm mủ trong nhu mô tuyến dưới hàm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Panorama'): Sai vì bóng xương hàm dưới chồng lấp lên vùng sàn miệng làm che khuất sỏi ống Wharton; Panorama chỉ ĐÚNG khi khảo sát tổng quát xương hàm, răng ngầm hoặc sỏi to nằm thấp ở cực dưới tuyến dưới hàm.\n- C sai (Phim cắn hàm dưới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm).\n- D sai (Sinh hóa máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, để chẩn đoán xác định sỏi ống Wharton và đánh giá tổn thương tuyến dưới hàm, hai thăm dò hình ảnh được đề xuất đầu tay là **Siêu âm** (A) (phát hiện cả sỏi cản quang lẫn không cản quang, đánh giá giãn ống tuyến và ổ mủ nhu mô tuyến) kết hợp **Phim cắn hàm dưới** (C) (tách phần mềm sàn miệng khỏi bóng xương hàm dưới để thấy rõ sỏi cản quang). Trong định dạng chọn 1 đáp án chính, chọn **A. Siêu âm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Panorama): Sai vì hình ảnh thân xương hàm dưới chồng bóng lên vùng sàn miệng che khuất sỏi ống Wharton (Panorama chỉ hữu ích khi khảo sát răng ngầm, xương hàm hoặc sỏi rất lớn nằm thấp dưới bờ hàm).\n- Phương án C (Phim cắn hàm dưới): Là phương pháp X-quang kinh điển đi cặp cùng Siêu âm trong đề thi gốc chọn 2/4 đáp án đúng.\n- Phương án D (Sinh hóa máu): Sai vì không giúp chẩn đoán hình thái hay vị trí sỏi ống tuyến."
     },
     {
       "id": "q_111",
       "num": 111,
       "part": "Phần III",
       "topic": "Lec 7: Viêm nhiễm vùng hàm mặt",
-      "q": "Câu 111 (Câu 98 - Ý 3/3 - K117 - đợt 2). 3 Điều trị",
+      "q": "Câu 111 (Câu 98 - Ý 3/3 - K117 - đợt 2). Điều trị",
       "options": [
         "A. Lấy sỏi",
         "B. Cắt tuyến lấy sỏi",
         "C. Dẫn lưu mủ tuyến",
-        "D. Panorama"
+        "D. Nhổ răng số 6 hàm dưới"
       ],
       "correct_idx": 0,
-      "ans": "A (Lấy sỏi) [hoặc C. Dẫn lưu mủ tuyến nếu hỏi xử trí cấp cứu ban đầu khi đang có mủ cấp]",
+      "ans": "A. Lấy sỏi",
       "hint": "Gợi ý (Lec 7: Viêm nhiễm vùng hàm mặt): Đối chiếu chuẩn kiến thức Lec 7: Viêm nhiễm vùng hàm mặt ĐHYHN. Đáp án chuẩn: 1. A (Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6); 2. A và C (A. Siêu âm; C. Phim cắn hàm dưới); 3. A (Lấy sỏ.",
       "stem_id": "case_s312_7_rhm_r101",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\nCâu 3 -> Chọn A ('Lấy sỏi'):\n- Vì viên sỏi nằm ở ống tuyến Wharton ngang mức răng 6 dưới (đoạn ống tuyến nằm nông ngay dưới niêm mạc sàn miệng), phương pháp điều trị ngoại khoa chuẩn là khâu cố định phía sau viên sỏi (để sỏi không tụt ngược về phía tuyến), rạch dọc thành ống Wharton lấy sỏi qua đường trong miệng và bảo tồn tuyến dưới hàm (sau khi đã kiểm soát đợt viêm mủ cấp bằng kháng sinh và dẫn lưu mủ ống tuyến).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B ('Cắt tuyến lấy sỏi'): Sai đối với sỏi nằm ở ống Wharton cạnh R6; chỉ ĐÚNG khi sỏi nằm sâu trong nhu mô tuyến dưới hàm hoặc tuyến đã xơ hóa mạn tính mất chức năng.\n- C sai (Dẫn lưu mủ tuyến): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lấy sỏi).\n- D sai (Panorama): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Lấy sỏi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, khi viên sỏi khu trú tại ống tuyến Wharton ngang mức răng 6 hàm dưới (đoạn nằm nông ngay dưới niêm mạc sàn miệng), phương pháp điều trị ngoại khoa chuẩn nhằm giải quyết triệt để nguyên nhân và bảo tồn tuyến dưới hàm là rạch dọc thành ống Wharton qua đường trong miệng để **Lấy sỏi** (A) (sau khi đã ổn định đợt viêm cấp bằng kháng sinh, chống viêm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Cắt tuyến lấy sỏi): Sai với sỏi nằm ở ống tuyến vùng R6; chỉ cắt toàn bộ tuyến dưới hàm khi sỏi nằm sâu trong nhu mô tuyến không lấy được qua đường miệng hoặc tuyến đã viêm xơ mạn tính teo mất chức năng.\n- Phương án C (Dẫn lưu mủ tuyến): Chỉ là biện pháp tạm thời giải phóng mủ trong đợt viêm cấp, chưa loại bỏ viên sỏi nên sẽ tái phát.\n- Phương án D (Nhổ răng số 6 hàm dưới): Sai hoàn toàn vì nguyên nhân nằm tại ống tuyến nước bọt Wharton, không phải do răng 6."
     },
     {
       "id": "q_112",
@@ -2004,8 +2004,8 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "options": [
         "A. Phát hiện sớm ung thư",
         "B. Bồi dưỡng cán bộ",
-        "C. Phát hiện sớm ung thư' vùng khoang miệng",
-        "D. Nhiệm vụ của Tuyến chỉ đạo (Tuyến tỉnh / Sở Y tế) trong chương trình Chăm sóc sức khỏe răng miệng ban đầu"
+        "C. Tuyên truyền vệ sinh răng miệng tại cộng đồng",
+        "D. Khám phát hiện sâu răng và viêm lợi ban đầu"
       ],
       "correct_idx": 1,
       "ans": "B. Bồi dưỡng cán bộ",
@@ -2042,7 +2042,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Nhà trường, cơ quan"
       ],
       "correct_idx": 0,
-      "ans": "a. Sở y tế tỉnh",
+      "ans": "A. Sở y tế tỉnh",
       "hint": "Gợi ý (Lec 8: Chăm sóc răng miệng ban đầu): Đối chiếu chuẩn kiến thức Lec 8: Chăm sóc răng miệng ban đầu ĐHYHN. Đáp án chuẩn: a. Sở y tế tỉnh.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN:\n- 'Sở y tế tỉnh' (cùng với Ban chỉ đạo chương trình Nha học đường / CSSKRMBĐ cấp tỉnh, Khoa RHM Bệnh viện tỉnh) thuộc 'Tuyến chỉ đạo' trong chương trình Chăm sóc sức khỏe răng miệng ban đầu, có trách nhiệm xây dựng kế hoạch toàn tỉnh, phân bổ kinh phí, đào tạo nhân lực và kiểm tra đánh giá chương trình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Trạm y tế xã'), c ('Phòng khám nha khoa khu vực'), d ('Nhà trường, cơ quan'): Đều thuộc 'Tuyến cơ sở (Tuyến thực hiện)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi tương tự câu 100. Không cần sửa đề, giữ nguyên đáp án A ('a. Sở y tế tỉnh')."
     },
@@ -2059,7 +2059,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Phát hiện sớm ung thư"
       ],
       "correct_idx": 2,
-      "ans": "C. Phát hiện sớm và phòng K vòm (ung thư khoang miệng)",
+      "ans": "C. Phát hiện sớm và phòng K vòm",
       "hint": "Gợi ý (Lec 8: Chăm sóc răng miệng ban đầu): Đối chiếu chuẩn kiến thức Lec 8: Chăm sóc răng miệng ban đầu ĐHYHN. Đáp án chuẩn: C. Phát hiện sớm và phòng K vòm (ung thư khoang miệng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 8: Chăm sóc sức khỏe răng miệng ban đầu):\n- Ung thư khoang miệng / vòm miệng nằm ở vùng giải phẫu dễ quan sát nhưng đa số bệnh nhân tại Việt Nam đến viện ở giai đoạn muộn (giai đoạn III, IV) do thiếu kiến thức.\n- Mục đích cốt lõi của công tác tuyên truyền, giáo dục sức khỏe về ung thư vùng miệng tại cộng đồng là giúp người dân: (1) Hiểu biết và loại bỏ các yếu tố nguy cơ để PHÒNG BỆNH (như bỏ hút thuốc lá, thuốc lào, ăn trầu, uống rượu bia, xử lý các răng sâu vỡ sắc nhọn hoặc hàm giả cọ xát gây kích thích mạn tính niêm mạc); và (2) Biết tự khám miệng để PHÁT HIỆN SỚM các tổn thương tiền ung thư và dấu hiệu sớm của ung thư (như vết loét niêm mạc miệng kéo dài > 2 tuần không lành, mảng bạch sản, hồng sản) để đi khám và điều trị kịp thời (C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A ('Hạn chế sử dụng thuốc lá') và B ('Biết được các dấu hiệu thông thường của K vòm'): Đều chỉ là một phần nhỏ nằm trong mục tiêu tổng thể đầy đủ ở phương án C ('Phát hiện sớm và phòng bệnh').\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCụm câu hỏi 102, 103, 104 về mục đích của tuyên truyền, giáo dục sức khỏe đối với Ung thư khoang miệng / vòm miệng trong bài Chăm sóc sức khỏe răng miệng ban đầu. Ở câu 102, giữ nguyên đáp án C."
     },
@@ -2076,7 +2076,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "D. Cung cấp kiến thức về bệnh và các yếu tố nguy cơ để dự phòng"
       ],
       "correct_idx": 0,
-      "ans": "a. Cung cấp kiến thức về bệnh, giúp người dân tự khám phát hiện các dấu hiệu sớm của bệnh",
+      "ans": "A. Cung cấp kiến thức về bệnh, giúp người dân tự khám phát hiện các dấu hiệu sớm của bệnh",
       "hint": "Gợi ý (Lec 8: Chăm sóc răng miệng ban đầu): Đối chiếu chuẩn kiến thức Lec 8: Chăm sóc răng miệng ban đầu ĐHYHN. Đáp án chuẩn: a. Cung cấp kiến thức về bệnh, giúp người dân tự khám phát hiện các dấu hiệu sớm của bệnh.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - ĐHYHN (Bài 8: Chăm sóc sức khỏe răng miệng ban đầu):\n- Mục đích của chương trình giáo dục, truyền thông về ung thư răng miệng - vòm họng trong cộng đồng là: 'Cung cấp kiến thức cơ bản về bệnh (các yếu tố nguy cơ như thuốc lá, rượu, ăn trầu, kích thích cơ học mạn tính và các biểu hiện tổn thương nghi ngờ), từ đó hướng dẫn và giúp người dân biết cách tự khám miệng để phát hiện các dấu hiệu sớm của bệnh' (như vết loét miệng không lành sau 10-14 ngày, mảng trắng/đỏ bất thường, sưng hạch cổ) để đến cơ sở chuyên khoa chẩn đoán và điều trị sớm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án b ('Giúp người dân tự khám phát hiện bệnh'): Chưa đầy đủ bằng phương án a vì thiếu vế quan trọng đầu tiên của giáo dục truyền thông là 'Cung cấp kiến thức về bệnh và các yếu tố nguy cơ để dự phòng'.\n- Phương án c ('Giúp bác sĩ nha khoa chẩn đoán bệnh'): Sai vì đối tượng đích của chương trình truyền thông giáo dục sức khỏe cộng đồng là người dân, không phải là chương trình đào tạo chuyên môn cho bác sĩ nha khoa.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi tương tự câu 102 và 104, diễn đạt đầy đủ và chuẩn xác theo câu chữ bài giảng. Không cần sửa đề, giữ nguyên đáp án A."
     },
@@ -2087,7 +2087,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
       "topic": "Lec 8: Chăm sóc răng miệng ban đầu",
       "q": "Câu 117 (Câu 104 - K117 - đợt 1). Giáo dục nha khoa trong ung thư vòm miệng nhằm mục đích",
       "options": [
-        "A. Cung cấp thông tin và bệnh và cách phát hiện sớm bệnh",
+        "A. Cung cấp thông tin về bệnh và cách phát hiện sớm bệnh",
         "B. Cung cấp cách khám miệng để phát hiện sớm bệnh",
         "C. Tác hại của hút thuốc lá rượu bia trong K vòm miệng",
         "D. Phát hiện sớm ung thư"
@@ -2107,7 +2107,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Phát hiện sớm các bệnh lý răng miệng",
         "B. Xử trí biến chứng của răng",
         "C. Xử trí các bệnh liên quan đến răng",
-        "D. Nhiệm vụ điều trị chuyên khoa của Khoa Răng Hàm Mặt tuyến tỉnh / Viện Răng Hàm Mặt"
+        "D. Dự phòng và giáo dục sức khỏe răng miệng cộng đồng"
       ],
       "correct_idx": 1,
       "ans": "B. Xử trí biến chứng của răng",
@@ -2124,7 +2124,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
         "A. Xử lý biến chứng nặng của bệnh",
         "B. Sửa chữa tổn thương răng",
         "C. Phát hiện các bệnh răng miệng",
-        "D. Sửa chữa tổn thương răng' sớm như hàn lỗ sâu ngà đơn giản"
+        "D. Giáo dục vệ sinh răng miệng và dự phòng sâu răng"
       ],
       "correct_idx": 0,
       "ans": "A. Xử lý biến chứng nặng của bệnh",
@@ -2134,14 +2134,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
   ],
   "defaultRefLabel": "Giáo trình Răng Hàm Mặt - Viện Đào tạo Răng Hàm Mặt Đại học Y Hà Nội & Hướng dẫn Bộ Y tế (QĐ 3108/QĐ-BYT)",
   "defaultRefUrl": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-3108-QD-BYT-2013-Huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ve-Rang-Ham-Mat-205543.aspx",
-  "_sharedExps": [
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo chuẩn Viện Đào tạo RHM - ĐHYHN:\n1. Chẩn đoán (Câu 1 -> Chọn A: Viêm lợi mạn tính mức độ nặng):\n- Bệnh nhân có các triệu chứng điển hình của viêm lợi do mảng bám/cao răng mức độ nặng: lợi sưng đỏ rực, phù nề, chảy máu tự nhiên, cao răng độ 3.\n- Điểm mấu chốt quyết định chẩn đoán là 'Độ sâu thăm khám (PPD) = 3 mm': Theo tiêu chuẩn chẩn đoán của Bộ môn Nha chu - ĐHYHN, rãnh lợi có độ sâu <= 3 mm vẫn nằm trong giới hạn của Viêm lợi (chưa hình thành túi quanh răng bệnh lý > 3 mm). Do đó chẩn đoán xác định là Viêm lợi mạn tính mức độ nặng (chứ chưa phải Viêm quanh răng mạn tính).\n2. Cận lâm sàng cần làm (Câu 2 -> Chọn C: X-quang cận chóp):\n- Trên lâm sàng bác sĩ đã thăm khám và đo độ sâu rãnh lợi (3 mm). Bước cận lâm sàng tiếp theo cần làm trong khám nha chu là chụp phim X-quang (X-quang cận chóp) để đánh giá tình trạng đỉnh mào xương ổ răng và lá cứng (lamina dura), khẳng định chắc chắn chưa có tiêu xương ổ răng (phân biệt xác định giữa viêm lợi và viêm quanh răng).\n- Lưu ý thêm: Nếu bệnh nhân có chảy máu lợi tự nhiên rầm rộ không tương xứng với cao răng hoặc kèm thiếu máu, xuất huyết dưới da thì cần làm thêm Công thức máu/Đông máu cơ bản để sàng lọc bệnh máu (như Lơ-xê-mi cấp), nhưng ở đây cao răng độ 3 rất nhiều giải thích được tình trạng viêm lợi nặng chảy máu.\n3. Điều trị (Câu 3 -> Chọn C, D và A nếu buộc chọn 3/4):\n- Nguyên tắc điều trị bắt buộc là loại bỏ nguyên nhân tại chỗ: Lấy cao răng và làm nhẵn bề mặt răng (C), kết hợp hướng dẫn Vệ sinh răng miệng (D) và kiểm soát mảng bám.\n- Phương án B ('Nội nha' - điều trị tủy) chắc chắn SAI vì đây là bệnh lý mô quanh răng, tủy răng hoàn toàn bình thường. Do đó nếu câu hỏi thiết kế chọn 3 trong 4 đáp án A, B, C, D thì chọn A, C, D (hoặc nếu đề thi thật có 5-6 đáp án bao gồm 'Dùng nước súc miệng sát khuẩn / chấm thuốc chống viêm tại lợi' thì chọn Lấy cao răng + Vệ sinh răng miệng + Thuốc sát khuẩn tại chỗ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án B ('Viêm quanh răng mạn tính mức độ nặng'): Sai vì độ sâu thăm khám mới dừng ở 3 mm. Phương án B chỉ ĐÚNG khi đề bài cho độ sâu thăm khám túi quanh răng > 3 mm (ví dụ 5-6 mm trở lên đối với mức độ nặng), mất bám dính lâm sàng nhiều và X-quang có tiêu xương ổ răng rõ.\n- Câu 2 - Phương án A ('Đo chiều cao túi lợi'): Sai vì trong phần khám lâm sàng đề bài đã nêu rõ 'độ sâu thăm khám 3 mm' (tức là đã đo rồi). Phương án B ('Thử nghiệm tủy'): Sai vì không có triệu chứng đau tủy hay tổn thương sâu răng/tủy ngược dòng.\n- Câu 3 - Phương án B ('Nội nha'): Sai hoàn toàn vì không có viêm tủy hay hoại tử tủy; chỉ ĐÚNG khi bệnh nhân bị 'Viêm quanh răng biến chứng viêm tủy ngược dòng' hoặc 'Sang thương nội nha - nha chu kết hợp'.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Chẩn đoán (Chọn A: Viêm tủy hồi phục):\n- Cơ năng: Bệnh nhân đau khi ăn (kích thích cơ học/nhiệt học/hóa học), cơn đau kéo dài ngắn 3 - 5 phút rồi hết -> Đây là thời gian đau kinh điển của Viêm tủy có hồi phục (nếu là sâu ngà đơn thuần thì hết đau ngay khi ngừng kích thích; nếu là viêm tủy không hồi phục thì cơn đau kéo dài hàng chục phút đến hàng giờ và đau tự phát về đêm).\n- Thực thể & X-quang: Cổ răng 17 (mặt xa tiếp giáp R18 bị giắt thức ăn) có lỗ sâu đến ngà sâu nhưng chưa thông buồng tủy, răng không lung lay.\n2. Thử nghiệm cần làm tiếp theo (Chọn Thử nghiệm tủy):\n- Bệnh nhân đã được chụp X-quang phát hiện lỗ sâu ngà cổ R17. Để xác định chắc chắn tình trạng đáp ứng của mô tủy (phân biệt giữa sâu ngà sâu, viêm tủy có hồi phục, viêm tủy không hồi phục và tủy hoại tử), thử nghiệm cận lâm sàng quan trọng nhất cần thực hiện là 'Thử nghiệm tủy' (thử lạnh hoặc thử điện: trong viêm tủy có hồi phục, thử tủy dương tính, đau buốt và kéo dài 3-5 phút sau khi bỏ nguồn kích thích).\n3. Điều trị (Chọn B: Che tủy gián tiếp):\n- Vì lỗ sâu ngà sâu chưa thông buồng tủy và tủy đang ở giai đoạn Viêm tủy có hồi phục, nguyên tắc điều trị là bảo tồn sự sống của tủy bằng kỹ thuật 'Che tủy gián tiếp' (Indirect pulp capping): làm sạch ngà mủn, đặt lớp vật liệu sinh học bảo vệ tủy (Ca(OH)2 hoặc MTA) ở đáy xoang sát tủy để kích thích tạo ngà phản ứng, sau đó hàn phục hồi kín khít thân răng (và tái tạo lại điểm tiếp xúc mặt bên R17-18 để chống giắt thức ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án C ('Viêm tủy không hồi phục'): Sai vì cơn đau chỉ kéo dài 3-5 phút và lỗ sâu chưa thông buồng tủy.\n- Câu 1 - Phương án D ('Viêm quanh chóp có triệu chứng'): Sai vì trong viêm quanh chóp cấp, răng phải có cảm giác trồi cao, lung lay, gõ dọc đau dữ dội hơn gõ ngang và tủy đã hoại tử.\n- Câu 3 - Phương án A ('Che tủy trực tiếp'): Sai vì lỗ sâu chưa hở tủy; che tủy trực tiếp chỉ chỉ định khi có điểm hở tủy cơ học vô khuẩn kích thước nhỏ (< 1mm).\n- Câu 3 - Phương án C ('Nội nha' - lấy tủy): Sai vì tủy còn khả năng hồi phục, không được lấy tủy khi chưa có viêm tủy không hồi phục.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCase lâm sàng 1 của bài Bệnh lý tủy (seq_id 58 / STT 59.0):\n- Tóm tắt: Bệnh nhân 67 tuổi, khi ăn đau, thỉnh thoảng có cơn đau ngắn 3-5 phút. Răng 17 không lung lay, gõ ngang đau hơn gõ dọc, nhiều thức ăn kẽ R17-18 (R18 gõ không đau). X-quang: cổ R17 có lỗ sâu đến ngà (chưa thông buồng tủy).\n- Phân tích các câu hỏi nhỏ:\n  + Câu 1 (Chẩn đoán): Cơn đau ngắn 3-5 phút khi ăn/kích thích + lỗ sâu ngà sâu chưa thông buồng tủy -> Chẩn đoán là 'A. Viêm tủy hồi phục' (Lưu ý: Nếu ở đề K117 đợt 1 không có đáp án Viêm tủy hồi phục hoặc mô tả hết đau ngay sau kích thích thì chọn 'Sâu ngà tiến triển / Sâu ngà sâu'; còn triệu chứng đau thức ăn đọng kẽ R17-18 gây gõ ngang đau là hội chứng vách/viêm gai lợi kẽ răng đi kèm, nhưng bệnh lý răng chính tương ứng với lỗ sâu cổ răng và điều trị che tủy gián tiếp ở câu 3 là 'A. Viêm tủy hồi phục').\n  + Câu 2 (Cận lâm sàng / thử nghiệm cần làm): Đã có phim X-quang ở đề bài rồi, nên để đánh giá tình trạng sống của tủy và phân biệt mức độ tổn thương tủy cần làm 'B. Thử nghiệm tủy' (hoặc A. Thử nghiệm tủy ở đề thứ 2).\n  + Câu 3 (Điều trị): Lỗ sâu ngà sâu sát tủy chưa hở tủy gây viêm tủy có hồi phục -> Điều trị chuẩn là 'B. Che tủy gián tiếp' (chụp tủy gián tiếp bằng Ca(OH)2 / MTA rồi hàn phục hồi).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết Case lâm sàng (Sang thương phối hợp Viêm tủy không hồi phục và Viêm quanh răng mạn tính) theo chuẩn Viện Đào tạo RHM - ĐHYHN:\n1. Câu 1 - Chẩn đoán (Chọn 2 đáp án đúng là B và C):\n- Chẩn đoán 1 - 'B. Viêm tủy không hồi phục':\n  + Cơ năng: Bệnh nhân đau nhiều tại răng 37, đau tăng khi ăn và cơn đau kéo dài tới 15 phút sau khi ngừng kích thích (trong khi viêm tủy có hồi phục chỉ kéo dài 3-5 phút).\n  + X-quang: Hình ảnh mất khoáng sâu ĐẾN TỦY (tổn thương sâu răng đã xâm phạm trực tiếp vào buồng tủy). Khi lỗ sâu đã ăn thông vào buồng tủy kèm cơn đau kéo dài 15 phút, mô tủy đã bị viêm nhiễm khuẩn không thể hồi phục.\n- Chẩn đoán 2 - 'C. Viêm quanh răng mạn tính':\n  + Khám nha chu thấy kẽ răng mắc nhiều thức ăn và độ sâu thăm khám túi quanh răng tại răng 37 là 6 mm (lớn hơn ngưỡng tiêu chuẩn > 3 mm của viêm quanh răng).\n2. Câu 2 - Cận lâm sàng / Thử nghiệm cần làm nhất để chẩn đoán xác định (Chọn A: Thử nghiệm tủy):\n- Để khẳng định chắc chắn tình trạng đáp ứng của tủy răng 37 (xác nhận tủy còn sống đang viêm không hồi phục chứ chưa hoại tử hoàn toàn), cần thực hiện 'Thử nghiệm tủy' (nhiệt hoặc điện: đáp ứng đau dữ dội và kéo dài sau khi ngắt kích thích).\n3. Câu 3 - Điều trị (Chọn A: Điều trị tủy):\n- Do răng 37 bị Viêm tủy không hồi phục có lỗ sâu mất khoáng thông đến tủy, phương pháp điều trị bắt buộc đối với phần tủy răng là 'Điều trị tủy' (Nội nha: lấy bỏ toàn bộ mô tủy viêm ở buồng tủy và ống tủy, tạo hình, bơm rửa sạch và hàn kín hệ thống ống tủy, kết hợp xử lý túi quanh răng 6 mm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án A ('Viêm tủy có hồi phục'): Sai vì cơn đau kéo dài 15 phút và X-quang đã mất khoáng sâu đến sát/thông tủy. Phương án A chỉ ĐÚNG ở Case câu 58 (đau 3-5 phút, lỗ sâu mới đến ngà chưa thông buồng tủy).\n- Câu 1 - Phương án D ('Abces quanh răng'): Sai vì đề bài không mô tả khối sưng phồng khu trú có mủ cấp tính ở lợi hay gõ đau dữ dội cấp tính của áp xe.\n- Câu 2 - Phương án B ('Chụp CT') và C ('Panorama'): Sai vì bệnh nhân đã có phim X-quang tại chỗ thấy rõ mất khoáng đến tủy; Panorama có độ phân giải tại răng kém hơn phim cận chóp và không đánh giá được độ sống của tủy.\n- Câu 3 - Phương án B ('Che tủy trực tiếp') và C ('Che tủy gián tiếp'): Sai hoàn toàn (chống chỉ định) vì răng đã bị viêm tủy không hồi phục do sâu răng thông tủy; nếu đắp thuốc che tủy lên mô tủy đã nhiễm khuẩn sẽ gây hoại tử tủy và áp xe quanh chóp cấp.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng 'Viêm tuyến nước bọt dưới hàm / Viêm ống Wharton do sỏi' theo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n1. Cơ chế bệnh sinh và Chẩn đoán lâm sàng (Câu 1 -> Chọn A):\n- Tuyến nước bọt dưới hàm tiết nước bọt giàu chất nhầy (mucin) và nồng độ Calci cao, đồng thời ống tiết Wharton dài (~5 cm), lòng ống hẹp và chạy chếch từ dưới lên trên ngược chiều trọng lực để đổ vào gai dưới lưỡi (cạnh phanh lưỡi), nên 80 - 90% sỏi tuyến nước bọt gặp ở tuyến dưới hàm và ống Wharton.\n- Triệu chứng cơ năng kinh điển: 'Thoát vị nước bọt' và 'Cơn đau quặn nước bọt' — bệnh nhân sưng phồng và đau tức vùng dưới hàm mỗi khi ăn (hoặc nhìn/nghĩ đến đồ ăn chua, cứng làm phản xạ tiết nước bọt tăng mạnh nhưng bị viên sỏi làm tắc nghẽn lòng ống Wharton), sau khi nghỉ ăn một lúc nước bọt rỉ dần qua khe sỏi thì khối sưng xẹp xuống và hết đau.\n- Khi có bội nhiễm vi khuẩn ngược dòng từ miệng vào ống tuyến bị ứ đọng sẽ gây Viêm ống Wharton và Viêm tuyến dưới hàm cấp có mủ (vuốt dọc ống tuyến thấy mủ chảy ra ở lỗ gai dưới lưỡi).\n- Triệu chứng thực thể quan trọng nhất để xác định chẩn đoán sỏi ống Wharton là khám sàn miệng bằng hai tay (bimanual palpation) dọc theo đường đi của ống Wharton thấy 'Hạt cứng (viên sỏi) nằm trong ống Wharton ở sàn miệng cạnh vùng răng số 6 hàm dưới' (A).\n2. Cận lâm sàng (Câu 2 -> Chọn D: Phim cắn hàm dưới & A: Siêu âm sàn miệng):\n- Để phát hiện viên sỏi nằm trong ống Wharton ở phần mềm sàn miệng, phim X-quang quy ước có giá trị cao nhất và kinh điển nhất trong Răng Hàm Mặt là 'Phim X-quang cắn hàm dưới (Mandibular occlusal film - tia X đi từ dưới cằm vuông góc lên bản phim ngậm trong mặt phẳng cắn)' (D): thấy rõ hình ảnh hạt cản quang nằm ở phần mềm sàn miệng phía trong xương hàm dưới mà không bị chồng bóng xương hàm.\n- Kết hợp với 'Siêu âm phần mềm sàn miệng - vùng dưới hàm' (A): thấy hình ảnh cấu trúc tăng âm kèm bóng cản âm phía sau và giãn ống tuyến Wharton phía sau sỏi, đồng thời đánh giá tình trạng nhu mô tuyến dưới hàm.\n3. Điều trị (Câu 3 -> Chọn B: Lấy sỏi tuyến / C: Dẫn lưu mủ ống tuyến):\n- Trong giai đoạn đang viêm cấp có mủ: Điều trị nội khoa kháng sinh, chống viêm, giảm đau, thuốc kích thích tiết nước bọt nhẹ và dẫn lưu mủ qua ống tuyến (C).\n- Điều trị triệt để nguyên nhân đối với sỏi nằm trong ống Wharton (ngang vùng R6 dưới): Thực hiện phẫu thuật rạch dọc thành trên ống Wharton qua đường trong miệng để 'Lấy sỏi ống tuyến' (B) (bảo tồn tuyến dưới hàm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án C ('Sờ thấy hạch dưới hàm'): Sai vì hạch viêm chỉ là phản ứng thứ phát, không phải triệu chứng đặc hiệu chẩn đoán sỏi ống Wharton.\n- Câu 2 - Phương án B ('X-quang cận chóp'): Sai vì tia X đi từ ngoài má xuyên qua thân xương hàm dưới chỉ chụp được răng và xương quanh chóp, không thấy được viên sỏi nằm sâu trong phần mềm sàn miệng. Phương án C ('Hóa sinh máu'): Không có giá trị chẩn đoán xác định sỏi ống tuyến.\n- Câu 3 - Phương án A ('Cắt tuyến lấy sỏi'): Sai đối với sỏi nằm ở phần trước/giữa ống Wharton (ngang mức R6 hàm dưới) ở bệnh nhân mới bị lần đầu vì nguyên tắc là bảo tồn tuyến, chỉ rạch ống tuyến lấy sỏi. Phương án 'Phẫu thuật cắt bỏ toàn bộ tuyến dưới hàm' chỉ ĐÚNG khi sỏi nằm sâu trong nhu mô tuyến dưới hàm (hoặc cực sau sát rốn tuyến không lấy qua đường trong miệng được) hoặc tuyến dưới hàm đã bị viêm mạn tính xơ hóa, teo đét mất chức năng hoàn toàn và tái phát nhiều đợt.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình Răng Hàm Mặt - ĐHYHN:\n1. Câu 1 (Triệu chứng chẩn đoán):\n- Dấu hiệu 'Vuốt dọc ống Wharton thấy mủ chảy ra ở lỗ ống tuyến tại gai dưới lưỡi' (A) là triệu chứng khẳng định có tình trạng viêm mủ ống tuyến Wharton / tuyến dưới hàm (đã được nêu trên đề bài).\n- Dấu hiệu khám bằng hai tay (1 ngón trong sàn miệng, 1 tay ngoài vùng dưới hàm) 'Sờ thấy hạt/khối cứng (viên sỏi) nằm dọc đường đi ống Wharton đối diện vùng răng số 6 hàm dưới' (C) là triệu chứng thực thể quan trọng nhất để xác định nguyên nhân SỎI ỐNG TUYẾN WHARTON.\n2. Câu 2 (Cận lâm sàng - chọn 2 đáp án đúng là B và C):\n- Hai phương pháp chẩn đoán hình ảnh chuẩn xác nhất để xác định vị trí, kích thước sỏi ống Wharton và tình trạng tuyến dưới hàm là:\n  + (B) Siêu âm phần mềm vùng dưới hàm - sàn miệng.\n  + (C) Chụp X-quang phim cắn hàm dưới (Mandibular occlusal film - sinh viên chép đề nhầm tên thành 'cánh cắn', đối chiếu câu 96 và 98 là 'Phim cắn hàm dưới').\n3. Câu 3 (Điều trị):\n- Điều trị nguyên nhân triệt để là lấy bỏ viên sỏi làm tắc ống tuyến ('A. Lấy sỏi tuyến' qua đường rạch niêm mạc sàn miệng vào ống Wharton); trong giai đoạn đang viêm mủ cấp tính cần phối hợp kháng sinh, chống viêm và dẫn lưu mủ / bơm rửa ống tuyến (B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án B ('Sờ thấy khối cứng ở ngay dưới chân răng 6 hàm dưới' - tức gắn liền vào xương ổ răng chân R6): Sai vì đó là mô tả của u xương, lồi rắn xương (torus) hoặc viêm quanh chóp mạn răng 6 dưới, còn ống Wharton nằm ở phần mềm sàn miệng phía trong (đối diện với mặt trong xương ổ răng vùng R6 dưới).\n- Câu 2 - Phương án A ('Panorama'): Ít giá trị đối với sỏi nằm ở phần trước/giữa ống Wharton trên sàn miệng vì trên phim Panorama, hình ảnh viên sỏi bị chồng lấp hoàn toàn vào thân xương hàm dưới cản quang mạnh. Panorama chỉ thấy được những viên sỏi rất lớn nằm ở cực sau hoặc trong tuyến dưới hàm dưới bờ nền xương hàm dưới.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCase lâm sàng tương tự câu 96 (seq_id 97 / STT 97.0) bị bỏ trống đáp án trong file gốc. ĐÃ SỬA VÀ BỔ SUNG ĐẦY ĐỦ ĐÁP ÁN CHUẨN:\n- Câu 1 (Triệu chứng quan trọng nhất để chẩn đoán sỏi ống tuyến trên bệnh nhân đã có mủ ống tuyến): Nếu đề bài đã cho dữ kiện 'Khám vuốt dọc ống tuyến có mủ' ở phần thân câu hỏi và hỏi triệu chứng thực thể tìm nguyên nhân sỏi thì chọn 'C. Sờ thấy khối/hạt cứng ở sàn miệng dưới hàm đối diện với chân răng 6 hàm dưới' (hoặc nếu câu hỏi hỏi dấu hiệu khẳng định viêm mủ ống tuyến Wharton thì chọn 'A. Vuốt dọc ống Wharton thấy mủ chảy ra ở lỗ ống tuyến tại gai dưới lưỡi').\n- Câu 2 (Đề xuất cận lâm sàng - chọn 2/4): Chọn 'B. Siêu âm phần mềm' và 'C. X-quang cắn hàm dưới' (trong đề recall sinh viên viết nhầm 'phim cắn' [occlusal radiograph] thành 'XQ cánh cắn' [bitewing], thực chất chính là 'Phim cắn hàm dưới' như ở câu 96 và 98).\n- Câu 3 (Điều trị): Chọn 'A. Lấy sỏi tuyến' (hoặc nếu hỏi xử trí ngay trong đợt cấp đang có mủ thì 'B. Dẫn lưu, rửa ống tuyến' kết hợp kháng sinh rồi lấy sỏi).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội:\n1. Câu 1 -> Chọn A ('Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6'):\n- Bệnh cảnh đau sưng vùng dưới hàm tăng lên khi ăn (nhất là đồ cứng/chua) và giảm khi nghỉ ngơi là hội chứng tắc nghẽn cơ học ống tiết nước bọt đặc trưng của Sỏi ống tuyến Wharton. Khám sàn miệng bằng 2 tay sờ thấy hạt cứng trong lòng ống Wharton ngang mức răng 6 hàm dưới giúp chẩn đoán xác định.\n2. Câu 2 -> Chọn 2 đáp án là A ('Siêu âm') và C ('Phim cắn hàm dưới'):\n- Phim X-quang cắn hàm dưới (Occlusal film) cho phép tách biệt hoàn toàn phần mềm sàn miệng ra khỏi bóng cản quang của thân xương hàm dưới, giúp phát hiện sỏi cản quang trong ống Wharton với độ nhạy rất cao.\n- Siêu âm giúp đánh giá cả sỏi cản quang lẫn sỏi ít cản quang, mức độ giãn ống tuyến và tình trạng viêm mủ trong nhu mô tuyến dưới hàm.\n3. Câu 3 -> Chọn A ('Lấy sỏi'):\n- Vì viên sỏi nằm ở ống tuyến Wharton ngang mức răng 6 dưới (đoạn ống tuyến nằm nông ngay dưới niêm mạc sàn miệng), phương pháp điều trị ngoại khoa chuẩn là khâu cố định phía sau viên sỏi (để sỏi không tụt ngược về phía tuyến), rạch dọc thành ống Wharton lấy sỏi qua đường trong miệng và bảo tồn tuyến dưới hàm (sau khi đã kiểm soát đợt viêm mủ cấp bằng kháng sinh và dẫn lưu mủ ống tuyến).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 2 - Phương án B ('Panorama'): Sai vì bóng xương hàm dưới chồng lấp lên vùng sàn miệng làm che khuất sỏi ống Wharton; Panorama chỉ ĐÚNG khi khảo sát tổng quát xương hàm, răng ngầm hoặc sỏi to nằm thấp ở cực dưới tuyến dưới hàm.\n- Câu 2 - Phương án D ('Sinh hóa máu'): Sai vì không có giá trị phát hiện sỏi ống tuyến.\n- Câu 3 - Phương án B ('Cắt tuyến lấy sỏi'): Sai đối với sỏi nằm ở ống Wharton cạnh R6; chỉ ĐÚNG khi sỏi nằm sâu trong nhu mô tuyến dưới hàm hoặc tuyến đã xơ hóa mạn tính mất chức năng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 2):\nCase lâm sàng tương tự câu 96, 97 (seq_id 98 / STT 98.0) bị bỏ trống đáp án trong file gốc. ĐÃ SỬA VÀ BỔ SUNG ĐẦY ĐỦ ĐÁP ÁN CHUẨN:\n- Câu 1: A. Sờ thấy hạt ở ống tuyến Wharton cạnh răng 6.\n- Câu 2 (chọn 2/4): A. Siêu âm và C. Phim cắn hàm dưới.\n- Câu 3: A. Lấy sỏi (hoặc C. Dẫn lưu mủ tuyến trong giai đoạn cấp)."
-  ],
+  "_sharedExps": [],
   "_sharedTraps": [
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 21 (K117 - PH)]: Case lâm sàng cực kỳ quan trọng có hiệu đính trong review:\n- Đề bài: Bệnh nhân 23 tuổi, chảy máu tự nhiên 1-2 ngày nay. Khám lợi sưng đỏ, chảy máu tự nhiên, cao răng độ 3, ĐỘ SÂU THĂM KHÁM 3 MM.\n- Hiệu đính câu 1 (Chẩn đoán): Ban đầu sinh viên chọn 1B (Viêm quanh răng mạn tính mức độ nặng) rồi sửa lại thành 1A ('Viêm lợi mạn tính mức độ nặng'). ĐÃ SỬA VÀ XÁC NHẬN: Đáp án chuẩn của câu 1 phải là A ('Viêm lợi mạn tính mức độ nặng' / đợt cấp) vì ĐỘ SÂU THĂM KHÁM = 3 mm (chưa vượt quá 3 mm! Theo tiêu chuẩn ở câu 6, 7, 8 của chính bộ đề ĐHYHN: Viêm quanh răng bắt buộc phải có túi quanh răng > 3 mm; khi độ sâu thăm khám <= 3 mm thì chưa có mất bám dính thành túi nha chu thực sự nên chẩn đoán là Viêm lợi).\n- Hiệu đính câu 2 (Cận lâm sàng): Đã đo độ sâu thăm khám trên lâm sàng rồi (3 mm), cần chỉ định 'C. X-quang cận chóp' (hoặc Panorama) để kiểm tra xem đã có tiêu mào xương ổ răng hay chưa nhằm loại trừ hoàn toàn viêm quanh răng (hoặc 'D. Xét nghiệm máu' nếu nghi ngờ bệnh lý huyết học do chảy máu tự nhiên ở người trẻ 23 tuổi, nhưng trong bài giảng Nha chu chuẩn để phân biệt Viêm lợi và VQR là chụp X-quang khảo sát xương ổ răng).\n- Hiệu đính câu 3 (Điều trị): Vì răng sống bình thường không có bệnh lý tủy nên LOẠI BỎ 'B. Nội nha'. Nếu đề yêu cầu chọn các biện pháp điều trị nha chu hoặc trong trường hợp chẩn đoán VQR/Viêm lợi nặng có giả túi cần xử lý thì chọn C (Lấy cao răng), D (Vệ sinh răng miệng) và nếu bắt buộc chọn 3/4 đáp án trong [A, B, C, D] thì chọn A, C, D (loại trừ Nội nha B; còn nếu có phương án 'Chấm thuốc sát khuẩn/kháng sinh tại chỗ' hoặc 'Súc miệng dung dịch sát khuẩn Chlorhexidine' thì chọn Lấy cao răng + Vệ sinh răng miệng + Thuốc sát khuẩn).",
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 60 (K117 - đợt 2)]: Case lâm sàng 2 của bài Bệnh lý tủy (seq_id 59 / STT 60.0) - HIỆU ĐÍNH QUAN TRỌNG THEO YÊU CẦU:\n- Đề bài: Bệnh nhân đau nhiều răng 37, đau tăng khi ăn, SAU ĂN CÒN ĐAU THÊM 15 PHÚT, khám thấy mắc nhiều thức ăn, TÚI LỢI RĂNG 7 ĐO ĐƯỢC 6 MM, X-quang có hình ảnh MẤT KHOÁNG SÂU ĐẾN TỦY.\n- Hiệu đính trong file review: Ban đầu người làm chọn nhầm là '1A (Viêm tủy có hồi phục), 2A, 3C (Che tủy gián tiếp)', sau đó đã được sửa lại trong review thành '==> B&C / A / A' (tức là Câu 1 chọn B & C: Viêm tủy không hồi phục + Viêm quanh răng mạn tính; Câu 2 chọn A: Thử nghiệm tủy; Câu 3 chọn A: Điều trị tủy).\n- ĐÃ SỬA VÀ XÁC NHẬN ĐÁP ÁN CHUẨN XÁC TUYỆT ĐỐI LÀ: 1. B & C (Viêm tủy không hồi phục và Viêm quanh răng mạn tính); 2. A (Thử nghiệm tủy); 3. A (Điều trị tủy). Lý do:\n  1) Về bệnh lý tủy: Bệnh nhân đau nhiều R37, sau ăn cơn đau còn kéo dài 15 PHÚT (vượt quá ngưỡng 3-5 phút của viêm tủy hồi phục) VÀ đặc biệt trên X-quang đã có hình ảnh 'MẤT KHOÁNG SÂU ĐẾN TỦY' (lỗ sâu đã thông vào buồng tủy) -> Chắc chắn là 'B. Viêm tủy không hồi phục' (tuyệt đối không còn là viêm tủy có hồi phục nữa!).\n  2) Về bệnh lý nha chu đi kèm (chọn 2/4 chẩn đoán): Túi lợi (túi quanh răng) ở răng 37 đo được 6 mm (> 3 mm, không có ổ mủ cấp khu trú) -> Chẩn đoán thứ 2 là 'C. Viêm quanh răng mạn tính'.\n  3) Về điều trị: Vì đã là Viêm tủy không hồi phục (mất khoáng sâu đến tủy) nên bắt buộc phải chọn 'A. Điều trị tủy' (Nội nha lấy tủy), chống chỉ định che tủy trực tiếp hay gián tiếp!",
@@ -2151,7 +2144,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
     "case_s312_7_rhm_r23": {
       "id": "case_s312_7_rhm_r23",
       "title": "Case lâm sàng Câu 21 (K117 - PH): Lec 2: Viêm lợi, viêm quanh răng",
-      "vignette": "Bệnh nhân 23 tuổi, đến khám vì chảy máu tự nhiên 1 - 2 ngày nay. Khám thấy lợi sưng đỏ, chảy máu tự nhiên, cao răng độ 3, độ sâu thăm khám 3 mm. (ảnh răng bn)",
+      "vignette": "Bệnh nhân 23 tuổi, đến khám vì chảy máu lợi tự nhiên 1–2 ngày nay. Khám thấy lợi sưng đỏ, chảy máu tự nhiên, cao răng độ 3, độ sâu thăm khám rãnh lợi 3 mm.",
       "qIds": [
         "q_20",
         "q_21",
@@ -2161,7 +2154,7 @@ COURSE_BANKS_DATA['s312_7_rhm'] = {
     "case_s312_7_rhm_r61": {
       "id": "case_s312_7_rhm_r61",
       "title": "Case lâm sàng Câu 59 (K117 - PH): Lec 5: Viêm tuỷ, viêm quanh chóp răng",
-      "vignette": "Bệnh nhân 67 tuổi, dạo này khi ăn đau, thỉnh thoảng đau cơn 3 - 5 phút. Răng khám không lung lay, răng 17 gõ ngang đau hơn gõ dọc + ko lung lay, nhiều thức ăn kẽ răng 17 - 18, răng 18 gõ ko đau\nXQ: cổ R17 có lỗ sâu đến ngà (chưa nhìn đc là có thông buồng tuỷ hay ko",
+      "vignette": "Bệnh nhân 67 tuổi, gần đây đau khi ăn, thỉnh thoảng đau thành cơn 3–5 phút. Khám thấy răng không lung lay, răng 17 gõ ngang đau hơn gõ dọc, nhiều thức ăn giắt kẽ răng 17–18, răng 18 gõ không đau. Phim X-quang thấy cổ răng 17 có lỗ sâu đến ngà (chưa thấy thông buồng tủy).",
       "qIds": [
         "q_60",
         "q_61",

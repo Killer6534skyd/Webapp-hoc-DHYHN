@@ -795,7 +795,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Các ý trên đều sai"
       ],
       "correct_idx": 2,
-      "ans": "C. C (và A đều đúng về mặt sinh hóa; nếu sửa theo đề gốc ý C là 'ở cơ' thì chọn A)",
+      "ans": "C. Glucagon thông qua cAMP kích thích giáng hoá Glycogen ở gan",
       "hint": "Gợi ý: - Xét ý C: Ở gan, tế bào gan có thụ thể đặc hiệu với Glucagon (gắn protein Gs) -> hoạt hóa adenylyl cyclase -> tăng cAMP -> hoạt hóa PKA -> hoạt hóa phosphorylase kinase -> ch…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n- Xét ý C: Ở gan, tế bào gan có thụ thể đặc hiệu với Glucagon (gắn protein Gs) -> hoạt hóa adenylyl cyclase -> tăng cAMP -> hoạt hóa PKA -> hoạt hóa phosphorylase kinase -> chuyển glycogen phosphorylase b sang dạng hoạt động a -> kích thích mạnh giáng hóa glycogen ở gan để giải phóng glucose vào máu. Ý C đúng 100% không có ngoại lệ.\n- Xét ý A: Glycogen có cấu trúc phân nhánh cứ khoảng 8–12 gốc glucose (trung bình ~10 gốc) lại có 1 liên kết α-1,6-glucosid. Khi thoái hóa, khoảng 90% gốc glucose ở liên kết α-1,4 được cắt thành Glucose-1-phosphate (G1P) và khoảng 10% gốc tại điểm nhánh α-1,6 được cắt thành Glucose tự do -> tỷ lệ G1P : Glucose tự do ≈ 9:1 (đây là đáp án gốc khi đề viết ý C là 'ở cơ').\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Glycogen phosphorylase bẻ gãy liên kết 1-6 glucosid: Sai hoàn toàn vì glycogen phosphorylase chỉ cắt liên kết α-1,4-glucosid (liên kết α-1,6 do enzym cắt nhánh α-1,6-glucosidase thủy phân).\n- D. Các ý trên đều sai: Sai vì cả A và C đều đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCẢNH BÁO LỖI ĐỀ: Trong đề gốc (Câu 82 đề HĐH Nghệ An), ý C ghi 'ở cơ' (sai, vì cơ không có thụ thể glucagon) nên chỉ có ý A đúng. Bản đề này chép nhầm thành 'ở gan' khiến cả A và C đều đúng về mặt sinh hóa! Cần sửa ý C lại thành 'ở cơ' để có 1 đáp án duy nhất là A.",
       "is_trap": false,
@@ -1017,7 +1017,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 49,
       "part": "Phần I",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 49 (Thi thử HTTC-NCKH • Câu 49). Cho các phát biểu sau:\na.Na+ là cation quan trọng của dịch nội bào.\nb.Bơm Na+, K+ ATPase bơm 3 ion K+ ra ngoài màng và 2 ion Na+ vào bên trong màng. c. Ca2+ là ion tham gia vào quá trình đông máu.\nd.Khi nhiễm độc kim loại nặng ta có thể sử dụng muối Ca, Na của Citrat. Phát biểu đúng là:",
+      "q": "Câu 49 (Thi thử HTTC-NCKH • Câu 49). Cho các phát biểu sau:\na. Na+ là cation quan trọng của dịch nội bào.\nb.Bơm Na+, K+ ATPase bơm 3 ion K+ ra ngoài màng và 2 ion Na+ vào bên trong màng. c. Ca2+ là ion tham gia vào quá trình đông máu.\nd.Khi nhiễm độc kim loại nặng ta có thể sử dụng muối Ca, Na của Citrat. Phát biểu đúng là:",
       "options": [
         "A. a+b+c.",
         "B. a +c.",
@@ -1150,7 +1150,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 56,
       "part": "Phần I",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 56 (Thi thử HTTC-NCKH • Câu 56). NhữngCoenzym nào sau tham gia vào tổng hợp acid béo :",
+      "q": "Câu 56 (Thi thử HTTC-NCKH • Câu 56). Những coenzym nào sau tham gia vào tổng hợp acid béo :",
       "options": [
         "A. NAD+, NADHH+",
         "B. FAD, FADH2",
@@ -1254,7 +1254,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Glyceraldehyde-3-phosphate dehydrogenase"
       ],
       "correct_idx": 2,
-      "ans": "C. Pyruvate kinase (Lưu ý: A. Phosphoglycerate kinase cũng tạo ATP mức cơ chất trong đường phân; chọn C nếu xét năng lượng thủy phân cao nhất từ PEP)",
+      "ans": "C. Pyruvate kinase",
       "hint": "Gợi ý: Trong con đường đường phân có 2 bước phosphoryl hóa ở mức cơ chất tạo ATP:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong con đường đường phân có 2 bước phosphoryl hóa ở mức cơ chất tạo ATP:\n1. Bước 7 (Phosphoglycerate kinase - A): 1,3-BPG (liên kết acyl phosphat, ΔG°' ≈ -49,3 kJ/mol) + ADP ⇄ 3-Phosphoglycerate + ATP (phản ứng thuận nghịch).\n2. Bước 10 (Pyruvate kinase - C): Phosphoenolpyruvate (PEP, liên kết enol phosphat có năng lượng thủy phân cao nhất đường phân, ΔG°' ≈ -61,9 kJ/mol) + ADP -> Pyruvate + ATP (phản ứng bất thuận nghịch, giải phóng năng lượng tự do lớn).\nVì câu hỏi nhấn mạnh 'giải phóng năng lượng phosphoryl hóa cao của cơ chất tạo ra ATP', Pyruvate kinase (C) là enzym tiêu biểu nhất (PEP có thế chuyển nhóm phosphat cao nhất), nhưng cần ghi nhận A cũng đúng về bản chất tạo ATP mức cơ chất.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Enolase: Chỉ xúc tác tách H2O từ 2-PG tạo PEP, chưa tạo ATP.\n- D. Glyceraldehyde-3-phosphate dehydrogenase (GAPDH): Tạo 1,3-BPG và NADH, chưa trực tiếp tạo ATP.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCẢNH BÁO LỖI ĐỀ: Trong quá trình đường phân có tới HAI enzym giải phóng năng lượng phosphoryl hóa cao của cơ chất để tổng hợp ATP (phosphoryl hóa mức cơ chất) là Phosphoglycerate kinase (A, từ 1,3-BPG) và Pyruvate kinase (C, từ PEP). Câu hỏi bị thiếu vế phân biệt (ví dụ 'phản ứng bất thuận nghịch cuối cùng' hoặc 'từ PEP' thì chọn C; 'phản ứng tạo ATP đầu tiên' thì chọn A).",
       "is_trap": false,
@@ -1402,11 +1402,11 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "options": [
         "A. Sự kết thúc của quá trình đáp ứng.",
         "B. Sự khuếch đại của tín hiệu.",
-        "C. Hiệu quả của sự đáp ứng, tăng cường bởi việc tạo cầu nối giữa các phân tử protein (không phải cơ chế chính xác bằng protein giàn giáo).",
+        "C. Hiệu quả của sự đáp ứng, tăng cường bởi việc tạo cầu nối giữa các phân tử protein.",
         "D. Tính đa dạng của quá trình đáp ứng."
       ],
       "correct_idx": 2,
-      "ans": "C. Hiệu quả của sự đáp ứng, tăng cường bởi việc tạo cầu nối giữa các phân tử protein (trong Campbell Biology là protein giàn giáo / scaffolding proteins).",
+      "ans": "C. Hiệu quả của sự đáp ứng, tăng cường bởi việc tạo cầu nối giữa các phân tử protein.",
       "hint": "Gợi ý: Theo giáo trình Sinh học tế bào (Campbell / Lec 16 Tín hiệu tế bào ĐHYHN), có 4 yếu tố chính kiểm soát và tinh chỉnh (fine-tuning) sự đáp ứng tế bào qua con đường truyền tin:",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào (Campbell / Lec 16 Tín hiệu tế bào ĐHYHN), có 4 yếu tố chính kiểm soát và tinh chỉnh (fine-tuning) sự đáp ứng tế bào qua con đường truyền tin:\n1. Sự khuếch đại tín hiệu (Amplification of the signal) -> B đúng.\n2. Tính **đặc hiệu** của đáp ứng tế bào (Specificity of cell signaling) -> KHÔNG phải 'tính đa dạng'.\n3. Hiệu quả tổng thể của đáp ứng, được tăng cường bởi các protein giàn giáo tạo cầu nối giữa các phân tử protein truyền tin (Scaffolding proteins) -> C đúng.\n4. Sự kết thúc tín hiệu/đáp ứng (Termination of the signal) -> A đúng.\nVì vậy ý KHÔNG phải là yếu tố kiểm soát chuẩn là **D. Tính đa dạng của quá trình đáp ứng**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- A, B, C: Đều là 3 trong 4 yếu tố chuẩn kiểm soát đáp ứng tế bào trong truyền tin nội bào (chỉ đúng nếu đề hỏi yếu tố NÀO là yếu tố kiểm soát).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chuẩn theo Campbell Biology & bài Tín hiệu tế bào (Lec 16) ĐHYHN.",
       "is_trap": false,
@@ -1613,7 +1613,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "B. Fructozơ",
         "C. Glucozơ",
         "D. Galactose-1-phosphate",
-        "E. Fructozơ-1-photphat F. Glucose-6-phosphate"
+        "E. Fructozơ-1-phosphate"
       ],
       "correct_idx": 3,
       "ans": "D. Galactose-1-phosphate",
@@ -1703,7 +1703,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 85,
       "part": "Phần I",
       "topic": "Hóa sinh Cấu tạo (Acid amin, Protein, Lipid, Glucid)",
-      "q": "Câu 85 (Thi thử HTTC-NCKH • Câu 85). Tính biến thiên năng lượng tự do của phản ứng tại nhiệt độ phòng 25oC:\nD-Leucin + Glycin → Leucylglycin + H2O\nĐơn vị của ∆Hs là kcal/mol, Solà kcal/mol.K, ∆G là kcal/mol.\n\n[MÔ TẢ BẢNG SỐ LIỆU KÈM THEO]: Phản ứng: D-Leucin + Glycin -> Leucylglycin + H2O. Trong ảnh chụp đề bị mất dòng ΔHs° nhưng theo giáo trình Hóa học ĐHYHN (cùng bài 11 trong file Hóa đại cương ISSR & bài 43 trong Review K117): ΔHs° (kcal/mol) lần lượt là: D-Leucin = -154,2; Glycin = -126,7; Leucylglycin = -207,1; H2O = -68,3. S° (cal/mol.K) lần lượt là: D-Leucin = 49,5; Glycin = 21,6; Leucylglycin = 67,2; H2O = 16,7. Lưu ý: đề ghi nhầm đơn vị S° là 'kcal/mol.K' thay vì 'cal/mol.K'!",
+      "q": "Câu 85 (Thi thử HTTC-NCKH • Câu 85). Tính biến thiên năng lượng tự do của phản ứng tại nhiệt độ phòng 25oC:\nD-Leucin + Glycin → Leucylglycin + H2O\nĐơn vị của ∆Hs là kcal/mol, S° là kcal/mol.K, ∆G là kcal/mol.\n\n[MÔ TẢ BẢNG SỐ LIỆU KÈM THEO]: Phản ứng: D-Leucin + Glycin -> Leucylglycin + H2O. Trong ảnh chụp đề bị mất dòng ΔHs° nhưng theo giáo trình Hóa học ĐHYHN (cùng bài 11 trong file Hóa đại cương ISSR & bài 43 trong Review K117): ΔHs° (kcal/mol) lần lượt là: D-Leucin = -154,2; Glycin = -126,7; Leucylglycin = -207,1; H2O = -68,3. S° (cal/mol.K) lần lượt là: D-Leucin = 49,5; Glycin = 21,6; Leucylglycin = 67,2; H2O = 16,7. Lưu ý: đề ghi nhầm đơn vị S° là 'kcal/mol.K' thay vì 'cal/mol.K'!",
       "options": [
         "A. 15,7.",
         "B. 1,7.",
@@ -1778,7 +1778,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 89,
       "part": "Phần I",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 89 (Thi thử HTTC-NCKH • Câu 89). Khi sốt cao, cơ thể nóng lên do tăng chuyển hóa. Tính biến thiên entanpiHo(kJ) khi nhiệt độ tăng từ t1 → t2, biết nhiệt dung mol đẳng áp của H2O Cop,m=75,291 J.K 1.mol-1\n\n[TÌNH HUỐNG CHUNG CÂU 89-90]: Anh Thắng nặng 60kg bị sốt đột ngột, t1 = 36,5°C lên t2 = 40,5°C (ΔT = 4 K). Giả sử cơ thể tương đương 60kg nước tinh khiết (M = 18 g/mol), không trao đổi nhiệt/chất, đẳng áp. Cp,m(H2O) = 75,291 J.K^-1.mol^-1.",
+      "q": "Câu 89 (Thi thử HTTC-NCKH • Câu 89). Khi sốt cao, cơ thể nóng lên do tăng chuyển hóa. Tính biến thiên entanpi ΔH° (kJ) khi nhiệt độ tăng từ t1 → t2, biết nhiệt dung mol đẳng áp của H2O Cop,m=75,291 J.K 1.mol-1\n\n[TÌNH HUỐNG CHUNG CÂU 89-90]: Anh Thắng nặng 60kg bị sốt đột ngột, t1 = 36,5°C lên t2 = 40,5°C (ΔT = 4 K). Giả sử cơ thể tương đương 60kg nước tinh khiết (M = 18 g/mol), không trao đổi nhiệt/chất, đẳng áp. Cp,m(H2O) = 75,291 J.K^-1.mol^-1.",
       "options": [
         "A. 1,004 kJ",
         "B. 1004 kJ",
@@ -2995,11 +2995,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 153,
       "part": "Phần II",
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
-      "q": "Câu 153 (Thi thử HĐH Nghệ An • Câu 63). Phát biểu đúng về enzym dị lập thể?\n1. Trung tâm hoạt động và vị trí dị lập thể luôn\nphân biệt nhau\n2. Chất ức chế dị lập thể có tác dụng phân hủy\nphân tử enzym\n3. Khi vị trí dị lập thể dương tiếp nhận yếu tố dị\nlập thể dương thì cấu hình enzym thay đổi\ntheo hướng thuận lợi cho việc gắn cơ chất, sự\ntạo thành phức hợp enzym - cơ chất tốt hơn\n4. Thông thường những chất ức chế dị lập thể là\nnhững chất đứng trước cơ chất trong chuỗi\nc\nphản ứng",
+      "q": "Câu 153 (Thi thử HĐH Nghệ An • Câu 63). Phát biểu đúng về enzym dị lập thể?\n1. Trung tâm hoạt động và vị trí dị lập thể luôn\nphân biệt nhau\n2. Chất ức chế dị lập thể có tác dụng phân hủy\nphân tử enzym\n3. Khi vị trí dị lập thể dương tiếp nhận yếu tố dị\nlập thể dương thì cấu hình enzym thay đổi\ntheo hướng thuận lợi cho việc gắn cơ chất, sự\ntạo thành phức hợp enzym - cơ chất tốt hơn\n4. Thông thường những chất ức chế dị lập thể là\nnhững chất đứng trước cơ chất trong chuỗi phản ứng",
       "options": [
         "A. 1 và 3 đúng",
         "B. 2 và 3 đúng",
-        "C. 1 đúng h D. 3 đúng"
+        "C. 1 đúng",
+        "D. 3 đúng"
       ],
       "correct_idx": 0,
       "ans": "A. 1 và 3 đúng",
@@ -3268,7 +3269,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. C4"
       ],
       "correct_idx": 2,
-      "ans": "C. C3 (theo đánh số trên hình vẽ đề thi; lưu ý theo danh pháp chuẩn IUPAC vị trí para đối diện N+ là C4)",
+      "ans": "C. C3",
       "hint": "Gợi ý: Về mặt cơ chế hóa sinh chuẩn, khi NAD+ nhận 2 electron và 1 proton (tức 1 ion hydrua H-) để chuyển thành NADH, vị trí trực tiếp nhận H- luôn là nguyên tử Carbon ở vị trí PARA…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nVề mặt cơ chế hóa sinh chuẩn, khi NAD+ nhận 2 electron và 1 proton (tức 1 ion hydrua H-) để chuyển thành NADH, vị trí trực tiếp nhận H- luôn là nguyên tử Carbon ở vị trí PARA đối diện với nguyên tử N+ trên vòng nicotinamid. Theo danh pháp IUPAC chuẩn (đánh số N+ là vị trí 1), carbon đối diện N+ này là C4. Tuy nhiên, quan sát trực tiếp hình vẽ in trong đề thi (trang 9), người vẽ đã bỏ qua không đánh số N+ mà đánh số ①–⑤ cho 5 nguyên tử Carbon, khiến nguyên tử Carbon ở đỉnh đối diện N+ mang nhãn số ③ (và sinh viên khoanh C. C3 được chấm đúng). Do đó: làm bài theo hình vẽ này chọn C. C3, còn gặp câu lý thuyết không hình theo chuẩn Hóa sinh quốc tế phải chọn C4.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (C1) và B (C2) sai ở cả hai cách đánh số vì không phải vị trí đối diện N+. D (C4) đúng theo danh pháp IUPAC chuẩn (khi N+ được đánh số 1), nhưng trên hình vẽ cụ thể của đề thi vị trí số 4 lại đang chỉ vào nguyên tử Carbon gắn nhóm -CONH2 (vị trí C3 theo IUPAC) nên không phải nơi nhận H-.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐỐI CHIẾU HÌNH VẼ GỐC TRANG 9: Trên hình vẽ phân tử NAD+ của đề thi, người vẽ chỉ đánh số 1, 2, 3, 4, 5 cho 5 nguyên tử Carbon của vòng nicotinamid (bỏ qua N+), làm cho nguyên tử Carbon ở vị trí para đối diện N+ bị gán số ③!",
       "is_trap": false,
@@ -3571,7 +3572,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. cả 3"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả 3 (hô hấp, tiếp xúc, ăn uống)",
+      "ans": "D. cả 3",
       "hint": "Gợi ý: Theo giáo trình Hóa học đại cương - Vô cơ ĐHYHN (phần Nguyên tố độc hại/Kim loại nặng), chì (Pb) và các hợp chất của chì có thể xâm nhập vào cơ thể qua cả 3 con đường: (1) Hô…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa học đại cương - Vô cơ ĐHYHN (phần Nguyên tố độc hại/Kim loại nặng), chì (Pb) và các hợp chất của chì có thể xâm nhập vào cơ thể qua cả 3 con đường: (1) Hô hấp: hít phải bụi chì, hơi chì trong môi trường công nghiệp, xăng pha chì, sơn cũ; (2) Tiêu hóa (ăn uống): thực phẩm, nước uống nhiễm chì từ đường ống cũ, đồ gốm tráng men chì; (3) Tiếp xúc qua da và niêm mạc: đặc biệt là các hợp chất chì hữu cơ tan trong lipid như tetraethyl chì (Pb(C2H5)4).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- A, B, C đều đúng nhưng chưa đầy đủ khi đứng riêng lẻ. Lưu ý: đường hô hấp thường là con đường chủ yếu trong nhiễm độc nghề nghiệp (bụi/hơi chì vô cơ), đường tiêu hóa thường gặp ở trẻ em và cộng đồng, còn tiếp xúc qua da đặc trưng cho chì hữu cơ (tetraethyl chì). Chỉ chọn riêng A, B hoặc C nếu câu hỏi thu hẹp phạm vi về \"con đường chủ yếu trong nhiễm độc nghề nghiệp\" (hô hấp) hay \"con đường đặc trưng của chì hữu cơ\" (qua da).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa chính tả và viết hoa đầu câu:\n\"Nhiễm độc chì có thể xảy ra qua con đường nào sau đây?\nA. Đường hô hấp\nB. Đường tiếp xúc (da, niêm mạc)\nC. Đường ăn uống (tiêu hóa)\nD. Cả 3 con đường trên\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -3683,7 +3684,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Tyrosin (Tyr)"
       ],
       "correct_idx": 0,
-      "ans": "A. Leucin (Leu) [Bộ 8 acid amin thiết yếu ở người trưởng thành: Val, Leu, Ile, Thr, Met, Phe, Trp, Lys; thêm 2 acid amin bán thiết yếu ở trẻ em: Arg, His]",
+      "ans": "A. Leucin (Leu)",
       "hint": "Gợi ý: Theo giáo trình Hóa sinh ĐHYHN, người trưởng thành có 8 acid amin thiết yếu không tự tổng hợp được mà phải thu nhận từ thức ăn: Valin (Val), Leucin (Leu), Isoleucin (Ile), Thr…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN, người trưởng thành có 8 acid amin thiết yếu không tự tổng hợp được mà phải thu nhận từ thức ăn: Valin (Val), Leucin (Leu), Isoleucin (Ile), Threonin (Thr), Methionin (Met), Phenylalanin (Phe), Tryptophan (Trp) và Lysin (Lys). Đối với trẻ em đang lớn, có thêm 2 acid amin bán thiết yếu là Arginin (Arg) và Histidin (His) (tổng cộng 10 acid amin). Trong 4 phương án phục dựng, chỉ có Leucin (Leu) thuộc nhóm acid amin thiết yếu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- B. Glycin (Gly): Là acid amin không thiết yếu (tổng hợp được từ serin).\n- C. Alanin (Ala): Là acid amin không thiết yếu (tổng hợp dễ dàng từ pyruvat nhờ phản ứng trao đổi amin).\n- D. Tyrosin (Tyr): Là acid amin không thiết yếu ở người bình thường vì được tổng hợp từ phenylalanin nhờ enzym phenylalanin hydroxylase (chỉ trở thành thiết yếu có điều kiện ở bệnh nhân phenylceton niệu bị thiếu enzym này). Các phương án B, C, D sẽ đúng nếu đề hỏi \"Acid amin nào sau đây là acid amin KHÔNG thiết yếu\".\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ thành câu hỏi trắc nghiệm 4 phương án chuẩn giáo trình Hóa sinh ĐHYHN (đề gốc sinh viên chỉ ghi 4 chữ '9. acid amin thiết yếu?', thiếu toàn bộ phương án):\n\"Acid amin nào sau đây là acid amin thiết yếu (cơ thể người trưởng thành không tự tổng hợp được, bắt buộc phải cung cấp qua thức ăn)?\nA. Leucin (Leu)\nB. Glycin (Gly)\nC. Alanin (Ala)\nD. Tyrosin (Tyr)\"\n\n📌 Ghi chú tài liệu gốc: Tài liệu review sinh viên tự ghi nhớ, một số câu thiếu phương án hoặc có lỗi chính tả cần hiệu đính.",
       "is_trap": false,
@@ -4565,13 +4566,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
       "q": "Câu 236 (Review K118 • Câu 13). Đặc điểm siêu âm ở thai nhi (và lâm sàng giai đoạn sơ sinh) gợi ý mạnh nhất Hội chứng Turner (45,X) là:",
       "options": [
-        "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai (sơ sinh có thừa da gáy và phù bạch huyết mu bàn tay, bàn chân)",
+        "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai",
         "B. Bộ phận sinh dục ngoài mơ hồ ái nam ái nữ ngay lúc sinh",
         "C. Chậm phát triển trí tuệ nặng kèm khe hở môi - vòm miệng và thừa ngón (tứ chứng Patau)",
         "D. Dậy thì sớm và chiều cao vượt trội ở trẻ sơ sinh"
       ],
       "correct_idx": 0,
-      "ans": "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai (sơ sinh có thừa da gáy và phù bạch huyết mu bàn tay, bàn chân)",
+      "ans": "A. Nang bạch huyết vùng cổ, dày da gáy, phù thai",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học ĐHYHN (bài Bệnh học NST – Hội chứng Turner, karyotype điển hình 45,X):",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học ĐHYHN (bài Bệnh học NST – Hội chứng Turner, karyotype điển hình 45,X):\n- Giai đoạn thai nhi (phát hiện qua siêu âm trước sinh): dấu hiệu gợi ý kinh điển nhất là nang bạch huyết vùng cổ (cystic hygroma), tăng khoảng sáng sau gáy (dày da gáy), phù thai toàn thân (hydrops fetalis), kèm có thể thấy hẹp eo động mạch chủ hoặc thận hình móng ngựa.\n- Giai đoạn sơ sinh (rất hay hỏi trong đề S1.2 ĐHYHN): trẻ gái có thừa da gáy (cổ ngắn, rộng, có nếp da hình cánh bướm) và phù bạch huyết ở mu bàn tay, mu bàn chân.\n- Chẩn đoán xác định bắt buộc bằng xét nghiệm di truyền tế bào (lập karyotype).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Tóc mọc thấp xuống gáy, nhiều nốt ruồi, lùn, vô kinh nguyên phát, tuyến sinh dục không phát triển: Là các đặc điểm lâm sàng biểu hiện rõ ở trẻ lớn và tuổi dậy thì/trưởng thành, không phải dấu hiệu gợi ý ở giai đoạn thai nhi/sơ sinh.\n- Bộ phận sinh dục ngoài không rõ ràng (ái nam ái nữ): Sai, bệnh nhân Turner có cơ quan sinh dục ngoài kiểu hình nữ rõ ràng (dù kém phát triển); bộ phận sinh dục ngoài mơ hồ gặp ở các rối loạn phát triển giới tính (lưỡng giới).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐính chính chính tả ('bệnh turno' -> 'Hội chứng Turner', 'chuẩn đoán' -> 'chẩn đoán'): 'Đặc điểm lâm sàng/siêu âm nào ở giai đoạn thai nhi (và sơ sinh) gợi ý bác sĩ chẩn đoán Hội chứng Turner?'\n\n📌 Ghi chú tài liệu gốc: Ghi chú trong ngoặc là phương án sinh viên nhớ được, KHÔNG phải đáp án chốt sẵn.",
       "is_trap": false,
@@ -5363,13 +5364,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Sinh học Tế bào & Vận chuyển qua Màng",
       "q": "Câu 278 (Review 2020 • Câu 13). Thể ceton (acetoacetat, β-hydroxybutyrat, aceton) trong máu tăng cao chủ yếu do nguyên nhân chuyển hóa nào?",
       "options": [
-        "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan (từ tăng β-oxy hóa acid béo vượt quá khả năng của chu trình Krebs)",
+        "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan",
         "B. Tổng hợp trực tiếp thể ceton từ pyruvat ở gan",
         "C. Tăng hoạt động tổng hợp glycogen ở gan dưới tác dụng của insulin",
         "D. Ức chế quá trình thủy phân triglycerid ở mô mỡ"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan (từ tăng β-oxy hóa acid béo vượt quá khả năng của chu trình Krebs)",
+      "ans": "A. Tăng mạnh nồng độ Acetyl-CoA tại ty thể gan",
       "hint": "Gợi ý: Các thể ceton (acetoacetat, β-hydroxybutyrat, aceton) được tổng hợp tại ty thể tế bào gan từ nguyên liệu trực tiếp là Acetyl-CoA (2 phân tử Acetyl-CoA ngưng tụ tạo Acetoacetyl…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nCác thể ceton (acetoacetat, β-hydroxybutyrat, aceton) được tổng hợp tại ty thể tế bào gan từ nguyên liệu trực tiếp là Acetyl-CoA (2 phân tử Acetyl-CoA ngưng tụ tạo Acetoacetyl-CoA nhờ thiolase, sau đó qua HMG-CoA). Khi tốc độ β-oxy hóa acid béo tăng mạnh (như trong đói kéo dài, ĐTĐ type 1), lượng Acetyl-CoA tạo ra quá lớn trong khi oxaloacetat bị rút cạn cho tân tạo đường → Acetyl-CoA ứ đọng và chuyển hướng sang tổng hợp mạnh thể ceton.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB sai vì thể ceton KHÔNG được tổng hợp trực tiếp từ pyruvat mà từ Acetyl-CoA (chủ yếu có nguồn gốc từ β-oxy hóa acid béo và một phần acid amin sinh ceton như Leucin, Lysin). Pyruvat ở trạng thái đói/ĐTĐ lại được ưu tiên carboxyl hóa thành oxaloacetat để đi vào con đường tân tạo đường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề chưa có đáp án chốt sẵn và chép thiếu phương án C, D.",
       "is_trap": false,
@@ -5406,7 +5407,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "C. K tổng hợp được aa k cần thiết"
       ],
       "correct_idx": 0,
-      "ans": "A. A (theo bản chép tay bị nhầm từ ngữ; bản chất chuẩn Y khoa là: Do ứ đọng các acid béo chuỗi rất dài - VLCFA - vì khiếm khuyết peroxisome)",
+      "ans": "A. Do ứ đọng các acid béo thiết yếu",
       "hint": "Gợi ý: Hội chứng Zellweger (hội chứng não-gan-thận) là bệnh di truyền lặn trên NST thường do khiếm khuyết quá trình sinh tổng hợp peroxisome.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHội chứng Zellweger (hội chứng não-gan-thận) là bệnh di truyền lặn trên NST thường do khiếm khuyết quá trình sinh tổng hợp peroxisome. Vì peroxisome là nơi thực hiện β-oxy hóa các acid béo chuỗi rất dài (VLCFA, ≥ 22 carbon), sự vắng mặt/rối loạn chức năng peroxisome khiến VLCFA không được phân giải và ứ đọng nặng trong máu và mô (não, gan, thận), gây dị dạng sọ mặt, giảm trương lực cơ nặng, rối loạn chức năng gan thận và tử vong sớm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB và C hoàn toàn sai vì hội chứng Zellweger là bệnh lý chuyển hóa lipid (VLCFA và plasmalogen), không liên quan đến tổng hợp acid amin. Lưu ý thêm về thuật ngữ: 'acid béo thiết yếu' là acid linoleic (ω-6) và α-linolenic (ω-3) mà cơ thể không tự tổng hợp được, khác hẳn với 'acid béo chuỗi rất dài (VLCFA)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH ĐỀ BÀI: Tên bệnh chuẩn là 'Hội chứng Zellweger' (không phải 'Zellege'). Ngoài ra, đáp án A trong bản chép tay ghi nhầm 'acid béo thiết yếu' — bản chất chuẩn của hội chứng Zellweger là ứ đọng 'acid béo chuỗi rất dài (VLCFA)' do rối loạn/thiếu hụt peroxisome.",
       "is_trap": false,
@@ -5463,7 +5464,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Cả A (Leu) và B (Val) đều là acid amin thiết yếu"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả A (Leu) và B (Val) đều là acid amin thiết yếu (nếu đề hỏi KHÔNG thiết yếu thì chọn C. Gly)",
+      "ans": "D. Cả A (Leu) và B (Val) đều là acid amin thiết yếu",
       "hint": "Gợi ý: Ở người trưởng thành có 8 acid amin thiết yếu (cơ thể không tự tổng hợp được, bắt buộc phải cung cấp qua thức ăn): Valin (Val), Leucin (Leu), Isoleucin (Ile), Threonin (Thr),…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nỞ người trưởng thành có 8 acid amin thiết yếu (cơ thể không tự tổng hợp được, bắt buộc phải cung cấp qua thức ăn): Valin (Val), Leucin (Leu), Isoleucin (Ile), Threonin (Thr), Methionin (Met), Phenylalanin (Phe), Tryptophan (Trp) và Lysin (Lys). Trẻ em cần thêm 2 acid amin bán thiết yếu là Arginin (Arg) và Histidin (His). Như vậy cả Leu và Val đều là acid amin thiết yếu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nC. Glycin (Gly) là acid amin không thiết yếu (cơ thể tự tổng hợp dễ dàng từ serin hoặc glyoxylat), đồng thời là acid amin đơn giản nhất và duy nhất không có đồng phân quang học (không có carbon bất đối). Chọn C. Gly nếu đề hỏi 'không thiết yếu'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐÍNH CHÍNH ĐỀ BÀI: Trong 3 phương án được chép lại, CẢ A (Leu) và B (Val) đều là acid amin thiết yếu! Có thể đề gốc bị thiếu phương án 'D. Cả A và B' hoặc hỏi câu phủ định 'Acid amin nào KHÔNG phải là acid amin thiết yếu?' (khi đó đáp án là C. Gly).",
       "is_trap": true,
@@ -6050,7 +6051,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Chỉ nhóm -COOH ở đầu C"
       ],
       "correct_idx": 0,
-      "ans": "A. Nguyên tử N3 (=N-, kiểu pyridin, lai hóa sp2) trên vòng imidazol (đóng vai trò đệm sinh lý pKa ≈ 6,0) và nhóm α-NH2 (lai hóa sp3) ở mạch nhánh",
+      "ans": "A. Nguyên tử N3 (=N-, lai hóa sp²) trên vòng imidazol và nhóm α-NH2 (lai hóa sp³)",
       "hint": "Gợi ý: Trong phân tử Histidin có 3 nguyên tử nitơ: (1) Nhóm α-NH2 (lai hóa sp3) ở mạch nhánh có tính base mạnh nhất (pKa ≈ 9,2, ở pH sinh lý 7,4 đã nhận proton thành -NH3+); (2) Tron…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong phân tử Histidin có 3 nguyên tử nitơ: (1) Nhóm α-NH2 (lai hóa sp3) ở mạch nhánh có tính base mạnh nhất (pKa ≈ 9,2, ở pH sinh lý 7,4 đã nhận proton thành -NH3+); (2) Trong vòng imidazol có N1 (-NH-, kiểu pyrol, cặp e tham gia hệ thơm 6e π nên không nhận proton) và N3 (=N-, kiểu pyridin, lai hóa sp2, cặp e tự do nằm trên orbital sp2 ngoài mặt phẳng vòng thơm nên nhận proton H+ được). Nhờ có N3 trên vòng imidazol với pKa ≈ 6,0 (gần pH sinh lý 7,4 nhất trong các acid amin), Histidin là acid amin có vai trò quan trọng nhất trong hệ đệm protein/hemoglobin của máu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA sai vì trong Histidin không có nguyên tử N nào lai hóa sp (lai hóa sp chỉ gặp ở nhóm nitril -C≡N). Trong đề thi S1.2 ĐHYHN (câu 7 Review K118 và Review Minh Anh trang 11), khi hỏi vị trí N của vòng imidazol tạo khả năng đệm sinh lý/nhận proton cho Histidin, đáp án chuẩn là N3 (=N-, lai hóa sp2).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc bị bỏ trống các phương án B, C, D. Lưu ý: Phương án A ('N lai hóa sp') là SAI; nguyên tử N nhận proton ở vòng imidazol của Histidin lai hóa sp2 (hoặc nhóm α-NH2 mạch nhánh lai hóa sp3).",
       "is_trap": false,
@@ -6145,7 +6146,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Thuốc giảm đau trung ương"
       ],
       "correct_idx": 0,
-      "ans": "A. Thuốc cầm máu, chống co thắt (ngoài ra còn dùng chống dị ứng, chống còi xương/loãng xương, cấp cứu hạ calci máu)",
+      "ans": "A. Thuốc cầm máu, chống co thắt",
       "hint": "Gợi ý: Ion Ca2+ (thường dùng dưới dạng muối CaCl2 hoặc Calci gluconat trong lâm sàng) có các vai trò sinh học và dược lý quan trọng: (1) Là yếu tố IV trong thác đông máu → dùng làm t…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nIon Ca2+ (thường dùng dưới dạng muối CaCl2 hoặc Calci gluconat trong lâm sàng) có các vai trò sinh học và dược lý quan trọng: (1) Là yếu tố IV trong thác đông máu → dùng làm thuốc cầm máu; (2) Ổn định ngưỡng kích thích màng tế bào thần kinh - cơ → giảm tính hưng phấn thần kinh cơ, chống co thắt, chống co giật do hạ calci máu (tetani); (3) Làm giảm tính thấm thành mạch → chống dị ứng, phù nề; (4) Cấu tạo xương răng → phòng chống còi xương, loãng xương.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nLưu ý: Không nhầm với tác dụng của Mg2+ (MgSO4 dùng chống co giật tiền sản giật/sản giật, nhuận tràng thẩm thấu) hay Fe2+ (điều trị thiếu máu thiếu sắt).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc bị cắt mất các phương án B, C, D. Phương án A (Thuốc cầm máu, chống co thắt) là CHÍNH XÁC theo giáo trình Hóa vô cơ Y học ĐHYHN.",
       "is_trap": false,
@@ -6696,7 +6697,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. n=3, l=1, ml=1, ms= -½"
       ],
       "correct_idx": 1,
-      "ans": "B. n = 3, l = 1, m_l = 1, m_s = +1/2 (theo quy ước m_l từ +l đến -l của đề; nếu theo quy ước chuẩn -l đến +l thì m_l = -1, m_s = +1/2)",
+      "ans": "B. n=3, l=1, ml=1, ms=1/2",
       "hint": "Gợi ý: Nhôm (Al, Z = 13) có cấu hình electron: 1s² 2s² 2p⁶ 3s² 3p¹.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nNhôm (Al, Z = 13) có cấu hình electron: 1s² 2s² 2p⁶ 3s² 3p¹. Electron cuối cùng nằm ở phân lớp 3p¹ ⇒ n = 3, l = 1 (phân lớp p có 3 ô lượng tử m_l ∈ {-1, 0, +1}) và là electron độc thân đầu tiên nên m_s = +1/2. Lưu ý quan trọng về quy ước ĐHYHN: Một số tài liệu/ngân hàng câu hỏi Hóa đại cương ĐHYHN quy ước thứ tự điền ô lượng tử từ trái sang phải là m_l = +1, 0, -1 (từ +l đến -l), khi đó electron 3p¹ có m_l = +1, m_s = +1/2 ⇒ chọn B. (Nếu dùng quy ước quốc tế m_l = -1, 0, +1 thì electron 3p¹ có m_l = -1, m_s = +1/2, không có trong 4 phương án A–D; do đó trong bài trắc nghiệm này B là đáp án đúng duy nhất).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (m_l = 0, m_s = +1/2) ứng với electron thứ 2 của phân lớp 3p (3p², tức nguyên tử Si, Z = 14). C (m_l = 0, m_s = -1/2) ứng với electron thứ 5 (3p⁵, Cl, Z = 17). D (m_l = +1, m_s = -1/2) ứng với 3p⁴ (S, Z = 16, theo quy ước +1→-1) hoặc 3p⁶ (Ar, Z = 18, theo quy ước -1→+1).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXác định 4 số lượng tử của electron cuối cùng trong nguyên tử Al (Z = 13) và lưu ý quy ước đánh số m_l trong chương trình ĐHYHN.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
       "is_trap": false,
@@ -6828,7 +6829,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "C. cả 2 đáp án trên đều đúng"
       ],
       "correct_idx": 1,
-      "ans": "B. (1) < (2) < (3) (theo quy tắc độ âm điện VSEPR giáo trình ĐHYHN; lưu ý thực nghiệm khí là A)",
+      "ans": "B. (1) < (2) < (3)",
       "hint": "Gợi ý: Theo mô hình VSEPR dựa trên độ âm điện giảng dạy trong Hóa đại cương (nhất quán với Bài 13 cùng tài liệu): Nguyên tử halogen X có độ âm điện càng lớn (F > Cl > Br) thì càng hú…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo mô hình VSEPR dựa trên độ âm điện giảng dạy trong Hóa đại cương (nhất quán với Bài 13 cùng tài liệu): Nguyên tử halogen X có độ âm điện càng lớn (F > Cl > Br) thì càng hút mạnh cặp electron liên kết C–X ra xa nguyên tử C trung tâm, làm giảm lực đẩy giữa cặp e liên kết C–X với các cặp e liên kết C–H, do đó góc liên kết H–C–X bị thu hẹp càng nhiều ⇒ theo quy tắc VSEPR đơn giản: ∠H–C–F (1) < ∠H–C–Cl (2) < ∠H–C–Br (3) ⇒ chọn B. [Lưu ý học thuật chuyên sâu]: Trên thực nghiệm quang phổ pha khí, góc thực tế là ∠H–C–F ≈ 108,7° > ∠H–C–Cl ≈ 108,5° > ∠H–C–Br ≈ 107,7° (do ảnh hưởng đồng thời của độ dài liên kết C–X tăng nhanh và hiệu ứng không gian/cặp e tự do), khớp chiều A; khi thi ĐHYHN cần chọn theo mô hình VSEPR độ âm điện là B.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA ((1) > (2) > (3)) đúng với góc liên kết thực nghiệm đo được nhưng ngược với quy tắc suy luận độ âm điện VSEPR đơn giản dùng trong bài tập đại cương. C sai vì hai bất đẳng thức ngược chiều không thể đồng thời đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nSo sánh góc liên kết H–C–X trong dãy CH₃F, CH₃Cl, CH₃Br theo mô hình VSEPR (ảnh hưởng độ âm điện) và đối chiếu giá trị thực nghiệm.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
       "is_trap": false,
@@ -6953,15 +6954,15 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 362,
       "part": "Phần VI",
       "topic": "Hóa học Đại cương & Nhiệt động học",
-      "q": "Câu 362 (Hóa Đại cương ISSR • 3.12 (Bài 12)). Adrenalin là hormon nội sinh được tiết ra từ tuyến thượng thận với chức năng làm\ntăng lưu lượng máu đến các cơ,lượng máu tim bơm ra\n4-[(1R)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol\na. Xác định kiểu lai hóa của nguyên tử N?\n\n[MÔ TẢ HÌNH ẢNH ADRENALIN KÈM THEO]: Công thức cấu tạo Adrenalin: vòng benzen gắn 2 nhóm -OH ở vị trí 3,4 (vòng catechol) và nhánh -CH(OH)-CH2-NH-CH3.",
+      "q": "Câu 362 (Hóa Đại cương ISSR • 3.12). Adrenalin là hormon nội sinh tiết ra từ tủy tuyến thượng thận có công thức 4-[(1R)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol (vòng catechol gắn nhánh –CH(OH)–CH₂–NH–CH₃). Xác định kiểu lai hóa của nguyên tử N trong phân tử Adrenalin:",
       "options": [
         "A. sp",
-        "B. sp2",
-        "C. sp3",
-        "D. không đáp án nào đúng b. Liên kết được tạo bởi nguyên tử O và C (vòng benzen) là gì? A. 2p-2p B. sp3-sp2 C. sp2-sp2 D. sp2-sp3"
+        "B. sp²",
+        "C. sp³",
+        "D. Không có đáp án nào đúng"
       ],
-      "correct_idx": 0,
-      "ans": "A. a) C. sp³; b) B. sp³-sp² (lưu ý nếu xét liên hợp p-π của O phenol với vòng benzen thì là C. sp²-sp²)",
+      "correct_idx": 2,
+      "ans": "C. sp³",
       "hint": "Gợi ý: Ý (a): Trong phân tử Adrenalin, nguyên tử N thuộc nhóm amin bậc 2 mạch hở (–CH₂–NH–CH₃), không gắn trực tiếp vòng thơm nên không có liên hợp.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nÝ (a): Trong phân tử Adrenalin, nguyên tử N thuộc nhóm amin bậc 2 mạch hở (–CH₂–NH–CH₃), không gắn trực tiếp vòng thơm nên không có liên hợp. N tạo 3 liên kết σ (với H và 2 nguyên tử C) và còn 1 cặp electron tự do ⇒ tổng số orbital lai hóa = 3 + 1 = 4 ⇒ N lai hóa sp³ ⇒ Chọn C. Ý (b): Nguyên tử C của vòng benzen mang liên kết đôi liên hợp nên chắc chắn lai hóa sp². Nguyên tử O trong nhóm –OH gắn vòng benzen có 2 liên kết σ và 2 cặp e tự do; nhất quán với quy ước không tính lai hóa sp² do liên hợp cho dị tố ngoại vòng như ở Bài 11 (–NH₂ của Guanin xếp sp³), nguyên tử O được tính lai hóa sp³. Theo đúng thứ tự đề hỏi 'O và C (vòng benzen)', liên kết là sp³–sp² ⇒ Chọn B. (Lưu ý học thuật: trong hóa hữu cơ nâng cao, 1 cặp e tự do của O phenol liên hợp p–π vào vòng benzen làm O có trạng thái lai hóa gần sp², khi đó liên kết mang đặc tính sp²–sp²).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nỞ ý (a): A (sp) và B (sp²) sai vì N không có liên kết bội và không tham gia hệ liên hợp. Ở ý (b): A (2p–2p) sai vì đây là liên kết đơn σ chứ không phải liên kết π thuần túy; D (sp²–sp³) sai vì đảo ngược thứ tự lai hóa của O và C (C vòng benzen không bao giờ là sp³).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nXác định trạng thái lai hóa của nguyên tử N và kiểu xen phủ tạo liên kết O–C (vòng benzen) trong phân tử Adrenalin.\n\n📌 Ghi chú tài liệu gốc: Tài liệu ISSR có đáp án in đậm/gợi ý một số bài — cần kiểm định lại toàn bộ bằng tính toán chuẩn.",
       "is_trap": false,
@@ -7754,14 +7755,14 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "q": "Câu 404 (Di truyền YHP (272) • Câu 18). Để đánh giá nhiễm sắc thể ở gian kì là dùng phương pháp",
       "options": [
         "A. Làm vật thể giới tính",
-        "B. Làmnhiễm sắc thể người gián tiếp",
-        "C. Làmnhiễm sắc thể người trực tiếp",
+        "B. Làm nhiễm sắc thể người gián tiếp",
+        "C. Làm nhiễm sắc thể người trực tiếp",
         "D. Di truyền phân tử"
       ],
       "correct_idx": 0,
       "ans": "A. Làm vật thể giới tính",
       "hint": "Gợi ý: Phương pháp làm vật thể giới tính (nhuộm tế bào niêm mạc miệng tìm vật thể Barr hoặc nhuộm huỳnh quang tìm vật thể Y) cho phép đánh giá số lượng NST giới tính X, Y ngay trong…",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương pháp làm vật thể giới tính (nhuộm tế bào niêm mạc miệng tìm vật thể Barr hoặc nhuộm huỳnh quang tìm vật thể Y) cho phép đánh giá số lượng NST giới tính X, Y ngay trong nhân tế bào ở GIAN KỲ (khi NST chưa đóng xoắn thành hình thái kỳ giữa).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB (Làm tiêu bản NST gián tiếp qua nuôi cấy) và C (Làm tiêu bản NST trực tiếp) đều nhằm mục đích quan sát NST ở KỲ GIỮA (metaphase) khi NST đóng xoắn cực đại. D (Di truyền phân tử) đánh giá trực tiếp ở mức độ trình tự ADN/ARN/gen.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nSửa lỗi dính chữ: 'Làmnhiễm' -> 'Làm nhiễm'.",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhương pháp làm vật thể giới tính (nhuộm tế bào niêm mạc miệng tìm vật thể Barr hoặc nhuộm huỳnh quang tìm vật thể Y) cho phép đánh giá số lượng NST giới tính X, Y ngay trong nhân tế bào ở GIAN KỲ (khi NST chưa đóng xoắn thành hình thái kỳ giữa).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nB (Làm tiêu bản NST gián tiếp qua nuôi cấy) và C (Làm tiêu bản NST trực tiếp) đều nhằm mục đích quan sát NST ở KỲ GIỮA (metaphase) khi NST đóng xoắn cực đại. D (Di truyền phân tử) đánh giá trực tiếp ở mức độ trình tự ADN/ARN/gen.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nSửa lỗi dính chữ: 'Làm nhiễm' -> 'Làm nhiễm'.",
       "is_trap": false,
       "trap_note": ""
     },
@@ -9032,7 +9033,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Đột biến thay thế acid amin số 26 của chuỗi β-globin là acid glutamic bằng Lysin"
       ],
       "correct_idx": 2,
-      "ans": "C. Đột biến thay thế acid amin số 6 của chuỗi β-globin là acid glutamic bằng Lysin (HbC)",
+      "ans": "C. Đột biến thay thế acid amin số 6 của chuỗi β-globin là acid glutamic bằng Lysin",
       "hint": "Gợi ý: Bệnh hồng cầu bia (bệnh Hemoglobin C - HbC) do đột biến điểm trên gen β-globin làm thay thế acid amin số 6 của chuỗi β-globin từ acid Glutamic bằng Lyzin ($\\beta^{6\\text{Glu}\\…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBệnh hồng cầu bia (bệnh Hemoglobin C - HbC) do đột biến điểm trên gen β-globin làm thay thế acid amin số 6 của chuỗi β-globin từ acid Glutamic bằng Lyzin ($\\beta^{6\\text{Glu}\\rightarrow\\text{Lys}}$).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (aa số 6 Glutamic -> Valin) là cơ chế gây bệnh hồng cầu liềm (HbS). B (aa số 26 Glutamic -> Valin) là phương án gây nhiễu. D (aa số 26 Glutamic -> Lyzin) là cơ chế gây bệnh hồng cầu nhỏ (HbE).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nChuẩn hóa ký hiệu: 'chuỗi globin b thứ 4' -> 'chuỗi β-globin'.",
       "is_trap": false,
@@ -10205,12 +10206,12 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "q": "Câu 533 (Di truyền YHP (272) • Câu 147). Đâu là sản phẩm của gen I trên nhiễm sắc thể số 9 trong cơ sở di truyền hệ nhóm máu ABH\nA",
       "options": [
         "A. Fucosyl transferase",
-        "B. N.axetyl.Galactozamin transferase",
+        "B. N-acetyl-galactosamin transferase",
         "C. Sphingolipit polysaccarit",
         "D. Galactose transferase"
       ],
       "correct_idx": 1,
-      "ans": "B. N.axetyl.Galactozamin transferase",
+      "ans": "B. N-acetyl-galactosamin transferase",
       "hint": "Gợi ý: Trong cơ sở di truyền hệ nhóm máu ABH, alen I^A trên NST số 9 mã hóa cho enzym N-acetyl-galactosamin transferase, có tác dụng gắn phân tử đường N-acetyl-galactosamin vào kháng…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong cơ sở di truyền hệ nhóm máu ABH, alen I^A trên NST số 9 mã hóa cho enzym N-acetyl-galactosamin transferase, có tác dụng gắn phân tử đường N-acetyl-galactosamin vào kháng nguyên H để tạo thành kháng nguyên A trên bề mặt hồng cầu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\nA (Fucosyl transferase) là sản phẩm của gen H trên NST số 19. C (Sphingolipid polysaccharid) là chất lõi tiền chất ban đầu trên màng hồng cầu. D (Galactose transferase) là sản phẩm của alen I^B trên NST số 9.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc tách chỉ số dưới A xuống dòng (I_A); lỗi chính tả 'N.axetyl.Galactozamin' viết chuẩn là 'N-acetyl-galactosamin'.",
       "is_trap": false,
@@ -10223,7 +10224,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
       "q": "Câu 534 (Di truyền YHP (272) • Câu 148). Đâu là sản phẩm của gen I trên nhiễm sắc thể số 9 trong cơ sở di truyền hệ nhóm máu ABH\nB",
       "options": [
-        "A. N.axetyl.Galactozamin transferase",
+        "A. N-acetyl-galactosamin transferase",
         "B. Galactose transferase",
         "C. Fucosyl transferase",
         "D. Sphingolipit polysaccarit"
@@ -10829,7 +10830,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "num": 566,
       "part": "Phần VII",
       "topic": "Di truyền Tế bào, NST & Di truyền Y học",
-      "q": "Câu 566 (Di truyền YHP (272) • Câu 180). Trẻ em sau ăn hoa quả chín bị rối loạn tiêu hoá, nôn, ỉa chảy,co giật...đó là biểu hiện của bệnh",
+      "q": "Câu 566 (Di truyền YHP (272) • Câu 180). Trẻ em sau ăn hoa quả chín bị rối loạn tiêu hoá, nôn, ỉa chảy, co giật... đó là biểu hiện của bệnh",
       "options": [
         "A. Bệnh tích Glycozen",
         "B. Bệnh Ancapton niệu",
@@ -10856,7 +10857,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Để xác định cính xác phải làm karyotype nhuồm băng"
       ],
       "correct_idx": 1,
-      "ans": "B. B (Lưu ý: nếu xét theo văn phong viết tắt của ngân hàng YHP coi B là đúng thì D có thể bị nhắm tới, nhưng về mặt di truyền học chuẩn thì B là nhận định sai rõ nhất)",
+      "ans": "B. Down chuyển đoạn có thể di truyền cho thế hệ đoạn sau con bị Down theo tỷ lệ 1/3",
       "hint": "Gợi ý: Theo giáo trình Di truyền Y học (ĐHYHN & ĐHY Hải Phòng), tỷ lệ sinh con bị Down chuyển đoạn theo lý thuyết 1/3 (cùng với 1/3 con bình thường và 1/3 con mang chuyển đoạn cân bằ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Di truyền Y học (ĐHYHN & ĐHY Hải Phòng), tỷ lệ sinh con bị Down chuyển đoạn theo lý thuyết 1/3 (cùng với 1/3 con bình thường và 1/3 con mang chuyển đoạn cân bằng) chỉ đúng đối với cặp vợ chồng có bố hoặc mẹ có kiểu hình bình thường mang NST chuyển đoạn hòa nhập tâm cân bằng giữa NST 21 với một NST tâm đầu khác (như 45,XX/XY,t(14;21) hoặc t(13;21)). Bản thân người bị hội chứng Down chuyển đoạn không di truyền theo tỷ lệ 1/3, và với chuyển đoạn t(21;21) thì tỷ lệ sinh con bị Down lên tới 100%. Do đó phát biểu B không chính xác.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Phương án A đúng: Hội chứng Down về di truyền tế bào chia thành 2 nhóm chính là Down lệch bội (thuần 47,+21 chiếm ~92-95% và thể khảm 47,+21/46 chiếm ~2-3%) và Down chuyển đoạn (~3-4%).\n- Phương án C đúng: Hội chứng Down là bệnh rối loạn số lượng hoặc cấu trúc NST thường (cặp số 21).\n- Phương án D đúng: NST 21 thuộc nhóm G (gồm 21, 22, Y) có hình thái rất giống nhau khi nhuộm thường; để xác định chính xác là thừa NST 21 (phân biệt với cặp 22) và xác định chính xác các NST tham gia chuyển đoạn Robertsonian, cần làm karyotype nhuộm băng (băng G).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính chính tả phương án D: 'cính xác' -> 'chính xác', 'nhuồm băng' -> 'nhuộm băng'. Lưu ý về tính chính xác di truyền học ở phương án B: tỷ lệ 1/3 (lý thuyết) là nguy cơ sinh con bị Down chuyển đoạn ở bố/mẹ lành mang NST chuyển đoạn cân bằng t(D;21) như t(14;21) hoặc t(13;21), chứ không phải bản thân người mắc hội chứng Down chuyển đoạn (nam Down thường vô sinh, nữ Down sinh con có nguy cơ 1/2 bị Down); ngoài ra nếu bố/mẹ mang chuyển đoạn cân bằng t(21;21) thì 100% con sống bị Down.",
       "is_trap": false,
@@ -10894,7 +10895,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. α₂β₂ (26Valin)"
       ],
       "correct_idx": 2,
-      "ans": "C. α₂β₂ (26Lysin) — HbE",
+      "ans": "C. α₂β₂ (26Lysin)",
       "hint": "Gợi ý: Bệnh hồng cầu nhỏ (huyết sắc tố HbE) là bệnh đột biến gen lặn trên NST thường (NST 11) làm thay thế acid amin số 26 của chuỗi β-globin từ Acid Glutamic (Glu) thành Lysin (Lys).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nBệnh hồng cầu nhỏ (huyết sắc tố HbE) là bệnh đột biến gen lặn trên NST thường (NST 11) làm thay thế acid amin số 26 của chuỗi β-globin từ Acid Glutamic (Glu) thành Lysin (Lys). Do đó công thức phân tử của HbE là α2β2(26Lysin).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Phương án A sai: α2β2(6Valin) là công thức của HbS (bệnh hồng cầu liềm), đúng khi đề hỏi về Hemoglobin của bệnh hồng cầu liềm.\n- Phương án B sai: α2β2(6Lysin) là công thức của HbC (bệnh hồng cầu bia), đúng khi đề hỏi về Hemoglobin của bệnh hồng cầu bia.\n- Phương án D sai: α2β2(26Valin) không phải công thức của các bệnh huyết sắc tố kinh điển (HbE thay bằng Lysin, không phải Valin).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nHiệu đính ký hiệu bị lỗi OCR: 'a b 2 2' -> 'α2β2'; 'Lyzin' -> 'Lysin'. Lưu ý trong giáo trình Di truyền Y học YHP, bệnh 'hồng cầu nhỏ' được dùng để chỉ bệnh huyết sắc tố HbE.",
       "is_trap": false,
@@ -11768,7 +11769,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Không hoạt động"
       ],
       "correct_idx": 0,
-      "ans": "A. A và B (Đề gốc lỗi kiến thức nền nghiêm trọng: người nữ 46,XX không có NST Y nên hoàn toàn không có gen TDF)",
+      "ans": "A. Có một cặp gen này",
       "hint": "Gợi ý: Theo Di truyền Y học hiện đại (và cả giáo trình ĐHYHN), gen TDF (SRY) nằm trên cánh ngắn NST Y (Yp11.3).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo Di truyền Y học hiện đại (và cả giáo trình ĐHYHN), gen TDF (SRY) nằm trên cánh ngắn NST Y (Yp11.3). Người nữ bình thường có bộ NST giới tính là XX, hoàn toàn không có NST Y nên KHÔNG có gen TDF. Việc thiếu vắng TDF cùng với sự hiện diện của 2 bản sao gen trên X (như DAX1/DSS, WNT4, RSPO1) định hướng tuyến sinh dục trung tính phát triển thành buồng trứng.\n- Do không có gen TDF nên khẳng định 'Có một cặp gen này' (A) và 'Kìm hãm gen biệt hóa buồng trứng trên X' (B) đều sai hoàn toàn.\n- Ngay cả C và D cũng mang sai sót bản chất vì mô tả như thể người nữ có gen TDF nhưng bị kìm hãm/không hoạt động.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý BẪY:\n- Phương án B ('Kìm hãm gen biệt hóa buồng trứng trên X') chỉ đúng khi nói về chức năng của gen TDF ở NGƯỜI NAM (46,XY) theo Câu 136.\n- Phương án A sai ở cả nam lẫn nữ bình thường (người nam 46,XY cũng chỉ có 1 bản sao gen TDF trên NST Y, không phải 1 cặp).\n- Phương án C và D là phần 'đáp án nhiễu' mà người ra đề YHP ngầm coi là đúng theo giả thuyết cũ về cân bằng gen giới tính, nhưng không còn chính xác theo di truyền phân tử hiện đại.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nCẢNH BÁO LỖI KIẾN THỨC NỀN TRONG ĐỀ GỐC: Câu hỏi giả định 'gen TDF ở người nữ', nhưng người nữ bình thường có karyotype 46,XX (KHÔNG có nhiễm sắc thể Y) nên hoàn toàn KHÔNG CÓ gen TDF (SRY)! Vì vậy về mặt di truyền học chuẩn, cả 4 phương án đều dựa trên tiền đề sai:\n- A sai hoàn toàn (người nữ không hề có cặp gen TDF nào).\n- B sai hoàn toàn (người nữ không có TDF để kìm hãm gen biệt hóa buồng trứng trên X; chính vì không có TDF nên tuyến sinh dục mới phát triển thành buồng trứng).\n- C và D cũng không chính xác về bản chất (vốn là cách diễn giải cũ/nhầm lẫn trong một số tài liệu cũ cho rằng nữ có gen TDF nhưng 'không hoạt động' hoặc 'bị gen ức chế tinh hoàn trên X kìm hãm'). Nếu buộc phải chọn theo mạch ngân hàng YHP (đối chiếu Câu 136), A và B là hai ý sai lộ liễu nhất. Hiệu đính thêm chính tả: 'Nôi dung' -> 'Nội dung'.",
       "is_trap": true,
@@ -12163,7 +12164,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "options": [
         "A. Fucosyl transferase",
         "B. Sphingolipit polysaccarit",
-        "C. N.axetyl.Galactozamin transferase",
+        "C. N-acetyl-galactosamin transferase",
         "D. Galactose transferase"
       ],
       "correct_idx": 0,
@@ -12813,7 +12814,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Thymine, Serotonin, Cytosine"
       ],
       "correct_idx": 0,
-      "ans": "A. Tryptophan, Serotonin, Cytosine (đã hiệu đính đề gốc vốn bị chép dính Uracil/Thymine ở cả 4 phương án)",
+      "ans": "A. Tryptophan, Serotonin, Cytosine",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nAmin bậc 1 có công thức chung R-NH2 (nguyên tử N liên kết trực tiếp với 1 nguyên tử C và 2 nguyên tử H, không phải nhóm amid -CONH2):\n- Tryptophan: là α-amino acid, có nhóm α-NH2 gắn vào Cα (amin bậc 1), ngoài ra có nhóm -NH- trong vòng indol (amin dị vòng bậc 2).\n- Serotonin (5-hydroxytryptamine): hình thành từ sự khử carboxyl của 5-hydroxytryptophan, mang mạch nhánh -CH2-CH2-NH2 (amin bậc 1 mạch hở).\n- Cytosine (4-aminopyrimidin-2(1H)-one): có nhóm -NH2 gắn trực tiếp vào C4 của vòng thơm pyrimidin (amin thơm bậc 1).\nDo đó, bộ 3 chất có cấu tạo nhóm chức amin bậc 1 là Tryptophan, Serotonin và Cytosine.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Phương án A (Tryptophan, Uracil, Cytosine), B (Tryptophan, Serotonin, Uracil), C (Thymine, Serotonin, Uracil), D (Thymine, Serotonin, Cytosine) đều sai vì chứa Uracil (pyrimidine-2,4-dione) hoặc Thymine (5-methylpyrimidine-2,4-dione). Trong dạng tautomeric lactam bền ở pH sinh lý, cả Uracil và Thymine chỉ chứa 2 nhóm amid vòng (-NH-CO-), không có nhóm -NH2.\n- Khi nào chọn được A/B/C/D: Chỉ khi đề hỏi về chất có chứa nguyên tử N dị vòng hoặc đề sửa lỗi in ấn bằng cách thay Uracil/Thymine bằng Serotonin/Tryptophan để tạo thành bộ \"Tryptophan, Serotonin, Cytosine\".\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nLỖI ĐỀ NGHIÊM TRỌNG (do sinh viên chép review nhầm phương án): Xét cấu trúc hóa học chuẩn, nhóm chức amin bậc 1 (-NH2 gắn trực tiếp vào nguyên tử C) chỉ có ở 3 chất: Tryptophan (nhóm α-NH2), Serotonin (nhóm -CH2-CH2-NH2) và Cytosine (nhóm -NH2 gắn ở C4 vòng pyrimidin). Ngược lại, Uracil và Thymine CHỈ có nhóm amid vòng (-NH-CO-), hoàn toàn KHÔNG có nhóm amin bậc 1. Cả 4 phương án A, B, C, D trong file gốc đều chứa Uracil hoặc Thymine nên không có phương án nào đúng hoàn toàn. Hiệu đính phương án đúng: \"Tryptophan, Serotonin, Cytosine\".\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -12900,7 +12901,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Cả hai đều là sp3."
       ],
       "correct_idx": 1,
-      "ans": "B. Pyruvate: sp2, 120°; Succinic: sp3, 109°28'",
+      "ans": "B. Pyruvate: sp2, 120; Succinic: sp3, 109’28’",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n- Phân tử Pyruvate (CH3-C(=O)-COO-): nguyên tử C2 thuộc nhóm chức ceton (-C=O), tạo 3 liên kết σ và 1 liên kết π, không có cặp electron tự do => trạng thái lai hóa sp2, hình học tam giác phẳng với góc liên kết xấp xỉ 120°.\n- Phân tử Acid Succinic (HOOC-CH2-CH2-COOH): nguyên tử C2 thuộc nhóm methylen (-CH2-), tạo 4 liên kết đơn (4 liên kết σ) với C1, C3 và 2 nguyên tử H => trạng thái lai hóa sp3, hình học tứ diện với góc liên kết xấp xỉ 109°28'.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A. Pyruvate: sp3, 109°28'; Succinic: sp2, 120°: sai vì đảo ngược trạng thái lai hóa của hai chất; sẽ đúng nếu hỏi nguyên tử C3 của Pyruvate (nhóm -CH3, sp3) và nguyên tử C1/C4 của Acid Succinic (nhóm -COOH, sp2).\n- C. Cả hai đều là sp2: sai; sẽ đúng nếu đề hỏi nguyên tử C1 của cả hai phân tử (đều thuộc nhóm carboxyl/carboxylat).\n- D. Cả hai đều là sp3: sai; sẽ đúng nếu đề hỏi C3 của Pyruvate và C2/C3 của Acid Succinic.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nChuẩn hóa ký hiệu góc liên kết trong đề gốc: \"109'28'\" sửa chuẩn thành \"109°28'\" và \"120\" thành \"120°\".\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13183,13 +13184,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 692 (Review S1.2 K124 EC • Câu 23). Các nhận định nào sau đây là đúng:\na. Trong xúc tác đồng thể, nồng độ xúc tác tỉ lệ thuận với tốc độ phản ứng\nb. Trong phản ứng thuận nghịch, enzyme xúc tác tăng tốc độ phản ứng thuận\nvà phản ứng nghịch\nc. Khi tăng nhiệt độ lên 10 độ, thì tốc độ phản ứng tăng 2-4 lần\nd. Năng lượng hoạt hóa càng tăng thì tốc độ phản ứng càng tăng",
       "options": [
-        "A. a,b,c",
-        "B. a,c,d",
-        "C. b,c,d",
-        "D. a,b,d"
+        "A. a, b, c",
+        "B. a, c, d",
+        "C. b, c, d",
+        "D. a, b, d"
       ],
       "correct_idx": 0,
-      "ans": "A. a,b,c",
+      "ans": "A. a, b, c",
       "hint": "Gợi ý (Enzym, Năng lượng sinh học & Chuyển hóa): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nXét từng nhận định về động hóa học:\n- a. Đúng: Trong xúc tác đồng thể (chất xúc tác cùng pha với chất phản ứng), tốc độ phản ứng tỉ lệ thuận với nồng độ chất xúc tác.\n- b. Đúng: Enzyme (chất xúc tác sinh học) làm giảm năng lượng hoạt hóa nên làm tăng tốc độ phản ứng thuận và phản ứng nghịch như nhau, giúp phản ứng nhanh đạt trạng thái cân bằng mà không làm chuyển dịch cân bằng.\n- c. Đúng: Theo quy tắc thực nghiệm Van't Hoff, khi tăng nhiệt độ thêm 10°C thì tốc độ phản ứng hóa học thường tăng lên từ 2 đến 4 lần (hệ số nhiệt độ γ = 2–4).\n- d. Sai: Theo phương trình Arrhenius k = A·e^(-Ea/RT), năng lượng hoạt hóa Ea càng lớn (hàng rào năng lượng càng cao) thì số phân tử hoạt động càng ít và tốc độ phản ứng càng GIẢM.\nVậy chọn A (a,b,c).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- B (a,c,d), C (b,c,d), D (a,b,d): đều sai vì chứa nhận định (d). Nhận định (d) chỉ đúng nếu sửa thành \"Năng lượng hoạt hóa càng GIẢM thì tốc độ phản ứng càng tăng\".\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nCâu hỏi chuẩn theo giáo trình Hóa học đại cương ĐHYHN (bài Động hóa học và Xúc tác).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13512,7 +13513,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Không bao giờ làm thay đổi trình tự amino acid"
       ],
       "correct_idx": 0,
-      "ans": "A. Có thể làm dịch khung đọc tạo thành protein",
+      "ans": "A. Có thể làm dịch khung đọc tạo thành protein khác",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐột biến điểm (point mutation) là đột biến chỉ liên quan đến một cặp nucleotid trên DNA, bao gồm 3 dạng: thay thế 1 cặp base, mất 1 cặp base hoặc thêm 1 cặp base. Trong đó, đột biến mất hoặc thêm 1 cặp base trong vùng mã hóa sẽ làm thay đổi toàn bộ bộ ba đọc từ vị trí đột biến trở về sau (đột biến dịch khung đọc – frameshift mutation), dẫn đến thay đổi trình tự amino acid hoặc tạo mã kết thúc sớm.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- B. Làm protein tạo ra mất hoạt tính: sai vì phát biểu mang tính tuyệt đối hóa. Nhiều đột biến điểm là đột biến câm (đồng nghĩa – không làm đổi amino acid nhờ tính thoái hóa của mã di truyền) hoặc đột biến sai nghĩa bảo thủ (đổi sang amino acid tương tự ngoài trung tâm hoạt động), nên protein tạo ra vẫn giữ nguyên hoạt tính bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc đánh số trùng \"Câu 42\" (đây là Câu 42.1) và chỉ nhớ 2 phương án A, B (thiếu C, D). Đáp án A chính xác theo giáo trình Di truyền Y học ĐHYHN.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13526,7 +13527,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "A. Từ sợi mảnh đến hướng cực",
         "B. Từ sợi mảnh đến kì giữa",
         "C. Từ tiếp hợp đến hướng cực",
-        "D. Từ tiếp hợp đến kì giữa (theo lý thuyết thì từ tiếp hợp đến hết kì giữa, câu này cấn nên chắc chắn nhớ đúng 100%)"
+        "D. Từ tiếp hợp đến kì giữa"
       ],
       "correct_idx": 3,
       "ans": "D. Từ tiếp hợp đến kì giữa",
@@ -13616,7 +13617,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Vùng telomere ở hai đầu mút nhiễm sắc thể"
       ],
       "correct_idx": 0,
-      "ans": "A. Gene điều chỉnh, vùng khởi động, vùng vận hành",
+      "ans": "A. Gene điều chỉnh, vùng khởi động (promoter), vùng vận hành (operator)",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo mô hình điều hòa biểu hiện gen (như Operon Lac ở sinh vật nhân sơ và các vùng điều hòa promoter/enhancer/silencer ở nhân thực), **gene điều chỉnh** (regulator gene), **vùng khởi động** (promoter) và **vùng vận hành** (operator) là các vùng không trực tiếp mã hóa trình tự acid amin của protein đích mà kiểm soát tốc độ và cường độ phiên mã. Do đó, đột biến xảy ra tại các vị trí này sẽ làm tăng, giảm hoặc mất khả năng phiên mã, từ đó làm thay đổi **số lượng** protein được tổng hợp.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Đột biến xảy ra trong **vùng mã hóa (gene cấu trúc / các exon)** sẽ làm thay đổi trình tự codon trên mRNA, dẫn đến thay đổi **chất lượng/cấu trúc** (trình tự acid amin, chiều dài, hoạt tính) của chuỗi polypeptide (như đột biến sai nghĩa, vô nghĩa, dịch khung), mặc dù đột biến vô nghĩa hoặc vùng nối intron-exon cũng có thể gián tiếp làm giảm lượng protein ổn định.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép lại duy nhất phương án đúng A, thiếu các phương án nhiễu B, C, D.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13644,7 +13645,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 719 (Review S1.2 K124 EC • Câu 49). Thể cetone được tạo thành nhiều trong bệnh đái tháo đường type 1 do:",
       "options": [
-        "A. Dư thừa nhiều Acetyl-CoA (trong khi thiếu tương đối oxaloacetate)",
+        "A. Dư thừa nhiều Acetyl-CoA",
         "B. Dư thừa nhiều oxaloacetate trong chu trình acid citric",
         "C. Tăng mạnh tổng hợp acid béo từ glucose",
         "D. Tăng mạnh quá trình đường phân ở gan và cơ"
@@ -13667,7 +13668,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Do phá hủy hoàn toàn tế bào β tụy qua cơ chế tự miễn"
       ],
       "correct_idx": 0,
-      "ans": "A. Không cần sử dụng insulin ngoại sinh",
+      "ans": "A. Thường không cần sử dụng insulin ngoại sinh ở giai đoạn sớm",
       "hint": "Gợi ý (Enzym, Năng lượng sinh học & Chuyển hóa): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐái tháo đường (ĐTĐ) type 2 (trước đây gọi là ĐTĐ không phụ thuộc insulin - NIDDM) có cơ chế bệnh sinh chủ yếu là **kháng insulin** ở mô đích kèm giảm tiết insulin tương đối. Do tuyến tụy vẫn còn khả năng sản xuất insulin nội sinh, đa số bệnh nhân ĐTĐ type 2 (đặc biệt ở giai đoạn đầu và trung gian) **không cần sử dụng insulin ngoại sinh** để duy trì sự sống mà kiểm soát đường huyết bằng chế độ ăn, luyện tập và thuốc hạ đường huyết đường uống.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Lưu ý lâm sàng: Bệnh nhân ĐTĐ type 2 *vẫn có thể* cần dùng insulin ngoại sinh ở giai đoạn muộn khi tế bào β tụy suy kiệt, hoặc trong tình huống cấp tính (nhiễm khuẩn nặng, phẫu thuật, thai kỳ). Tuy nhiên, trong câu hỏi trắc nghiệm Hóa sinh cơ bản so sánh type 1 và type 2, 'thường không cần sử dụng insulin ngoại sinh' là đặc trưng kinh điển của ĐTĐ type 2 (còn ĐTĐ type 1 bắt buộc phải dùng insulin ngoại sinh suốt đời).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép phương án A và để trống B (thiếu C, D).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13697,11 +13698,11 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "options": [
         "A. 4-3-2-1",
         "B. 2-1-3-4",
-        "C. 1-2-3-4 (ứng với trình tự logic chuẩn: R sống → S sống → S chết nhiệt → hỗn hợp R sống + S chết nhiệt)",
+        "C. 1-2-3-4",
         "D. 2-3-4-1"
       ],
       "correct_idx": 2,
-      "ans": "C. 1-2-3-4 (trình tự chuẩn sau khi hiệu đính thứ tự ý 3 và ý 4 bị đảo trong bản chép gốc: 1-2-4-3 ở bản gốc)",
+      "ans": "C. 1-2-3-4",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrình tự 4 bước thí nghiệm biến nạp (chuyển thể) của Griffith (1928) trên vi khuẩn phế cầu *Streptococcus pneumoniae* ở chuột:\n1) Tiêm chủng R sống (không vỏ, không độc) -> chuột sống (bước 1).\n2) Tiêm chủng S sống (có vỏ polysaccharide, có độc lực) -> chuột nhiễm khuẩn và chết (bước 2).\n3) Tiêm chủng S đã bị giết bởi nhiệt -> chuột không bị nhiễm khuẩn, vẫn sống (bước 4 trong đề gốc) -> chứng minh vi khuẩn S chết không tự gây bệnh.\n4) Tiêm hỗn hợp chủng R sống + chủng S bị giết bởi nhiệt -> một số chuột chết, và phân lập được vi khuẩn S sống trong máu chuột chết (bước 3 trong đề gốc) -> chứng minh có 'nhân tố chuyển thể' từ chủng S chết đã biến đổi chủng R sống thành chủng S có độc lực.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A (4-3-2-1), B (2-1-3-4), D (2-3-4-1): Đều sai trình tự logic chứng minh khoa học của Griffith (đưa thí nghiệm kết hợp lên trước các lô đối chứng đơn lẻ).\n- C (1-2-3-4): Chỉ đúng nếu nội dung ý 3 và ý 4 được đổi chỗ cho nhau để bước đối chứng S chết nhiệt đứng thứ 3 và bước trộn hỗn hợp R sống + S chết nhiệt đứng cuối cùng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nPHÁT HIỆN LỖI CHÉP ĐỀ GỐC: Trong phần mô tả các bước, bước (3) là tiêm hỗn hợp R sống + S chết nhiệt (chuột chết) còn bước (4) là tiêm riêng S chết nhiệt (chuột sống). Theo đúng trình tự logic kinh điển của thí nghiệm Frederick Griffith (1928), bước đối chứng tiêm riêng chủng S chết nhiệt (4) phải được thực hiện TRƯỚC bước trộn R sống + S chết nhiệt (3) để loại trừ khả năng chủng S chết nhiệt tự gây chết chuột. Do đó trình tự đúng là **1-2-4-3** (hoặc 2-1-4-3). Trong 4 đáp án đề gốc chép lại không có 1-2-4-3 mà chỉ có C (1-2-3-4) do người chép review bị đảo vị trí số 3 và số 4.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -13754,7 +13755,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Giảm cả bilirubin tự do và bilirubin liên hợp trong máu"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng bilirubin tự do máu và urobilinogen niệu",
+      "ans": "A. Tăng bilirubin tự do máu và tăng urobilinogen niệu",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong **vàng da trước gan** (điển hình là vàng da tan máu), hồng cầu bị phá hủy ồ ạt giải phóng nhiều hemoglobin -> tăng tạo **bilirubin tự do (gián tiếp)** vượt quá khả năng liên hợp của gan nên **bilirubin tự do máu tăng cao**.\nĐồng thời, gan tăng cường liên hợp và bài tiết lượng lớn bilirubin liên hợp xuống ruột -> vi khuẩn đường ruột chuyển hóa tạo nhiều urobilinogen và stercobilinogen -> lượng urobilinogen tái hấp thu vào máu và thải qua thận tăng lên, làm **tăng urobilinogen niệu** (và phân sẫm màu do tăng stercobilin).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Vàng da **tại gan** (viêm gan, xơ gan): tăng cả bilirubin tự do và bilirubin liên hợp trong máu, có sắc tố mật (bilirubin liên hợp) và muối mật trong nước tiểu.\n- Vàng da **sau gan** (tắc mật): tăng chủ yếu bilirubin liên hợp trong máu, có bilirubin liên hợp niệu, **giảm hoặc mất urobilinogen niệu** và phân bạc màu (giảm stercobilin).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép phương án đúng A, thiếu các phương án nhiễu B, C, D. (Câu này trùng nội dung với Câu 79).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13892,7 +13893,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Không cần sử dụng dung dịch đệm khi tiến hành điện di protein"
       ],
       "correct_idx": 0,
-      "ans": "A. Chọn hệ đệm 3 < pH < 10 khi điện di protein",
+      "ans": "A. Chọn hệ đệm có 3 < pH < 10 khi điện di protein",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nProtein là chất điện ly lưỡng tính, điện tích của nó phụ thuộc vào pH môi trường so với điểm đẳng điện (pHi). Khi tiến hành **điện di protein**, cần chọn dung dịch hệ đệm có pH nằm trong khoảng sinh lý/an toàn **3 < pH < 10** vì:\n- Tránh môi trường quá acid (pH < 3) hoặc quá kiềm (pH > 10) vốn dễ gây **biến tính, kết tủa hoặc thủy phân** protein.\n- Duy trì độ pH ổn định sao cho các protein trong hỗn hợp mang điện tích khác nhau (thường dùng đệm pH 8,6 cho điện di protein huyết thanh để hầu hết protein mang điện tích âm và chạy về cực dương với tốc độ khác nhau) -> **Chọn A**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Các phương án nhiễu thường là: chọn pH = pHi (sai, khi đó protein trung hòa điện, đứng yên và dễ kết tủa), hoặc chọn pH < 3 / pH > 10 (gây biến tính protein).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép duy nhất phương án đúng A, thiếu các phương án nhiễu B, C, D.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13909,7 +13910,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Amylopectin và glycogen"
       ],
       "correct_idx": 2,
-      "ans": "C. Amylose và cellulose (đã bổ sung phương án chuẩn vì A và B trong đề gốc đều dính polysaccharide mạch nhánh)",
+      "ans": "C. Amylose và cellulose",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Hóa sinh ĐHYHN (Hóa học Glucid), phân loại polysaccharide theo cấu trúc mạch:\n- **Mạch thẳng (không phân nhánh)**: **Amylose** (các gốc α-D-glucose nối nhau bằng liên kết α-1,4-glycosid) và **Cellulose** (các gốc β-D-glucose nối nhau bằng liên kết β-1,4-glycosid).\n- **Mạch phân nhánh**: **Amylopectin** (cứ khoảng 24–30 gốc glucose có 1 nhánh α-1,6-glycosid) và **Glycogen** (phân nhánh dày hơn, cứ 8–12 gốc glucose có 1 nhánh α-1,6-glycosid).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A sai vì chứa **Amylopectin** (mạch phân nhánh).\n- B sai vì chứa **Glycogen** (mạch phân nhánh).\n- Cả hai chỉ đúng nếu đề hỏi 'Những polysaccharide nào sau đây là homopolysaccharide (polysaccharide thuần) cấu tạo từ glucose?' hoặc loại bỏ Amylopectin/Glycogen ra khỏi danh sách mạch thẳng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nPHÁT HIỆN LỖI CHÉP THIẾU PHƯƠNG ÁN ĐÚNG TRONG ĐỀ GỐC: Cả hai phương án được chép trong file (A: Amylose, cellulose, amylopectin và B: Amylose, glycogen, cellulose — chữ 'glycongen' bị sai chính tả) ĐỀU SAI vì **Amylopectin** (ở A) và **Glycogen** (ở B) đều là polysaccharide **mạch phân nhánh**. Đề thi gốc chắc chắn có phương án đúng (C hoặc D) chỉ chứa các polysaccharide mạch thẳng là **Amylose và Cellulose** (có thể kèm Chitin/Inulin).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -13928,7 +13929,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Hồng cầu không có enzyme hexokinase"
       ],
       "correct_idx": 1,
-      "ans": "B. Hồng cầu không có enzyme ty thể",
+      "ans": "B. Hồng cầu không có ty thể (không có enzyme ty thể)",
       "hint": "Gợi ý (Sinh học Tế bào & Vận chuyển qua Màng): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHồng cầu trưởng thành ở người bị mất nhân và mất toàn bộ các bào quan, đặc biệt là **không có ty thể** (nên không có các enzyme của chu trình acid citric và chuỗi hô hấp tế bào). Vì vậy, dù hồng cầu là tế bào vận chuyển rất nhiều O2, quá trình thoái hóa glucose ở hồng cầu bắt buộc phải dừng ở con đường đường phân yếm khí tạo **lactate** (giúp tái tạo NAD+ từ NADH nhờ enzyme lactate dehydrogenase để duy trì phản ứng đường phân tạo ATP) -> **Chọn B**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A sai: Nhu cầu năng lượng ít hay nhiều không quyết định sản phẩm cuối là lactate hay CO2 + H2O.\n- C sai: Hồng cầu hoạt động trong lòng mạch giàu O2 (điều kiện ái khí), không phải điều kiện yếm khí; nguyên nhân là do *không có ty thể* để sử dụng O2 cho hô hấp tế bào.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chép được 3 phương án A, B, C (thiếu D).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -13996,7 +13997,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Chỉ có ý 2"
       ],
       "correct_idx": 0,
-      "ans": "A. Ý đúng: 3 và 4 (kèm ý 1 trong giới hạn nhiệt độ tối ưu); ý 2 chắc chắn SAI",
+      "ans": "A. 1, 3 và 4 (ý 2 chắc chắn sai)",
       "hint": "Gợi ý (Enzym, Năng lượng sinh học & Chuyển hóa): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhản ứng đồng phân hóa: G1P ⇌ G6P (xúc tác bởi enzyme **phosphoglucomutase**).\nXét từng yếu tố theo động học hóa học và động học enzyme:\n- **Ý (3) Tăng nồng độ của G1P -> ĐÚNG**: Tăng nồng độ cơ chất làm tăng tốc độ phản ứng thuận và theo nguyên lý chuyển dịch cân bằng Le Chatelier, cân bằng chuyển dịch sang phải tạo nhiều G6P hơn.\n- **Ý (4) Tăng nồng độ enzyme phosphoglucomutase -> ĐÚNG**: Tăng nồng độ xúc tác làm tăng tỷ lệ thuận tốc độ phản ứng (rút ngắn thời gian đạt cân bằng, tạo G6P nhanh hơn).\n- **Ý (1) Làm tăng nhiệt độ -> ĐÚNG CÓ ĐIỀU KIỆN**: Trong khoảng nhiệt độ sinh lý dưới nhiệt độ tối ưu (t_opt), tăng nhiệt độ làm tăng tốc độ phản ứng (quy tắc Van't Hoff); tuy nhiên nếu tăng vượt quá t_opt sẽ làm biến tính enzyme và giảm tốc độ.\nDo đó, tùy tổ hợp đáp án trong đề thi gốc, tổ hợp đúng sẽ là **1+3+4** (nếu hỏi tăng tốc độ phản ứng) hoặc **3+4** (nếu loại trừ ý 1 do không ghi giới hạn nhiệt độ tối ưu).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- **Ý (2) Tăng năng lượng hoạt hóa (Ea) của phản ứng -> CHẮC CHẮN SAI**: Theo phương trình Arrhenius (k = A·e^(-Ea/RT)), năng lượng hoạt hóa Ea càng lớn thì tốc độ phản ứng càng **giảm**. Muốn tăng tốc độ phản ứng phải *giảm* năng lượng hoạt hóa (đây chính là vai trò của enzyme).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chép thiếu các phương án tổ hợp (A, B, C, D) và câu dẫn bị cụt ('Từ G1P -> G6P Làm thế nào để G6P sử dụng', thực chất hỏi các yếu tố làm tăng tốc độ/lượng G6P tạo thành từ phản ứng thuận nghịch Glucose-1-phosphate ⇌ Glucose-6-phosphate xúc tác bởi enzyme phosphoglucomutase - đề viết nhầm là 'glucophophatmutase').\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -14013,7 +14014,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Để tách điện di hai protein cần chọn pH đệm bằng đúng pHi của cả hai protein"
       ],
       "correct_idx": 0,
-      "ans": "A. pH > pHi → chạy về cực dương; pH < pHi → chạy về cực âm; đệm tốt khi pH = pKa ± 1; chọn pH nằm giữa các pHi để tách điện di",
+      "ans": "A. Ở pH > pHi phân tử tích điện âm và chạy về cực dương (+); hệ đệm tốt nhất khi pH trong khoảng pKa ± 1",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n1) **Dạng A (Chiều di chuyển khi điện di ở pH cho trước)**:\n- Nếu **pH > pHi**: môi trường kiềm hơn pHi -> acid amin/protein nhường H+, tích điện **âm (-)** -> di chuyển về **cực dương (anode)**.\n- Nếu **pH < pHi**: môi trường acid hơn pHi -> acid amin/protein nhận H+, tích điện **dương (+)** -> di chuyển về **cực âm (cathode)**.\n- Nếu **pH = pHi**: trung hòa điện (ion lưỡng cực) -> **đứng yên** tại vạch xuất phát.\n2) **Dạng B (Chọn hệ đệm cho phản ứng)**:\n- Một hệ đệm acid yếu/bazơ liên hợp có đệm năng tối ưu trong khoảng **pH = pKa ± 1** (ví dụ: đệm acetate có pKa = 4,76 đệm tốt trong khoảng pH 3,76–5,76; đệm phosphate pKa2 = 7,21 đệm tốt trong khoảng pH 6,21–8,21).\n3) **Dạng C (Chọn hệ đệm điện di tách hỗn hợp 2–3 chất)**:\n- Để tách hỗn hợp hai chất có pHi1 < pHi2, chọn hệ đệm có **pHi1 < pH < pHi2** (và nằm trong khoảng an toàn 3 < pH < 10 đối với protein) sao cho chất 1 tích điện âm (chạy về cực dương) và chất 2 tích điện dương (chạy về cực âm).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Lỗi sai phổ biến nhất của sinh viên là nhớ ngược dấu điện tích: nhầm pH > pHi là tích điện dương. Mẹo nhớ: môi trường **kiềm (nhiều OH-, pH > pHi)** làm phân tử mang điện **âm (-)**, mà trái dấu thì hút nhau nên chạy về **cực dương (+)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ ghi lại khung câu hỏi mẫu dạng tổng quát ('pH=...', 'pHi=...') không có số liệu cụ thể (người review ghi chú dạng này lặp lại 3–4 câu trong đề thi). Dưới đây là bộ nguyên tắc chuẩn để giải chính xác 100% mọi biến thể của dạng bài này.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -14064,7 +14065,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Thiếu hụt enzyme ty thể phân giải acid béo chuỗi ngắn"
       ],
       "correct_idx": 2,
-      "ans": "C. Ứ đọng các acid béo chuỗi rất dài (VLCFA - Very Long Chain Fatty Acids) do khiếm khuyết peroxisome",
+      "ans": "C. Ứ đọng các acid béo chuỗi rất dài (VLCFA) do khiếm khuyết peroxisome",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\n**Hội chứng Zellweger** (hội chứng não–gan–thận) là bệnh lý di truyền lặn trên NST thường do đột biến các gen *PEX*, gây rối loạn quá trình sinh tổng hợp **peroxisome** (tế bào thiếu peroxisome chức năng).\nBình thường, peroxisome đảm nhiệm quá trình **β-oxy hóa các acid béo chuỗi rất dài (VLCFA, ≥ 22 carbon)** để cắt ngắn chúng trước khi đưa vào ty thể, đồng thời tổng hợp plasmalogen và acid mật. Khi peroxisome bị khiếm khuyết, cơ thể không thoái hóa được VLCFA dẫn đến **ứ đọng acid béo chuỗi rất dài trong máu và các mô** (não, gan, thận).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- A (acid béo không thiết yếu) và B (acid béo thiết yếu): Đều sai vì hội chứng Zellweger không phân loại đặc hiệu theo tính thiết yếu (linoleic/linolenic) mà đặc trưng bởi độ dài mạch carbon (**acid béo chuỗi rất dài - VLCFA** như C24:0, C26:0).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nPHÁT HIỆN LỖI CHÉP THIẾU PHƯƠNG ÁN ĐÚNG TRONG ĐỀ GỐC: Đề chỉ chép A (acid béo không thiết yếu) và B (acid béo thiết yếu) — CẢ HAI ĐỀU SAI. Đề thi gốc chắc chắn có phương án C hoặc D là **'Ứ đọng các acid béo chuỗi rất dài (VLCFA)'** (do rối loạn chức năng peroxisome).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -14083,7 +14084,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Dạng tetrame (n = 4)"
       ],
       "correct_idx": 1,
-      "ans": "B. Dạng dime (nhị hợp, độ tụ n ≈ 2)",
+      "ans": "B. Dạng dime / nhị hợp (độ tụ n ≈ 2)",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTa có các dữ kiện:\n- Khối lượng chất tan (acid benzoic, C6H5COOH, M = 122 g/mol): m_ct = 0,244 g -> n = 0,244 / 122 = 0,002 mol.\n- Khối lượng dung môi (benzene): m_dm = 20 g = 0,020 kg.\n- Nồng độ molan lý thuyết: C_m = 0,002 / 0,020 = 0,1 mol/kg.\n- Độ hạ nhiệt độ đông đặc lý thuyết (nếu không tụ hợp): Δt_lt = K_đ × C_m = 4,9 × 0,1 = 0,49°C.\n- Độ hạ nhiệt độ đông đặc thực tế: Δt_tt = T_f0 − T_f = 5,478 − 5,232 = 0,246°C.\n- Độ tụ hợp phân tử (số phân tử liên hợp thành 1 hạt): n = Δt_lt / Δt_tt = 0,49 / 0,246 ≈ 1,992 ≈ **2** (tương đương khối lượng mol biểu kiến M_tt = 243,01 g/mol ≈ 2 × 122).\nVậy trong dung môi không phân cực benzene, acid benzoic tồn tại ở **dạng dime (nhị hợp)** nhờ liên kết hydro liên phân tử giữa 2 nhóm -COOH.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Hệ số Van't Hoff i = Δt_tt / Δt_lt ≈ 0,502 ≈ 1/2 (nhiều sinh viên tính ra i = 0,5 rồi nhầm với độ tụ hợp). Cần nhớ: khi chất tan **tụ hợp** thì số hạt giảm nên i < 1 và độ tụ hợp n = 1/i ≈ 2.\n- Nếu câu hỏi cho các đáp án 2, 4, 6, 8 (hoặc monome, dime, trime, tetrame) thì chọn **2 (dime)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc đầy đủ dữ kiện tính toán, chỉ thiếu 4 phương án trắc nghiệm (tương tự Câu 29 ở phần 1 với khối lượng 0,245g). Thực hiện tính toán chính xác theo công thức nghiệm lạnh (định luật Raoult II).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -14117,7 +14118,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Vận chuyển trực tiếp nhờ albumin bào tương"
       ],
       "correct_idx": 0,
-      "ans": "A. Hệ thống vận chuyển tricarboxylate và carnitine",
+      "ans": "A. Hệ thống vận chuyển tricarboxylate (citrate) và carnitine",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nMàng trong ty thể không thấm trực tiếp đối với Acetyl-CoA. Để đưa Acetyl-CoA (tạo ra từ pyruvate hoặc acid amin trong ty thể) ra bào tương phục vụ quá trình tổng hợp acid béo, tế bào sử dụng hai cơ chế theo giáo trình Hóa sinh ĐHYHN:\n1) **Hệ thống vận chuyển tricarboxylate (con thoi citrate)** — con đường chính: Acetyl-CoA ngưng tụ với oxaloacetate tạo citrate, citrate qua màng trong ty thể nhờ chất mang tricarboxylate ra bào tương, rồi được enzyme ATP-citrate lyase phân cắt lại thành Acetyl-CoA và oxaloacetate.\n2) **Hệ thống vận chuyển carnitine** — con đường phụ: Acetyl-CoA chuyển thành acetyl-carnitine để qua màng trong ty thể ra bào tương rồi tái tạo Acetyl-CoA -> **Chọn A**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Nếu đề hỏi vận chuyển **acid béo (acyl-CoA chuỗi dài) từ bào tương VÀO ty thể** để β-oxy hóa thì chỉ sử dụng **hệ thống vận chuyển carnitine** (không có hệ tricarboxylate).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép duy nhất phương án đúng A, thiếu các phương án nhiễu B, C, D. Lưu ý: vận chuyển Acetyl-CoA từ trong ty thể ra bào tương (để tổng hợp acid béo và cholesterol).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -14134,7 +14135,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. SER là nơi chứa phần lớn DNA nhiễm sắc thể của tế bào"
       ],
       "correct_idx": 0,
-      "ans": "A. SER có rất nhiều ở tế bào tuyến bã, tế bào xốp... nơi sự tổng hợp thành phần lipid mạnh mẽ",
+      "ans": "A. SER có rất nhiều ở tế bào tuyến bã, tế bào vỏ thượng thận/tế bào xốp... nơi sự tổng hợp lipid diễn ra mạnh mẽ",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTheo giáo trình Sinh học tế bào ĐHYHN, **lưới nội chất trơn (SER)** không gắn ribosome trên bề mặt, có chức năng chính là **tổng hợp lipid** (phospholipid, cholesterol, hormon steroid), khử độc (ở tế bào gan) và dự trữ ion Ca2+ (ở tế bào cơ).\nVì vậy, SER phát triển rất mạnh ở các tế bào chuyên tổng hợp lipid và steroid như **tế bào tuyến bã, tế bào xốp (lớp bó vỏ thượng thận), tế bào Leydig tinh hoàn, tế bào hoàng thể buồng trứng** -> **Chọn A**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Các phương án nhiễu thường đánh tráo chức năng với **lưới nội chất hạt (RER)**: RER mới phát triển mạnh ở các tế bào tổng hợp và chế tiết nhiều **protein** (như tế bào tuyến tụy ngoại tiết, tương bào sản xuất kháng thể).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nĐề gốc chỉ chép duy nhất phương án đúng A, thiếu các phương án nhiễu B, C, D. Thuật ngữ: SER = Smooth Endoplasmic Reticulum (Lưới nội chất trơn).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc."
     },
@@ -14219,7 +14220,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. (3) và (4)"
       ],
       "correct_idx": 0,
-      "ans": "A. Cả (1) và (2) đều ĐÚNG (Atropin không phải thuốc trừ sâu — đó là Nicotin; Quinine dùng dạng muối sulfate/hydrochloride)",
+      "ans": "A. (1) và (2)",
       "hint": "Gợi ý (Hóa học Đại cương & Nhiệt động học): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nPhân tích từng phát biểu theo giáo trình Hóa học ĐHYHN:\n- **A ĐÚNG**: Ethanol (C2H5OH) khi dùng với lượng nhỏ/vừa phải có tác dụng kích thích tiêu hóa, kích thích thần kinh; trong y dược được dùng rộng rãi làm **chất sát trùng** (cồn 70°) và **dung môi** pha chế thuốc (cồn thuốc).\n- **B ĐÚNG**: **Vitamin E** (α-tocopherol) và các polyphenol (catechin/EGCG) trong **trà xanh** đều có cấu trúc chứa nhóm -OH phenol, có khả năng bắt giữ gốc tự do, bảo vệ màng tế bào nên có tác dụng **chống oxy hóa** mạnh.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- **C SAI**: **Nicotin** mới là alkaloid từng được dùng làm thuốc trừ sâu; còn **Atropin** là thuốc hủy phó giao cảm (chống co thắt cơ trơn, giãn đồng tử, giảm tiết dịch, giải độc ngộ độc phospho hữu cơ).\n- **D SAI**: **Quinine** dùng làm thuốc điều trị sốt rét ở dạng muối **sulfate** hoặc **hydrochloride/dihydrochloride**, KHÔNG dùng dạng muối nitrate.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nPHÁT HIỆN ĐỀ GỐC CÓ 2 PHÁT BIỂU ĐÚNG: Cả A và B đều là kiến thức chính xác theo giáo trình Hóa học ĐHYHN (chương Alcol – Phenol và Hợp chất thiên nhiên). Nhiều khả năng đề thi gốc là dạng câu hỏi chọn tổ hợp (tương tự Câu 26: A. 1+2) hoặc người chép review ghép nhầm 2 phát biểu đúng vào cùng một câu chọn 1 đáp án.\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -14255,7 +14256,7 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "D. Hệ thống vận chuyển chylomicron"
       ],
       "correct_idx": 0,
-      "ans": "A. Hệ thống vận chuyển tricarboxylate và carnitine (sau khi đính chính đề gốc là vận chuyển Acetyl-CoA từ ty thể ra bào tương)",
+      "ans": "A. Hệ thống vận chuyển tricarboxylate (citrate) và carnitine",
       "hint": "Gợi ý (Di truyền Phân tử & Biểu hiện Gen): Đối chiếu kiến thức chuẩn Hóa học / Hóa sinh / Sinh học tế bào & Di truyền ĐHYHN.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong chuyển hóa lipid:\n- Quá trình **tổng hợp acid béo** diễn ra ở bào tương, sử dụng nguồn nguyên liệu **Acetyl-CoA** sinh ra trong ty thể. Để vận chuyển Acetyl-CoA từ ty thể ra bào tương, tế bào dùng **hệ thống vận chuyển tricarboxylate (citrate)** là chủ yếu và **hệ thống carnitine** là phụ.\n- Do đó, đối chiếu với phương án A duy nhất được chép lại và Câu 76 ngay phía trên, câu thi gốc chắc chắn hỏi về vận chuyển **Acetyl-CoA** từ ty thể ra bào tương -> **Chọn A**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & LƯU Ý LÂM SÀNG:\n- Nếu đề thi thực sự hỏi về **vận chuyển acid béo (acyl-CoA mạch dài) từ bào tương vào ty thể** thì đáp án đúng phải là **hệ thống vận chuyển carnitine** (gồm enzyme CPT-I, carnitine-acylcarnitine translocase và CPT-II), KHÔNG có hệ thống tricarboxylate.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (K124 EC):\nPHÁT HIỆN LỖI CHÉP ĐỀ GỐC: Câu dẫn chép nhầm 'Vận chuyển acid béo từ ti thể ra bào tương' — đây là câu bị ghi sai đối tượng vận chuyển! Thực chất:\n1) Vận chuyển **Acetyl-CoA** từ ty thể ra bào tương (để tổng hợp acid béo, giống Câu 76) cần **hệ thống vận chuyển tricarboxylate (citrate) và carnitine**.\n2) Vận chuyển **acid béo (acyl-CoA chuỗi dài)** theo chiều ngược lại — **từ bào tương VÀO ty thể** (để β-oxy hóa) — chỉ cần **hệ thống vận chuyển carnitine** (không dùng hệ tricarboxylate).\nGhi chú tài liệu gốc: Không có đáp án chốt sẵn trong file gốc.",
       "is_trap": true,
@@ -16242,13 +16243,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 859 (Review S1.2 K120 37HMU • Câu 27). Urê được tổng hợp chủ yếu ở gan từ NH₃ và đào thải phần lớn qua thận. Trên lâm sàng, xét nghiệm định lượng nồng độ urê huyết tương được dùng chủ yếu nhất để đánh giá điều gì?",
       "options": [
-        "A. Chức năng lọc và đào thải của thận (đồng thời phản ánh một phần chức năng gan và mức độ dị hóa protein)",
+        "A. Chức năng lọc và đào thải của thận",
         "B. Đánh giá trực tiếp tình trạng tổng hợp acid béo ở mô mỡ",
         "C. Chẩn đoán đặc hiệu tình trạng thiếu máu thiếu sắt",
         "D. Đánh giá chức năng ngoại tiết của tuyến tụy"
       ],
       "correct_idx": 0,
-      "ans": "A. Chức năng lọc và đào thải của thận (đồng thời phản ánh một phần chức năng gan và mức độ dị hóa protein)",
+      "ans": "A. Chức năng lọc và đào thải của thận",
       "hint": "Gợi ý: Urê là sản phẩm thoái hóa cuối cùng chủ yếu của protein và acid amin ở người, được gan tổng hợp qua chu trình urê và thải trừ >90% qua lọc cầu thận.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nUrê là sản phẩm thoái hóa cuối cùng chủ yếu của protein và acid amin ở người, được gan tổng hợp qua chu trình urê và thải trừ >90% qua lọc cầu thận. Do đó, xét nghiệm định lượng urê máu tăng cao chủ yếu phản ánh suy giảm chức năng lọc của thận (suy thận trước thận, tại thận hoặc sau thận), ngoài ra cũng chịu ảnh hưởng bởi tốc độ dị hóa protein (ăn nhiều đạm, xuất huyết tiêu hóa) và giảm trong suy gan nặng.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai vì tổng hợp acid béo không tạo urê. C sai vì thiếu máu thiếu sắt được chẩn đoán qua công thức máu, sắt huyết thanh và ferritin. D sai vì chức năng tụy ngoại tiết đánh giá qua amylase và lipase.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ câu hỏi và 4 phương án A–D từ câu 27 K120 ('Ure được chuyển hóa ở gan và thải ở thận. xét nghiệm ure giúp xác định gì (chức năng thận, chức năng gan, chuyển hóa aa, còn lại 1 đáp án ko nhớ)').",
       "is_trap": false,
@@ -16584,13 +16585,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 877 (Review S1.2 K120 37HMU • Câu 45). Thể ceton được tổng hợp tăng mạnh tại ty thể tế bào gan trong điều kiện chuyển hóa nào sau đây?",
       "options": [
-        "A. Khi thoái hóa acid béo tạo quá nhiều acetyl-CoA vượt quá khả năng đi vào chu trình acid citric (thường do thiếu oxaloacetat)",
+        "A. Khi thoái hóa acid béo tạo quá nhiều acetyl-CoA vượt quá khả năng đi vào chu trình acid citric",
         "B. Khi cơ thể sử dụng quá nhiều glucose làm nguyên liệu năng lượng chính",
         "C. Khi pyruvat dư thừa được chuyển hết thành lactat ở cơ vân",
         "D. Khi quá trình tổng hợp acid béo trong bào tương diễn ra với tốc độ tối đa"
       ],
       "correct_idx": 0,
-      "ans": "A. Khi thoái hóa acid béo tạo quá nhiều acetyl-CoA vượt quá khả năng đi vào chu trình acid citric (thường do thiếu oxaloacetat)",
+      "ans": "A. Khi thoái hóa acid béo tạo quá nhiều acetyl-CoA vượt quá khả năng đi vào chu trình acid citric",
       "hint": "Gợi ý: Trong tình trạng nhịn đói kéo dài hoặc đái tháo đường typ 1 thiếu insulin, cơ thể tăng cường huy động và β-oxy hóa acid béo tại gan tạo ra một lượng lớn acetyl-CoA.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTrong tình trạng nhịn đói kéo dài hoặc đái tháo đường typ 1 thiếu insulin, cơ thể tăng cường huy động và β-oxy hóa acid béo tại gan tạo ra một lượng lớn acetyl-CoA. Đồng thời, oxaloacetat bị rút đi cho quá trình tân tạo đường nên không đủ để ngưng tụ với acetyl-CoA đi vào chu trình acid citric. Lượng acetyl-CoA dư thừa sẽ chuyển hướng sang con đường tổng hợp thể ceton ở ty thể tế bào gan.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB và D sai vì khi sử dụng nhiều glucose và tổng hợp acid béo mạnh (sau ăn, insulin cao), quá trình β-oxy hóa và tạo thể ceton bị ức chế. C sai vì pyruvat chuyển thành lactat là đường phân yếm khí ở cơ, không liên quan đến tạo thể ceton.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nPhục dựng đầy đủ 4 phương án A–D từ câu 45 K120 ('thể ceton được tạo ra khi nào: A. khi tổng hợp quá nhiều acetyl coA, B. khi sử dụng quá nhiều glucose, C. gì đó liên pyruvate').",
       "is_trap": false,
@@ -20517,13 +20518,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Hóa học Đại cương & Nhiệt động học",
       "q": "Câu 1084 (Review S1.2 Đợt 2 K123 GMSC • Câu 11). Nguyên nhân nào sau đây trực tiếp dẫn đến tình trạng thiếu vitamin A?",
       "options": [
-        "A. Suy dinh dưỡng (thiếu cung cấp vitamin A và giảm tổng hợp protein vận chuyển RBP)",
+        "A. Suy dinh dưỡng",
         "B. Thiếu vitamin D làm mất khả năng tổng hợp vitamin A",
         "C. Chế độ ăn giàu chất béo làm giảm hấp thu vitamin A",
         "D. Giảm thị lực và khô giác mạc"
       ],
       "correct_idx": 0,
-      "ans": "A. Suy dinh dưỡng (thiếu cung cấp vitamin A và giảm tổng hợp protein vận chuyển RBP)",
+      "ans": "A. Suy dinh dưỡng",
       "hint": "Gợi ý: Suy dinh dưỡng (đặc biệt suy dinh dưỡng protein–năng lượng) là nguyên nhân hàng đầu gây thiếu vitamin A: vừa do khẩu phần ăn nghèo vitamin A/β-caroten, vừa do thiếu protein làm gan giảm tổng hợp RBP (retinol-binding…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nSuy dinh dưỡng (đặc biệt suy dinh dưỡng protein–năng lượng) là nguyên nhân hàng đầu gây thiếu vitamin A: vừa do khẩu phần ăn nghèo vitamin A/β-caroten, vừa do thiếu protein làm gan giảm tổng hợp RBP (retinol-binding protein) nên không huy động và vận chuyển được vitamin A dự trữ từ gan đến các mô đích.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai: Vitamin D và vitamin A đều là vitamin tan trong dầu nhưng có con đường chuyển hóa độc lập; thiếu vitamin D gây còi xương/loãng xương, không trực tiếp gây thiếu vitamin A.\nC sai: Vitamin A là vitamin tan trong dầu nên cần chất béo và muối mật để tạo hạt mixen và hấp thu qua niêm mạc ruột non; chế độ ăn thiếu chất béo hoặc hội chứng kém hấp thu mỡ mới gây thiếu vitamin A.\nD sai: Giảm thị lực (quáng gà) và khô giác mạc (xerophthalmia) là HẬU QUẢ / triệu chứng lâm sàng của thiếu vitamin A, không phải nguyên nhân gây thiếu vitamin A.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (Giữ nguyên):\nChuẩn hóa đề hỏi nguyên nhân trực tiếp gây thiếu vitamin A; hiệu đính phương án C (chuyển 'Bệnh sốt rét, ký sinh trùng' dễ gây tranh cãi chồng lấn với A thành 'Chế độ ăn giàu chất béo') và sửa lỗi chính tả ở D ('Giarm thị lực' → 'Giảm thị lực và khô giác mạc') để A là đáp án đúng duy nhất.",
       "is_trap": false,
@@ -20596,10 +20597,10 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
         "A. Nồng độ insulin trong máu luôn bình thường hoặc tăng cao",
         "B. Không bao giờ xuất hiện thể ceton trong nước tiểu",
         "C. Không phụ thuộc vào insulin ngoại sinh",
-        "D. Phụ thuộc vào insulin ngoại sinh (do thiếu hụt insulin tuyệt đối)"
+        "D. Phụ thuộc vào insulin ngoại sinh"
       ],
       "correct_idx": 3,
-      "ans": "D. Phụ thuộc vào insulin ngoại sinh (do thiếu hụt insulin tuyệt đối)",
+      "ans": "D. Phụ thuộc vào insulin ngoại sinh",
       "hint": "Gợi ý: Đái tháo đường type 1 xảy ra do cơ chế tự miễn phá hủy tế bào β của đảo tụy, dẫn đến thiếu hụt insulin tuyệt đối.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nĐái tháo đường type 1 xảy ra do cơ chế tự miễn phá hủy tế bào β của đảo tụy, dẫn đến thiếu hụt insulin tuyệt đối. Vì vậy, người bệnh bắt buộc phải phụ thuộc vào insulin ngoại sinh để duy trì sự sống và kiểm soát đường huyết. Đồng thời, do thiếu insulin, mô mỡ tăng cường thủy phân giải phóng acid béo tự do về gan tạo nhiều acetyl-CoA, dẫn đến tăng tổng hợp thể ceton và rất dễ xuất hiện thể ceton niệu / nhiễm toan ceton (DKA).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai: Nồng độ insulin máu bình thường hoặc tăng cao (tăng bù trừ do kháng insulin) là đặc trưng của đái tháo đường type 2 ở giai đoạn sớm, không phải type 1.\nB sai: Trái ngược hoàn toàn — xuất hiện thể ceton trong máu và nước tiểu (thậm chí nhiễm toan ceton) là dấu hiệu sinh hóa kinh điển của đái tháo đường type 1 mất kiểm soát.\nC sai: Không phụ thuộc insulin (ít nhất ở giai đoạn đầu, có thể điều trị bằng thay đổi lối sống và thuốc uống) là đặc trưng của đái tháo đường type 2.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (Đã sửa/Bổ sung):\nĐề gốc có cả A ('Có thể có thể ketone') và D ('Phụ thuộc insulin ngoại sinh') đều đúng với ĐTĐ type 1. Đã hiệu đính A thành 'Nồng độ insulin trong máu luôn bình thường hoặc tăng cao' (đặc điểm của ĐTĐ type 2 giai đoạn đầu) để giữ D ('Phụ thuộc vào insulin ngoại sinh') là đáp án đúng duy nhất; đồng thời nhấn mạnh xu hướng dễ xuất hiện thể ceton niệu trong phần giải thích.",
       "is_trap": false,
@@ -21486,13 +21487,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 1135 (Review S1.2 Đợt 2 K123 GMSC • Câu 59). Sự tăng tạo thành thể cetone (ketogenesis) tại gan một phần là do nguyên nhân nào sau đây?",
       "options": [
-        "A. Dư thừa Acetyl-CoA (do tăng thoái hóa acid béo vượt quá khả năng xử lý của chu trình Krebs)",
+        "A. Dư thừa Acetyl-CoA",
         "B. Tổng hợp trực tiếp thể cetone từ pyruvate tại gan",
         "C. Tế bào sử dụng quá nhiều glucose trong chu trình đường phân",
         "D. Tăng nồng độ insulin máu mạnh sau bữa ăn giàu carbohydrate"
       ],
       "correct_idx": 0,
-      "ans": "A. Dư thừa Acetyl-CoA (do tăng thoái hóa acid béo vượt quá khả năng xử lý của chu trình Krebs)",
+      "ans": "A. Dư thừa Acetyl-CoA",
       "hint": "Gợi ý: Khi cơ thể đói kéo dài hoặc đái tháo đường typ 1 (thiếu insulin), mô mỡ tăng cường ly giải triglyceride giải phóng nhiều acid béo về gan.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nKhi cơ thể đói kéo dài hoặc đái tháo đường typ 1 (thiếu insulin), mô mỡ tăng cường ly giải triglyceride giải phóng nhiều acid béo về gan. Quá trình β-oxy hóa acid béo tạo ra lượng lớn Acetyl-CoA. Đồng thời, oxaloacetate bị huy động mạnh cho quá trình tân tạo đường (gluconeogenesis) nên bị thiếu hụt trong chu trình Krebs. Lượng Acetyl-CoA dư thừa không đi vào chu trình Krebs được sẽ ngưng tụ lại trong ty thể tế bào gan để tổng hợp các thể cetone (acetoacetate, β-hydroxybutyrate, acetone).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai: Thể cetone được tổng hợp từ Acetyl-CoA (chủ yếu có nguồn gốc từ β-oxy hóa acid béo và các acid amin sinh cetone như leucine, lysine), không phải từ pyruvate (pyruvate chủ yếu đi vào tân tạo đường khi đói). C sai: Khi sử dụng nhiều glucose, oxaloacetate dồi dào giúp Acetyl-CoA đi vào chu trình Krebs bình thường và insulin cao ức chế phân giải mỡ, nên không tăng tạo thể cetone. D sai: Insulin kích thích tổng hợp lipid và ức chế ly giải mỡ, do đó làm giảm chứ không làm tăng tạo thể cetone.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (Đã sửa/Bổ sung):\nĐề gốc khuyết phương án D ('…'). Chuẩn hóa câu hỏi, các phương án A, B, C và khôi phục phương án nhiễu D.",
       "is_trap": false,
@@ -21638,13 +21639,13 @@ COURSE_BANKS_DATA['s12_nguyen_tu_phan_tu_te_bao'] = {
       "topic": "Enzym, Năng lượng sinh học & Chuyển hóa",
       "q": "Câu 1143 (Review S1.2 Đợt 2 K123 GMSC • Câu 67). Tại sao trong quá trình thoái hóa 1 phân tử glucose, tế bào hồng cầu trưởng thành luôn chỉ thu được 2 ATP?",
       "options": [
-        "A. Do hồng cầu trưởng thành không có ty thể (thiếu hệ enzyme chu trình Krebs và chuỗi truyền điện tử)",
+        "A. Do hồng cầu trưởng thành không có ty thể",
         "B. Do hồng cầu trưởng thành có quá ít ty thể nên năng lượng tạo ra thấp",
         "C. Do hồng cầu không có hệ enzyme của con đường đường phân",
         "D. Do hồng cầu không nhận được oxy từ máu để thực hiện hô hấp hiếu khí"
       ],
       "correct_idx": 0,
-      "ans": "A. Do hồng cầu trưởng thành không có ty thể (thiếu hệ enzyme chu trình Krebs và chuỗi truyền điện tử)",
+      "ans": "A. Do hồng cầu trưởng thành không có ty thể",
       "hint": "Gợi ý: Hồng cầu trưởng thành ở người đã mất nhân và toàn bộ các bào quan, trong đó có ty thể (thiếu hoàn toàn hệ enzyme của phức hợp pyruvate dehydrogenase, chu trình Krebs và chuỗi truyền điện tử).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nHồng cầu trưởng thành ở người đã mất nhân và toàn bộ các bào quan, trong đó có ty thể (thiếu hoàn toàn hệ enzyme của phức hợp pyruvate dehydrogenase, chu trình Krebs và chuỗi truyền điện tử). Do đó, hồng cầu bắt buộc chỉ chuyển hóa glucose theo con đường đường phân yếm khí tại bào tương (Glucose → 2 Lactate), thu được lãi ròng đúng 2 ATP cho mỗi phân tử glucose.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nB sai: Hồng cầu trưởng thành hoàn toàn KHÔNG có ty thể (chứ không phải có 'quá ít' ty thể). C sai: Hồng cầu có đầy đủ hệ enzyme đường phân trong bào tương nên mới tạo được 2 ATP (và 2,3-BPG qua nhánh Rapoport-Luebering). D sai: Hồng cầu chính là tế bào chuyên chở O₂ giàu nhất cơ thể; lý do không hô hấp hiếu khí là vì không có ty thể chứ không phải do thiếu O₂ (đặc điểm này giúp hồng cầu không tự tiêu thụ mất O₂ mà nó đang vận chuyển).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC (Đã sửa/Bổ sung):\nĐề gốc chỉ có 2 phương án (A, B). Chuẩn hóa câu hỏi (làm rõ 2 ATP từ 1 phân tử glucose) và khôi phục thêm 2 phương án nhiễu C, D.",
       "is_trap": false,

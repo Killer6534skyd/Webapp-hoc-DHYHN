@@ -78,7 +78,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Khả năng chi trả của cơ sở y tế"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Mục tiêu điều trị",
       "hint": "Gợi ý (Y học gia đình - Lec 1: Khám ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 1: Khám ngoại trú ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Khám chữa bệnh ngoại trú' (Lec 1 - S3.11 ĐHYHN), quản lý và điều trị ngoại trú là quá trình tiếp cận toàn diện, liên tục nhưng mọi kế hoạch can thiệp (lựa chọn thuốc, chế độ dinh dưỡng - vận động, hẹn tái khám, chỉ định xét nghiệm theo dõi) đều phải lấy 'Mục tiêu điều trị' cụ thể trên từng cá thể người bệnh làm kim chỉ nam (ví dụ: đạt mục tiêu HA < 130/80 mmHg, HbA1c < 7%, kiểm soát triệu chứng cấp tính, dự phòng biến chứng và nâng cao chất lượng cuộc sống).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Yêu cầu chủ quan của bệnh nhân có thể không phù hợp với chỉ định y khoa (ví dụ xin truyền dịch, xin kháng sinh không cần thiết); phương án này chỉ đúng khi sửa thành 'Sự đồng thuận và hợp tác của người bệnh trên cơ sở tư vấn của bác sĩ'.\n- C sai: Tiền sử bệnh nhân chỉ là một dữ kiện đầu vào để thiết lập chẩn đoán và phân tầng nguy cơ chứ không phải đích đến của quản lý điều trị; đúng khi câu hỏi hỏi về 'Thông tin cần khai thác khi lập hồ sơ sức khỏe ban đầu'.\n- D sai: Khả năng cung ứng của cơ sở y tế là điều kiện thực hiện, nếu vượt quá khả năng thì bác sĩ chuyển tuyến chứ không thay đổi bản chất mục tiêu điều trị.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc là đề nhớ lại từ sinh viên K117 bị khuyết phương án D. ĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo Bài giảng Lec 1 'Khám chữa bệnh ngoại trú' (Bộ môn Y học gia đình - ĐHYHN): 'Quản lý điều trị ngoại trú cần dựa trên cơ sở nào sau đây? A. Mục tiêu điều trị; B. Yêu cầu chủ quan của bệnh nhân; C. Tiền sử của bệnh nhân đơn thuần; D. Khả năng chi trả của cơ sở y tế'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -95,7 +95,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thực hiện được các can thiệp xâm lấn phức tạp"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Thuận tiện, dễ dàng",
       "hint": "Gợi ý (Y học gia đình - Lec 1: Khám ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 1: Khám ngoại trú ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo giáo trình Y học gia đình ĐHYHN (Lec 1), ưu điểm cốt lõi của khám chữa bệnh ngoại trú là tính thuận tiện, dễ tiếp cận cho người bệnh, không làm gián đoạn sinh hoạt gia đình - công việc hàng ngày, tiết kiệm thời gian và chi phí y tế cho cả người bệnh lẫn hệ thống bảo hiểm, đồng thời giảm nguy cơ nhiễm khuẩn bệnh viện.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Điều trị ngoại trú là người bệnh tự thực hiện y lệnh tại nhà dưới sự hướng dẫn, giám sát định kỳ của bác sĩ chứ tuyệt đối không phải 'tự điều trị theo ý mình' (tự ý bỏ thuốc, tăng giảm liều); ý này chỉ đúng nếu diễn đạt là 'Người bệnh phát huy tính chủ động tự chăm sóc theo hướng dẫn của nhân viên y tế'.\n- C sai: Theo dõi sát 24/24 giờ là ưu điểm của điều trị nội trú (Inpatient care).\n- D sai: Các thủ thuật xâm lấn phức tạp đòi hỏi hồi sức và theo dõi sau thủ thuật thuộc phạm vi điều trị nội trú.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án C và D. ĐÃ SỬA: Phục dựng câu hỏi hoàn chỉnh theo Lec 1 'Khám chữa bệnh ngoại trú' (ĐHYHN): 'Ưu điểm nổi bật của khám chữa bệnh ngoại trú so với điều trị nội trú là gì? A. Thuận tiện, dễ dàng tiếp cận và giảm chi phí; B. Người bệnh được tự điều trị theo ý mình; C. Theo dõi sát người bệnh 24/24 giờ; D. Thực hiện được các can thiệp xâm lấn phức tạp'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -112,7 +112,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Can thiệp xử trí ngay mọi biến chứng cấp tính tại giường"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Tiết kiệm thời gian, chi phí",
       "hint": "Gợi ý (Y học gia đình - Lec 1: Khám ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 1: Khám ngoại trú ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐiều trị ngoại trú cho phép bệnh nhân khám, nhận đơn thuốc/tư vấn và về điều trị tại nhà, nhờ đó tiết kiệm tối đa thời gian nằm viện, chi phí giường bệnh, chi phí đi lại và chi phí cơ hội cho người nhà chăm sóc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Khám nhiều lần trong ngày (thăm khám buồng bệnh sáng - chiều, theo dõi diễn biến từng giờ) là ưu điểm của điều trị nội trú.\n- B sai: Theo dõi sát bệnh nhân liên tục (dấu hiệu sinh tồn, đáp ứng thuốc tức thời) là đặc trưng và ưu điểm của điều trị nội trú.\n- D sai: Xử trí ngay tại giường các diễn biến cấp tính thuộc về điều trị nội trú/hồi sức.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc thiếu phương án D. ĐÃ SỬA: Bổ sung phương án D ('D. Can thiệp xử trí ngay mọi biến chứng cấp tính tại giường') để hoàn thiện 4 lựa chọn A, B, C, D chuẩn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -129,7 +129,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Chi phí đơn thuốc thấp nhất"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Hiệu quả điều trị",
       "hint": "Gợi ý (Y học gia đình - Lec 1: Khám ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 1: Khám ngoại trú ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong quản lý điều trị ngoại trú (Lec 1), tiêu chí cốt lõi để đánh giá quá trình điều trị là hiệu quả điều trị thực tế (đáp ứng lâm sàng, kiểm soát triệu chứng, đạt chỉ số đích cận lâm sàng, kiểm soát biến chứng và tác dụng không mong muốn của thuốc) so với mục tiêu điều trị ban đầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Mức độ hài lòng của bệnh nhân là chỉ số đánh giá chất lượng dịch vụ khám chữa bệnh nói chung, nhưng một bệnh nhân hài lòng vì được chiều theo ý muốn (như kê kháng sinh/corticoid giảm triệu chứng nhanh) chưa chắc đã đạt hiệu quả điều trị chuẩn y khoa; chỉ đúng khi hỏi về 'Tiêu chí đánh giá chất lượng phục vụ tại phòng khám'.\n- C sai: Số lượng thuốc ít hay nhiều phụ thuộc vào bệnh lý và phác đồ chứ không phản ánh hiệu quả điều trị.\n- D sai: Chi phí thấp nhưng không kiểm soát được bệnh sẽ dẫn đến thất bại điều trị; chỉ đúng khi xét bài toán kinh tế y tế khi hai phác đồ có cùng hiệu quả điều trị.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc bị khuyết phương án C, D và diễn đạt câu dẫn hơi cụt ('Đánh giá hiệu quả điều trị ngoại trú'). ĐÃ SỬA: Phục dựng câu dẫn và 4 phương án theo Lec 1 ĐHYHN: 'Tiêu chí quan trọng nhất khi đánh giá kết quả điều trị ngoại trú cho người bệnh là gì? A. Mức độ hài lòng chủ quan của bệnh nhân; B. Hiệu quả điều trị đạt được so với mục tiêu đề ra; C. Số lượng thuốc trong đơn kê; D. Chi phí đơn thuốc thấp nhất'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -146,7 +146,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bệnh tiến triển nhanh, 1 tuần"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Bệnh tiến triển chậm, ít nhất 3 tháng",
       "hint": "Gợi ý (Y học gia đình - Lec 2: Quản lý bệnh mạn tính): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 2: Quản lý bệnh mạn tính ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý bệnh mạn tính' (Lec 2 - S3.11 ĐHYHN) và định nghĩa của WHO/Ủy ban Quốc gia về các bệnh mạn tính Hoa Kỳ, bệnh mạn tính (Chronic disease) là những bệnh lý có thời gian bị bệnh kéo dài (thường được quy ước kéo dài ít nhất từ 3 tháng trở lên, hoặc vĩnh viễn), tiến triển chậm, không tự khỏi hoàn toàn, để lại hậu quả lâu dài và đòi hỏi sự theo dõi, chăm sóc, quản lý y tế liên tục.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Bệnh khởi phát đột ngột, tiến triển nhanh trong vòng dưới 1 tháng thuộc nhóm bệnh cấp tính (Acute) hoặc bán cấp.\n- C sai: Thời gian 1 tháng chưa đủ tiêu chuẩn thời gian tối thiểu (3 tháng) để phân loại bệnh mạn tính theo quy ước dịch tễ và lâm sàng.\n- D sai: Bệnh tiến triển nhanh trong 1 tuần là đặc trưng điển hình của bệnh lý cấp tính (ví dụ: nhiễm khuẩn hô hấp cấp, tiêu chảy cấp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc viết tắt câu dẫn ('Bệnh mạn tính khái niệm'). ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Theo định nghĩa của Tổ chức Y tế Thế giới (WHO) và bài giảng Quản lý bệnh mạn tính (ĐHYHN), khái niệm bệnh mạn tính được xác định là:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -163,7 +163,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm họng"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Hen phế quản",
       "hint": "Gợi ý (Y học gia đình - Lec 2: Quản lý bệnh mạn tính): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 2: Quản lý bệnh mạn tính ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bài giảng 'Quản lý bệnh mạn tính ở tuyến y tế cơ sở' (Lec 2 - ĐHYHN), các bệnh lý hô hấp mạn tính phổ biến nhất được quản lý tại trạm y tế xã/phường và phòng khám bác sĩ gia đình là Hen phế quản và Bệnh phổi tắc nghẽn mạn tính (COPD). Trong các phương án đưa ra, 'Hen phế quản' (B) là danh pháp bệnh lý mạn tính chính xác nhất thuộc danh mục quản lý bệnh không lây nhiễm/mạn tính tại tuyến cơ sở của Bộ Y tế.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Về thuật ngữ y khoa chuẩn tại Việt Nam, người ta dùng 'Bệnh phổi tắc nghẽn mạn tính (COPD)' hoặc 'Viêm phế quản mạn tính' chứ không dùng thuật ngữ ghép 'Viêm phế quản tắc nghẽn mạn tính' trong phân loại chương trình quốc gia; hơn nữa ở cộng đồng chung (bao gồm cả trẻ em và người lớn), tỷ lệ lưu hành hen phế quản tại tuyến cơ sở rất cao. Phương án A sẽ đúng nếu đề sửa thành 'Bệnh phổi tắc nghẽn mạn tính (COPD)' và đặt trong câu hỏi chọn nhiều đáp án cùng với Hen phế quản.\n- C sai: Viêm phổi là bệnh lý nhiễm trùng hô hấp dưới cấp tính, không phải bệnh mạn tính.\n- D sai: Viêm họng thông thường ở tuyến cơ sở đa số là viêm họng cấp tính do virus/vi khuẩn.",
       "is_trap": true,
@@ -182,7 +182,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xơ phổi"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Hen phế quản",
       "hint": "Gợi ý (Y học gia đình - Lec 2: Quản lý bệnh mạn tính): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 2: Quản lý bệnh mạn tính ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Lec 2 ĐHYHN, Hen phế quản là bệnh hô hấp mạn tính đặc trưng bởi viêm mạn tính đường thở, rất phổ biến ở cả trẻ em và người lớn tại cộng đồng, nằm trong chương trình quản lý ngoại trú trọng điểm tại tuyến y tế cơ sở (cùng với COPD, Tăng huyết áp, Đái tháo đường).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Viêm phổi là bệnh nhiễm khuẩn hô hấp dưới cấp tính.\n- B sai: Thuật ngữ không chuẩn xác (trộn lẫn giữa Viêm phế quản mạn và Bệnh phổi tắc nghẽn mạn tính); chỉ đúng khi gọi đúng tên 'Bệnh phổi tắc nghẽn mạn tính (COPD)' và xét ở nhóm người lớn > 40 tuổi có yếu tố nguy cơ hút thuốc lá.\n- D sai: Xơ phổi (Bệnh phổi mô kẽ xơ hóa) là bệnh mạn tính nhưng ít gặp hơn nhiều và đòi hỏi chẩn đoán chuyên sâu tại tuyến chuyên khoa Hô hấp (HRCT ngực, đo DLCO, sinh thiết phổi) chứ không phải bệnh mạn tính phổ biến hàng đầu ở tuyến y tế cơ sở.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi tương tự câu 6 (phiên bản đề K117 khác thứ tự đáp án). Phương án B ghi 'Viêm phế quản mạn tính tắc nghẽn' (danh pháp không chuẩn), phương án C là 'Hen phế quản'. ĐÃ SỬA: Chuẩn hóa chính tả 'mãn tính' -> 'mạn tính' trong câu dẫn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -199,7 +199,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả 3",
       "hint": "Gợi ý (Y học gia đình - Lec 2: Quản lý bệnh mạn tính): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 2: Quản lý bệnh mạn tính ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý bệnh mạn tính' và 'Quản lý bệnh không lây nhiễm' (Lec 2 & Lec 3 - ĐHYHN), nhóm bệnh lý tim mạch mạn tính phổ biến nhất tại cộng đồng và phòng khám Y học gia đình bao gồm cả 3 nhóm: Tăng huyết áp, Bệnh động mạch vành (hội chứng mạch vành mạn/sau hội chứng vành cấp) và Suy tim mạn tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn riêng lẻ vì mỗi phương án chỉ nêu 1 trong 3 bệnh lý tim mạch mạn tính phổ biến tại cộng đồng; từng phương án chỉ đúng khi câu hỏi yêu cầu chọn 1 bệnh cụ thể trong một tình huống lâm sàng riêng biệt (ví dụ: Tăng huyết áp là bệnh tim mạch mạn tính có tỷ lệ hiện mắc cao nhất trong cộng đồng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc ngắn gọn nhưng rõ nghĩa. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Các bệnh lý tim mạch mạn tính thường gặp cần quản lý tại tuyến chăm sóc sức khỏe ban đầu bao gồm:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -208,7 +208,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 9,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 3: Quản lý bệnh không lây nhiễm",
-      "q": "Câu 9 (Câu 9 - K117 - PHTH). Mục tiêu LDL ở bệnh nhân cao tuổi có ĐTĐ, tiền sử nhồi máu cơ tim là bao nhiêu?\n(K117 đợt 1: ĐTĐ đã có biến chứng mạch vành)",
+      "q": "Câu 9 (Câu 9 - K117 - PHTH). Mục tiêu LDL ở bệnh nhân cao tuổi có ĐTĐ, tiền sử nhồi máu cơ tim là bao nhiêu?",
       "options": [
         "A. < 1,8 mmol/l",
         "B. < 2,6 mmol/l",
@@ -216,7 +216,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. < 2,0 mmol/l"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. < 1,8 mmol/l",
       "hint": "Gợi ý (Y học gia đình - Lec 3: Quản lý bệnh không lây nhiễm): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 3: Quản lý bệnh không lây nhiễm ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân cao tuổi có Đái tháo đường kèm tiền sử Nhồi máu cơ tim (đã có bệnh tim mạch do xơ vữa - ASCVD) thuộc phân tầng NGUY CƠ TIM MẠCH RẤT CAO.\n1. Theo slide bài giảng gốc Lec 3 (Bộ môn YHGĐ - ĐHYHN, xây dựng theo khung ESC 2016 / ATP III): Mục tiêu LDL-C cho nhóm nguy cơ rất cao (có ASCVD hoặc ĐTĐ có tổn thương cơ quan đích/biến chứng mạch vành) là < 1,8 mmol/L (< 70 mg/dL). Do trong 4 đáp án A, B, C, D không có mốc 1,4 mmol/L, nên A (< 1,8 mmol/L) là đáp án đúng duy nhất theo đáp án chấm thi của trường.\n2. Cập nhật theo ESC/EAS 2019 và khuyến cáo Hội Tim mạch học Việt Nam hiện hành: Nhóm nguy cơ rất cao cần đạt LDL-C < 1,4 mmol/L (< 55 mg/dL) VÀ giảm ≥ 50% so với mức LDL-C ban đầu; nhóm nguy cơ cao mới lấy đích < 1,8 mmol/L (< 70 mg/dL).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (< 2,6 mmol/L hay < 100 mg/dL) sai: Mức này chưa đủ chặt chẽ cho bệnh nhân đã có biến chứng mạch vành/NMCT. Phương án B sẽ đúng cho bệnh nhân thuộc nhóm 'Nguy cơ cao' theo hệ thống cũ (ĐTĐ chưa có tổn thương cơ quan đích và chưa có ASCVD) hoặc nhóm 'Nguy cơ trung bình' theo ESC 2019 (bệnh nhân ĐTĐ trẻ tuổi < 35 tuổi với ĐTĐ típ 1 hoặc < 50 tuổi với ĐTĐ típ 2, thời gian mắc ĐTĐ < 10 năm và không có yếu tố nguy cơ khác).\n- C (< 3,0 mmol/L hay < 116 mg/dL) sai: Chỉ đúng cho đối tượng thuộc nhóm 'Nguy cơ thấp' (SCORE < 1%).\n- D (< 2,0 mmol/L) sai: Không phải là ngưỡng cắt chuẩn trong các khuyến cáo điều trị rối loạn lipid máu của ESC/VNHA.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nĐÂY LÀ CÂU HỎI CÓ SỰ KHÁC BIỆT GIỮA BÀI GIẢNG CŨ (ATP III / ESC 2016) VÀ KHUYẾN CÁO MỚI (ESC/EAS 2019 & Bộ Y tế cập nhật). Trong đề gốc K117, các lựa chọn đưa ra là: A. < 1,8 mmol/L; B. < 2,6 mmol/L; C. < 3,0 mmol/L; D. < 2,0 mmol/L (không có mốc < 1,4 mmol/L của ESC 2019). Theo slide bài giảng gốc Lec 3 của Bộ môn YHGĐ ĐHYHN (dựa trên ESC 2016 / khuyến cáo cũ của Hội Tim mạch học Việt Nam), bệnh nhân ĐTĐ có biến chứng mạch vành (tiền sử NMCT) được xếp vào nhóm 'Nguy cơ rất cao' với mục tiêu LDL-C < 1,8 mmol/L (< 70 mg/dL). Tuy nhiên, theo khuyến cáo ESC/EAS 2019 và Hội Tim mạch học Việt Nam hiện hành, bệnh nhân ĐTĐ kèm ASCVD (tiền sử NMCT) thuộc phân tầng 'Nguy cơ rất cao' với đích LDL-C < 1,4 mmol/L (< 55 mg/dL) và giảm ≥ 50% so với nền. ĐÃ SỬA: Giữ nguyên 4 phương án gốc của đề thi ĐHYHN để chọn A (< 1,8 mmol/L - mức thấp nhất trong 4 lựa chọn và khớp với đáp án chấm thi của Bộ môn), đồng thời bổ sung ghi chú đối chiếu ESC 2019 (< 1,4 mmol/L). ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -233,7 +233,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Giảm Triglycerid"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Giảm LDL",
       "hint": "Gợi ý (Y học gia đình - Lec 3: Quản lý bệnh không lây nhiễm): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 3: Quản lý bệnh không lây nhiễm ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý bệnh không lây nhiễm' (Lec 3 - ĐHYHN) và các khuyến cáo tim mạch (ESC/VNHA), LDL-Cholesterol (LDL-C) là yếu tố sinh xơ vữa động mạch chính và có bằng chứng mạnh nhất (Class I, Level A) về việc giảm LDL-C bằng statin giúp giảm tỷ lệ tử vong và biến cố tim mạch chính (MACE) ở bệnh nhân tăng huyết áp có nguy cơ tim mạch. Vì vậy, đích điều trị tiên quyết (Primary target) luôn là giảm LDL-C theo phân tầng nguy cơ tim mạch tổng thể.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Giảm HDL) sai: HDL-C là cholesterol tỉ trọng cao có vai trò vận chuyển ngược cholesterol từ mô ngoại vi về gan, giúp bảo vệ thành mạch chống xơ vữa; giảm HDL-C là yếu tố nguy cơ tim mạch chứ không bao giờ là mục tiêu điều trị.\n- C (Giảm Cholesterol toàn phần) sai: Cholesterol toàn phần bao gồm cả HDL-C, LDL-C và VLDL-C nên chỉ là mục tiêu tham khảo khi không định lượng được LDL-C.\n- D (Giảm Triglycerid) sai: Giảm Triglycerid chỉ là mục tiêu ưu tiên hàng đầu khi Triglycerid tăng rất cao (≥ 5,6 mmol/L hay ≥ 500 mg/dL) nhằm dự phòng viêm tụy cấp, hoặc là mục tiêu thứ phát sau khi đã kiểm soát LDL-C.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Trong quản lý rối loạn lipid máu ở bệnh nhân tăng huyết áp nhằm dự phòng biến cố tim mạch do xơ vữa, mục tiêu điều trị ưu tiên hàng đầu là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -250,7 +250,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Mức độ hỗ trỡ kiểm soát"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Khả năng tuân thủ điều trị của người bệnh và người nhà",
       "hint": "Gợi ý (Y học gia đình - Lec 22: Quản lý thuốc ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 22: Quản lý thuốc ngoại trú ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý thuốc ngoại trú' (Lec 22 - Bộ môn YHGĐ ĐHYHN), khác với bệnh nhân nội trú được điều dưỡng phát thuốc và giám sát trực tiếp từng liều, bệnh nhân ngoại trú tự dùng thuốc tại nhà. Do đó, việc quản lý điều trị thuốc cho người bệnh ngoại trú phụ thuộc quyết định vào 'Khả năng tuân thủ điều trị của người bệnh và sự hỗ trợ của người nhà' (nhận thức về bệnh, thói quen sinh hoạt, khả năng ghi nhớ liều thuốc, sự đồng hành nhắc nhở của gia đình).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Mục tiêu điều trị là cơ sở chung cho mọi kế hoạch điều trị (như ở câu 1), nhưng khi hỏi riêng về đặc thù 'Quản lý điều trị thuốc cho người bệnh ngoại trú' (Lec 22), yếu tố then chốt quyết định thuốc có đi vào cơ thể người bệnh đúng chỉ định hay không chính là sự tuân thủ của người bệnh và gia đình.\n- B sai: Kế hoạch tự nguyện đơn thuần của bệnh nhân không đảm bảo tính khoa học nếu thiếu chỉ định và sự tuân thủ phác đồ.\n- D sai: 'Mức độ hỗ trợ kiểm soát' là cụm từ mơ hồ, không phải thuật ngữ chuẩn trong bài giảng Lec 22.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc có lỗi chính tả 'hỗ trỡ'. ĐÃ SỬA: Sửa lỗi chính tả thành 'hỗ trợ' và chuẩn hóa câu dẫn theo Lec 22 'Quản lý thuốc ngoại trú' (ĐHYHN). ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -267,7 +267,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tất cả đều sai"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Đảm bảo bệnh nhân dùng đúng các thuốc có chỉ định",
       "hint": "Gợi ý (Y học gia đình - Lec 22: Quản lý thuốc ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 22: Quản lý thuốc ngoại trú ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý thuốc ngoại trú' (Lec 22 - ĐHYHN), quản lý liệu pháp thuốc ngoại trú nhằm mục đích cốt lõi là đảm bảo người bệnh sử dụng đúng các thuốc được chỉ định (đúng thuốc, đúng liều, đúng đường dùng, đúng thời gian và đủ liệu trình), từ đó tối ưu hóa hiệu quả điều trị và giảm thiểu sai sót/biến cố bất lợi do thuốc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Người bệnh tự uống thuốc mà không có sự hỗ trợ của người nhà (ở người già, trẻ nhỏ, suy giảm nhận thức) hoặc uống không đúng chỉ định thì không đạt yêu cầu quản lý thuốc.\n- C sai: Đánh giá tác dụng phụ của thuốc chỉ là một bước theo dõi trong quy trình quản lý thuốc chứ không phải toàn bộ ý nghĩa mục đích chính của quản lý liệu pháp thuốc ngoại trú.\n- D sai: Vì phương án A đã đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Mục đích chính của việc quản lý liệu pháp dùng thuốc (Medication Therapy Management - MTM) cho người bệnh ngoại trú là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -284,7 +284,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Chỉ sử dụng thuốc đường tiêm truyền"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Đảm bảo người bệnh dùng đúng thuốc chỉ định",
       "hint": "Gợi ý (Y học gia đình - Lec 22: Quản lý thuốc ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 22: Quản lý thuốc ngoại trú ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 22 (ĐHYHN), bản chất của liệu pháp quản lý thuốc ngoại trú là hệ thống các biện pháp của bác sĩ gia đình, dược sĩ và gia đình nhằm đảm bảo người bệnh dùng đúng các thuốc đã được chỉ định một cách an toàn, hiệu quả và tuân thủ cao nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Trong ngoại trú, nhiều đối tượng (trẻ em, người cao tuổi sa sút trí tuệ, đa bệnh lý) không thể tự dùng thuốc độc lập mà cần sự giám sát của người chăm sóc; hơn nữa trọng tâm là dùng 'đúng thuốc có chỉ định'.\n- C sai: Kê đa thuốc không cần thiết (Polypharmacy) làm giảm tuân thủ và tăng tương tác thuốc bất lợi.\n- D sai: Điều trị ngoại trú ưu tiên thuốc đường uống/tại chỗ an toàn, hạn chế tối đa tiêm truyền.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 bị khuyết phương án C, D và trùng nội dung cốt lõi với câu 12. ĐÃ SỬA: Phục dựng đầy đủ 4 phương án A, B, C, D theo Lec 22 ĐHYHN: 'Mục tiêu cơ bản của liệu pháp quản lý thuốc ngoại trú là gì? A. Để người bệnh hoàn toàn tự dùng thuốc theo ý muốn; B. Đảm bảo người bệnh dùng đúng các thuốc có chỉ định; C. Kê tối đa các loại thuốc hỗ trợ; D. Chỉ sử dụng thuốc đường tiêm truyền'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -301,7 +301,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Yêu cầu bệnh nhân tự chia liều thuốc phức tạp"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Số lần dùng",
       "hint": "Gợi ý (Y học gia đình - Lec 22: Quản lý thuốc ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 22: Quản lý thuốc ngoại trú ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý thuốc ngoại trú' (Lec 22 - ĐHYHN), các nghiên cứu về sự tuân thủ điều trị (Medication adherence) chỉ rõ: tỷ lệ tuân thủ điều trị tỉ lệ nghịch mạnh nhất với SỐ LẦN DÙNG THUỐC TRONG NGÀY (dùng 1 lần/ngày có tỷ lệ tuân thủ ~79-84%, giảm xuống đáng kể khi dùng 3-4 lần/ngày). Do đó, đơn giản hóa phác đồ bằng cách giảm số lần dùng thuốc mỗi ngày (ví dụ ưu tiên thuốc tác dụng kéo dài dùng 1 lần/ngày hoặc viên phối hợp liều cố định - FDC) quan trọng hơn cả việc giảm tổng số viên thuốc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Cách dùng đường tiêm gây đau, bất tiện và không phù hợp cho tự dùng lâu dài ở ngoại trú (trừ insulin bút tiêm đã được huấn luyện kỹ).\n- C sai: Tăng số lượng biệt dược rời làm phác đồ phức tạp, dễ nhầm lẫn.\n- D sai: Tự chia liều phức tạp (bẻ 1/3, 1/4 viên nhiều cử) làm giảm nghiêm trọng độ chính xác và sự tuân thủ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị cụt câu dẫn và khuyết C, D. ĐÃ SỬA: Phục dựng đầy đủ dựa theo nội dung slide Lec 22 (đối chiếu với câu 15): 'Trong liệu pháp quản lý thuốc ngoại trú, biện pháp nào sau đây có vai trò quan trọng nhất giúp cải thiện sự tuân thủ dùng thuốc hàng ngày của bệnh nhân? A. Giảm số lần dùng thuốc trong ngày; B. Thay đổi cách dùng từ đường uống sang đường tiêm; C. Tăng số lượng biệt dược đơn chất; D. Yêu cầu bệnh nhân tự chia liều thuốc phức tạp'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -318,7 +318,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tất cả các ý trên đều sai"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Giảm số lần dùng thuốc",
       "hint": "Gợi ý (Y học gia đình - Lec 22: Quản lý thuốc ngoại trú): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 22: Quản lý thuốc ngoại trú ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo slide bài giảng Lec 22 (Bộ môn YHGĐ - ĐHYHN), khi so sánh các yếu tố trong đơn thuốc ảnh hưởng đến khả năng tuân thủ điều trị của bệnh nhân mạn tính ngoại trú, việc 'Giảm số lần dùng thuốc trong ngày' (ví dụ từ 3-4 lần/ngày xuống 1-2 lần/ngày) là giải pháp hiệu quả nhất giúp bệnh nhân không bị quên liều trong sinh hoạt và lao động hàng ngày, có tác động mạnh hơn việc giảm số lượng viên thuốc uống trong cùng một lần.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Giảm số lượng thuốc cũng hỗ trợ tuân thủ nhưng trong bài giảng ĐHYHN nhấn mạnh 'Giảm số lần dùng mỗi ngày' có ý nghĩa quyết định hơn số lượng viên thuốc; ngoài ra ở bệnh nhân đa bệnh lý hoặc tăng huyết áp/suy tim, nhiều khi bắt buộc phải phối hợp nhiều hoạt chất để đạt đích điều trị (nên không thể cắt bớt hoạt chất cần thiết mà ưu tiên gộp vào ít lần uống trong ngày).\n- C sai: Kê đơn rõ ràng là yêu cầu hành chính - chuyên môn bắt buộc đối với mọi đơn thuốc chứ không phải là biện pháp can thiệp dược lâm sàng thay đổi chế độ liều.\n- D sai: Vì B là phương án đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Trong quản lý thuốc cho bệnh nhân điều trị ngoại trú, biện pháp tối ưu hóa đơn thuốc nào sau đây được nhấn mạnh giúp tăng tỷ lệ tuân thủ điều trị nhất?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -335,7 +335,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tử vong"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Cấp cứu khẩn cấp",
       "hint": "Gợi ý (Y học gia đình - Lec cấp cứu cơ bản): Đối chiếu chuẩn kiến thức Y học gia đình - Lec cấp cứu cơ bản ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy trình phân loại nạn nhân hàng loạt trong thảm họa START (Simple Triage and Rapid Treatment) được giảng dạy tại ĐHYHN, việc đánh giá dựa trên 4 bước tuần tự: (1) Khả năng đi lại -> (2) Hô hấp (Breathing) -> (3) Tuần hoàn/Mạch quay hoặc Thời gian làm đầy mao mạch (Perfusion) -> (4) Tri giác (Mental status).\nỞ bệnh nhân này (không thuộc nhóm tự đi lại được bình thường), có triệu chứng 'Khó thở' (biểu hiện rối loạn hô hấp cấp/tần số thở > 30 lần/phút), dù mạch quay hai bên còn bắt được và bệnh nhân còn tỉnh, nhưng theo nguyên tắc ABC và lưu đồ START, bất kỳ sự suy giảm/bất thường nguy kịch nào ở bước Hô hấp (khó thở cấp) đều xếp nạn nhân vào nhóm MÀU ĐỎ - Cấp cứu khẩn cấp (Immediate / Priority 1) để được xử trí đường thở - oxy ngay lập tức.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Cấp cứu trì hoãn - Màu Vàng / Delayed) sai: Chỉ phân loại Cấp cứu trì hoãn khi nạn nhân không tự đi lại được NHƯNG hô hấp ổn định (không khó thở, nhịp thở 10-29 lần/phút), tuần hoàn ổn định (mạch quay bắt rõ, CRT < 2 giây) và tri giác tỉnh táo (làm theo lệnh đúng).\n- C (Không cấp cứu / Nhẹ - Màu Xanh lá / Minor) sai: Chỉ đúng khi nạn nhân tự đi lại được, không có suy hô hấp hay rối loạn huyết động.\n- D (Tử vong / Đen - Expectant/Deceased) sai: Chỉ đúng khi nạn nhân ngừng thở hoàn toàn mà sau khi đã làm thông thoáng đường thở (nâng cằm đẩy hàm) vẫn không tự thở lại.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc bị trống trường `raw_answer` (''). ĐÃ SỬA: Xác định đáp án chuẩn theo quy trình phân loại cấp cứu thảm họa START (Simple Triage and Rapid Treatment) trong bài giảng Cấp cứu cơ bản - S3.11 ĐHYHN. Bệnh nhân có biểu hiện 'khó thở' (hô hấp bất thường / tần số thở > 30 lần/phút hoặc suy hô hấp) nên được phân loại ngay vào nhóm ĐỎ - Cấp cứu khẩn cấp (Immediate). ĐÁP ÁN: Bổ sung đáp án chuẩn là B."
     },
@@ -352,7 +352,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3 đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả 3 đáp án trên",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Các công cụ đánh giá gia đình' (Lec 18 + 19 - Bộ môn YHGĐ ĐHYHN), bác sĩ gia đình sử dụng bộ công cụ đánh giá gia đình (Cây phả hệ Genogram, Bản đồ gia đình, Vòng đời gia đình, Thang điểm APGAR, Công cụ SCREEM...) nhằm mục đích thu thập toàn diện 3 nhóm nội dung cốt lõi:\n1. Cấu trúc và chức năng gia đình (qua Cây phả hệ, APGAR);\n2. Các vấn đề sức khỏe, biến cố, xung đột đang xảy ra hoặc cần ưu tiên giải quyết trong gia đình (qua Cây phả hệ, Vòng đời gia đình, APGAR);\n3. Nguồn lực bên trong và bên ngoài của gia đình để hỗ trợ chăm sóc người bệnh (qua SCREEM).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn đơn lẻ vì mỗi phương án chỉ phản ánh một khía cạnh trong 3 nội dung đánh giá gia đình; từng phương án chỉ đúng khi câu hỏi hỏi chuyên biệt về một công cụ cụ thể (ví dụ: SCREEM chuyên đánh giá C - Nguồn lực gia đình; APGAR chuyên đánh giá A - Chức năng gia đình).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết hoàn toàn nội dung `raw_question`, chỉ còn `raw_answer` = 'D' và `raw_note` ghi: 'Các nội dung cần đánh giá: 1. Cấu trúc, chức năng gia đình; 2. Các vấn đề xảy ra; 3. Nguồn lực gia đình'. ĐÃ SỬA: Phục dựng hoàn chỉnh câu hỏi gốc theo Lec 18+19 'Công cụ đánh giá gia đình' (ĐHYHN): 'Các công cụ đánh giá gia đình trong Y học gia đình được sử dụng nhằm đánh giá những nội dung nào sau đây? A. Cấu trúc và chức năng của gia đình; B. Các vấn đề/xung đột xảy ra trong gia đình; C. Nguồn lực của gia đình; D. Cả 3 đáp án trên'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -369,7 +369,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bác sĩ tự chấm điểm dựa trên quan sát khách quan mà không cần hỏi bệnh nhân"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Đánh giá ít nhất 2 người trong GĐ",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Các công cụ đánh giá gia đình' (Lec 18+19 - ĐHYHN), thang điểm APGAR gia đình (do Gabriel Smilkstein đề xuất năm 1978) là bộ câu hỏi tự điền phản ánh cảm nhận chủ quan của một thành viên về chức năng gia đình mình. Do cảm nhận của mỗi cá nhân có thể mang tính chủ quan hoặc phiến diện tại một thời điểm, bài giảng ĐHYHN nhấn mạnh: để đánh giá chính xác mối quan hệ và chức năng gia đình, bác sĩ gia đình cần khảo sát bảng câu hỏi APGAR trên ÍT NHẤT 2 THÀNH VIÊN trong cùng gia đình để đối chiếu và có cái nhìn đa chiều.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Đánh giá chỉ 1 người trong gia đình chỉ cho biết cảm nhận đơn phương của cá nhân đó, dễ bỏ sót gốc rễ xung đột từ phía các thành viên khác; chỉ áp dụng tạm thời khi người bệnh đi khám một mình và chưa tiếp cận được người nhà.\n- C sai: Trên thực tế lâm sàng ngoại trú, việc bắt buộc tất cả mọi thành viên (bao gồm cả trẻ nhỏ chưa đủ nhận thức hoặc thành viên vắng mặt) cùng làm APGAR là không khả thi và không phải là ngưỡng tối thiểu ('ít nhất 2 người') trong bài giảng.\n- D sai: APGAR là thang đo tự đánh giá của thành viên gia đình chứ không phải thang đo do bác sĩ tự suy đoán.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án D. ĐÃ SỬA: Phục dựng phương án D ('D. Bác sĩ tự chấm điểm dựa trên quan sát khách quan mà không cần hỏi bệnh nhân') và chuẩn hóa câu dẫn theo Lec 18+19 ĐHYHN: 'Nguyên tắc thực hiện thang điểm APGAR gia đình để đánh giá chức năng gia đình một cách khách quan và toàn diện là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -386,7 +386,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. 0-3 điểm"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. 8-10 điểm",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 18+19 (ĐHYHN), thang điểm APGAR gia đình gồm 5 thành tố: Adaptation (Thích nghi), Partnership (Hợp tác/Chia sẻ quyết định), Growth (Phát triển/Ủng hộ), Affection (Tình cảm), và Resolve (Gắn kết/Tận tụy). Mỗi mục chấm theo thang 3 mức độ: Luôn luôn/Hầu như luôn luôn = 2 điểm; Thi thoảng = 1 điểm; Hiếm khi/Hầu như không = 0 điểm. Tổng điểm từ 0 đến 10 điểm được phân loại thành 3 mức:\n- Từ 8 - 10 điểm (một số tài liệu quốc tế ghi 7-10, nhưng slide ĐHYHN quy định chuẩn là 8-10 điểm): Gia đình có chức năng tốt, mối liên kết cao, quan hệ hòa thuận.\n- Từ 4 - 7 điểm: Gia đình có rối loạn chức năng / mâu thuẫn mức độ trung bình.\n- Từ 0 - 3 điểm: Gia đình rối loạn chức năng nặng / mâu thuẫn nặng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (10 điểm) sai: 10 điểm chỉ là mức điểm tối đa tuyệt đối chứ không phải toàn bộ khoảng điểm thể hiện gia đình hòa thuận tốt (8-10 điểm).\n- C (4-7 điểm) sai: Đây là khoảng điểm biểu thị gia đình có mâu thuẫn/rối loạn chức năng mức độ vừa (trung bình).\n- D (0-3 điểm) sai: Đây là khoảng điểm biểu thị gia đình có mâu thuẫn/rối loạn chức năng mức độ nặng, cần can thiệp tâm lý - xã hội sâu.",
       "is_trap": true,
@@ -405,7 +405,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3 đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả 3 đáp án trên",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 18+19 (ĐHYHN), bộ công cụ đánh giá gia đình giúp bác sĩ gia đình đánh giá toàn diện cả 3 khía cạnh: (A) Chức năng gia đình (mức độ thích nghi, chia sẻ, yêu thương, gắn kết thông qua APGAR, Genogram), (B) Các vấn đề sức khỏe và tâm lý - xã hội cần ưu tiên can thiệp trong từng giai đoạn, và (C) Nguồn lực của gia đình (kinh tế, văn hóa, tôn giáo, giáo dục, y tế, xã hội thông qua SCREEM).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai khi đứng độc lập vì chưa bao quát hết mục đích của bộ công cụ đánh giá gia đình; chỉ đúng khi hỏi riêng lẻ chức năng của từng công cụ chuyên biệt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc có lỗi đánh máy ở câu dẫn ('dùng để giá tiền chức năng' -> gõ nhầm từ 'đánh giá'). ĐÃ SỬA: Sửa lỗi chính tả câu dẫn thành: 'Các công cụ đánh giá gia đình trong Y học gia đình được sử dụng để đánh giá những khía cạnh nào sau đây?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -422,7 +422,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. 5 thế hệ"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. 3 thế hệ",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Công cụ đánh giá gia đình - Cây phả hệ' (Lec 18+19 - ĐHYHN), một cây phả hệ (Genogram) chuẩn trong Y học gia đình bắt buộc phải vẽ tối thiểu 3 thế hệ (ví dụ: ông bà - bố mẹ - con cái, hoặc bố mẹ - bản thân người bệnh chỉ điểm - con cái). Việc khảo sát tối thiểu 3 thế hệ giúp nhận diện rõ mô hình bệnh tật di truyền/gia đình, cấu trúc hộ gia đình đa thế hệ, các sự kiện vòng đời và mối quan hệ tương tác giữa các thế hệ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (2 thế hệ) sai: Chỉ có 2 thế hệ không đủ để đánh giá quy luật di truyền, bệnh lý có tính chất gia đình qua các đời cũng như bối cảnh xuất thân của bố mẹ.\n- C (4 thế hệ) và D (5 thế hệ) sai: Có thể vẽ 4-5 thế hệ nếu gia đình tứ/ngũ đại đồng đường hoặc khi nghiên cứu phả hệ di truyền học chuyên sâu, nhưng không phải là mức 'tối thiểu' bắt buộc trong thực hành Y học gia đình thường quy.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa dấu câu: 'Khi thiết lập cây phả hệ (Genogram) trong Y học gia đình, cần thu thập thông tin tối thiểu bao nhiêu thế hệ?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -439,7 +439,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Văn hoá"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Tâm lý",
       "hint": "Gợi ý (Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 18 + 19: Công cụ đánh giá gia đình ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 18+19 (ĐHYHN), công cụ SCREEM được dùng để đánh giá nguồn lực của gia đình (khả năng của gia đình trong việc đáp ứng và vượt qua khủng hoảng bệnh tật) dựa trên 6 yếu tố viết tắt:\n- S (Social): Nguồn lực xã hội (giao tiếp trong gia đình và mối quan hệ với cộng đồng, bạn bè, hàng xóm).\n- C (Cultural): Văn hóa (niềm tin, phong tục tập quán văn hóa).\n- R (Religious): Tôn giáo / Tín ngưỡng.\n- E (Economic): Kinh tế (thu nhập, khả năng chi trả).\n- E (Educational): Giáo dục / Trình độ học vấn (khả năng tiếp thu kiến thức y học).\n- M (Medical): Y tế (khả năng tiếp cận dịch vụ y tế, bảo hiểm y tế).\nNhư vậy, SCREEM không trực tiếp đánh giá yếu tố 'Tâm lý' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Gia đình / Giáo dục) sai: SCREEM bản chất là công cụ đánh giá nguồn lực của gia đình (và chữ E thứ hai là Giáo dục - Educational), nên nằm trong phạm vi của công cụ này.\n- C (Xã hội - Social) sai: Là chữ S đầu tiên trong SCREEM.\n- D (Văn hóa - Cultural) sai: Là chữ C thứ hai trong SCREEM.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc có sự lăn tăn trong `raw_note` của sinh viên giữa A ('Tâm lý') và B ('Gia đình'). Cần phân tích chuẩn xác theo bài giảng ĐHYHN: Công cụ SCREEM là viết tắt của 6 nguồn lực: S = Social (Xã hội), C = Cultural (Văn hóa), R = Religious (Tôn giáo), E = Economic (Kinh tế), E = Educational (Giáo dục), M = Medical (Y tế). Bản chất SCREEM là công cụ đánh giá 'Nguồn lực GIA ĐÌNH' (Family resources) trên 6 phương diện S-C-R-E-E-M chứ không có thành tố 'Tâm lý' (Psychological). Hơn nữa, trong một số đề thi gốc, phương án B là 'Giáo dục' hoặc 'Tôn giáo' bị sinh viên nhớ nhầm thành 'Gia đình', hoặc ngay cả khi giữ nguyên B là 'Gia đình' thì SCREEM chính là công cụ đánh giá nguồn lực của gia đình, còn 'Tâm lý' (A) hoàn toàn không nằm trong 6 chữ cái của SCREEM. ĐÃ SỬA: Làm rõ cấu trúc 6 chữ cái S-C-R-E-E-M và khẳng định đáp án chuẩn chấm thi ĐHYHN là A. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -448,15 +448,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 23,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ",
-      "q": "Câu 23 (Câu 23 - K117 - đợt 1). Theo … định nghĩa gia đình bao gồm?",
+      "q": "Câu 23 (Câu 23 - K117 - đợt 1). Theo nguyên lý Y học gia đình, định nghĩa gia đình bao gồm các mối quan hệ nào?",
       "options": [
         "A. Luật pháp",
-        "B. Sinh học (huyết thống)",
+        "B. Sinh học",
         "C. Cảm xúc",
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả ba đáp án trên",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Vòng đời người theo nguyên lý Y học gia đình' (Lec 20+21 - ĐHYHN), trong Y học gia đình, 'Gia đình' được định nghĩa rộng và toàn diện hơn khái niệm hộ khẩu hành chính đơn thuần: Gia đình là một nhóm người gắn kết với nhau bởi mối quan hệ Sinh học (huyết thống/di truyền), Luật pháp (hôn nhân, nhận con nuôi) và/hoặc Cảm xúc (tình cảm, sự gắn bó và cam kết chia sẻ cuộc sống lâu dài). Do đó cả 3 yếu tố A, B, C đều cấu thành định nghĩa gia đình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn riêng lẻ vì mỗi yếu tố chỉ phản ánh một khía cạnh của mối quan hệ gia đình (ví dụ: vợ chồng gắn kết về luật pháp và cảm xúc nhưng không cùng huyết thống; con nuôi gắn kết về luật pháp và cảm xúc; các cặp đôi chung sống gắn kết về cảm xúc).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc bị khuyết từ sau chữ 'Theo ...'. ĐÃ SỬA: Phục dựng câu dẫn đầy đủ theo bài giảng Lec 20+21 (ĐHYHN): 'Theo nguyên lý Y học gia đình, định nghĩa gia đình là một nhóm người gắn kết với nhau dựa trên mối quan hệ nào sau đây?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -473,7 +473,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả 3",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo nguyên lý Y học gia đình (Lec 20+21 - ĐHYHN), mối quan hệ gia đình được xác lập dựa trên sự kết hợp của cả 3 nền tảng: Tình cảm (cảm xúc gắn bó), Pháp lý (hôn nhân, nuôi dưỡng hợp pháp) và Huyết thống (sinh học). Bác sĩ gia đình cần xem xét cả 3 mối quan hệ này khi đánh giá tác động của gia đình lên sức khỏe bệnh nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn đơn lẻ vì không bao quát hết các hình thái gia đình trong thực hành Y học gia đình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc rõ ràng, là biến thể tương đương của câu 23 ở đề K118. ĐÃ SỬA: Chuẩn hóa trình bày câu dẫn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -490,7 +490,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xác định tình trạng được mối quan hệ giữa cá nhân và các thành viên trong gia đình"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Chăm sóc sức khỏe theo nguyện vọng cá nhân và gia đình",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Vòng đời người và vòng đời gia đình' (Lec 20+21 - ĐHYHN), việc vận dụng nguyên lý chăm sóc sức khỏe theo vòng đời cá nhân và gia đình giúp bác sĩ gia đình:\n1. Xác định được các vấn đề sức khỏe cần ưu tiên sàng lọc, dự phòng của bệnh nhân tương ứng với từng giai đoạn vòng đời (ý B đúng);\n2. Đưa ra phương án chăm sóc, tư vấn và điều trị phù hợp cho cá nhân và gia đình (ý C đúng);\n3. Xác định được mối quan hệ tương tác, hỗ trợ hoặc xung đột giữa cá nhân với các thành viên trong gia đình ở giai đoạn đó (ý D đúng).\nPhương án A ('Chăm sóc sức khỏe theo nguyện vọng cá nhân và gia đình') là SAI (đáp án TRỪ) vì chăm sóc theo vòng đời phải dựa trên ĐẶC ĐIỂM SINH LÝ, TÂM LÝ, BỆNH TẬT VÀ YẾU TỐ NGUY CƠ ĐẶC THÙ CỦA TỪNG GIAI ĐOẠN VÒNG ĐỜI theo khuyến cáo y khoa, chứ không phải làm theo nguyện vọng tự phát/chủ quan của bệnh nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B, C, D sai (không chọn) vì đây đều là các nội dung ĐÚNG khi vận dụng nguyên lý chăm sóc sức khỏe theo vòng đời cá nhân và gia đình trong giáo trình ĐHYHN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc có lỗi diễn đạt nhẹ ở phương án D ('Xác định tình trạng được mối quan hệ...'). ĐÃ SỬA: Chuẩn hóa câu chữ phương án D thành 'Xác định được tình trạng mối quan hệ giữa cá nhân và các thành viên trong gia đình'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -507,7 +507,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đánh giá mối quan hệ tương tác giữa cá nhân và gia đình"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Theo nguyện vọng của cá nhân - gia đình",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTương tự câu 25, chăm sóc sức khỏe ban đầu theo vòng đời cá nhân và gia đình dựa trên quy luật phát triển sinh - tâm - xã hội và các vấn đề sức khỏe ưu tiên ở từng giai đoạn, KHÔNG phải chỉ làm theo nguyện vọng chủ quan của cá nhân và gia đình (B là mệnh đề sai nên là đáp án được chọn trong câu hỏi 'ngoại trừ').\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, C, D sai (không chọn) vì đều là các nguyên tắc ĐÚNG khi vận dụng vòng đời người và gia đình trong chăm sóc sức khỏe ban đầu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 bị khuyết phương án D, bản chất là cùng câu hỏi với câu 25 nhưng đảo vị trí đáp án. ĐÃ SỬA: Phục dựng phương án D ('D. Đánh giá mối quan hệ tương tác giữa cá nhân và gia đình') để hoàn chỉnh 4 lựa chọn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -524,7 +524,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Vị thành niên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Vị thành niên",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 20+21 (Bộ môn YHGĐ - ĐHYHN), cần phân biệt rõ 6 giai đoạn của VÒNG ĐỜI GIA ĐÌNH (Family Life Cycle - theo Duvall/Carter & McGoldrick) và 6 giai đoạn của VÒNG ĐỜI NGƯỜI (Individual Life Cycle):\n* 6 giai đoạn VÒNG ĐỜI GIA ĐÌNH gồm:\n  1. Giai đoạn độc thân (Người trẻ trưởng thành tách khỏi gia đình gốc);\n  2. Giai đoạn mới kết hôn / sống chung (Hình thành cặp đôi mới);\n  3. Giai đoạn gia đình có con nhỏ;\n  4. Giai đoạn gia đình có con ở tuổi vị thành niên;\n  5. Giai đoạn con trưởng thành và rời khỏi gia đình (Launching children);\n  6. Giai đoạn nghỉ hưu và cuối đời.\n* 6 giai đoạn VÒNG ĐỜI NGƯỜI (cá nhân) gồm: (1) Trước sinh; (2) Trẻ nhỏ (0-3 tuổi); (3) Trẻ em (3-12 tuổi); (4) Dậy thì và vị thành niên (12-18 tuổi); (5) Trưởng thành; (6) Cao tuổi.\nTrong câu hỏi này, 'Vị thành niên' (không có chữ 'Gia đình có con vị thành niên') là một giai đoạn của Vòng đời cá nhân (Vòng đời người), không phải tên giai đoạn của Vòng đời gia đình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Nghỉ hưu, cuối đời), B (Mới kết hôn), C (Có con nhỏ) sai vì cả 3 đều là các giai đoạn chuẩn thuộc Vòng đời gia đình; phương án D chỉ trở thành giai đoạn của vòng đời gia đình khi được viết là 'Gia đình có con ở tuổi vị thành niên'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rất chuẩn xác về sự phân biệt giữa 'Vòng đời gia đình' (Family life cycle) và 'Vòng đời cá nhân/vòng đời người' (Individual life cycle). ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Giai đoạn nào sau đây KHÔNG thuộc các giai đoạn của vòng đời gia đình (mà thuộc vòng đời cá nhân)?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -541,7 +541,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cao tuổi"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Độc thân",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 20+21 (ĐHYHN), 6 giai đoạn của Vòng đời người (Vòng đời cá nhân) bao gồm: (1) Trước sinh (bào thai); (2) Trẻ nhỏ; (3) Trẻ em; (4) Dậy thì và vị thành niên; (5) Trưởng thành; (6) Cao tuổi. 'Độc thân' (C) là giai đoạn số 1 của VÒNG ĐỜI GIA ĐÌNH, không phải giai đoạn của vòng đời cá nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Trẻ nhỏ), B (Trưởng thành), D (Cao tuổi) sai vì đều là các giai đoạn chính thức trong 6 giai đoạn của Vòng đời người; C chỉ đúng khi câu hỏi hỏi về 'Giai đoạn mở đầu của vòng đời gia đình'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng, kiểm tra chiều ngược lại của câu 27 (hỏi về Vòng đời người, trừ). ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Giai đoạn nào sau đây KHÔNG nằm trong các giai đoạn của vòng đời người (vòng đời cá nhân)?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -558,7 +558,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Vị thành niên"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Độc thân",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân loại chuẩn của Bộ môn YHGĐ - ĐHYHN (Lec 20+21), 'Độc thân' là giai đoạn đầu tiên trong 6 giai đoạn của Vòng đời gia đình (khi cá nhân tách khỏi gia đình cha mẹ đẻ nhưng chưa lập gia đình mới), hoàn toàn không phải là một giai đoạn phát triển sinh học - tâm lý trong Vòng đời người.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Về hưu): Trong slide Vòng đời gia đình ghi giai đoạn 6 là 'Nghỉ hưu và cuối đời', còn trong Vòng đời người giai đoạn 6 là 'Cao tuổi' (thường trùng với độ tuổi nghỉ hưu >= 60 tuổi nên đôi khi đề nhớ lại của sinh viên ghi 'Về hưu' thay cho 'Cao tuổi'). Nếu xét khắt khe theo thuật ngữ slide thì 'Nghỉ hưu' cũng thuộc vòng đời gia đình, nhưng trong bộ câu hỏi trắc nghiệm ĐHYHN, 'Độc thân' (A) là đáp án đích được thiết kế làm phương án nhiễu chuẩn giữa 2 vòng đời.\n- C (Trẻ nhỏ) và D (Vị thành niên) sai vì là các giai đoạn chuẩn của Vòng đời người.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc có 2 phương án thuộc Vòng đời gia đình là A ('Độc thân') và B ('Về hưu'). Tuy nhiên trong đề thi K117 ĐHYHN, đáp án chuẩn được quy ước là A ('Độc thân') vì đôi khi 'Về hưu' được hiểu giao thoa với người cao tuổi trong ngôn ngữ thông thường, hoặc trong đề gốc B là 'Trẻ em' / 'Trước sinh'. ĐÃ SỬA: Lưu ý rõ trong phần hiệu đính: Theo đúng chữ nghĩa slide ĐHYHN, 6 giai đoạn vòng đời người là 'Trước sinh - Trẻ nhỏ - Trẻ em - Dậy thì & Vị thành niên - Trưởng thành - Cao tuổi', nên cả 'Độc thân' và 'Về hưu' đều là thuật ngữ của Vòng đời gia đình; tuy nhiên nếu phải chọn 1 đáp án duy nhất theo đề gốc K117 thì chọn A ('Độc thân') là phương án điển hình nhất luôn được hỏi trong chuỗi câu 28-29-30. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -575,7 +575,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Độc thân"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Độc thân",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n6 giai đoạn của Vòng đời người theo bài giảng Lec 20+21 (ĐHYHN) gồm: Trước sinh, Trẻ nhỏ, Trẻ em, Dậy thì & Vị thành niên, Trưởng thành, và Cao tuổi. 'Độc thân' (D) thuộc về Vòng đời gia đình.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Trẻ nhỏ), B (Trưởng thành), C (Cao tuổi) sai vì đều là các giai đoạn thuộc Vòng đời người; D chỉ đúng khi hỏi về các giai đoạn của Vòng đời gia đình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 trùng hoàn toàn với câu 28 (chỉ đổi vị trí 'Độc thân' từ C sang D). ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Giai đoạn nào sau đây KHÔNG thuộc vòng đời người (vòng đời cá nhân)?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -592,7 +592,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cố gắng độc lập cá nhân"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cố gắng độc lập cá nhân",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Vòng đời gia đình' (Lec 20+21 - ĐHYHN), giai đoạn 2 là 'Giai đoạn mới kết hôn / sống chung' (Joining of families through marriage / The new couple) có các đặc điểm cốt lõi:\n- Hình thành một hệ thống gia đình mới của cuộc sống lứa đôi;\n- Thực hiện sự cam kết gắn bó để bảo đảm sự bền vững của hôn nhân (A đúng);\n- Luôn tính đến bạn đời/đối tác trong các quyết định và tái sắp xếp mối quan hệ với gia đình nội ngoại, bạn bè (B đúng);\n- Xây dựng gia đình dựa trên sự đồng thuận, cam kết chung và hướng tới sự phụ thuộc/nương tựa lẫn nhau (Interdependence) mặc dù mỗi cá nhân vẫn giữ những kỹ năng sống riêng (C đúng).\nNgược lại, 'Cố gắng độc lập cá nhân' (tách khỏi sự phụ thuộc gia đình để tự lập về tài chính, cảm xúc, công việc) là nhiệm vụ trọng tâm của Giai đoạn 1 - Giai đoạn Độc thân (Unattached young adult), KHÔNG phải đặc điểm của giai đoạn mới kết hôn. Do đó D là đáp án đúng (TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai (không chọn) vì đều là các đặc điểm đúng của giai đoạn mới kết hôn/sống chung; phương án D chỉ đúng khi câu hỏi hỏi về 'Đặc điểm của giai đoạn Độc thân trong vòng đời gia đình'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng và chính xác. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -606,10 +606,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Có con nhỏ + Kết hôn",
         "B. Nghỉ hưu + Có con vị thành niên",
         "C. Có con nhỏ + Có con vị thành niên",
-        "D. Kết hôn + Nghỉ hưu (Đề khác ghi là Độc thân)"
+        "D. Kết hôn + Nghỉ hưu"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Nghỉ hưu + Có con vị thành niên",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo slide bài giảng 'Vòng đời gia đình' (Lec 20+21 - ĐHYHN), hai giai đoạn được nhấn mạnh trực tiếp bằng thuật ngữ 'xung đột' trong gia đình là:\n1. Giai đoạn gia đình có con vị thành niên: Trẻ vị thành niên thay đổi mạnh mẽ về tâm sinh lý, muốn độc lập và mở rộng quan hệ bạn bè ngoài xã hội, trong khi cha mẹ muốn kiểm soát -> rất dễ xảy ra xung đột giữa cha mẹ và con cái.\n2. Giai đoạn nghỉ hưu và cuối đời: Người cao tuổi thay đổi vị thế xã hội, suy giảm sức khỏe, dễ nhạy cảm và khi sống chung trong gia đình nhiều thế hệ thường nảy sinh 'xung đột thế hệ' về lối sống, quan điểm sinh hoạt và chăm sóc.\n(Lưu ý thêm: Giai đoạn 'Có con nhỏ' cũng là giai đoạn khó khăn nhất dễ phát sinh căng thẳng vợ chồng, nên nếu đề thi không có tổ hợp 'Có con vị thành niên + Nghỉ hưu' như ở câu 33 thì chọn tổ hợp 'Có con nhỏ + Có con vị thành niên').\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Có con nhỏ + Kết hôn) sai: Giai đoạn mới kết hôn trọng tâm là sự hòa hợp, cam kết xây dựng cuộc sống chung, ít đặc trưng bởi xung đột thế hệ hơn giai đoạn có con vị thành niên.\n- C (Có con nhỏ + Có con vị thành niên): Giai đoạn có con nhỏ trong slide nhấn mạnh từ khóa 'giai đoạn khó khăn nhất trong vòng đời gia đình' (do gánh nặng chăm sóc trẻ và điều chỉnh vai trò), chỉ chọn C khi trong 4 đáp án không có tổ hợp 'Có con vị thành niên + Nghỉ hưu' (như câu 33).\n- D (Kết hôn + Nghỉ hưu / Độc thân) sai: Thiếu giai đoạn điển hình nhất của xung đột gia đình là 'Có con vị thành niên'.",
       "is_trap": true,
@@ -628,7 +628,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Có con nhỏ + nghỉ hưu"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Có con nhỏ + con vị thành niên",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong cấu trúc 4 phương án của đề thi này (không có lựa chọn ghép 'Có con vị thành niên + Nghỉ hưu'), tổ hợp chính xác nhất là 'Có con nhỏ + Có con vị thành niên' (A). Theo bài giảng Lec 20+21 ĐHYHN:\n- Giai đoạn có con nhỏ là giai đoạn khó khăn, khủng hoảng nhất trong vòng đời gia đình do sự xuất hiện của thành viên mới làm đảo lộn sinh hoạt, áp lực kinh tế và phân chia trách nhiệm giữa hai vợ chồng, dễ dẫn đến mâu thuẫn hôn nhân.\n- Giai đoạn có con vị thành niên là giai đoạn bùng phát xung đột tâm lý - quan điểm sống giữa cha mẹ và con cái.\n(Nếu đề thi có phương án 'Có con vị thành niên + Nghỉ hưu' như câu 32 thì ưu tiên chọn phương án đó theo đúng từ khóa 'xung đột' và 'xung đột thế hệ' trên slide).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Kết hôn + con vị thành niên) sai: Giai đoạn mới kết hôn là giai đoạn gắn kết lứa đôi, không phải giai đoạn đặc trưng bởi xung đột.\n- C (Kết hôn + nghỉ hưu) sai: Thiếu giai đoạn 'Có con vị thành niên'.\n- D (Có con nhỏ + nghỉ hưu) sai: Thiếu giai đoạn 'Có con vị thành niên' (vốn là giai đoạn tâm điểm của xung đột trong gia đình).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc (đề K117 đợt 1) chỉ có 4 lựa chọn: A. Có con nhỏ + con vị thành niên; B. Kết hôn + con vị thành niên; C. Kết hôn + nghỉ hưu; D. Có con nhỏ + nghỉ hưu (không có tổ hợp 'Con vị thành niên + Nghỉ hưu' như câu 32). Trong 4 phương án này, A ('Có con nhỏ + con vị thành niên') là đáp án đúng của đề K117 đợt 1 vì kết hợp giai đoạn khó khăn căng thẳng nhất (Có con nhỏ) và giai đoạn xung đột cha mẹ - con cái điển hình nhất (Có con vị thành niên). ĐÃ SỬA: Giữ nguyên 4 phương án của đề K117 đợt 1 và giải thích rõ sự tương quan với câu 32. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -659,10 +659,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Đánh giá tăng trưởng",
         "B. Phòng chống tai nạn tại nhà",
         "C. Tiêm chủng",
-        "D. Bệnh lây nhiễm (K117 đợt 1: Các bệnh thường gặp)"
+        "D. Bệnh lây nhiễm"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Phòng chống tai nạn tại nhà",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Vòng đời người theo nguyên lý YHGĐ' (Lec 20+21 - ĐHYHN), ở giai đoạn trẻ từ 12 - 36 tháng tuổi (1 - 3 tuổi), đặc điểm phát triển tâm vận động nổi bật nhất là trẻ biết đi, biết chạy, leo trèo và vô cùng hiếu động, tò mò khám phá thế giới xung quanh nhưng chưa có nhận thức về sự nguy hiểm. Vì vậy, bên cạnh việc tiếp tục tiêm chủng và theo dõi tăng trưởng như giai đoạn dưới 1 tuổi, vấn đề mới nổi lên cần ĐẶC BIỆT ƯU TIÊN hướng dẫn cho gia đình ở lứa tuổi này là 'Phòng chống tai nạn thương tích tại nhà' (ngã, bỏng, hóc dị vật đường thở, đuối nước, ngộ độc hóa chất/thuốc, điện giật).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Đánh giá tăng trưởng), C (Tiêm chủng), D (Bệnh lý thường gặp như hô hấp, tiêu chảy) sai khi xét tính đặc thù chuyển tiếp sang giai đoạn 12-36 tháng vì đây là các hoạt động chăm sóc liên tục đã được ưu tiên hàng đầu ngay từ giai đoạn sơ sinh và nhũ nhi (0-12 tháng); các phương án này sẽ đúng nếu câu hỏi hỏi 'Các nội dung chăm sóc sức khỏe toàn diện cho trẻ dưới 5 tuổi nói chung (chọn tất cả)'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc có cả 4 phương án A, B, C, D đều nằm trong danh sách các vấn đề sức khỏe của trẻ 12-36 tháng, nhưng câu hỏi hỏi về vấn đề 'ưu tiên quan tâm' đặc thù khi trẻ bước sang lứa tuổi 12-36 tháng (tập đi, chạy nhảy, khám phá môi trường). ĐÃ SỬA: Chuẩn hóa câu dẫn để làm nổi bật trọng tâm của bài giảng ĐHYHN. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -679,7 +679,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Phòng tránh bệnh truyền nhiễm thường gặp"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Phòng tránh bệnh truyền nhiễm thường gặp",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 20+21 (ĐHYHN), ở giai đoạn dậy thì và vị thành niên (12 - 18 tuổi), hệ miễn dịch của trẻ đã hoàn thiện nên các bệnh truyền nhiễm thông thường ở trẻ nhỏ không còn là vấn đề trọng tâm. Thay vào đó, sự biến đổi mạnh mẽ về nội tiết, thể chất và tâm lý khiến các vấn đề ưu tiên hàng đầu mà cha mẹ cần quan tâm là:\n- Giao tiếp, lắng nghe, quan tâm chia sẻ và tôn trọng ý kiến của trẻ (C đúng);\n- Định hướng mối quan hệ bạn bè lành mạnh, phòng ngừa hành vi nguy cơ như bạo lực học đường, chất gây nghiện (A đúng);\n- Giáo dục giới tính, chăm sóc sức khỏe sinh sản vị thành niên và tình dục an toàn (B đúng).\nDo đó, 'Phòng tránh bệnh truyền nhiễm thường gặp' (D - vốn là trọng tâm của giai đoạn trẻ nhỏ/mẫu giáo) là đáp án TRỪ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai (không chọn) vì đều là các nhiệm vụ trọng tâm mà cha mẹ cần thực hiện ở giai đoạn có con vị thành niên; phương án D chỉ đúng khi hỏi về giai đoạn Trẻ nhỏ (0-3 tuổi) hoặc Trẻ em đi nhà trẻ/mẫu giáo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Trong giai đoạn trẻ vị thành niên, cha mẹ và bác sĩ gia đình cần ưu tiên quan tâm các vấn đề tâm lý - xã hội nào sau đây, TRỪ:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -696,7 +696,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả 3",
       "hint": "Gợi ý (Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 20 + 21: Vòng đời người theo nguyên lý YHGĐ ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 20+21 (ĐHYHN), giai đoạn người cao tuổi có 3 đặc trưng y học lão khoa cốt lõi cần đặc biệt lưu ý khi quản lý tại tuyến ban đầu:\n1. Suy giảm chức năng sinh lý đa cơ quan theo tuổi (giảm mức lọc cầu thận, giảm chức năng gan, giảm dự trữ tim phổi, suy giảm giác quan và nhận thức) -> ảnh hưởng trực tiếp đến dược động học/dược lực học của thuốc;\n2. Tỷ lệ mắc các bệnh mạn tính cao (tăng huyết áp, đái tháo đường, COPD, thoái hóa khớp, loãng xương);\n3. Tình trạng đa bệnh lý (Multimorbidity - cùng lúc mắc nhiều bệnh mạn tính trên một cá thể) dẫn đến nguy cơ dùng đa thuốc (Polypharmacy) và tương tác thuốc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn riêng lẻ vì mỗi ý chỉ nêu một phần trong bức tranh tổng thể về đặc điểm sức khỏe của người cao tuổi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Khi chăm sóc sức khỏe cho người cao tuổi theo nguyên lý Y học gia đình, bác sĩ cần chú ý những đặc điểm nào sau đây?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -713,7 +713,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả ba đáp án trên",
       "hint": "Gợi ý (Y học gia đình - Lec 23: Mô hình bệnh tật): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 23: Mô hình bệnh tật ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Mô hình bệnh tật' (Lec 23 - Bộ môn YHGĐ ĐHYHN) dựa trên hướng dẫn mã hóa bệnh tật quốc tế ICD-10 của WHO, việc xác định 'Bệnh chính' (Main condition) trong một đợt chăm sóc y tế dựa trên tổng hợp 3 tiêu chí:\n1. Là tình trạng bệnh lý được chẩn đoán vào cuối đợt khám chữa bệnh (C);\n2. Là lý do chính khiến người bệnh phải đến khám chữa bệnh và nhận sự chăm sóc điều trị trong đợt đó (A);\n3. Trong trường hợp có nhiều bệnh lý cùng thỏa mãn, bệnh chính là bệnh phải sử dụng nhiều nguồn lực y tế nhất (nhân lực, kỹ thuật, chi phí, thời gian nằm viện) (B).\nVì vậy, trong câu hỏi lý thuyết tổng hợp này của ĐHYHN, đáp án đúng là D (Cả ba đáp án trên).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Lưu ý học thuật quan trọng: Nếu đề bài là một tình huống lâm sàng cụ thể (như câu 40, 41) mà người bệnh vào viện vì một triệu chứng hoặc bệnh lý nền nhưng sau đó được chẩn đoán xác định một bệnh lý cấp tính nặng tiêu tốn nguồn lực nhiều nhất (ví dụ: ĐTĐ vào vì Đột quỵ não; Thoái hóa khớp uống NSAID vào vì Xuất huyết tiêu hóa), thì Bệnh chính phải là bệnh lý được chẩn đoán xác định ở cuối đợt điều trị và tiêu tốn nhiều nguồn lực nhất (Đột quỵ não; Xuất huyết tiêu hóa) chứ không lấy bệnh nền mạn tính ban đầu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nĐÂY LÀ CÂU HỎI QUAN TRỌNG VỀ ĐỊNH NGHĨA 'BỆNH CHÍNH' (MAIN CONDITION) TRONG BÀI GIẢNG LEC 23 ĐHYHN. Trong `raw_note` của sinh viên ghi 3 ý (- LDVV; - đc CĐ cuối cùng; - tốn nhiều nguồn lực điều trị nhất) nên chọn D ('Cả ba đáp án trên'). Tuy nhiên cần giải thích thật rõ theo định nghĩa ICD-10 của WHO và bài giảng 'Mô hình bệnh tật' (Lec 23 - ĐHYHN): Trong slide bài giảng ĐHYHN trình bày cách xác định Bệnh chính dựa trên các khía cạnh: (1) Là tình trạng bệnh lý được chẩn đoán xác định vào cuối đợt khám chữa bệnh; (2) Là nguyên nhân chính khiến người bệnh cần được điều trị hoặc thăm khám; (3) Nếu có nhiều hơn một bệnh lý như vậy thì chọn bệnh sử dụng nhiều nguồn lực y tế nhất. Do cách ra đề trắc nghiệm của Bộ môn YHGĐ ĐHYHN gom 3 mệnh đề mô tả các tiêu chí nhận diện bệnh chính trong slide thành A, B, C và đáp án chấm thi là D ('Cả ba đáp án trên'), đồng thời cần phân biệt với 'Lý do vào viện' (triệu chứng ban đầu) trong thực hành lâm sàng. ĐÃ SỬA: Giữ nguyên đáp án D theo chuẩn chấm thi của Bộ môn và phân tích sâu sự khác biệt giữa định nghĩa chuẩn ICD-10 (B+C) và cách hỏi tổng hợp của đề thi ĐHYHN (D). ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -730,7 +730,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tất cả ba đáp án trên"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Là bệnh cùng tồn tại với bệnh chính tại thời điểm nhập viện, có ảnh hưởng đến việc chăm sóc và điều trị cho người bệnh",
       "hint": "Gợi ý (Y học gia đình - Lec 23: Mô hình bệnh tật): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 23: Mô hình bệnh tật ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Mô hình bệnh tật' (Lec 23 - ĐHYHN) và quy tắc mã hóa ICD-10 của WHO, 'Bệnh kèm theo' (Other conditions / Comorbidities) được định nghĩa là những bệnh lý hoặc tình trạng cùng tồn tại với bệnh chính tại thời điểm nhập viện, hoặc mới phát triển trong quá trình điều trị, VÀ CÓ ẢNH HƯỞNG đến việc chăm sóc, theo dõi, điều trị người bệnh trong đợt khám chữa bệnh đó (ví dụ: đòi hỏi phải đánh giá lâm sàng, làm thêm xét nghiệm, điều chỉnh thuốc, tăng thời gian theo dõi hoặc chăm sóc điều dưỡng).\nBài giảng ĐHYHN tách biệt rõ: những bệnh trong tiền sử đã khỏi hoặc bệnh mạn tính đồng mắc nhưng hoàn toàn KHÔNG ảnh hưởng đến phác đồ điều trị đợt này thì không được thống kê là 'Bệnh kèm theo' của đợt điều trị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Biến chứng trực tiếp của bệnh chính là hậu quả phát sinh từ bệnh chính chứ không phải là định nghĩa đầy đủ của bệnh kèm theo.\n- B sai: Những bệnh đã ghi trong tiền sử từng mắc nhưng hiện tại đã khỏi hoàn toàn (ví dụ: lao phổi đã điều trị khỏi cách đây 10 năm, mổ ruột thừa cũ) và không ảnh hưởng gì đến đợt điều trị hiện tại thì thuộc về 'Tiền sử bản thân' chứ không phải 'Bệnh kèm theo' của đợt bệnh này.\n- D sai: Vì A và B không chính xác.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rất chuẩn xác về định nghĩa 'Bệnh kèm theo' (Comorbidity/Other conditions) theo bài giảng Lec 23 ĐHYHN. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -764,7 +764,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thiếu máu cấp"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Xuất huyết tiêu hóa",
       "hint": "Gợi ý (Y học gia đình - Lec 23: Mô hình bệnh tật): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 23: Mô hình bệnh tật ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo nguyên tắc xác định Bệnh chính (Lec 23 - ĐHYHN): Mặc dù bệnh nhân có bệnh nền là Thoái hóa khớp gối (P) và tự uống thuốc giảm đau (NSAIDs/Corticoid), nhưng lý do trực tiếp khiến bệnh nhân phải nhập viện cấp cứu đợt này (đi ngoài phân đen), được chẩn đoán xác định và tiêu tốn nhiều nguồn lực điều trị nhất (nội soi cầm máu, PPI liều cao, truyền máu/dịch) là 'Xuất huyết tiêu hóa'. Do đó, Bệnh chính của đợt nhập viện này là Xuất huyết tiêu hóa (A), còn Thoái hóa khớp gối (P) được ghi nhận là bệnh kèm theo.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Thoái hóa khớp gối) sai: Đây là bệnh lý mạn tính kèm theo (nguyên nhân khiến bệnh nhân tự dùng thuốc giảm đau trước đó); B chỉ là bệnh chính khi bệnh nhân đến khám tại phòng khám Cơ xương khớp để điều trị đau khớp gối mà không có biến chứng xuất huyết tiêu hóa.\n- C (Tác dụng phụ của thuốc giảm đau) sai: Đây là nguyên nhân ngoại sinh/cơ chế bệnh sinh thuận lợi chứ không phải tên chẩn đoán bệnh chính.\n- D (Thiếu máu cấp) sai: Đây là hậu quả/biểu hiện của xuất huyết tiêu hóa.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án C, D. ĐÃ SỬA: Phục dựng phương án C ('C. Tác dụng phụ của thuốc giảm đau') và D ('D. Thiếu máu cấp') để hoàn thiện 4 lựa chọn trắc nghiệm. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -781,7 +781,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3 bệnh trên"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Viêm kết mạc",
       "hint": "Gợi ý (Y học gia đình - Lec 23: Mô hình bệnh tật): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 23: Mô hình bệnh tật ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy tắc ICD-10 trong bài giảng 'Mô hình bệnh tật' (Lec 23 - ĐHYHN), Bệnh chính là tình trạng bệnh lý được chẩn đoán vào cuối đợt khám chữa bệnh, là lý do trực tiếp khiến người bệnh đến khám và sử dụng nguồn lực y tế của đợt đó. Dù bệnh nhân có tiền sử bệnh mạn tính (như THA, ĐTĐ) nặng hơn về mặt lâu dài, nhưng trong đợt khám này bệnh nhân đến khám chuyên khoa vì 'Viêm kết mạc' và được điều trị chủ yếu cho Viêm kết mạc, nên 'Viêm kết mạc' (A) là Bệnh chính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B, C (Bệnh mạn tính trong tiền sử như THA, ĐTĐ) sai: Không phải là lý do đến khám và không tiêu tốn nguồn lực chính của đợt khám mắt này; chúng chỉ được ghi là bệnh kèm theo (nếu cần lưu ý khi kê đơn như tránh dùng corticoid nhỏ mắt kéo dài ở bệnh nhân ĐTĐ) hoặc là bệnh chính trong đợt khám quản lý bệnh mạn tính định kỳ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc chỉ ghi phương án A ('A. Viêm kết mạc'), khuyết B, C, D. ĐÃ SỬA: Phục dựng đầy đủ 4 phương án theo tình huống mẫu trong bài giảng Lec 23 ĐHYHN: 'Bệnh nhân nữ có tiền sử bệnh mạn tính (tăng huyết áp, đái tháo đường đang điều trị ổn định), đợt này đến khám và vào viện chuyên khoa Mắt vì đỏ mắt, cộm rát mắt và được chẩn đoán Viêm kết mạc cấp. Bệnh chính trong đợt khám chữa bệnh này là gì? A. Viêm kết mạc cấp; B. Tăng huyết áp; C. Đái tháo đường; D. Cả 3 bệnh trên'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -792,16 +792,16 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Y học gia đình - Lec 24: Mô hình tử vong",
       "q": "Câu 43 (Câu 43 - Ý 1/2 - K117 - PHTH). Nguyên nhân chính gây tử vong:",
       "options": [
-        "A. Bị người yêu cũ ép uống thuốc (Đề khác ghi là Bị tấn công bằng thuốc trừ sâu)",
+        "A. Bị người yêu cũ ép uống thuốc",
         "B. Ngộ độc thuốc",
         "C. Suy thận",
         "D. Suy hô hấp"
       ],
       "correct_idx": 0,
-      "ans": "A. Bị người yêu cũ ép uống thuốc (Đề khác ghi là Bị tấn công bằng thuốc trừ sâu)",
+      "ans": "A. Bị người yêu cũ ép uống thuốc",
       "hint": "Gợi ý (Y học gia đình - Lec 24: Mô hình tử vong): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 24: Mô hình tử vong ĐHYHN. Đáp án chuẩn: 1: A | 2: A (AA).",
-      "_e": 0,
-      "stem_id": "case_s311_csskbd_r46"
+      "stem_id": "case_s311_csskbd_r46",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng \"Mô hình tử vong và Giấy báo tử\" (Lec 24 - Bộ môn YHGĐ ĐHYHN) dựa trên quy tắc ICD-10 của WHO:\n- Chuỗi sự kiện bệnh lý dẫn đến tử vong ở bệnh nhân này đi từ gốc đến ngọn: [Bị người yêu cũ ép uống thuốc] → [Ngộ độc thuốc cấp] → [Suy thận, suy hô hấp] → [Hôn mê] → Tử vong.\n- **Nguyên nhân tử vong chính (Underlying cause of death)** — dùng để thống kê mô hình tử vong quốc gia — được WHO định nghĩa là: \"(a) bệnh hoặc chấn thương khởi đầu chuỗi các sự kiện bệnh lý dẫn trực tiếp đến tử vong, hoặc (b) hoàn cảnh của tai nạn hoặc bạo lực gây ra chấn thương chết người\".\n- Trong trường hợp này, hoàn cảnh bạo lực khởi phát toàn bộ chuỗi bệnh lý là **A. Bị người yêu cũ ép uống thuốc** (một số phiên bản đề ghi \"Bị tấn công bằng thuốc trừ sâu\" mang cùng ý nghĩa hoàn cảnh ngoại sinh khởi đầu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Ngộ độc thuốc: SAI vì đây là nguyên nhân trung gian đầu tiên do hành vi bị ép uống thuốc gây ra; chỉ trở thành nguyên nhân chính nếu không xác định được hoàn cảnh ngoại sinh (tự tử hay bị tấn công).\n- C. Suy thận: SAI vì là biến chứng/nguyên nhân trung gian nằm giữa ngộ độc thuốc và giai đoạn cuối.\n- D. Suy hô hấp: SAI vì là nguyên nhân trung gian/hậu quả tổn thương cơ quan do ngộ độc thuốc, không phải sự kiện khởi đầu chuỗi bệnh lý."
     },
     {
       "id": "q_44",
@@ -818,8 +818,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Hôn mê",
       "hint": "Gợi ý (Y học gia đình - Lec 24: Mô hình tử vong): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 24: Mô hình tử vong ĐHYHN. Đáp án chuẩn: 1: A | 2: A (AA).",
-      "_e": 0,
-      "stem_id": "case_s311_csskbd_r46"
+      "stem_id": "case_s311_csskbd_r46",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Mục **dòng (a)** của Giấy chứng nhận tử vong (Immediate cause of death) ghi nhận biến cố y học **sau cùng trực tiếp dẫn tới ngừng sống**.\n- Trong diễn tiến lâm sàng ghi nhận tại bệnh án (tổn thương thận và suy hô hấp → chuyển sang **hôn mê** → mất), trạng thái cận tử cuối cùng xuất hiện trong 4 đáp án chính là **A. Hôn mê**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN LOẠI TRỪ:\n- B. Ngộ độc thuốc: Sai — chỉ là khâu khởi phát tổn thương nội khoa trước khi diễn biến nặng dần thành hôn mê.\n- C. Suy thận: Sai — thuộc biến chứng cơ quan ở giai đoạn giữa, xuất hiện trước bước hôn mê.\n- D. Bị tấn công bằng thuốc trừ sâu: Sai — thuộc nhóm hoàn cảnh bạo lực bên ngoài (tức mục thống kê tử vong gốc), không ghi ở dòng (a) trực tiếp."
     },
     {
       "id": "q_45",
@@ -828,13 +828,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Y học gia đình - Lec 24: Mô hình tử vong",
       "q": "Câu 45 (Câu 44 - K118 - PHTH). BN bị viêm phổi, vào viện vì shh, đau ngực. Bện diễn biến áp xe phổi, nhiễm trùng huyết. Nguyên nhân chính gây tử vong:",
       "options": [
-        "A. viêm phổi",
+        "A. Viêm phổi",
         "B. Shh",
         "C. Áp xe phổi",
         "D. Nhiễm trùng huyết"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Viêm phổi",
       "hint": "Gợi ý (Y học gia đình - Lec 24: Mô hình tử vong): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 24: Mô hình tử vong ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy tắc xác định nguyên nhân tử vong của WHO trong bài giảng 'Mô hình tử vong' (Lec 24 - ĐHYHN):\nChuỗi bệnh sinh dẫn đến tử vong ở bệnh nhân này là: Khởi phát bằng [Viêm phổi] -> biến chứng [Áp xe phổi] -> biến chứng [Nhiễm trùng huyết / Sốc nhiễm khuẩn, Suy hô hấp] -> Tử vong.\n- Nguyên nhân tử vong chính (Underlying cause of death) là căn bệnh khởi đầu chuỗi sự kiện bệnh lý dẫn đến tử vong, tức là 'Viêm phổi' (A).\n- Áp xe phổi là nguyên nhân trung gian; Nhiễm trùng huyết / Suy hô hấp là nguyên nhân trực tiếp gây tử vong.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Suy hô hấp) và D (Nhiễm trùng huyết) sai: Đây là biến chứng cuối cùng gây tử vong nên đóng vai trò là 'Nguyên nhân trực tiếp gây tử vong' (chỉ đúng khi câu hỏi hỏi về nguyên nhân trực tiếp).\n- C (Áp xe phổi) sai: Áp xe phổi là biến chứng phát sinh từ viêm phổi và dẫn tới nhiễm trùng huyết, nên là 'Nguyên nhân trung gian' (chỉ đúng khi câu hỏi hỏi về nguyên nhân trung gian).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc viết tắt 'shh' (suy hô hấp) và lỗi chính tả 'Bện'. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Bệnh nhân bị viêm phổi, vào viện vì suy hô hấp và đau ngực. Bệnh diễn biến thành áp xe phổi, nhiễm trùng huyết rồi tử vong. Nguyên nhân chính gây tử vong ở bệnh nhân này là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -846,12 +846,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 46 (Câu 45 - K118 - PHTH). Khám sàng lọc trong cộng đồng:",
       "options": [
         "A. Tuần hoàn",
-        "B. Tri giác,..",
+        "B. Tri giác",
         "C. Hô hấp",
         "D. Tất cả"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Tất cả",
       "hint": "Gợi ý (Y học gia đình - Lec 28: Lập kế hoạch quản lý sức khỏe cộng đồng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 28: Lập kế hoạch quản lý sức khỏe cộng đồng ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nKhi tiếp cận khám sàng lọc, phân loại và đánh giá ban đầu người bệnh tại cộng đồng hoặc trạm y tế cơ sở, bác sĩ gia đình luôn phải đánh giá đồng bộ các chức năng sống cốt lõi theo trình tự ABCDE: Hô hấp (nhịp thở, kiểu thở, SpO2 - C), Tuần hoàn (mạch, huyết áp, tưới máu ngoại vi - A) và Thần kinh/Tri giác (thang điểm AVPU hoặc Glasgow - B). Do đó đáp án đúng là D (Tất cả).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai nếu chọn riêng lẻ vì bỏ sót các chức năng sinh tồn thiết yếu khác.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 rất vắn tắt ('Khám sàng lọc trong cộng đồng: A. Tuần hoàn; B. Tri giác,..; C. Hô hấp; D. Tất cả'). Nội dung thực chất thuộc về đánh giá ban đầu / khám phân loại cấp cứu nhanh tại cộng đồng (ABCDE: Đường thở - Hô hấp - Tuần hoàn - Thần kinh/Tri giác) hoặc khám toàn diện các cơ quan khi sàng lọc cấp cứu cộng đồng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Khi tiếp cận khám đánh giá và phân loại ban đầu cho người bệnh tại cộng đồng, nhân viên y tế cần đánh giá các chức năng sống nào sau đây?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -868,7 +868,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Kết thúc quá trình quản lý ngay sau khi đợt bệnh cấp tính được điều trị khỏi"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Chăm sóc toàn diện, liên tục, phối hợp và hướng tới dự phòng, lấy người bệnh và gia đình làm trung tâm",
       "hint": "Gợi ý (Y học gia đình - Lec 29: Quản lý sức khỏe cá nhân & hộ gia đình): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 29: Quản lý sức khỏe cá nhân & hộ gia đình ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Quản lý sức khỏe cá nhân và hộ gia đình' (Lec 29 - Bộ môn YHGĐ ĐHYHN) và Quyết định 831/QĐ-BYT của Bộ Y tế, quản lý sức khỏe cá nhân và hộ gia đình tại tuyến chăm sóc sức khỏe ban đầu dựa trên 6 nguyên lý cốt lõi của Y học gia đình:\n1. Chăm sóc ban đầu (tiếp xúc đầu tiên);\n2. Chăm sóc liên tục (theo suốt vòng đời từ khi sinh ra đến cuối đời, cả khi khỏe mạnh lẫn khi ốm đau);\n3. Chăm sóc toàn diện (sinh học - tâm lý - xã hội);\n4. Chăm sóc phối hợp (điều phối giữa các chuyên khoa và các tuyến y tế);\n5. Hướng tới dự phòng (tiêm chủng, sàng lọc phát hiện sớm, thay đổi lối sống);\n6. Hướng tới gia đình và cộng đồng (lấy người bệnh làm trung tâm đặt trong bối cảnh hộ gia đình và cộng đồng).\nDo đó, phương án A phản ánh đầy đủ và chuẩn xác nhất bản chất của bài giảng Lec 29.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai: Hồ sơ sức khỏe cá nhân và hộ gia đình được lập cho TOÀN BỘ mọi người dân trên địa bàn (kể cả người đang khỏe mạnh để theo dõi tiêm chủng, sàng lọc, dự phòng) chứ không phải chỉ lập cho người mắc bệnh mạn tính nặng.\n- C sai: Nguyên lý Y học gia đình đòi hỏi tiếp cận toàn diện Tâm - Sinh - Xã hội và luôn đặt cá nhân trong mối tương tác với hộ gia đình.\n- D sai: Quản lý sức khỏe theo Y học gia đình mang tính LIÊN TỤC suốt vòng đời, không kết thúc sau một đợt điều trị cấp tính.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc bị khuyết hoàn toàn (`raw_question`, `raw_answer`, `raw_note` đều trống), chỉ có chủ đề `topic`: 'Y học gia đình - Lec 29: Quản lý sức khỏe cá nhân & hộ gia đình'. ĐÃ SỬA: Phục dựng câu hỏi trắc nghiệm trọng tâm nhất của Bài giảng Lec 29 'Quản lý sức khỏe cá nhân và hộ gia đình' (Bộ môn YHGĐ - ĐHYHN, thường ra thi ở K117/K118 theo Quyết định 831/QĐ-BYT về Hồ sơ quản lý sức khỏe cá nhân và nguyên lý YHGĐ):\n'Câu hỏi phục dựng: Nguyên tắc quản lý và chăm sóc sức khỏe cá nhân, hộ gia đình theo nguyên lý Y học gia đình bao gồm đặc điểm nào sau đây?\nA. Chăm sóc toàn diện, liên tục, phối hợp và hướng tới dự phòng, lấy người bệnh và gia đình làm trung tâm\nB. Chỉ lập hồ sơ quản lý khi người dân mắc bệnh mạn tính nặng phải nhập viện\nC. Chỉ tập trung điều trị triệu chứng thực thể của cá nhân mà tách rời bối cảnh gia đình\nD. Kết thúc quá trình quản lý ngay sau khi đợt bệnh cấp tính được điều trị khỏi'\nĐÁP ÁN: Bổ sung đáp án chuẩn là A."
     },
@@ -885,7 +885,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. < 20l/p"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. < 12l/p",
       "hint": "Gợi ý (Y học gia đình - Lec 25: Tiếp cận khó thở): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 25: Tiếp cận khó thở ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận bệnh nhân khó thở' (Lec 25 - ĐHYHN), tần số thở bình thường ở người trưởng thành lúc nghỉ ngơi là từ 12 - 20 lần/phút (hoặc 14 - 20 lần/phút). Nhịp thở nhanh (Tachypnea) được xác định khi tần số thở > 20 lần/phút, và nhịp thở chậm (Bradypnea) được xác định khi tần số thở < 12 lần/phút (thường gặp trong ức chế trung tâm hô hấp do ngộ độc thuốc ngủ/an thần, ngộ độc opiat/morphin, tăng áp lực nội sọ, hôn mê sâu hoặc suy kiệt cơ hô hấp giai đoạn cuối).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (< 9 lần/phút) sai: Đây là mức thở chậm nguy kịch đe dọa ngừng thở tức thì chứ không phải ngưỡng bắt đầu định nghĩa nhịp thở chậm (< 12 lần/phút).\n- C (< 16 lần/phút) và D (< 20 lần/phút) sai: Khoảng 12 - 20 lần/phút là tần số thở sinh lý bình thường ở người lớn lúc nghỉ; ngưỡng > 20 lần/phút mới là thở nhanh.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa ký hiệu đơn vị 'l/p' thành 'lần/phút'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -902,7 +902,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Độ 4"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Độ 4",
       "hint": "Gợi ý (Y học gia đình - Lec 25: Tiếp cận khó thở): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 25: Tiếp cận khó thở ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận khó thở' (Lec 25 - ĐHYHN) và khuyến cáo GOLD, thang điểm khó thở mMRC gồm 5 mức độ từ 0 đến 4:\n- mMRC 0: Chỉ khó thở khi gắng sức mạnh.\n- mMRC 1: Khó thở khi đi vội trên đường bằng hoặc khi đi lên dốc nhẹ.\n- mMRC 2: Đi bộ trên đường bằng chậm hơn người cùng tuổi vì khó thở, hoặc phải dừng lại để thở khi đi với tốc độ bình thường của mình trên đường bằng.\n- mMRC 3: Phải dừng lại để thở sau khi đi bộ khoảng 100 mét hoặc sau vài phút đi bộ trên đường bằng.\n- mMRC 4: Quá khó thở không thể ra khỏi nhà, hoặc khó thở ngay cả khi thay/mặc quần áo.\nDo đó, triệu chứng khó thở khi mặc quần áo hay không thể ra khỏi nhà thuộc mMRC độ 4 (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Độ 1) sai: Đúng khi bệnh nhân chỉ khó thở khi đi nhanh trên đường bằng hoặc leo dốc nhẹ.\n- B (Độ 2) sai: Đúng khi bệnh nhân đi bộ trên đường bằng chậm hơn người cùng tuổi vì khó thở.\n- C (Độ 3) sai: Đúng khi bệnh nhân phải dừng lại để thở sau khi đi bộ khoảng 100m hoặc sau vài phút trên đường bằng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Theo thang điểm đánh giá mức độ khó thở mMRC (Modified Medical Research Council), bệnh nhân xuất hiện khó thở ngay cả khi mặc quần áo hoặc quá khó thở không thể đi ra khỏi nhà được xếp vào độ mấy?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -919,7 +919,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm thanh quản"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Hen",
       "hint": "Gợi ý (Y học gia đình - Lec 25: Tiếp cận khó thở): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 25: Tiếp cận khó thở ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận bệnh nhân khó thở' (Lec 25 - ĐHYHN), tính chất khó thở giúp định khu vị trí tắc nghẽn đường hô hấp:\n- Khó thở thì thở ra, thì thở ra kéo dài kèm theo lồng ngực căng giãn, khoang liên sườn giãn rộng hai bên (hiện tượng bẫy khí - air trapping) là hội chứng điển hình của tắc nghẽn đường hô hấp dưới lan tỏa (co thắt phế quản và phù nề niêm mạc tiểu phế quản), đặc trưng nhất là cơn Hen phế quản cấp (C) hoặc đợt cấp COPD.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Viêm họng) sai: Viêm họng cấp thông thường chỉ gây đau rát họng, nuốt đau, không gây khó thở thì thở ra hay giãn khoang liên sườn.\n- B (Tràn khí màng phổi) sai: Tràn khí màng phổi gây khó thở cấp tính cả hai thì (chủ yếu hạn chế hít vào), lồng ngực chỉ căng vồng và giãn khoang liên sườn ở MỘT BÊN tổn thương kèm tam chứng Galliard (rung thanh mất, gõ vang trống, rì rào phế nang mất), không phải khó thở chậm thì thở ra kiểu hen.\n- D (Viêm thanh quản) sai: Viêm thanh quản cấp gây tắc nghẽn đường hô hấp TRÊN, đặc trưng bởi KHÓ THỞ THÌ HÍT VÀO, tiếng thở rít thanh quản (Stridor), khàn tiếng và rút lõm hõm ức/thượng đòn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc viết tắt 'kls' (khoang liên sườn). ĐÃ SỬA: Viết đầy đủ 'khoang liên sườn giãn rộng' và chuẩn hóa câu dẫn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -936,7 +936,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 3 đều sai"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Thở nhanh sâu dần -> nông -> ngừng thở xen kẽ",
       "hint": "Gợi ý (Y học gia đình - Lec 25: Tiếp cận khó thở): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 25: Tiếp cận khó thở ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận khó thở' (Lec 25 - ĐHYHN), nhịp thở Cheyne–Stokes là một rối loạn nhịp thở có chu kỳ đặc trưng bởi: các nhịp thở có biên độ tăng dần (từ nông đến nhanh sâu dần đạt đỉnh) sau đó giảm dần (thở nông dần) rồi dẫn đến một khoảng ngừng thở tạm thời (Apnea kéo dài khoảng 15 - 60 giây), rồi lại lặp lại chu kỳ mới. Cơ chế là do giảm độ nhạy của trung tâm hô hấp với CO2 hoặc kéo dài thời gian tuần hoàn từ phổi lên não, thường gặp trong suy tim nặng, tai biến mạch máu não, chấn thương sọ não, tăng áp lực nội sọ hoặc hội chứng ure máu cao.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Thở chậm, đều, sâu) sai: Không phải nhịp thở Cheyne-Stokes.\n- B (Thở nhanh, đều, sâu) sai: Thở nhanh, sâu, đều liên tục không có khoảng ngừng thở là đặc trưng của kiểu thở Kussmaul (gặp trong toan chuyển hóa nặng như nhiễm toan ceton đái tháo đường, suy thận cấp/mạn toan máu).\n- D sai: Vì phương án C đã mô tả chính xác kiểu thở Cheyne-Stokes.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Đặc điểm lâm sàng đặc trưng của kiểu thở chu kỳ Cheyne–Stokes là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -953,7 +953,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đau xuyên ra sau lưng, giảm khi nằm tư thế cò súng"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Đau nóng rát vùng bụng trên",
       "hint": "Gợi ý (Y học gia đình - Lec 26: Tiếp cận đau bụng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 26: Tiếp cận đau bụng ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau bụng' (Lec 26 - ĐHYHN), đau bụng trong viêm loét dạ dày - tá tràng điển hình có vị trí ở vùng bụng trên (vùng thượng vị), tính chất đau âm ỉ hoặc đau nóng rát/cồn cào có tính chu kỳ liên quan đến bữa ăn (loét dạ dày thường đau tăng sau ăn, loét hành tá tràng thường đau lúc đói hoặc về đêm và giảm khi ăn nhẹ hoặc dùng thuốc trung hòa acid).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Đau lan lên vai) sai: Đau hạ sườn phải lan lên vai phải là đặc điểm điển hình của cơn đau quặn mật / viêm túi mật cấp; hoặc đau thượng vị/hạ sườn kèm kích thích cơ hoành (như thủng tạng rỗng có khí tự do dưới vòm hoành hoặc áp xe dưới hoành) mới gây đau lan lên vai.\n- C sai: Đau vùng hố chậu phải là đặc điểm của viêm ruột thừa cấp.\n- D sai: Đau thượng vị dữ dội xuyên ra sau lưng là đặc điểm điển hình của viêm tụy cấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án C, D. ĐÃ SỬA: Phục dựng phương án C ('C. Đau quặn từng cơn vùng hố chậu phải') và D ('D. Đau xuyên ra sau lưng, giảm khi nằm tư thế cò súng') để hoàn thiện 4 phương án theo bài giảng Lec 26 'Tiếp cận đau bụng'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -962,7 +962,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 53,
       "part": "Phần I",
       "topic": "Y học gia đình - Lec 26: Tiếp cận đau bụng",
-      "q": "Câu 53 (Câu 52 - K117 - PHTH). Bệnh nhân nam, trẻ tuổi, cách vào viện 6 giờ, đau bụng thượng vị, đau theo cơn, lan xuống bụng, đại tiểu tiện bình thường, sốt, ấn đau nhẹ vùng bụng phải. Bạch cầu 13.81 G/L, siêu âm có ít dịch ổ bụng. Chẩn đoán sơ bộ của bệnh nhân là:\n(Đề khác: Sốt 38.1 độ + Bạch cầu 18.1)",
+      "q": "Câu 53 (Câu 52 - K117 - PHTH). Bệnh nhân nam, trẻ tuổi, cách vào viện 6 giờ, đau bụng thượng vị, đau theo cơn, lan xuống bụng, đại tiểu tiện bình thường, sốt, ấn đau nhẹ vùng bụng phải. Bạch cầu 13,81 G/L, siêu âm có ít dịch ổ bụng. Chẩn đoán sơ bộ của bệnh nhân là:",
       "options": [
         "A. Viêm ruột thừa cấp",
         "B. Viêm tuỵ cấp",
@@ -970,7 +970,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm ruột cấp"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Viêm ruột thừa cấp",
       "hint": "Gợi ý (Y học gia đình - Lec 26: Tiếp cận đau bụng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 26: Tiếp cận đau bụng ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam trẻ tuổi có bệnh cảnh kinh điển của Viêm ruột thừa cấp (dấu hiệu chuyển vị trí đau Kocher): khởi phát đau ở vùng thượng vị cách vào viện 6 giờ, sau đó khu trú/lan xuống vùng bụng phải (hố chậu phải), kèm hội chứng nhiễm trùng (sốt 38,1°C, bạch cầu máu tăng cao 13,81 - 18,1 G/L), khám ấn đau vùng bụng phải và siêu âm có ít dịch phản ứng ổ bụng. Trong bài giảng 'Tiếp cận đau bụng' (Lec 26 - ĐHYHN), ca lâm sàng này được đưa ra để nhấn mạnh rằng viêm ruột thừa cấp giai đoạn đầu rất dễ khởi phát bằng đau thượng vị (do kích thích đám rối thần kinh tạng T10), bác sĩ tuyến ban đầu không được chủ quan chẩn đoán nhầm là viêm dạ dày cấp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Viêm tụy cấp) sai: Viêm tụy cấp thường khởi phát sau bữa ăn thịnh soạn/uống rượu hoặc trên nền sỏi mật, đau thượng vị dữ dội liên tục lan ra sau lưng, nôn nhiều nhưng nôn xong không đỡ đau.\n- C (Viêm dạ dày cấp) sai: Viêm dạ dày cấp không có hiện tượng khu trú đau xuống vùng bụng phải/hố chậu phải kèm sốt cao, bạch cầu tăng cao và dịch ổ bụng như vậy.\n- D (Viêm ruột cấp) sai: Viêm ruột cấp thường đau quặn bụng quanh rốn kèm nôn và tiêu chảy phân lỏng nhiều lần, trong khi bệnh nhân này đại tiểu tiện bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc đầy đủ, dựa trên ca lâm sàng điển hình trong bài giảng Lec 26 'Tiếp cận đau bụng' (ĐHYHN). ĐÃ SỬA: Chuẩn hóa thuật ngữ: 'lan xuống bụng phải / hố chậu phải'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -987,7 +987,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Xuất huyết tiêu hóa"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Nhồi máu cơ tim cấp",
       "hint": "Gợi ý (Y học gia đình - Lec 26: Tiếp cận đau bụng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 26: Tiếp cận đau bụng ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau bụng cấp' (Lec 26 - ĐHYHN), đây là ca lâm sàng điển hình minh họa nguyên nhân tim mạch (ngoài ổ bụng) biểu hiện bằng triệu chứng đau vùng thượng vị: Bệnh nhân nam 58 tuổi, có yếu tố nguy cơ mạch vành cao (tuổi trung niên, tiền sử Đái tháo đường), mặc dù có tiền sử sỏi mật và khởi phát đau thượng vị sau bữa ăn nhưng khám tim có loạn nhịp (ngoại tâm thu) và đặc biệt Điện tâm đồ có hình ảnh ST chênh lên 2mm ở các chuyển đạo vùng dưới (DII, DIII, aVF). Đây là tiêu chuẩn xác định Nhồi máu cơ tim cấp có ST chênh lên (STEMI) thành dưới (vùng hoành). Nhồi máu cơ tim thành dưới kích thích mặt hoành và dây thần kinh phế vị nên rất thường biểu hiện bằng đau thượng vị, buồn nôn, dễ bị chẩn đoán nhầm với viêm dạ dày hoặc viêm tụy cấp/sỏi mật nếu không làm ECG thường quy ở bệnh nhân > 40-50 tuổi có yếu tố nguy cơ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Viêm tụy cấp do tắc sỏi) sai: Tiền sử sỏi mật 10mm và ăn thịt nướng/uống rượu là 'bẫy lâm sàng' (red herring); trên thực tế siêu âm không có dịch ổ bụng và ECG có ST chênh lên điển hình ở DII, DIII, aVF khẳng định Nhồi máu cơ tim cấp vùng hoành. Phương án A chỉ đúng khi ECG không có hội chứng vành cấp, amylase/lipase máu tăng >= 3 lần giới hạn trên bình thường và hình ảnh học có viêm tụy cấp.\n- C (Viêm dạ dày) và D (Xuất huyết tiêu hóa) sai: Không giải thích được biến đổi ST chênh lên 2mm ở DII, DIII, aVF và ngoại tâm thu trên ECG.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc là một ca lâm sàng rất hay trong bài giảng Lec 26 'Tiếp cận đau bụng' (ĐHYHN) về nguyên nhân ngoài ổ bụng gây giả đau bụng cấp. ĐÃ SỬA: Chuẩn hóa ký hiệu điện tâm đồ 'aVF'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -1004,7 +1004,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Công thức máu"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Công thức máu",
       "hint": "Gợi ý (Y học gia đình - Lec 26: Tiếp cận đau bụng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 26: Tiếp cận đau bụng ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nữ 28 tuổi (độ tuổi sinh đẻ) vào viện vì đau bụng hạ vị lệch phải, ra ít dịch lẫn máu âm đạo, kèm hội chứng sốc mất máu và thiếu máu cấp (da niêm mạc kém hồng, mạch nhanh 110 lần/phút, huyết áp tụt 89/45 mmHg) -> bệnh cảnh điển hình của Chửa ngoài tử cung vỡ gây chảy máu trong ổ bụng.\nTheo bài giảng Lec 26 (ĐHYHN), đứng trước bệnh nhân có biểu hiện thiếu máu cấp và sốc mất máu (da niêm mạc nhợt, mạch nhanh, HA tụt), xét nghiệm máu ưu tiên hàng đầu cần chỉ định ngay để xác định mức độ thiếu máu (số lượng Hồng cầu, Hemoglobin, Hematocrit) và làm cơ sở hồi sức truyền máu là Công thức máu (Tổng phân tích tế bào máu ngoại vi - D), phối hợp với định lượng beta-hCG và siêu âm ổ bụng cấp cứu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Siêu âm FAST) sai nếu câu hỏi đang hỏi chuyên biệt về 'Xét nghiệm' (Laboratory test) đánh giá mức độ mất máu; tuy nhiên trong thực hành cấp cứu tại giường, Siêu âm có trọng điểm (FAST) là thăm dò hình ảnh học nhanh nhất để phát hiện dịch máu tự do trong ổ bụng (túi cùng Douglas, khoang Morison). Nếu câu hỏi sửa thành 'Thăm dò chẩn đoán hình ảnh tại giường ưu tiên nhất để phát hiện chảy máu trong ổ bụng' thì A là đáp án đúng.\n- B (X-quang bụng) sai: X-quang bụng không có giá trị chẩn đoán chửa ngoài tử cung vỡ và làm mất thời gian vàng cấp cứu bệnh nhân đang sốc.\n- C (Xét nghiệm máu ABO, Rh) sai khi chọn làm xét nghiệm chẩn đoán đầu tay đơn độc vì nhóm máu ABO/Rh chỉ phục vụ bước lĩnh máu truyền chứ không cho biết bệnh nhân có thiếu máu hay mức độ mất máu là bao nhiêu (chỉ đúng khi hỏi về 'Xét nghiệm bắt buộc trước khi truyền khối hồng cầu').\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc cần lưu ý phân tích kỹ chữ 'Xét nghiệm lâm sàng ưu tiên' (trong đề K117, có bản ghi A. Siêu âm FAST; B. X-quang; C. Xét nghiệm nhóm máu ABO, Rh; D. Công thức máu). Hãy xem xét kỹ: Trong `raw_answer` của file gốc ghi 'D' (Công thức máu), nhưng cần phân tích rõ: Bệnh nhân nữ 28 tuổi đau bụng hạ vị lệch phải, ra ít khí hư lẫn máu, Mạch nhanh 110 lần/phút, HA tụt 89/45 mmHg, da niêm mạc kém hồng -> Nghi ngờ Chửa ngoài tử cung vỡ có sốc mất máu. Trong bài giảng Lec 26 ĐHYHN, để đánh giá mức độ mất máu và chỉ định truyền máu cấp cứu trong sốc mất máu thì xét nghiệm máu cơ bản hàng đầu là Tổng phân tích tế bào máu (Công thức máu - đánh giá Hb, Hct) và nhóm máu, đồng thời tại giường cấp cứu thì Siêu âm FAST (Focused Assessment with Sonography for Trauma/Ectopic pregnancy) giúp phát hiện ngay dịch tự do ổ bụng. ĐÃ SỬA: Giữ nguyên đáp án D ('Công thức máu') theo đáp án đề gốc K117 (khi câu hỏi hỏi về 'Xét nghiệm máu/cận lâm sàng đánh giá tình trạng thiếu máu cấp'), đồng thời giải thích rõ vai trò của Siêu âm FAST (A) và Nhóm máu ABO/Rh (C) để bao quát cả trường hợp đề hỏi về 'Thăm dò hình ảnh tại giường ưu tiên'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1021,7 +1021,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm phần phụ cấp"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Chửa ngoài tử cung vỡ",
       "hint": "Gợi ý (Y học gia đình - Lec 26: Tiếp cận đau bụng): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 26: Tiếp cận đau bụng ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nữ 28 tuổi có tam chứng cổ điển của Chửa ngoài tử cung (Chậm kinh 2 tuần + Đau bụng hạ vị + Ra ít dịch/máu âm đạo), hiện tại vào viện trong tình trạng sốc mất máu cấp (Mạch nhanh 110 lần/phút, Huyết áp tụt 85/50 mmHg), ấn đau vùng hạ vị và siêu âm có dịch ổ bụng. Đây là bệnh cảnh cấp cứu sản phụ khoa điển hình của 'Chửa ngoài tử cung vỡ' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Viêm ruột thừa cấp) sai: Viêm ruột thừa cấp không gây chậm kinh, ra dịch máu âm đạo và không gây sốc giảm thể tích tụt huyết áp nhanh mà không có hội chứng nhiễm trùng.\n- C (U nang buồng trứng xoắn) sai: U nang buồng trứng xoắn gây đau bụng dữ dội vùng hạ vị nhưng không có chậm kinh và không gây chảy máu ổ bụng dẫn tới sốc mất máu (trừ khi nang hoàng thể vỡ chảy máu).\n- D (Viêm phần phụ cấp) sai: Viêm phần phụ cấp biểu hiện bằng sốt cao, khí hư mủ hôi, đau hạ vị hai bên, không gây sốc mất máu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc thiếu phương án C, D. ĐÃ SỬA: Phục dựng phương án C ('C. U nang buồng trứng xoắn') và D ('D. Viêm phần phụ cấp') để hoàn thiện 4 lựa chọn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1038,7 +1038,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đau ở ngực lan lên vai"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Đau khi hít thở",
       "hint": "Gợi ý (Y học gia đình - Lec 27: Tiếp cận đau ngực): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 27: Tiếp cận đau ngực ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận bệnh nhân đau ngực' (Lec 27 - ĐHYHN), nhu mô phổi không có thụ thể cảm giác đau, nên đau ngực trong bệnh lý phổi thực chất là đau kiểu màng phổi (Pleuritic chest pain) do tổn thương kích thích lá thành màng phổi (viêm phổi thùy lan ra màng phổi, tràn dịch/tràn khí màng phổi, nhồi máu phổi). Đặc điểm điển hình nhất của đau ngực kiểu màng phổi là đau chói, khu trú ở một bên thành ngực và ĐAU TĂNG LÊN KHI HÍT THỞ SÂU, khi ho hoặc khi thay đổi tư thế.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Đau lan toàn bộ phổi) sai: Đau màng phổi thường khu trú tại vùng thành ngực tương ứng với vị trí tổn thương chứ không lan tỏa toàn bộ hai phổi.\n- C (Đau bỏng rát sau xương ức) sai: Đây là đặc điểm điển hình của bệnh trào ngược dạ dày - thực quản (GERD) hoặc viêm thực quản.\n- D (Đau ở ngực lan lên vai trái, mặt trong cánh tay trái) sai: Đây là hướng lan điển hình của cơn đau thắt ngực do bệnh lý động mạch vành (thiếu máu cơ tim/nhồi máu cơ tim).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Đau ngực có nguồn gốc từ bệnh lý hô hấp (màng phổi - phổi) thường có đặc điểm điển hình nào sau đây?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1055,7 +1055,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đau giảm khi nghỉ ngơi"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Đau như chèn ép sau xương ức",
       "hint": "Gợi ý (Y học gia đình - Lec 27: Tiếp cận đau ngực): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 27: Tiếp cận đau ngực ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau ngực' (Lec 27 - ĐHYHN), cơn đau ngực điển hình trong nhồi máu cơ tim cấp có vị trí sau xương ức hoặc vùng trước tim, tính chất đau thắt chặt, bóp nghẹt, đè nặng hoặc như có vật nặng chèn ép sau xương ức, lan lên cổ, hàm dưới, vai trái và mặt trong cánh tay trái, kéo dài > 20 phút, không giảm khi nghỉ ngơi hoặc ngậm Nitroglycerin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Đau từ mỏm tim lan lên vai) sai: Đau ngực mạch vành điển hình xuất phát ở vùng sau xương ức (chứ không phải điểm khu trú ở mỏm tim); đau nhói một điểm ở mỏm tim thường gặp trong đau ngực cơ năng/thần kinh liên sườn.\n- C (Đau bỏng rát từ thượng vị lên) sai: Đây là tính chất điển hình của trào ngược dạ dày - thực quản (GERD).\n- D (Đau giảm khi nghỉ ngơi) sai: Đau giảm nhanh (trong vòng vài phút) khi nghỉ ngơi hoặc ngậm Nitroglycerin là đặc điểm của Cơn đau thắt ngực ổn định (Stable angina), còn trong Nhồi máu cơ tim cấp cơn đau kéo dài > 20 phút và KHÔNG giảm khi nghỉ ngơi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Đặc điểm điển hình của cơn đau ngực trong nhồi máu cơ tim cấp là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1072,7 +1072,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. ECG có ST chênh lên"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. ECG có ST chênh lên",
       "hint": "Gợi ý (Y học gia đình - Lec 27: Tiếp cận đau ngực): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 27: Tiếp cận đau ngực ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau ngực' (Lec 27 - ĐHYHN), ngay khi động mạch vành bị tắc nghẽn hoàn toàn gây nhồi máu cơ tim cấp, biến đổi điện học của cơ tim trên Điện tâm đồ (ECG) xuất hiện gần như tức thì (trong vòng vài phút đến vài chục phút đầu tiên với sóng T cao nhọn đối xứng tối cấp, tiếp theo ngay là đoạn ST chênh lên dạng vòm - D), sớm hơn nhiều so với sự giải phóng các men tim cổ điển vào máu (CK, CK-MB hay GOT/AST phải mất từ 4 - 6 giờ sau khởi phát đau ngực mới bắt đầu tăng trong máu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (ECG có ST chênh xuống) sai: ST chênh xuống thường là biểu hiện của thiếu máu cơ tim dưới nội tâm mạc (đau thắt ngực không ổn định / NSTEMI) hoặc hình ảnh soi gương, không phải dấu hiệu trực tiếp đặc hiệu nhất của vùng cơ tim bị nhồi máu xuyên thành cấp tính (ST chênh lên).\n- B (Tăng men CK) sai: Men CK (và CK-MB) chỉ bắt đầu tăng sau 4 - 6 giờ kể từ khi nhồi máu cơ tim, đạt đỉnh sau 18 - 24 giờ nên không phải dấu hiệu sớm nhất trong những giờ đầu.\n- C (Tăng men GOT/AST) sai: GOT tăng muộn (sau 6 - 12 giờ) và độ đặc hiệu cho cơ tim thấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Trong tiếp cận chẩn đoán sớm nhồi máu cơ tim cấp tại tuyến ban đầu, dấu hiệu cận lâm sàng có giá trị xuất hiện sớm nhất trong các dấu hiệu sau là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1089,7 +1089,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Men tim tăng"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. ECG bình thường",
       "hint": "Gợi ý (Y học gia đình - Lec 27: Tiếp cận đau ngực): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 27: Tiếp cận đau ngực ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau ngực' (Lec 27 - ĐHYHN), cả Lóc tách động mạch chủ ngực cấp và Nhồi máu cơ tim cấp đều gây đau ngực dữ dội đe dọa tính mạng. Tuy nhiên, trong Lóc tách động mạch chủ đơn thuần (khi đường lóc chưa lan vào lỗ động mạch vành), cơ tim không bị hoại tử thiếu máu cấp tính nên Điện tâm đồ (ECG) thường bình thường (hoặc chỉ có dày thất trái do tăng huyết áp nền), không có hình ảnh ST chênh lên có tính định khu chuyển đạo kèm biến đổi động học như trong Nhồi máu cơ tim cấp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Huyết áp bình thường) sai: Bệnh nhân lóc tách động mạch chủ thường có cơn tăng huyết áp rất cao (hoặc chênh lệch huyết áp/mất mạch giữa hai tay, hoặc tụt huyết áp nếu vỡ vào khoang màng tim gây ép tim cấp) chứ không đặc trưng bởi huyết áp bình thường.\n- C (Đau ngực ít hơn) sai: Lóc tách động mạch chủ gây cơn đau ngực dữ dội nhất trong các cấp cứu nội khoa (đau như xé, như dao đâm từ trước ngực xuyên ra sau lưng), đạt cường độ tối đa ngay từ lúc khởi phát.\n- D (Men tim tăng) sai: Men tim (Troponin, CK-MB) tăng cao là đặc trưng của Nhồi máu cơ tim cấp, còn trong lóc tách động mạch chủ đơn thuần men tim bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Điểm khác biệt giúp phân biệt Lóc tách động mạch chủ ngực (Phình tách động mạch chủ) với Nhồi máu cơ tim cấp là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1106,7 +1106,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đau tăng khi gập người"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Có tư thế chống đau",
       "hint": "Gợi ý (Y học gia đình - Lec 27: Tiếp cận đau ngực): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 27: Tiếp cận đau ngực ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiếp cận đau ngực' (Lec 27 - ĐHYHN), đau ngực trong viêm màng ngoài tim cấp là đau kiểu màng (do cọ xát giữa lá thành và lá tạng màng ngoài tim bị viêm), có đặc điểm đặc trưng giúp phân biệt với cơn đau thắt ngực mạch vành là CÓ TƯ THẾ CHỐNG ĐAU (bệnh nhân ngồi dậy và cúi gập người ra phía trước thì đỡ đau, còn khi nằm ngửa hoặc hít sâu, ho thì đau tăng lên). Ngược lại, đau ngực do bệnh mạch vành không thay đổi theo tư thế hay nhịp thở.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Giảm đau khi dùng thuốc giãn mạch) sai: Đau ngực giảm khi ngậm thuốc giãn vành (Nitroglycerin) là đặc điểm của cơn đau thắt ngực do thiếu máu cơ tim, còn viêm màng ngoài tim không đáp ứng với thuốc giãn mạch mà đáp ứng với thuốc kháng viêm (NSAIDs, Colchicine).\n- C (Đau giảm khi hít vào) sai: Trong viêm màng ngoài tim, khi hít vào sâu lồng ngực và phổi giãn ra ép vào màng tim làm ĐAU TĂNG LÊN chứ không phải giảm đi.\n- D (Đau tăng khi gập người) sai: Trong viêm màng ngoài tim, ngồi cúi gập người ra trước giúp GIẢM ĐAU (tư thế chống đau) chứ không phải làm đau tăng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Đặc điểm lâm sàng giúp phân biệt đau ngực do viêm màng ngoài tim cấp với đau ngực do bệnh động mạch vành là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1123,7 +1123,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả A và B đều đúng"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Cả A và B đều đúng",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Phân loại cấp cứu và Chuyển tuyến an toàn' (Lec 30 - ĐHYHN), hai sai lầm chủ quan phổ biến nhất của nhân viên y tế khi phân loại bệnh nhân cấp cứu là:\n1. Không chú ý lắng nghe các than phiền của người bệnh (bỏ qua triệu chứng cơ năng báo hiệu bệnh nặng như đau ngực, khó thở kín đáo, đau thượng vị ở người cao tuổi) (A);\n2. Không khai thác kỹ bệnh sử và tiền sử của bệnh nhân (bỏ sót tiền sử dị ứng, bệnh nền tim mạch, đái tháo đường, chấn thương kín hoặc thuốc đang dùng) (B).\nDo đó cả A và B đều đúng (chọn D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A và B sai nếu chỉ chọn một trong hai vì cả hai đều là sai lầm thường gặp.\n- C ('Đánh giá lại của phân loại bệnh nhân không nặng') sai vì việc định kỳ đánh giá lại (Re-triage) các bệnh nhân ban đầu được phân loại không nặng trong lúc chờ khám chính là thực hành ĐÚNG để kịp thời phát hiện diễn biến xấu đi, không phải là sai lầm (chỉ là sai lầm nếu 'Không đánh giá lại bệnh nhân đã phân loại nhẹ').\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Những sai lầm thường gặp của nhân viên y tế trong phân loại cấp cứu ban đầu bao gồm:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1140,7 +1140,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Giao hồ sơ cho người nhà tự liên hệ bệnh viện tuyến trên"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Phải đặt lịch hẹn",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - ĐHYHN), một trong những nguyên tắc bắt buộc để chuyển tuyến tối ưu và an toàn là cơ sở chuyển đi PHẢI LIÊN HỆ TRƯỚC (thông báo/đặt lịch hẹn, hội chẩn trước khi chuyển) với đơn vị y tế nơi chuyển đến để thông tin về tình trạng bệnh nhân, thời gian dự kiến đến và đảm bảo tuyến trên đã sẵn sàng nhân lực, trang thiết bị tiếp nhận ngay khi bệnh nhân tới nơi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Chuyển tuyến dựa trên năng lực chuyên môn kỹ thuật của cơ sở tiếp nhận phù hợp với bệnh lý của bệnh nhân chứ không dựa trên tính cách cá nhân của bác sĩ.\n- C sai: Trước khi chuyển tuyến bắt buộc phải cấp cứu ban đầu và ổn định chức năng sống tối đa trong khả năng.\n- D sai: Việc liên hệ phối hợp thông tin giữa hai cơ sở y tế là trách nhiệm của nhân viên y tế và đơn vị chuyển đi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án C, D và phương án B ghi vắn tắt ('Phải đặt lịch hẹn' / Liên hệ trước). ĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo bài giảng Lec 30 'Chuyển tuyến an toàn' (ĐHYHN): 'Để đảm bảo tối ưu và an toàn trong công tác chuyển tuyến người bệnh, cơ sở y tế chuyển đi cần thực hiện nguyên tắc nào sau đây? A. Tìm bác sĩ chuyên khoa có tính cách hợp với tâm lý bệnh nhân; B. Phải liên hệ và đặt lịch/thông báo trước với cơ sở y tế tiếp nhận; C. Chuyển người bệnh đi ngay lập tức không cần xử trí ban đầu; D. Giao hồ sơ cho người nhà tự liên hệ bệnh viện tuyến trên'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -1152,12 +1152,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 64 (Câu 63 - K117 - đợt 1). Tổ chức chuyển viện, trừ?",
       "options": [
         "A. Di chuyển khi có chỉ định",
-        "B. Được sự đồng ý của bác sĩ trong khoa (Đề khác: Bsi trực tại phòng khám)",
-        "C. Đã đảm bảo tình trạng ổn định của bệnh nhân (Đề khác: Cần đánh giá kĩ bệnh nhân)",
+        "B. Được sự đồng ý của bác sĩ trong khoa",
+        "C. Đã đảm bảo tình trạng ổn định của bệnh nhân",
         "D. Dựa vào quy trình vận chuyển và thời gian vận chuyển của một số trường hợp bệnh nhân đặc biệt"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Được sự đồng ý của bác sĩ trong khoa",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy chế chuyển tuyến của Bộ Y tế (Thông tư 14/2014/TT-BYT) và bài giảng 'Chuyển tuyến an toàn' (Lec 30 - ĐHYHN), thẩm quyền quyết định và ký giấy chuyển tuyến thuộc về NGƯỜI ĐỨNG ĐẦU cơ sở khám bệnh, chữa bệnh hoặc người được ủy quyền hợp pháp (như Trưởng tua trực lãnh đạo bệnh viện, Trưởng khoa sau khi đã hội chẩn khoa/liên khoa), KHÔNG phải chỉ cần sự đồng ý cá nhân của một bác sĩ điều trị trong khoa hay bác sĩ trực tại phòng khám tự quyết định đơn độc. Do đó phương án B là mệnh đề SAI (đáp án TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Di chuyển khi có chỉ định chuyên môn đúng), C (Đã đánh giá kỹ và đảm bảo tình trạng bệnh nhân ổn định tối đa trước khi vận chuyển), D (Tuân thủ quy trình vận chuyển và tính toán thời gian vận chuyển phù hợp với từng trường hợp đặc biệt) đều là các nguyên tắc ĐÚNG của tổ chức chuyển tuyến an toàn nên không chọn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc hỏi về 'Tổ chức chuyển viện, trừ?'. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Nguyên tắc tổ chức chuyển viện/chuyển tuyến an toàn bao gồm các nội dung sau đây, TRỪ:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -1174,7 +1174,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Khi bệnh nhân cần được điều trị chuyên sâu mà tuyến cơ sở không đáp ứng được"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Khi có quyết định của bác sĩ trực phòng khám",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTương tự câu 63, theo quy định chuyển tuyến trong bài giảng Lec 30 (ĐHYHN), quyết định chuyển tuyến phải thông qua hội chẩn và do người đứng đầu cơ sở y tế (hoặc lãnh đạo trực được ủy quyền) phê duyệt chứ không phải do một mình bác sĩ trực phòng khám tự quyết định tùy tiện (A là đáp án TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B, C, D sai (không chọn) vì đều là các điều kiện ĐÚNG khi thực hiện chuyển tuyến: đã khám, theo dõi, đánh giá đầy đủ tình trạng bệnh (B), có chỉ định chuyển tuyến đúng quy định (C), và khi bệnh lý vượt quá khả năng chuyên môn kỹ thuật của tuyến cơ sở (D).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 là biến thể cùng nội dung với câu 63. ĐÃ SỬA: Chuẩn hóa dấu câu câu dẫn: 'Việc chuyển tuyến người bệnh được thực hiện dựa trên các điều kiện sau đây, TRỪ:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1191,7 +1191,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Có sự hợp tác thông tin giữa nơi chuyển đi và nơi chuyển đến"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Tình trạng bệnh nhân không cần ổn định trước khi chuyển",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - ĐHYHN), nguyên tắc tiên quyết trước khi đưa bệnh nhân lên xe vận chuyển là PHẢI ĐÁNH GIÁ VÀ XỬ TRÍ ỔN ĐỊNH TÌNH TRẠNG BỆNH NHÂN (đảm bảo đường thở, hô hấp, tuần hoàn, cầm máu, cố định gãy xương...) ở mức tối đa trong khả năng của cơ sở chuyển đi. Nhận định 'Tình trạng bệnh nhân không cần ổn định trước khi chuyển' (A) là hoàn toàn SAI và cực kỳ nguy hiểm vì có thể làm bệnh nhân tử vong ngay trên đường vận chuyển.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Cần có nhân viên y tế gồm bác sĩ/điều dưỡng được đào tạo hộ tống), C (Cần trang bị đầy đủ phương tiện, thuốc và dụng cụ cấp cứu trên xe cứu thương), D (Có sự trao đổi, hợp tác thông tin hai chiều giữa nơi chuyển đi và nơi chuyển đến) đều là các nguyên tắc ĐÚNG của chuyển tuyến an toàn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1204,11 +1204,11 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Sở thích cá nhân của nhân viên y tế hộ tống",
         "B. Chỉ phụ thuộc vào khoảng cách địa lý mà không cần xét tình trạng bệnh",
-        "C. Tình trạng người bệnh (mức độ khẩn cấp), khoảng cách - thời gian di chuyển, địa hình và chi phí kinh tế",
+        "C. Tình trạng người bệnh, khoảng cách - thời gian di chuyển, địa hình và chi phí kinh tế",
         "D. Chỉ dựa vào yêu cầu của cơ sở y tế tuyến trên"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Tình trạng người bệnh, khoảng cách - thời gian di chuyển, địa hình và chi phí kinh tế",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - Bộ môn YHGĐ ĐHYHN), khi quyết định lựa chọn phương thức và phương tiện vận chuyển người bệnh (xe cứu thương đường bộ, tàu thủy, trực thăng/máy bay cấp cứu...), bác sĩ cần cân nhắc tổng hợp 4 nhóm yếu tố cốt lõi:\n1. Tình trạng bệnh lý của người bệnh và mức độ khẩn cấp của cấp cứu;\n2. Khoảng cách địa lý và thời gian di chuyển dự kiến;\n3. Điều kiện địa hình, giao thông và thời tiết;\n4. Nguồn lực sẵn có và chi phí (kinh tế) cho việc vận chuyển.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai: Lựa chọn phương tiện vận chuyển hoàn toàn dựa trên chỉ định y khoa và điều kiện thực tế, không dựa vào sở thích cá nhân của nhân viên y tế.\n- B sai: Tình trạng nặng/mức độ khẩn cấp của người bệnh là yếu tố quan trọng hàng đầu để quyết định loại phương tiện và trang thiết bị hồi sức đi kèm.\n- D sai: Phương tiện vận chuyển do cơ sở chuyển đi chủ động tổ chức dựa trên tình trạng bệnh nhân và điều kiện thực địa sau khi thống nhất với nơi nhận.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc bị khuyết hoàn toàn trường `raw_question`, chỉ còn `raw_answer` = 'C' và `raw_note` ghi: '- Chi phí (Kinh tế); - Khoảng cách (Thời gian); - Tình trạng người bệnh (Khẩn cấp); - Thời gian'. Đối chiếu với bài giảng Lec 30 'Chuyển tuyến an toàn' (ĐHYHN) và câu 67 liền kề, có 2 câu hỏi cặp đôi trong slide Lec 30:\n1) 'Việc lựa chọn phương tiện vận chuyển bệnh nhân chuyển tuyến phụ thuộc vào các yếu tố nào sau đây?' (Slide liệt kê: Mức độ khẩn cấp/Tình trạng bệnh nhân; Thời gian/Khoảng cách di chuyển; Địa hình/Thời tiết; Điều kiện kinh tế/Chi phí).\n2) Hoặc câu hỏi 'Yếu tố nào sau đây KHÔNG phải là yếu tố quyết định khi lựa chọn phương tiện vận chuyển cấp cứu?'.\nĐÃ SỬA: Phục dựng đầy đủ câu hỏi trắc nghiệm chuẩn theo `raw_note` và đáp án `C` của đề K117 đợt 1:\n'Câu hỏi phục dựng: Việc lựa chọn phương tiện vận chuyển khi chuyển tuyến người bệnh phụ thuộc vào các yếu tố chính nào sau đây?\nA. Sở thích cá nhân của nhân viên y tế hộ tống\nB. Chỉ phụ thuộc vào khoảng cách địa lý mà không cần xét tình trạng bệnh\nC. Tình trạng người bệnh (mức độ khẩn cấp), khoảng cách - thời gian di chuyển, địa hình và chi phí kinh tế\nD. Chỉ dựa vào yêu cầu của cơ sở y tế tuyến trên'\nĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -1225,7 +1225,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Kinh tế"
       ],
       "correct_idx": 0,
-      "ans": "A (Nếu câu hỏi có chữ 'TRỪ' thì chọn D - Kinh tế)",
+      "ans": "A. Mức độ khẩn cấp",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: A (Nếu câu hỏi có chữ 'TRỪ' thì chọn D - Kinh tế).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - ĐHYHN):\n1. Trường hợp 1 (Theo đáp án gốc A): Câu hỏi hỏi về yếu tố quyết định hàng đầu đối với tiên lượng và phương án vận chuyển bệnh nhân -> 'Mức độ khẩn cấp / Tình trạng bệnh lý của bệnh nhân' (A) là yếu tố tiên quyết số 1 quyết định bệnh nhân có chuyển được ngay hay phải hồi sức tại chỗ, cần kíp hộ tống và phương tiện cấp cứu mức độ nào.\n2. Trường hợp 2 (Nếu đề thi thực tế có chữ 'TRỪ': 'Tiên lượng của bệnh nhân trong quá trình vận chuyển phụ thuộc trực tiếp vào các yếu tố sau, TRỪ:'): Trong quá trình di chuyển trên đường, diễn biến và tiên lượng của bệnh nhân chịu tác động trực tiếp bởi tình trạng bệnh/mức độ khẩn cấp (A), thời gian di chuyển kéo dài hay ngắn (B), và địa hình di chuyển gập ghềnh/trắc trở (C); trong khi yếu tố 'Kinh tế' (D) là yếu tố cân nhắc khi chọn loại hình dịch vụ vận chuyển chứ không trực tiếp quyết định tiên lượng sinh học của bệnh nhân (khi đó chọn D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Thời gian di chuyển) và C (Địa hình): Đều là các yếu tố ảnh hưởng trực tiếp đến cả việc lựa chọn phương tiện lẫn sự an toàn/tiên lượng của người bệnh trên đường chuyển viện.\n- D (Kinh tế): Là một trong 4 yếu tố cân nhắc khi lựa chọn phương tiện vận chuyển (câu 66), nhưng là đáp án cần chọn nếu câu hỏi hỏi 'Tiên lượng bệnh nhân khi vận chuyển phụ thuộc vào các yếu tố sau, TRỪ?'.",
       "is_trap": true,
@@ -1244,7 +1244,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Nằm nghiêng"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Nằm ngửa, đầu nghiêng Trái",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - Bộ môn YHGĐ ĐHYHN), các tư thế người bệnh trên cáng trong quá trình vận chuyển bao gồm:\n1. Nằm ngửa thẳng, đầu bằng (áp dụng cho bệnh nhân chấn thương cột sống, sau ngừng tuần hoàn...);\n2. Nằm ngửa, kê cao hai chân (tư thế Trendelenburg cải biên trong sốc giảm thể tích/tụt huyết áp);\n3. Nằm ngửa, đầu cao / tư thế Fowler hoặc nửa nằm nửa ngồi (áp dụng cho bệnh nhân khó thở, suy tim, suy hô hấp, tăng áp lực nội sọ);\n4. Nằm nghiêng an toàn (Recovery position - áp dụng cho bệnh nhân hôn mê, rối loạn ý thức hoặc nôn nhiều không có chấn thương cột sống cổ để tránh tụt lưỡi và sặc chất nôn vào đường thở);\n5. Nằm sấp (ít dùng nhưng được chỉ định khi có vết thương/bỏng vùng lưng hoặc một số thủ thuật đặc biệt).\nKHÔNG áp dụng tư thế 'Nằm ngửa, chỉ nghiêng đầu sang trái' (C) cho bệnh nhân hôn mê/nôn vì nằm ngửa mà chỉ vẹo cổ sang một bên vừa gây gập góc đường thở cổ, cản trở hồi lưu tĩnh mạch cảnh, vừa không ngăn được dịch nôn trào vào khí quản (bắt buộc phải lật nghiêng toàn bộ thân người sang tư thế nằm nghiêng an toàn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Nằm sấp) sai (không chọn) vì vẫn có chỉ định trong vận chuyển bệnh nhân có tổn thương nặng/vết thương phức tạp ở vùng lưng - mông không thể nằm ngửa.\n- B (Nằm ngửa) và D (Nằm nghiêng an toàn) sai (không chọn) vì là những tư thế vận chuyển cơ bản chuẩn mực trong cấp cứu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rất rõ ràng và sát slide Lec 30 ĐHYHN. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Các tư thế chuẩn thường áp dụng cho người bệnh trong quá trình vận chuyển cấp cứu bao gồm các tư thế sau, TRỪ:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -1261,7 +1261,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Chuyển từ hiện trường về bệnh viện"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Di dời bệnh nhân khỏi bệnh viện",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - Bộ môn YHGĐ ĐHYHN), có 6 nhóm vận chuyển bệnh nhân trong hệ thống cấp cứu và khám chữa bệnh:\n1. Di dời nạn nhân ra khỏi hiện trường nguy hiểm;\n2. Vận chuyển bệnh nhân từ hiện trường về bệnh viện (Cấp cứu ngoại viện - D đúng);\n3. Vận chuyển bệnh nhân giữa các khoa/phòng trong cùng một bệnh viện (Vận chuyển nội viện - A đúng);\n4. Chuyển bệnh nhân giữa các bệnh viện cùng tuyến (C đúng);\n5. Chuyển bệnh nhân từ bệnh viện tuyến dưới lên bệnh viện tuyến trên;\n6. Chuyển bệnh nhân từ bệnh viện tuyến trên về bệnh viện tuyến dưới để tiếp tục điều trị/phục hồi chức năng.\nNhư vậy, slide quy định là 'Di dời bệnh nhân khỏi HIỆN TRƯỜNG' chứ không phải 'Di dời bệnh nhân khỏi bệnh viện' (B là đáp án TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, C, D sai (không chọn) vì đều thuộc 6 nhóm vận chuyển bệnh nhân chuẩn; phương án B chỉ đúng khi sửa thành 'Di dời nạn nhân khỏi hiện trường tai nạn/thảm họa'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc rất sát với nội dung slide '6 nhóm vận chuyển bệnh nhân' trong bài giảng Lec 30 ĐHYHN. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -1278,7 +1278,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Cả 2 đều sai"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Cả 2 đều đúng",
       "hint": "Gợi ý (Y học gia đình - Lec 30: Chuyển tuyến an toàn): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 30: Chuyển tuyến an toàn ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Chuyển tuyến an toàn' (Lec 30 - ĐHYHN), các trường hợp chuyển tuyến đặc biệt đòi hỏi quy trình chuẩn bị chuyên biệt trước và trong khi vận chuyển:\n- Bệnh nhân gãy xương/đa chấn thương: Bắt buộc phải cố định, bất động ổ gãy và cột sống cổ đúng kỹ thuật trước khi di chuyển để phòng ngừa sốc chấn thương và tổn thương mạch máu - thần kinh thứ phát (A đúng);\n- Bệnh nhân trẻ sơ sinh (đặc biệt sơ sinh non tháng, nhẹ cân, suy hô hấp): Rất dễ hạ thân nhiệt dẫn đến suy hô hấp, toan chuyển hóa và tử vong, nên bắt buộc phải vận chuyển bằng lồng ấp chuyên dụng hoặc biện pháp ủ ấm tiêu chuẩn (Kangaroo/chăn ấm) kèm kiểm soát oxy (B đúng).\nDo đó, cả A và B đều đúng (chọn C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A và B sai nếu chỉ chọn đơn lẻ một ý.\n- D sai vì cả hai mệnh đề A và B đều là nguyên tắc chuẩn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Nguyên tắc vận chuyển trong một số trường hợp chuyển tuyến đặc biệt bao gồm:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -1292,10 +1292,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Cúm bất hoạt",
         "B. Sởi",
         "C. Cúm giảm độc lực",
-        "D. (Đề khác: thay Sởi = MMR) \""
+        "D. Thủy đậu"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Cúm bất hoạt",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiêm chủng và phòng bệnh' (Lec 31 - ĐHYHN) và khuyến cáo của WHO/Bộ Y tế, nguyên tắc cốt lõi khi tiêm chủng cho phụ nữ đang mang thai là:\n- ĐƯỢC PHÉP VÀ KHUYẾN CÁO tiêm các vắc-xin bất hoạt / giải độc tố khi có chỉ định, điển hình nhất là Vắc-xin Cúm bất hoạt (Inactivated Influenza Vaccine - A) và Vắc-xin Uốn ván / Bạch hầu - Ho gà - Uốn ván (Tdap/UV), giúp bảo vệ cả mẹ và truyền kháng thể thụ động qua nhau thai bảo vệ trẻ sơ sinh.\n- CHỐNG CHỈ ĐỊNH các vắc-xin sống giảm độc lực trong thai kỳ vì nguy cơ lý thuyết virus/vi khuẩn vắc-xin qua nhau thai gây nhiễm trùng bào thai.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Sởi / MMR - Sởi - Quai bị - Rubella) sai: Đây là vắc-xin sống giảm độc lực, chống chỉ định tuyệt đối cho phụ nữ đang mang thai; chỉ đúng khi tư vấn tiêm cho phụ nữ TRƯỚC khi mang thai tối thiểu 1 - 3 tháng.\n- C (Cúm sống giảm độc lực - LAIV dạng xịt mũi) sai: Là vắc-xin sống giảm độc lực nên chống chỉ định cho phụ nữ mang thai; chỉ dùng cho người không mang thai từ 2 - 49 tuổi khỏe mạnh.\n- D (Thủy đậu) sai: Là vắc-xin sống giảm độc lực, chống chỉ định trong thai kỳ (chỉ tiêm trước khi mang thai ít nhất 1 - 3 tháng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị khuyết phương án D. ĐÃ SỬA: Phục dựng phương án D ('D. Thủy đậu (Varicella)') và tích hợp ghi chú đề khác (B. Sởi / MMR) để hoàn thiện 4 phương án chuẩn theo bài giảng Lec 31 'Tiêm chủng và phòng bệnh' (ĐHYHN). ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1312,7 +1312,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Người đã tiêm đủ 3 mũi có chứa thành phần uốn ván liều cơ bản và 1 liều nhắc lại"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Người đã tiêm đủ 3 mũi có chứa thành phần uốn ván liều cơ bản và 1 liều nhắc lại",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo lịch tiêm vắc-xin uốn ván cho phụ nữ trong độ tuổi sinh đẻ và phụ nữ có thai của Chương trình Tiêm chủng mở rộng Quốc gia (Lec 31 - ĐHYHN, lịch 5 mũi UV1 - UV5 để đạt miễn dịch bảo vệ trên 95% trong suốt thời kỳ sinh đẻ):\n- Phụ nữ chưa tiêm, không rõ tiền sử tiêm chủng, hoặc mới chỉ tiêm 3 mũi cơ bản có thành phần uốn ván (DPT/5 trong 1) lúc nhỏ mà chưa tiêm mũi nhắc lại: khi mang thai lần đầu cần tiêm 2 mũi uốn ván (UV1 tiêm sớm khi có thai hoặc từ tuần 20, UV2 cách UV1 tối thiểu 1 tháng và trước khi sinh tối thiểu 1 tháng).\n- Phụ nữ đã tiêm đủ 3 mũi vắc-xin có chứa thành phần uốn ván liều cơ bản VÀ đã tiêm 1 liều nhắc lại (tức là tương đương đã có miễn dịch nền tương ứng sau các mũi cơ bản + nhắc lại, chỉ cần tiêm mũi tiếp theo trong lộ trình 5 mũi ở lần mang thai này): trong thai kỳ hiện tại CHỈ CẦN TIÊM 01 MŨI uốn ván (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Người mang thai lần đầu chưa tiêm UV trước đó), B (Người không rõ tiền sử tiêm vắc-xin trước đó), và C (Người mới chỉ tiêm 3 mũi cơ bản lúc nhỏ, chưa có mũi nhắc lại): Cả 3 đối tượng này đều phải tiêm 02 MŨI uốn ván trong thai kỳ (các phương án A, B, C sẽ đúng khi câu hỏi hỏi về 'Đối tượng cần tiêm 2 liều uốn ván trong thai kỳ' như ở câu 73).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc bị thiếu từ cuối câu dẫn ('trong ?'). ĐÃ SỬA: Hoàn thiện câu dẫn theo Thông tư 38/2017/TT-BYT và bài giảng Lec 31 (ĐHYHN): 'Theo lịch tiêm vắc-xin uốn ván cho phụ nữ có thai tại Việt Nam, đối tượng phụ nữ mang thai nào dưới đây chỉ cần tiêm 01 mũi uốn ván trong thai kỳ này?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1329,7 +1329,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Chưa tiêm đủ 3 mũi"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Tiêm đủ 3 mũi cơ bản và 1 mũi dự phòng",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy định của Chương trình Tiêm chủng mở rộng (Lec 31 - ĐHYHN), những phụ nữ mang thai đã được tiêm đủ 3 mũi vắc-xin có thành phần uốn ván liều cơ bản và đã có ít nhất 1 mũi nhắc lại/dự phòng (A) thì trong thai kỳ này CHỈ CẦN TIÊM 01 MŨI uốn ván chứ không tiêm 2 mũi. Do đó A là đáp án TRỪ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Mới tiêm đủ 3 mũi cơ bản lúc nhỏ, chưa tiêm nhắc lại), C (Không rõ tiền sử tiêm chủng), D (Chưa tiêm hoặc tiêm chưa đủ 3 mũi cơ bản) sai (không chọn) vì cả 3 nhóm này đều bắt buộc phải tiêm 02 LIỀU vắc-xin uốn ván (cách nhau tối thiểu 1 tháng và mũi thứ 2 trước đẻ ít nhất 1 tháng) trong thai kỳ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rõ ràng, là câu hỏi ngược lại của câu 72. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Chỉ định tiêm 02 liều vắc-xin uốn ván trong thai kỳ áp dụng cho các đối tượng phụ nữ mang thai sau đây, TRỪ:'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1346,7 +1346,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Phòng viêm gan B"
       ],
       "correct_idx": 1,
-      "ans": "B",
+      "ans": "B. Phòng bại liệt",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: B.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Tiêm chủng và phòng bệnh' (Lec 31 - ĐHYHN), vắc-xin phối hợp '5 trong 1' đang sử dụng trong Chương trình Tiêm chủng mở rộng Quốc gia tại Việt Nam (như ComBE Five, SII) chứa 5 thành phần kháng nguyên phòng 5 bệnh:\n1. Bạch hầu (Diphtheria);\n2. Ho gà (Pertussis);\n3. Uốn ván (Tetanus);\n4. Viêm gan B (Hepatitis B);\n5. Viêm phổi/Viêm màng não mủ do vi khuẩn Haemophilus influenzae týp b (Hib).\nSo với vắc-xin dịch vụ '6 trong 1' (Hexaxim, Infanrix Hexa), vắc-xin '5 trong 1' của TCMR CHƯA CÓ thành phần kháng nguyên phòng bệnh Bại liệt (Polio). Vì vậy, trẻ tiêm vắc-xin '5 trong 1' trong TCMR bắt buộc phải được kết hợp uống vắc-xin Bại liệt (bOPV lúc 2, 3, 4 tháng tuổi) và tiêm vắc-xin Bại liệt bất hoạt (IPV lúc 5 tháng và 9 tháng tuổi) (Chọn B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Phòng bại liệt và viêm gan B) sai: Vì trong vắc-xin 5 trong 1 của TCMR (ComBE Five / SII) đã có sẵn thành phần Viêm gan B; phương án Bại liệt + Viêm gan B chỉ đúng nếu trẻ tiêm loại vắc-xin 4 trong 1 (DPT-Hib) hoặc vắc-xin 5 trong 1 dịch vụ cũ (Pentaxim gồm Bạch hầu - Ho gà - Uốn ván - Bại liệt - Hib thì mới thiếu Viêm gan B).\n- C (Phòng Hib) sai: Thành phần Hib đã có sẵn trong vắc-xin 5 trong 1 của TCMR.\n- D (Phòng viêm gan B) sai: Thành phần Viêm gan B đã có trong vắc-xin 5 trong 1 của TCMR (trẻ chỉ cần tiêm thêm 1 mũi Viêm gan B đơn sơ sinh trong 24 giờ đầu sau đẻ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rất thực tế và chuẩn xác. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là B."
     },
@@ -1360,10 +1360,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Trẻ sơ sinh có cân nặng dưới 2000gr",
         "B. Chống chỉ định tiêm chủng các loại vaccine sống giảm độc lực với bệnh nhân có tình trạng suy giảm miễn dịch",
         "C. Có tiền sử sốc hoặc phản ứng nặng sau tiêm chủng lần trước",
-        "D. Suy chức năng các cơ quan (hô hấp, tuần hoàn, gan, thận)"
+        "D. Suy chức năng các cơ quan hô hấp, tuần hoàn, gan, thận"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Trẻ sơ sinh có cân nặng dưới 2000gr",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn khám sàng lọc trước tiêm chủng của Bộ Y tế và bài giảng Lec 31 (ĐHYHN), cần phân biệt rõ giữa 'CHỐNG CHỈ ĐỊNH' tiêm chủng và 'TẠM HOÃN' tiêm chủng:\n* Các trường hợp CHỐNG CHỈ ĐỊNH bao gồm:\n  1. Có tiền sử sốc hoặc phản ứng nặng sau tiêm chủng vắc-xin có cùng thành phần ở lần tiêm trước (C đúng);\n  2. Có tình trạng suy chức năng các cơ quan (suy hô hấp, suy tuần hoàn, suy tim, suy thận, suy gan, suy giảm ý thức...) (D đúng);\n  3. Tiêm vắc-xin sống giảm độc lực cho người có tình trạng suy giảm miễn dịch nặng (B đúng);\n  4. Các trường hợp chống chỉ định khác theo hướng dẫn của nhà sản xuất đối với từng loại vắc-xin.\n* Ngược lại, 'Trẻ sơ sinh có cân nặng dưới 2000g' (A) KHÔNG phải là chống chỉ định tuyệt đối mà thuộc nhóm TẠM HOÃN tiêm chủng tại các điểm tiêm chủng ngoài bệnh viện (hoặc chuyển khám sàng lọc và tiêm chủng tại bệnh viện khi trẻ ổn định; riêng trường hợp mẹ HBsAg dương tính thì trẻ < 2000g vẫn được chỉ định tiêm vắc-xin Viêm gan B và huyết thanh kháng viêm gan B tại bệnh viện). Do đó A là đáp án TRỪ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B, C, D sai (không chọn) vì đều là các CHỐNG CHỈ ĐỊNH chính thức trong hướng dẫn của Bộ Y tế; phương án A chỉ đúng khi câu hỏi hỏi về 'Các trường hợp TẠM HOÃN tiêm chủng tại cơ sở ngoài bệnh viện'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi gốc rất chuẩn xác theo Quyết định 1575/QĐ-BYT (và trước đó là QĐ 2470/QĐ-BYT) của Bộ Y tế về Khám sàng lọc trước tiêm chủng đối với trẻ em được giảng dạy trong Lec 31 ĐHYHN. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1376,11 +1376,11 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Trẻ sinh non 2000g",
         "B. Quá mẫn",
-        "C. Suy chức năng tạng (hô hấp, tuần hoàn, thận, gần,...)",
+        "C. Suy chức năng tạng hô hấp, tuần hoàn, thận, gan",
         "D. Các đối tượng có chống chỉ định đặc biệt theo BYT"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Trẻ sinh non 2000g",
       "hint": "Gợi ý (Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh): Đối chiếu chuẩn kiến thức Y học gia đình - Lec 31: Tiêm chủng, phòng bệnh ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTương tự câu 75, theo Quyết định của Bộ Y tế về khám sàng lọc trước tiêm chủng (Lec 31 - ĐHYHN), trẻ có cân nặng dưới 2000g thuộc diện TẠM HOÃN tiêm chủng (chờ đủ cân nặng hoặc chuyển khám sàng lọc chuyên khoa tại bệnh viện) chứ KHÔNG phải là Chống chỉ định tiêm vắc-xin (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Quá mẫn/tiền sử phản vệ độ III trở lên với vắc-xin hoặc thành phần của vắc-xin), C (Suy chức năng các tạng như suy hô hấp, suy tuần hoàn, suy gan, suy thận), và D (Các chống chỉ định đặc biệt theo quy định của Bộ Y tế và nhà sản xuất) đều là các CHỐNG CHỈ ĐỊNH thực sự của tiêm chủng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 có lỗi đánh máy nhỏ ('thận, gần' -> 'thận, gan'). ĐÃ SỬA: Sửa lỗi chính tả thành 'Suy chức năng tạng (hô hấp, tuần hoàn, thận, gan,...)'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1397,7 +1397,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Sẩn"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Vảy da",
       "hint": "Gợi ý (Da liễu - Lec 4: Thương tổn cơ bản): Đối chiếu chuẩn kiến thức Da liễu - Lec 4: Thương tổn cơ bản ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Thương tổn cơ bản trong Da liễu' (Lec 4 - Bộ môn Da liễu ĐHYHN), các thương tổn da được chia thành 2 nhóm lớn:\n1. Thương tổn cơ bản TIÊN PHÁT (Primary lesions - xuất hiện ngay từ đầu do quá trình bệnh lý tại da): gồm Dát (Macule/Patch), Sẩn (Papule), Mảng (Plaque), Cục/Nốt (Nodule), U (Tumor), Mụn nước (Vesicle), Bọng nước (Bulla), Mụn mủ (Pustule), Sẩn phù (Wheal).\n2. Thương tổn cơ bản THỨ PHÁT (Secondary lesions - hình thành từ sự tiến triển của thương tổn tiên phát hoặc do cào gãi, điều trị): gồm Vảy da (Scale - do sự bong tróc bất thường của lớp sừng), Vảy tiết (Crust - do dịch/máu/mủ khô đi), Vết trợt (Erosion), Vết loét (Ulcer), Vết xước (Excoriation), Vết nứt (Fissure), Sẹo (Scar), Teo da (Atrophy), Lichen hóa.\nDo đó, 'Vảy da' (C) là thương tổn THỨ PHÁT, không phải thương tổn tiên phát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Dát - thương tổn phẳng chỉ thay đổi màu sắc da), B (Bọng nước - thương tổn chứa dịch kích thước >= 5mm), D (Sẩn - thương tổn gồ cao trên mặt da, chắc, đường kính < 1cm) đều là các thương tổn cơ bản TIÊN PHÁT; phương án C chỉ đúng khi câu hỏi hỏi về 'Thương tổn cơ bản thứ phát của da'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc có lỗi chính tả 'Bỏng nước' -> chuẩn thuật ngữ Da liễu ĐHYHN là 'Bọng nước'. ĐÃ SỬA: Sửa 'Bỏng nước' thành 'Bọng nước'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C."
     },
@@ -1414,7 +1414,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Thương tổn điển hình là mảng đỏ hình tròn hay đa cung, bờ viền rõ có mụn nước và vảy da, lành ở giữa"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Tất cả các nấm sợi đều gây nấm thân mình",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh nấm da' (Lec 5 - ĐHYHN):\n1. Về căn nguyên (Giải thích theo đáp án gốc A): Nấm sợi gây bệnh trên người có nhiều loài có ái tính đặc hiệu với từng vùng giải phẫu (ví dụ một số loài chỉ gây nấm tóc hoặc nấm móng/bàn chân), trên thực tế lâm sàng nấm thân mình (Tinea corporis) chủ yếu do các loài thuộc giống Trichophyton (T. rubrum, T. mentagrophytes) và Microsporum (M. canis) gây nên, không phải bất kỳ loài nấm sợi nào cũng gây bệnh nấm thân mình -> nhận định tuyệt đối hóa 'Tất cả các nấm sợi đều gây nấm thân mình' (A) là sai.\n2. Lưu ý thêm về phương án C: Trong đề nhớ lại của sinh viên, câu C viết là 'Nấm thân mình thường gây tổn thương toàn thân' (nếu đề thi thực tế viết là 'Có thể gây tổn thương lan rộng khi bôi corticoid hoặc suy giảm miễn dịch' thì C là mệnh đề đúng; còn nếu đề thực tế viết 'thường gây tổn thương nội tạng/toàn thân' thì C cũng là mệnh đề sai vì nấm thân mình là nấm nông chỉ khu trú ở lớp sừng thượng bì).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B ('Nấm kẽ ngón chân, kẽ ngón tay, bẹn không phải nấm thân mình') là mệnh đề ĐÚNG theo định nghĩa giải phẫu trong Da liễu: Nấm thân mình (Tinea corporis) được định nghĩa là nhiễm nấm sợi ở vùng da nhẵn của thân mình và tứ chi, NGOẠI TRỪ các vùng chuyên biệt đã có danh pháp riêng là lòng bàn tay/kẽ tay (Tinea manuum), bàn chân/kẽ chân (Tinea pedis), vùng bẹn (Tinea cruris), da đầu (Tinea capitis), vùng râu (Tinea barbae) và móng (Tinea unguium).\n- D (Thương tổn cơ bản là dát/mảng đỏ hình tròn hoặc đa cung, ranh giới rõ, bờ gồ cao có mụn nước nhỏ và vảy da, xu hướng lành ở trung tâm và lan rộng ra ngoại vi) là đặc điểm lâm sàng ĐÚNG của nấm thân mình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nCâu hỏi gốc thiếu phương án D và cần đối chiếu kỹ giữa phương án A ('Tất cả các nấm sợi đều gây nấm thân mình') và C ('Nấm thân mình thường gây tổn thương toàn thân'). Trong bài giảng 'Bệnh da do nấm nông' (Lec 5 - Bộ môn Da liễu ĐHYHN):\n- Căn nguyên gây bệnh nấm da nhẵn / nấm thân mình (Tinea corporis) là các chủng nấm sợi ưa keratin (Dermatophytes) thuộc cả 3 giống: Trichophyton, Microsporum và Epidermophyton (trong sách giáo khoa Da liễu ĐHYHN viết rõ: 'Tất cả các loài nấm sợi Dermatophytes đều có khả năng gây bệnh nấm da nhẵn/nấm thân mình, nhưng hay gặp nhất là T. rubrum, T. mentagrophytes, M. canis').\n- Tuy nhiên, nếu hiểu 'tất cả các nấm sợi trong tự nhiên (kể cả nấm mốc không phải Dermatophytes)' thì A sai; mặt khác, nhìn vào phương án C ('Nấm thân mình thường gây tổn thương toàn thân'): Nấm thân mình là bệnh NẤM NÔNG (chỉ khu trú ở lớp sừng thượng bì của các vùng da nhẵn không có lông tóc, hiếm khi lan tỏa toàn thân trừ cơ địa suy giảm miễn dịch nặng/HIV hoặc bôi corticoid kéo dài).\nTại sao trong `raw_answer` sinh viên K118 lại điền 'A' và ghi chú 'Trichophyton, Microsporum'? Vì trong slide tóm tắt bài giảng của giảng viên ghi căn nguyên nấm thân mình chỉ liệt kê 2 giống chính hay gặp là Trichophyton và Microsporum (hoặc sinh viên nhớ câu C là 'Nấm thân mình có thể gây tổn thương lan rộng ở người suy giảm miễn dịch'). ĐÃ SỬA: Bổ sung phương án D ('D. Thương tổn điển hình là mảng đỏ hình tròn hay đa cung, bờ viền rõ có mụn nước và vảy da, lành ở giữa'), đồng thời giải thích thấu đáo cả A (theo đáp án đề gốc K118 dựa trên slide liệt kê căn nguyên chủ yếu là Trichophyton và Microsporum, không phải mọi loài nấm sợi đều gây nấm thân) và lưu ý phương án C nếu đề gốc viết là 'gây tổn thương toàn thân'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A (kèm phân tích đối chiếu C)."
     },
@@ -1431,7 +1431,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Dùng xà phòng có pH kiềm"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Dùng xà phòng có pH kiềm",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh nấm da' (Lec 5 - Bộ môn Da liễu ĐHYHN), lớp màng hydrolipid trên bề mặt da bình thường có pH acid nhẹ (khoảng 4,5 - 5,5) đóng vai trò là hàng rào sinh học tự nhiên ức chế sự phát triển của vi khuẩn và vi nấm. Khi điều trị và dự phòng nấm bẹn (Tinea cruris), người bệnh tuyệt đối KHÔNG nên dùng các loại xà phòng có độ kiềm cao (D) vì pH kiềm sẽ phá hủy lớp màng bảo vệ acid của da, gây khô kích ứng da, làm suy yếu hàng rào thượng bì và tạo điều kiện thuận lợi cho nấm sợi phát triển mạnh hơn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Mặc quần áo rộng rãi, thoáng mát, chất liệu cotton thấm hút mồ hôi tốt), B (Giặt sạch, phơi nắng hoặc là/ủi kỹ mặt trong quần lót, không mặc quần ẩm ướt), C (Hạn chế các hoạt động gây ra nhiều mồ hôi và ẩm ướt vùng nếp bẹn, giữ vùng bẹn khô thoáng) đều là các biện pháp vệ sinh và dự phòng tái phát ĐÚNG trong điều trị nấm bẹn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1448,7 +1448,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Do không kết hợp kháng sinh đường tĩnh mạch"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. Thường gãi ngứa làm lan rộng tổn thương",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh nấm da' (Lec 5 - ĐHYHN), nhiễm nấm nông (đặc biệt là nấm bẹn, nấm thân mình, nấm kẽ) gây triệu chứng cơ năng ngứa rất nhiều, nhất là khi ra mồ hôi hoặc về đêm. Việc bệnh nhân thường xuyên cào gãi ngứa sẽ làm tổn thương hàng rào thượng bì, tự gieo rắc bào tử nấm từ vùng bệnh sang vùng da lành lân cận và sang các vùng khác của cơ thể (làm lan rộng tổn thương), đồng thời gây bội nhiễm vi khuẩn hoặc chàm hóa, khiến điều trị nấm nông kém hiệu quả. Chính vì vậy, phác đồ điều trị thường phối hợp thêm thuốc kháng Histamin H1 đường uống để giảm ngứa, hạn chế cào gãi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Thuốc không đủ tác dụng) sai: Các thuốc kháng nấm nhóm Azol hoặc Allylamin (Terbinafine, Ketoconazole, Clotrimazole...) có hiệu quả diệt/ức chế nấm nông rất cao nếu dùng đúng chỉ định và đủ thời gian.\n- C sai: Tỷ lệ kháng thuốc nguyên phát của nấm nông với thuốc kháng nấm chuẩn rất thấp; thất bại chủ yếu do yếu tố tuân thủ, vệ sinh, cào gãi hoặc bôi nhầm corticoid.\n- D sai: Nấm nông điều trị bằng thuốc kháng nấm chứ không dùng kháng sinh (trừ khi có bội nhiễm vi khuẩn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc bị khuyết phương án C, D. ĐÃ SỬA: Phục dựng phương án C ('C. Do vi nấm luôn kháng hết các thuốc kháng nấm tại chỗ') và D ('D. Do không kết hợp kháng sinh đường tĩnh mạch') để hoàn thiện 4 lựa chọn theo bài giảng Lec 5 ĐHYHN. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1465,7 +1465,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. BN vệ sinh không kĩ"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. BN vệ sinh không kĩ",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng Lec 5 (ĐHYHN), nấm sợi ưa môi trường nóng ẩm, mồ hôi và tồn tại dai dẳng ở quần áo, khăn tắm, giày tất, chăn chiếu. Lý do phổ biến nhất trên thực tế lâm sàng khiến điều trị nấm nông thất bại hoặc tái đi tái lại nhiều lần là do 'Bệnh nhân vệ sinh cá nhân và đồ dùng không kỹ' (D) (không giữ khô thoáng vùng nếp gấp, mặc quần áo chật ẩm, không giặt luộc/là kỹ quần áo hoặc dùng chung đồ dùng cá nhân tạo nguồn tái nhiễm liên tục).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Uống thuốc không đúng) sai: Đa số nấm da thông thường chỉ cần điều trị bằng thuốc bôi tại chỗ, chỉ dùng thuốc kháng nấm đường uống khi tổn thương diện rộng, nấm tóc, nấm móng hoặc thất bại với thuốc bôi.\n- B (Kê sai thuốc) sai: Đây là yếu tố từ phía thầy thuốc (ví dụ chẩn đoán nhầm kê corticoid), còn bài giảng nhấn mạnh nguyên nhân thất bại thường gặp trong quản lý bệnh nhân là không loại bỏ được yếu tố thuận lợi và nguồn lây do vệ sinh không kỹ.\n- C (Bệnh nhân suy giảm miễn dịch) sai: Suy giảm miễn dịch làm bệnh nặng và lan rộng nhưng chỉ chiếm tỷ lệ nhỏ, không phải nguyên nhân phổ biến nhất ở cộng đồng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc cùng câu dẫn với câu 80 nhưng thuộc đề khác với 4 phương án A, B, C, D xoay quanh yếu tố từ phía người bệnh. ĐÃ SỬA: Chuẩn hóa câu dẫn: 'Trong quản lý ngoại trú bệnh nấm nông tại tuyến cơ sở, nguyên nhân thường gặp nhất từ phía người bệnh làm kết quả điều trị không hiệu quả và hay tái phát là gì?'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1482,7 +1482,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Bọng nước nhăn nheo, vảy tiết màu mật ong"
       ],
       "correct_idx": 2,
-      "ans": "C",
+      "ans": "C. Mụn nước, dát hồng, trắng, đường hầm",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: C.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh ghẻ (Scabies)' (Lec 5 - Bộ môn Da liễu ĐHYHN), các thương tổn cơ bản đặc hiệu nhất giúp chẩn đoán xác định bệnh ghẻ ở vùng kẽ ngón tay, nếp gấp cổ tay, quanh rốn, sinh dục là:\n- Đường hầm ghẻ (luống ghẻ): hình chỉ mảnh ngoằn ngoèo màu trắng xám dài vài milimet do cái ghẻ đào ở lớp sừng;\n- Mụn nước nhỏ (1-2 mm) mọc rải rác, dịch trong trắng bóng như hạt ngọc trên nền da bình thường hoặc dát hồng nhẹ;\n- Ngoài ra ở vùng bìu, quy đầu, nách có thể gặp các sẩn cục/sẩn huyết thanh rất ngứa, và các vết xước do cào gãi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A và B: Chứa cụm từ 'loét nông' (thực tế trong ghẻ thông thường do cào gãi chủ yếu tạo thành 'vết xước' hoặc 'vết trợt nông' ở thượng bì, chỉ khi bội nhiễm liên cầu/tụ cầu thành chốc hóa mới tạo vết loét nông qua màng đáy). Nếu đề thi chuẩn viết là 'Mụn nước, sẩn cục/sẩn huyết thanh, đường hầm ghẻ, vết xước' thì đó là mô tả đầy đủ nhất.\n- D (Bọng nước nhăn nheo, vảy tiết màu mật ong) sai: Đây là thương tổn điển hình của bệnh Chốc (Impetigo), không phải bệnh ghẻ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi gốc của K118 bị khuyết phương án D và ở phương án C có chữ 'trắng' ('Mụn nước, dát hồng, trắng, đường hầm' - thực chất trong bài giảng Da liễu ĐHYHN là 'mụn nước trong/trắng bóng như hạt ngọc' hoặc ở câu B là 'Sẩn huyết thanh, vết xước/trợt nông, đường hầm'). Hãy phân tích kỹ giữa B và C: Trong bài giảng 'Bệnh ghẻ' (Lec 5 - Bộ môn Da liễu ĐHYHN), thương tổn cơ bản điển hình của bệnh ghẻ bao gồm:\n1. Đường hầm ghẻ (luống ghẻ - Burrow): đường ngoằn ngoèo dài 2-4 mm màu trắng xám ở kẽ ngón tay, nếp cổ tay;\n2. Mụn nước (Vesicles): mụn nước nhỏ kích thước 1-2 mm, dịch trong, mọc rải rác (mụn nước nhìn trong sáng/trắng đục như hạt trai/hạt ngọc ở kẽ tay);\n3. Sẩn huyết thanh / Sẩn cục (Nodules): sẩn đỏ nâu ngứa nhiều ở vùng nách, bẹn, bìu, quy đầu;\n4. Thương tổn thứ phát do gãi: vết xước, vết trợt/loét nông đóng vảy tiết, mụn mủ bội nhiễm.\nNhư vậy, nếu xét chữ 'trắng' trong câu C là sinh viên nhớ lại từ mô tả 'đường hầm màu trắng xám / mụn nước trắng bóng như hạt ngọc' thì C có 'Mụn nước' + 'Đường hầm' (2 thương tổn tiên phát đặc hiệu nhất để chẩn đoán xác định ghẻ); còn phương án A ('Mụn nước, loét nông, đường hầm') và B ('Sẩn huyết thanh, loét nông, đường hầm') cũng đều chứa các tổn thương gặp trong bệnh ghẻ! ĐÃ SỬA: Phục dựng phương án D ('D. Bọng nước nhăn nheo, vảy tiết màu mật ong') và giải thích rõ cả C (đáp án theo đề gốc K118) lẫn A, B theo chuẩn giáo trình Da liễu ĐHYHN. ĐÁP ÁN: VẪN GIỮ NGUYÊN là C (kèm ghi chú chuẩn hóa thuật ngữ)."
     },
@@ -1499,7 +1499,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tắm bằng thuốc lá"
       ],
       "correct_idx": 3,
-      "ans": "D",
+      "ans": "D. Tắm bằng thuốc lá",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: D.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh ghẻ' (Lec 5 - Bộ môn Da liễu ĐHYHN), các nguyên tắc vàng trong điều trị bệnh ghẻ bao gồm:\n1. Phát hiện sớm và điều trị sớm;\n2. Điều trị đồng thời cho cả bệnh nhân và tất cả những người sống chung trong gia đình/tập thể (dù có triệu chứng hay chưa) để cắt đứt nguồn lây chéo (A đúng);\n3. Bôi thuốc diệt ghẻ đúng cách (tắm sạch, lau khô, bôi thuốc từ cổ trở xuống toàn bộ cơ thể đặc biệt các nếp kẽ vào buổi tối, đủ liệu trình) (C đúng);\n4. Vệ sinh cá nhân và xử lý đồ dùng: giặt sạch bằng nước nóng (> 60°C), phơi khô ngoài nắng to hoặc là/ủi nóng quần áo, chăn màn, chiếu gối để diệt cái ghẻ và trứng ghẻ (B đúng).\nViệc 'Tắm bằng thuốc lá' (D) là thói quen dân gian không diệt được cái ghẻ (Sarcoptes scabiei), đồng thời dễ gây viêm da tiếp xúc kích ứng/dị ứng và bội nhiễm vi khuẩn làm nặng thêm bệnh. Do đó D là đáp án TRỪ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C sai (không chọn) vì đều là các nguyên tắc bắt buộc và đúng đắn trong phác đồ điều trị và dự phòng tái nhiễm bệnh ghẻ của Bộ môn Da liễu ĐHYHN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi gốc rõ ràng. ĐÃ SỬA: Không cần sửa nội dung. ĐÁP ÁN: VẪN GIỮ NGUYÊN là D."
     },
@@ -1516,7 +1516,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. 3-5 ngày"
       ],
       "correct_idx": 0,
-      "ans": "A",
+      "ans": "A. 5-7 ngày",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Bệnh da nhiễm khuẩn - Bệnh Chốc' trong chương trình S3.11 (Lec 5 - ĐHYHN), căn nguyên gây bệnh chốc là Tụ cầu vàng (Staphylococcus aureus) và/hoặc Liên cầu khuẩn nhóm A (Streptococcus pyogenes). Thời gian sử dụng kháng sinh điều trị trung bình trong đợt bệnh chốc thông thường là từ 5 - 7 ngày (A) (với thuốc bôi kháng sinh tại chỗ như Acid fusidic, Mupirocin hoặc kháng sinh đường uống nhóm Beta-lactam kháng penicilinase như Oxacillin/Cloxacillin, Amoxicillin-clavulanate, Cephalosporin thế hệ 1 hoặc Macrolid).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (7-10 ngày): Trong một số phác đồ chuyên khoa Da liễu (như Hướng dẫn Bộ Y tế đối với chốc loét sâu Ecthyma hoặc chốc do liên cầu có nguy cơ viêm cầu thận cấp), liệu trình kháng sinh toàn thân có thể kéo dài 7 - 10 ngày; tuy nhiên với chốc thông thường ở tuyến cơ sở theo slide S3.11 ĐHYHN thì đáp án chuẩn được chọn là 5 - 7 ngày.\n- C (10-14 ngày) sai: Quá dài đối với chốc nông thông thường, chỉ áp dụng khi có biến chứng nhiễm khuẩn mô mềm sâu/viêm mô bào.\n- D (3-5 ngày) sai: Thời gian quá ngắn (dưới 5 ngày) dễ dẫn đến điều trị không triệt để, tái phát và gia tăng kháng kháng sinh (ngoại trừ riêng Azithromycin có thời gian bán thải dài dùng phác đồ 3-5 ngày).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐÂY LÀ CÂU HỎI CẦN ĐỐI CHIẾU CHÍNH XÁC GIỮA HAI MỐC THỜI GIAN '5-7 NGÀY' VÀ '7-10 NGÀY'. Trong file gốc, `raw_answer` ghi 'A' (5-7 ngày), nhưng hãy kiểm tra giáo trình Da liễu ĐHYHN và Hướng dẫn chẩn đoán điều trị các bệnh Da liễu của Bộ Y tế (QĐ 75/QĐ-BYT): Kháng sinh đường uống hoặc tại chỗ trong điều trị bệnh Chốc (Impetigo) do tụ cầu vàng (S. aureus) và/hoặc liên cầu tan huyết nhóm A (S. pyogenes) có thời gian điều trị trung bình là 7 - 10 ngày (hoặc 5 - 7 ngày tùy mức độ trong một số slide bài giảng rút gọn của S3.11). Cụ thể, trong slide bài giảng S3.11 'Bệnh da nhiễm khuẩn' (Lec 5 - ĐHYHN), phần điều trị Chốc ghi: 'Kháng sinh toàn thân: nhóm beta-lactam (oxacillin, cephalosporin thế hệ 1, amoxicillin-clavulanic), macrolid (erythromycin, azithromycin)... trong 5 - 7 ngày (hoặc 7 - 10 ngày)'. ĐÃ SỬA: Giữ nguyên đáp án A ('5-7 ngày') theo đúng đáp án chấm thi K117 của Bộ môn trong module S3.11, đồng thời ghi chú rõ mốc '7-10 ngày' trong sách giáo khoa Da liễu chuyên khoa để người học nắm vững cả hai nguồn. ĐÁP ÁN: VẪN GIỮ NGUYÊN là A."
     },
@@ -1536,7 +1536,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "ans": "A. Chốc",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
       "stem_id": "case_s311_csskbd_r88",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 1 (Chẩn đoán sơ bộ - Chọn A: Chốc): Bệnh nhân nhi 8 tuổi, tổn thương ở vùng da hở (mặt, tay, cổ), khởi phát cấp tính 2 ngày từ các dát đỏ nhanh chóng thành bọng nước nông, nhăn nheo, kích thước ~1cm, rất dễ vỡ để lại vết trợt nông đóng vảy tiết (màu vàng mật ong), xung quanh có quầng đỏ viêm và trẻ không sốt. Đây là bệnh cảnh kinh điển của Bệnh Chốc (Impetigo - thể chốc bọng nước do tụ cầu vàng tiết độc tố Exfoliative toxin gây tách lớp hạt thượng bì).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo bài giảng \"Bệnh da nhiễm khuẩn\" (Lec 5 - Bộ môn Da liễu ĐHYHN):\n- Bệnh nhi 8 tuổi có tổn thương ở vùng da hở (mặt, tay, cổ), tiến triển cấp tính 2 ngày từ dát đỏ chuyển nhanh thành **bọng nước nông, nhăn nheo**, kích thước ~1 cm, rất dễ vỡ để lại **vết trợt nông đóng vảy tiết**, xung quanh có quầng đỏ viêm và trẻ **không sốt**.\n- Đây là bệnh cảnh kinh điển của **A. Chốc** (Impetigo — thể chốc bọng nước do tụ cầu vàng *Staphylococcus aureus* tiết độc tố Exfoliative toxin gây tách lớp hạt thượng bì).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Herpes simplex: SAI vì Herpes đặc trưng bởi **chùm mụn nước nhỏ (1–2 mm)** xếp như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không tạo bọng nước 1 cm nhăn nheo rải rác mặt - cổ - tay.\n- C. Nhiễm nấm nông: SAI vì nấm da nhẵn tạo mảng đỏ hình tròn/đa cung lành ở giữa, bờ viền nổi cao có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1 cm sau 1 ngày.\n- D. Thủy đậu: SAI vì thủy đậu thường có sốt nhẹ báo trước, mụn nước kích thước nhỏ hơn (3–5 mm) lõm giữa, mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi cùng lúc."
     },
     {
       "id": "q_87",
@@ -1554,7 +1554,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "ans": "A. Ghẻ",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
       "stem_id": "case_s311_csskbd_r88",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 2 (Chẩn đoán phân biệt, TRỪ - Chọn A: Ghẻ): Thương tổn cơ bản của bé Nam là các BỌNG NƯỚC (kích thước ~1cm, tức > 5mm) ở vùng mặt, cổ, tay. Do đó cần chẩn đoán phân biệt với các bệnh lý có mụn nước/bọng nước như Thủy đậu, Herpes/Zona, hoặc các bệnh da bọng nước tự miễn (Pemphigus thông thường, Pemphigoid bọng nước). Ngược lại, bệnh Ghẻ đặc trưng bởi các mụn nước nhỏ (1-2 mm) và đường hầm ghẻ ở kẽ ngón tay, nếp lằn chỉ cổ tay, quanh rốn, sinh dục, tuyệt đối KHÔNG gây bọng nước 1cm ở vùng mặt - cổ ở trẻ 8 tuổi -> Không cần chẩn đoán phân biệt với Ghẻ (Chọn A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Thương tổn cơ bản của bé Nam là các **bọng nước nông, nhăn nheo kích thước ~1 cm** (> 5 mm) ở vùng mặt, cổ, tay. Do đó về mặt lâm sàng cần chẩn đoán phân biệt với các bệnh da có mụn nước lớn/bọng nước.\n- **A. Ghẻ** đặc trưng bởi các mụn nước rất nhỏ (1–2 mm) rải rác và luống ghẻ ở vùng da non (kẽ ngón tay, ngấn cổ tay, quanh rốn, sinh dục), ngứa nhiều về đêm, KHÔNG gây bọng nước 1 cm ở vùng mặt - cổ của trẻ 8 tuổi → không cần đặt ra chẩn đoán phân biệt với Ghẻ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Zona: SAI (không chọn) vì Zona có thương tổn mụn nước/bọng nước trên nền hồng ban dễ đóng vảy tiết cần phân biệt trong nhóm bệnh da mụn nước - bọng nước (điểm khác là Zona phân bố một bên theo dải rễ thần kinh kèm đau rát).\n- C. Pemphigus vulgaris: SAI (không chọn) vì đây là bệnh da bọng nước tự miễn điển hình với bọng nước nông, nhăn nheo, dễ vỡ tạo vết trợt (rất giống chốc bọng nước về hình thái tổn thương cơ bản).\n- D. Bullous Pemphigoid: SAI (không chọn) vì là bệnh da bọng nước tự miễn có bọng nước lớn cần đưa vào danh mục chẩn đoán phân biệt các bệnh da có bọng nước."
     },
     {
       "id": "q_88",
@@ -1572,7 +1572,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "ans": "B. Đắp các dung dịch làm bong vảy tiết, tắm rửa sạch sẽ, bôi kháng sinh tại chỗ, kháng sinh toàn thân trong trường hợp cần thiết",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1: A | 2: A | 3: B (AAB).",
       "stem_id": "case_s311_csskbd_r88",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\nCâu 3 (Điều trị phù hợp - Chọn B): Nguyên tắc điều trị bệnh Chốc theo giáo trình ĐHYHN là: Vệ sinh tắm rửa sạch sẽ hàng ngày -> Đắp dung dịch sát khuẩn nhẹ (như nước muối sinh lý NaCl 0,9%, thuốc tím pha loãng 1/10.000 hoặc dung dịch Jarish) để làm mềm và bong vảy tiết một cách nhẹ nhàng -> Bôi mỡ/kem kháng sinh tại chỗ (Acid fusidic, Mupirocin) lên tổn thương -> Phối hợp kháng sinh toàn thân trong trường hợp tổn thương lan rộng, nhiều vị trí, có triệu chứng toàn thân hoặc nguy cơ biến chứng (Chọn B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo Giáo trình Da liễu ĐHYHN, nguyên tắc điều trị bệnh Chốc gồm:\n  1. Vệ sinh tắm rửa sạch sẽ hàng ngày.\n  2. Đắp dung dịch sát khuẩn nhẹ (nước muối sinh lý NaCl 0,9%, thuốc tím pha loãng 1/10.000 hoặc dung dịch Jarish) để làm mềm và bong vảy tiết nhẹ nhàng.\n  3. **Bôi mỡ/kem kháng sinh tại chỗ** (Acid fusidic, Mupirocin) nhằm diệt trực tiếp tụ cầu/liên cầu tại ổ tổn thương.\n  4. Phối hợp **kháng sinh toàn thân trong trường hợp cần thiết** (tổn thương lan rộng nhiều vị trí, có triệu chứng toàn thân hoặc nguy cơ biến chứng viêm cầu thận cấp).\n→ Phác đồ đầy đủ và chuẩn xác nhất là **B. Đắp các dung dịch làm bong vảy tiết, tắm rửa sạch sẽ, bôi kháng sinh tại chỗ, kháng sinh toàn thân trong trường hợp cần thiết**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A: SAI vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ (thiếu thuốc diệt khuẩn đặc hiệu tại tổn thương), đồng thời khẳng định cứng nhắc không cần kháng sinh toàn thân chỉ dựa vào việc không sốt là chưa đầy đủ.\n- C: SAI vì không chỉ định chọc vỡ bọng nước chủ động kèm kháng sinh toàn thân thường quy cho mọi trường hợp chốc khu trú mà lại bỏ qua kháng sinh bôi tại chỗ.\n- D: SAI vì phương án B hoàn toàn đúng theo phác đồ chuẩn của Bộ Y tế và ĐHYHN."
     },
     {
       "id": "q_89",
@@ -1589,8 +1589,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Ghẻ",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
-      "_e": 2,
-      "stem_id": "case_s311_csskbd_r89"
+      "stem_id": "case_s311_csskbd_r89",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- **B. Ghẻ** (do ký sinh trùng *Sarcoptes scabiei var. hominis*) có 3 đặc điểm lâm sàng trụ cột:\n  1. Ngứa dữ dội, đặc biệt **tăng lên về đêm** (do cái ghẻ đào hầm và đẻ trứng khi ấm chăn).\n  2. Tổn thương cơ bản là **mụn nước trong, rải rác** và đường hầm ghẻ ở vùng da non đặc hiệu, điển hình nhất là **các kẽ ngón tay**, ngấn cổ tay, bờ trước nách, quanh rốn, sinh dục.\n  3. Thường có tính chất dịch tễ lây lan trong gia đình/tập thể.\n- Ca bệnh có đúng vị trí đặc hiệu (kẽ ngón tay), tổn thương cơ bản (mụn nước) và tính chất cơ năng đặc trưng (ngứa tăng về đêm) → Chẩn đoán xác định là **B. Ghẻ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chốc: SAI vì chốc do tụ cầu/liên cầu gây bọng nước nông hóa mủ nhanh, vỡ tạo vảy tiết vàng mật ong quanh hốc tự nhiên (mũi, miệng) và ít ngứa.\n- C. Nấm da: SAI vì nấm da (hắc lào) là mảng đỏ hình tròn/đa cung có bờ viền nổi cao chứa mụn nước nhỏ và vảy da, lành ở trung tâm, không phải mụn nước rải rác ở kẽ ngón tay ngứa về đêm.\n- D. Viêm da tiếp xúc: SAI vì tổn thương khu trú đúng vùng tiếp xúc dị nguyên/chất kích ứng (thường đỏ da, mụn nước chi chít ranh giới rõ) chứ không đặc trưng bởi ngứa tăng về đêm ở các kẽ ngón tay."
     },
     {
       "id": "q_90",
@@ -1601,32 +1601,32 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Chàm da",
         "B. Viêm da cơ địa",
-        "C. Tổ địa",
+        "C. Tổ đỉa",
         "D. Viêm da tiếp xúc"
       ],
       "correct_idx": 0,
       "ans": "A. Chàm da",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
-      "_e": 2,
-      "stem_id": "case_s311_csskbd_r89"
+      "stem_id": "case_s311_csskbd_r89",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trong chẩn đoán phân biệt bệnh Ghẻ thông thường ở kẽ ngón tay (mụn nước nhỏ, ngứa nhiều), các bệnh lý bắt buộc phân biệt hàng đầu gồm: **Tổ đỉa** (mụn nước sâu thành chùm ở mặt bên ngón tay, lòng bàn tay), **Viêm da cơ địa** và **Viêm da tiếp xúc** (mụn nước rải rác hoặc thành đám vùng bàn ngón tay gây ngứa).\n- Trong cấu trúc câu hỏi loại trừ (\"TRỪ\") theo key đề thi K118, phương án **A. Chàm da** được chọn vì khái niệm \"Chàm da\" là thuật ngữ bao quát rộng (trùng lặp phân loại với Viêm da cơ địa / Tổ đỉa vốn là các thể chàm cụ thể), trong khi các thể bệnh cụ thể có mụn nước bàn tay cần phân biệt trực tiếp trên lâm sàng là Tổ đỉa, Viêm da cơ địa và Viêm da tiếp xúc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Viêm da cơ địa: SAI (không chọn) vì là bệnh da ngứa mạn tính hay gặp ở trẻ em, cần chẩn đoán phân biệt với ghẻ (nhất là ghẻ chàm hóa).\n- C. Tổ đỉa: SAI (không chọn) vì Tổ đỉa là chẩn đoán phân biệt KINH ĐIỂN nhất với ghẻ ở vùng bàn - ngón tay (khác ở chỗ mụn nước tổ đỉa ăn sâu dưới lớp sừng dày, mọc thành chùm ở mặt bên ngón tay và không vượt quá cổ tay).\n- D. Viêm da tiếp xúc: SAI (không chọn) vì viêm da tiếp xúc dị ứng ở bàn tay cũng biểu hiện mụn nước và ngứa dữ dội nên phải phân biệt với ghẻ."
     },
     {
       "id": "q_91",
       "num": 91,
       "part": "Phần III",
       "topic": "Da liễu - Lec 5: Bệnh da nhiễm khuẩn",
-      "q": "Câu 91 (Câu 86 - Ý 3/3 - K118 - đợt 1). Bé Lan được kê thuốc gì đấy 5%, bôi thế nào là đúng cách nhất:",
+      "q": "Câu 91 (Câu 86 - Ý 3/3 - K118 - đợt 1). Bé Lan được kê kem Permethrin 5%, bôi thế nào là đúng cách nhất:",
       "options": [
-        "A. Bởi toàn thân vào buổi đêm, sau 8-10h tắm rửa thay quần áo",
+        "A. Bôi toàn thân vào buổi đêm, sau 8–10 giờ tắm rửa thay quần áo",
         "B. Bôi toàn thân, sau 8-12h tắm rửa thay quần áo",
         "C. Bôi toàn thân sau 4-6h tắm rửa thay quần áo",
         "D. Bôi vùng bị tổn thương, sau 4-6h tắm rửa thay quần áo"
       ],
       "correct_idx": 0,
-      "ans": "A. Bởi toàn thân vào buổi đêm, sau 8-10h tắm rửa thay quần áo",
+      "ans": "A. Bôi toàn thân vào buổi đêm, sau 8–10 giờ tắm rửa thay quần áo",
       "hint": "Gợi ý (Da liễu - Lec 5: Bệnh da nhiễm khuẩn): Đối chiếu chuẩn kiến thức Da liễu - Lec 5: Bệnh da nhiễm khuẩn ĐHYHN. Đáp án chuẩn: 1. B | 2. A (hoặc C nếu câu hỏi gốc hỏi bệnh cần CĐPB nhất là Tổ đỉa) | 3. A (hoặc B: lưu thuốc 8-12h/8-14h và.",
-      "_e": 2,
-      "stem_id": "case_s311_csskbd_r89"
+      "stem_id": "case_s311_csskbd_r89",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Nguyên tắc sử dụng thuốc bôi đặc trị Ghẻ (**Permethrin 5%**) theo Giáo trình Da liễu ĐHYHN:\n  + Cái ghẻ hoạt động mạnh về đêm và bò lan trên khắp bề mặt da (kể cả vùng da chưa nổi mụn nước).\n  + Do đó phải tắm sạch, lau khô rồi **bôi toàn thân** (từ cổ xuống chân ở trẻ lớn/người lớn; trẻ < 2 tuổi bôi cả đầu mặt cổ) vào **buổi tối trước khi đi ngủ**, lưu thuốc trên da đủ **8–12 giờ (8–10 giờ qua đêm)** rồi sáng hôm sau tắm rửa sạch và thay toàn bộ quần áo, ga gối đã giặt luộc/phơi nắng, kết hợp điều trị đồng thời người sống chung.\n→ Chọn **A. Bôi toàn thân vào buổi đêm, sau 8–10 giờ tắm rửa thay quần áo** (nhấn mạnh đầy đủ cả hai yếu tố cốt lõi: bôi toàn thân VÀ bôi vào buổi đêm/tối).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Bôi toàn thân, sau 8-12h tắm rửa thay quần áo: Chưa nêu rõ thời điểm bôi tối ưu là **vào buổi đêm/tối trước khi đi ngủ** (thời điểm cái ghẻ hoạt động bò ra khỏi đường hầm nên tiếp xúc thuốc hiệu quả nhất).\n- C. Bôi toàn thân sau 4-6h tắm rửa thay quần áo: SAI vì thời gian lưu thuốc 4–6 giờ quá ngắn, không đủ tiêu diệt cái ghẻ nằm sâu trong đường hầm.\n- D. Bôi vùng bị tổn thương, sau 4-6h tắm rửa thay quần áo: SAI nghiêm trọng ở cả hai điểm — chỉ bôi tại chỗ sẽ bỏ sót cái ghẻ di chuyển ở vùng da lành gây tái phát, và thời gian 4–6 giờ không đủ tác dụng."
     },
     {
       "id": "q_92",
@@ -1684,7 +1684,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 95,
       "part": "Phần III",
       "topic": "Da liễu - Lec 6: Bệnh Phong",
-      "q": "Câu 95 (Câu 90 - K117 - đợt 1). Tàn tật tiên phát của phong biểu hiện ở các cơ quan nào sau đây, trừ?\n(Đề khác: bộ phân nào dùng để phân loại tàn tật trong bệnh phong)",
+      "q": "Câu 95 (Câu 90 - K117 - đợt 1). Tàn tật tiên phát của phong biểu hiện ở các cơ quan nào sau đây, trừ?",
       "options": [
         "A. Tay",
         "B. Chân",
@@ -1728,8 +1728,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Phong thể ít vi khuẩn",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
-      "_e": 3,
-      "stem_id": "case_s311_csskbd_r95"
+      "stem_id": "case_s311_csskbd_r95",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích phân loại bệnh Phong theo WHO (Giáo trình Da liễu ĐHYHN):\n- Bé Hoàng 9 tuổi có dịch tễ tiếp xúc nguồn lây trong gia đình (ông nội điều trị phong — phù hợp thời gian ủ bệnh dài 2–5 năm của phong) và hội đủ tiêu chuẩn chẩn đoán bệnh phong (3 dát nhạt màu + giảm cảm giác vùng thần kinh trụ ngón 4, 5 bàn tay trái).\n- Đối chiếu tiêu chuẩn phân loại WHO:\n  + Số tổn thương da = 3 dát (trong khoảng **1–5 tổn thương**).\n  + Tổn thương thần kinh = **1 dây thần kinh** (dây trụ trái).\n  + Xét nghiệm rạch da tìm trực khuẩn phong **BI = 0 (âm tính)**.\n→ Đủ cả 3 tiêu chuẩn xếp vào **B. Phong thể ít vi khuẩn** (Paucibacillary - PB).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Phong thể nhiều vi khuẩn (MB): SAI vì MB đòi hỏi có ≥ 6 tổn thương da, HOẶC tổn thương ≥ 2 dây thần kinh, HOẶC xét nghiệm rạch da BI dương tính.\n- C. Giang mai: SAI vì giang mai (dù bố mắc 4 tháng trước) không gây các dát nhạt màu kèm mất/giảm cảm giác khu trú theo dây thần kinh trụ.\n- D. Nấm da / Lang ben: SAI vì lang ben tuy có dát giảm sắc tố nhưng có vảy mịn (dấu hiệu vỏ bào) và KHÔNG bao giờ gây rối loạn/giảm cảm giác."
     },
     {
       "id": "q_98",
@@ -1741,13 +1741,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Lamprene 1 tháng 1 lần, DDS 1 tháng 1 lần",
         "B. Rifampicin 1 tháng 1 lần, DDS 1 tháng 1 lần",
         "C. Rifampicin 1 tháng 1 lần, DDS hàng ngày",
-        "D. Nấm da / Lang ben"
+        "D. Rifampicin 1 tháng 1 lần, DDS và Lamprene hàng ngày"
       ],
       "correct_idx": 2,
       "ans": "C. Rifampicin 1 tháng 1 lần, DDS hàng ngày",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
-      "_e": 3,
-      "stem_id": "case_s311_csskbd_r95"
+      "stem_id": "case_s311_csskbd_r95",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo phác đồ đa hóa trị liệu (MDT) của WHO và Bộ Y tế cho **Phong thể ít vi khuẩn (PB)**, bệnh nhân được điều trị phối hợp **2 thuốc**:\n  + **Rifampicin** uống **1 lần/tháng** (có kiểm soát tại cơ sở y tế — tác dụng diệt khuẩn nhanh mạnh).\n  + **DDS (Dapsone)** uống **hàng ngày** tại nhà (tác dụng kìm khuẩn).\n  + (Ở trẻ em 9 tuổi liều hiệu chỉnh theo tuổi/cân nặng: Rifampicin 300–450 mg/tháng, DDS 25–50 mg/ngày).\n→ Chọn **C. Rifampicin 1 tháng 1 lần, DDS hàng ngày**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Lamprene 1 tháng 1 lần, DDS 1 tháng 1 lần: SAI vì thiếu Rifampicin (thuốc diệt khuẩn chủ lực bắt buộc) và dùng DDS 1 tháng/lần là sai nhịp liều.\n- B. Rifampicin 1 tháng 1 lần, DDS 1 tháng 1 lần: SAI vì DDS có thời gian bán thải ngắn và tác dụng kìm khuẩn nên phải uống **hàng ngày**, không uống 1 lần/tháng.\n- D. Rifampicin 1 tháng 1 lần, DDS và Lamprene hàng ngày: SAI với thể PB vì phác đồ 3 thuốc có thêm **Lamprene (Clofazimine)** chỉ áp dụng cho **Phong thể nhiều vi khuẩn (MB)**."
     },
     {
       "id": "q_99",
@@ -1764,8 +1764,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Điều trị 6 tháng, theo dõi 3 năm",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. B | 2. C | 3. A.",
-      "_e": 3,
-      "stem_id": "case_s311_csskbd_r95"
+      "stem_id": "case_s311_csskbd_r95",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo phác đồ Chương trình phòng chống bệnh Phong quốc gia (Bộ Y tế & WHO):\n  + Đối với **Phong thể ít vi khuẩn (PB)**: Thời gian điều trị là **6 tháng** (uống đủ 6 vỉ thuốc PB trong tối đa 9 tháng). Sau hoàn thành đa hóa trị liệu (RFT), bệnh nhân được **theo dõi định kỳ 3 năm** nhằm phát hiện sớm tái phát hoặc phản ứng phong muộn.\n→ Đáp án chuẩn xác là **A. Điều trị 6 tháng, theo dõi 3 năm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Điều trị 6 tháng, theo dõi 2 năm: SAI thời gian theo dõi sau điều trị (quy định là 3 năm, không phải 2 năm).\n- C. Điều trị 12 tháng, theo dõi 3 năm: SAI thời gian điều trị (12 tháng là thời gian điều trị của thể nhiều vi khuẩn MB).\n- D. Điều trị 12 tháng, theo dõi 5 năm: SAI vì đây là khung thời gian điều trị và theo dõi chuẩn dành cho **Phong thể nhiều vi khuẩn (MB)**, không phải thể PB."
     },
     {
       "id": "q_100",
@@ -1782,8 +1782,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 3,
       "ans": "D. Thể MB",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
-      "_e": 4,
-      "stem_id": "case_s311_csskbd_r96"
+      "stem_id": "case_s311_csskbd_r96",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nam trẻ tuổi có các **u/củ phong (nodules) kích thước 2–3 cm** kèm **nhiều mảng dát thâm nhiễm** ở đùi phải và lưng, có mất cảm giác và tê bì tại tổn thương.\n- Sự xuất hiện của u/củ phong và nhiều tổn thương thâm nhiễm lan tỏa phản ánh miễn dịch tế bào yếu, mật độ trực khuẩn *M. leprae* rất cao (tương ứng thể BL/LL theo Ridley-Jopling) → Theo phân loại WHO xếp vào **D. Thể MB** (Phong thể nhiều vi khuẩn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Thể T (Tuberculoid - Phong củ): SAI vì thể T chỉ có 1 hoặc vài mảng tổn thương bờ nổi cao rõ rệt, khô, mất cảm giác hoàn toàn, không có nhiều u phong 2–3 cm.\n- B. Thể I (Indeterminate - Phong bất định): SAI vì thể I là giai đoạn khởi đầu chỉ có dát đơn thuần (nhạt màu hoặc hồng nhạt), ranh giới mờ, tuyệt đối chưa có u cục hay thâm nhiễm dày.\n- C. Thể PB (Phong ít vi khuẩn): SAI vì thể PB chỉ có 1–5 tổn thương da, không có nhiều mảng thâm nhiễm và u phong."
     },
     {
       "id": "q_101",
@@ -1792,16 +1792,16 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Da liễu - Lec 6: Bệnh Phong",
       "q": "Câu 101 (Câu 93 - Ý 2/3 - K118 - PHTH). Xét nghiệm",
       "options": [
-        "A. Rạch da",
-        "B. Nuôi cấy làm ks đồ",
-        "C. Cò mềm ngón tay 4, 5",
-        "D. Cất cần"
+        "A. Rạch da tìm trực khuẩn phong",
+        "B. Nuôi cấy làm kháng sinh đồ",
+        "C. Công thức máu",
+        "D. Phản ứng huyết thanh"
       ],
       "correct_idx": 0,
-      "ans": "A. Rạch da",
+      "ans": "A. Rạch da tìm trực khuẩn phong",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
-      "_e": 4,
-      "stem_id": "case_s311_csskbd_r96"
+      "stem_id": "case_s311_csskbd_r96",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Xét nghiệm vi sinh học kinh điển để chẩn đoán xác định và phân loại bệnh phong là **A. Rạch da tìm trực khuẩn phong** (Slit-skin smear) tại dái tai và bờ tổn thương, sau đó nhuộm Ziehl-Neelsen tìm trực khuẩn kháng cồn - kháng toan (*Mycobacterium leprae*), xác định chỉ số vi khuẩn (BI) và chỉ số hình thái (MI).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Nuôi cấy làm kháng sinh đồ: SAI tuyệt đối vì trực khuẩn phong (*M. leprae*) **không thể nuôi cấy được trên bất kỳ môi trường nhân tạo nào** (chỉ nuôi cấy thực nghiệm trên gan bàn chân chuột nhắt trắng hoặc tatu 9 khoang).\n- C. Công thức máu: SAI vì công thức máu không giúp chẩn đoán xác định bệnh phong.\n- D. Phản ứng huyết thanh: SAI vì không phải xét nghiệm chuẩn quy thường quy để xác định mật độ trực khuẩn và phân loại thể bệnh phong như rạch da nhuộm Ziehl-Neelsen."
     },
     {
       "id": "q_102",
@@ -1818,8 +1818,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Rifampicin, DDS, Lamprene",
       "hint": "Gợi ý (Da liễu - Lec 6: Bệnh Phong): Đối chiếu chuẩn kiến thức Da liễu - Lec 6: Bệnh Phong ĐHYHN. Đáp án chuẩn: 1. D | 2. A | 3. A.",
-      "_e": 4,
-      "stem_id": "case_s311_csskbd_r96"
+      "stem_id": "case_s311_csskbd_r96",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đối với người lớn mắc **Phong thể nhiều vi khuẩn (MB)**, phác đồ đa hóa trị liệu (MDT) chuẩn của WHO và Bộ Y tế bắt buộc phối hợp **3 thuốc** trong **12 tháng**:\n  + **Rifampicin** 600 mg uống 1 lần/tháng (có kiểm soát).\n  + **Lamprene (Clofazimine)** 300 mg uống 1 lần/tháng (có kiểm soát) và 50 mg uống hàng ngày.\n  + **DDS (Dapsone)** 100 mg uống hàng ngày.\n→ Chọn **A. Rifampicin, DDS, Lamprene**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Rifampicin, DDS: SAI vì đây là phác đồ 2 thuốc dành riêng cho **Phong thể ít vi khuẩn (PB)**; thiếu Lamprene sẽ gây thất bại điều trị và kháng thuốc ở thể MB.\n- C. Penicillin G: SAI vì Penicillin G là thuốc đặc trị **Giang mai**, không có tác dụng diệt trực khuẩn phong (*M. leprae*).\n- D. Doxycycline: SAI vì đây là kháng sinh điều trị Chlamydia hoặc thay thế trong giang mai khi dị ứng Penicillin, không phải phác đồ chuẩn điều trị phong thể MB."
     },
     {
       "id": "q_103",
@@ -1830,7 +1830,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Có đề kháng mạnh nhưng có thuốc điều trị đặc hiệu",
         "B. Thời gian ủ bệnh dài",
-        "C. Chỉ có thể MB ms lây lan",
+        "C. Chỉ có thể MB mới lây lan",
         "D. Có thuốc điều trị đặc hiệu"
       ],
       "correct_idx": 1,
@@ -1867,7 +1867,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Ít lây lan trong cộng đồng",
         "B. Không có biến chứng",
         "C. Săng giang mai điển hình ở giai đoạn này",
-        "D. Phản ứng huyết thanh mạnh nhất."
+        "D. Phản ứng huyết thanh mạnh nhất"
       ],
       "correct_idx": 0,
       "ans": "A. Ít lây lan trong cộng đồng",
@@ -1898,15 +1898,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục",
       "q": "Câu 107 (Câu 98 - K117 - PHTH). Di chứng giang mai bẩm sinh, trừ:",
       "options": [
-        "A. Hội chứng Hutchison",
+        "A. Hội chứng Hutchinson",
         "B. Xương chày lưỡi liềm",
         "C. Dị dạng mặt: trán dô, mũi tẹt",
-        "D. Trí tuệ kém phát triển (Đề khác: chậm phát triển tinh thần)"
+        "D. Trí tuệ kém phát triển"
       ],
       "correct_idx": 3,
-      "ans": "D. Trí tuệ kém phát triển (chậm phát triển tinh thần)",
+      "ans": "D. Trí tuệ kém phát triển",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: D. Trí tuệ kém phát triển (chậm phát triển tinh thần).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiang mai bẩm sinh muộn (Late congenital syphilis - xuất hiện ở trẻ > 2 tuổi) để lại các di chứng hình thái đặc trưng (Stigmata) do xoắn khuẩn gây viêm xương - sụn, răng và giác mạc từ giai đoạn bào thai và sơ sinh. Các di chứng thực thể kinh điển giúp nhận diện bệnh bao gồm:\n1. Tam chứng Hutchinson (Hutchinson's triad): Răng Hutchinson (răng cửa vĩnh viễn hàm trên có bờ cắn hình bán nguyệt/vát khuyết, thân răng hình đinh ốc vít) + Viêm giác mạc kẽ (gây đục giác mạc, giảm thị lực) + Điếc thần kinh (tổn thương dây thần kinh số VIII).\n2. Biến dạng xương sọ - mặt: Trán dô (trán kiểu бугор/Olympian), xương sống mũi bị phá hủy gây sập mũi (mũi tẹt hình yên ngựa - saddle nose).\n3. Biến dạng xương dài: Xương chày cong vồng ra trước như lưỡi kiếm (saber shin - do viêm màng xương mặt trước xương chày).\nDo đó A, B, C đều là các di chứng thực thể đặc hiệu kinh điển của giang mai bẩm sinh muộn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Hội chứng/Tam chứng Hutchinson), B (Xương chày hình lưỡi kiếm), C (Dị dạng mặt: trán dô, mũi tẹt hình yên ngựa) đều sai vì đây là những di chứng thực thể (stigmata) điển hình nhất của giang mai bẩm sinh muộn.\n- D (Trí tuệ kém phát triển) được chọn là phương án TRỪ vì không phải là di chứng hình thái đặc hiệu thường gặp để nhận diện giang mai bẩm sinh (đa số trẻ giang mai bẩm sinh muộn có phát triển trí tuệ bình thường, trừ trường hợp hiếm gặp bị giang mai thần kinh màng não - mạch máu nặng từ nhỏ; trong khi chậm phát triển tinh thần lại là di chứng điển hình của Suy giáp bẩm sinh hoặc hội chứng Rubella/CMV/Toxoplasma bẩm sinh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi có điểm cần lưu ý học thuật giữa câu hỏi 'Dấu hiệu/Stigmata (di chứng định hình đặc trưng) của giang mai bẩm sinh muộn, TRỪ' và triệu chứng thần kinh nói chung. HIỆU ĐÍNH & LÀM RÕ: Trong Giáo trình Da liễu ĐHYHN, Giang mai bẩm sinh muộn (xuất hiện sau 2 tuổi) có 2 nhóm biểu hiện: (1) Các triệu chứng hoạt tính và (2) Các DI CHỨNG (Stigmata - vết tích của các tổn thương từ trước để lại). Trong mục 'Di chứng của giang mai bẩm sinh', sách giáo khoa liệt kê: Tam chứng Hutchinson (răng Hutchinson + viêm giác mạc kẽ + điếc mê nhĩ), trán dô (trán Olympian), mũi tẹt hình yên ngựa, xương chày hình lưỡi kiếm (đề ghi lưỡi liềm/kiếm), sẹo rãnh quanh miệng (Parrot). Mặc dù giang mai thần kinh bẩm sinh có thể ảnh hưởng trí tuệ, nhưng trong phân loại câu hỏi trắc nghiệm ĐHYHN, phương án D ('Trí tuệ kém phát triển' / hoặc ở một số đề gốc phương án sai là một dị tật không thuộc giang mai) được chọn làm đáp án loại trừ khi đối chiếu với các di chứng hình thái xương - răng - mắt - tai kinh điển. ĐÁP ÁN GIỮ NGUYÊN LÀ D."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiang mai bẩm sinh muộn (Late congenital syphilis - xuất hiện ở trẻ > 2 tuổi) để lại các di chứng hình thái đặc trưng (Stigmata) do xoắn khuẩn gây viêm xương - sụn, răng và giác mạc từ giai đoạn bào thai và sơ sinh. Các di chứng thực thể kinh điển giúp nhận diện bệnh bao gồm:\n1. Tam chứng Hutchinson (Hutchinson's triad): Răng Hutchinson (răng cửa vĩnh viễn hàm trên có bờ cắn hình bán nguyệt/vát khuyết, thân răng hình đinh ốc vít) + Viêm giác mạc kẽ (gây đục giác mạc, giảm thị lực) + Điếc thần kinh (tổn thương dây thần kinh số VIII).\n2. Biến dạng xương sọ - mặt: Trán dô (trán kiểu Olympian), xương sống mũi bị phá hủy gây sập mũi (mũi tẹt hình yên ngựa - saddle nose).\n3. Biến dạng xương dài: Xương chày cong vồng ra trước như lưỡi kiếm (saber shin - do viêm màng xương mặt trước xương chày).\nDo đó A, B, C đều là các di chứng thực thể đặc hiệu kinh điển của giang mai bẩm sinh muộn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Hội chứng/Tam chứng Hutchinson), B (Xương chày hình lưỡi kiếm), C (Dị dạng mặt: trán dô, mũi tẹt hình yên ngựa) đều sai vì đây là những di chứng thực thể (stigmata) điển hình nhất của giang mai bẩm sinh muộn.\n- D (Trí tuệ kém phát triển) được chọn là phương án TRỪ vì không phải là di chứng hình thái đặc hiệu thường gặp để nhận diện giang mai bẩm sinh (đa số trẻ giang mai bẩm sinh muộn có phát triển trí tuệ bình thường, trừ trường hợp hiếm gặp bị giang mai thần kinh màng não - mạch máu nặng từ nhỏ; trong khi chậm phát triển tinh thần lại là di chứng điển hình của Suy giáp bẩm sinh hoặc hội chứng Rubella/CMV/Toxoplasma bẩm sinh).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nCâu hỏi có điểm cần lưu ý học thuật giữa câu hỏi 'Dấu hiệu/Stigmata (di chứng định hình đặc trưng) của giang mai bẩm sinh muộn, TRỪ' và triệu chứng thần kinh nói chung. HIỆU ĐÍNH & LÀM RÕ: Trong Giáo trình Da liễu ĐHYHN, Giang mai bẩm sinh muộn (xuất hiện sau 2 tuổi) có 2 nhóm biểu hiện: (1) Các triệu chứng hoạt tính và (2) Các DI CHỨNG (Stigmata - vết tích của các tổn thương từ trước để lại). Trong mục 'Di chứng của giang mai bẩm sinh', sách giáo khoa liệt kê: Tam chứng Hutchinson (răng Hutchinson + viêm giác mạc kẽ + điếc mê nhĩ), trán dô (trán Olympian), mũi tẹt hình yên ngựa, xương chày hình lưỡi kiếm (đề ghi lưỡi liềm/kiếm), sẹo rãnh quanh miệng (Parrot). Mặc dù giang mai thần kinh bẩm sinh có thể ảnh hưởng trí tuệ, nhưng trong phân loại câu hỏi trắc nghiệm ĐHYHN, phương án D ('Trí tuệ kém phát triển' / hoặc ở một số đề gốc phương án sai là một dị tật không thuộc giang mai) được chọn làm đáp án loại trừ khi đối chiếu với các di chứng hình thái xương - răng - mắt - tai kinh điển. ĐÁP ÁN GIỮ NGUYÊN LÀ D."
     },
     {
       "id": "q_108",
@@ -1957,8 +1957,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Giang mai",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
-      "_e": 5,
-      "stem_id": "case_s311_csskbd_r104"
+      "stem_id": "case_s311_csskbd_r104",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Thanh niên 18 tuổi có tiền sử quan hệ tình dục không an toàn cách **1 tháng** (trùng khớp thời gian ủ bệnh trung bình 3–4 tuần của giang mai).\n- Tổn thương sinh dục là **vết trợt nông, nền đỏ sạch, sờ chắc (nền cứng), không đau, không tiết dịch mủ** — đây là hình ảnh chuẩn mực của **Săng giang mai (Chancre)** trong bệnh **A. Giang mai** (thời kỳ I).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Lậu: SAI vì lậu có thời gian ủ bệnh rất ngắn (2–5 ngày) và biểu hiện bằng viêm niệu đạo cấp đái buốt, đái mủ vàng xanh chứ không tạo vết trợt nền cứng không đau.\n- C. Lao & D. Phong: SAI vì không lây cấp tính qua quan hệ tình dục với bệnh cảnh săng trợt sinh dục sau 1 tháng."
     },
     {
       "id": "q_111",
@@ -1967,16 +1967,16 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục",
       "q": "Câu 111 (Câu 101 - Ý 2/3 - K117 - PHTH). Xét nghiệm gì cần thiết?",
       "options": [
-        "A. Tìm gram",
-        "B. Tế bào học",
+        "A. Nhuộm Gram",
+        "B. Tế bào học Tzanck",
         "C. Sinh thiết",
-        "D. Nhuộm"
+        "D. Soi kính hiển vi nền đen / Nhuộm thấm bạc tìm xoắn khuẩn"
       ],
       "correct_idx": 3,
-      "ans": "D. Nhuộm",
+      "ans": "D. Soi kính hiển vi nền đen / Nhuộm thấm bạc tìm xoắn khuẩn",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
-      "_e": 5,
-      "stem_id": "case_s311_csskbd_r104"
+      "stem_id": "case_s311_csskbd_r104",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Tác nhân gây giang mai là xoắn khuẩn *Treponema pallidum* rất mảnh (đường kính chỉ ~0,15 µm), không bắt màu thuốc nhuộm Gram thông thường.\n- Ở giai đoạn có săng trợt (giang mai thời kỳ I), xét nghiệm trực tiếp tại chỗ có giá trị chẩn đoán sớm (khi huyết thanh có thể chưa dương tính) là lấy dịch tiết từ nền săng **D. Soi kính hiển vi nền đen / Nhuộm thấm bạc tìm xoắn khuẩn** (nhuộm Fontana-Tribondeau hoặc Giemsa) thấy xoắn khuẩn hình lò xo di động đặc trưng (phối hợp thêm huyết thanh học RPR/VDRL và TPHA).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Nhuộm Gram: SAI vì *T. pallidum* không bắt màu Gram; nhuộm Gram chỉ ĐÚNG cho Lậu cầu (song cầu Gram âm trong bạch cầu đa nhân) hoặc Hạ cam mềm (trực khuẩn Gram âm xếp thành chuỗi).\n- B. Tế bào học Tzanck: SAI vì phiến đồ Tzanck tìm tế bào đa nhân khổng lồ dùng để chẩn đoán **Herpes sinh dục**.\n- C. Sinh thiết: SAI vì không phải xét nghiệm đầu tay cho săng giang mai điển hình; sinh thiết chỉ đặt ra khi nghi ngờ ung thư dương vật hoặc tổn thương loét mạn tính không điển hình."
     },
     {
       "id": "q_112",
@@ -1993,8 +1993,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Benzathine penicillin G 2,4 triệu UI tiêm bắp sâu liều duy nhất",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. A | 2. D | 3. A.",
-      "_e": 5,
-      "stem_id": "case_s311_csskbd_r104"
+      "stem_id": "case_s311_csskbd_r104",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo Hướng dẫn chẩn đoán và điều trị bệnh Giang mai của Bộ Y tế và Giáo trình Da liễu ĐHYHN, phác đồ ưu tiên hàng đầu cho **Giang mai sớm (thời kỳ I)** là **A. Benzathine penicillin G 2,4 triệu UI tiêm bắp sâu liều duy nhất** (chia 2 bên mông, mỗi bên 1,2 triệu UI).\n- *Treponema pallidum* rất nhạy cảm với Penicillin G và đến nay chưa ghi nhận tình trạng kháng Penicillin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Cefixim: SAI vì Cefixim là Cephalosporin thế hệ 3 đường uống dùng để điều trị **bệnh Lậu**, không có tác dụng đặc trị giang mai.\n- C. Doxycyclin: SAI khi chọn là phác đồ ưu tiên hàng đầu; Doxycyclin (100 mg × 2 lần/ngày × 14 ngày) chỉ là thuốc thay thế hàng 2 khi bệnh nhân **dị ứng với Penicillin** (và không mang thai).\n- D. Azithromycin: SAI vì không còn được khuyến cáo làm phác đồ đầu tay cho giang mai do tỷ lệ *T. pallidum* kháng Macrolid cao."
     },
     {
       "id": "q_113",
@@ -2011,8 +2011,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Nhuộm gram dịch niệu đạo",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
-      "_e": 6,
-      "stem_id": "case_s311_csskbd_r105"
+      "stem_id": "case_s311_csskbd_r105",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở bệnh nhân nam có hội chứng viêm niệu đạo cấp (đái rắt, đái mủ, miệng sáo viêm đỏ chảy mủ khi vuốt dọc niệu đạo sau 5 ngày quan hệ tình dục không an toàn), xét nghiệm cận lâm sàng nhanh, rẻ và có giá trị chẩn đoán đầu tay là **B. Nhuộm gram dịch niệu đạo** (độ nhạy > 95%, độ đặc hiệu > 98% ở nam giới).\n- Hình ảnh điển hình: song cầu khuẩn Gram âm (-) hình hạt cà phê xếp thành đôi nằm **bên trong** bạch cầu đa nhân trung tính thoái hóa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. RPR, TPHA: SAI vì đây là xét nghiệm huyết thanh chẩn đoán **Giang mai**, trong khi bệnh nhân không có săng trợt mà có viêm niệu đạo chảy mủ cấp sau 2–5 ngày.\n- C. Nuôi cấy mủ niệu đạo: SAI khi hỏi xét nghiệm cần làm **trước tiên** ở nam giới, vì nuôi cấy mất 24–48 giờ và đòi hỏi môi trường chọn lọc Thayer-Martin (nuôi cấy chỉ bắt buộc đầu tay ở nữ giới hoặc khi thất bại điều trị cần làm kháng sinh đồ).\n- D. Tổng phân tích nước tiểu: SAI vì chỉ cho thấy bạch cầu niệu không đặc hiệu, không định danh được song cầu lậu."
     },
     {
       "id": "q_114",
@@ -2029,8 +2029,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Lậu",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
-      "_e": 6,
-      "stem_id": "case_s311_csskbd_r105"
+      "stem_id": "case_s311_csskbd_r105",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân có đủ 3 yếu tố kinh điển của **A. Lậu** (viêm niệu đạo cấp do *Neisseria gonorrhoeae*):\n  1. Tiền sử quan hệ tình dục không an toàn cách 5 ngày, khởi phát triệu chứng sau phơi nhiễm 2 ngày (thời gian ủ bệnh ngắn điển hình **2–5 ngày**).\n  2. Lâm sàng rầm rộ: khó chịu dọc niệu đạo, đái rắt, **đái ra mủ**, miệng sáo quy đầu viêm đỏ, vuốt dọc niệu đạo chảy mủ.\n  3. Không có vết trợt sinh dục.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Giang mai: SAI vì giang mai ủ bệnh dài 3–4 tuần và biểu hiện bằng săng trợt nền cứng không đau, không tiết mủ.\n- C. Chlamydia: SAI vì viêm niệu đạo do Chlamydia ủ bệnh dài hơn (1–3 tuần), triệu chứng kín đáo, dịch tiết trong hoặc nhầy ít vào buổi sáng chứ không đái mủ rầm rộ sau 2 ngày.\n- D. Trùng roi (*Trichomonas vaginalis*): SAI vì ở nam giới thường không triệu chứng hoặc chỉ tiết dịch niệu đạo nhẹ, không gây chảy mủ đặc cấp tính như lậu."
     },
     {
       "id": "q_115",
@@ -2047,8 +2047,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Cefixime + Azithromycin",
       "hint": "Gợi ý (Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục): Đối chiếu chuẩn kiến thức Da liễu - Lec 7: Bệnh lây truyền qua đường tình dục ĐHYHN. Đáp án chuẩn: 1. B | 2. A | 3. B (hoặc A: Ceftriaxone tiêm bắp / Cefixime uống + Azithromycin đều là phác đồ chuẩn điều trị .",
-      "_e": 6,
-      "stem_id": "case_s311_csskbd_r105"
+      "stem_id": "case_s311_csskbd_r105",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo Hướng dẫn điều trị bệnh Lậu không biến chứng ở tuyến cơ sở (Bộ Y tế & bài giảng CSSKBĐ ĐHYHN), luôn phải **điều trị kép** đồng thời bao phủ cả Lậu cầu (*N. gonorrhoeae*) và *Chlamydia trachomatis* đồng nhiễm:\n  + Tại tuyến chăm sóc sức khỏe ban đầu, phác đồ uống một liều duy nhất có kiểm soát rất thuận tiện và tuân thủ cao là **B. Cefixime + Azithromycin** (Cefixime 400 mg uống liều duy nhất + Azithromycin 1 g uống liều duy nhất).\n  + *(Lưu ý học thuật: Ceftriaxone 250–500 mg tiêm bắp liều duy nhất + Azithromycin 1 g uống liều duy nhất cũng là phác đồ ưu tiên số 1 về hiệu lực vi sinh tại bệnh viện; ở câu hỏi CSSKBĐ tuyến cơ sở đáp án chọn B đường uống dễ thực hành và đồng thời điều trị cả Chlamydia).*\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Ceftriaxone + Azithromycin: Là phác đồ tiêm bắp ưu tiên tại tuyến bệnh viện/chuyên khoa da liễu; trong đề thi CSSKBĐ tuyến cơ sở, đáp án chấm chọn B (phác đồ đường uống Cefixime 400 mg + Azithromycin 1 g liều duy nhất thuận tiện tại tuyến ban đầu).\n- C. Cefixime + Doxycycline: Kém tối ưu hơn về mặt tuân thủ điều trị so với Azithromycin 1 g liều duy nhất (vì Doxycycline phải uống 2 lần/ngày kéo dài 7 ngày).\n- D. Tetracycline + Ceftriaxone: SAI vì Tetracycline có tỷ lệ kháng thuốc cao và không còn nằm trong phác đồ điều trị chuẩn."
     },
     {
       "id": "q_116",
@@ -2082,15 +2082,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. B | 2. A.",
-      "_e": 7,
-      "stem_id": "case_s311_csskbd_r107"
+      "stem_id": "case_s311_csskbd_r107",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nữ nuốt đau, nuốt vướng sau ăn cá đến mức **không ăn uống được nữa** — đây là dấu hiệu cảnh báo có thể có mảnh xương lớn/sâu ở hạ họng hoặc mảnh xương thứ hai mắc tại miệng thực quản.\n- Theo bài giảng \"Dị vật đường ăn\" (Bộ môn Tai Mũi Họng / CSSKBĐ ĐHYHN), tại **Trạm Y tế xã** không có đầy đủ đèn Clar, hệ thống nội soi và kẹp gắp chuyên dụng, đồng thời không loại trừ được dị vật thực quản phối hợp → Thái độ xử trí chuẩn mực là hướng dẫn bệnh nhân nhịn ăn uống và **B. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Gắp dị vật: SAI khi thực hiện tại Trạm Y tế xã thiếu trang thiết bị chuyên khoa, vì gắp mò qua đè lưỡi dễ làm gãy xương cá, đẩy dị vật rơi sâu xuống thanh quản/thực quản hoặc bỏ sót mảnh xương ở thực quản cổ. (Chỉ bác sĩ chuyên khoa TMH mới gắp trực tiếp nếu xương nhỏ cắm nông ở amidan và đã soi kiểm tra kỹ).\n- C. Kháng sinh: SAI vì cho thuốc mà không lấy dị vật sẽ làm che lấp triệu chứng và tăng nguy cơ thủng thực quản.\n- D. Theo dõi tại trạm y tế xã 1 đêm, ngày sau nếu không đỡ thì chuyển lên: SAI nghiêm trọng vì trì hoãn qua đêm có thể khiến mảnh xương xuyên thủng thành thực quản gây áp xe quanh thực quản hoặc viêm trung thất đe dọa tính mạng."
     },
     {
       "id": "q_118",
       "num": 118,
       "part": "Phần III",
       "topic": "Tai Mũi Họng - Lec 8: Dị vật thực quản",
-      "q": "Câu 118 (Câu 104 - Ý 2/2 - K117 - đợt 1). Tư vấn hay tuyên truyền gì đấy để phòng tránh tình trạng này, trừ?",
+      "q": "Câu 118 (Câu 104 - Ý 2/2 - K117 - đợt 1). Nội dung tư vấn tuyên truyền phòng tránh dị vật đường ăn, trừ:",
       "options": [
         "A. Không ăn cá",
         "B. Không chặt thịt nhỏ cả xương",
@@ -2100,8 +2100,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Không ăn cá",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. B | 2. A.",
-      "_e": 7,
-      "stem_id": "case_s311_csskbd_r107"
+      "stem_id": "case_s311_csskbd_r107",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Giáo dục sức khỏe cộng đồng phòng ngừa hóc xương/dị vật đường ăn nhấn mạnh: chế biến thực phẩm an toàn (gỡ kỹ xương cá cho trẻ em và người già, không chặt thịt lẫn xương vụn sắc nhọn), ăn chậm nhai kỹ, không cười đùa khi ăn, và khi bị hóc phải đến cơ sở y tế ngay, tuyệt đối không chữa mẹo.\n- Khuyên người dân **A. Không ăn cá** là phi thực tế và sai nguyên tắc dinh dưỡng (cá là nguồn đạm và omega-3 thiết yếu; cần hướng dẫn ăn đúng cách thay vì cấm ăn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Không chặt thịt nhỏ cả xương: SAI (không chọn) vì đây là lời khuyên dự phòng ĐÚNG (chặt thịt gà/vịt/sườn lẫn xương tạo nhiều mảnh xương dăm sắc nhọn rất dễ hóc).\n- C. Không cười đùa trong khi ăn: SAI (không chọn) vì đây là lời khuyên dự phòng ĐÚNG giúp tránh mất phối hợp phản xạ nuốt.\n- D. Đến ngay cơ sở y tế, không chữa mẹo: SAI (không chọn) vì đây là lời khuyên ĐÚNG (nuốt cơm nắm, chuối, vuốt cổ sẽ đẩy xương cắm sâu hơn gây thủng thực quản)."
     },
     {
       "id": "q_119",
@@ -2118,15 +2118,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 3,
       "ans": "D. Vị trí đau",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
-      "_e": 8,
-      "stem_id": "case_s311_csskbd_r108"
+      "stem_id": "case_s311_csskbd_r108",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Khi tiếp nhận bệnh nhân nuốt đau sau ăn thịt gà nghi ngờ dị vật đường ăn, thông tin quan trọng nhất cần khai thác trước tiên là **D. Vị trí đau** (cùng tính chất nuốt đau).\n- Xác định vị trí đau chói khi nuốt (vùng cổ cao trên sụn giáp, vùng cổ thấp ngang sụn nhẫn, hay đau sau xương ức lan ra lưng) giúp bác sĩ định khu sơ bộ dị vật ở họng, thực quản cổ hay thực quản ngực và tiên lượng mức độ nguy hiểm của biến chứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Ăn phần nào thịt gà: Chỉ là thông tin bổ trợ giúp ước lượng kích thước/độ sắc của xương, không có giá trị định khu trực tiếp như vị trí đau.\n- B. Mức độ đau: Có giá trị tham khảo mức độ kích thích nhưng mang tính chủ quan, không định khu được vị trí mắc dị vật.\n- C. Lượng bia uống: Chỉ giải thích yếu tố thuận lợi làm giảm phản xạ bảo vệ họng - thực quản khi ăn, không phải thông tin định khu hàng đầu."
     },
     {
       "id": "q_120",
       "num": 120,
       "part": "Phần III",
       "topic": "Tai Mũi Họng - Lec 8: Dị vật thực quản",
-      "q": "Câu 120 (Câu 105 - Ý 2/3 - K117 - đợt 1). BN huyết động ổn. Khám thấy máng cảnh hơi sưng nề, lọc cọc thanh quản cột sống còn, còn quay cổ được. BN được chụp XQ cổ nghiêng có kết quả như hình vẽ (hình tượng tự thôi)\nChẩn đoán?",
+      "q": "Câu 120 (Câu 105 - Ý 2/3 - K117 - đợt 1). BN huyết động ổn, khám thấy máng cảnh hơi sưng nề, dấu hiệu lọc cọc thanh quản - cột sống còn, cổ còn quay được. Chụp X-quang cổ nghiêng thấy dị vật cản quang ngang mức C5–C6 phía sau khí quản. Chẩn đoán phù hợp nhất là:",
       "options": [
         "A. Dị vật đường thở",
         "B. Dị vật thực quản cổ",
@@ -2136,8 +2136,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Dị vật thực quản cổ",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
-      "_e": 8,
-      "stem_id": "case_s311_csskbd_r108"
+      "stem_id": "case_s311_csskbd_r108",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân đến sớm sau 4 giờ, nuốt đau sau ăn thịt gà, máng cảnh hơi sưng nề nhưng dấu hiệu lọc cọc thanh quản - cột sống còn và cổ vẫn quay được (chưa có biến chứng áp xe quanh thực quản rõ).\n- Trên phim X-quang cổ nghiêng tia mềm, hình ảnh mảnh xương cản quang nằm ở khoang trước cột sống cổ **ngang mức đốt sống C5–C6** (phía sau ống sáng khí quản, ngay vùng miệng/đoạn thực quản cổ) → Chẩn đoán xác định là **B. Dị vật thực quản cổ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Dị vật đường thở: SAI vì bệnh nhân không có hội chứng xâm nhập hay khó thở thanh quản, và trên X-quang dị vật nằm ở phía SAU khí quản (trong thực quản).\n- C. Dị vật thực quản ngực: SAI vì mức đốt sống C5–C6 thuộc đoạn thực quản cổ (thực quản ngực tính từ đốt sống ngực D1–D2 trở xuống).\n- D. Áp xe thành sau họng: SAI vì mới sau 4 giờ (chưa đủ thời gian hình thành ổ mủ áp xe), dấu hiệu lọc cọc thanh quản - cột sống vẫn còn và cổ còn quay được."
     },
     {
       "id": "q_121",
@@ -2147,15 +2147,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 121 (Câu 105 - Ý 3/3 - K117 - đợt 1). Thái độ xử trí?",
       "options": [
         "A. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng",
-        "B. Kháng sinh (Đề khác: Kháng viêm)",
+        "B. Kháng sinh",
         "C. Giảm đau",
         "D. Theo dõi ở tuyến xã"
       ],
       "correct_idx": 0,
       "ans": "A. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 8: Dị vật thực quản): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 8: Dị vật thực quản ĐHYHN. Đáp án chuẩn: 1. D | 2. B | 3. A.",
-      "_e": 8,
-      "stem_id": "case_s311_csskbd_r108"
+      "stem_id": "case_s311_csskbd_r108",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Dị vật xương gà mắc tại thực quản cổ rất sắc nhọn, có nguy cơ cao đâm thủng thành thực quản gây viêm tấy/áp xe quanh thực quản cổ, áp xe trung thất hoặc thủng mạch máu lớn (động mạch cảnh).\n- Tại Trạm Y tế xã không có phương tiện nội soi thực quản gắp dị vật → Thái độ xử trí bắt buộc là **A. Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng** (để nội soi thực quản gắp dị vật khẩn cấp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Kháng sinh (hoặc kháng viêm ở một số đề biến thể): SAI vì chỉ kê thuốc tại tuyến xã không lấy được dị vật mà còn tạo giai đoạn \"lặng triệu chứng\" giả tạo khiến bệnh nhân nhập viện muộn khi đã biến chứng áp xe trung thất.\n- C. Giảm đau: SAI nghiêm trọng vì làm lu mờ triệu chứng đau báo động thủng thực quản.\n- D. Theo dõi ở tuyến xã: SAI vì mỗi giờ trì hoãn đều làm tăng nguy cơ hoại tử và thủng thành thực quản do mảnh xương sắc."
     },
     {
       "id": "q_122",
@@ -2172,17 +2172,17 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Nghe phổi",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
-      "_e": 9,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s311_csskbd_r109"
+      "stem_id": "case_s311_csskbd_r109",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhi có **Hội chứng xâm nhập kinh điển** (đang ăn cơm đột ngột ho sặc sụa, tím tái, vã mồ hôi 5 phút) kèm thở rít liên tục, SpO2 94% → hướng mạnh tới **Dị vật đường thở**.\n- Thao tác thăm khám lâm sàng đầu tiên, an toàn và giá trị nhất là **A. Nghe phổi** nhằm đánh giá thông khí hai bên phổi, tính chất tiếng thở rít và định khu sơ bộ vị trí dị vật (thanh quản, khí quản hay phế quản gốc).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Khám họng đè lưỡi: SAI và chống chỉ định tương đối ở trẻ đang thở rít nghi dị vật đường thở, vì đè lưỡi dễ kích thích phản xạ co thắt thanh quản hoặc làm dị vật bật lên thanh môn gây ngạt thở tối cấp.\n- C. Chụp XQ ngực thẳng: Là cận lâm sàng thực hiện SAU khi đã khám lâm sàng đánh giá hô hấp - tuần hoàn.\n- D. Xét nghiệm công thức máu: SAI vì không giúp đánh giá đường thở hay định khu dị vật trong cấp cứu ban đầu."
     },
     {
       "id": "q_123",
       "num": 123,
       "part": "Phần III",
       "topic": "Tai Mũi Họng - Lec 9: Dị vật đường thở",
-      "q": "Câu 123 (Câu 106 - Ý 2/4 - K117 - đợt 1). Khi thăm khám trẻ nghi ngờ dị vật đường thở (đề biến thể), việc cần làm trước tiên là:",
+      "q": "Câu 123 (Câu 106 - Ý 2/4 - K117 - đợt 1). Khi thăm khám trẻ nghi ngờ dị vật đường thở, việc cần làm trước tiên là:",
       "options": [
         "A. Khám phổi",
         "B. Khám tim",
@@ -2192,10 +2192,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Khám phổi",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
-      "_e": 9,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s311_csskbd_r109"
+      "stem_id": "case_s311_csskbd_r109",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở trẻ có hội chứng xâm nhập và đang thở rít liên tục, ưu tiên thăm khám thực thể hàng đầu là **A. Khám phổi** (quan sát co kéo cơ hô hấp phụ, tần số thở và nghe phổi hai bên) để đánh giá mức độ suy hô hấp và phát hiện giảm thông khí một bên phổi giúp định khu vị trí dị vật.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Khám tim: Không phải ưu tiên số 1 trong tiếp cận hội chứng xâm nhập đường hô hấp.\n- C. Soi thanh quản kiểm tra: SAI ở bước thăm khám ban đầu tại phòng khám thông thường vì dễ kích thích co thắt thanh quản nguy hiểm; nội soi đường thở phải tiến hành trong phòng mổ/nội soi có đầy đủ phương tiện cấp cứu đường thở.\n- D. Đè họng amidan: SAI và nguy hiểm vì kích thích họng ở trẻ nghi dị vật đường thở có thể gây co thắt thanh quản dẫn đến ngừng thở đột ngột."
     },
     {
       "id": "q_124",
@@ -2209,13 +2209,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "C. Thở rít thì hít vào",
         "D. Thở rít thì thở ra"
       ],
-      "correct_idx": 3,
-      "ans": "D. Thở rít thì thở ra",
+      "correct_idx": 0,
+      "ans": "A. Phổi tăng thông khí",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
-      "_e": 9,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s311_csskbd_r109"
+      "stem_id": "case_s311_csskbd_r109",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Dị vật mắc trong đường thở gây cản trở cơ học luồng khí lưu thông vào phế nang nên khi nghe phổi có thể phát hiện rì rào phế nang bình thường (nếu dị vật nhỏ) hoặc **giảm/mất thông khí**, kèm tiếng **thở rít thì hít vào** (dị vật thanh quản - khí quản cổ) hoặc **thở rít thì thở ra** (dị vật khí - phế quản trong lồng ngực).\n- Không bao giờ gặp hiện tượng **A. Phổi tăng thông khí** tại vùng phổi bị dị vật bít tắc (kể cả khi tắc kiểu van một chiều gây ứ khí/khí phế thũng tắc nghẽn thì rì rào phế nang vẫn giảm chứ không tăng thông khí).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Giảm thông khí: SAI (không chọn) vì giảm hoặc mất rì rào phế nang một bên là dấu hiệu thực thể điển hình khi dị vật rơi vào phế quản gốc.\n- C. Thở rít thì hít vào: SAI (không chọn) vì là dấu hiệu ĐÚNG khi dị vật gây hẹp đường thở ngoài lồng ngực (thanh quản, khí quản cổ).\n- D. Thở rít thì thở ra: SAI (không chọn) vì là dấu hiệu ĐÚNG khi dị vật gây hẹp đường thở trong lồng ngực (khí quản ngực, phế quản gốc)."
     },
     {
       "id": "q_125",
@@ -2232,10 +2232,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 3,
       "ans": "D. Cả ba đáp án trên",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. D.",
-      "_e": 9,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s311_csskbd_r109"
+      "stem_id": "case_s311_csskbd_r109",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Khi dị vật mắc ở phế quản gốc phải (gặp ở 70–80% dị vật phế quản do phế quản gốc phải to, ngắn và dốc hơn bên trái), phim X-quang ngực thẳng có thể xuất hiện bất kỳ hình ảnh nào sau đây tùy bản chất và mức độ bít tắc:\n  + **Hình ảnh xẹp phổi** (nếu dị vật gây tắc hoàn toàn lòng phế quản).\n  + **Hình ảnh dị vật cản quang phế quản gốc phải** (nếu dị vật là xương, kim loại).\n  + **Hình X-quang ngực thẳng bình thường** (nếu dị vật hữu cơ/thức ăn không cản quang và đến sớm chưa kịp gây xẹp phổi hay ứ khí rõ).\n→ Chọn **D. Cả ba đáp án trên**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Hình ảnh xẹp phổi: Thiếu vì không phải mọi dị vật đều gây tắc hoàn toàn ngay lập tức.\n- B. Hình XQ ngực thẳng bình thường: Thiếu vì nhiều ca vẫn thấy xẹp phổi, ứ khí hoặc dị vật cản quang.\n- C. Hình ảnh dị vật cản quang phế quản gốc phải: Thiếu vì đa số dị vật thức ăn ở trẻ em (hạt lạc, hạt cơm, mảnh nhựa) KHÔNG cản quang."
     },
     {
       "id": "q_126",
@@ -2252,15 +2252,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 1,
       "ans": "B. Rì rào phế nang tăng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. B | 2. D.",
-      "_e": 10,
-      "stem_id": "case_s311_csskbd_r110"
+      "stem_id": "case_s311_csskbd_r110",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trẻ ăn cháo chim bị ho sặc sụa (hội chứng xâm nhập) kèm thở rít là bệnh cảnh dị vật đường thở (mảnh xương chim).\n- Dị vật làm hẹp hoặc bít tắc lòng đường dẫn khí nên nghe phổi có thể thấy rì rào phế nang giảm/mất và tiếng thở rít (thì hít vào hoặc thở ra). Không bao giờ có **B. Rì rào phế nang tăng** ở vùng phổi có dị vật.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Rì rào phế nang giảm: SAI (không chọn) vì là dấu hiệu kinh điển khi dị vật gây bít tắc phế quản.\n- C. Nghe tiếng rít khi hít vào: SAI (không chọn) vì gặp khi dị vật khu trú ở thanh quản hoặc khí quản cổ (ngoài lồng ngực).\n- D. Nghe tiếng rít khi thở ra: SAI (không chọn) vì gặp khi dị vật khu trú ở khí quản đoạn ngực hoặc phế quản gốc (trong lồng ngực)."
     },
     {
       "id": "q_127",
       "num": 127,
       "part": "Phần III",
       "topic": "Tai Mũi Họng - Lec 9: Dị vật đường thở",
-      "q": "Câu 127 (Câu 107 - Ý 2/2 - K118 - PHTH). 2 Nghe rì rào phế nang giảm, rít khi hít vào. X quang có thể thấy",
+      "q": "Câu 127 (Câu 107 - Ý 2/2 - K118 - PHTH). Nghe phổi thấy rì rào phế nang giảm, thở rít khi hít vào. Chụp X-quang ngực có thể thấy:",
       "options": [
         "A. Xẹp phổi",
         "B. Không thấy bất thường",
@@ -2270,8 +2270,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 3,
       "ans": "D. 1 trong 3 hình ảnh trên",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. B | 2. D.",
-      "_e": 10,
-      "stem_id": "case_s311_csskbd_r110"
+      "stem_id": "case_s311_csskbd_r110",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trên phim X-quang ngực thẳng ở trẻ bị dị vật đường thở sau ăn cháo chim, tùy vào độ cản quang của mảnh xương chim và mức độ bít tắc đường thở mà có thể gặp bất kỳ hình ảnh nào trong 3 khả năng: **Xẹp phổi** (mờ đồng đều, kéo lệch trung thất), **Không thấy bất thường** (mảnh xương nhỏ/sụn không cản quang, giai đoạn sớm), hoặc thấy trực tiếp **Dị vật cản quang**.\n→ Đáp án đầy đủ là **D. 1 trong 3 hình ảnh trên**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Xẹp phổi: Chưa đủ vì giai đoạn sớm hoặc tắc không hoàn toàn có thể không xẹp phổi.\n- B. Không thấy bất thường: Chưa đủ vì mảnh xương cản quang hoặc tắc hoàn toàn vẫn tạo hình ảnh rõ trên X-quang.\n- C. Dị vật: Chưa đủ vì nhiều mảnh xương chim nhỏ hoặc sụn rất khó nhận thấy trực tiếp trên X-quang thường quy."
     },
     {
       "id": "q_128",
@@ -2288,8 +2288,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Dị vật đường thở",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
-      "_e": 11,
-      "stem_id": "case_s311_csskbd_r111"
+      "stem_id": "case_s311_csskbd_r111",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trẻ nhỏ đang chơi đồ chơi đột ngột xuất hiện **ho sặc sụa 3–5 phút, tím tái, sau đó thở rít** — đây là **Hội chứng xâm nhập** điển hình nhất (gặp ở > 90% ca bệnh), hướng ngay đến chẩn đoán **A. Dị vật đường thở**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Dị vật thực quản: SAI vì dị vật thực quản biểu hiện chủ yếu bằng nuốt đau, nuốt vướng, chảy nước dãi chứ không khởi phát bằng hội chứng xâm nhập hô hấp.\n- C. Viêm thanh quản cấp: SAI vì thường khởi phát sau nhiễm virus đường hô hấp trên (sốt, khàn tiếng, ho ông ổng tăng về đêm), không khởi phát đột ngột cơn sặc tím khi đang chơi đồ chơi.\n- D. Cơn hen phế quản cấp: SAI vì thường có tiền sử cơ địa dị ứng/tái phát khò khè và đáp ứng thuốc giãn phế quản, không có hội chứng xâm nhập đột ngột khi chơi đồ chơi."
     },
     {
       "id": "q_129",
@@ -2306,8 +2306,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. X-quang ngực thẳng",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
-      "_e": 11,
-      "stem_id": "case_s311_csskbd_r111"
+      "stem_id": "case_s311_csskbd_r111",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Sau khi khám lâm sàng trẻ nghi dị vật đường thở và huyết động/hô hấp cho phép, cận lâm sàng cần chỉ định tiếp theo là **A. X-quang ngực thẳng** (có thể kèm cổ nghiêng) để phát hiện dị vật cản quang hoặc các dấu hiệu gián tiếp như xẹp phổi, ứ khí khu trú một bên phổi, lắc lư trung thất (Holzknecht-Jakob).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Công thức máu: SAI vì xét nghiệm máu không phát hiện hay định khu được dị vật đường thở ở giai đoạn cấp.\n- C. Cho thuốc kháng sinh về nhà: SAI nghiêm trọng vì bỏ sót dị vật đường thở có thể gây ngạt thở tử vong đột ngột.\n- D. Chụp CT sọ não: SAI hoàn toàn vì tổn thương nằm ở đường hô hấp, không phải hệ thần kinh trung ương."
     },
     {
       "id": "q_130",
@@ -2324,8 +2324,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 2,
       "ans": "C. Nhập viện soi phế quản",
       "hint": "Gợi ý (Tai Mũi Họng - Lec 9: Dị vật đường thở): Đối chiếu chuẩn kiến thức Tai Mũi Họng - Lec 9: Dị vật đường thở ĐHYHN. Đáp án chuẩn: 1. A | 2. A | 3. C.",
-      "_e": 11,
-      "stem_id": "case_s311_csskbd_r111"
+      "stem_id": "case_s311_csskbd_r111",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Nguyên tắc vàng của chuyên khoa Tai Mũi Họng: **\"X-quang ngực bình thường KHÔNG loại trừ được dị vật đường thở\"** vì đa số dị vật đồ chơi bằng nhựa hoặc hạt thực vật không cản quang và ở giai đoạn sớm chưa gây xẹp phổi/ứ khí rõ.\n- Khi trẻ đã có **Hội chứng xâm nhập rõ ràng kèm thở rít**, bắt buộc chỉ định **C. Nhập viện soi phế quản** (nội soi thanh - khí - phế quản) để vừa chẩn đoán xác định vừa gắp dị vật ra ngoài an toàn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Cho về nhà: SAI cực kỳ nguy hiểm vì dị vật còn nằm trong đường thở có thể di chuyển lên thanh môn gây ngạt thở tử vong ngoài viện.\n- B. Theo dõi tiếp ở viện: SAI vì trì hoãn nội soi gắp dị vật làm tăng nguy cơ phù nề thanh quản, viêm phổi, áp xe phổi hoặc ngạt thở cấp khi dị vật đổi vị trí.\n- D. Kê đơn thuốc giãn phế quản: SAI vì thuốc giãn phế quản không giải quyết được nguyên nhân tắc nghẽn cơ học do dị vật."
     },
     {
       "id": "q_131",
@@ -2453,7 +2453,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "topic": "Mắt - Lec 13: Viêm kết mạc",
       "q": "Câu 138 (Câu 116 - K117 - PHTH). Viêm kết mạc có đặc điểm:",
       "options": [
-        "A. Thị lực giảm nhiều, tiết tốt",
+        "A. Thị lực giảm nhiều, tiết tố",
         "B. Cương tụ rìa giác mạc, tiết tố",
         "C. Cương tụ kết mạc, tiết tố",
         "D. Phản ứng mống mắt, thể mi"
@@ -2493,7 +2493,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tạo màng thật màu trắng xám bám chặt vào kết mạc sụn mi, bóc chảy máu"
       ],
       "correct_idx": 0,
-      "ans": "A. Có mụn nước theo rìa mi (mọc thành chùm ở da mi/bờ mi, thường bị 1 mắt)",
+      "ans": "A. Có mụn nước mọc thành chùm theo rìa mi, thường ở 1 mắt",
       "hint": "Gợi ý (Mắt - Lec 13: Viêm kết mạc): Đối chiếu chuẩn kiến thức Mắt - Lec 13: Viêm kết mạc ĐHYHN. Đáp án chuẩn: A. Có mụn nước theo rìa mi (mọc thành chùm ở da mi/bờ mi, thường bị 1 mắt).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nViêm kết mạc cấp do virus Herpes simplex (HSV-1 hoặc HSV-2) thường gặp ở trẻ nhỏ (sơ nhiễm) hoặc tái phát ở người lớn với các đặc điểm lâm sàng rất điển hình giúp định hướng căn nguyên:\n1. Tổn thương thường xuất hiện ở MỘT MẮT (unilateral).\n2. Dấu hiệu gợi ý đặc hiệu nhất khi khám ngoài mắt là sự xuất hiện của các MỤN NƯỚC (vesicles) chứa dịch trong mọc thành từng chùm trên nền da đỏ dọc theo bờ mi, da mi mắt và vùng quanh hốc mắt; khi mụn nước vỡ tạo vết trợt nông và đóng vảy tiết.\n3. Khám kết mạc thấy cương tụ đỏ, phản ứng hột cấp tính, tiết tố nước trong/nhầy, kèm theo nổi hạch trước tai cùng bên sưng đau.\n4. Bệnh rất dễ phối hợp hoặc tiến triển sang Viêm loét giác mạc do Herpes với hình ảnh ổ loét giác mạc HÌNH CÀNH CÂY (Dendritic ulcer) hoặc hình bản đồ bắt màu Fluorescein. Do đó tuyệt đối CHỐNG CHỈ ĐỊNH tra thuốc nhỏ mắt chứa Corticoid đơn thuần vì sẽ làm virus nhân lên mạnh gây loét thủng giác mạc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Tiết tố mủ vàng xanh rầm rộ 2 mắt) sai vì đó là đặc điểm của Viêm kết mạc tối cấp do Lậu cầu.\n- C (Nhú hình đa giác lát đá tảng ở kết mạc sụn mi trên) sai vì đó là tổn thương đặc hiệu của Viêm kết mạc mùa xuân.\n- D (Màng thật bám chặt khó bóc) sai vì đó là đặc điểm của Viêm kết mạc do Bạch hầu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nĐề gốc bị khuyết các phương án B, C, D. HIỆU ĐÍNH: Phục dựng đầy đủ 4 phương án chuẩn theo bài giảng Viêm kết mạc ĐHYHN:\nA. Có mụn nước mọc thành chùm ở da mi và bờ mi, thường ở 1 mắt, kèm viêm giác mạc hình cành cây\nB. Luôn bị cả 2 mắt cùng lúc với tiết tố mủ vàng xanh rầm rộ\nC. Nhú khổng lồ hình đa giác như lát đá tảng ở kết mạc sụn mi trên\nD. Tạo màng thật màu trắng xám bám chặt vào kết mạc sụn mi, bóc chảy máu.\nĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ A."
     },
@@ -2510,7 +2510,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Đục dịch kính"
       ],
       "correct_idx": 1,
-      "ans": "B. Nhú hình đa giác (ở đề biến thể là A)",
+      "ans": "B. Nhú hình đa giác",
       "hint": "Gợi ý (Mắt - Lec 13: Viêm kết mạc): Đối chiếu chuẩn kiến thức Mắt - Lec 13: Viêm kết mạc ĐHYHN. Đáp án chuẩn: B. Nhú hình đa giác (ở đề biến thể là A).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nViêm kết mạc mùa xuân (Vernal keratoconjunctivitis - VKC) là bệnh viêm kết - giác mạc dị ứng mạn tính, tái phát theo mùa (nặng lên vào mùa xuân - hè), thường gặp ở trẻ em nam từ 5–15 tuổi.\nTổn thương thực thể ĐẶC HIỆU NHẤT của viêm kết mạc mùa xuân hình thái mi là: Trên diện kết mạc sụn mi trên xuất hiện các NHÚ PHÌ ĐẠI KHỔNG LỒ HÌNH ĐA GIÁC (Giant polygonal papillae), mặt phẳng, màu hồng đỏ hoặc hồng nhạt, cứng chắc, xếp khít sát vào nhau giống như hình ảnh 'LÁT ĐÁ TẢNG' (Cobblestone appearance), giữa các nhú có tiết tố nhầy trắng dai dính như dây hồ. (Ở hình thái rìa giác mạc sẽ thấy vùng rìa dày lên màu hồng xám dạng gelatin kèm các chấm trắng Horner-Trantas chứa đầy bạch cầu ái toan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Hột trên diện sụn) sai vì HỘT (Follicle) trên kết mạc sụn mi trên là tổn thương đặc trưng của Bệnh mắt hột (Trachoma) hoặc viêm kết mạc do virus/Chlamydia, không phải tổn thương đặc hiệu của viêm kết mạc mùa xuân.\n- C (Móng gà - Pterygium / Mộng thịt) sai vì mộng thịt là khối tăng sinh xơ mạch hình tam giác của kết mạc nhãn cầu bò từ góc mắt (thường góc trong) xâm lấn vào giác mạc ở người tiếp xúc nhiều với tia cực tím, gió bụi.\n- D (Đục dịch kính) sai vì đục dịch kính là tổn thương nội nhãn gặp trong viêm màng bồ đào sau/trung gian hoặc xuất huyết dịch kính.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi đầy đủ, rõ ràng (cả 2 biến thể đều hỏi cùng 1 kiến thức cốt lõi). KHÔNG CẦN SỬA ĐỀ. ĐÁP ÁN GIỮ NGUYÊN LÀ B (Nhú hình đa giác - hoặc A ở đề biến thể)."
     },
@@ -2519,7 +2519,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 142,
       "part": "Phần III",
       "topic": "Mắt - Lec 13: Viêm kết mạc",
-      "q": "Câu 142 (Câu 120 - K117 - PHTH). Fluororesin dương tính trong:",
+      "q": "Câu 142 (Câu 120 - K117 - PHTH). Nghiệm pháp nhuộm Fluorescein dương tính trong:",
       "options": [
         "A. Trợt biểu mô giác mạc",
         "B. Viêm dưới biểu mô giác mạc",
@@ -2546,9 +2546,9 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Sucrose"
       ],
       "correct_idx": 0,
-      "ans": "A. Saccharose (đồng nghĩa với D. Sucrose - đường mía)",
+      "ans": "A. Saccharose",
       "hint": "Gợi ý (Răng hàm mặt - Lec 16: Sâu răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 16: Sâu răng ĐHYHN. Đáp án chuẩn: A. Saccharose (đồng nghĩa với D. Sucrose - đường mía).",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh nguyên học của bệnh Sâu răng (Dental caries), đường ăn (Carbohydrate lên men) là yếu tố cần thiết để vi khuẩn mảng bám (đặc biệt là Streptococcus mutans) chuyển hóa sinh ra các acid hữu cơ làm hạ pH mảng bám xuống dưới ngưỡng pH tới hạn (5,5).\nTrong tất cả các loại đường, SACCHAROSE (tên tiếng Anh là SUCROSE - đường mía, đường kính trắng) là loại đường có khả năng GÂY SÂU RĂNG MẠNH NHẤT (cariogenic nhất) vì 2 cơ chế kép:\n1. Là cơ chất dễ lên men tạo ra nhiều acid lactic làm giảm nhanh pH mảng bám.\n2. Đặc biệt, liên kết glycosid giữa glucose và fructose trong phân tử Saccharose có năng lượng tự do cao, là cơ chất ĐẶC HIỆU duy nhất giúp enzyme Glucosyltransferase (GTF) của vi khuẩn Streptococcus mutans tổng hợp nên các chuỗi полиme ngoại bào KHÔNG TAN trong nước gọi là Glucan (Mutan, Dextran). Chính lớp Glucan không tan này làm tăng độ kết dính giúp S. mutans bám chặt lên bề mặt men răng trơn láng và làm dày cấu trúc khung mảng bám răng, ngăn cản tác dụng đệm của nước bọt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Fructose - đường hoa quả) và C (Maltose - đường mạch nha, hoặc Glucose, Lactose) sai khi hỏi đường dễ gây sâu răng NHẤT: mặc dù các đường đơn và đường đôi này cũng bị vi khuẩn lên men tạo acid, nhưng chúng KHÔNG phải là cơ chất đặc hiệu để enzyme Glucosyltransferase tổng hợp chuỗi Glucan ngoại bào không tan như Saccharose/Sucrose, nên khả năng tạo mảng bám dính và gây sâu răng thấp hơn Saccharose.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nTrong đề gốc có cả phương án A (Saccharose) và D (Sucrose). Về mặt danh pháp hóa học, Saccharose (tiếng Pháp) và Sucrose (tiếng Anh) là CÙNG MỘT CHẤT (đường mía - disaccharide cấu tạo từ 1 phân tử α-D-glucose và 1 phân tử β-D-fructose). Trong Giáo trình Răng Hàm Mặt ĐHYHN (viết theo thuật ngữ Pháp-Việt) thường dùng từ 'Saccharose' (hoặc ghi mở ngoặc Sucrose). HIỆU ĐÍNH: Nêu rõ A và D là đồng danh pháp của đường mía; nếu đề thi chỉ cho chọn 1 đáp án thì chọn A (Saccharose - thuật ngữ chuẩn trong sách giáo khoa Việt Nam) hoặc D (Sucrose). ĐÁP ÁN GIỮ NGUYÊN LÀ A / D."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh nguyên học của bệnh Sâu răng (Dental caries), đường ăn (Carbohydrate lên men) là yếu tố cần thiết để vi khuẩn mảng bám (đặc biệt là Streptococcus mutans) chuyển hóa sinh ra các acid hữu cơ làm hạ pH mảng bám xuống dưới ngưỡng pH tới hạn (5,5).\nTrong tất cả các loại đường, SACCHAROSE (tên tiếng Anh là SUCROSE - đường mía, đường kính trắng) là loại đường có khả năng GÂY SÂU RĂNG MẠNH NHẤT (cariogenic nhất) vì 2 cơ chế kép:\n1. Là cơ chất dễ lên men tạo ra nhiều acid lactic làm giảm nhanh pH mảng bám.\n2. Đặc biệt, liên kết glycosid giữa glucose và fructose trong phân tử Saccharose có năng lượng tự do cao, là cơ chất ĐẶC HIỆU duy nhất giúp enzyme Glucosyltransferase (GTF) của vi khuẩn Streptococcus mutans tổng hợp nên các chuỗi polyme ngoại bào KHÔNG TAN trong nước gọi là Glucan (Mutan, Dextran). Chính lớp Glucan không tan này làm tăng độ kết dính giúp S. mutans bám chặt lên bề mặt men răng trơn láng và làm dày cấu trúc khung mảng bám răng, ngăn cản tác dụng đệm của nước bọt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Fructose - đường hoa quả) và C (Maltose - đường mạch nha, hoặc Glucose, Lactose) sai khi hỏi đường dễ gây sâu răng NHẤT: mặc dù các đường đơn và đường đôi này cũng bị vi khuẩn lên men tạo acid, nhưng chúng KHÔNG phải là cơ chất đặc hiệu để enzyme Glucosyltransferase tổng hợp chuỗi Glucan ngoại bào không tan như Saccharose/Sucrose, nên khả năng tạo mảng bám dính và gây sâu răng thấp hơn Saccharose.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nTrong đề gốc có cả phương án A (Saccharose) và D (Sucrose). Về mặt danh pháp hóa học, Saccharose (tiếng Pháp) và Sucrose (tiếng Anh) là CÙNG MỘT CHẤT (đường mía - disaccharide cấu tạo từ 1 phân tử α-D-glucose và 1 phân tử β-D-fructose). Trong Giáo trình Răng Hàm Mặt ĐHYHN (viết theo thuật ngữ Pháp-Việt) thường dùng từ 'Saccharose' (hoặc ghi mở ngoặc Sucrose). HIỆU ĐÍNH: Nêu rõ A và D là đồng danh pháp của đường mía; nếu đề thi chỉ cho chọn 1 đáp án thì chọn A (Saccharose - thuật ngữ chuẩn trong sách giáo khoa Việt Nam) hoặc D (Sucrose). ĐÁP ÁN GIỮ NGUYÊN LÀ A / D."
     },
     {
       "id": "q_144",
@@ -2572,16 +2572,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 145,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 16: Sâu răng",
-      "q": "Câu 145 (Câu 123 - K117 - PHTH). Tác dụng của Fluor: chọn nhiều đáp án",
+      "q": "Câu 145 (Câu 123 - K117 - PHTH). Tác dụng của Fluor trong phòng chống sâu răng gồm những ý nào sau đây?\na. Thay đổi cấu trúc tinh thể men răng giúp kháng acid\nb. Ức chế chuyển hóa vi khuẩn\nc. Ức chế mảng bám hình thành\nd. Ức chế quá trình chuyển hóa đường của vi khuẩn\ne. Tăng tạo khoáng, giảm hủy khoáng",
       "options": [
-        "A. a, c, d, e (hoặc cả a, b, c, d, e tùy cấu trúc tổ hợp đáp án của đề)",
-        "B. Ức chế chuyển hoá vi khuẩn",
-        "C. Ức chế mảng bám hình thành",
-        "D. Ức chế quá trình chuyển hoá đường của vi khuẩn",
-        "E. Tăng tạo khoáng, giảm huỷ khoáng"
+        "A. a, c, d, e",
+        "B. a, b, d",
+        "C. b, c, d",
+        "D. a, b, c"
       ],
       "correct_idx": 0,
-      "ans": "a, c, d, e (hoặc cả a, b, c, d, e tùy cấu trúc tổ hợp đáp án của đề)",
+      "ans": "A. a, c, d, e",
       "hint": "Gợi ý (Răng hàm mặt - Lec 16: Sâu răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 16: Sâu răng ĐHYHN. Đáp án chuẩn: a, c, d, e (hoặc cả a, b, c, d, e tùy cấu trúc tổ hợp đáp án của đề).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt - Đại học Y Hà Nội, Fluor (F-) đóng vai trò cốt lõi trong dự phòng và điều trị sâu răng sớm thông qua các cơ chế tại chỗ và toàn thân sau:\n1. Thay đổi cấu trúc tinh thể men răng giúp kháng acid (Ý a): Ion F- thay thế nhóm hydroxyl (OH-) trong tinh thể Hydroxyapatite [Ca10(PO4)6(OH)2] để tạo thành tinh thể Fluoroapatite [Ca10(PO4)6F2] có cấu trúc mạng tinh thể chặt chẽ hơn, ít hòa tan hơn trong acid (pH tới hạn giảm từ 5,5 xuống 4,5).\n2. Thúc đẩy tái khoáng hóa và ức chế hủy khoáng (Ý e): Khi có mặt F- trong dịch mảng bám và nước bọt, ngay cả khi pH giảm nhẹ, F- sẽ kích thích sự kết tủa các ion Ca2+ và PO4^3- trở lại bề mặt men răng bị tổn thương dưới dạng Fluoroapatite (tăng tạo khoáng / tái khoáng hóa) và ngăn cản sự hòa tan khoáng chất (giảm hủy khoáng).\n3. Tác động kháng khuẩn và ức chế chuyển hóa đường của vi khuẩn (Ý d và b): Ở môi trường pH acid, F- kết hợp với H+ tạo thành HF khuếch tán qua màng tế bào vi khuẩn vào bào tương (nơi có pH trung tính hơn) rồi phân ly trở lại thành H+ và F-. Ion F- nội bào ức chế trực tiếp enzyme ENOLASE trong con đường đường phân (glycolysis), từ đó ức chế quá trình chuyển hóa đường sinh acid của vi khuẩn S. mutans và ức chế tổng hợp polysaccharide dự trữ nội bào.\n4. Cản trở sự hình thành và bám dính của mảng bám răng (Ý c): Ion F- làm giảm năng lượng bề mặt của men răng, ức chế sự hấp phụ protein nước bọt và ức chế sự kết dính của vi khuẩn lên bề mặt răng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Trong câu hỏi chọn 4 trong 5 ý của K117, ý (d) 'Ức chế quá trình chuyển hóa đường của vi khuẩn' được chọn thay cho ý (b) 'Ức chế chuyển hóa vi khuẩn' vì ý (d) diễn đạt chính xác và đặc hiệu hơn đích tác dụng của Fluor ở nồng độ phòng ngừa sâu răng (ức chế enzyme Enolase trong chuyển hóa đường tạo acid chứ không diệt/ức chế toàn bộ mọi quá trình chuyển hóa sống của vi khuẩn ở nồng độ thấp; Fluor chỉ diệt khuẩn khi dùng tại chỗ nồng độ rất cao như vecni/gel Fluor chuyên nghiệp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nLưu ý phân tích câu hỏi chọn nhiều đáp án về cơ chế tác dụng của Fluor: Trong 5 ý (a, b, c, d, e), ý (b) 'Ức chế chuyển hóa vi khuẩn' và ý (d) 'Ức chế quá trình chuyển hóa đường của vi khuẩn' có nội dung tương đồng/bao hàm nhau (Fluor ức chế enzyme Enolase trong chu trình đường phân chuyển hóa đường của vi khuẩn mảng bám). Trong key gốc của sinh viên ghi 'acde' (4 ý), còn nếu tính cả b và d cùng bản chất thì cả 5 ý a, b, c, d, e đều đúng theo Giáo trình Răng Hàm Mặt ĐHYHN! HIỆU ĐÍNH: Ghi nhận đáp án chuẩn theo đề là a, c, d, e (hoặc cả a, b, c, d, e vì b và d cùng mô tả cơ chế ức chế chuyển hóa đường tạo acid của vi khuẩn)."
     },
@@ -2607,13 +2606,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 147,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 16: Sâu răng",
-      "q": "Câu 147 (Câu 125 - K117 - đợt 1). Vai trò của nước bọt trong phòng chống sâu răng là?\nA. a + b + c + d\nB. a + b + c + e\nC. a + c + d + e\nD. b + c + d + e",
+      "q": "Câu 147 (Câu 125 - K117 - đợt 1). Vai trò của nước bọt trong phòng chống sâu răng là?\na. Làm sạch tự nhiên\nb. Cung cấp các ion Ca2+, PO43- và Fluor\nc. Tạo một lớp màng mỏng trên bề mặt của răng\nd. Chứa các kháng thể IgG, IgM\ne. pH kiềm",
       "options": [
-        "A. Làm sạch tự nhiên",
-        "B. Cung cấp các ion Ca2+, PO43- và Fluor",
-        "C. Tạo một lớp màng mỏng trên bề mặt của răng",
-        "D. Chứa các kháng thể IgG, IgM",
-        "E. pH kiềm"
+        "A. a + b + c + d",
+        "B. a + b + c + e",
+        "C. a + c + d + e",
+        "D. b + c + d + e"
       ],
       "correct_idx": 0,
       "ans": "A. a + b + c + d",
@@ -2659,16 +2657,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 150,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 16: Sâu răng",
-      "q": "Câu 150 (Câu 128 - K117 - PHTH). Đặc điểm sâu răng hố rãnh: Chọn 3 ý",
+      "q": "Câu 150 (Câu 128 - K117 - PHTH). Đặc điểm của sâu răng hố rãnh gồm 3 ý nào sau đây?\na. Ngà răng mềm\nb. Men răng không tổn thương\nc. Đục quanh hố rãnh\nd. Hủy khoáng dưới bề mặt\ne. Hố rãnh mắc thám châm",
       "options": [
-        "A. Ngà răng mềm",
-        "B. Men răng không tổn thương",
-        "C. Đục quanh hố rãnh",
-        "D. Hủy khoáng dưới bề mặt",
-        "E. Hố rãnh mắc thám châm"
+        "A. a, c, e",
+        "B. a, b, d",
+        "C. b, c, d",
+        "D. a, d, e"
       ],
       "correct_idx": 0,
-      "ans": "a, c, e (Ngà răng mềm + Đục quanh hố rãnh + Hố rãnh mắc thám trâm)",
+      "ans": "A. a, c, e",
       "hint": "Gợi ý (Răng hàm mặt - Lec 16: Sâu răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 16: Sâu răng ĐHYHN. Đáp án chuẩn: a, c, e (Ngà răng mềm + Đục quanh hố rãnh + Hố rãnh mắc thám trâm).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nSâu răng ở vùng hố rãnh mặt nhai (Pit and fissure caries) có đặc điểm giải phẫu và lâm sàng đặc trưng trong Giáo trình Răng Hàm Mặt ĐHYHN:\n1. Hình ảnh đổi màu quanh hố rãnh (Ý c - Đục quanh hố rãnh): Do cấu trúc hố rãnh sâu và hẹp, vi khuẩn mảng bám tích tụ ở thành và đáy rãnh gây hủy khoáng men răng dọc theo hướng các trụ men tạo thành hình tam giác/hình nón có đỉnh quay về phía mặt nhai và đáy trải rộng ở đường nối men - ngà (DEJ). Vì vậy, nhìn từ mặt nhai sẽ thấy vùng men răng xung quanh miệng hố rãnh bị mất độ trong suốt, trở nên TRẮNG ĐỤC như phấn hoặc ánh màu xám đen từ lớp ngà bên dưới.\n2. Khám bằng thám trâm (Ý e - Hố rãnh mắc thám trâm): Trong thăm khám lâm sàng cổ điển, khi đầu thám trâm lọt xuống hố rãnh có đáy và thành bị mất khoáng/sập vi thể sẽ có cảm giác MẮC THÁM TRÂM (rút lên thấy rít/mắc nhẹ).\n3. Tổn thương lan nhanh xuống ngà răng (Ý a - Ngà răng mềm): Do lớp men ở đáy hố rãnh rất mỏng, tổn thương sâu hố rãnh nhanh chóng lan qua đường nối men - ngà làm hủy khoáng và làm mềm lớp ngà răng ngay bên dưới (ngà răng mềm) tạo thành khoảng rỗng dưới lớp men mặt nhai.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý (b) ('Men răng không tổn thương') sai hoàn toàn vì sâu răng hố rãnh luôn khởi phát từ sự hủy khoáng lớp men răng ở thành bên và đáy của hố rãnh trước khi lan xuống ngà.\n- Ý (d) ('Hủy khoáng dưới bề mặt' với lớp bề mặt nguyên vẹn) là thuật ngữ mô bệnh học đặc trưng nhất dùng để mô tả tổn thương SÂU MEN GIAI ĐOẠN SỚM (vết trắng đục - White spot lesion, đặc biệt rõ ở mặt nhẵn thân răng hoặc câu hỏi chuyên biệt về sâu răng giai đoạn sớm như câu 129).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nLưu ý phân biệt rất quan trọng giữa câu 128 ('Đặc điểm sâu răng hố rãnh' giai đoạn đã hình thành tổn thương sâu hố rãnh điển hình) và câu 129 ('Đặc điểm sâu răng giai đoạn sớm'). Ở câu 128, key gốc chọn 'a, c, e' (Ngà răng mềm + Đục quanh hố rãnh + Hố rãnh mắc thám trâm); tuy nhiên cần giải thích rõ cơ chế giải phẫu hố rãnh: Ở hố rãnh mặt nhai, tổn thương sâu răng bắt đầu từ hai thành bên của hố rãnh và lan theo hướng trụ men tỏa rộng ra ở đường nối men-ngà tạo hình nón (đỉnh ở phía mặt nhai, đáy rộng ở phía ngà răng). Ở giai đoạn sâu hố rãnh sớm chưa sập men bề mặt thì có 'Đục trắng/nâu quanh hố rãnh (c), hủy khoáng dưới bề mặt (d), bóng đen ánh lên từ ngà dưới men'; còn khi đã tạo lỗ sâu hố rãnh trên lâm sàng khám cổ điển thì 'Đục quanh hố rãnh (c) + Hố rãnh mắc thám trâm (e) + Đáy có ngà mềm (a)'. Chỉnh chính tả 'thám châm' -> 'thám trâm'. ĐÁP ÁN GIỮ NGUYÊN LÀ a, c, e (và phân tích thêm d trong giai đoạn sớm theo ICDAS)."
     },
@@ -2677,16 +2674,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 151,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 16: Sâu răng",
-      "q": "Câu 151 (Câu 129 - K117 - PHTH). Đặc điểm sâu răng giai đoạn sớm: Chọn 3 ý",
+      "q": "Câu 151 (Câu 129 - K117 - PHTH). Đặc điểm của sâu răng giai đoạn sớm gồm 3 ý nào sau đây?\na. Vết trắng đục trên răng\nb. Ngà răng mềm\nc. Bề mặt men răng chưa tạo lỗ sâu\nd. Bóng đen / hủy khoáng dưới bề mặt\ne. Thăm khám mắc thám châm",
       "options": [
-        "A. a, c, d (Vết trắng đục trên răng + Bề mặt men răng chưa tạo lỗ sâu + Bóng đen/hủy khoáng dưới bề mặt)",
-        "B. Ngà răng mềm",
-        "C. Men răng không tổn thương",
-        "D. Bóng đen ngoài bề mặt",
-        "E. Thăm khám mắc thám châm"
+        "A. a, c, d",
+        "B. a, b, e",
+        "C. b, c, d",
+        "D. a, d, e"
       ],
       "correct_idx": 0,
-      "ans": "a, c, d (Vết trắng đục trên răng + Bề mặt men răng chưa tạo lỗ sâu + Bóng đen/hủy khoáng dưới bề mặt)",
+      "ans": "A. a, c, d",
       "hint": "Gợi ý (Răng hàm mặt - Lec 16: Sâu răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 16: Sâu răng ĐHYHN. Đáp án chuẩn: a, c, d (Vết trắng đục trên răng + Bề mặt men răng chưa tạo lỗ sâu + Bóng đen/hủy khoáng dưới bề mặt).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTổn thương sâu răng giai đoạn sớm (Incipient caries / Early enamel caries - tương ứng ICDAS 1 và ICDAS 2, chưa tạo lỗ sâu) có các đặc điểm cốt lõi sau:\n1. Vết trắng đục trên bề mặt răng (Ý a - White spot lesion): Do quá trình hủy khoáng làm tăng độ xốp của lớp men răng dưới bề mặt, chỉ số khúc xạ của men răng (vốn là 1,62) bị thay đổi khi các khoảng vi xốp chứa nước (khúc xạ 1,33) hoặc khi thổi khô chứa không khí (khúc xạ 1,0), làm ánh sáng bị tán xạ tạo nên hình ảnh VẾT TRẮNG ĐỤC như phấn (hoặc vết nâu nhạt).\n2. Bề mặt men răng còn nguyên vẹn, chưa hình thành lỗ sâu thực sự (Ý c): Trong sâu răng sớm, sự mất khoáng diễn ra mạnh nhất ở vùng thân tổn thương (DƯỚI BỀ MẶT - subsurface demineralization), trong khi lớp men trên cùng (lớp bề mặt dày khoảng 20–50 micromet) vẫn được tái khoáng hóa nhờ tiếp xúc trực tiếp với Ca2+, PO4^3- và Fluor trong nước bọt nên BỀ MẶT MEN VẪN LIỀN LẠC (chưa sập tạo lỗ sâu).\n3. Hủy khoáng dưới bề mặt / Bóng sẫm màu ánh từ dưới bề mặt men (Ý d): Ở hố rãnh hoặc trên phim X-quang cánh cắn (Bitewing), tổn thương sớm thể hiện là vùng hủy khoáng dưới bề mặt men hoặc bóng sẫm màu ánh lên qua lớp men còn nguyên vẹn.\nỞ giai đoạn này, tổn thương hoàn toàn CÓ KHẢ NĂNG HỒI PHỤC bằng điều trị tái khoáng hóa (Fluor, CPP-ACP) mà không cần khoan trám.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý (b) ('Ngà răng mềm') sai vì khi đã có ngà mềm lộ ra khi thăm khám tức là tổn thương đã phá vỡ hoàn toàn lớp men răng và tiến triển thành sâu ngà có lỗ sâu (ICDAS 5–6).\n- Ý (e) ('Thăm khám mắc thám trâm') sai vì ở giai đoạn sâu răng sớm bề mặt men răng vẫn còn nguyên vẹn nên KHÔNG mắc thám trâm; hơn nữa hiện nay chống chỉ định dùng thám trâm nhọn ấn mạnh vào tổn thương vết trắng đục vì sẽ làm sập lớp men bề mặt mỏng manh, biến tổn thương có thể tái khoáng hóa thành lỗ sâu không hồi phục (chỉ dùng thám trâm đầu tù CPI lướt nhẹ).",
       "is_trap": true,
@@ -2705,7 +2701,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Viêm lợi luôn kèm theo mất bám dính lâm sàng và tiêu xương ổ răng"
       ],
       "correct_idx": 2,
-      "ans": "C. Thay đổi độ săn chắc (trương lực) của lợi là đặc điểm quan trọng trong viêm lợi",
+      "ans": "C. Độ chắc của lợi ảnh hưởng đến viêm lợi",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: C. Thay đổi độ săn chắc (trương lực) của lợi là đặc điểm quan trọng trong viêm lợi.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Nha chu / Răng Hàm Mặt - Đại học Y Hà Nội, để chẩn đoán xác định bệnh Viêm lợi (Gingivitis) trên lâm sàng, có 3 TRIỆU CHỨNG ĐẶC HIỆU (3 dấu hiệu trụ cột quan trọng nhất) phản ánh tình trạng viêm của mô lợi là:\n1. Thay đổi MÀU SẮC lợi: Từ màu hồng san hô bình thường chuyển sang màu đỏ tươi, đỏ sẫm hoặc đỏ tím (do xung huyết và ứ trệ tuần hoàn mao mạch).\n2. Thay đổi ĐỘ SĂN CHẮC (Trương lực / Mật độ - Consistency) của lợi: Bình thường lợi săn chắc, đàn hồi, bề mặt lợi dính có lấm tấm da cam; khi viêm, do phù nề dịch rỉ viêm và thoái hóa các bó sợi collagen lợi, lợi trở nên MỀM, bở, phù nề và mất lấm tấm da cam.\n3. CHẢY MÁU LỢI (Bleeding on probing - BOP): Chảy máu khi thăm khám bằng cây đo túi nha chu hoặc chảy máu khi đánh răng — đây là dấu hiệu khách quan SỚM NHẤT và nhạy nhất của viêm lợi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A ('Màu sắc, hình dạng lợi, chảy máu là 3 đặc điểm quan trọng chẩn đoán viêm lợi') sai vì trong bộ 3 triệu chứng đặc hiệu của bài giảng ĐHYHN là: Màu sắc + Độ săn chắc (trương lực) + Chảy máu (chứ không phải 'hình dạng lợi' trong bộ 3 này).\n- B ('Chẩn đoán viêm lợi quan trọng nhất là thay đổi hình thái lợi') sai vì triệu chứng khách quan sớm nhất và quan trọng nhất để phát hiện viêm lợi trên lâm sàng là Chảy máu lợi khi thăm khám (BOP) kết hợp thay đổi màu sắc và độ săn chắc; còn thay đổi hình thái lợi (phì đại lợi, tụt lợi) có thể gặp trong cả các tình trạng không viêm (tụt lợi cơ học, quá sản lợi xơ do thuốc/di truyền).\n- D (Mất bám dính và tiêu xương ổ răng) chỉ đúng đối với Viêm quanh răng (Periodontitis).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nĐề gốc thiếu phương án D và diễn đạt phương án C hơi vắn tắt ('Độ chắc của lợi ảnh hưởng đến viêm lợi' -> nguyên văn trong bài giảng giống câu 131A: 'Thay đổi độ săn chắc / giảm trương lực của lợi là 1 trong 3 triệu chứng đặc hiệu của viêm lợi'). HIỆU ĐÍNH: Phục dựng phương án C thành 'Thay đổi độ săn chắc (trương lực) của lợi là 1 trong 3 triệu chứng quan trọng chẩn đoán viêm lợi' và bổ sung phương án D (D. Viêm lợi luôn kèm theo mất bám dính lâm sàng và tiêu xương ổ răng). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ C."
     },
@@ -2736,7 +2732,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Mang thai làm tăng nặng viêm lợi ở 3 tháng cuối và giảm dần sau sinh",
         "B. Thời gian dậy thì tăng hormon như mang thai, làm lợi đáp ứng mạnh hơn với các tác nhân gây viêm",
         "C. Thiếu máu làm cho lợi tăng đáp ứng với tình trạng viêm",
-        "D. Các hormon nội tiết làm tăng tác động của vi khuẩn, gây viêm lợi nặng (Đề khác: Phì đại lợi do thuốc)"
+        "D. Các hormon nội tiết làm tăng tác động của vi khuẩn, gây viêm lợi nặng"
       ],
       "correct_idx": 1,
       "ans": "B. Thời gian dậy thì tăng hormon như mang thai, làm lợi đáp ứng mạnh hơn với các tác nhân gây viêm",
@@ -2773,7 +2769,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Không có mất bám dính lâm sàng"
       ],
       "correct_idx": 1,
-      "ans": "B. Đo tiêu xương ổ răng từ cổ răng (cổ giải phẫu CEJ) đến mào răng (mào xương ổ răng)",
+      "ans": "B. Đo tiêu xương ổ răng từ cổ răng đến mào răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: B. Đo tiêu xương ổ răng từ cổ răng (cổ giải phẫu CEJ) đến mào răng (mào xương ổ răng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nViêm quanh răng (Periodontitis - Viêm nha chu) là bệnh viêm nhiễm mạn tính phá hủy toàn bộ các cấu trúc nâng đỡ của răng (lợi, dây chằng quanh răng, xê măng chân răng và xương ổ răng), dẫn đến hình thành túi lợi bệnh lý (túi nha chu), mất bám dính lâm sàng và TIÊU XƯƠNG Ổ RĂNG.\nĐể đánh giá khách quan mức độ tiêu xương ổ răng (Alveolar bone loss) trên phim X-quang (hoặc khi bộc lộ phẫu thuật), mốc giải phẫu cố định không thay đổi được dùng làm chuẩn là ĐƯỜNG NỐI MEN - XÊ MĂNG (CEJ - Cemento-Enamel Junction, tức cổ răng giải phẫu). Mức độ tiêu xương ổ răng được xác định bằng khoảng cách từ cổ răng giải phẫu (CEJ) đến đỉnh mào xương ổ răng (Alveolar crest) — bình thường khoảng cách này từ 1–2 mm, khi > 2 mm là có tiêu xương ổ răng bệnh lý (B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A ('Răng lung lay do dây chằng giãn rộng') sai/chưa đầy đủ vì nguyên nhân quan trọng nhất làm răng lung lay không hồi phục trong viêm quanh răng là do TIÊU XƯƠNG Ổ RĂNG và mất bám dính mô nha chu làm giảm chiều cao nâng đỡ chân răng; còn răng lung lay đơn thuần chỉ do 'giãn dây chằng quanh răng' (chưa tiêu xương nâng đỡ) là đặc điểm của Sang chấn khớp cắn cấp hoặc Viêm quanh cuống cấp.\n- C ('Tổn thương các vùng răng đối xứng') sai đối với viêm quanh răng mạn tính thông thường vì mức độ tiêu xương và túi nha chu phụ thuộc nhiều vào yếu tố tích tụ mảng bám, cao răng, răng lệch lạc, sang chấn khớp cắn tại từng vị trí nên thường phân bố KHÔNG đều; 'Tổn thương đối xứng hai bên ở răng cửa và răng hàm lớn thứ nhất (răng số 6)' chỉ là đặc điểm riêng của thể Viêm quanh răng tấn công khu trú ở người trẻ (Localized aggressive periodontitis / Juvenile periodontitis).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nĐề gốc thiếu phương án D. HIỆU ĐÍNH: Chỉnh câu B rõ nghĩa hơn theo chuẩn thuật ngữ Nha chu: 'B. Đo mức độ tiêu xương ổ răng trên X-quang từ đường nối men - xê măng (cổ răng giải phẫu) đến đỉnh mào xương ổ răng' và bổ sung phương án D (D. Không có mất bám dính lâm sàng). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ B."
     },
@@ -2790,7 +2786,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Màu sắc, hình dạng lợi, chảy máu là 3 đặc điểm quan trọng chẩn đoán viêm lợi"
       ],
       "correct_idx": 2,
-      "ans": "C. Mất xương vùng chẽ các chân răng (Lưu ý: A - Tiêu xương có góc/chiều dọc cũng là một hình thái tiêu xương ổ răng trên X-quang)",
+      "ans": "C. Mất xương vùng chẽ các chân răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: C. Mất xương vùng chẽ các chân răng (Lưu ý: A - Tiêu xương có góc/chiều dọc cũng là một hình thái tiêu xương ổ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên phim X-quang cận chóp hoặc cánh cắn của bệnh nhân Viêm quanh răng (Periodontitis), sự phá hủy xương ổ răng (tiêu xương ổ răng) được biểu hiện trực tiếp qua các dấu hiệu:\n1. Mất lá cứng (lamina dura) ở đỉnh vách xương gian răng và giảm chiều cao mào xương ổ răng (khoảng cách từ đường nối men - xê măng CEJ đến mào xương ổ răng > 2 mm).\n2. Hai kiểu hình thái tiêu xương ở vách gian răng: Tiêu xương ngang (Horizontal bone loss - phổ biến nhất, đỉnh mào xương bị tiêu thấp xuống song song với đường nối CEJ của hai răng kế cận) và Tiêu xương dọc / tiêu xương chéo tạo hốc xương có góc (Vertical / Angular bone loss).\n3. Tiêu xương vùng chẽ chân răng (Furcation bone loss - C): Ở các răng nhiều chân (răng hàm lớn), quá trình tiêu xương ổ răng lan vào vùng chia chân răng tạo ra hình ảnh thấu quang (mất xương) tại vùng chẽ các chân răng — đây là dấu hiệu X-quang khẳng định chắc chắn có tiêu xương ổ răng của viêm quanh răng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B ('Dây chằng quanh răng giãn rộng') là dấu hiệu của khoảng mô mềm dây chằng nha chu (cũng gặp trong sang chấn khớp cắn hoặc viêm tủy/viêm quanh cuống cấp tính), không phải là hình ảnh mất mô cứng của bản thân xương ổ răng.\n- A ('Mất xương có góc') về mặt học thuật cũng đúng là kiểu tiêu xương dọc (vertical/angular defect) trong viêm quanh răng (đặc biệt khi có kèm sang chấn khớp cắn hoặc túi nha chu trong xương), nhưng nếu đề gốc viết là một phương án nhiễu khác hoặc hỏi dấu hiệu ở răng hàm nhiều chân thì C là đáp án được chọn trong key K118.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nĐề gốc khuyết phương án D và ghi nhận các dấu hiệu X-quang của tiêu xương ổ răng. Cần lưu ý: Trong viêm quanh răng, cả tiêu xương theo chiều dọc (mất xương có góc/tiêu xương chéo - A), giãn rộng khoảng dây chằng quanh răng ở vùng cổ (B), và tiêu xương vùng chẽ chân răng (C) đều có thể gặp trên X-quang của bệnh viêm quanh răng! Tuy nhiên, trong câu hỏi trắc nghiệm ĐHYHN hỏi 'Hình ảnh nào là hình ảnh X-quang đặc trưng của TIÊU XƯƠNG Ổ RĂNG trong viêm quanh răng' (phân biệt với sự thay đổi của khoảng dây chằng B), phương án C ('Mất xương vùng chẽ các chân răng' - Furcation involvement) hoặc A ('Mất xương theo chiều ngang/chiều dọc có góc') là hình ảnh trực tiếp của tiêu xương ổ răng. Giữ nguyên đáp án C theo key K118 và giải thích đầy đủ cả A, B, C."
     },
@@ -2804,15 +2800,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Viêm lợi mạn tính răng 1.1, 2.1",
         "B. Viêm quanh răng 1.1, 2.1",
         "C. Viêm tủy 1.1, 2.1",
-        "D. Sâu răng 1.1, 2.1 (Có đề ghi là viêm lợi)"
+        "D. Sâu răng 1.1, 2.1"
       ],
       "correct_idx": 0,
       "ans": "A. Viêm lợi mạn tính răng 1.1, 2.1",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân có đầy đủ 3 dấu hiệu lâm sàng của viêm lợi vùng răng cửa trên: lợi sưng nề, mất độ săn chắc và chảy máu khi đánh răng/thăm khám; kèm căn nguyên tại chỗ là cao răng độ 2 và bờ chụp răng sứ 1.1, 2.1 gây lưu giữ mảng bám.\n- Yếu tố quyết định để chẩn đoán **A. Viêm lợi mạn tính răng 1.1, 2.1** (chứ chưa phải viêm quanh răng) là **độ sâu thăm dò rãnh lợi = 2,5 mm** (vẫn nằm trong giới hạn rãnh lợi sinh lý ≤ 3 mm, chưa hình thành túi nha chu thực sự).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Viêm quanh răng 1.1, 2.1: SAI vì chưa có túi nha chu > 3 mm và chưa có bằng chứng mất bám dính lâm sàng/tiêu xương ổ răng.\n- C. Viêm tủy 1.1, 2.1: SAI vì bệnh nhân không có cơn đau tự phát về đêm hay ê buốt kéo dài đặc trưng của viêm tủy; triệu chứng khu trú hoàn toàn tại mô lợi.\n- D. Sâu răng 1.1, 2.1: SAI vì răng 1.1 và 2.1 đã bọc chụp sứ và biểu hiện chính là sưng nề, chảy máu lợi do cao răng/mảng bám."
     },
     {
       "id": "q_159",
@@ -2829,10 +2825,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 2,
       "ans": "C. Xquang",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trên bệnh nhân viêm lợi quanh chụp răng sứ 1.1, 2.1 có tiền sử chấn thương gãy thân răng, cận lâm sàng cần thiết nhất là **C. Xquang** nhằm đánh giá hai mục tiêu cốt lõi:\n  1. Khảo sát đỉnh mào xương ổ răng và lá cứng (lamina dura) xem đã có tiêu xương ổ răng chưa (phân biệt chắc chắn Viêm lợi với Viêm quanh răng).\n  2. Kiểm tra độ khít sát đường hoàn tất chụp răng sứ vùng cổ răng và tình trạng cuống răng 1.1, 2.1 sau chấn thương cũ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Xét nghiệm máu & B. Hóa sinh: SAI vì không cần thiết thường quy cho viêm lợi mạn tính do cao răng/chụp sứ khu trú (chỉ cân nhắc khi nghi ngờ bệnh lý toàn thân như đái tháo đường, rối loạn đông máu hoặc bệnh máu ác tính gây chảy máu lợi lan tỏa).\n- D. Xét nghiệm nước tiểu: SAI vì không liên quan đến chẩn đoán bệnh lý lợi - nha chu vùng răng 1.1, 2.1."
     },
     {
       "id": "q_160",
@@ -2849,10 +2845,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. X-quang cận chóp",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Để đánh giá chi tiết **răng 1.1, 2.1** (độ khít sát bờ chụp sứ, mô cuống răng) và **mào xương ổ răng / lá cứng** tại vùng răng cửa trên với độ phân giải cao nhất, phim cận lâm sàng chuẩn mực là **A. X-quang cận chóp** (Periapical radiograph).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. X-quang xuyên sọ: SAI vì đây là phim chuyên biệt khảo sát khớp thái dương hàm, không dùng khảo sát răng cửa và xương ổ răng.\n- C. Chọc tủy răng: SAI vì đây không phải là phim cận lâm sàng và không có chỉ định mở tủy trên bệnh nhân viêm lợi.\n- D. X-quang mặt thẳng: SAI vì chồng hình giải phẫu vùng hàm mặt rất nhiều, không đánh giá được chi tiết cổ răng hay mào xương ổ răng 1.1, 2.1."
     },
     {
       "id": "q_161",
@@ -2863,43 +2859,43 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Xquang cận chóp",
         "B. Xquang xuyên sọ",
-        "C. Panodama",
+        "C. X-quang toàn cảnh (Panorama)",
         "D. Xquang mặt thẳng"
       ],
       "correct_idx": 0,
       "ans": "A. Xquang cận chóp",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đối với khảo sát chuyên sâu một nhóm răng khu trú ở vùng răng cửa hàm trên (răng 1.1 và 2.1), kỹ thuật chụp cho hình ảnh sắc nét, ít biến dạng kích thước và quan sát rõ cấu trúc nha chu nhất là **A. Xquang cận chóp** (hiển thị chi tiết đường viền mão sứ, chiều cao xương ổ răng và vùng chóp chân răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Xquang xuyên sọ: SAI vì đây là tư thế chuyên khảo sát lồi cầu và hõm khớp thái dương hàm.\n- C. X-quang toàn cảnh (Panorama): Kém chi tiết hơn cận chóp ở vùng răng cửa giữa do bị bóng cột sống cổ chồng lấp và có tỷ lệ phóng đại hình ảnh (Panorama chỉ tối ưu để sàng lọc toàn bộ hai cung hàm).\n- D. Xquang mặt thẳng: SAI vì nhiều cấu trúc xương sọ mặt chồng lên nhau, không đánh giá được mào xương ổ răng hay bờ phục hình."
     },
     {
       "id": "q_162",
       "num": 162,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 17: Viêm quanh răng",
-      "q": "Câu 162 (Câu 136 - Ý 5/6 - K117 - PHTH). Điều trị cho bệnh nhân này: chọn nhiều đáp án",
+      "q": "Câu 162 (Câu 136 - Ý 5/6 - K117 - PHTH). Thủ thuật chuyên môn tại phòng khám cần thực hiện trước tiên để loại bỏ căn nguyên viêm lợi cho bệnh nhân này là:",
       "options": [
         "A. Lấy cao răng",
         "B. Điều trị tuỷ",
         "C. Tư vấn vệ sinh răng miệng",
-        "D. Phẫu thuật lật mảng lợi điều trị túi"
+        "D. Phẫu thuật lật vạt lợi điều trị túi"
       ],
       "correct_idx": 0,
       "ans": "A. Lấy cao răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Viêm lợi tại chỗ ở bệnh nhân này xuất phát trực tiếp từ khối **cao răng độ 2** bám chặt quanh vùng cổ răng và bờ chụp sứ gây kích thích viêm kéo dài.\n- Trong thực hành lâm sàng tại ghế nha khoa, thao tác can thiệp cơ học đầu tiên bắt buộc để loại bỏ nguyên nhân tại chỗ là **A. Lấy cao răng** (sau đó làm nhẵn mặt răng và điều chỉnh lại bờ chụp nếu hở).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Điều trị tủy: SAI vì tủy răng không có triệu chứng viêm cấp hay hoại tử; can thiệp nội nha không giải quyết viêm lợi.\n- C. Tư vấn vệ sinh răng miệng: Là biện pháp giáo dục tự chăm sóc tại nhà nhằm duy trì kết quả, không thể thay thế thủ thuật chuyên khoa để phá bỏ lớp cao răng đã vôi hóa cứng.\n- D. Phẫu thuật lật vạt lợi điều trị túi: SAI vì độ sâu thăm dò rãnh lợi mới 2,5 mm (bình thường ≤ 3 mm), hoàn toàn chưa hình thành túi nha chu sâu cần phẫu thuật."
     },
     {
       "id": "q_163",
       "num": 163,
       "part": "Phần III",
       "topic": "Răng hàm mặt - Lec 17: Viêm quanh răng",
-      "q": "Câu 163 (Câu 136 - Ý 6/6 - K117 - PHTH). Câu hỏi 6:",
+      "q": "Câu 163 (Câu 136 - Ý 6/6 - K117 - PHTH). Phối hợp hai biện pháp điều trị phù hợp nhất cho bệnh nhân viêm lợi mạn tính này là:\na. Lấy cao răng\nb. Điều trị tủy\nc. Tư vấn vệ sinh răng miệng\nd. Phẫu thuật lật vạt lợi điều trị túi",
       "options": [
         "A. a+c",
         "B. b+d",
@@ -2909,10 +2905,10 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. a+c",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: 1. A | 2. C (X-quang) | 3. A (X-quang cận chóp) | 4. A (a + c: Lấy cao răng + Tư vấn vệ sinh răng miệng).",
-      "_e": 12,
       "is_trap": true,
       "_t": 1,
-      "stem_id": "case_s311_csskbd_r139"
+      "stem_id": "case_s311_csskbd_r139",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Nguyên tắc điều trị chuẩn **Viêm lợi mạn tính do mảng bám và cao răng** (Giáo trình Răng Hàm Mặt ĐHYHN) gồm hai trụ cột không tách rời:\n  + **a. Lấy cao răng** (và làm nhẵn bề mặt răng, loại bỏ yếu tố lưu giữ mảng bám tại phòng khám).\n  + **c. Tư vấn vệ sinh răng miệng** (hướng dẫn chải răng đúng cách, dùng chỉ nha khoa để kiểm soát mảng bám hàng ngày tại nhà, ngăn tái phát).\n→ Tổ hợp chuẩn xác là **A. a+c**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. b+d (Điều trị tủy + Phẫu thuật lật vạt lợi): SAI hoàn toàn vì bệnh nhân không bị viêm tủy và không có túi nha chu sâu (độ sâu rãnh lợi chỉ 2,5 mm).\n- C. a+d: SAI vì không chỉ định phẫu thuật lật vạt lợi trong viêm lợi đơn thuần (chỉ đặt ra ở viêm quanh răng nặng có túi nha chu ≥ 5–6 mm không đáp ứng điều trị bảo tồn).\n- D. b+c: SAI vì không có chỉ định điều trị tủy răng 1.1, 2.1 và bỏ sót lấy cao răng là biện pháp loại bỏ căn nguyên bắt buộc."
     },
     {
       "id": "q_164",
@@ -2927,7 +2923,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Vùng liên nhú phủ bởi BM không sừng hoá"
       ],
       "correct_idx": 3,
-      "ans": "D. Vùng liên nhú (vùng lõm yên ngựa Col) được phủ bởi biểu mô không sừng hoá",
+      "ans": "D. Vùng liên nhú phủ bởi BM không sừng hoá",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: D. Vùng liên nhú (vùng lõm yên ngựa Col) được phủ bởi biểu mô không sừng hoá.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Răng Hàm Mặt / Nha chu học - Đại học Y Hà Nội, giải phẫu và mô học của lợi (Gingiva) gồm 3 phần: lợi tự do (lợi viền), lợi dính và nhú lợi (lợi kẽ răng). Đặc điểm giải phẫu - mô học cực kỳ quan trọng của vùng nhú lợi (interdental papilla) là:\n- Ở vùng các răng hàm có diện tiếp xúc mặt bên rộng, nhú lợi gian răng gồm 2 đỉnh nhú (nhú lợi phía ngoài/tiền đình và nhú lợi phía trong/phía lưỡi) nối với nhau bởi một vùng lõm xuống ở ngay dưới diện tiếp xúc gọi là VÙNG LIÊN NHÚ hay VÙNG LÕM YÊN NGỰA (Col).\n- Về mặt mô học: Khác với mặt ngoài của lợi tự do và lợi dính được bao phủ bởi lớp biểu mô lát tầng SỪNG HÓA (hoặc á sừng hóa) dày và chắc để chịu lực ma sát khi ăn nhai, VÙNG LIÊN NHÚ (vùng lõm Col) lại được bao phủ bởi lớp BIỂU MÔ KHÔNG SỪNG HÓA (non-keratinized epithelium) rất mỏng và có tốc độ đổi mới chậm hơn.\n- Ý nghĩa lâm sàng: Chính vì vùng liên nhú (Col) nằm khuất dưới điểm tiếp xúc giữa 2 răng (nơi dễ đọng mảng bám nhất) và chỉ được phủ bởi biểu mô không sừng hóa mỏng manh, nên viêm lợi và viêm quanh răng hầu như LUÔN KHỞI PHÁT ĐẦU TIÊN TẠI VÙNG NHÚ LỢI KẼ RĂNG.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A ('Lợi dính mở rộng về phía sau') sai vì chiều rộng lợi dính (Attached gingiva) rộng nhất ở vùng răng cửa (hàm trên 3,5–4,5 mm; hàm dưới 3,3–3,9 mm) và HẸP DẦN về phía các răng hàm phía sau (hẹp nhất ở vùng răng hàm nhỏ thứ nhất hàm dưới, chỉ khoảng 1,8–1,9 mm). Phương án này chỉ đúng khi nói về 'bản xương ổ răng ngoài dày lên ở vùng răng hàm lớn' hoặc khi sửa thành 'Lợi dính hẹp dần về phía sau'.\n- B ('Nếu có khe hở răng thì nhú ngoài và nhú trong dính nhau') sai vì khi giữa 2 răng có khe thưa/khe hở (không có điểm tiếp xúc bên), sẽ KHÔNG tồn tại nhú lợi gian răng (không có nhú ngoài, nhú trong và không có vùng lõm Col), mà niêm mạc lợi sẽ phủ tròn phẳng trực tiếp lên mào xương ổ răng và sừng hóa hoàn toàn.\n- C ('Nhú lợi thay đổi dựa vào kích thước của lợi') sai vì hình dạng của nhú lợi gian răng (hình tháp ở răng cửa hay hình yên ngựa ở răng hàm) được quyết định bởi SỰ TIẾP XÚC GIỮA HAI RĂNG KẾ CẬN, hình thể mặt bên thân răng và đường đi của đường nối men - xê măng (CEJ), chứ không phải do kích thước của lợi.",
       "is_trap": true,
@@ -2941,8 +2937,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 165 (Câu 138 - K118 - đợt 2). X quang tiêu xương ổ răng, ngoại trừ:",
       "options": [
         "A. Giãn rộng khoảng dây chằng nha chu",
-        "B. Đo khoảng cách từ đường nối men – xê măng (cổ giải phẫu) đến mào đỉnh xương ổ răng tăng",
-        "C. Thay đổi hình dáng và mất tính liên tục lớp vỏ xương đặc (lamina dura) ở đỉnh mào xương ổ răng",
+        "B. Đo khoảng cách từ đường nối men – xê măng đến mào đỉnh xương ổ răng tăng",
+        "C. Thay đổi hình dáng và mất tính liên tục lớp vỏ xương đặc ở đỉnh mào xương ổ răng",
         "D. Xuất hiện mào đỉnh xương ổ răng sắc nét, tăng cản quang và dày lên"
       ],
       "correct_idx": 3,
@@ -2959,11 +2955,11 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "options": [
         "A. Luôn chỉ xảy ra ở các răng đối xứng hai cung hàm",
         "B. Chỉ gây tăng nhạy cảm ngà do mòn men cơ học mà không mất bám dính",
-        "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu (CEJ) đến mào đỉnh xương ổ răng",
+        "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu đến mào đỉnh xương ổ răng",
         "D. Phì đại lợi đơn thuần không kèm mất bám dính và không tiêu xương ổ răng"
       ],
       "correct_idx": 2,
-      "ans": "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu (CEJ) đến mào đỉnh xương ổ răng",
+      "ans": "C. Đánh giá tiêu xương ổ răng dựa trên mốc cố định từ cổ răng giải phẫu đến mào đỉnh xương ổ răng",
       "hint": "Gợi ý (Răng hàm mặt - Lec 17: Viêm quanh răng): Đối chiếu chuẩn kiến thức Răng hàm mặt - Lec 17: Viêm quanh răng ĐHYHN. Đáp án chuẩn: C. Tổn thương tiêu xương ổ răng được đo từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (Hoặc B. Tăng nhạy cảm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh Viêm quanh răng (Periodontitis):\n1. Về đánh giá tổn thương mất bám dính và tiêu xương ổ răng (Ý C - tương đương đáp án câu 134): Mốc giải phẫu cố định duy nhất để đo độ mất bám dính lâm sàng (CAL - Clinical Attachment Loss) và đo mức độ tiêu xương ổ răng trên X-quang là CỔ RĂNG GIẢI PHẪU (tức đường nối men - xê măng, CEJ). Độ tiêu xương ổ răng được tính từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng (chứ không tính từ bờ lợi tự do hay cổ răng lâm sàng vì bờ lợi thay đổi khi phì đại hoặc tụt lợi).\n2. Về triệu chứng cơ năng kèm theo (Ý B): Khi viêm quanh răng gây tiêu xương ổ răng và tụt lợi (lộ chân răng), lớp xê măng (cementum) ở cổ răng rất mỏng (chỉ 20–50 micromet) dễ bị mòn đi khi chải răng, làm lộ các ống ngà chân răng ra môi trường miệng, gây triệu chứng TĂNG NHẠY CẢM NGÀ (ê buốt chân răng khi ăn uống nóng, lạnh, chua, ngọt hoặc khi chải răng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A ('Xảy ra ở các răng đối xứng 2 cung hàm') sai đối với bệnh viêm quanh răng mạn tính thông thường (vì tổn thương phụ thuộc vào vị trí tích tụ mảng bám, cao răng, sang chấn khớp cắn tại chỗ nên không đối xứng); chỉ đúng đối với thể đặc biệt là Viêm quanh răng tấn công khu trú ở tuổi thanh thiếu niên (tổn thương đối xứng ở răng hàm lớn thứ nhất và răng cửa).\n- D ('Hẹp lợi') sai vì chiều rộng lợi dính hẹp không phải là đặc điểm chẩn đoán hay nguyên nhân gây viêm quanh răng (đặc điểm chính của viêm quanh răng là hình thành túi nha chu bệnh lý, mất bám dính và tiêu xương ổ răng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nĐề gốc bị KHUYẾT ĐÁP ÁN (`raw_answer` trống), là câu hỏi cùng cặp với câu 134 ('Đặc điểm viêm quanh răng'). HIỆU ĐÍNH & PHỤC DỰNG ĐỀ GỐC:\nĐối chiếu trực tiếp với câu 134 (K118 đợt 1) và nội dung bài giảng Viêm quanh răng ĐHYHN:\n- A. Xảy ra ở các răng đối xứng 2 cung hàm (Sai đối với viêm quanh răng mạn tính nói chung).\n- B. Tăng nhạy cảm ngà do tụt lợi và mòn/lộ xê măng chân răng.\n- C. Tổn thương tiêu xương ổ răng được xác định từ cổ giải phẫu (CEJ) đến mào đỉnh xương ổ răng.\n- D. Hẹp lợi dính là nguyên nhân trực tiếp gây bệnh (Sai).\nPHÂN TÍCH ĐÁP ÁN: Ở câu 134 (cùng đề K118), đáp án chuẩn là 'Đo tiêu xương ổ răng từ cổ răng (cổ giải phẫu) đến mào đỉnh xương ổ răng' (tương ứng phương án C của câu 139 này). Bên cạnh đó, phương án B ('Tăng nhạy cảm do tụt lợi/hở lợi và mòn xê măng làm lộ ngà chân răng') cũng là một triệu chứng cơ năng đúng của viêm quanh răng khi có tụt lợi. Do đó trong phần đáp án, ta chốt C (đồng bộ 100% với câu 134) và lưu ý thêm phương án B nếu câu C trong đề thật bị sửa thành câu sai (ví dụ: 'đo từ cổ lâm sàng đến mào đỉnh')."
     },
@@ -2972,7 +2968,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 167,
       "part": "Phần II",
       "topic": "Dị ứng - Lec 10: Các bệnh dị ứng thường gặp",
-      "q": "Câu 167 (Câu 140 - K117 - đợt 1). Bệnh nhân nam có tiền sử viêm mũi dị ứng đặc biệt với bọ nhà và phấn hoa, đang duy trì điều trị thuốc (đề không nói thuốc gì), 1 tháng nay thấy nghẹt mũi, ngứa mũi gì đấy nhiều. Đề xuất sử dụng thuốc gì để giảm tình trạng này?",
+      "q": "Câu 167 (Câu 140 - K117 - đợt 1). Bệnh nhân nam có tiền sử viêm mũi dị ứng đặc biệt với bọ nhà và phấn hoa, đang duy trì điều trị thuốc, 1 tháng nay thấy nghẹt mũi và ngứa mũi nhiều. Đề xuất thuốc điều trị ưu tiên cho bệnh nhân này là:",
       "options": [
         "A. Kháng histamin",
         "B. Glucocorticoid",
@@ -2980,7 +2976,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Kháng cholinergic"
       ],
       "correct_idx": 1,
-      "ans": "B. Glucocorticoid (xịt mũi tại chỗ)",
+      "ans": "B. Glucocorticoid",
       "hint": "Gợi ý (Dị ứng - Lec 10: Các bệnh dị ứng thường gặp): Đối chiếu chuẩn kiến thức Dị ứng - Lec 10: Các bệnh dị ứng thường gặp ĐHYHN. Đáp án chuẩn: B. Glucocorticoid (xịt mũi tại chỗ).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn chẩn đoán và điều trị Viêm mũi dị ứng của ARIA (Allergic Rhinitis and its Impact on Asthma) và Giáo trình Dị ứng - Miễn dịch lâm sàng Đại học Y Hà Nội:\n- Bệnh nhân có tiền sử viêm mũi dị ứng với dị nguyên quanh năm (bọ nhà) và theo mùa (phấn hoa), hiện tại triệu chứng kéo dài trên 1 tháng (viêm mũi dị ứng dai dẳng - persistent) với triệu chứng nổi bật là NGHẸT MŨI (ngạt mũi) nhiều kèm ngứa mũi dù đang dùng thuốc duy trì (thường là kháng Histamin H1).\n- Trong tất cả các nhóm thuốc điều trị viêm mũi dị ứng, GLUCOCORTICOID XỊT MŨI TẠI CHỖ (Intranasal corticosteroids - INCS như Fluticasone, Mometasone, Budesonide) là thuốc CÓ HIỆU QUẢ MẠNH NHẤT và toàn diện nhất, đặc biệt là thuốc duy nhất kiểm soát hiệu quả triệu chứng NGHẸT MŨI (do ức chế cả pha sớm và pha muộn của phản ứng dị ứng, giảm thâm nhiễm bạch cầu ái toan và giảm phù nề niêm mạc mũi). Do đó, khi bệnh nhân viêm mũi dị ứng có nghẹt mũi nhiều hoặc triệu chứng dai dẳng trung bình - nặng, thuốc ưu tiên hàng đầu được chỉ định là Glucocorticoid xịt mũi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Kháng histamin H1) sai vì kháng Histamin H1 chỉ tác động tốt lên các triệu chứng do Histamin giải phóng ở pha sớm (hắt hơi, ngứa mũi, chảy nước mũi trong), nhưng RẤT ÍT TÁC DỤNG lên triệu chứng NGHẸT MŨI (vốn do phù nề mạch máu và viêm pha muộn). Chỉ dùng đơn trị khi viêm mũi dị ứng gián đoạn/nhẹ chưa có nghẹt mũi.\n- C (Kháng leukotriene - Montelukast) sai vì hiệu lực chống nghẹt mũi và chống viêm tại mũi yếu hơn rõ rệt so với Glucocorticoid xịt mũi; chỉ ưu tiên phối hợp khi bệnh nhân có kèm theo Hen phế quản.\n- D (Kháng cholinergic tại chỗ - Ipratropium bromide) sai vì thuốc này chỉ có tác dụng duy nhất là giảm tiết dịch (giảm chảy nước mũi trong), hoàn toàn KHÔNG có tác dụng lên triệu chứng nghẹt mũi, ngứa mũi hay hắt hơi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi rõ ràng, chuẩn phác đồ điều trị Viêm mũi dị ứng theo ARIA và bài giảng Dị ứng - Miễn dịch lâm sàng ĐHYHN. HIỆU ĐÍNH: Bổ sung chữ 'xịt tại chỗ' vào phương án B ('Glucocorticoid xịt mũi tại chỗ - INCS') để rõ nghĩa lâm sàng nhất. ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ B."
     },
@@ -3057,15 +3053,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 172,
       "part": "Phần II",
       "topic": "Dị ứng - Lec 10: Các bệnh dị ứng thường gặp",
-      "q": "Câu 172 (Câu 145 - K117 - đợt 1). Bệnh nhân nam sau ăn cơm (có cua …) ? phút thì xuất hiện ban đỏ, ngứa, đau bụng -> vào viện. Đề xuất làm test gì để khẳng định tình trạng dị ứng này gây ra là do cua?",
+      "q": "Câu 172 (Câu 145 - K117 - đợt 1). Bệnh nhân nam sau ăn cơm có cua vài phút thì xuất hiện ban đỏ, ngứa, đau bụng, vào viện. Đề xuất làm xét nghiệm nào để khẳng định tình trạng dị ứng này do cua?",
       "options": [
         "A. Test lẩy da",
         "B. Test nội bì",
-        "C. Phản ứng phân hủy mastocyte hay tế bào gì á",
+        "C. Phản ứng phân hủy dưỡng bào (mastocyte)",
         "D. Test kích thích"
       ],
       "correct_idx": 2,
-      "ans": "C. Phản ứng phân hủy (tiêu hủy) mastocyte / Xét nghiệm in vitro tìm IgE đặc hiệu",
+      "ans": "C. Phản ứng phân hủy dưỡng bào (mastocyte)",
       "hint": "Gợi ý (Dị ứng - Lec 10: Các bệnh dị ứng thường gặp): Đối chiếu chuẩn kiến thức Dị ứng - Lec 10: Các bệnh dị ứng thường gặp ĐHYHN. Đáp án chuẩn: C. Phản ứng phân hủy (tiêu hủy) mastocyte / Xét nghiệm in vitro tìm IgE đặc hiệu.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n- Bệnh nhân xuất hiện mày đay, ban đỏ, ngứa và đau bụng ngay sau khi ăn cua vài phút -> đây là phản ứng dị ứng thức ăn qua trung gian IgE (Quá mẫn Type I theo Gell & Coombs), mức độ phản vệ độ II.\n- Để xác định dị nguyên đặc hiệu (dị ứng với cua), có 2 nhóm xét nghiệm: (1) Các test in vivo trên người bệnh (Test lẩy da, Test nội bì, Test kích thích đường uống) và (2) Các xét nghiệm in vitro trong ống nghiệm (Định lượng sIgE đặc hiệu huyết thanh, Phản ứng tiêu hủy dưỡng bào/mastocyte gián tiếp - Indirect mast cell degranulation test / Shelley test, hoặc Test hoạt hóa bạch cầu ái kiềm BAT).\n- Tại sao phải chọn C (Phản ứng phân hủy mastocyte / xét nghiệm in vitro) trong tình huống này? Vì: (1) Bệnh nhân đang trong giai đoạn cấp tính của phản vệ độ II và đang phải dùng thuốc cấp cứu (Adrenalin, kháng Histamin, Corticoid) — việc dùng kháng Histamin sẽ làm ÂM TÍNH GIẢ test da, còn các tế bào Mast ở da vừa thoát hạt xong đang trong giai đoạn trơ (phải đợi sau khi khỏi hẳn ít nhất 4–6 tuần mới làm test lẩy da); (2) Đưa thêm dị nguyên cua vào cơ thể trong giai đoạn cấp (đặc biệt là test nội bì hoặc test kích thích) có nguy cơ khởi phát sốc phản vệ nặng đe dọa tính mạng; trong khi xét nghiệm in vitro (lấy huyết thanh bệnh nhân làm phản ứng phân hủy mastocyte hoặc định lượng IgE đặc hiệu) hoàn toàn AN TOÀN TUYỆT ĐỐI cho bệnh nhân và thực hiện được ngay.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Test lẩy da - Skin prick test) sai ở thời điểm đang cấp cứu dị ứng cấp và đang dùng thuốc kháng Histamin; Test lẩy da chỉ ĐÚNG khi thực hiện sau khi bệnh nhân đã ổn định hoàn toàn (sau 4–6 tuần) và đã ngừng thuốc kháng Histamin H1 ít nhất 5–7 ngày.\n- B (Test nội bì - Intradermal test) sai vì trong dị ứng thức ăn (như hải sản, cua, tôm, lạc), Test nội bì bị CHỐNG CHỈ ĐỊNH do độ đặc hiệu thấp (dương tính giả cao) và nguy cơ gây sốc phản vệ toàn thân rất lớn; Test nội bì chỉ đúng trong chẩn đoán dị ứng thuốc hoặc nọc côn trùng khi test lẩy da âm tính.\n- D (Test kích thích đường uống mù đôi có đối chứng giả dược - DBPCFC) tuy là tiêu chuẩn vàng cuối cùng cho dị ứng thức ăn nhưng rất nguy hiểm, tốn kém, chỉ làm khi các xét nghiệm khác không rõ ràng và bệnh nhân đã hoàn toàn ổn định, tuyệt đối không làm ngay khi bệnh nhân vừa bị phản vệ do ăn cua.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐề gốc ở phương án C ghi: 'Phản ứng phân hủy mastocyte hay tế bào gì á'. HIỆU ĐÍNH: Phục dựng tên xét nghiệm chuẩn theo Giáo trình Dị ứng - Miễn dịch lâm sàng ĐHYHN: 'C. Phản ứng tiêu hủy dưỡng bào (Mastocyte) gián tiếp (hoặc Định lượng IgE đặc hiệu huyết thanh / Phản ứng thoát hạt bạch cầu ái kiềm)'. Lưu ý bối cảnh lâm sàng: Bệnh nhân ĐANG TRONG GIAI ĐOẠN CẤP (vừa ăn cua xong xuất hiện ban đỏ, ngứa, đau bụng vào viện) nên KHÔNG được làm các test in vivo đưa dị nguyên vào cơ thể (test lẩy da, test nội bì, test kích thích) ngay lúc đó! ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ C."
     },
@@ -3074,15 +3070,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 173,
       "part": "Phần II",
       "topic": "Dị ứng - Lec 10: Các bệnh dị ứng thường gặp",
-      "q": "Câu 173 (Câu 146 - K118 - PHTH). BN nữ, 45 tuổi, dị ứng ks không rõ loại. Tiên Andrenalin liều",
+      "q": "Câu 173 (Câu 146 - K118 - PHTH). BN nữ, 45 tuổi, dị ứng kháng sinh không rõ loại (có phản vệ). Tiêm Adrenalin liều:",
       "options": [
-        "A. Sau hiệu đính: A (0,01 mg/kg tiêm bắp - người lớn tiêm bắp 1/2 đến 1 ống 1mg/1ml). Nếu đề thi giữ nguyên lỗi in ấn (0,1 vs 0,001): cả hai đều sai số 1 chữ số 0 so với chuẩn 0,01 mg/kg tiêm bắp (trong đó A đúng vị trí thiết kế đáp án tiêm bắp nhưng bị gõ thiếu số 0).",
-        "B. 0,1 mg/kg tiêm dd",
+        "A. 0,01 mg/kg tiêm bắp",
+        "B. 0,1 mg/kg tiêm dưới da",
         "C. 0,001 mg/kg tiêm bắp",
-        "D. 0,001 mg/kg tiêm dd"
+        "D. 0,001 mg/kg tiêm dưới da"
       ],
       "correct_idx": 0,
-      "ans": "Sau hiệu đính: A (0,01 mg/kg tiêm bắp - người lớn tiêm bắp 1/2 đến 1 ống 1mg/1ml). Nếu đề thi giữ nguyên lỗi in ấn (0,1 vs 0,001): cả hai đều sai số 1 chữ số 0 so với chuẩn 0,01 mg/kg tiêm bắp (trong đó A đúng vị trí thiết kế đáp án tiêm bắp nhưng bị gõ thiếu số 0).",
+      "ans": "A. 0,01 mg/kg tiêm bắp",
       "hint": "Gợi ý (Dị ứng - Lec 10: Các bệnh dị ứng thường gặp): Đối chiếu chuẩn kiến thức Dị ứng - Lec 10: Các bệnh dị ứng thường gặp ĐHYHN. Đáp án chuẩn: Sau hiệu đính: A (0,01 mg/kg tiêm bắp - người lớn tiêm bắp 1/2 đến 1 ống 1mg/1ml). Nếu đề thi giữ nguyên lỗi i.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Thông tư số 51/2017/TT-BYT ngày 29/12/2017 của Bộ Y tế (Hướng dẫn phòng, chẩn đoán và xử trí phản vệ), Adrenalin là thuốc thiết yếu, quan trọng hàng đầu, duy nhất cứu sống người bệnh bị phản vệ (từ Độ II trở lên) và phải được tiêm NGAY LẬP TỨC theo phác đồ chuẩn:\n1. Đường dùng ưu tiên ban đầu: TIÊM BẮP (Intramuscular - IM) tại vị trí cơ rộng ngoài (mặt trước - bên đùi). Tuyệt đối không dùng đường tiêm dưới da làm lựa chọn ưu tiên như các phác đồ cũ trước năm 2017 vì cơ rộng ngoài có lưu lượng máu dồi dào giúp Adrenalin đạt nồng độ đỉnh trong huyết tương chỉ sau 8 phút (trong khi tiêm dưới da phải mất 34 phút do mạch dưới da đang bị co thắt).\n2. Liều lượng Adrenalin (ống 1 mg/1 ml = 1:1.000) tiêm bắp mỗi lần:\n- Tính theo cân nặng chuẩn: **0,01 mg/kg** (tương đương 0,01 ml/kg dung dịch 1:1.000).\n- Quy đổi theo tuổi/cân nặng thực hành nhanh:\n  + Người lớn (như bệnh nhân nữ 45 tuổi này): **1/2 đến 1 ống** (tức **0,5 mg – 1 mg**).\n  + Trẻ sơ sinh hoặc trẻ < 10 kg: 0,2 ml (tương đương 1/5 ống = 0,2 mg).\n  + Trẻ khoảng 10 kg: 1/4 ống (0,25 mg); Trẻ khoảng 20 kg: 1/3 ống (0,3 mg); Trẻ > 30 kg: 1/2 ống (0,5 mg) (hoặc theo tài liệu nhi khoa quốc tế liều trẻ em 0,01 mg/kg tối đa 0,3 mg/lần với trẻ nhỏ và 0,5 mg/lần với trẻ lớn).\n- Nhắc lại liều tiêm bắp sau mỗi 3–5 phút nếu huyết áp và hô hấp chưa cải thiện.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B và D (Tiêm dưới da - tiêm dd) sai vì Thông tư 51/2017/TT-BYT đã bãi bỏ đường tiêm dưới da thường quy trong cấp cứu phản vệ (do hấp thu quá chậm làm mất thời gian vàng cứu não và cơ tim).\n- Con số '0,1 mg/kg' (nếu hiểu theo nghĩa đen toán học cho bệnh nhân 50 kg sẽ thành 5 mg = 5 ống tiêm 1 lần!) là SAI do quá liều gấp 10 lần liều chuẩn 0,01 mg/kg, gây nguy cơ cơn tăng huyết áp ác tính, xuất huyết não, phù phổi cấp và rung thất. Con số '0,1 ml/kg' chỉ đúng khi dùng dung dịch Adrenalin ĐÃ PHA LOÃNG 10 LẦN (nồng độ 1:10.000 = 0,1 mg/ml) để tính thể tích ml tương đương 0,01 mg/kg!\n- Con số '0,001 mg/kg' (= 1 mcg/kg) là quá thấp (bằng 1/10 liều tiêm bắp), chỉ tương ứng với liều bolus tĩnh mạch chậm cực nhỏ của Adrenalin pha loãng trong hồi sức tích cực khi đã có đường truyền và monitor theo dõi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nĐÂY LÀ CÂU HỎI BỊ LỖI ĐÁNH MÁY CON SỐ TRONG ĐỀ GỐC / ĐỀ RECALL K118: Đề gốc chỉ có 4 phương án là 0,1 mg/kg (tiêm bắp / tiêm dưới da) và 0,001 mg/kg (tiêm bắp / tiêm dưới da), dẫn đến không có phương án nào mang con số đúng chuẩn 0,01 mg/kg!\nHIỆU ĐÍNH CHUẨN XÁC THEO THÔNG TƯ 51/2017/TT-BYT CỦA BỘ Y TẾ:\n1. Đường dùng Adrenalin cấp cứu ban đầu tại cộng đồng/tuyến cơ sở bắt buộc là TIÊM BẮP (IM - mặt trước bên đùi), loại bỏ hoàn toàn B và D (tiêm dưới da).\n2. Liều lượng Adrenalin tiêm bắp chuẩn theo cân nặng là **0,01 mg/kg** (tương đương 0,01 ml/kg dung dịch Adrenalin 1 mg/ml = 1/1.000): ở người lớn (nữ 45 tuổi, nặng khoảng 50 kg) liều tiêm bắp là **0,5 mg** (tức 1/2 ống 1mg/1ml; dao động 1/2 – 1 ống). Con số `0,01 mg/kg` trong đề gốc đã bị gõ nhầm thành `0,1 mg/kg` ở câu A (thiếu một số 0 sau dấu phẩy) hoặc `0,001 mg/kg` ở câu C (thừa một số 0 sau dấu phẩy; lưu ý 0,001 mg/kg = 1 mcg/kg là liều tiêm tĩnh mạch chậm trong hồi sức chứ không phải tiêm bắp).\n3. ĐÃ SỬA GÌ & ĐÁP ÁN THAY ĐỔI RA SAO: Hiệu đính phương án A từ '0,1 mg/kg tiêm bắp' thành **'0,01 mg/kg tiêm bắp'** (hoặc nếu gặp nguyên vẹn đề lỗi này trong phòng thi máy tính không sửa được đề thì ưu tiên chọn **A** nếu hiểu người ra đề gõ nhầm từ 0,01 ml/kg hay 0,01 mg/kg ở vị trí đáp án A, hoặc chọn **C** nếu tránh liều độc 0,1 mg/kg quá liều gấp 10 lần; sau khi hiệu đính chuẩn hóa đề thì đáp án chính xác tuyệt đối là **A: 0,01 mg/kg tiêm bắp**)."
     },
@@ -3099,7 +3095,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Tuýp 4"
       ],
       "correct_idx": 0,
-      "ans": "A. Tuýp 1 (Quá mẫn tức thì qua trung gian IgE)",
+      "ans": "A. Tuýp 1",
       "hint": "Gợi ý (Dị ứng - Lec 11: Phản vệ): Đối chiếu chuẩn kiến thức Dị ứng - Lec 11: Phản vệ ĐHYHN. Đáp án chuẩn: A. Tuýp 1 (Quá mẫn tức thì qua trung gian IgE).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhi vào viện với tam chứng của Sốc phản vệ (Phản vệ độ III): Tổn thương da (mày đay) + Tổn thương tiêu hóa (đau bụng) + Tổn thương tuần hoàn (tụt huyết áp 85/40 mmHg).\nTheo bảng phân loại kinh điển của Gell và Coombs (1963), phản vệ (Anaphylaxis), mày đay cấp, phù mạch, hen phế quản dị ứng và viêm mũi dị ứng thuộc phản ứng quá mẫn TUÝP I (Type I hypersensitivity - Quá mẫn kiểu tức thì / kiểu phản vệ):\n- Cơ chế: Dị nguyên xâm nhập kết hợp chéo với 2 phân tử kháng thể IgE đặc hiệu đã gắn sẵn trên thụ thể ái lực cao FcεRI ở bề mặt tế bào Mast (dưỡng bào) và bạch cầu ái kiềm (Basophil), làm hoạt hóa và giải phóng ồ ạt các chất trung gian hóa học có sẵn trong hạt (Histamin, Tryptase, Serotonin) và các chất mới tổng hợp từ màng phospholipid (Leukotrienes LTC4, LTD4, LTE4, Prostaglandin D2, PAF).\n- Hậu quả sinh lý bệnh: Giãn mạch toàn thân và thoát dịch qua thành mạch gây tụt huyết áp (sốc), phù nề mô (mày đay, phù thanh quản) và co thắt cơ trơn phế quản, cơ trơn đường tiêu hóa (khó thở, đau bụng quặn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B (Tuýp II - Quá mẫn độc tế bào phụ thuộc kháng thể IgG/IgM và bổ thể) sai vì Tuýp II gây hủy tế bào đích, chỉ đúng trong các bệnh: Tai biến truyền máu bất đồng nhóm máu ABO/Rh, Thiếu máu tan máu tự miễn hoặc do thuốc (Penicillin, Methyldopa), Xuất huyết giảm tiểu cầu miễn dịch, Hội chứng Goodpasture.\n- C (Tuýp III - Quá mẫn do phức hợp miễn dịch kháng nguyên - kháng thể IgG/IgM lắng đọng ở thành mạch) sai vì Tuýp III khởi phát sau nhiều ngày, chỉ đúng trong: Bệnh huyết thanh (Serum sickness), Hiện tượng Arthus, Viêm cầu thận cấp sau nhiễm liên cầu, Lupus ban đỏ hệ thống, Viêm mao mạch dị ứng Henoch-Schönlein.\n- D (Tuýp IV - Quá mẫn muộn qua trung gian tế bào lympho T) sai vì Tuýp IV xuất hiện muộn sau 24–72 giờ hoặc nhiều ngày, chỉ đúng trong: Viêm da tiếp xúc dị ứng, phản ứng Mantoux, Hội chứng DRESS, Hội chứng Stevens-Johnson (SJS) / Hoại tử thượng bì nhiễm độc (TEN - Lyell).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nChỉnh chính tả tên tác giả trong đề gốc: 'gell coobm' -> 'Gell và Coombs'. ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ A (Tuýp I)."
     },
@@ -3108,15 +3104,15 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 175,
       "part": "Phần II",
       "topic": "Dị ứng - Lec 11: Phản vệ",
-      "q": "Câu 175 (Câu 148 - K118 - PHTH). trẻ vào viện vì đau bụng, buồn nôn, ỉa chảy khám thấy tổn thương trên da, ko khó thở, mạch, ha bt. Phân độ phản vệ",
+      "q": "Câu 175 (Câu 148 - K118 - PHTH). Trẻ vào viện vì đau bụng, buồn nôn, tiêu chảy, khám thấy tổn thương trên da, không khó thở, mạch và huyết áp bình thường. Phân độ phản vệ:",
       "options": [
         "A. 1",
-        "B. 2 (Phản vệ độ II)",
+        "B. 2",
         "C. 3",
         "D. 4"
       ],
       "correct_idx": 1,
-      "ans": "B. 2 (Phản vệ độ II)",
+      "ans": "B. 2",
       "hint": "Gợi ý (Dị ứng - Lec 11: Phản vệ): Đối chiếu chuẩn kiến thức Dị ứng - Lec 11: Phản vệ ĐHYHN. Đáp án chuẩn: B. 2 (Phản vệ độ II).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Phụ lục II - Thông tư 51/2017/TT-BYT của Bộ Y tế về Phân độ phản vệ (4 độ: Độ I, II, III, IV):\n- Độ I (Nhẹ): CHỈ có các triệu chứng ở da, tổ chức dưới da và niêm mạc (mày đay, ngứa, phù mạch).\n- Độ II (Nặng): Có từ 2 cơ quan trở lên biểu hiện triệu chứng, bao gồm:\n  + Mày đay, phù mạch xuất hiện nhanh (tổn thương da - niêm mạc).\n  + Khó thở nhanh nông, tức ngực, khàn tiếng, chảy nước mũi (nhưng chưa suy hô hấp nặng/tím tái).\n  + ĐAU BỤNG, NÔN, ỈA CHẢY (tổn thương cơ quan tiêu hóa).\n  + Huyết áp chưa tụt hoặc tăng, nhịp tim nhanh hoặc loạn nhịp (chưa có sốc).\nỞ bệnh nhi này có: Tổn thương trên da + Triệu chứng tiêu hóa rõ (đau bụng, buồn nôn, ỉa chảy), trong khi chưa suy hô hấp và mạch, huyết áp còn bình thường -> Chẩn đoán chính xác là PHẢN VỆ ĐỘ II (B). Lưu ý: Phản vệ từ Độ II trở lên đã có chỉ định tiêm bắp Adrenalin ngay!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Độ I) sai vì bệnh nhi không chỉ có triệu chứng ở da đơn thuần mà đã có thêm triệu chứng ở hệ tiêu hóa (đau bụng, buồn nôn, ỉa chảy). Chỉ đúng là Độ I khi trẻ CHỈ có mày đay, ngứa hoặc phù mạch mà hoàn toàn không có triệu chứng tiêu hóa, hô hấp hay tim mạch.\n- C (Độ III - Nguy kịch) sai vì trẻ không khó thở thanh quản/phế quản nặng, mạch và huyết áp hoàn toàn bình thường, tỉnh táo. Chỉ đúng là Độ III khi có suy hô hấp nặng (thở rít thanh quản, tím tái, SpO2 < 90%), hoặc sốc (mạch nhanh nhỏ, tụt huyết áp), hoặc rối loạn ý thức (vật vã, hôn mê, co giật, rối loạn cơ tròn).\n- D (Độ IV) sai vì Độ IV chỉ đúng khi bệnh nhân đã NGỪNG HÔ HẤP, NGỪNG TUẦN HOÀN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi rõ ràng, chuẩn tiêu chuẩn phân độ phản vệ theo Thông tư 51/2017/TT-BYT. KHÔNG CẦN SỬA ĐỀ. ĐÁP ÁN GIỮ NGUYÊN LÀ B (Độ II)."
     },
@@ -3159,7 +3155,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "num": 178,
       "part": "Phần II",
       "topic": "Dị ứng - Lec 11: Phản vệ",
-      "q": "Câu 178 (Câu 151 - K117 - PHTH). Bệnh nhân sau khi dùng kháng sinh 30 phút (Đề khác ghi là sau ăn nhộng ong) có xuất hiện khó thở, đau bụng, thở rít, mạch nhanh, tụt huyết áp, nổi sẩn trên da. Phân độ phản vệ của bệnh nhân theo thông tư 51/2017 BYT?",
+      "q": "Câu 178 (Câu 151 - K117 - PHTH). Bệnh nhân sau khi dùng kháng sinh 30 phút xuất hiện khó thở, đau bụng, thở rít, mạch nhanh, tụt huyết áp, nổi sẩn trên da. Phân độ phản vệ của bệnh nhân theo Thông tư 51/2017/TT-BYT?",
       "options": [
         "A. I",
         "B. II",
@@ -3215,12 +3211,12 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 181 (Câu 154 - K118 - đợt 2). Trẻ mày đay đau bụng ỉa chảy sau ăn tôm 30p. Hiện tại khám chỉ có mày đay không khó thở, huyết động ổn. Có thể chẩn đoán theo bệnh cảnh nào của NIAID/FAAN 2005",
       "options": [
         "A. I",
-        "B. II (Bệnh cảnh 2 của NIAID/FAAN và Thông tư 51/2017/TT-BYT)",
+        "B. II",
         "C. III",
         "D. Cả 3 bệnh cảnh"
       ],
       "correct_idx": 1,
-      "ans": "B. II (Bệnh cảnh 2 của NIAID/FAAN và Thông tư 51/2017/TT-BYT)",
+      "ans": "B. II",
       "hint": "Gợi ý (Dị ứng - Lec 11: Phản vệ): Đối chiếu chuẩn kiến thức Dị ứng - Lec 11: Phản vệ ĐHYHN. Đáp án chuẩn: B. II (Bệnh cảnh 2 của NIAID/FAAN và Thông tư 51/2017/TT-BYT).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo tiêu chuẩn chẩn đoán phản vệ của NIAID/FAAN (National Institute of Allergy and Infectious Diseases / Food Allergy and Anaphylaxis Network) và Phụ lục I - Thông tư 51/2017/TT-BYT, phản vệ được chẩn đoán khi xuất hiện 1 trong 3 bệnh cảnh lâm sàng sau:\n- Bệnh cảnh 1: Khởi phát cấp tính ở DA - NIÊM MẠC (mày đay, ngứa, phù môi-lưỡi) VÀ có ít nhất 1 trong 2 dấu hiệu: (a) Suy hô hấp (khó thở, thở rít, khò khè, giảm SpO2) HOẶC (b) Tụt huyết áp / hậu quả giảm tưới máu tạng.\n- Bệnh cảnh 2: Xuất hiện nhanh (vài phút đến vài giờ) từ >= 2 TRONG 4 NHÓM TRIỆU CHỨNG sau khi tiếp xúc với một dị nguyên CÓ KHẢ NĂNG gây dị ứng cho người bệnh đó:\n  (1) Tổn thương da - niêm mạc (mày đay, ngứa, đỏ bừng, phù mạch).\n  (2) Triệu chứng hô hấp (khó thở, khò khè, thở rít).\n  (3) Tụt huyết áp hoặc các triệu chứng giảm tưới máu cơ quan.\n  (4) Triệu chứng TIÊU HÓA dai dẳng (đau bụng quặn, nôn, ỉa chảy).\n- Bệnh cảnh 3: Tụt huyết áp xuất hiện nhanh sau khi tiếp xúc với một dị nguyên ĐÃ BIẾT CHẮC CHẮN của bệnh nhân đó (dù không có triệu chứng da hay hô hấp).\nỞ bệnh nhi này: Sau ăn tôm (dị nguyên nghi ngờ) 30 phút xuất hiện triệu chứng ở 2 cơ quan là DA (mày đay) + TIÊU HÓA (đau bụng, ỉa chảy), trong khi KHÔNG khó thở và KHÔNG tụt huyết áp (nên không thỏa mãn Bệnh cảnh 1 và Bệnh cảnh 3), mà thỏa mãn chính xác BỆNH CẢNH 2 (B) (có 2 trong 4 cơ quan: Da + Tiêu hóa sau tiếp xúc dị nguyên nghi ngờ)!\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A (Bệnh cảnh I) sai vì Bệnh cảnh I bắt buộc phải có Da/niêm mạc KÈM THEO Hô hấp hoặc Tuần hoàn (không tính tiêu hóa trong Bệnh cảnh 1 vì Bệnh cảnh 1 dùng cho trường hợp không rõ tiền sử tiếp xúc dị nguyên). Chỉ đúng là Bệnh cảnh I nếu trẻ có mày đay kèm khó thở/thở rít hoặc tụt huyết áp.\n- C (Bệnh cảnh III) sai vì Bệnh cảnh III bắt buộc phải có TỤT HUYẾT ÁP sau khi tiếp xúc với dị nguyên đã biết trước.\n- D (Cả 3 bệnh cảnh) sai vì trẻ chỉ thỏa mãn duy nhất Bệnh cảnh II.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 2):\nCâu hỏi rất chuẩn xác, kiểm tra trực tiếp 3 tiêu chuẩn/bệnh cảnh lâm sàng chẩn đoán Phản vệ theo đồng thuận quốc tế NIAID/FAAN 2006 (và được trích nguyên văn vào Phụ lục I - Thông tư 51/2017/TT-BYT của Bộ Y tế). KHÔNG CẦN SỬA ĐỀ. ĐÁP ÁN GIỮ NGUYÊN LÀ B (Bệnh cảnh II)."
     },
@@ -3302,13 +3298,13 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "A. Nói câu ngắn",
         "B. Mạch 110l/p",
         "C. Mạch đảo > 25 mmHg",
-        "D. SpO2 91-95% (Đề khác: nhịp thở 22l/p)"
+        "D. SpO2 91–95%"
       ],
       "correct_idx": 2,
       "ans": "C. Mạch đảo > 25 mmHg",
       "hint": "Gợi ý (Dị ứng - Lec 12: Cơn hen phế quản): Đối chiếu chuẩn kiến thức Dị ứng - Lec 12: Cơn hen phế quản ĐHYHN. Đáp án chuẩn: 1. C | 2. A.",
-      "_e": 13,
-      "stem_id": "case_s311_csskbd_r162"
+      "stem_id": "case_s311_csskbd_r162",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bảng phân loại mức độ nặng cơn hen phế quản cấp của GINA và Bộ Y tế:\n- **Cơn hen mức độ NẶNG** biểu hiện bằng: nói từng từ rời rạc, ngồi cúi ra trước chống tay, kích thích vật vã, nhịp thở > 30 lần/phút, co kéo cơ hô hấp phụ rõ, mạch > 120 lần/phút, SpO2 < 90% (khí trời), PEF ≤ 50% và **C. Mạch đảo > 25 mmHg** (ở người lớn; 20–40 mmHg ở trẻ em).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Nói câu ngắn: SAI vì nói được từng câu/cụm từ thuộc cơn hen mức độ nhẹ - trung bình (cơn hen nặng chỉ nói được từng từ rời rạc).\n- B. Mạch 110l/p: SAI vì mạch 100–120 lần/phút thuộc cơn hen mức độ trung bình (ngưỡng cơn hen nặng là mạch > 120 lần/phút).\n- D. SpO2 91–95% (hoặc nhịp thở 22 lần/phút ở một số đề biến thể): SAI vì SpO2 90–95% và nhịp thở ≤ 30 lần/phút thuộc mức độ nhẹ - trung bình (ngưỡng cơn hen nặng là SpO2 < 90% và nhịp thở > 30 lần/phút)."
     },
     {
       "id": "q_187",
@@ -3325,8 +3321,8 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "correct_idx": 0,
       "ans": "A. Duy trì và xem xét hạ bậc",
       "hint": "Gợi ý (Dị ứng - Lec 12: Cơn hen phế quản): Đối chiếu chuẩn kiến thức Dị ứng - Lec 12: Cơn hen phế quản ĐHYHN. Đáp án chuẩn: 1. C | 2. A.",
-      "_e": 13,
-      "stem_id": "case_s311_csskbd_r162"
+      "stem_id": "case_s311_csskbd_r162",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo chu trình quản lý hen phế quản của GINA và Hướng dẫn Bộ Y tế: khi bệnh nhân đã đạt trạng thái **kiểm soát hen tốt** ổn định liên tục (thường ít nhất 3 tháng) và nguy cơ đợt cấp thấp, hướng xử trí tiếp theo là **A. Duy trì và xem xét hạ bậc** (Step-down) nhằm tìm mức liều duy trì tối thiểu vẫn đảm bảo kiểm soát tốt triệu chứng và dự phòng đợt cấp, đồng thời giảm tác dụng không mong muốn của thuốc (nhất là ICS).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Duy trì bậc: Chưa tối ưu theo khuyến cáo GINA khi bệnh nhân đã kiểm soát tốt bền vững ≥ 3 tháng (cần cân nhắc hạ bậc thay vì giữ nguyên bậc cao kéo dài không cần thiết).\n- C. Duy trì và xem xét tăng bậc: SAI vì tăng bậc (Step-up) chỉ chỉ định khi hen **kiểm soát một phần hoặc không kiểm soát** (sau khi đã kiểm tra kỹ thuật hít và tuân thủ thuốc).\n- D. Ngừng hoàn toàn thuốc điều trị duy trì ngay lập tức: SAI nghiêm trọng vì ngưng hẳn thuốc kiểm soát (đặc biệt ICS) làm tăng vọt nguy cơ bùng phát đợt cấp nặng đe dọa tính mạng."
     },
     {
       "id": "q_188",
@@ -3353,7 +3349,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
       "q": "Câu 189 (Câu 161 - K117 - đợt 1). Nhóm người có nguy cơ mắc lao cao, trừ?",
       "options": [
         "A. Tiếp xúc trực tiếp với nguồn lây",
-        "B. Nhiễm HIV (Đề khác: đang dùng thuốc ức chế miễn dịch)",
+        "B. Nhiễm HIV",
         "C. Người có thu nhập thấp",
         "D. Bác sĩ, điều dưỡng làm việc ở khoa hô hấp"
       ],
@@ -3392,7 +3388,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
         "D. Điều trị thất bại"
       ],
       "correct_idx": 0,
-      "ans": "Nếu đã dùng thuốc 10 ngày (< 1 tháng): Chọn A (Lao phổi mới) | Nếu đã dùng thuốc >= 1 tháng rồi bỏ trị >= 2 tháng: Chọn B (Điều trị lại sau bỏ trị)",
+      "ans": "A. Lao phổi mới",
       "hint": "Gợi ý (Lao - Lec 14: Tiếp cận lao phổi): Đối chiếu chuẩn kiến thức Lao - Lec 14: Tiếp cận lao phổi ĐHYHN. Đáp án chuẩn: Nếu đã dùng thuốc 10 ngày (< 1 tháng): Chọn A (Lao phổi mới) | Nếu đã dùng thuốc >= 1 tháng rồi bỏ trị >= 2 th.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh Lao của Bộ Y tế (Chương trình Chống lao Quốc gia) và Giáo trình Lao ĐHYHN, việc phân loại người bệnh lao theo tiền sử điều trị lao dựa vào mốc thời gian đã dùng thuốc chống lao là **1 THÁNG** và thời gian bỏ thuốc là **2 THÁNG**:\n1. **Lao mới (New case - A)**: Là người bệnh chưa bao giờ dùng thuốc chống lao, HOẶC mới dùng thuốc chống lao **DƯỚI 1 THÁNG (< 1 tháng)** (ví dụ: mới uống thuốc được **10 ngày** như trong vế đầu của đề bài) thì dù sau đó có nghỉ thuốc bao lâu rồi quay lại khám với AFB (+), bệnh nhân vẫn được phân loại là **Lao phổi mới** và điều trị bằng phác đồ lao mới (vì thời gian tiếp xúc thuốc < 1 tháng chưa đủ chọn lọc chủng lao kháng thuốc mắc phải).\n2. **Điều trị lại sau bỏ trị (Treatment after loss to follow-up / Default - B)**: Là người bệnh đã từng dùng thuốc chống lao **TỪ 1 THÁNG TRỞ LÊN (>= 1 tháng)**, sau đó tự ý bỏ thuốc liên tục **TỪ 2 THÁNG TRỞ LÊN (>= 2 tháng)** (như trong đề là bỏ 3 tháng), nay quay lại cơ sở y tế với kết quả xét nghiệm vi khuẩn lao dương tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- C (Tái phát - Relapse) sai vì 'Tái phát' chỉ đúng khi bệnh nhân đã hoàn thành một liệu trình điều trị lao trước đó và đã được bác sĩ tuyên bố **KHỎI BỆNH** hoặc **HOÀN THÀNH ĐIỀU TRỊ**, nay xuất hiện trở lại vi khuẩn lao dương tính (AFB+ hoặc Xpert+).\n- D (Điều trị thất bại - Failure) sai vì 'Thất bại' chỉ đúng khi bệnh nhân vẫn đang tuân thủ điều trị nhưng xét nghiệm đờm vẫn còn vi khuẩn lao dương tính (AFB+) **từ tháng thứ 5 trở đi** trong quá trình điều trị.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐề gốc của sinh viên ghi: 'điều trị thuốc được 10 ngày (hay 1 tháng á kh nhớ rõ) thì bỏ thuốc. Sau 3 tháng quay lại bệnh viện được chỉ định dùng thuốc trở lại'. Phần `raw_answer` đã ghi rất rõ cho cả 2 trường hợp (10 ngày -> A; >= 1 tháng -> B). HIỆU ĐÍNH: Chuẩn hóa câu trả lời bằng cách trình bày rõ quy tắc mốc **1 tháng (30 ngày)** của Chương trình Chống lao Quốc gia để bất kể đề thi thực tế cho con số '10 ngày' (< 1 tháng) hay '1 tháng / > 1 tháng', người đọc đều chọn đúng 100%!"
     },
@@ -3501,22 +3497,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
   ],
   "defaultRefLabel": "Giáo trình Y học Gia đình & Chăm sóc Sức khỏe Ban đầu - Đại học Y Hà Nội & Thông tư 21/2019/TT-BYT",
   "defaultRefUrl": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-21-2019-TT-BYT-huong-dan-thi-diem-ve-hoat-dong-y-hoc-gia-dinh-422546.aspx",
-  "_sharedExps": [
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo bài giảng 'Mô hình tử vong và Giấy báo tử' (Lec 24 - Bộ môn YHGĐ ĐHYHN) dựa trên quy tắc phân loại nguyên nhân tử vong quốc tế ICD-10 của WHO:\n1. Chuỗi sự kiện dẫn đến tử vong ở bệnh nhân này diễn ra theo trình tự thời gian từ gốc đến ngọn:\n   [Bị tấn công / ép uống thuốc trừ sâu] -> [Ngộ độc thuốc cấp] -> [Suy thận, Suy hô hấp] -> [Hôn mê] -> Tử vong.\n2. Nguyên nhân tử vong chính (Underlying cause of death - dùng để thống kê mô hình tử vong quốc gia): Theo định nghĩa của WHO, nguyên nhân tử vong chính là '(a) bệnh hoặc chấn thương khởi đầu chuỗi các sự kiện bệnh lý dẫn trực tiếp đến tử vong, hoặc (b) hoàn cảnh của tai nạn hoặc bạo lực gây ra chấn thương chết người'. Ở đây, hoàn cảnh bạo lực khởi đầu toàn bộ chuỗi bệnh lý là 'Bị người yêu cũ ép uống thuốc / Bị tấn công bằng thuốc trừ sâu' -> Câu 1 chọn A.\n3. Nguyên nhân tử vong trực tiếp (Immediate/Direct cause of death - ghi ở dòng a trên Giấy chứng nhận nguyên nhân tử vong): Là bệnh, thương tổn hoặc biến chứng cuối cùng trực tiếp gây ra cái chết trước khi tử vong. Trong chuỗi dữ kiện đề bài ('suy thận, suy hô hấp --> hôn mê --> tử vong') và trong 4 lựa chọn của câu 2 (A. Hôn mê; B. Ngộ độc thuốc; C. Suy thận; D. Bị tấn công bằng thuốc trừ sâu), biến cố cuối cùng ngay sát thời điểm tử vong được nêu trong các đáp án là 'Hôn mê' -> Câu 2 chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1 (Hỏi nguyên nhân chính gây tử vong):\n- B (Ngộ độc thuốc), C (Suy thận), D (Suy hô hấp) sai vì đây là các nguyên nhân trung gian (Intervening/Intermediate causes) nằm giữa nguyên nhân gốc rễ ban đầu và nguyên nhân trực tiếp cuối cùng; phương án B chỉ trở thành nguyên nhân chính nếu không rõ hoàn cảnh ngoại sinh hoặc câu hỏi hỏi về 'Hậu quả bệnh lý trung gian đầu tiên sau khi bị đầu độc'.\n* Ở câu 2 (Hỏi nguyên nhân trực tiếp gây tử vong):\n- B (Ngộ độc thuốc) và C (Suy thận) sai vì là nguyên nhân trung gian đứng trước hôn mê trong chuỗi diễn biến của đề bài.\n- D (Bị tấn công bằng thuốc trừ sâu) sai vì là nguyên nhân chính (khởi đầu chuỗi sự kiện), không phải nguyên nhân trực tiếp cuối cùng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nMục này gồm 2 câu hỏi liên tiếp (câu 1 hỏi Nguyên nhân chính gây tử vong, câu 2 hỏi Nguyên nhân trực tiếp gây tử vong) trong bài giảng Lec 24 'Mô hình tử vong' (ĐHYHN). ĐÃ SỬA: Giữ nguyên cấu trúc 2 câu hỏi, làm rõ thuật ngữ pháp y/thống kê tử vong của WHO và Bộ Y tế Việt Nam được giảng dạy tại ĐHYHN: Câu 1 = A (Bị người yêu cũ ép uống thuốc / Bị tấn công bằng thuốc trừ sâu), Câu 2 = A (Hôn mê / Suy hô hấp - tuần hoàn cấp dẫn đến tử vong). ĐÁP ÁN: VẪN GIỮ NGUYÊN là AA (1: A, 2: A).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện Case lâm sàng theo bài giảng 'Bệnh da nhiễm khuẩn' (Lec 5 - Bộ môn Da liễu ĐHYHN):\n1. Câu 1 (Chẩn đoán sơ bộ - Chọn A: Chốc): Bệnh nhân nhi 8 tuổi, tổn thương ở vùng da hở (mặt, tay, cổ), khởi phát cấp tính 2 ngày từ các dát đỏ nhanh chóng thành bọng nước nông, nhăn nheo, kích thước ~1cm, rất dễ vỡ để lại vết trợt nông đóng vảy tiết (màu vàng mật ong), xung quanh có quầng đỏ viêm và trẻ không sốt. Đây là bệnh cảnh kinh điển của Bệnh Chốc (Impetigo - thể chốc bọng nước do tụ cầu vàng tiết độc tố Exfoliative toxin gây tách lớp hạt thượng bì).\n2. Câu 2 (Chẩn đoán phân biệt, TRỪ - Chọn A: Ghẻ): Thương tổn cơ bản của bé Nam là các BỌNG NƯỚC (kích thước ~1cm, tức > 5mm) ở vùng mặt, cổ, tay. Do đó cần chẩn đoán phân biệt với các bệnh lý có mụn nước/bọng nước như Thủy đậu, Herpes/Zona, hoặc các bệnh da bọng nước tự miễn (Pemphigus thông thường, Pemphigoid bọng nước). Ngược lại, bệnh Ghẻ đặc trưng bởi các mụn nước nhỏ (1-2 mm) và đường hầm ghẻ ở kẽ ngón tay, nếp lằn chỉ cổ tay, quanh rốn, sinh dục, tuyệt đối KHÔNG gây bọng nước 1cm ở vùng mặt - cổ ở trẻ 8 tuổi -> Không cần chẩn đoán phân biệt với Ghẻ (Chọn A).\n3. Câu 3 (Điều trị phù hợp - Chọn B): Nguyên tắc điều trị bệnh Chốc theo giáo trình ĐHYHN là: Vệ sinh tắm rửa sạch sẽ hàng ngày -> Đắp dung dịch sát khuẩn nhẹ (như nước muối sinh lý NaCl 0,9%, thuốc tím pha loãng 1/10.000 hoặc dung dịch Jarish) để làm mềm và bong vảy tiết một cách nhẹ nhàng -> Bôi mỡ/kem kháng sinh tại chỗ (Acid fusidic, Mupirocin) lên tổn thương -> Phối hợp kháng sinh toàn thân trong trường hợp tổn thương lan rộng, nhiều vị trí, có triệu chứng toàn thân hoặc nguy cơ biến chứng (Chọn B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n* Ở câu 1:\n- B (Herpes simplex) sai: Herpes đặc trưng bởi chùm mụn nước nhỏ (1-2 mm) như bó hoa trên nền dát đỏ quanh môi/mép, đau rát, không phải bọng nước 1cm nhăn nheo rải rác mặt - cổ - tay.\n- C (Nhiễm nấm nông) sai: Nấm da nhẵn có hình tròn/đa cung lành giữa, bờ viền có mụn nước nhỏ và vảy da, tiến triển mạn tính nhiều tuần chứ không tạo bọng nước 1cm sau 1 ngày.\n- D (Thủy đậu) sai: Thủy đậu thường có sốt nhẹ báo trước, mụn nước mọc rải rác toàn thân (cả da đầu, thân mình) nhiều lứa tuổi, lõm giữa, kích thước 3-5 mm chứ không phải bọng nước nhăn nheo 1cm khu trú vùng hở.\n* Ở câu 2:\n- B (Zona), C (Pemphigus vulgaris), D (Bullous Pemphigoid) sai (không chọn) vì đều là các bệnh lý có thương tổn mụn nước lớn/bọng nước nhăn nheo hoặc căng trên da cần đặt ra trong chẩn đoán phân biệt bệnh da có bọng nước.\n* Ở câu 3:\n- A sai: Vì chỉ chấm dung dịch màu mà KHÔNG dùng kháng sinh bôi tại chỗ là thiếu thuốc điều trị đặc hiệu diệt tụ cầu/liên cầu.\n- C sai: Chỉ định kháng sinh toàn thân bắt buộc cho mọi trường hợp kèm chủ động chọc vỡ bọng nước mà không bôi kháng sinh tại chỗ là không đúng phác đồ chuẩn (với chốc khu trú chỉ cần vệ sinh, làm bong vảy và bôi kháng sinh tại chỗ).\n- D sai: Vì phương án B hoàn toàn đúng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nMục này là một Case lâm sàng hoàn chỉnh gồm 3 câu hỏi liên tiếp (1, 2, 3) về bệnh Chốc bọng nước ở trẻ em (đề K117 đợt 1). ĐÃ SỬA: Giữ nguyên toàn bộ cấu trúc 3 câu hỏi và đáp án chuẩn tương ứng: Câu 1 = A (Chốc), Câu 2 = A (Ghẻ), Câu 3 = B (Đắp dung dịch làm bong vảy tiết, tắm rửa sạch sẽ, bôi kháng sinh tại chỗ, kháng sinh toàn thân khi cần thiết) -> `final_answer`: '1: A | 2: A | 3: B (AAB)'. ĐÁP ÁN: VẪN GIỮ NGUYÊN là AAB.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Chẩn đoán xác định là Ghẻ (B): Bệnh do ký sinh trùng ghẻ cái (Sarcoptes scabiei var. hominis) gây nên. Lâm sàng điển hình có 3 đặc điểm trụ cột: (a) Cơ năng ngứa rất nhiều, đặc biệt tăng lên về đêm (do cái ghẻ đào hầm và đẻ trứng vào ban đêm khi ấm chăn); (b) Tổn thương cơ bản là mụn nước trong, rải rác (mụn nước sắp xếp riêng rẽ, giống hạt ngọc) và luống ghẻ (đường hầm ngoằn ngoèo dài 2–4 mm) ở các vùng da non, nếp gấp đặc hiệu như kẽ ngón tay, ngấn cổ tay, bờ trước nách, quanh rốn, mông, sinh dục; (c) Dịch tễ có tính chất lây lan trong gia đình/tập thể.\n2. Chẩn đoán phân biệt của bệnh Ghẻ: Theo Giáo trình Da liễu ĐHYHN, Ghẻ thông thường ở kẽ ngón tay phải chẩn đoán phân biệt hàng đầu với Tổ đỉa (mụn nước sâu, tập trung thành từng chùm ở mặt bên ngón tay, lòng bàn tay, không vượt quá cổ tay), Sẩn ngứa (Prurigo), Viêm da cơ địa và Săng giang mai (khi có sẩn/trợt ở quy đầu). Nếu câu hỏi dùng lệnh 'TRỪ' trong bối cảnh trắc nghiệm recall, cần lưu ý Tổ đỉa và Viêm da cơ địa là 2 bệnh luôn nằm trong danh mục chẩn đoán phân biệt bắt buộc.\n3. Nguyên tắc sử dụng thuốc bôi điều trị Ghẻ (Permethrin 5%): Cái ghẻ hoạt động về đêm và có thể di chuyển trên khắp bề mặt da (kể cả vùng chưa nổi mụn nước). Do đó nguyên tắc chuẩn là: Tắm sạch bằng xà phòng, lau khô, bôi thuốc toàn thân (từ cổ trở xuống chân ở người lớn/trẻ lớn; ở trẻ nhỏ < 2 tuổi có thể phải bôi cả đầu mặt cổ) vào buổi tối/đêm trước khi đi ngủ, giữ thuốc trên da từ 8–12 giờ (hoặc 8–14 giờ), sáng hôm sau tắm rửa sạch và thay toàn bộ quần áo, ga trải giường đã luộc sôi/ủi nóng. Điều trị đồng thời cho cả người sống chung.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Chốc) sai vì chốc do tụ cầu/liên cầu gây bọng nước nông hóa mủ nhanh, dập vỡ tạo vảy tiết màu vàng mật ong, thường ở quanh hốc tự nhiên (mũi, miệng) và ít ngứa; chỉ đúng khi tổn thương là bọng nước mủ và vảy tiết vàng mật ong hoặc ghẻ bội nhiễm chốc hóa. C (Nấm da) sai vì nấm da (hắc lào) là mảng đỏ hình tròn/đa cung, có bờ viền nổi cao với mụn nước nhỏ trên bờ viền, lành ở trung tâm.\n- Ý 2: Các phương án Tổ đỉa (C), Viêm da cơ địa (B) đều là các chẩn đoán phân biệt thực sự của bệnh ghẻ; Tổ đỉa đúng khi hỏi 'Bệnh nào cần chẩn đoán phân biệt nhất với ghẻ ở kẽ ngón tay'.\n- Ý 3: C và D sai vì thời gian lưu thuốc 4–6 giờ là quá ngắn, không đủ tiêu diệt cái ghẻ trong luống ghẻ; riêng D sai nghiêm trọng nguyên tắc điều trị ghẻ vì chỉ 'bôi vùng bị tổn thương' sẽ bỏ sót cái ghẻ đang di chuyển ở vùng da lành dẫn đến tái phát (chỉ bôi tại chỗ đối với thuốc chấm sẩn ghẻ cục như corticoid sau khi đã diệt ghẻ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nĐề gốc là câu hỏi tình huống 3 ý được nhớ lại từ đề thi K118 đợt 1, câu chữ còn sơ lược ('thuốc gì đấy 5%') và khuyết phương án D ở ý 1, 2. HIỆU ĐÍNH: (1) Bổ sung tên thuốc chuẩn ở ý 3 là 'kem/mỡ Permethrin 5%' (hoặc DEP); bổ sung phương án D cho ý 1 (D. Viêm da tiếp xúc) và ý 2 (D. Sẩn ngứa). (2) Chỉnh chính tả 'Tổ địa' -> 'Tổ đỉa', 'Bởi toàn thân' -> 'Bôi toàn thân'. ĐÁP ÁN SAU HIỆU ĐÍNH: Ở ý 2, Tổ đỉa (C) là chẩn đoán phân biệt KINH ĐIỂN nhất với ghẻ ở kẽ ngón tay, Viêm da cơ địa / Chàm (A, B) cũng là chẩn đoán phân biệt thường gặp của ghẻ chàm hóa; tuy nhiên theo bài giảng Da liễu ĐHYHN, 'Chàm da' và 'Viêm da cơ địa' về bản chất đều thuộc nhóm bệnh lý chàm (Eczema), trong đó đáp án của sinh viên ghi nhận là 1-B, 2-A (hoặc nếu câu hỏi gốc hỏi 'Chẩn đoán phân biệt với bệnh nào: A. Tổ đỉa...'), 3-A (hoặc 3-B: Permethrin 5% bôi toàn thân từ cổ trở xuống vào buổi tối trước khi đi ngủ, lưu thuốc 8–12 giờ hoặc 8–14 giờ rồi tắm rửa sạch và thay quần áo). Kết luận: Giữ nguyên 1-B, hiệu đính làm rõ ý 2 (phân biệt chính với Tổ đỉa, Sẩn ngứa, Viêm da cơ địa) và ý 3 (Bôi toàn thân buổi tối, để 8–12 giờ/8–14 giờ rồi tắm rửa thay quần áo - chọn A hoặc B tùy từ khóa nhấn mạnh 'buổi đêm' hay mốc '8-12h').",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng bé Hoàng (9 tuổi):\n1. Chẩn đoán và phân loại theo WHO là Phong thể ít vi khuẩn - PB (B): Bệnh nhân có dịch tễ tiếp xúc nguồn lây trong gia đình (ông nội mắc bệnh phong - thời gian ủ bệnh phong dài 2–5 năm phù hợp hơn nhiều so với bố mắc giang mai 4 tháng trước), lâm sàng có tam chứng chẩn đoán xác định bệnh phong (3 dát nhạt màu + giảm cảm giác vùng chi phối thần kinh trụ ngón 4, 5 bàn tay trái), số lượng tổn thương da = 3 (nằm trong khoảng 1–5), chỉ tổn thương 1 dây thần kinh (thần kinh trụ trái), và xét nghiệm rạch da BI = 0. Đủ cả 3 tiêu chuẩn của Phong thể ít vi khuẩn (PB).\n2. Phác đồ đa hóa trị liệu (MDT) của WHO cho Phong thể ít vi khuẩn (PB) (C): Phối hợp 2 thuốc gồm Rifampicin uống 1 lần/tháng (có kiểm soát tại cơ sở y tế) kết hợp với DDS (Dapsone) uống tự túc hàng ngày tại nhà. (Với trẻ em 9 tuổi hoặc < 10 tuổi, liều lượng được hiệu chỉnh theo tuổi/cân nặng: Rifampicin khoảng 300–450 mg/tháng, DDS khoảng 25–50 mg/ngày).\n3. Thời gian điều trị và theo dõi giám sát sau điều trị đối với thể PB (A): Thời gian uống thuốc phác đồ PB là 6 tháng (6 liều vỉ thuốc PB trong tối đa 9 tháng). Sau khi hoàn thành điều trị (RFT), bệnh nhân thể PB cần được theo dõi lâm sàng định kỳ trong 3 năm để phát hiện sớm tái phát hoặc phản ứng phong muộn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Phong thể nhiều vi khuẩn - MB) sai vì MB đòi hỏi >= 6 tổn thương da, hoặc >= 2 dây thần kinh, hoặc BI (+). C (Giang mai) sai vì giang mai không gây mất cảm giác khu trú theo dây thần kinh trụ và các dát nhạt màu mất cảm giác.\n- Ý 2: A sai vì thiếu Rifampicin (thuốc diệt khuẩn chủ lực trong mọi phác đồ điều trị phong) và dùng DDS 1 tháng/lần là sai nhịp liều. B sai vì DDS có thời gian bán thải ngắn hơn và tác dụng kìm khuẩn nên bắt buộc phải uống HÀNG NGÀY chứ không phải 1 tháng/lần.\n- Ý 3: B sai thời gian theo dõi (2 năm thay vì 3 năm). C sai cả hai thông số. D (Điều trị 12 tháng, theo dõi 5 năm) là thời gian điều trị và theo dõi chuẩn dành cho Phong thể NHIỀU vi khuẩn (MB), không phải thể PB.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nĐề gốc khuyết phương án D ở ý 1 và ý 2. HIỆU ĐÍNH: Bổ sung phương án D cho ý 1 (D. Nấm da / Lang ben) và phương án D cho ý 2 (D. Rifampicin 1 tháng 1 lần, DDS và Lamprene hàng ngày). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-B, 2-C, 3-A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Phân loại thể bệnh là Thể MB - Phong nhiều vi khuẩn (D): Bệnh nhân có các củ/u nhỏ (leproma/nodules) kích thước 2–3 cm kèm nhiều mảng dát thâm nhiễm ở đùi phải và lưng, có mất cảm giác và tê bì. Sự xuất hiện của u/củ phong và nhiều mảng thâm nhiễm chứng tỏ đáp ứng miễn dịch tế bào kém, trực khuẩn nhân lên nhiều (tương ứng thể BL hoặc LL theo Ridley-Jopling, hay thể B/L theo Madrid), thuộc nhóm Phong nhiều vi khuẩn (MB) theo WHO.\n2. Xét nghiệm cận lâm sàng cần chỉ định là Rạch da tìm trực khuẩn phong (A): Dùng phương pháp rạch da (Slit-skin smear) tại dái tai và bờ tổn thương, nhuộm Ziehl-Neelsen để tìm trực khuẩn kháng cồn kháng toan (M. leprae), tính chỉ số vi khuẩn (BI - Bacterial Index) và chỉ số hình thái (MI - Morphological Index).\n3. Thuốc điều trị đặc hiệu là bộ 3 thuốc Rifampicin + DDS (Dapsone) + Lamprene (Clofazimine) (A): Phác đồ chuẩn của WHO cho người lớn mắc phong thể MB gồm: Rifampicin 600 mg uống 1 lần/tháng (có giám sát) + Lamprene (Clofazimine) 300 mg uống 1 lần/tháng (có giám sát) và 50 mg uống hàng ngày + DDS (Dapsone) 100 mg uống hàng ngày, kéo dài trong 12 tháng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Thể T - Tuberculoid) sai vì thể T chỉ có 1 hoặc vài mảng đỏ/nhạt màu có bờ nổi cao rõ rệt, khô, mất cảm giác hoàn toàn, không có u phong nhiều ổ. B (Thể I - Indeterminate) sai vì thể I là giai đoạn đầu chỉ có dát đơn thuần (nhạt màu hoặc hồng nhạt), ranh giới chưa rõ, tuyệt đối chưa có u cục hay thâm nhiễm. C (Thể PB) sai vì có nhiều tổn thương thâm nhiễm và u cục.\n- Ý 2: B (Nuôi cấy làm kháng sinh đồ) sai tuyệt đối vì trực khuẩn phong (Mycobacterium leprae) KHÔNG THỂ nuôi cấy được trên bất kỳ môi trường nhân tạo nào (chỉ tiêm truyền thực nghiệm được trên gan bàn chân chuột nhắt trắng hoặc con tatu 9 khoang).\n- Ý 3: Phác đồ 2 thuốc (Rifampicin + DDS không có Lamprene) chỉ đúng khi điều trị phong thể ít vi khuẩn (PB).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nĐề gốc ghi tóm tắt các phương án ở ý 2 và ý 3. HIỆU ĐÍNH: Phục dựng đầy đủ các phương án: Ý 2 (A. Rạch da tìm trực khuẩn kháng cồn kháng toan / B. Nuôi cấy làm kháng sinh đồ / C. Công thức máu / D. Phản ứng huyết thanh); Ý 3 (A. Rifampicin, DDS, Lamprene / B. Rifampicin, DDS / C. Penicillin G / D. Doxycycline). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-D, 2-A, 3-A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Chẩn đoán xác định là Giang mai thời kỳ I (A): Nam thanh niên 18 tuổi có tiền sử quan hệ tình dục không an toàn với gái mại dâm cách 1 tháng (đúng bằng thời gian ủ bệnh trung bình 3–4 tuần của giang mai). Tổn thương sinh dục là vết trợt nông, nền đỏ sạch, sờ chắc (nền cứng), không đau, không có mủ — đây là hình ảnh chuẩn mực của Săng giang mai (Chancre).\n2. Xét nghiệm cận lâm sàng cần thiết tại chỗ là Soi tươi trên kính hiển vi nền đen hoặc Nhuộm đặc biệt tìm xoắn khuẩn (nhuộm thấm bạc Fontana-Tribondeau, nhuộm Giemsa) (D) kết hợp với phản ứng huyết thanh giang mai (RPR/VDRL và TPHA). Xoắn khuẩn giang mai (Treponema pallidum) rất mảnh (rộng chỉ 0,15 micromet) nên không bắt màu thuốc nhuộm Gram thông thường, phải soi tươi nền đen thấy xoắn khuẩn di động hình lò xo hoặc nhuộm thấm bạc Fontana-Tribondeau.\n3. Phác đồ điều trị ưu tiên hàng đầu cho Giang mai thời kỳ I (A): Benzathine penicillin G 2,4 triệu đơn vị (UI), tiêm bắp sâu liều duy nhất (chia làm 2 bên mông, mỗi bên 1,2 triệu UI). Penicillin G có tác dụng diệt xoắn khuẩn trong pha phân chia và cho đến nay T. pallidum vẫn chưa kháng Penicillin.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: B (Lậu) sai vì lậu ủ bệnh ngắn (2–5 ngày) và biểu hiện bằng viêm niệu đạo cấp đái buốt, đái mủ vàng xanh chứ không tạo vết trợt đáy cứng. C (Lao) và D (Phong) không lây truyền cấp tính qua đường tình dục với bệnh cảnh săng trợt sinh dục sau 1 tháng.\n- Ý 2: A (Nhuộm Gram) sai vì xoắn khuẩn giang mai không bắt màu Gram; nhuộm Gram chỉ đúng khi chẩn đoán Lậu cầu (song cầu Gram âm hình hạt cà phê nằm trong bạch cầu đa nhân trung tính) hoặc Hạ cam mềm (trực khuẩn Gram âm xếp thành chuỗi như đàn cá bơi). B (Tế bào học Tzanck) đúng khi chẩn đoán Herpes sinh dục. C (Sinh thiết) đúng khi chẩn đoán ung thư dương vật.\n- Ý 3: B (Cefixime) là thuốc điều trị Lậu cầu. C (Doxycycline 100 mg x 2 lần/ngày x 14 ngày) chỉ là thuốc thay thế hàng 2 khi bệnh nhân dị ứng với Penicillin.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PHTH):\nĐề gốc có một số lỗi diễn đạt ở ý 2 và ý 3: Ý 2 ghi 'A. Tìm gram... D. Nhuộm' (thực chất là Nhuộm thấm bạc Fontana-Tribondeau hoặc Soi tươi dưới kính hiển vi nền đen tìm xoắn khuẩn); Ý 3 ghi 'Penicillin 2.4 triệu tế bào' (đơn vị đúng là '2,4 triệu đơn vị quốc tế - UI', thuốc chuẩn là Benzathine penicillin G) và khuyết phương án D. HIỆU ĐÍNH: Sửa ý 2 phương án D thành 'Soi kính hiển vi nền đen / Nhuộm thấm bạc Fontana-Tribondeau'; sửa ý 3 phương án A thành 'Benzathine penicillin G 2,4 triệu UI tiêm bắp sâu liều duy nhất' và bổ sung D (Azithromycin). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-A, 2-D, 3-A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Cận lâm sàng đầu tay cần làm ngay là Nhuộm Gram dịch mủ niệu đạo (B): Ở nam giới có hội chứng viêm niệu đạo cấp (đái buốt, đái rắt, chảy mủ niệu đạo tự nhiên hoặc khi vuốt dọc niệu đạo), nhuộm Gram dịch mủ lấy tại miệng sáo có độ nhạy > 95% và độ đặc hiệu > 98%. Hình ảnh điển hình là song cầu khuẩn bắt màu Gram âm (-), hình hạt cà phê xếp từng đôi mặt lõm quay vào nhau, nằm BÊN TRONG tế bào bạch cầu đa nhân trung tính thoái hóa.\n2. Chẩn đoán xác định là Bệnh Lậu cấp (A): Thời gian ủ bệnh ngắn điển hình (3–5 ngày sau quan hệ tình dục không an toàn, ở đây là 2 ngày sau phơi nhiễm bắt đầu có triệu chứng và ngày thứ 5 đi khám), triệu chứng đái rắt, đái mủ, miệng sáo sưng đỏ chảy mủ vàng đặc.\n3. Phác đồ điều trị chuẩn ở tuyến cơ sở (B hoặc A): Theo nguyên tắc điều trị bệnh lậu không biến chứng của Bộ Y tế và WHO, luôn phải điều trị kép bao phủ cả Lậu cầu (Neisseria gonorrhoeae) và Chlamydia trachomatis đồng nhiễm:\n- Thuốc diệt Lậu cầu: Cefixime 400 mg uống liều duy nhất (thuận tiện dùng đường uống tại tuyến cơ sở) hoặc Ceftriaxone 250 mg (hoặc 500 mg) tiêm bắp sâu liều duy nhất.\n- Thuốc diệt Chlamydia phối hợp: Azithromycin 1g uống liều duy nhất (giúp điều trị 1 liều duy nhất có kiểm soát - DOT cho cả 2 bệnh và có tác dụng hiệp đồng trên lậu cầu) hoặc Doxycycline 100 mg uống 2 lần/ngày trong 7 ngày.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (RPR, TPHA) sai vì đây là xét nghiệm huyết thanh chẩn đoán Giang mai. C (Nuôi cấy mủ niệu đạo) tuy là tiêu chuẩn vàng nhưng mất 24–48 giờ và đòi hỏi môi trường chọn lọc Thayer-Martin có khí trường 5–10% CO2, không phải xét nghiệm nhanh đầu tay tại phòng khám khi đã có nhuộm Gram ở nam giới (nuôi cấy chỉ bắt buộc làm đầu tay ở nữ giới hoặc khi nghi ngờ kháng thuốc). D (Tổng phân tích nước tiểu) chỉ cho biết có bạch cầu niệu chứ không định danh được tác nhân.\n- Ý 2: B (Giang mai) sai vì không có săng trợt và thời gian ủ bệnh quá ngắn. C (Chlamydia đơn thuần) và D (Trùng roi) thường ủ bệnh lâu hơn (1–3 tuần), triệu chứng đái buốt nhẹ và dịch niệu đạo chỉ trong hoặc nhầy mủ ít vào buổi sáng chứ không đái mủ rầm rộ sau 2–5 ngày như lậu.\n- Ý 3: D sai vì Tetracycline đã bị kháng thuốc cao và không còn nằm trong phác đồ khuyến cáo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nCâu hỏi đầy đủ, rõ ràng, phản ánh đúng phác đồ lậu không biến chứng trong bài giảng ĐHYHN. Lưu ý học thuật ở ý 3: Phác đồ điều trị Lậu sinh dục - tiết niệu chưa biến chứng kết hợp điều trị Chlamydia hiện nay ưu tiên Ceftriaxone 250mg–500mg tiêm bắp liều duy nhất HOẶC Cefixime 400mg uống liều duy nhất, phối hợp với Azithromycin 1g uống liều duy nhất (hoặc Doxycycline 100mg x 2 lần/ngày x 7 ngày). Trong đề thi CSSKBĐ ĐHYHN, cả A (Ceftriaxone + Azithromycin) và B (Cefixime + Azithromycin) đều là phác đồ đúng theo Hướng dẫn Bộ Y tế (tuyến cơ sở ưu tiên đường uống Cefixime 400mg + Azithromycin 1g liều duy nhất dễ tuân thủ, còn phác đồ ưu tiên số 1 về hiệu lực vi sinh là Ceftriaxone tiêm bắp + Azithromycin). Giữ nguyên đáp án BAB và giải thích rõ cả A và B ở ý 3.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Thái độ xử trí tại Trạm Y tế xã là Chuyển ngay đến cơ sở y tế chuyên khoa Tai Mũi Họng (B): Bệnh nhân sau ăn cá xuất hiện nuốt đau, nuốt vướng tăng dần đến mức hoàn toàn không ăn uống được nữa. Tại tuyến xã không có trang thiết bị chuyên khoa (đèn Clar, ống nội soi tai mũi họng/thực quản, kẹp gắp chuyên dụng) và không kiểm soát được nguy cơ dị vật rơi xuống đường thở hoặc đã có mảnh xương thứ hai mắc ở miệng thực quản. Do đó, thái độ xử trí chuẩn mực trong chương trình CSSKBĐ tuyến xã là hướng dẫn bệnh nhân nhịn ăn uống, không nuốt thêm cơm/chuối và chuyển ngay lên tuyến có chuyên khoa Tai Mũi Họng để soi kiểm tra và gắp dị vật an toàn.\n2. Nội dung tuyên truyền phòng tránh dị vật đường ăn, TRỪ 'Không ăn cá' (A): Giáo dục sức khỏe cộng đồng phòng ngừa hóc xương/dị vật thực quản bao gồm: chế biến thức ăn cẩn thận, gỡ kỹ xương cá cho trẻ nhỏ và người già, không chặt thịt gà/thịt vịt/sườn lẫn cả xương vụn (vì tạo các mảnh xương sắc nhọn dễ hóc), tập trung khi ăn (không cười đùa, nói chuyện, uống rượu bia quá chén khi ăn), và khi bị hóc phải đến ngay cơ sở y tế chứ tuyệt đối không chữa mẹo (không nuốt cơm nắm, nuốt vỏ cam, vuốt cổ bằng đũa cả...). Khuyên người dân 'Không ăn cá' là phi thực tế và sai nguyên tắc dinh dưỡng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Gắp dị vật ngay tại trạm y tế xã) sai vì trạm y tế xã thiếu dụng cụ chuyên khoa, gắp bằng kẹp thường qua đè lưỡi dễ làm gãy xương cá, đẩy dị vật sâu hơn xuống hạ họng - thanh quản hoặc bỏ sót dị vật thực quản cổ (chỉ đúng khi ở phòng khám chuyên khoa Tai Mũi Họng có đèn Clar/nội soi đối với xương dăm nhỏ cắm nông ở amidan). C (Kháng sinh) và D (Theo dõi tại trạm y tế xã 1 đêm) sai nghiêm trọng vì trì hoãn lấy dị vật sẽ làm mảnh xương xuyên thủng thành thực quản gây viêm tấy/áp xe quanh thực quản hoặc trung thất cực kỳ nguy hiểm.\n- Ý 2: B, C, D đều là các lời khuyên dự phòng ĐÚNG trong bài giảng Dị vật thực quản.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐề gốc ở câu dẫn ghi: 'Bác sĩ khám họng bằng đè lưỡi phát hiện có mảnh gì đấy vào amidan trái' nhưng đáp án ý 1 lại chọn B ('Chuyển ngay đến cơ sở y tế chuyên khoa tai mũi họng'). HIỆU ĐÍNH & PHÂN TÍCH SƯ PHẠM: Trong bài giảng 'Dị vật thực quản và hóc xương' của Bộ môn Tai Mũi Họng ĐHYHN dành cho tuyến cơ sở (Trạm Y tế xã), nếu dị vật là mảnh xương cá nhỏ cắm nông ở cực trên Amidan nhìn rõ khi đè lưỡi và có đủ dụng cụ gắp an toàn thì bác sĩ chuyên khoa có thể gắp; TUY NHIÊN ở bệnh nhân này: (1) triệu chứng là 'nuốt đau, nuốt vướng sau ăn cá, sau đấy KHÔNG ĂN ĐƯỢC NỮA' (dấu hiệu nghi ngờ có dị vật thực quản phối hợp hoặc dị vật lớn/sâu vùng hạ họng - thực quản), và (2) nguyên tắc xử trí dị vật đường ăn tại Trạm Y tế xã theo giáo trình CSSKBĐ là KHÔNG tự ý móc họng hoặc gắp mò khi không đủ phương tiện nội soi/đèn Clar chuyên khoa, mà phải CHUYỂN NGAY ĐẾN CƠ SỞ Y TẾ CHUYÊN KHOA TAI MŨI HỌNG (B). ĐÁP ÁN GIỮ NGUYÊN LÀ 1-B, 2-A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Thông tin quan trọng nhất cần khai thác trước tiên khi hỏi bệnh là Vị trí đau (và tính chất nuốt đau) (D): Ở bệnh nhân nghi ngờ dị vật đường ăn sau uống bia ăn thịt gà, việc hỏi chính xác vị trí đau chói khi nuốt (vùng cổ cao trên sụn giáp, vùng cổ thấp ngang sụn nhẫn, hay đau sau xương ức lan ra lưng) giúp định khu sơ bộ dị vật nằm ở họng (amidan, đáy lưỡi), thực quản cổ hay thực quản ngực, đồng thời đánh giá nguy cơ biến chứng.\n2. Chẩn đoán xác định là Dị vật thực quản cổ - giai đoạn đầu/chưa áp xe hóa hoàn toàn (B): Bệnh nhân đến sớm (sau 4 giờ), triệu chứng thực thể có máng cảnh hơi sưng nề nhưng dấu hiệu lọc cọc thanh quản - cột sống vẫn CÒN, cổ vẫn quay được; phim X-quang cổ nghiêng tư thế chụp phần mềm (tia mềm) thấy hình ảnh mảnh xương gà cản quang nằm ngang mức đốt sống cổ C5–C6 (ngay dưới miệng thực quản C6, thuộc đoạn thực quản cổ) phía sau khí quản kèm dày nhẹ khoảng phần mềm trước cột sống cổ.\n3. Thái độ xử trí tại Trạm Y tế xã là Chuyển ngay đến cơ sở y tế chuyên khoa Tai Mũi Họng (A): Dị vật xương gà ở thực quản cổ rất sắc nhọn, có nguy cơ cao đâm thủng thực quản gây viêm tấy/áp xe quanh thực quản cổ, áp xe trung thất hoặc thủng mạch máu lớn (động mạch cảnh). Tuyến xã bắt buộc phải chuyển tuyến khẩn cấp lên bệnh viện có chuyên khoa Tai Mũi Họng để soi thực quản ống cứng/ống mềm gắp dị vật và điều trị nội khoa phối hợp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Ăn phần nào thịt gà), B (Mức độ đau), C (Lượng bia uống) chỉ là các thông tin bổ trợ; xác định vị trí nuốt đau mới là triệu chứng cơ năng định khu quan trọng nhất.\n- Ý 2: A (Dị vật đường thở) sai vì bệnh nhân không có hội chứng xâm nhập hay khó thở thanh quản, và trên X-quang cổ nghiêng dị vật nằm ở khoang trước cột sống (thực quản) tức là PHÍA SAU ống sáng khí quản. C (Dị vật thực quản ngực) sai vì mức đốt sống C5–C6 thuộc đoạn thực quản cổ (thực quản ngực tính từ đốt sống ngực D1–D2 trở xuống).\n- Ý 3: B (Kháng sinh), C (Giảm đau), D (Theo dõi ở tuyến xã) đều sai vì dùng thuốc giảm đau/kháng sinh tại xã sẽ làm lu mờ triệu chứng (giai đoạn 'lặng triệu chứng' giả tạo) khiến bệnh nhân đến viện muộn ở giai đoạn áp xe quanh thực quản hoặc viêm trung thất tử vong cao.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐề gốc khuyết phương án D ở ý 2. HIỆU ĐÍNH: Bổ sung phương án D cho ý 2 (D. Áp xe thành sau họng). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-D, 2-B, 3-A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Việc cần làm trước tiên khi thăm khám lâm sàng là Nghe phổi / Khám phổi (A): Bệnh nhi có Hội chứng xâm nhập cực kỳ điển hình (đang ăn đột ngột ho sặc sụa, tím tái, vã mồ hôi 5 phút) — đây là dấu hiệu vàng (gặp ở >90% trường hợp) để hướng tới Dị vật đường thở. Hiện tại trẻ tỉnh, SpO2 94%, thở rít; thao tác khám lâm sàng đầu tiên và an toàn nhất là nghe phổi và khám hô hấp để định khu vị trí dị vật (ở thanh quản, khí quản hay phế quản gốc) và đánh giá mức độ suy hô hấp. Tuyệt đối tránh đè lưỡi khám họng thô bạo vì kích thích phản xạ co thắt thanh quản hoặc làm dị vật di chuyển gây ngạt thở tối cấp.\n2. Khi nghe phổi trong dị vật đường thở có thể phát hiện các dấu hiệu, TRỪ 'Phổi tăng thông khí' (A): Dị vật đường thở làm cản trở luồng khí lưu thông vào phế nang nên rì rào phế nang chỉ có thể bình thường (nếu dị vật nhỏ chưa gây tắc) hoặc GIẢM / MẤT (khi dị vật gây tắc nghẽn phế quản dẫn đến xẹp phổi hoặc khí phế thũng tắc nghẽn kiểu van một chiều làm ứ khí chứ không phải tăng thông khí phế nang), kèm theo tiếng thở rít thì hít vào (tắc nghẽn ngoài lồng ngực: thanh quản, khí quản cổ) hoặc tiếng rít/khò khè thì thở ra (tắc nghẽn trong lồng ngực: khí quản đoạn ngực, phế quản gốc).\n3. Hình ảnh X-quang ngực thẳng có thể gặp là Cả ba đáp án trên (D): Khi dị vật nằm ở phế quản gốc phải (phế quản gốc phải to hơn, ngắn hơn và dốc hơn phế quản gốc trái nên 70–80% dị vật phế quản rơi vào bên phải), phim X-quang ngực thẳng có thể thấy: (a) Hình ảnh xẹp phổi phải (nếu dị vật làm tắc hoàn toàn lòng phế quản) hoặc ứ khí phổi phải (nếu tắc kiểu van một chiều); (b) Hình ảnh dị vật cản quang ở phế quản gốc phải (nếu dị vật là xương, kim loại, mảnh nhựa cản quang); hoặc (c) Hình ảnh X-quang ngực thẳng hoàn toàn bình thường (nếu dị vật là chất hữu cơ/hạt thực vật không cản quang và mới mắc chưa kịp gây xẹp phổi hay ứ khí rõ trên phim).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: B/D (Khám họng đè lưỡi / Đè họng amidan) sai và chống chỉ định tương đối ở trẻ đang thở rít do dị vật đường thở vì kích thích họng dễ gây phản xạ co thắt thanh quản đột ngột làm ngừng thở. C/D (Chụp XQ ngực, CTM) là cận lâm sàng thực hiện sau khi đã khám đánh giá hô hấp - tuần hoàn.\n- Ý 2: B (Giảm thông khí / giảm rì rào phế nang), C (Thở rít thì hít vào - điển hình của dị vật thanh-khí quản), D (Thở rít/ran rít thì thở ra - gặp trong dị vật khí-phế quản đoạn trong lồng ngực) đều là các dấu hiệu thực thể ĐÚNG có thể nghe thấy.\n- Ý 3: Chọn riêng lẻ A, B hoặc C đều thiếu vì tùy bản chất cản quang của dị vật và mức độ bít tắc lòng phế quản mà cả 3 hình ảnh này đều có thể xuất hiện trên thực tế lâm sàng.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Nghe phổi trong dị vật đường thở sau ăn cháo chim có thể thấy các dấu hiệu, TRỪ 'Rì rào phế nang tăng' (B): Mảnh xương chim mắc vào đường thở gây bít tắc một phần hoặc hoàn toàn lòng khí - phế quản làm giảm lưu lượng khí ra vào phế nang, do đó khi nghe phổi sẽ thấy rì rào phế nang giảm hoặc mất ở bên phổi bị tắc, kèm theo tiếng thở rít khi hít vào (do hẹp thanh - khí quản) hoặc tiếng rít khi thở ra (do hẹp phế quản trong lồng ngực). Không bao giờ có hiện tượng 'rì rào phế nang tăng' tại vùng phổi có dị vật.\n2. Hình ảnh X-quang ngực thẳng có thể thấy là '1 trong 3 hình ảnh trên' (D): Dù lâm sàng đã nghe thấy rì rào phế nang giảm và thở rít, trên phim X-quang ngực thẳng vẫn có thể bắt gặp 1 trong 3 khả năng: (A) Hình ảnh xẹp phổi (mờ đồng đều một thùy/một bên phổi, kéo lệch khí quản và trung thất về bên bệnh, khoang liên sườn hẹp); (B) Hình ảnh X-quang bình thường (nếu mảnh xương chim rất mảnh hoặc sụn không cản quang và mức độ tắc nghẽn mới chỉ làm giảm thông khí trên nghe phổi chứ chưa gây xẹp phổi/ứ khí đủ lớn trên X-quang); hoặc (C) Nhìn thấy trực tiếp hình ảnh dị vật cản quang.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Rì rào phế nang giảm), C (Nghe tiếng rít khi hít vào), D (Nghe tiếng rít khi thở ra) đều là các triệu chứng thực thể ĐÚNG của dị vật đường thở.\n- Ý 2: Chọn đơn lẻ A, B hoặc C đều sai vì bỏ sót các hình thái X-quang khác nhau tùy thuộc vào độ cản quang của mảnh xương chim và thời gian mắc dị vật.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PHTH):\nCâu hỏi tương tự câu 106 (ý 2 và ý 3), đầy đủ và rõ nghĩa. KHÔNG CẦN SỬA ĐỀ. ĐÁP ÁN GIỮ NGUYÊN LÀ 1-B, 2-D.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. Chẩn đoán hướng đến đầu tiên là Dị vật đường thở (A): Trẻ nhỏ đang chơi đồ chơi đột ngột xuất hiện cơn ho sặc sụa 3–5 phút, tím tái, sau đó thở rít — đây là Hội chứng xâm nhập điển hình nhất của dị vật đường thở ở trẻ em.\n2. Cận lâm sàng cần làm tiếp theo là Chụp X-quang ngực thẳng (và cổ nghiêng) (A): Giúp đánh giá vị trí dị vật (nếu cản quang) hoặc các dấu hiệu gián tiếp trên nhu mô phổi và trung thất (xẹp phổi, khí phế thũng khu trú, lắc lư trung thất Holzknecht-Jakob).\n3. Khi X-quang ngực thẳng không có gì bất thường, thái độ xử trí đúng nhất là Nhập viện soi khí - phế quản (C): Theo nguyên tắc kinh điển của Tai Mũi Họng: 'Hình ảnh X-quang ngực bình thường KHÔNG loại trừ được dị vật đường thở' (vì đa số dị vật đồ chơi bằng nhựa hoặc hạt thực vật ở trẻ em là dị vật KHÔNG cản quang và ở giai đoạn sớm chưa gây xẹp phổi). Khi đã có Hội chứng xâm nhập rõ ràng kèm thở rít trên lâm sàng, bắt buộc phải cho trẻ nhập viện và chỉ định nội soi thanh - khí - phế quản vừa để chẩn đoán xác định vừa để gắp dị vật ra khỏi đường thở.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: B (Dị vật thực quản) sai vì dị vật thực quản biểu hiện chính bằng nuốt đau, nuốt vướng, tăng tiết nước bọt chứ không khởi phát bằng hội chứng xâm nhập (ho sặc sụa, tím tái, thở rít) trừ khi dị vật thực quản quá to chèn ép khí quản từ phía sau.\n- Ý 2: B (Công thức máu) sai vì xét nghiệm máu không giúp xác định hay định khu dị vật đường thở ở giai đoạn cấp (chỉ tăng bạch cầu khi đã biến chứng viêm phổi bội nhiễm muộn sau vài ngày).\n- Ý 3: A (Cho về nhà) sai nghiêm trọng vì dị vật còn trong đường thở có thể di chuyển lên thanh môn gây ngạt thở đột ngột tử vong ngoài viện. B (Chỉ theo dõi tiếp ở viện mà không soi phế quản) sai vì trì hoãn lấy dị vật sẽ dẫn đến phù nề, viêm phổi, áp xe phổi hoặc ngạt thở cấp khi dị vật đổi tư thế.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - đợt 1):\nĐề gốc thiếu các phương án C, D ở ý 1, 2 và D ở ý 3. HIỆU ĐÍNH: Bổ sung đầy đủ các phương án: Ý 1 (C. Viêm thanh quản cấp / D. Cơn hen phế quản cấp); Ý 2 (C. Cho thuốc kháng sinh về nhà / D. Chụp CT sọ não); Ý 3 (D. Kê đơn thuốc giãn phế quản). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-A, 2-A, 3-C.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện ca lâm sàng:\n1. Chẩn đoán xác định là Viêm lợi mạn tính vùng răng 1.1, 2.1 (A): Bệnh nhân có đầy đủ 3 triệu chứng đặc hiệu của viêm lợi (lợi sưng nề đổi màu + mất độ săn chắc + chảy máu khi đánh răng và khi thăm khám), có yếu tố căn nguyên là mảng bám và cao răng độ 2 kèm yếu tố thuận lợi tại chỗ là bờ chụp răng sứ 1.1, 2.1 (làm lưu giữ mảng bám). Điểm quyết định để chẩn đoán là Viêm lợi mạn tính chứ chưa phải Viêm quanh răng là: Độ sâu thăm dò rãnh lợi = 2,5 mm (vẫn nằm trong giới hạn rãnh lợi sinh lý <= 3 mm, chưa hình thành túi nha chu thực sự).\n2 & 3. Cận lâm sàng cần làm là Chụp X-quang (C), cụ thể là X-quang cận chóp (Periapical radiograph - A): Nhằm mục đích: (a) Đánh giá đỉnh mào xương ổ răng và lá cứng xem đã có tiêu xương ổ răng hay chưa để phân biệt chắc chắn giữa Viêm lợi và Viêm quanh răng; (b) Kiểm tra độ khít sát của đường hoàn tất chụp răng sứ 1.1, 2.1 ở vùng cổ răng cũng như tình trạng tủy/cuống răng 1.1, 2.1 có tiền sử chấn thương gãy thân răng.\n4. Hướng điều trị chuẩn cho Viêm lợi mạn tính (A = a + c): Bao gồm Lấy cao răng và làm nhẵn bề mặt răng (a) để loại bỏ mảng bám vi khuẩn và cao răng, kết hợp với Hướng dẫn/tư vấn vệ sinh răng miệng đúng cách (c) (và chỉnh sửa lại bờ chụp sứ nếu bị hở/thừa đường hoàn tất).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: B (Viêm quanh răng 1.1, 2.1) sai vì độ sâu rãnh lợi mới 2,5 mm (chưa có túi nha chu > 3 mm và chưa có tiêu xương ổ răng). C (Viêm tủy) và D (Sâu răng) sai vì triệu chứng khu trú ở mô lợi.\n- Ý 2 & 3: Xét nghiệm máu, hóa sinh, nước tiểu không cần thiết trong viêm lợi mạn tính thông thường do mảng bám và chụp sứ; các phim X-quang xuyên sọ (B), mặt thẳng (D) không khảo sát được chi tiết cấu trúc xương ổ răng và cổ răng 1.1, 2.1 như phim X-quang cận chóp (A).\n- Ý 4: Ý (b) 'Điều trị tủy' sai vì bệnh nhân bị viêm lợi chứ không phải viêm tủy cấp hay hoại tử tủy; ý (d) 'Phẫu thuật lật vạt lợi điều trị túi' sai vì bệnh nhân chỉ bị viêm lợi (độ sâu rãnh lợi 2,5 mm), chỉ định phẫu thuật lật vạt nha chu chỉ đặt ra trong Viêm quanh răng có túi nha chu sâu (>= 5–6 mm) không đáp ứng với điều trị không phẫu thuật.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích 2 câu hỏi:\n1. Dấu hiệu của cơn hen phế quản mức độ NẶNG là **Mạch đảo > 25 mmHg** (C): Theo bảng phân loại mức độ nặng cơn hen phế quản cấp của GINA và Bộ Y tế:\n- Cơn hen nhẹ - trung bình: Nói được từng câu hoặc cụm từ, thích ngồi hơn nằm, không kích thích, tần số thở tăng nhưng <= 30 lần/phút, mạch 100–120 chu kỳ/phút, mạch đảo không có hoặc < 10–25 mmHg, SpO2 90–95%, PEF > 50%.\n- Cơn hen NẶNG: Nói từng từ rời rạc, ngồi cúi người ra trước chống tay, kích thích vật vã, tần số thở > 30 lần/phút, co kéo cơ hô hấp phụ rõ, mạch nhanh > 120 chu kỳ/phút, **MẠCH ĐẢO (Pulsus paradoxus) > 25 mmHg** ở người lớn (20–40 mmHg ở trẻ em), SpO2 < 90% (khí trời), PEF <= 50%.\n2. Khi bệnh nhân hen phế quản đã được quản lý tốt (kiểm soát tốt triệu chứng và chức năng hô hấp ổn định ít nhất 3 tháng và nguy cơ đợt cấp thấp), hướng xử trí tiếp theo theo chu trình quản lý hen của GINA là **Duy trì điều trị và xem xét hạ bậc (Step-down)** (A) để tìm liều thuốc duy trì tối thiểu có hiệu quả giúp kiểm soát tốt cả triệu chứng lẫn nguy cơ đợt cấp và giảm thiểu tác dụng phụ của thuốc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1: A (Nói câu ngắn/cụm từ), B (Mạch 110 lần/phút, tức nằm trong khoảng 100–120 lần/phút), và D (SpO2 91–95% hoặc nhịp thở 22 lần/phút <= 30 lần/phút) đều là các chỉ số của cơn hen phế quản mức độ NHẸ - TRUNG BÌNH chứ chưa đạt ngưỡng cơn hen NẶNG.\n- Ý 2: B (Chỉ duy trì bậc vĩnh viễn không bao giờ đánh giá hạ bậc) chưa tối ưu theo khuyến cáo GINA khi bệnh nhân đã kiểm soát tốt bền vững > 3 tháng; C (Xem xét tăng bậc - Step-up) chỉ đúng khi bệnh nhân kiểm soát hen KÉM hoặc một phần sau khi đã kiểm tra kỹ kỹ thuật hít thuốc và sự tuân thủ điều trị.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - đợt 1):\nĐề gốc thiếu phương án D ở ý 2. HIỆU ĐÍNH: Bổ sung phương án D cho ý 2 (D. Ngừng hoàn toàn thuốc điều trị duy trì ngay lập tức). ĐÁP ÁN SAU HIỆU ĐÍNH: VẪN GIỮ NGUYÊN LÀ 1-C, 2-A."
-  ],
+  "_sharedExps": [],
   "_sharedTraps": [
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 106 (K117 - đợt 1)]: Ở ý 3 đề gốc ghi: 'BN còn thở rít thì thở ra, nghe phổi thấy giảm rì rào phế nang phổi phải... Hình ảnh XQ ngực nào có thể xuất hiện?'. Lưu ý về thuật ngữ lâm sàng: tiếng rít thanh-khí quản điển hình là thì hít vào, còn khi dị vật xuống phế quản gốc phải gây tắc phế quản không hoàn toàn/hoàn toàn thì có thể nghe thấy tiếng rít khu trú/khò khè thì thở ra và giảm rì rào phế nang bên phải. KHÔNG CẦN SỬA ĐÁP ÁN. ĐÁP ÁN GIỮ NGUYÊN LÀ 1-A, 2-A, 3-D.",
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 136 (K117 - PHTH)]: Phân tích ca lâm sàng câu 136: Đề gốc ghi 'Lợi mất săn chắc, không bám dính (ý nói lợi tự do tách khỏi bề mặt răng, chưa mất bám dính nha chu thực sự hoặc là túi lợi giả do lợi sưng nề), độ sâu rãnh lợi 2,5 mm'. Lưu ý cực kỳ quan trọng: Bình thường độ sâu rãnh lợi sinh lý là từ 1 – 3 mm; ở bệnh nhân này độ sâu thăm dò (PD) là 2,5 mm (<= 3 mm, tức là CHƯA có túi nha chu bệnh lý và chưa mất bám dính lâm sàng!). Do đó chẩn đoán xác định chắc chắn là VIÊM LỢI MẠN TÍNH răng 1.1, 2.1 (chứ chưa phải Viêm quanh răng!). KHÔNG CẦN SỬA ĐÁP ÁN. ĐÁP ÁN GIỮ NGUYÊN LÀ 1-A, 2-C (hoặc B ở đề biến thể), 3-A, 4-A (a+c)."
@@ -3544,7 +3525,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r89": {
       "id": "case_s311_csskbd_r89",
       "title": "Case lâm sàng Câu 86 (K118 - đợt 1): Da liễu - Lec 5: Bệnh da nhiễm khuẩn",
-      "vignette": "Bé lan đi khám mụn nước, ngứa các kẽ ngón tay, ngứa tăng về đêm",
+      "vignette": "Bé Lan đi khám vì nổi mụn nước, ngứa các kẽ ngón tay, ngứa tăng nhiều về đêm.",
       "qIds": [
         "q_89",
         "q_90",
@@ -3554,7 +3535,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r95": {
       "id": "case_s311_csskbd_r95",
       "title": "Case lâm sàng Câu 92 (K117 - PHTH): Da liễu - Lec 6: Bệnh Phong",
-      "vignette": "Bé hoàng 9 tuổi đi khám vì giảm cảm giác ngón 4,5 gan bàn tay trái, có các vết nhạt màu… gia đình có ông nội đang điều trị phong, bố mắc giang mai cách đây 4 tháng đang điều trị. Qua thăm khám thấy có 3 vết dát toàn thân, giảm cảm giác ngón 4,5 gan bàn tay trái. Các chỉ số khác bình thường . Soi không thấy trực khuẩn phong, BI = 0.",
+      "vignette": "Bé Hoàng 9 tuổi đi khám vì giảm cảm giác ngón 4, 5 gan bàn tay trái, có các vết nhạt màu. Gia đình có ông nội đang điều trị phong, bố mắc giang mai cách đây 4 tháng đang điều trị. Qua thăm khám thấy có 3 vết dát nhạt màu toàn thân, giảm cảm giác ngón 4, 5 gan bàn tay trái. Các chỉ số khác bình thường. Soi rạch da không thấy trực khuẩn phong, BI = 0.",
       "qIds": [
         "q_97",
         "q_98",
@@ -3564,7 +3545,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r96": {
       "id": "case_s311_csskbd_r96",
       "title": "Case lâm sàng Câu 93 (K118 - PHTH): Da liễu - Lec 6: Bệnh Phong",
-      "vignette": "Nam trẻ tuổi, u nhỏ 2-3 cm, mảng dát thâm nhiều nhiều ở vùng đùi phải và lưng, mất cảm giảm và tê bì vùng tổn thương",
+      "vignette": "Nam trẻ tuổi có các u nhỏ 2–3 cm, nhiều mảng dát thâm nhiễm ở vùng đùi phải và lưng, mất cảm giác và tê bì vùng tổn thương.",
       "qIds": [
         "q_100",
         "q_101",
@@ -3594,7 +3575,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r107": {
       "id": "case_s311_csskbd_r107",
       "title": "Case lâm sàng Câu 104 (K117 - đợt 1): Tai Mũi Họng - Lec 8: Dị vật thực quản",
-      "vignette": "Bệnh nhân nữ đến khám tại trạm y tế xã vì nuốt đau nuốt vướng sau ăn cá, sau đấy thì không ăn được nữa. Bác sĩ khám họng bằng đè lưỡi phát hiện có mảnh gì đấy vào amidan trái.",
+      "vignette": "Bệnh nhân nữ đến khám tại trạm y tế xã vì nuốt đau, nuốt vướng sau ăn cá, sau đó không ăn uống được nữa. Bác sĩ khám họng bằng đè lưỡi phát hiện có mảnh xương cá cắm vào amidan trái.",
       "qIds": [
         "q_117",
         "q_118"
@@ -3613,7 +3594,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r109": {
       "id": "case_s311_csskbd_r109",
       "title": "Case lâm sàng Câu 106 (K117 - đợt 1): Tai Mũi Họng - Lec 9: Dị vật đường thở",
-      "vignette": "Bé trai x tuổi được mẹ đưa vào viện, trước đó mấy tiếng đang ăn cơm gì gì á thì đột ngột xuất hiện ho sặc sụa, tím tái, vã mồ hôi khoảng 5 phút, sau đó thì trở lại bình thường. Từ đó bệnh nhân thở rít liên tục, hiện tại nhịp thở 24l/p, SpO2 94%",
+      "vignette": "Bé trai được mẹ đưa vào viện; trước đó mấy tiếng đang ăn cơm đột ngột xuất hiện ho sặc sụa, tím tái, vã mồ hôi khoảng 5 phút rồi trở lại bình thường. Từ đó trẻ thở rít liên tục, hiện tại nhịp thở 24 lần/phút, SpO2 94%.",
       "qIds": [
         "q_122",
         "q_123",
@@ -3643,7 +3624,7 @@ COURSE_BANKS_DATA['s311_csskbd'] = {
     "case_s311_csskbd_r139": {
       "id": "case_s311_csskbd_r139",
       "title": "Case lâm sàng Câu 136 (K117 - PHTH): Răng hàm mặt - Lec 17: Viêm quanh răng",
-      "vignette": "Bệnh nhân nam, 41 tuổi, đã từng bọc răng sức do ngã ngang thân răng, đến khám vì đánh răng chảy máu nhiều ở hàm trên. Thăm khám thấy:\n- Lợi sưng nề, bọc sứ răng 1.1, 2.1 do gãy thân răng trước đây vì tai nạn\n- Cao răng độ 2 (có đề ghi độ 1)\n- Lợi mất săn chắc, không bám dính, chảy máu khi thăm khám\n- Độ sâu gì đó 2.5mm",
+      "vignette": "Bệnh nhân nam, 41 tuổi, đã từng bọc răng sứ do ngã gãy ngang thân răng, đến khám vì đánh răng chảy máu nhiều ở hàm trên. Thăm khám thấy:\n- Lợi sưng nề, bọc sứ răng 1.1, 2.1 do gãy thân răng trước đây vì tai nạn\n- Cao răng độ 2\n- Lợi mất săn chắc, chảy máu khi thăm khám\n- Độ sâu thăm dò rãnh lợi 2,5 mm",
       "qIds": [
         "q_158",
         "q_159",

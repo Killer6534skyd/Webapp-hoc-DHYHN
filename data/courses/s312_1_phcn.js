@@ -59,7 +59,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Bệnh lý (Disease) → Tàn tật (Handicap) → Khiếm khuyết (Impairment)"
       ],
       "correct_idx": 0,
-      "ans": "Tổng quan hệ thống trọng tâm ôn tập học phần S3.12.1 Phục hồi chức năng (Đại học Y Hà Nội): (1) Khái niệm ICIDH/ICF (Khiếm khuyết - Giảm chức năng - Tàn tật); (2) Các phương pháp Vật lý trị liệu (Nhiệt nóng, Nhiệt lạnh, Điện xung, Siêu âm, Sóng ngắn, Kéo giãn cột sống) & Dụng cụ PHCN (Chỉnh hình, Trợ giúp, Thay thế); (3) Vận động trị liệu (theo bậc cơ lực MMT 0-5) & Hoạt động trị liệu; (4) PHCN Đau thắt lưng & Thoát vị đĩa đệm; (5) Âm ngữ trị liệu (nghe kém, nói lắp, nói ngọng, rối loạn giọng, rối loạn nuốt); (6) PHCN Nhi khoa (Bại não, Tự kỷ, Chậm phát triển trí tuệ, các mốc phát triển vận động - ngôn ngữ); (7) PHCN Đột quỵ não (TBMMN); (8) PHCN Tổn thương tủy sống (phân loại ASIA A-E, kiểm soát bàng quang/đường ruột, phòng thương tật thứ cấp).",
+      "ans": "A. Khiếm khuyết (Impairment) → Giảm chức năng (Disability) → Tàn tật (Handicap)",
       "hint": "Gợi ý (Chuyên khoa ĐHYHN): Đối chiếu chuẩn kiến thức Chuyên khoa ĐHYHN ĐHYHN. Đáp án chuẩn: Tổng quan hệ thống trọng tâm ôn tập học phần S3.12.1 Phục hồi chức năng (Đại học Y Hà Nội): (1) Khái niệm ICID.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nHệ thống trọng tâm ôn tập theo cấu trúc đề thi S3.12.1 PHCN ĐHY Hà Nội:\n1. Phân loại Quốc tế về Khiếm khuyết, Giảm chức năng và Tàn tật (ICIDH - WHO 1980 & ICF - WHO 2001): Phân biệt rõ 3 cấp độ: Khiếm khuyết (Impairment - mức độ cơ quan/cấu trúc giải phẫu/sinh lý), Giảm chức năng (Disability/Activity limitation - mức độ cá thể thực hiện hoạt động), và Tàn tật (Handicap/Participation restriction - mức độ xã hội/vai trò cộng đồng).\n2. Vật lý trị liệu & Dụng cụ PHCN:\n- Nhiệt lạnh (Cryotherapy): Chỉ định trong chấn thương cấp, viêm cấp (24-72h đầu), khớp đang sưng-nóng-đỏ-đau (kể cả sau mổ thay khớp ngày thứ 5 nếu còn sưng nóng đỏ), giảm co cứng cơ. Chống chỉ định: hội chứng Raynaud, đái huyết sắc tố kịch phát do lạnh, vùng da mất cảm giác/thiếu máu.\n- Nhiệt nóng (Thermotherapy): Nông (hồng ngoại, parafin, túi chườm nóng) và Sâu (sóng ngắn, vi sóng, siêu âm). Chỉ định: viêm mạn/bán cấp, giảm đau, giãn cơ, tăng tuần hoàn, làm mềm sẹo/chống kết dính (đặc biệt siêu âm làm lỏng sợi collagen). Chống chỉ định tuyệt đối của nhiệt nóng: viêm cấp, chấn thương cấp đang chảy máu/sưng nóng, u ác tính. Đặc biệt: Sóng ngắn chống chỉ định tuyệt đối khi có kim loại (đinh, nẹp vít, máy tạo nhịp) vì dòng điện cao tần làm nóng chảy/bỏng mô quanh kim loại; trong khi Siêu âm trị liệu KHÔNG chống chỉ định với kim loại cố định xương.\n- Kéo giãn cột sống: Chỉ định cho thoát vị đĩa đệm, thoái hóa cột sống gây chèn ép rễ. Chống chỉ định tuyệt đối: loãng xương nặng, lao/u cột sống, xẹp đốt sống, trượt đốt sống nặng, hội chứng đuôi ngựa.\n3. Vận động trị liệu (theo bậc cơ lực 0-5) & Hoạt động trị liệu:\n- Bậc 0-1/5: Tập thụ động (duy trì tầm vận động khớp, phòng cứng khớp, kích thích cảm giác bản thể/phục hồi giác quan).\n- Bậc 2/5: Tập chủ động có trợ giúp.\n- Bậc 3/5: Tập chủ động tự do.\n- Bậc 4-5/5: Tập chủ động có kháng trở (tăng sức mạnh và sức bền cơ).\n- Tăng tầm vận động khớp khi có co rút mô mềm: Tập kéo giãn (Stretching).\n4. PHCN Đau thắt lưng: Phân biệt đau cơ học/dây chằng (Lasègue 90 độ bình thường) với đau rễ thần kinh tọa L5 (không đi được bằng gót) và S1 (không đi được bằng mũi chân). Phân biệt nghiệm pháp đánh giá độ giãn CSTL (Schober, khoảng cách tay-đất) với nghiệm pháp căng rễ/chèn ép rễ (Lasègue, Valleix, Neri, rung chuông).\n5. Âm ngữ trị liệu: Phân biệt rõ phác đồ cho 5 hội chứng: Nghe kém (luyện nghe, phát triển ngôn ngữ, chỉnh âm - KHÔNG cần tập vận động miệng lưỡi nếu cấu trúc bình thường), Nói lắp (thư giãn, lấy hơi/phân bổ hơi, làm mẫu chậm - KHÔNG tập cơ miệng lưỡi), Rối loạn phát âm/ngọng thanh điệu (lấy hơi, đặt vị trí miệng lưỡi, phối hợp hơi-phát âm - KHÔNG tập chức năng giọng), Rối loạn giọng (tập chức năng giọng, lấy hơi, giảm đóng thanh môn mạnh, nghỉ giọng - KHÔNG tập vận động miệng lưỡi), Rối loạn nuốt (tư thế an toàn gập cằm, làm đặc thức ăn, kích thích xúc giác-nhiệt, tập cơ môi-má-lưỡi-hàm - KHÔNG tập chức năng giọng đơn thuần).\n6. PHCN Nhi khoa & Thần kinh (TBMMN, Tổn thương tủy sống): Nắm vững mốc lẫy sấp (3-4 tháng), lẫy ngửa (5-6 tháng), dấu hiệu cờ đỏ tự kỷ của AAP, các thể bại não (co cứng, múa vờn/loạn động, thất điều), bán trật khớp vai sau đột quỵ, và phân loại ASIA A-E trong tổn thương tủy sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\nCác sai lầm thường gặp trong review truyền miệng cần tránh:\n1. Nhầm lẫn nghiệm pháp đánh giá độ giãn cột sống thắt lưng: Nhiều bản review chọn Lasègue và Valleix là SAI. Lasègue và Valleix chỉ đánh giá chèn ép/căng rễ thần kinh tọa. Đánh giá độ giãn CSTL chỉ có nghiệm pháp Schober và khoảng cách Ngón tay - Mặt đất (Tay-đất).\n2. Nhầm lẫn dùng nhiệt nóng (Parafin) cho bệnh nhân sau thay khớp gối 5 ngày đang còn sưng nề, nóng, đau: Mặc dù qua 48-72h đầu nhưng khớp sau đại phẫu thay khớp gối ngày thứ 5 đang trong giai đoạn phản ứng viêm cấp tại chỗ (sưng, nóng, đau), bắt buộc dùng Nhiệt lạnh (Chườm lạnh) và chống chỉ định đắp Parafin/nhiệt nóng.\n3. Nhầm lẫn mốc phát triển vận động lẫy của trẻ: Trẻ bình thường lẫy từ ngửa sang sấp lúc 3-4 tháng tuổi, và lẫy từ sấp sang ngửa (lẫy cả 2 chiều) lúc 5-6 tháng tuổi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 1 là ghi chú tổng quan review đề thi các đợt (Đợt 2, Đợt 3, Phân hiệu) môn S3.12.1 Phục hồi chức năng (PHCN) của Đại học Y Hà Nội. ĐÃ SỬA GÌ: Hệ thống hóa toàn bộ cấu trúc đề thi (40 câu/30 phút, nhiều câu hỏi tình huống lâm sàng dài) và chuẩn hóa các kiến thức trọng tâm cốt lõi theo Giáo trình Phục hồi chức năng - Đại học Y Hà Nội để làm kim chỉ nam cho 82 mục câu hỏi phía sau."
     },
@@ -124,10 +124,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Giảm đau, viêm mãn tính",
         "B. Giảm đau, giãn cơ, tăng tuần hoàn cục bộ",
         "C. Giảm đau, tăng tuần hoàn cục bộ, giãn mạch ngoại vi",
-        "D. Viêm cấp tính, Co rút cơ…."
+        "D. Viêm cấp tính, chấn thương cấp đang sưng nóng"
       ],
       "correct_idx": 3,
-      "ans": "D. Viêm cấp tính, chấn thương cấp đang sưng nóng / chảy máu",
+      "ans": "D. Viêm cấp tính, chấn thương cấp đang sưng nóng",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: D. Viêm cấp tính, chấn thương cấp đang sưng nóng / chảy máu.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Các phương pháp Vật lý trị liệu):\n- Nhiệt nóng trị liệu có tác dụng sinh học: làm giãn mạch ngoại vi, tăng tuần hoàn cục bộ, tăng dinh dưỡng và chuyển hóa tại chỗ, giảm kích thích thần kinh cảm giác và thoi cơ nên giúp giảm đau, giãn cơ (đặc biệt cơ co thắt) và điều trị hiệu quả các chứng viêm bán cấp, viêm mạn tính.\n- Ngược lại, 'Viêm cấp tính' (đang có sưng, nóng, đỏ, đau, xung huyết, xuất tiết mạnh) là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của nhiệt nóng trị liệu, vì nhiệt nóng làm tăng phản ứng viêm, tăng phù nề và có thể làm lan rộng ổ viêm/nhiễm trùng. Do đó câu hỏi 'TRỪ' chọn đáp án D.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Giảm đau, viêm mạn tính) SAI (vì là chỉ định ĐÚNG của nhiệt nóng): Trong viêm mạn tính (thoái hóa khớp, viêm quanh khớp vai mạn), nhiệt nóng giúp tăng tưới máu, thúc đẩy quá trình sửa chữa mô và giảm đau mạn tính.\n- Phương án B (Giảm đau, giãn cơ, tăng tuần hoàn cục bộ) SAI (vì là chỉ định ĐÚNG của nhiệt nóng): Nhiệt nóng làm giảm hoạt tính sợi gamma của thoi cơ, giúp giãn các cơ bị co thắt (như co cứng cơ cạnh sống trong đau thắt lưng).\n- Phương án C (Giảm đau, tăng tuần hoàn cục bộ, giãn mạch ngoại vi) SAI (vì là cơ chế và chỉ định ĐÚNG của nhiệt nóng).\n- Khi nào phương án D ĐÚNG: Đối với 'Viêm cấp tính, chấn thương cấp', phương pháp nhiệt trị liệu được chỉ định ĐÚNG phải là NHIỆT LẠNH trị liệu (chườm lạnh/túi đá).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nĐề bài gốc ghi 'Chỉ định nhiệt trị liệu, trừ' chưa ghi rõ từ 'nóng', nhưng 3 phương án A, B, C đều mô tả tác dụng sinh lý và chỉ định của Nhiệt nóng trị liệu. ĐÃ SỬA GÌ: Hiệu đính câu dẫn thành 'Chỉ định và tác dụng của nhiệt nóng trị liệu, TRỪ:' để rõ nghĩa hoàn toàn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án D (Viêm cấp tính...)."
     },
@@ -136,72 +136,72 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 6,
       "part": "Phần I",
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "q": "Câu 6 (Câu 5 - Ý 1/4 - K117 + K118 PH). : BN nữ 75T, thay khớp gối cách 5 ngày, hiện tại đau sưng khớp gối, hạn chế vận động gấp duỗi khớp gối",
+      "q": "Câu 6 (Câu 5 - Ý 1/4 - K117 + K118 PH). Biện pháp vật lý trị liệu ưu tiên để giảm đau, giảm sưng nề khớp gối ở bệnh nhân này là:",
       "options": [
-        "A. 24.1 - B (Chườm lạnh)",
-        "B. Paraffin",
+        "A. Chườm lạnh",
+        "B. Đắp Paraffin",
         "C. Chườm nóng",
-        "D. Chườm lạnh"
+        "D. Sóng ngắn"
       ],
       "correct_idx": 0,
-      "ans": "24.1 - B (Chườm lạnh)",
+      "ans": "A. Chườm lạnh",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: Câu 24: 24.1 - B (Chườm lạnh); 24.2 - B (Đắp parafin); 24.3 - C (Khung chữ U). | Câu 13: 13.1 - Chườm lạnh (ho.",
-      "_e": 0,
-      "stem_id": "case_s312_1_phcn_r9"
+      "stem_id": "case_s312_1_phcn_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở ngày thứ 5 sau phẫu thuật thay khớp gối (giai đoạn sớm 0–2 tuần), khớp gối vẫn đang trong phản ứng viêm sau đại phẫu với biểu hiện **sưng nề, đau, hạn chế gấp duỗi**.\n- Theo Giáo trình PHCN ĐHYHN, nhiệt lạnh (**A. Chườm lạnh** 15–20 phút/lần quanh khớp gối, kết hợp điện xung TENS nếu cần) gây co mạch tại chỗ, giảm xuất tiết dịch viêm, giảm phù nề và giảm dẫn truyền cảm giác đau rất hiệu quả.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Đắp Paraffin: SAI vì nhiệt nóng làm giãn mạch, tăng sưng nề và chảy máu thứ phát trong khớp; ngoài ra vết mổ mới 5 ngày chưa cắt chỉ nên đắp parafin còn tăng nguy cơ nhiễm khuẩn vết mổ.\n- C. Chườm nóng: SAI trong giai đoạn khớp đang sưng đau cấp sau mổ; nhiệt nóng chỉ áp dụng muộn hơn (sau 3–4 tuần khi vết mổ liền sẹo hoàn toàn, khớp hết sưng nóng nhưng còn co rút phần mềm).\n- D. Sóng ngắn: SAI vì chống chỉ định tuyệt đối trên vùng có khớp nhân tạo kim loại (gây nóng kim loại và bỏng sâu mô mềm lân cận) và đang viêm sưng cấp."
     },
     {
       "id": "q_7",
       "num": 7,
       "part": "Phần I",
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "q": "Câu 7 (Câu 5 - Ý 2/4 - K117 + K118 PH). PP PHCN phù hợp nhất ở thời điểm hiện tại",
+      "q": "Câu 7 (Câu 5 - Ý 2/4 - K117 + K118 PH). Phương pháp phục hồi chức năng phù hợp nhất ở thời điểm hiện tại là:",
       "options": [
         "A. Chườm nóng",
         "B. Chườm lạnh",
-        "C. blabla",
+        "C. Chiếu đèn hồng ngoại",
         "D. Paraffin"
       ],
       "correct_idx": 1,
-      "ans": "2 - B (Đắp parafin)",
+      "ans": "B. Chườm lạnh",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: Câu 24: 24.1 - B (Chườm lạnh); 24.2 - B (Đắp parafin); 24.3 - C (Khung chữ U). | Câu 13: 13.1 - Chườm lạnh (ho.",
-      "_e": 0,
-      "stem_id": "case_s312_1_phcn_r9"
+      "stem_id": "case_s312_1_phcn_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Dù đã sang ngày thứ 5 hậu phẫu, trên lâm sàng khớp gối của bệnh nhân vẫn đang **sưng nề và đau** sau đại phẫu thay khớp nhân tạo.\n- Do phản ứng viêm hậu phẫu vẫn hoạt động, phương thức nhiệt thích hợp nhất tại thời điểm hiện tại là **B. Chườm lạnh** để kiểm soát sưng nề, giảm đau và tạo điều kiện cho tập vận động khớp gối.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chườm nóng: SAI vì nhiệt nóng gây giãn mạch, làm khớp gối sưng to hơn và tăng nguy cơ tụ máu trong khớp.\n- C. Chiếu đèn hồng ngoại: SAI vì hồng ngoại là nhiệt nông làm nóng mô tại chỗ, chống chỉ định khi khớp đang sưng nề viêm cấp sau mổ 5 ngày.\n- D. Paraffin: SAI vì vừa gây giãn mạch tăng phù nề khớp, vừa không được đắp trực tiếp lên vùng vết mổ mới chưa liền sẹo (nguy cơ nhiễm trùng)."
     },
     {
       "id": "q_8",
       "num": 8,
       "part": "Phần I",
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "q": "Câu 8 (Câu 5 - Ý 3/4 - K117 + K118 PH). Hiện tại không nên làm gì",
+      "q": "Câu 8 (Câu 5 - Ý 3/4 - K117 + K118 PH). Hiện tại không nên thực hiện biện pháp nào sau đây?",
       "options": [
         "A. Xoa bóp",
         "B. Đắp parafin",
         "C. Chườm lạnh",
         "D. Tập vận động"
       ],
-      "correct_idx": 2,
-      "ans": "3 - C (Khung chữ U).",
+      "correct_idx": 1,
+      "ans": "B. Đắp parafin",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: Câu 24: 24.1 - B (Chườm lạnh); 24.2 - B (Đắp parafin); 24.3 - C (Khung chữ U). | Câu 13: 13.1 - Chườm lạnh (ho.",
-      "_e": 0,
-      "stem_id": "case_s312_1_phcn_r9"
+      "stem_id": "case_s312_1_phcn_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở ngày thứ 5 sau phẫu thuật thay khớp gối khi khớp vẫn sưng đau và vết mổ chưa liền sẹo hoàn toàn, **B. Đắp parafin** là biện pháp **CHỐNG CHỈ ĐỊNH / không nên làm** vì nhiệt nóng làm giãn mạch, tăng xuất tiết dịch khớp, tăng nguy cơ chảy máu thứ phát và nhiễm trùng vết mổ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Xoa bóp: SAI (không chọn) vì có thể xoa bóp nhẹ nhàng vùng đùi và cẳng chân theo chiều từ ngọn chi về gốc chi (tránh vùng vết mổ) để giảm phù nề và dự phòng huyết khối tĩnh mạch sâu.\n- C. Chườm lạnh: SAI (không chọn) vì chườm lạnh là biện pháp ĐƯỢC KHUYẾN CÁO ưu tiên để giảm sưng đau khớp gối giai đoạn này.\n- D. Tập vận động: SAI (không chọn) vì bệnh nhân CẦN tập vận động sớm sau thay khớp gối (tập gồng cơ tứ đầu đùi, tập gấp duỗi thụ động bằng máy CPM hoặc chủ động trợ giúp để sớm đạt duỗi 0° và gấp ~90°)."
     },
     {
       "id": "q_9",
       "num": 9,
       "part": "Phần I",
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "q": "Câu 9 (Câu 5 - Ý 4/4 - K117 + K118 PH). Phương di chuyển cho BN",
+      "q": "Câu 9 (Câu 5 - Ý 4/4 - K117 + K118 PH). Phương tiện trợ giúp di chuyển phù hợp nhất cho bệnh nhân ở thời điểm hiện tại là:",
       "options": [
-        "A. 13.1 - Chườm lạnh (hoặc Điện xung TENS)",
+        "A. Nạng nách",
         "B. Xe lăn",
-        "C. Khung chữ U",
+        "C. Khung tập đi chữ U",
         "D. Gậy"
       ],
-      "correct_idx": 0,
-      "ans": "13.1 - Chườm lạnh (hoặc Điện xung TENS)",
+      "correct_idx": 2,
+      "ans": "C. Khung tập đi chữ U",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: Câu 24: 24.1 - B (Chườm lạnh); 24.2 - B (Đắp parafin); 24.3 - C (Khung chữ U). | Câu 13: 13.1 - Chườm lạnh (ho.",
-      "_e": 0,
-      "stem_id": "case_s312_1_phcn_r9"
+      "stem_id": "case_s312_1_phcn_r9",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nữ cao tuổi (75 tuổi), mới thay khớp gối ngày thứ 5 cần tập đứng và tập bước đi sớm nhằm phòng huyết khối tĩnh mạch sâu và phục hồi dáng đi.\n- Ở giai đoạn 1–2 tuần đầu sau mổ khi cơ tứ đầu đùi còn yếu và khớp gối còn đau, cần phương tiện trợ giúp có **chân đế rộng và độ vững chắc cao nhất** → Chọn **C. Khung tập đi chữ U** là an toàn và chuẩn mực nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Nạng nách: Kém an toàn hơn khung tập đi ở người cao tuổi 75 tuổi mới mổ 5 ngày (đòi hỏi sức cơ chi trên và thăng bằng tốt hơn, dễ chèn ép đám rối cánh tay); chỉ cân nhắc ở bệnh nhân trẻ hơn hoặc giai đoạn chuyển tiếp khi không có khung tập đi.\n- B. Xe lăn: SAI vì mục tiêu PHCN sau thay khớp gối ngày thứ 5 là khuyến khích đứng và tập đi sớm với khung tập đi, không để bệnh nhân phụ thuộc xe lăn trừ khi có biến chứng toàn thân chống chỉ định đứng.\n- D. Gậy: SAI ở ngày thứ 5 vì gậy chỉ hỗ trợ một bên và giảm tải trọng ít; gậy chỉ ĐÚNG ở giai đoạn muộn hơn (3–6 tuần sau mổ) khi cơ tứ đầu đùi đạt bậc 4 và bệnh nhân thăng bằng tốt."
     },
     {
       "id": "q_10",
@@ -216,7 +216,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Điều trị triệt để nguyên nhân gây tổn thương thần kinh trung ương"
       ],
       "correct_idx": 0,
-      "ans": "A. Hạn chế co cứng, co rút, phòng ngừa biến dạng khớp và bảo vệ khớp / trợ giúp vận động khi yếu liệt cơ",
+      "ans": "A. Phòng ngừa và hạn chế co cứng, co rút, biến dạng khớp, bảo vệ khớp hoặc trợ giúp vận động",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: A. Hạn chế co cứng, co rút, phòng ngừa biến dạng khớp và bảo vệ khớp / trợ giúp vận động khi yếu liệt cơ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội, dụng cụ PHCN được chia làm 3 nhóm chính: (1) Dụng cụ chỉnh hình (Orthoses - các loại nẹp AFO, KAFO, nẹp cổ tay, áo nẹp cột sống); (2) Dụng cụ thay thế (Prostheses - chân giả, tay giả); (3) Dụng cụ trợ giúp (Assistive devices - khung tập đi, nạng, gậy, xe lăn, dụng cụ sinh hoạt).\n- Dụng cụ chỉnh hình (Orthoses) là dụng cụ đặt áp vào bên ngoài cơ thể nhằm mục đích: dự phòng hoặc nắn chỉnh lại biến dạng phần cơ thể theo trục giải phẫu, hạn chế co cứng và co rút gân cơ (ví dụ: nẹp AFO chống bàn chân thuổng do co cứng cơ tam đầu cẳng chân), cố định và bảo vệ khớp đang tổn thương, hoặc hỗ trợ chức năng cho một cơ/nhóm cơ bị yếu liệt (Đáp án A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Thay thế phần chi thể bị mất) SAI vì đây là định nghĩa và chỉ định của nhóm 'Dụng cụ thay thế' (Prostheses - như chân giả dưới gối, chân giả trên gối, tay giả sau cắt cụt chi). Phương án B sẽ ĐÚNG khi câu hỏi hỏi: 'Dùng dụng cụ thay thế (chân/tay giả) khi nào?'.\n- Phương án C (Thay thế hoàn toàn việc tập vận động trị liệu) SAI vì đeo nẹp chỉnh hình phải luôn kết hợp với tập vận động trị liệu; nếu chỉ đeo nẹp bất động kéo dài không tập luyện sẽ gây teo cơ và cứng khớp.\n- Phương án D SAI vì dụng cụ chỉnh hình tác động về mặt cơ sinh học ngoại vi chứ không làm mất ổ tổn thương tại não hay tủy sống.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc bị khuyết các phương án B, C, D. ĐÃ SỬA GÌ: Khôi phục đầy đủ 4 phương án trắc nghiệm chuẩn theo bài 'Dụng cụ Phục hồi chức năng' (Giáo trình PHCN ĐHY Hà Nội): A. Phòng ngừa và hạn chế co cứng, co rút, biến dạng khớp, bảo vệ khớp hoặc trợ giúp khi liệt cơ; B. Thay thế một phần hoặc toàn bộ chi thể bị mất; C. Thay thế hoàn toàn việc tập vận động trị liệu; D. Điều trị triệt để nguyên nhân gây tổn thương thần kinh trung ương. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A."
     },
@@ -246,11 +246,11 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Thanh gắn tường",
         "B. Nẹp chi trên",
-        "C. Cái mà hỗ trợ gắp thức ăn",
-        "D. Nẹp chi trên - ví dụ nẹp cổ bàn tay nghỉ ngơi"
+        "C. Dụng cụ hỗ trợ gắp thức ăn",
+        "D. Nẹp cổ bàn tay nghỉ ngơi"
       ],
       "correct_idx": 0,
-      "ans": "A. Thanh vịn gắn tường (Thanh gắn tường)",
+      "ans": "A. Thanh gắn tường",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: A. Thanh vịn gắn tường (Thanh gắn tường).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân loại Dụng cụ PHCN trong Giáo trình PHCN ĐHY Hà Nội:\n- Nhóm dụng cụ trợ giúp di chuyển (Mobility aids) cho bệnh nhân đột quỵ (tai biến mạch máu não) bao gồm: gậy (gậy 1 chân, gậy 3 chân, gậy 4 chân), khung tập đi, nạng, xe lăn, và hệ thống THANH VỊN GẮN TƯỜNG (tay vịn dọc hành lang, cầu thang) hoặc thanh song song giúp bệnh nhân vịn tay bên lành để đứng lên và di chuyển an toàn, phòng ngã -> Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Nẹp chi trên - ví dụ nẹp cổ bàn tay nghỉ ngơi) SAI vì đây là 'Dụng cụ chỉnh hình' (Orthosis) dùng để giữ cổ bàn tay ở tư thế chức năng, phòng co rút gấp cổ bàn tay ở bên liệt chứ không giúp bệnh nhân di chuyển. Phương án B sẽ ĐÚNG nếu câu hỏi hỏi về 'Dụng cụ chỉnh hình phòng biến dạng co rút chi trên cho bệnh nhân đột quỵ'.\n- Phương án C (Dụng cụ hỗ trợ gắp thức ăn / thìa dĩa cải biên) và D (Ghế bô, dụng cụ mặc quần áo) SAI vì đây là nhóm 'Dụng cụ trợ giúp sinh hoạt hàng ngày' (ADL assistive devices - dùng trong Hoạt động trị liệu để giúp bệnh nhân tự ăn uống, vệ sinh). Phương án C sẽ ĐÚNG khi câu hỏi hỏi: 'Dụng cụ trợ giúp chức năng sinh hoạt hàng ngày (ăn uống) cho bệnh nhân đột quỵ liệt nửa người'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 + K118 PH):\nCâu hỏi gốc thiếu phương án D và phương án C viết dạng trí nhớ ('Cái mà hỗ trợ gắp thức ăn'). ĐÃ SỬA GÌ: Chuẩn hóa câu chữ chuyên môn cho phương án C ('Dụng cụ trợ giúp gắp thức ăn / thìa có cán to') và bổ sung phương án D ('Ghế bô vệ sinh'). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A (Thanh vịn gắn tường)."
     },
@@ -267,7 +267,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Tập thăng bằng ngồi và kỹ năng dịch chuyển từ giường sang xe lăn"
       ],
       "correct_idx": 2,
-      "ans": "C. Tập mạnh cơ chi dưới (trong trường hợp tổn thương tủy hoàn toàn liệt 2 chi dưới di chuyển bằng xe lăn)",
+      "ans": "C. Tập mạnh cơ chi dưới",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: C. Tập mạnh cơ chi dưới (trong trường hợp tổn thương tủy hoàn toàn liệt 2 chi dưới di chuyển bằng xe lăn).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐối với bệnh nhân tổn thương tủy sống gây liệt hai chi dưới (đặc biệt tổn thương tủy hoàn toàn ASIA A phải di chuyển bằng xe lăn hoặc dùng nẹp dài KAFO kết hợp nạng):\n- Các biện pháp thiết yếu để chuẩn bị và hỗ trợ bệnh nhân di chuyển (tập dịch chuyển từ giường sang xe lăn, đẩy xe lăn, hoặc đi bằng nẹp-nạng) bao gồm:\n  + Phòng hạ huyết áp tư thế (A): Khi chuyển từ nằm lâu sang ngồi và đứng (bàn nghiêng/tilt table), máu dồn xuống chi dưới do mất trương lực giao cảm co mạch, gây tụt HA; phải băng chun hai chi dưới, đeo đai bụng và nâng cao đầu giường tăng dần.\n  + Tập mạnh cơ chi trên và cơ thân mình (B): Cơ tam đầu cánh tay, cơ ngực lớn, cơ lưng rộng là các nhóm cơ quyết định giúp bệnh nhân chống tay nâng mông dịch chuyển (transfer), đẩy bánh xe lăn và chống nạng.\n  + Tập thăng bằng ngồi/đứng và kỹ năng dịch chuyển (D).\n- Trong khi đó, hai chi dưới đã liệt vận động (cơ lực bậc 0-1/5) thì không thể 'tập mạnh cơ chi dưới' (vì tập mạnh cơ/kháng trở chỉ áp dụng cho cơ lực bậc 3-4 trở lên); ở hai chi dưới liệt chỉ tập vận động thụ động để duy trì tầm vận động khớp và phòng co rút. Do đó câu hỏi 'TRỪ' chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Phòng hạ HA tư thế) SAI (vì là biện pháp BẮT BUỘC phải làm khi tập di chuyển cho BN tổn thương tủy sống): Nếu không kiểm soát hạ HA tư thế, bệnh nhân sẽ hoa mắt, chóng mặt, ngất ngay khi ngồi dậy lên xe lăn.\n- Phương án B (Tập mạnh cơ chi trên) SAI (vì là biện pháp CỐT LÕI): Đôi tay khỏe là 'đôi chân mới' của người liệt tủy hai chi dưới giúp họ đẩy xe lăn và dịch chuyển độc lập.\n- Khi nào phương án C (Tập mạnh cơ chi dưới) ĐÚNG: Chỉ ĐÚNG khi bệnh nhân tổn thương tủy sống KHÔNG hoàn toàn (ASIA C hoặc ASIA D), khi cơ lực các nhóm cơ chi dưới đã hồi phục đạt từ bậc 3/5 trở lên và mục tiêu là tập đi lại trực tiếp bằng hai chân.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc bị khuyết phương án D và chưa điền đáp án (`raw_answer` trống). ĐÃ SỬA GÌ: Bổ sung phương án D ('D. Tập thăng bằng ngồi và kỹ năng dịch chuyển từ giường sang xe lăn') và xác định đáp án chuẩn. Trong bệnh nhân tổn thương tủy sống hoàn toàn liệt hai chi dưới (ASIA A), hai chi dưới đã mất hoàn toàn vận động chủ động nên để hỗ trợ bệnh nhân di chuyển (bằng xe lăn hoặc nẹp KAFO + nạng), trọng tâm là phòng hạ huyết áp tư thế, tập mạnh cơ chi trên và cơ thân mình, chứ KHÔNG phải tập mạnh cơ chi dưới đã liệt hoàn toàn (hoặc nếu câu hỏi có phương án sai khác thì trong 3 phương án A, B, C hiện có, C là phương án loại trừ đối với liệt hoàn toàn 2 chi dưới di chuyển bằng xe lăn). ĐÁP ÁN THAY ĐỔI RA SAO: Xác định đáp án là C (Tập mạnh cơ chi dưới - trong bối cảnh bệnh nhân liệt hoàn toàn hai chi dưới di chuyển bằng xe lăn)."
     },
@@ -276,17 +276,17 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 14,
       "part": "Phần I",
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "q": "Câu 14 (Câu 10 - K118 PH). Câu 5: Chỉ định của nhiệt nóng trừ",
+      "q": "Câu 14 (Câu 10 - K118 PH). Chỉ định của nhiệt nóng trị liệu gồm các trường hợp sau, trừ:",
       "options": [
         "A. Chấn thương cấp, viêm cấp, chảy máu cấp",
-        "B. C D đều có viêm mạn",
-        "C. Paraffin",
-        "D. Chườm nóng"
+        "B. Viêm khớp mạn tính, thoái hóa khớp",
+        "C. Đau cơ xương khớp mạn tính, co cứng cơ",
+        "D. Co rút bao khớp, gân cơ sau bất động lâu ngày"
       ],
       "correct_idx": 0,
       "ans": "A. Chấn thương cấp, viêm cấp, chảy máu cấp",
       "hint": "Gợi ý (Các phương pháp vật lý trị liệu. Dụng cụ PHCN): Đối chiếu chuẩn kiến thức Các phương pháp vật lý trị liệu. Dụng cụ PHCN ĐHYHN. Đáp án chuẩn: A. Chấn thương cấp, viêm cấp, chảy máu cấp.",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Các phương pháp Vật lý trị liệu):\n- Chống chỉ định tuyệt đối của Nhiệt nóng trị liệu bao gồm: Các ổ viêm cấp tính (sưng, nóng, đỏ, đau), chấn thương mới (trong 48-72h đầu), đang chảy máu hoặc có nguy cơ chảy máu cấp, u ác tính, lao tiến triển, vùng da mất cảm giác nhiệt, suy tim nặng, huyết khối tĩnh mạch sâu.\n- Lý do: Nhiệt nóng làm giãn mạch mạnh, tăng lưu lượng máu và tăng tính thấm thành mạch, nếu áp dụng vào vùng chấn thương cấp/viêm cấp/chảy máu cấp sẽ làm chảy máu ồ ạt hơn, tăng phù nề chèn ép khoang và làm nặng nề thêm phản ứng viêm cấp. Vì vậy câu hỏi 'Chỉ định của nhiệt nóng, TRỪ' chọn đáp án A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án B (Viêm khớp mạn tính, thoái hóa khớp), C (Viêm quanh khớp vai giai đoạn mạn tính, co cứng cơ cạnh sống), D (Làm mềm sẹo co rút, giảm đau mạn tính sau chấn thương cũ) đều SAI vì đây là các CHỈ ĐỊNH ĐÚNG và phổ biến nhất của nhiệt nóng trị liệu trên lâm sàng.\n- Khi nào phương án A ĐÚNG: Trong 'Chấn thương cấp, viêm cấp, chảy máu cấp', phương pháp vật lý trị liệu được chỉ định ĐÚNG là NHIỆT LẠNH (Chườm đá/chườm lạnh) kết hợp băng ép và kê cao chi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nCâu hỏi gốc tóm tắt phương án B, C, D là 'đều có viêm mạn'. ĐÃ SỬA GÌ: Khôi phục đầy đủ nội dung 4 phương án A, B, C, D theo đúng Giáo trình PHCN ĐHY Hà Nội. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A (Chấn thương cấp, viêm cấp, chảy máu cấp)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (Bài Các phương pháp Vật lý trị liệu):\n- **A. Chấn thương cấp, viêm cấp, chảy máu cấp** là **CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI** của nhiệt nóng trị liệu (ngoài ra còn chống chỉ định với u ác tính, lao tiến triển, mất cảm giác nhiệt, suy tim nặng, huyết khối tĩnh mạch sâu).\n- Cơ chế: Nhiệt nóng làm giãn mạch mạnh, tăng lưu lượng máu và tính thấm thành mạch nên sẽ làm nặng thêm tình trạng sưng nề, xuất huyết và viêm cấp tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Viêm khớp mạn tính, thoái hóa khớp: SAI (không chọn) vì đây là chỉ định kinh điển của nhiệt nóng giúp tăng tuần hoàn nuôi dưỡng và giảm đau khớp mạn.\n- C. Đau cơ xương khớp mạn tính, co cứng cơ: SAI (không chọn) vì nhiệt nóng giảm kích thích thoi cơ, giãn cơ co thắt rất hiệu quả.\n- D. Co rút bao khớp, gân cơ sau bất động lâu ngày: SAI (không chọn) vì nhiệt nóng làm tăng độ dẻo dai của sợi collagen, hỗ trợ tập kéo giãn tăng tầm vận động khớp."
     },
     {
       "id": "q_15",
@@ -295,7 +295,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
       "q": "Câu 15 (Câu 11 - ĐHYHN). BN mới gãy cẳng tay, đang bó bột, cần tập gì, trừ:",
       "options": [
-        "A. Kéo dãn",
+        "A. Kéo giãn",
         "B. Co cơ tính",
         "C. Tập khớp tự do",
         "D. Kê cao chi thể để giảm phù nề"
@@ -310,72 +310,72 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 16,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 16 (Câu 12 - Ý 1/4 - ĐHYHN). : Vận động trị liệu là gì?",
+      "q": "Câu 16 (Câu 12 - Ý 1/4 - ĐHYHN). Vận động trị liệu là gì?",
       "options": [
-        "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
-        "B. Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân",
-        "C. Chỉ tập trung vào khiếm khuyết của bệnh nhân",
-        "D. Tư vấn người nhà chấp nhận tàn tật"
+        "A. Thực hiện có kế hoạch, có hệ thống các cử động, tư thế hoặc hoạt động thể lực nhằm phòng bệnh, chữa bệnh và phục hồi chức năng",
+        "B. Chỉ sử dụng các tác nhân vật lý thụ động như nhiệt trị liệu, điện xung và siêu âm để giảm đau tại chỗ",
+        "C. Sử dụng thuốc giảm đau, giãn cơ kết hợp bất động tuyệt đối khớp bị tổn thương",
+        "D. Chế tạo và lắp đặt các dụng cụ thay thế phần chi thể đã bị cắt cụt"
       ],
       "correct_idx": 0,
-      "ans": "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
+      "ans": "A. Thực hiện có kế hoạch, có hệ thống các cử động, tư thế hoặc hoạt động thể lực nhằm phòng bệnh, chữa bệnh và phục hồi chức năng",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Câu 29: A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong.",
       "stem_id": "case_s312_1_phcn_r16",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu và Hoạt động trị liệu):\nCâu 13 - Định nghĩa Vận động trị liệu (Therapeutic Exercise): Là việc thực hiện một cách có kế hoạch, có hệ thống các cử động của cơ thể, các tư thế hoặc các hoạt động thể lực nhằm mục đích phòng bệnh, chữa bệnh và phục hồi chức năng (cải thiện/duy trì tầm vận động khớp, sức mạnh cơ, sức bền, sự mềm dẻo, thăng bằng, điều hợp và phòng thương tật thứ cấp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân) SAI vì Hoạt động trị liệu không chỉ nhìn vào hạn chế mà phải khai thác tối đa 'khả năng/chức năng còn lại' kết hợp điều chỉnh môi trường và dụng cụ trợ giúp.\n- Phương án C (Chỉ tập trung vào khiếm khuyết của bệnh nhân) SAI vì việc điều trị ở cấp độ khiếm khuyết cấu trúc/sinh lý đơn thuần là mục tiêu của y học điều trị và vật lý trị liệu cơ bản; còn Hoạt động trị liệu hướng tới cấp độ Hoạt động (Activity) và Sự tham gia (Participation) trong đời sống hàng ngày.\n- Phương án D (Tư vấn người nhà chấp nhận tàn tật) SAI vì triết lý của PHCN và HĐTL là khắc phục tàn tật, cải thiện môi trường để người bệnh độc lập tối đa, không bao giờ khuyên cam chịu/chấp nhận tàn tật."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (Bài Vận động trị liệu):\n- **Vận động trị liệu (Therapeutic Exercise)** là **A. Thực hiện có kế hoạch, có hệ thống các cử động, tư thế hoặc hoạt động thể lực nhằm phòng bệnh, chữa bệnh và phục hồi chức năng**, giúp duy trì/tăng tầm vận động khớp, sức mạnh cơ, sức bền, sự mềm dẻo, thăng bằng, điều hợp và phòng thương tật thứ cấp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B: SAI vì sử dụng nhiệt trị liệu, điện xung, siêu âm là định nghĩa của **Vật lý trị liệu bằng tác nhân vật lý** (Electrotherapy / Thermotherapy), không phải Vận động trị liệu.\n- C: SAI vì dùng thuốc là điều trị nội khoa và bất động kéo dài còn làm tăng thương tật thứ cấp (teo cơ, cứng khớp).\n- D: SAI vì chế tạo, lắp đặt chân tay giả thuộc lĩnh vực **Dụng cụ thay thế (Prosthetics)**, không phải Vận động trị liệu."
     },
     {
       "id": "q_17",
       "num": 17,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 17 (Câu 12 - Ý 2/4 - ĐHYHN). : Tư vấn hoạt động trị liệu là gì?",
+      "q": "Câu 17 (Câu 12 - Ý 2/4 - ĐHYHN). Tư vấn hoạt động trị liệu là gì?",
       "options": [
-        "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
-        "B. Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân",
-        "C. Chỉ tập trung vào khiếm khuyết của bệnh nhân",
-        "D. Tư vấn người nhà chấp nhận tàn tật"
+        "A. Đánh giá, hướng dẫn và hỗ trợ người bệnh lựa chọn hoạt động, dụng cụ trợ giúp và cải tạo môi trường phù hợp nhằm đạt độc lập tối đa",
+        "B. Khuyên người bệnh và gia đình chấp nhận tàn tật, hạn chế tham gia các hoạt động sinh hoạt hàng ngày",
+        "C. Kê đơn thuốc đặc trị nguyên nhân bệnh lý nội khoa và chỉ định phẫu thuật chỉnh hình",
+        "D. Chỉ đo lường góc tầm vận động khớp đơn thuần mà không đánh giá sinh hoạt và nghề nghiệp của người bệnh"
       ],
       "correct_idx": 0,
-      "ans": "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
+      "ans": "A. Đánh giá, hướng dẫn và hỗ trợ người bệnh lựa chọn hoạt động, dụng cụ trợ giúp và cải tạo môi trường phù hợp nhằm đạt độc lập tối đa",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Câu 29: A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong.",
       "stem_id": "case_s312_1_phcn_r16",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu và Hoạt động trị liệu):\nCâu 15 - Định nghĩa Hoạt động trị liệu (Occupational Therapy - HĐTL): Là nghệ thuật và khoa học hướng dẫn người bệnh tham gia vào các hoạt động có mục đích (nhất là các hoạt động sinh hoạt hàng ngày - ADL, lao động, giải trí) nhằm phục hồi, củng cố và tăng cường chức năng vận động, giác quan, nhận thức, giúp người bệnh đạt mức độc lập tối đa trong sinh hoạt và hòa nhập cộng đồng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân) SAI vì Hoạt động trị liệu không chỉ nhìn vào hạn chế mà phải khai thác tối đa 'khả năng/chức năng còn lại' kết hợp điều chỉnh môi trường và dụng cụ trợ giúp.\n- Phương án C (Chỉ tập trung vào khiếm khuyết của bệnh nhân) SAI vì việc điều trị ở cấp độ khiếm khuyết cấu trúc/sinh lý đơn thuần là mục tiêu của y học điều trị và vật lý trị liệu cơ bản; còn Hoạt động trị liệu hướng tới cấp độ Hoạt động (Activity) và Sự tham gia (Participation) trong đời sống hàng ngày.\n- Phương án D (Tư vấn người nhà chấp nhận tàn tật) SAI vì triết lý của PHCN và HĐTL là khắc phục tàn tật, cải thiện môi trường để người bệnh độc lập tối đa, không bao giờ khuyên cam chịu/chấp nhận tàn tật."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (Bài Hoạt động trị liệu):\n- **Tư vấn hoạt động trị liệu** là quá trình chuyên môn **A. Đánh giá, hướng dẫn và hỗ trợ người bệnh lựa chọn hoạt động, dụng cụ trợ giúp và cải tạo môi trường phù hợp nhằm đạt độc lập tối đa** trong sinh hoạt hàng ngày (ADL), học tập, lao động và giải trí trên cơ sở cân bằng giữa nhu cầu và khả năng thực tế của người bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B: SAI hoàn toàn vì triết lý của PHCN và Hoạt động trị liệu là khắc phục hạn chế, tạo điều kiện để người bệnh hòa nhập và độc lập tối đa, không bao giờ khuyên buông xuôi chấp nhận tàn tật.\n- C: SAI vì kê đơn thuốc và phẫu thuật thuộc phạm vi y học điều trị nội - ngoại khoa, không phải hoạt động tư vấn HĐTL.\n- D: SAI vì chỉ đo tầm vận động khớp (cấp độ khiếm khuyết) chưa phải tư vấn HĐTL; tư vấn HĐTL phải gắn chặt với cấp độ hoạt động (Activity) và sự tham gia (Participation) trong môi trường sống cụ thể."
     },
     {
       "id": "q_18",
       "num": 18,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 18 (Câu 12 - Ý 3/4 - ĐHYHN). : Hoạt động trị liệu là gì?",
+      "q": "Câu 18 (Câu 12 - Ý 3/4 - ĐHYHN). Hoạt động trị liệu là gì?",
       "options": [
-        "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
-        "B. Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân",
-        "C. Chỉ tập trung vào khiếm khuyết của bệnh nhân",
-        "D. Tư vấn người nhà chấp nhận tàn tật"
+        "A. Nghệ thuật và khoa học hướng dẫn người bệnh tham gia các hoạt động có mục đích để phục hồi chức năng và đạt mức độc lập tối đa",
+        "B. Phương pháp sử dụng dòng điện xung và sóng ngắn để giảm đau, chống viêm và kích thích cơ",
+        "C. Phương pháp chuyên biệt luyện phát âm, chỉnh giọng nói và can thiệp rối loạn nuốt",
+        "D. Phương pháp phẫu thuật chỉnh hình các biến dạng xương khớp ở người khuyết tật"
       ],
       "correct_idx": 0,
-      "ans": "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
+      "ans": "A. Nghệ thuật và khoa học hướng dẫn người bệnh tham gia các hoạt động có mục đích để phục hồi chức năng và đạt mức độc lập tối đa",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Câu 29: A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong.",
       "stem_id": "case_s312_1_phcn_r16",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu và Hoạt động trị liệu):\nCâu 14 & Câu 29 - Nguyên tắc quan trọng nhất trong Tư vấn Hoạt động trị liệu: Khi thiết kế và tư vấn hoạt động trị liệu cho người bệnh, điều cốt lõi nhất là phải 'Cân bằng giữa nhu cầu (mong muốn, mục tiêu sinh hoạt/nghề nghiệp) và khả năng thực tế còn lại của người bệnh' (Đáp án A). Nếu bài tập vượt quá khả năng sẽ gây thất vọng, quá tải; nếu thấp hơn nhu cầu sẽ không giúp người bệnh độc lập tối đa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân) SAI vì Hoạt động trị liệu không chỉ nhìn vào hạn chế mà phải khai thác tối đa 'khả năng/chức năng còn lại' kết hợp điều chỉnh môi trường và dụng cụ trợ giúp.\n- Phương án C (Chỉ tập trung vào khiếm khuyết của bệnh nhân) SAI vì việc điều trị ở cấp độ khiếm khuyết cấu trúc/sinh lý đơn thuần là mục tiêu của y học điều trị và vật lý trị liệu cơ bản; còn Hoạt động trị liệu hướng tới cấp độ Hoạt động (Activity) và Sự tham gia (Participation) trong đời sống hàng ngày.\n- Phương án D (Tư vấn người nhà chấp nhận tàn tật) SAI vì triết lý của PHCN và HĐTL là khắc phục tàn tật, cải thiện môi trường để người bệnh độc lập tối đa, không bao giờ khuyên cam chịu/chấp nhận tàn tật."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (Bài Hoạt động trị liệu):\n- **Hoạt động trị liệu (Occupational Therapy)** là **A. Nghệ thuật và khoa học hướng dẫn người bệnh tham gia các hoạt động có mục đích** (sinh hoạt hàng ngày ADL, lao động, học tập, giải trí) nhằm phục hồi, củng cố, tăng cường chức năng vận động, giác quan, nhận thức và giúp người bệnh đạt mức độc lập tối đa, hòa nhập cộng đồng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B: SAI vì đây là mô tả của **Điện trị liệu / Vật lý trị liệu bằng tác nhân vật lý**.\n- C: SAI vì luyện phát âm, chỉnh giọng và can thiệp rối loạn nuốt là lĩnh vực của **Âm ngữ trị liệu (Speech-Language Therapy)**.\n- D: SAI vì đây là lĩnh vực của **Phẫu thuật chấn thương chỉnh hình**, không phải Hoạt động trị liệu."
     },
     {
       "id": "q_19",
       "num": 19,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 19 (Câu 12 - Ý 4/4 - ĐHYHN). Quan trọng nhất trong tư vấn hoạt động trị liệu?",
+      "q": "Câu 19 (Câu 12 - Ý 4/4 - ĐHYHN). Nguyên tắc quan trọng nhất trong tư vấn hoạt động trị liệu là gì?",
       "options": [
-        "A. Cần cân bằng giữa nhu cầu và khả năng",
-        "B. Tập trung vào những hạn chế và tham gia của bệnh nhân",
+        "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh",
+        "B. Tập trung vào những hạn chế và sự tham gia của bệnh nhân",
         "C. Tập trung vào khiếm khuyết của bệnh nhân",
         "D. Tư vấn người nhà chấp nhận tàn tật"
       ],
       "correct_idx": 0,
-      "ans": "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong phần giải thích).",
+      "ans": "A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Câu 29: A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh (Kèm định nghĩa chuẩn của Câu 13, 14, 15 trong.",
       "stem_id": "case_s312_1_phcn_r16",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu và Hoạt động trị liệu):\n- Khi thiết kế và tư vấn hoạt động trị liệu cho người bệnh, điều cốt lõi nhất là phải 'Cân bằng giữa nhu cầu (mong muốn, mục tiêu sinh hoạt/nghề nghiệp) và khả năng thực tế còn lại của người bệnh' (Đáp án A). Nếu bài tập vượt quá khả năng sẽ gây thất vọng, quá tải; nếu thấp hơn nhu cầu sẽ không giúp người bệnh độc lập tối đa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân) SAI vì Hoạt động trị liệu không chỉ nhìn vào hạn chế mà phải khai thác tối đa 'khả năng/chức năng còn lại' kết hợp điều chỉnh môi trường và dụng cụ trợ giúp.\n- Phương án C (Chỉ tập trung vào khiếm khuyết của bệnh nhân) SAI vì việc điều trị ở cấp độ khiếm khuyết cấu trúc/sinh lý đơn thuần là mục tiêu của y học điều trị và vật lý trị liệu cơ bản; còn Hoạt động trị liệu hướng tới cấp độ Hoạt động (Activity) và Sự tham gia (Participation) trong đời sống hàng ngày.\n- Phương án D (Tư vấn người nhà chấp nhận tàn tật) SAI vì triết lý của PHCN và HĐTL là khắc phục tàn tật, cải thiện môi trường để người bệnh độc lập tối đa, không bao giờ khuyên cam chịu/chấp nhận tàn tật."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo tài liệu giảng dạy của Bộ môn PHCN ĐHYHN, nguyên tắc cốt lõi số một khi lập kế hoạch và tư vấn hoạt động trị liệu là **A. Cần cân bằng giữa nhu cầu và khả năng của người bệnh**.\n- Nếu mục tiêu đặt ra cao hơn năng lực thực tế sẽ khiến bệnh nhân kiệt sức, nản chí và dễ bỏ tập; ngược lại nếu đặt quá thấp so với mong muốn sinh hoạt - nghề nghiệp sẽ bỏ lỡ tiềm năng phục hồi tối đa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Tập trung vào những hạn chế và sự tham gia của bệnh nhân: SAI vì cách tiếp cận phiến diện chỉ xoáy vào mặt hạn chế mà quên phát huy phần năng lực bảo tồn.\n- C. Tập trung vào khiếm khuyết của bệnh nhân: SAI vì việc xử lý riêng lẻ tổn thương cấu trúc thuộc phạm vi y học cơ bản; còn tư vấn HĐTL chú trọng sự thích nghi tổng thể trong đời sống.\n- D. Tư vấn người nhà chấp nhận tàn tật: SAI vì hoàn toàn đi ngược tinh thần chủ động khắc phục khuyết tật và hòa nhập xã hội."
     },
     {
       "id": "q_20",
@@ -384,13 +384,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Vận động trị liệu, hoạt động trị liệu",
       "q": "Câu 20 (Câu 14 - ĐHYHN). Đau khớp vai trái, hạn chế vận động gấp, duỗi và xoay vai, chẩn đoán viêm quanh khớp vai. Tư vấn bài tập tại nhà cho bệnh nhân, TRỪ?",
       "options": [
-        "A. Leo xà đơn (đu xà đơn)",
+        "A. Leo xà đơn",
         "B. Tập ròng rọc",
         "C. Tập bò tường / thang tường",
         "D. Tập con lắc Codman / bài tập vẩy tay"
       ],
       "correct_idx": 0,
-      "ans": "A. Leo xà đơn (Đu xà đơn)",
+      "ans": "A. Leo xà đơn",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Câu 20: A. Leo xà đơn (Đu xà đơn) | Câu 21: A. Siêu âm.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích Câu 20 (Tư vấn bài tập cho bệnh nhân Viêm quanh khớp vai, TRỪ -> Chọn A. Leo xà đơn):\n- Trong Viêm quanh khớp vai (đặc biệt thể đông cứng khớp vai / viêm dính bao khớp hoặc viêm gân chóp xoay), bao khớp và gân cơ quanh vai đang bị viêm, dày dính và hạn chế tầm vận động gấp, duỗi, dạng, xoay. Các bài tập chuẩn trong PHCN là: Bài tập đung đưa con lắc Codman, bài tập ròng rọc (dùng tay lành kéo tay bệnh), bài tập bò tường (thang tường), bài tập với gậy.\n- Tuyệt đối KHÔNG tập 'Leo xà đơn / Đu xà đơn' vì khi treo toàn bộ trọng lượng cơ thể lên khớp vai đang viêm và hạn chế tầm vận động sẽ gây quá tải đột ngột, gây hội chứng va chạm dưới mỏm cùng vai (impingement) và có thể làm rách gân cơ chóp xoay (gân cơ trên gai) hoặc rách bao khớp.\n2. Giải thích Câu 21 (Phương pháp VLTL chống dính khớp/làm mềm bao khớp trong Viêm quanh khớp vai -> Chọn A. Siêu âm):\n- Siêu âm trị liệu vừa có tác dụng nhiệt sâu (tăng nhiệt độ tại bao khớp và gân sâu, nơi nhiệt nông không tới được), vừa có tác dụng cơ học (hiệu ứng vi xoa bóp và tạo lỗ hỗng - cavitation) và hóa học -> làm lỏng các bó sợi collagen bị kết dính, tăng tính đàn hồi của bao khớp, phá vỡ tổ chức xơ dính trong viêm quanh khớp vai thể đông cứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 20: Phương án B (Tập ròng rọc), C (Bò tường/thang tường), D (Bài tập con lắc Codman) SAI vì đây là 3 bài tập kinh điển ĐÚNG được chỉ định hàng ngày để lấy lại tầm vận động khớp vai cho bệnh nhân viêm quanh khớp vai. Phương án A (Đu/leo xà đơn) chỉ ĐÚNG đối với người khỏe mạnh tập thể hình hoặc thanh thiếu niên tập kéo giãn cột sống khi khớp vai hoàn toàn bình thường.\n- Ở Câu 21: Phương án B (Điện xung) chủ yếu có tác dụng giảm đau và kích thích thần kinh cơ chứ không làm phân tách sợi collagen bị xơ dính. Phương án C (Hồng ngoại) và D (Chườm nóng) là nhiệt nông, chỉ xuyên sâu được 1-3 mm dưới da nên không tác động trực tiếp làm mềm bao khớp vai nằm ở sâu như Siêu âm trị liệu; B, C, D sẽ ĐÚNG nếu mục tiêu chỉ là giảm đau bề mặt và thư giãn cơ nông trước khi tập.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 14 gồm 2 câu hỏi liên tiếp về bệnh nhân Viêm quanh khớp vai (Câu 20: Tư vấn bài tập tại nhà, TRỪ; Câu 21: Phương pháp vật lý trị liệu làm mềm tổ chức liên kết, chống dính khớp). ĐÃ SỬA GÌ: Bổ sung các phương án C, D còn thiếu ở câu 20 ('C. Tập bò tường / thang tường; D. Tập con lắc Codman / bài tập vẩy tay') và chuẩn hóa câu dẫn câu 21. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án Câu 20: A (Leo xà đơn / Đu xà đơn) và Câu 21: A (Siêu âm trị liệu)."
     },
@@ -399,16 +399,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 21,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 21 (Câu 15 - ĐHYHN). Câu 9: Tư vấn đau thắt lưng mạn, chọn nhiều đáp án:",
+      "q": "Câu 21 (Câu 15 - ĐHYHN). Tư vấn đau thắt lưng mạn tính gồm 3 nội dung đúng nào sau đây?\na. Giảm cân khi BMI > 20\nb. Tập dáng đi\nc. Tập thể dục, thể thao\nd. Mang nẹp thường xuyên\ne. Tập cơ bụng, cơ lưng",
       "options": [
-        "A. Giảm cân khi BMI >20",
-        "B. Tập dáng đi",
-        "C. Tập thể dục, thể thao",
-        "D. Mang nẹp thường xuyên",
-        "E. Tập cơ bụng, cơ lưng"
+        "A. a, b, c",
+        "B. b, c, e",
+        "C. a, c, d",
+        "D. b, d, e"
       ],
       "correct_idx": 1,
-      "ans": "B, C, E (B. Tập dáng đi; C. Tập thể dục, thể thao; E. Tập cơ bụng, cơ lưng)",
+      "ans": "B. b, c, e",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: B, C, E (B. Tập dáng đi; C. Tập thể dục, thể thao; E. Tập cơ bụng, cơ lưng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh đau thắt lưng), trong giai đoạn đau thắt lưng MẠN TÍNH, các nội dung tư vấn và tập luyện cốt lõi bao gồm:\n- Tập mạnh nhóm cơ thân mình (cơ bụng và cơ lưng - E): Cơ bụng và cơ lưng khỏe tạo thành một 'đai sinh học tự nhiên' nâng đỡ cột sống thắt lưng, giảm tải trọng lên đĩa đệm và các khớp liên mấu.\n- Tập sửa dáng đi và tư thế sinh hoạt/lao động đúng (B): Giữ đường cong sinh lý cột sống khi đi đứng, ngồi làm việc, bê vác vật nặng (gập gối, giữ thẳng lưng).\n- Tập thể dục, thể thao vừa sức (C): Các môn thể thao giảm tải hoặc vận động nhịp nhàng không gây xoắn vặn cột sống như bơi lội, đi bộ trên mặt phẳng, đạp xe giúp duy trì độ dẻo dai và sức bền cơ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Giảm cân khi BMI > 20) SAI vì: Theo tiêu chuẩn phân loại BMI (WHO/IDI & WPRO cho người châu Á), BMI từ 18,5 - 22,9 kg/m² là bình thường (thừa cân khi BMI >= 23 và béo phì khi BMI >= 25; hoặc theo chuẩn WHO quốc tế thừa cân là >= 25). Do đó BMI = 20-22 là hoàn toàn bình thường, không có chỉ định giảm cân. Phương án A chỉ ĐÚNG khi bệnh nhân có thừa cân, béo phì (BMI >= 23 hoặc >= 25 kg/m²).\n- Phương án D (Mang nẹp cột sống thường xuyên) SAI vì: Trong đau thắt lưng mạn tính thông thường, việc đeo đai/áo nẹp cột sống thường xuyên kéo dài sẽ làm các cơ bụng và cơ lưng bị ỷ lại, dẫn đến TEO CƠ và yếu cơ thân mình, làm bệnh mạn tính nặng hơn. Phương án D chỉ ĐÚNG trong giai đoạn đau thắt lưng CẤP / BÁN CẤP (đeo ngắn hạn khi phải đi lại/ngồi) hoặc khi có mất vững cột sống thực thể (như trượt đốt sống nặng, xẹp đốt sống do loãng xương/u).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc chưa điền `raw_answer` (mặc dù trùng nội dung với mục 35 phía sau). ĐÃ SỬA GÌ: Điền đầy đủ đáp án chuẩn theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng). ĐÁP ÁN THAY ĐỔI RA SAO: Chọn B, C, E (Tập dáng đi; Tập thể dục, thể thao phù hợp như bơi, đi bộ, đạp xe; Tập mạnh cơ bụng, cơ lưng)."
     },
@@ -417,43 +416,43 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 22,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 22 (Câu 16 - Ý 1/3 - K118 PH). : thợ may ngồi làm việc liên tiếp, ko vận động, bmi 21,5kg/m2 bị đau cơ học\nthôi, k có thần kinh đâu",
+      "q": "Câu 22 (Câu 16 - Ý 1/3 - K118 PH). Bệnh nhân thợ may ngồi làm việc liên tục, ít vận động, BMI 21,5 kg/m², bị đau thắt lưng cơ học (không có dấu hiệu chèn ép rễ thần kinh). Khuyến cáo nào KHÔNG phù hợp cho bệnh nhân này?",
       "options": [
-        "A. Giảm cân",
-        "B. Cần cân bằng giữa nhu cầu và khả năng",
-        "C. Mang nẹp",
-        "D. Hạn chế thể dục thể thao"
+        "A. Nghỉ giải lao ngắn định kỳ sau mỗi 45–60 phút",
+        "B. Điều chỉnh tư thế ngồi làm việc và chiều cao bàn ghế phù hợp",
+        "C. Mang nẹp lưng hỗ trợ ngắn hạn khi đau cấp",
+        "D. Hạn chế thể dục thể thao hoàn toàn"
       ],
       "correct_idx": 3,
-      "ans": "D. Hạn chế thể dục thể thao",
+      "ans": "D. Hạn chế thể dục thể thao hoàn toàn",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 11.1: D. Hạn chế thể dục thể thao | 11.2: A. Giảm cân.",
-      "_e": 2,
-      "stem_id": "case_s312_1_phcn_r19"
+      "stem_id": "case_s312_1_phcn_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân làm nghề thợ may ngồi cúi lâu liên tục, ít vận động bị đau thắt lưng cơ học đơn thuần. Chiến lược PHCN quan trọng là tăng cường vận động thể lực phù hợp (đi bộ, bơi lội, tập mạnh cơ lưng - bụng) kết hợp sửa tư thế lao động.\n- Do đó, khuyến cáo **D. Hạn chế thể dục thể thao hoàn toàn** là SAI và không phù hợp (người bệnh chỉ hạn chế vận động gắng sức vài ngày đầu đợt đau cấp dữ dội hoặc tránh môn xoắn vặn mạnh cột sống).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Nghỉ giải lao ngắn định kỳ sau mỗi 45–60 phút: SAI (không chọn) vì đứng dậy đi lại, vươn vai định kỳ giúp giảm tải đĩa đệm và giãn cơ cạnh sống.\n- B. Điều chỉnh tư thế ngồi làm việc và chiều cao bàn ghế phù hợp: SAI (không chọn) vì sửa tư thế công thái học (ergonomics) là cốt lõi trong phòng đau thắt lưng nghề nghiệp ở thợ may.\n- C. Mang nẹp lưng hỗ trợ ngắn hạn khi đau cấp: SAI (không chọn) vì có thể dùng áo nẹp lưng ngắn hạn trong đợt đau cấp khi phải ngồi lâu (chỉ tránh đeo kéo dài thường xuyên gây yếu cơ)."
     },
     {
       "id": "q_23",
       "num": 23,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 23 (Câu 16 - Ý 2/3 - K118 PH). 1 Tư vấn quan tâm gì ở bệnh nhân trừ",
+      "q": "Câu 23 (Câu 16 - Ý 2/3 - K118 PH). Tư vấn các yếu tố cần quan tâm ở bệnh nhân này, trừ:",
       "options": [
         "A. Thời gian nghỉ ngắn",
         "B. Tư thế ngồi làm việc",
         "C. Tránh bê vác đồ nặng",
         "D. Hạn chế thể dục thể thao"
       ],
-      "correct_idx": 0,
-      "ans": "A. Giảm cân",
+      "correct_idx": 3,
+      "ans": "D. Hạn chế thể dục thể thao",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 11.1: D. Hạn chế thể dục thể thao | 11.2: A. Giảm cân.",
-      "_e": 2,
-      "stem_id": "case_s312_1_phcn_r19"
+      "stem_id": "case_s312_1_phcn_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Với thợ may bị đau thắt lưng cơ học do ngồi lâu ít vận động, cần khuyến khích bệnh nhân tập thể dục thể thao đều đặn, phù hợp (đi bộ, bơi, đạp xe, bài tập mạnh cơ thân mình) để tăng sức bền cột sống.\n- Vì vậy, phương án cần loại trừ (\"trừ\") là **D. Hạn chế thể dục thể thao**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Thời gian nghỉ ngắn: SAI (không chọn) vì nghỉ giải lao ngắn xen kẽ khi ngồi may liên tục là biện pháp đúng giúp giảm áp lực tĩnh lên đĩa đệm thắt lưng.\n- B. Tư thế ngồi làm việc: SAI (không chọn) vì điều chỉnh ghế có tựa lưng và giữ cột sống thẳng là tư vấn bắt buộc ở nghề thợ may.\n- C. Tránh bê vác đồ nặng: SAI (không chọn) vì tránh mang vác nặng sai tư thế giúp phòng ngừa trượt đốt sống và thoát vị đĩa đệm."
     },
     {
       "id": "q_24",
       "num": 24,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 24 (Câu 16 - Ý 3/3 - K118 PH). Tư vấn, trừ",
+      "q": "Câu 24 (Câu 16 - Ý 3/3 - K118 PH). Nội dung tư vấn cho bệnh nhân này, trừ:",
       "options": [
         "A. Giảm cân",
         "B. Tập dáng đi",
@@ -463,24 +462,23 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "correct_idx": 0,
       "ans": "A. Giảm cân",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 11.1: D. Hạn chế thể dục thể thao | 11.2: A. Giảm cân.",
-      "_e": 2,
-      "stem_id": "case_s312_1_phcn_r19"
+      "stem_id": "case_s312_1_phcn_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đề bài cho rõ chỉ số **BMI = 21,5 kg/m²** — nằm hoàn toàn trong giới hạn cân nặng bình thường theo chuẩn WHO châu Á (18,5–22,9 kg/m²).\n- Do đó, bệnh nhân **không có chỉ định giảm cân** → Câu hỏi ngoại trừ (\"trừ\") chọn **A. Giảm cân**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Tập dáng đi: SAI (không chọn) vì rèn luyện dáng đi và tư thế đúng giúp bảo vệ đường cong sinh lý cột sống.\n- C. Mang nẹp: SAI (không chọn) vì có thể mang áo nẹp lưng hỗ trợ ngắn hạn khi đau nhiều hoặc lúc phải ngồi làm việc kéo dài (lưu ý chỉ không đeo thường xuyên kéo dài).\n- D. Tập thể dục thể thao: SAI (không chọn) vì tập thể dục nhẹ nhàng phù hợp là nền tảng điều trị đau thắt lưng cơ học ở người ít vận động. (Lưu ý: phương án A. Giảm cân chỉ ĐÚNG khi bệnh nhân thừa cân/béo phì BMI ≥ 23–25 kg/m²)."
     },
     {
       "id": "q_25",
       "num": 25,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 25 (Câu 17 - K118 PH). Câu 12: người này đau thắt lưng lan ra mặt sau đùi, trượt L5 ra trước độ I thì nên\ntập các bài gì. Chọn nhiều ý",
+      "q": "Câu 25 (Câu 17 - K118 PH). Bệnh nhân đau thắt lưng lan ra mặt sau đùi, trượt đốt sống L5 ra trước độ I nên tập 3 môn thể thao nào sau đây?\na. Đi bộ\nb. Đạp xe\nc. Bơi\nd. Tennis\ne. Golf",
       "options": [
-        "A. Đi bộ",
-        "B. Đạp xe",
-        "C. Bơi",
-        "D. Tennis",
-        "E. Golf Chọn 3 trong 5"
+        "A. a, b, c",
+        "B. a, c, d",
+        "C. b, d, e",
+        "D. a, b, e"
       ],
       "correct_idx": 0,
-      "ans": "a, b, c (a. Đi bộ; b. Đạp xe; c. Bơi)",
+      "ans": "A. a, b, c",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: a, b, c (a. Đi bộ; b. Đạp xe; c. Bơi).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\n- Bệnh nhân bị đau thắt lưng lan xuống mặt sau đùi (đau thần kinh tọa) kèm trượt đốt sống L5 ra trước độ I. Khi lựa chọn môn thể dục thể thao cho bệnh nhân đau thắt lưng và trượt đốt sống nhẹ (độ I), nguyên tắc là chọn các môn vận động nhịp nhàng, đối xứng, ít gây tải trọng dồn nén dọc trục và TUYỆT ĐỐI TRÁNH các động tác ưỡn quá mức hoặc xoay vặn cột sống đột ngột.\n- 3 môn thể thao phù hợp nhất là:\n  + Bơi lội (c): Nước nâng đỡ trọng lượng cơ thể, giải phóng áp lực lên đĩa đệm và đốt sống L5, đồng thời tập mạnh toàn bộ cơ lưng.\n  + Đạp xe (b): Tư thế ngồi đạp xe hơi gập nhẹ cột sống thắt lưng ra trước giúp mở rộng lỗ liên hợp và ống sống, giảm trượt L5 ra trước (vốn tăng lên khi ưỡn lưng).\n  + Đi bộ trên mặt phẳng bằng giày đế mềm (a): Vận động nhẹ nhàng, duy trì sức bền và tuần hoàn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án d (Tennis) và e (Golf) SAI vì: Cả Tennis và Golf đều là các môn thể thao đòi hỏi động tác XOẮN VẶN CỘT SỐNG THẮT LƯNG cực mạnh với tốc độ cao (động tác swing trong golf, phát bóng và đánh bóng trong tennis) kèm theo dồn lực bất đối xứng một bên. Ở bệnh nhân đang có trượt đốt sống L5 độ I và chèn ép rễ thần kinh tọa, chơi Tennis hoặc Golf sẽ làm tăng độ trượt đốt sống, gây rách thêm vòng xơ đĩa đệm và làm nặng nề tình trạng chèn ép rễ thần kinh.\n- Khi nào d, e ĐÚNG: Chỉ dành cho người có cột sống hoàn toàn khỏe mạnh, vững chắc, không có bệnh lý thoát vị đĩa đệm hay mất vững/trượt đốt sống.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nCâu hỏi chuẩn xác, đầy đủ 5 lựa chọn (chọn 3 trong 5). ĐÃ SỬA GÌ: Không cần sửa nội dung câu hỏi. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án a, b, c (Đi bộ, Đạp xe, Bơi lội)."
     },
@@ -497,7 +495,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Cố định bất động tuyệt đối chi thể tổn thương trong suốt quá trình điều trị"
       ],
       "correct_idx": 0,
-      "ans": "Thiết kế của bài tập Hoạt động trị liệu dựa trên nguyên tắc sinh cơ học và được lồng ghép trong các hoạt động sinh hoạt hàng ngày (Can thiệp PHCN và sinh cơ học).",
+      "ans": "A. Dựa trên nguyên tắc sinh cơ học và được lồng ghép trực tiếp trong các hoạt động sinh hoạt hàng ngày (ADL) có mục đích của người bệnh",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: Thiết kế của bài tập Hoạt động trị liệu dựa trên nguyên tắc sinh cơ học và được lồng ghép trong các hoạt động .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Hoạt động trị liệu - mục Các nguyên lý cơ bản của Hoạt động trị liệu):\nHoạt động trị liệu được xây dựng trên 7 khung lý thuyết / nguyên lý cơ bản:\n1. Can thiệp Phục hồi chức năng và Sinh cơ học (Biomechanical & Rehabilitative approach): Thiết kế của bài tập HĐTL dựa trên nguyên tắc SINH CƠ HỌC (tầm vận động khớp, sức mạnh cơ, sức bền, đòn bẩy cơ học) và được LỒNG GHÉP TRONG CÁC HOẠT ĐỘNG HÀNG NGÀY (ADL) kết hợp sử dụng dụng cụ trợ giúp để bù trừ chức năng thiếu hụt.\n2. Can thiệp hành vi (Behavioral): Áp dụng cho bệnh lý tâm thần và rối loạn hành vi ứng xử.\n3. Can thiệp nhận thức (Cognitive): Áp dụng cho người bệnh tổn thương não.\n4. Phương pháp tương tác linh hoạt theo Toglia (Dynamic interactional approach).\n5. Can thiệp tầng bậc về nhận thức theo Allen (Allen's cognitive levels).\n6. Quá trình phát triển cuộc đời (Developmental): Hoạt động can thiệp gắn với từng giai đoạn lứa tuổi phát triển.\n7. Điều hòa và xử lý giác quan (Sensory Integration): Giúp cảm nhận và đáp ứng kích thích từ môi trường cân bằng hơn (đặc biệt ở trẻ tự kỷ, bại não).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Nếu phương án nói 'Hoạt động trị liệu chỉ tập các cử động khớp đơn thuần lặp đi lặp lại không gắn với mục đích sinh hoạt' thì đó là SAI vì đó là đặc trưng của Vận động trị liệu (tập tầm vận động, tập cơ đơn thuần); điểm khác biệt cốt lõi của Hoạt động trị liệu là phải lồng ghép nguyên tắc sinh cơ học vào các HOẠT ĐỘNG CÓ MỤC ĐÍCH (ăn uống, mặc quần áo, viết chữ, lao động nghề nghiệp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nCâu hỏi gốc chỉ ghi ngắn gọn câu dẫn và ghi chú các nguyên lý. ĐÃ SỬA GÌ: Tái cấu trúc thành câu hỏi trắc nghiệm hoàn chỉnh theo đúng mục 'Các nguyên lý cơ bản trong Hoạt động trị liệu' (Giáo trình PHCN ĐHY Hà Nội): 'Trong Hoạt động trị liệu cho bệnh nhân tổn thương vận động (như sau chấn thương, bệnh lý cơ xương khớp, thần kinh), thiết kế bài tập Hoạt động trị liệu dựa trên nguyên tắc nào và thực hiện ra sao?' với 4 phương án A, B, C, D. ĐÁP ÁN THAY ĐỔI RA SAO: Khẳng định đáp án chuẩn: Thiết kế bài tập dựa trên nguyên tắc sinh cơ học và được lồng ghép trong các hoạt động sinh hoạt hàng ngày."
     },
@@ -506,36 +504,36 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 27,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 27 (Câu 19 - Ý 1/3 - ĐHYHN). : case 1 bệnh nhân loãng xương đã bơm xi măng, mới mổ khớp háng, bệnh\nnhân đã đi lại được:",
+      "q": "Câu 27 (Câu 19 - Ý 1/3 - ĐHYHN). Bệnh nhân loãng xương đã bơm xi măng đốt sống, sau phẫu thuật thay khớp háng hiện đã đi lại được. Bài tập vận động trị liệu phù hợp nhất là:",
       "options": [
-        "A. Tập vận động chủ động (tập mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi; lưu ý tránh gập háng > 90 độ, khép háng quá đường giữa và xoay trong khớp háng)",
+        "A. Tập vận động chủ động, tăng mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi",
         "B. Tập thụ động",
         "C. Tập gập háng quá 90 độ và khép háng",
         "D. Bất động tại giường"
       ],
       "correct_idx": 0,
-      "ans": "Tập vận động chủ động (tập mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi; lưu ý tránh gập háng > 90 độ, khép háng quá đường giữa và xoay trong khớp háng)",
+      "ans": "A. Tập vận động chủ động, tăng mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 16.1: Tập vận động chủ động (tập mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi; lưu ý tránh gập háng .",
-      "_e": 3,
-      "stem_id": "case_s312_1_phcn_r22"
+      "stem_id": "case_s312_1_phcn_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân sau phẫu thuật khớp háng **hiện đã đi lại được** (đã qua giai đoạn nằm giường và tập đứng ban đầu, cơ lực chi dưới tốt).\n- Bài tập vận động trị liệu phù hợp là **A. Tập vận động chủ động, tăng mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi** (ưu tiên cơ dạng háng/mông nhỡ, cơ duỗi háng, tập đi trên mặt phẳng và lên xuống cầu thang), đồng thời tuân thủ nghiêm ngặt quy tắc phòng trật khớp háng nhân tạo: **tránh gập háng > 90°, không khép háng quá đường giữa (bắt chéo chân) và không xoay trong khớp háng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Tập thụ động: SAI vì tập thụ động chỉ áp dụng khi cơ lực bậc 0–1 (liệt hoàn toàn) hoặc giai đoạn rất sớm chưa tự co cơ được.\n- C. Tập gập háng quá 90 độ và khép háng: SAI nghiêm trọng vì đây là nhóm tư thế **chống chỉ định tuyệt đối** sau thay khớp háng (đường mổ sau - ngoài) do nguy cơ cao gây trật khớp háng nhân tạo.\n- D. Bất động tại giường: SAI vì gây teo cơ, loãng xương nặng hơn, cứng khớp và huyết khối tĩnh mạch sâu."
     },
     {
       "id": "q_28",
       "num": 28,
       "part": "Phần I",
       "topic": "Vận động trị liệu, hoạt động trị liệu",
-      "q": "Câu 28 (Câu 19 - Ý 2/3 - ĐHYHN). Bệnh nhân này tập vận động",
+      "q": "Câu 28 (Câu 19 - Ý 2/3 - ĐHYHN). Chế độ tập vận động nào phù hợp cho bệnh nhân ở giai đoạn này?",
       "options": [
         "A. Tập chủ động và tập dáng đi, thăng bằng",
-        "B. Tập thụ động",
+        "B. Tập thụ động hoàn toàn tại giường",
         "C. Tập gập háng quá 90 độ và khép háng",
-        "D. Gậy"
+        "D. Bất động khớp háng tuyệt đối"
       ],
-      "correct_idx": 3,
-      "ans": "D. Gậy",
+      "correct_idx": 0,
+      "ans": "A. Tập chủ động và tập dáng đi, thăng bằng",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 16.1: Tập vận động chủ động (tập mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi; lưu ý tránh gập háng .",
-      "_e": 3,
-      "stem_id": "case_s312_1_phcn_r22"
+      "stem_id": "case_s312_1_phcn_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Mốc lâm sàng quyết định là bệnh nhân đã bước đi được sau phẫu thuật, chứng tỏ sức cơ chi dưới đã phục hồi tốt (đạt mức độ 4/5 trở lên).\n- Chiến lược tập luyện giai đoạn này nhấn mạnh vào **A. Tập chủ động và tập dáng đi, thăng bằng**: luyện đứng một chân có vịn, tập bước lên xuống bậc, tăng sức bền cơ dang và cơ duỗi háng nhằm ổn định khung chậu và chống té ngã trên nền loãng xương.\n\n🔍 PHÂN TÍCH PHƯƠNG ÁN SAI:\n- B (Tập thụ động hoàn toàn tại giường): Chưa thích hợp vì phương pháp thụ động chỉ định cho chi liệt độ 0–1 chưa tự chủ co cơ.\n- C (Tập gập háng quá 90 độ và khép háng): Nguy hiểm do vi phạm giới hạn an toàn sinh cơ học của chỏm nhân tạo, trực tiếp gây trật khớp.\n- D (Bất động khớp háng tuyệt đối): Phản tác dụng, thúc đẩy loãng xương nặng thêm, dính khớp và tắc tĩnh mạch sâu."
     },
     {
       "id": "q_29",
@@ -544,16 +542,16 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Vận động trị liệu, hoạt động trị liệu",
       "q": "Câu 29 (Câu 19 - Ý 3/3 - ĐHYHN). Chọn dụng cụ hỗ trợ cho bệnh nhân:",
       "options": [
-        "A. khung tập đi",
-        "B. xe lăn",
-        "C. nạng",
-        "D. gậy"
+        "A. Khung tập đi",
+        "B. Xe lăn",
+        "C. Nạng",
+        "D. Gậy"
       ],
       "correct_idx": 3,
       "ans": "D. Gậy",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: 16.1: Tập vận động chủ động (tập mạnh cơ quanh khớp háng, tập thăng bằng và sửa dáng đi; lưu ý tránh gập háng .",
-      "_e": 3,
-      "stem_id": "case_s312_1_phcn_r22"
+      "stem_id": "case_s312_1_phcn_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đề bài nhấn mạnh bệnh nhân sau phẫu thuật khớp háng **hiện đã đi lại được** (đã vượt qua giai đoạn đầu cần khung tập đi).\n- Dụng cụ hỗ trợ di chuyển phù hợp nhất lúc này là **D. Gậy** (gậy 1 chân hoặc 3–4 chân cầm ở tay đối diện bên chân mổ) giúp mở rộng chân đế thăng bằng, giảm khoảng 20–25% trọng lượng dồn lên khớp háng và phòng ngã trên nền bệnh nhân loãng xương.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Khung tập đi: SAI ở giai đoạn bệnh nhân đã đi lại tốt vì khung tập đi cồng kềnh, khó đi cầu thang; khung tập đi chỉ ĐÚNG trong giai đoạn sớm 1–2 tuần đầu ngay sau mổ khi mới tập đứng và bước đi.\n- B. Xe lăn: SAI vì bệnh nhân đã đi lại được; xe lăn chỉ dùng khi liệt hai chi dưới hoặc chống chỉ định tỳ nén hoàn toàn hai chân.\n- C. Nạng: Không phù hợp bằng gậy ở người loãng xương đã đi lại được vì nạng nách dễ chèn ép đám rối cánh tay và đòi hỏi sức chi trên lớn; nạng chỉ dùng giai đoạn chuyển tiếp (tuần 2–4) khi cần tỳ một phần trọng lượng."
     },
     {
       "id": "q_30",
@@ -579,13 +577,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Vận động trị liệu, hoạt động trị liệu",
       "q": "Câu 31 (Câu 21 - RV đợt 2). Hoạt động trị liệu là:",
       "options": [
-        "A. Phcn tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp",
+        "A. PHCN tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp",
         "B. Chỉ tập trung điều trị khỏi hoàn toàn tổn thương giải phẫu",
         "C. Chỉ áp dụng cho bệnh nhân liệt hoàn toàn không còn khả năng lao động",
         "D. Chỉ sử dụng các tác nhân vật lý như nhiệt, điện, ánh sáng"
       ],
       "correct_idx": 0,
-      "ans": "A. Phục hồi chức năng tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp",
+      "ans": "A. PHCN tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp",
       "hint": "Gợi ý (Vận động trị liệu, hoạt động trị liệu): Đối chiếu chuẩn kiến thức Vận động trị liệu, hoạt động trị liệu ĐHYHN. Đáp án chuẩn: A. Phục hồi chức năng tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Hoạt động trị liệu):\n- Hoạt động trị liệu (Occupational Therapy) sử dụng các hoạt động có mục đích (sinh hoạt hàng ngày, lao động, giải trí) nhằm: (1) Phục hồi chức năng bị tổn thương (vận động tinh bàn tay, nhận thức, giác quan); (2) Khai thác và tăng cường tối đa chức năng còn lại của người bệnh (thông qua tập thích nghi và dụng cụ trợ giúp); (3) Phòng ngừa thương tật thứ phát (teo cơ, cứng khớp, trầm cảm do bất động); và (4) Tư vấn, đánh giá tiền hướng nghiệp và hướng nghiệp giúp người bệnh tái hòa nhập xã hội (Đáp án A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung điều trị khỏi hoàn toàn tổn thương giải phẫu) SAI vì nhiều tổn thương thần kinh trung ương (đột quỵ, chấn thương tủy sống, bại não) để lại di chứng cấu trúc vĩnh viễn; HĐTL không nhằm xóa bỏ sẹo não/tủy mà giúp bệnh nhân độc lập tối đa bất chấp khiếm khuyết đó.\n- Phương án C (Chỉ áp dụng cho bệnh nhân liệt hoàn toàn) SAI vì HĐTL áp dụng cho mọi mức độ giảm chức năng vận động, tinh thần, giác quan, nhận thức.\n- Phương án D (Sử dụng tác nhân vật lý như nhiệt, điện, ánh sáng) SAI vì đó là định nghĩa của Vật lý trị liệu (Physical Therapy / Modalities) chứ không phải Hoạt động trị liệu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nCâu hỏi gốc chỉ ghi lại phương án đúng A từ trí nhớ sinh viên đi thi. ĐÃ SỬA GÌ: Khôi phục đầy đủ 4 phương án A, B, C, D theo đúng định nghĩa và mục tiêu của Hoạt động trị liệu trong Giáo trình PHCN ĐHY Hà Nội (A. PHCN tổn thương, tăng cường chức năng còn lại, phòng thương tật thứ phát, hướng nghiệp; B. Chỉ tập trung điều trị khỏi hoàn toàn tổn thương giải phẫu; C. Chỉ áp dụng cho bệnh nhân liệt hoàn toàn không còn khả năng lao động; D. Chỉ sử dụng các tác nhân vật lý như nhiệt, điện, ánh sáng). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A."
     },
@@ -596,13 +594,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh đau thắt lưng",
       "q": "Câu 32 (Câu 22 - Ý 1/2 - ĐHYHN). Trên bệnh nhân có nẹp vít kim loại kết hợp xương, phương pháp vật lý trị liệu nào sau đây AN TOÀN có thể lựa chọn?",
       "options": [
-        "A. Sóng ngắn (nhiệt sâu cao tần) lên vùng có nẹp vít",
-        "B. Chườm nóng (nhiệt nông bề mặt)",
-        "C. Vi sóng (sóng cực ngắn) lên vùng có nẹp vít",
+        "A. Sóng ngắn lên vùng có nẹp vít",
+        "B. Chườm nóng bề mặt",
+        "C. Vi sóng lên vùng có nẹp vít",
         "D. Điện từ trường nhiệt tần số cao lên vùng có nẹp vít"
       ],
       "correct_idx": 1,
-      "ans": "B. Chườm nóng (nhiệt nông bề mặt)",
+      "ans": "B. Chườm nóng bề mặt",
       "hint": "Phân biệt nhiệt nông bề mặt với các phương thức nhiệt sâu điện từ (sóng ngắn, vi sóng) khi vùng điều trị có kim loại.",
       "stem_id": "case_s312_1_phcn_r25",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH PHCN ĐHYHN):\nTheo Giáo trình Phục hồi chức năng ĐHYHN (bài Nhiệt trị liệu và Điện trị liệu), kim loại cấy ghép trong cơ thể (nẹp vít kết hợp xương, khớp nhân tạo) là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của các phương thức nhiệt sâu bằng sóng điện từ cao tần như sóng ngắn, vi sóng vì sóng điện từ tập trung mật độ dòng điện quanh vật liệu kim loại, làm nóng chảy/tăng nhiệt đột ngột nẹp vít và gây bỏng sâu mô mềm lân cận.\n- Chườm nóng (túi chườm ấm/paraffin - nhiệt nông bề mặt chỉ xuyên sâu vài milimet vào da và mô dưới da) KHÔNG làm nóng nẹp vít ở sâu trong xương nên AN TOÀN để giảm đau, giãn cơ cho bệnh nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Sóng ngắn, C. Vi sóng và D. Điện từ trường nhiệt tần số cao: Đều là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI tại vùng có nẹp vít kim loại do nguy cơ sinh nhiệt khu trú gây bỏng sâu mô lành và hoại tử quanh xương. Các phương pháp này chỉ được áp dụng ở bệnh nhân đau cơ xương khớp KHÔNG có kim loại cấy ghép, máy tạo nhịp tim, khối u ác tính hay rối loạn cảm giác nhiệt."
@@ -630,16 +628,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 34,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 34 (Câu 23 - ĐHYHN). 12. Nghiệm pháp khám đau thắt lưng kiểu rễ (chọn 3 đáp án)",
+      "q": "Câu 34 (Câu 23 - ĐHYHN). Nghiệm pháp khám đau thắt lưng kiểu rễ gồm 3 nghiệm pháp nào sau đây?\na. Điểm đau Valleix\nb. Nghiệm pháp Valsalva\nc. Nghiệm pháp Lasègue\nd. Nghiệm pháp Barré chi dưới\ne. Dấu hiệu rung chuông",
       "options": [
-        "A. Walleix",
-        "B. Nghiệm pháp Valsava",
-        "C. Lasègue",
-        "D. Barre chi dưới",
-        "E. Rung chuông"
+        "A. a, b, d",
+        "B. b, c, d",
+        "C. a, c, e",
+        "D. a, d, e"
       ],
       "correct_idx": 2,
-      "ans": "A, C, E (A. Điểm đau Valleix; C. Nghiệm pháp Lasègue; E. Dấu hiệu rung chuông)",
+      "ans": "C. a, c, e",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: A, C, E (A. Điểm đau Valleix; C. Nghiệm pháp Lasègue; E. Dấu hiệu rung chuông).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh đau thắt lưng - mục Khám hội chứng rễ thần kinh thắt lưng - cùng):\nCác nghiệm pháp và dấu hiệu kinh điển đánh giá đau thắt lưng kiểu rễ (chèn ép rễ thần kinh tọa L5, S1) bao gồm:\n1. Điểm đau cạnh sống và Dấu hiệu bấm chuông / Rung chuông (E): Ấn vào điểm cạnh sống L4-L5 hoặc L5-S1 (cách gai sau 2 cm) gây đau chói tại chỗ và đau lan dọc theo đường đi của dây thần kinh tọa xuống chân.\n2. Hệ thống điểm đau Valleix (A): Ấn dọc theo đường đi của dây thần kinh tọa (điểm khuyết hông to, điểm giữa nếp lằn mông, điểm giữa mặt sau đùi, điểm hõm khoeo, điểm cổ xương mác, điểm mắt cá ngoài...) bệnh nhân rất đau.\n3. Nghiệm pháp căng rễ Lasègue (C): Bệnh nhân nằm ngửa, hai chân duỗi thẳng, thầy thuốc nâng từ từ một chân (gối duỗi thẳng) lên khỏi mặt giường; nếu < 70 độ bệnh nhân đau buốt từ thắt lưng/mông lan xuống mặt sau đùi và cẳng chân là Lasègue (+).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án D (Nghiệm pháp Barré chi dưới) SAI vì: Nghiệm pháp Barré chi dưới (bệnh nhân nằm sấp, cẳng chân để vuông góc 90 độ hoặc hợp với mặt giường góc 45 độ, bên liệt sẽ rơi xuống trước) là nghiệm pháp khám LIỆT VẬN ĐỘNG KÍN ĐÁO DO TỔN THƯƠNG BÓ THÁP (thần kinh trung ương - như trong đột quỵ não, u não), hoàn toàn KHÔNG phải nghiệm pháp khám đau thắt lưng kiểu rễ.\n- Phương án B (Nghiệm pháp Valsalva - rặn mạnh, ho, hắt hơi làm tăng áp lực dịch não tủy gây tăng đau rễ) tuy cũng gặp trong hội chứng rễ nhưng là nghiệm pháp tăng áp lực nội tủy gián tiếp; khi đề bài giới hạn chọn 3 nghiệm pháp khám trực tiếp rễ thần kinh tọa thì ưu tiên chọn bộ ba kinh điển Valleix (A) - Lasègue (C) - Rung chuông (E).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi chuẩn xác, đầy đủ 5 lựa chọn (chọn 3 đáp án đúng). ĐÃ SỬA GÌ: Sửa lỗi chính tả 'Walleix' thành 'Valleix', 'Valsava' thành 'Valsalva', 'Barre' thành 'Barré'. ĐÁP ÁN THAY ĐỔI RA SAO: Lưu ý trong 5 đáp án (A. Valleix, B. Nghiệm pháp Valsalva, C. Lasègue, D. Barré chi dưới, E. Rung chuông), cả A, C, E và B đều dương tính trong thoát vị đĩa đệm chèn ép rễ, nhưng 3 nghiệm pháp khám thực thể trực tiếp tại cột sống - chi dưới đặc hiệu nhất theo Giáo trình PHCN ĐHY Hà Nội là A (Điểm đau Valleix), C (Dấu hiệu Lasègue) và E (Dấu hiệu bấm/rung chuông). Giữ nguyên đáp án A, C, E."
     },
@@ -692,7 +689,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Tập đi trên các mặt phẳng"
       ],
       "correct_idx": 0,
-      "ans": "A. Tập leo cầu thang (nếu đã đi vững trên mặt phẳng) hoặc D. Tập đi trên các mặt phẳng (nếu mới bắt đầu đi lại được)",
+      "ans": "A. Tập leo cầu thang",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 27: A. Tập leo cầu thang (nếu đã đi vững trên mặt phẳng) hoặc D. Tập đi trên các mặt phẳng (nếu mới bắt đầ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\n1. Câu 27 (Vận động trị liệu tiếp theo): Theo tiến trình phục hồi di chuyển trong Giáo trình PHCN ĐHY Hà Nội: Tập ngồi thăng bằng -> Tập đứng thăng bằng -> Tập đi trong thanh song song / đi trên mặt phẳng -> Tập đi trên các địa hình khác nhau và tập lên xuống bậc thềm / cầu thang. Khi bệnh nhân sau PHCN đã tự đi lại được trên mặt phẳng, bước nâng cao tiếp theo để tái hòa nhập sinh hoạt trong gia đình là Tập leo cầu thang (A - theo quy tắc 'Lên lành - Xuống bệnh') hoặc tập đi vững trên các mặt phẳng khác nhau (D) để thích nghi môi trường.\n2. Câu 28 (Tư vấn cho gia đình bệnh nhân -> Chọn C. Để bệnh nhân thực hiện có theo dõi):\n- Nguyên tắc cốt lõi của PHCN là khuyến khích người bệnh tự thực hiện các hoạt động sinh hoạt hàng ngày ở mức độc lập cao nhất có thể (không làm thay hoàn toàn). Tuy nhiên, vì bệnh nhân này tuổi cao, có LOÃNG XƯƠNG và TIỀN SỬ ĐÃ NGÃ khi đi vệ sinh (nguy cơ gãy cổ xương đùi hoặc xẹp đốt sống rất cao nếu ngã lại), nên mức độ độc lập phù hợp nhất là 'Độc lập có giám sát / Để bệnh nhân tự thực hiện có sự theo dõi của người nhà' (và cải tạo nhà vệ sinh: lắp thanh vịn, thảm chống trượt, đủ ánh sáng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 27: Phương án C (Tập chạy) SAI hoàn toàn vì bệnh nhân lớn tuổi có loãng xương, thoái hóa cột sống và tiền sử ngã, chạy bộ gây chấn động dọc trục và nguy cơ ngã gãy xương cực kỳ cao.\n- Ở Câu 28: Phương án A (Chỉ ghi 'Gia đình theo dõi sát' hoặc làm thay bệnh nhân) chưa phản ánh được tính chủ động tự thực hiện của người bệnh trong PHCN. Phương án B (Để bệnh nhân tự thực hiện hoàn toàn không có giám sát) SAI vì bệnh nhân có tiền sử ngã khi đi vệ sinh và bị loãng xương, nếu bỏ mặc tự làm hoàn toàn không ai giám sát khi vào nhà tắm trơn trượt rất dễ ngã gãy xương nặng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 26 gồm 2 câu hỏi (27 và 28) về bệnh nhân nam có tiền sử loãng xương, thoái hóa cột sống, từng ngã khi đi vệ sinh, đã được PHCN và hiện tại ĐÃ ĐI ĐƯỢC. ĐÃ SỬA GÌ: Ở câu 27, cần đối chiếu kỹ giữa A ('Tập leo cầu thang') và D ('Tập đi trên các mặt phẳng'). Bệnh nhân mới phục hồi bước đầu ('đi được') trên nền loãng xương và tiền sử ngã trong nhà vệ sinh -> Mục tiêu vận động trị liệu tiếp theo để đảm bảo an toàn và nâng cao chức năng di chuyển là Tập đi vững trên các mặt phẳng khác nhau / tập thăng bằng (D) hoặc tiến tới tập leo cầu thang có vịn (A); tuy nhiên ở người già loãng xương mới tập đi lại được sau ngã, tập đi vững trên các mặt phẳng và tập thăng bằng (hoặc tập leo cầu thang tùy mức độ đề bài mô tả 'đã đi được trên mặt phẳng') cần được phân tích rõ cả hai. ĐÁP ÁN THAY ĐỔI RA SAO: Ở Câu 27: Nếu đề bài gốc ghi 'đã đi được trên mặt phẳng' thì bước tiếp theo là A (Tập leo cầu thang) hoặc B (Tập vận động có đối kháng nhẹ tăng sức mạnh cơ để phòng ngã); nếu mới chập chững đi được thì ưu tiên D (Tập đi trên các mặt phẳng). Ở Câu 28: Giữ nguyên đáp án C (Để bệnh nhân tự thực hiện tối đa nhưng có người theo dõi/giám sát để phòng ngã tái phát)."
     },
@@ -714,14 +711,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_1_phcn_r30",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\nCâu 17.1 (Đau lưng theo kiểu nào -> Chọn A. Đau theo rễ thần kinh):\n- Bệnh nhân đau thắt lưng lan xuống mặt sau đùi, nghiệm pháp căng rễ Lasègue (+) chứng tỏ có sự chèn ép/kích thích rễ thần kinh tọa (L5 hoặc S1) -> Đau theo rễ thần kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 17.2: Phương án B (Nghiệm pháp Lasègue) và C (Điểm đau Valleix) SAI HOÀN TOÀN khi hỏi về 'độ giãn cột sống thắt lưng' vì: Lasègue là nghiệm pháp kéo căng rễ thần kinh tọa khi bệnh nhân nằm ngửa nâng chân (cột sống thắt lưng nằm yên trên giường, không hề cúi giãn), còn Valleix là ấn tìm các điểm đau dọc đường đi của dây thần kinh tọa. Phương án B và C chỉ ĐÚNG khi câu hỏi hỏi: 'Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)'.\n- Ở Câu 17.1: Phương án B (Đau do sai tư thế) SAI vì đau cơ học do sai tư thế chỉ đau tại chỗ vùng thắt lưng, không lan xuống mặt sau đùi và Lasègue (-). Phương án C (Đau kiểu viêm) SAI vì đau kiểu viêm tăng về đêm và sáng sớm, cứng khớp buổi sáng > 30 phút, giảm khi vận động.\n- Ở Câu 17.3: Phương án A (Siêu âm chậu hông) chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa (u nang buồng trứng, u xơ tử cung), thai ngoài tử cung hoặc bệnh lý tiết niệu vùng tiểu khung.\n- D sai (Đau nội tạng quy chiếu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đau theo rễ thần kinh)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nam tiền sử thoái hóa cột sống có triệu chứng **đau thắt lưng lan xuống mặt sau đùi** kèm **nghiệm pháp căng rễ Lasègue dương tính** — đây là dấu hiệu điển hình của sự chèn ép/kích thích rễ thần kinh tọa (L5 hoặc S1) → Chẩn đoán kiểu đau là **A. Đau theo rễ thần kinh**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Đau do sai tư thế: SAI vì đau cơ học do sai tư thế chỉ đau khu trú tại chỗ vùng thắt lưng, không lan dọc xuống mặt sau đùi và nghiệm pháp Lasègue âm tính.\n- C. Đau kiểu viêm: SAI vì đau kiểu viêm (như viêm cột sống dính khớp) thường khởi phát âm ỉ kéo dài > 3 tháng, đau tăng về đêm/sáng sớm, cứng khớp buổi sáng > 30 phút và giảm khi vận động.\n- D. Đau nội tạng quy chiếu: SAI vì đau quy chiếu từ tạng ổ bụng/tiểu khung (sỏi thận, bệnh lý phụ khoa, phình động mạch chủ bụng) không phụ thuộc nghiệm pháp căng rễ Lasègue."
     },
     {
       "id": "q_39",
       "num": 39,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 39 (Câu 27 - Ý 2/4 - ĐHYHN). Đau lưng theo kiểu nào?",
+      "q": "Câu 39 (Câu 27 - Ý 2/4 - ĐHYHN). Đặc điểm tính chất đau lưng ở bệnh nhân này thuộc loại nào?",
       "options": [
         "A. Đau theo rễ thần kinh",
         "B. Đau do sai tư thế",
@@ -734,34 +731,34 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_1_phcn_r30",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\nCâu 17.2 (Các nghiệm pháp đánh giá ĐỘ GIÃN CỘT SỐNG THẮT LƯNG -> Chọn A. Schober và D. Tay - đất):\n- Nghiệm pháp Schober (A): Bệnh nhân đứng thẳng, đánh dấu điểm mốc thứ nhất ở giao điểm đường nối hai mào chậu với cột sống (tương ứng khoang liên đốt L4-L5 hoặc mỏm gai L5), đo lên trên 10 cm đánh dấu điểm thứ hai. Cho bệnh nhân cúi tối đa (hai gối duỗi thẳng) và đo lại khoảng cách giữa hai điểm: Bình thường giãn từ 10 cm lên 14 - 15 cm (độ giãn >= 4 cm); nếu < 13 cm (độ giãn < 3 cm) là hạn chế độ giãn cột sống thắt lưng.\n- Khoảng cách Ngón tay - Mặt đất (Tay - đất, D): Bệnh nhân đứng thẳng, cúi tối đa với hai gối duỗi thẳng, đo khoảng cách từ đầu ngón tay giữa đến mặt đất (bình thường = 0 cm hoặc gần chạm đất). Đây là nghiệm pháp đánh giá tổng hợp độ giãn/tầm vận động gấp của cột sống thắt lưng và khớp háng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 17.2: Phương án B (Nghiệm pháp Lasègue) và C (Điểm đau Valleix) SAI HOÀN TOÀN khi hỏi về 'độ giãn cột sống thắt lưng' vì: Lasègue là nghiệm pháp kéo căng rễ thần kinh tọa khi bệnh nhân nằm ngửa nâng chân (cột sống thắt lưng nằm yên trên giường, không hề cúi giãn), còn Valleix là ấn tìm các điểm đau dọc đường đi của dây thần kinh tọa. Phương án B và C chỉ ĐÚNG khi câu hỏi hỏi: 'Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)'.\n- Ở Câu 17.1: Phương án B (Đau do sai tư thế) SAI vì đau cơ học do sai tư thế chỉ đau tại chỗ vùng thắt lưng, không lan xuống mặt sau đùi và Lasègue (-). Phương án C (Đau kiểu viêm) SAI vì đau kiểu viêm tăng về đêm và sáng sớm, cứng khớp buổi sáng > 30 phút, giảm khi vận động.\n- Ở Câu 17.3: Phương án A (Siêu âm chậu hông) chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa (u nang buồng trứng, u xơ tử cung), thai ngoài tử cung hoặc bệnh lý tiết niệu vùng tiểu khung.\n- D sai (Đau cơ học tại chỗ không lan): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đau theo rễ thần kinh)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Phân loại lâm sàng đau thắt lưng căn cứ vào hướng lan và nghiệm pháp kích thích rễ: bệnh nhân nam có cơn đau truyền dọc mặt sau đùi kèm dấu hiệu **Lasègue dương tính** — bằng chứng trực tiếp của kích thích rễ thần kinh thắt lưng - cùng (hội chứng chèn ép rễ) → Chọn **A. Đau theo rễ thần kinh**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Đau do sai tư thế: SAI vì tổn thương phần mềm do tư thế xấu chỉ khu trú thắt lưng, Lasègue luôn âm tính.\n- C. Đau kiểu viêm: SAI vì đau viêm tiến triển mạn tính nhiều tháng, nặng lên về nửa đêm gần sáng, cứng lưng lâu sau ngủ dậy và đỡ khi đi lại.\n- D. Đau cơ học tại chỗ không lan: SAI vì trái ngược hoàn toàn với dữ kiện đau lan mặt sau đùi và nghiệm pháp căng rễ dương tính."
     },
     {
       "id": "q_40",
       "num": 40,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 40 (Câu 27 - Ý 3/4 - ĐHYHN). Các nghiệm pháp đánh giá độ giãn cột sống thắt lưng, chọn nhiều đáp án:",
+      "q": "Câu 40 (Câu 27 - Ý 3/4 - ĐHYHN). Các nghiệm pháp đánh giá độ giãn cột sống thắt lưng là những nghiệm pháp nào sau đây?\na. Nghiệm pháp Schober\nb. Nghiệm pháp Lasègue\nc. Điểm đau Valleix\nd. Khoảng cách tay - đất",
       "options": [
-        "A. Schober",
-        "B. Lasegue",
-        "C. Vallex",
-        "D. Tay đất"
+        "A. a và d",
+        "B. b và c",
+        "C. a và b",
+        "D. c và d"
       ],
       "correct_idx": 0,
-      "ans": "A. Siêu âm chậu hông",
+      "ans": "A. a và d",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 17.1: A. Đau theo rễ thần kinh | 17.2: A và D (A. Nghiệm pháp Schober; D. Khoảng cách Tay - đất) [ĐÃ HIỆU ĐÍNH.",
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_1_phcn_r30",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\nCâu 17.3 (Cận lâm sàng cần làm, TRỪ -> Chọn A. Siêu âm chậu hông):\n- Trong đau thắt lưng kiểu rễ trên nền thoái hóa cột sống, các CLS cần làm là X-quang cột sống thắt lưng thẳng nghiêng (C), CT hoặc MRI cột sống thắt lưng (B) và Đo mật độ xương DEXA để đánh giá loãng xương (D). Siêu âm chậu hông (A) không có giá trị chẩn đoán nguyên nhân chèn ép rễ thần kinh cột sống thắt lưng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 17.2: Phương án B (Nghiệm pháp Lasègue) và C (Điểm đau Valleix) SAI HOÀN TOÀN khi hỏi về 'độ giãn cột sống thắt lưng' vì: Lasègue là nghiệm pháp kéo căng rễ thần kinh tọa khi bệnh nhân nằm ngửa nâng chân (cột sống thắt lưng nằm yên trên giường, không hề cúi giãn), còn Valleix là ấn tìm các điểm đau dọc đường đi của dây thần kinh tọa. Phương án B và C chỉ ĐÚNG khi câu hỏi hỏi: 'Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)'.\n- Ở Câu 17.1: Phương án B (Đau do sai tư thế) SAI vì đau cơ học do sai tư thế chỉ đau tại chỗ vùng thắt lưng, không lan xuống mặt sau đùi và Lasègue (-). Phương án C (Đau kiểu viêm) SAI vì đau kiểu viêm tăng về đêm và sáng sớm, cứng khớp buổi sáng > 30 phút, giảm khi vận động.\n- Ở Câu 17.3: Phương án A (Siêu âm chậu hông) chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa (u nang buồng trứng, u xơ tử cung), thai ngoài tử cung hoặc bệnh lý tiết niệu vùng tiểu khung.\n- D sai (Tay đất): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Schober)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHYHN (Bài PHCN đau thắt lưng), hai nghiệm pháp lâm sàng đánh giá **độ giãn cột sống thắt lưng** (hội chứng cột sống) là **A. a và d**:\n- **a. Nghiệm pháp Schober**: Đánh dấu điểm L4–L5 (giao đường nối hai mào chậu) và điểm cách lên trên 10 cm khi đứng thẳng; khi cúi tối đa bình thường giãn ≥ 4 cm (lên 14–15 cm), nếu < 13 cm là giảm độ giãn cột sống thắt lưng.\n- **d. Khoảng cách tay - đất**: Đứng thẳng, hai gối duỗi thẳng, cúi tối đa đo khoảng cách từ đầu ngón tay giữa tới sàn (bình thường = 0 cm), phản ánh độ giãn tổng hợp của cột sống thắt lưng và khớp háng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. b và c (Lasègue và Valleix): SAI hoàn toàn vì Lasègue (kéo căng rễ thần kinh tọa khi nằm ngửa) và hệ thống điểm đau Valleix đánh giá **hội chứng chèn ép rễ thần kinh tọa**, KHÔNG đánh giá độ giãn cột sống thắt lưng.\n- C. a và b & D. c và d: SAI vì chứa Lasègue (b) hoặc Valleix (c) là các nghiệm pháp khám rễ thần kinh chứ không đo độ giãn cột sống."
     },
     {
       "id": "q_41",
       "num": 41,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 41 (Câu 27 - Ý 4/4 - ĐHYHN). Cận lâm sàng trừ:",
+      "q": "Câu 41 (Câu 27 - Ý 4/4 - ĐHYHN). Cận lâm sàng cần chỉ định ở bệnh nhân này, trừ:",
       "options": [
         "A. Siêu âm chậu hông",
         "B. CT",
@@ -774,14 +771,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_1_phcn_r30",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\n- - Trong đau thắt lưng kiểu rễ trên nền thoái hóa cột sống, các CLS cần làm là X-quang cột sống thắt lưng thẳng nghiêng (C), CT hoặc MRI cột sống thắt lưng (B) và Đo mật độ xương DEXA để đánh giá loãng xương (D). Siêu âm chậu hông (A) không có giá trị chẩn đoán nguyên nhân chèn ép rễ thần kinh cột sống thắt lưng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 17.2: Phương án B (Nghiệm pháp Lasègue) và C (Điểm đau Valleix) SAI HOÀN TOÀN khi hỏi về 'độ giãn cột sống thắt lưng' vì: Lasègue là nghiệm pháp kéo căng rễ thần kinh tọa khi bệnh nhân nằm ngửa nâng chân (cột sống thắt lưng nằm yên trên giường, không hề cúi giãn), còn Valleix là ấn tìm các điểm đau dọc đường đi của dây thần kinh tọa. Phương án B và C chỉ ĐÚNG khi câu hỏi hỏi: 'Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)'.\n- Ở Câu 17.1: Phương án B (Đau do sai tư thế) SAI vì đau cơ học do sai tư thế chỉ đau tại chỗ vùng thắt lưng, không lan xuống mặt sau đùi và Lasègue (-). Phương án C (Đau kiểu viêm) SAI vì đau kiểu viêm tăng về đêm và sáng sớm, cứng khớp buổi sáng > 30 phút, giảm khi vận động.\n- Ở Câu 17.3: Phương án A (Siêu âm chậu hông) chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa (u nang buồng trứng, u xơ tử cung), thai ngoài tử cung hoặc bệnh lý tiết niệu vùng tiểu khung.\n- D sai (Mật độ xương): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Siêu âm chậu hông)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở bệnh nhân nam bị đau thắt lưng kiểu rễ trên nền thoái hóa cột sống, các cận lâm sàng cần thiết để chẩn đoán nguyên nhân và đánh giá nền xương gồm: X-quang cột sống thắt lưng, CLVT (CT) hoặc MRI cột sống thắt lưng và đo mật độ xương (DEXA).\n- **A. Siêu âm chậu hông** không có giá trị khảo sát đốt sống, đĩa đệm hay rễ thần kinh cột sống thắt lưng → Câu hỏi ngoại trừ (\"trừ\") chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. CT: SAI (không chọn) vì chụp cắt lớp vi tính cột sống giúp đánh giá cấu trúc xương, hẹp ống sống và thoát vị đĩa đệm.\n- C. X Quang: SAI (không chọn) vì X-quang cột sống thắt lưng thẳng nghiêng là cận lâm sàng cơ bản đánh giá thoái hóa, trượt đốt sống, hẹp khe đĩa đệm.\n- D. Mật độ xương: SAI (không chọn) vì đo mật độ xương giúp phát hiện loãng xương đi kèm ở bệnh nhân thoái hóa cột sống để tránh các phương pháp kéo giãn nguy hiểm. (Lưu ý: Siêu âm chậu hông chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa hoặc tiết niệu vùng tiểu khung)."
     },
     {
       "id": "q_42",
       "num": 42,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 42 (Câu 28 - ĐHYHN). 14-15. CASE: Bệnh nhân nữ 7x tuổi, đến khám vì đau thắt lưng lan xuống mông và mặt sau đùi\nphải. Khám thấy teo cơ cẳng chân bên phải so với bên trái bình thường.\n14. Cho hình MRI, đọc tổn thương\nA. Tập kháng trở để khoẻ cơ thân mình, giảm tư thế xấu gây đau\nB",
+      "q": "Câu 42 (Câu 28 - ĐHYHN). Bệnh nhân nữ 70 tuổi đến khám vì đau thắt lưng lan xuống mông và mặt sau đùi phải, khám thấy teo cơ cẳng chân phải. Tổn thương phù hợp nhất trên phim MRI cột sống thắt lưng là:",
       "options": [
         "A. Thoát vị đĩa đệm chèn ép rễ TK",
         "B. Vỡ đốt sống L5",
@@ -789,7 +786,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. U màng tủy"
       ],
       "correct_idx": 0,
-      "ans": "a và c (a. Thoát vị đĩa đệm chèn ép rễ thần kinh; c. Xẹp đốt sống)",
+      "ans": "A. Thoát vị đĩa đệm chèn ép rễ TK",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 14: a và c (a. Thoát vị đĩa đệm chèn ép rễ thần kinh; c. Xẹp đốt sống) | Câu 15: A. Tập kháng trở để khỏe .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\n1. Câu 14 (Đọc tổn thương trên phim MRI cột sống thắt lưng ở bệnh nhân nữ 7x tuổi đau rễ thần kinh tọa có teo cơ cẳng chân):\n- Lâm sàng có hội chứng rễ thần kinh tọa mạn tính/nặng (đau thắt lưng lan xuống mông, mặt sau đùi, kèm TEO CƠ cẳng chân) -> Trên MRI chắc chắn có hình ảnh 'Thoát vị đĩa đệm chèn ép rễ thần kinh' (ý a).\n- Đồng thời, trên bệnh nhân nữ cao tuổi (7x tuổi), bệnh lý nền đi kèm rất phổ biến trên phim MRI cột sống thắt lưng trong ngân hàng đề thi ĐHY Hà Nội là 'Xẹp đốt sống' (giảm chiều cao thân đốt sống do loãng xương - ý c).\n2. Câu 15 (Phương pháp VLTL / Vận động trị liệu phù hợp):\n- Bệnh nhân đã ở giai đoạn mạn tính (đã có biến chứng teo cơ cẳng chân và lệch tư thế do đau kéo dài). Do đó, bài tập vận động trị liệu cốt lõi là tập mạnh cơ (tập có kháng trở phù hợp với bậc cơ lực) cho nhóm cơ thân mình (cơ bụng, cơ lưng) và nhóm cơ chi dưới bị teo để phục hồi sức mạnh cơ, lấy lại cân bằng cơ học cột sống và điều chỉnh tư thế xấu gây đau (Đáp án A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 14: Ý b (Vỡ đốt sống L5 do chấn thương) SAI vì bệnh nhân không có bệnh sử chấn thương mạnh (ngã cao, tai nạn giao thông) gây vỡ nhiều mảnh thân đốt sống. Ý d (U màng tủy) SAI vì u màng tủy thường gặp ở đoạn tủy ngực hoặc tủy cổ gây hội chứng chèn ép tủy (liệt trung ương 2 chi dưới, rối loạn cảm giác theo khoanh tủy, rối loạn cơ tròn sớm).\n- Ở Câu 15: Nếu các phương án khác là 'Kéo giãn cột sống bằng máy' thì sẽ SAI trên bệnh nhân nữ 7x tuổi có xẹp đốt sống/loãng xương nặng (vì loãng xương và xẹp đốt sống là chống chỉ định tuyệt đối của kéo giãn cột sống); nếu là 'Tập thụ động hoàn toàn' cũng SAI vì bệnh nhân vẫn đi lại được, chỉ bị yếu và teo cơ khu trú cẳng chân.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 28 gồm 2 câu hỏi (Câu 14 đọc hình ảnh MRI cột sống thắt lưng chọn 2 ý; Câu 15 chọn phương pháp VLTL/Vận động trị liệu phù hợp) ở bệnh nhân nữ 7x tuổi đau thắt lưng lan xuống mông và mặt sau đùi phải, đã có TEO CƠ cẳng chân. ĐÃ SỬA GÌ: Phân tích rõ dấu hiệu lâm sàng và hình ảnh MRI điển hình ở bệnh nhân nữ 7x tuổi (thường kết hợp Thoát vị đĩa đệm chèn ép rễ thần kinh + Xẹp đốt sống do loãng xương hoặc trượt/thoái hóa đốt sống trên phim MRI sagittal T2W) và hoàn thiện các phương án câu 15. ĐÁP ÁN THAY ĐỔI RA SAO: Câu 14: Chọn a (Thoát vị đĩa đệm chèn ép rễ TK) và c (Xẹp đốt sống - trên bệnh nhân nữ lớn tuổi 7x tuổi loãng xương); Câu 15: Chọn A (Tập kháng trở / tập mạnh cơ thân mình và chi dưới để phục hồi cơ lực vùng teo cơ, giảm tư thế xấu gây đau)."
     },
@@ -823,7 +820,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Hội chứng đuôi ngựa"
       ],
       "correct_idx": 1,
-      "ans": "B. Đau thắt lưng do căng giãn dây chằng (cơ học cấp tính)",
+      "ans": "B. Đau thắt lưng do căng giãn dây chằng",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 18: B. Đau thắt lưng do căng giãn dây chằng (cơ học cấp tính) | Câu 19: C. Điện xung (trong giai đoạn đau .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\n1. Câu 18 (Chẩn đoán -> Chọn B. Đau thắt lưng do căng giãn dây chằng):\n- Bệnh nhân nam trẻ tuổi, khỏe mạnh, khởi phát đau thắt lưng đột ngột sau một tư thế cúi nghiêng xoắn người khi đang đánh bi-a. Khám chỉ có hội chứng cột sống tại chỗ (đau tăng khi vận động, giảm khi nghỉ, vẹo lệch cột sống chống đau, mất đường cong sinh lý, co cứng cơ cạnh sống L4-L5).\n- Đặc biệt: Nghiệm pháp Lasègue 90 độ 2 bên là BÌNH THƯỜNG (Lasègue âm tính hoàn toàn -> loại trừ chèn ép rễ thần kinh tọa), nghiệm pháp ép - giãn cánh chậu (-) (loại trừ viêm khớp cùng chậu) -> Chẩn đoán chuẩn xác là Đau thắt lưng cấp cơ học do căng giãn cơ / dây chằng cạnh sống.\n2. Câu 19 (Phương án điều trị VLTL cho bệnh nhân):\n- Trong giai đoạn đau thắt lưng cấp tính do căng giãn dây chằng/co thắt cơ: Dòng ĐIỆN XUNG (C - đặc biệt dòng TENS hoặc dòng Diadynamic/Giao thoa) có tác dụng ức chế dẫn truyền cảm giác đau nhanh qua sừng sau tủy sống và giải phóng endorphin, đồng thời thư giãn cơ co thắt rất an toàn ngay trong giai đoạn cấp (trong khi nếu chấn thương dây chằng mới < 24-48h thì tránh nhiệt nóng sâu; còn sau 48h để giãn cơ nông thì dùng Paraffin - A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 18: Phương án A (Đau thần kinh tọa) SAI vì đau không lan xuống chân và nghiệm pháp Lasègue = 90 độ 2 bên (âm tính). Phương án C (Viêm cột sống dính khớp) SAI vì đây là đau kiểu cơ học khởi phát đột ngột khi chơi bi-a, giảm khi nghỉ ngơi và nghiệm pháp ép-giãn cánh chậu (-).\n- Ở Câu 19: Phương án B (Kéo giãn cột sống thắt lưng bằng máy) SAI vì bệnh nhân đang trong cơn đau thắt lưng cấp do căng giãn cấp tính dây chằng/cơ cạnh sống (không có thoát vị đĩa đệm chèn ép rễ); nếu đem kéo giãn cột sống lúc dây chằng vừa bị giãn cấp và cơ đang co cứng phản xạ sẽ làm rách thêm sợi dây chằng và làm co thắt cơ dữ dội hơn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 30 gồm 2 câu hỏi (18 và 19) về bệnh nhân nam trẻ tuổi (1x tuổi), đang chơi bi-a thì đau thắt lưng cấp, vẹo cột sống sang phải, co cứng cơ cạnh sống L4-L5, Lasègue 90 độ 2 bên, ép-dãn cánh chậu (-). ĐÃ SỬA GÌ: Bổ sung phương án C của câu 18 ('C. Viêm cột sống dính khớp') và phân tích kỹ câu 19 giữa các phương pháp VLTL trong đau thắt lưng cấp do căng giãn dây chằng. ĐÁP ÁN THAY ĐỔI RA SAO: Câu 18 giữ nguyên B (Đau thắt lưng cấp do căng giãn cơ/dây chằng); Câu 19: C (Điện xung giảm đau - hoặc A. Paraffin tùy giai đoạn sau 48h, giải thích rõ cả hai để sinh viên đối chiếu với mục 33)."
     },
@@ -840,7 +837,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Hội chứng đuôi ngựa"
       ],
       "correct_idx": 1,
-      "ans": "B. Đau do thần kinh tọa",
+      "ans": "B. Đau dây thần kinh tọa",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 24: B. Đau do thần kinh tọa | Câu 25: C. Siêu âm chậu hông | Câu 26: A. Đau thần kinh tọa rễ L5 | Câu 27: .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện chuỗi 4 câu hỏi theo Giáo trình PHCN ĐHY Hà Nội:\n1. Câu 24 (Định hướng bệnh nhân bị gì -> Chọn B. Đau do thần kinh tọa):\n- Bệnh nhân có hội chứng cột sống thắt lưng (vẹo cột sống, co cứng cơ cạnh sống L4-L5, hạn chế tầm vận động cúi-ngửa-nghiêng-xoay) kết hợp hội chứng chèn ép rễ thần kinh tọa điển hình (đau lan xuống mông, mặt sau đùi, mặt trước ngoài cẳng chân xuống bàn chân trái; Lasègue +, Valleix +, giật dây chuông +).\n2. Câu 25 (Cận lâm sàng cần làm, TRỪ -> Chọn C. Siêu âm chậu hông):\n- X-quang cột sống (A), CT/MRI cột sống (B), Đo mật độ xương (D) đều cần thiết để đánh giá cấu trúc xương đốt sống, đĩa đệm và mật độ xương; còn Siêu âm chậu hông (C) không dùng để chẩn đoán thoát vị đĩa đệm/đau thần kinh tọa.\n3. Câu 26 (Chẩn đoán định khu rễ thần kinh -> Chọn A. Đau thần kinh tọa rễ L5):\n- Hai dấu hiệu vàng giúp định khu rễ L5 ở bệnh nhân này là:\n  + Đường lan của cảm giác đau: Lan theo mặt sau đùi xuống MẶT TRƯỚC NGOÀI CẲNG CHÂN và mu chân (đặc trưng của khoanh da L5).\n  + Vận động: 'Bệnh nhân KHÔNG THỂ ĐI BẰNG GÓT, phải kiễng mũi chân lên'. Lý do: Rễ L5 chi phối cơ chày trước và cơ duỗi dài các ngón chân (động tác gấp mu bàn chân); khi tổn thương rễ L5, bệnh nhân không nhấc được mũi bàn chân lên nên không thể đứng/đi bằng gót chân.\n4. Câu 27 (Nghiệm pháp đánh giá độ giãn cột sống thắt lưng -> Chọn D: b + d tức là Tay đất + Schober):\n- Chỉ có Khoảng cách ngón tay - mặt đất (b) và Nghiệm pháp Schober (d) là đo độ giãn cột sống thắt lưng khi cúi; còn Lasègue (a) và Valleix (c) là nghiệm pháp khám chèn ép rễ thần kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 26:\n  + Phương án B (Đau thần kinh tọa rễ S1) SAI vì: Nếu tổn thương rễ S1, đau sẽ lan dọc mặt sau đùi xuống MẶT SAU CẲNG CHÂN (bắp chân), gót chân và bờ ngoài bàn chân tới ngón út; giảm/mất phản xạ gân gót; và bệnh nhân KHÔNG THỂ ĐI BẰNG MŨI CHÂN (không kiễng gót được do yếu cơ tam đầu cẳng chân). Ở đây bệnh nhân vẫn kiễng mũi chân được nhưng không đi bằng gót được -> chắc chắn là rễ L5.\n  + Phương án C (Hội chứng đuôi ngựa) SAI vì đề bài ghi rõ 'không có rối loạn cơ tròn' (hội chứng đuôi ngựa bắt buộc phải có rối loạn đại tiểu tiện: bí tiểu/tiểu không tự chủ, mất cảm giác vùng yên ngựa và liệt mềm hai chân).\n- Ở Câu 27: Các phương án A (a+c), B (a+d), C (b+c) đều SAI vì có chứa a (Lasègue) hoặc c (Valleix).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 31 là case lâm sàng kinh điển gồm 4 câu hỏi (24, 25, 26, 27). ĐÃ SỬA GÌ: Bổ sung các phương án D còn khuyết ở câu 24, 26 và kiểm tra toàn bộ đáp án: Bệnh nhân không đi được bằng gót chân, phải kiễng mũi chân -> tổn thương rễ L5 (vì rễ L5 chi phối nhóm cơ gấp mặt lưng bàn chân/duỗi các ngón chân, liệt L5 thì bàn chân rũ không đứng/đi bằng gót được). Câu 27 hỏi nghiệm pháp đánh giá độ giãn CSTL: chọn b (Tay đất) + d (Schober) -> Đáp án D. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án chuẩn xác B - C - A - D (24: B, 25: C, 26: A, 27: D)."
     },
@@ -849,11 +846,11 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 46,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 46 (Câu 32 - ĐHYHN). 12. Case. BN sau vết chém vào vùng CS, tổn thương tủy… đã được PHCN, đi lại bằng xe lăn\nđược. Tư vấn gì cho BN, trừ:",
+      "q": "Câu 46 (Câu 32 - ĐHYHN). Bệnh nhân sau vết chém vào vùng cột sống gây tổn thương tủy sống, đã được PHCN và đi lại bằng xe lăn được. Tư vấn cho bệnh nhân khi ra viện, trừ:",
       "options": [
         "A. Tư vấn hướng nghiệp",
         "B. Tư vấn chấp nhận khuyết tật",
-        "C. Tư vấn …",
+        "C. Tư vấn cải tạo môi trường sống và sử dụng xe lăn an toàn",
         "D. Tư vấn phòng ngừa thương tật thứ cấp như loét đè ép, nhiễm khuẩn tiết niệu"
       ],
       "correct_idx": 1,
@@ -876,15 +873,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "correct_idx": 0,
       "ans": "A. Đau thắt lưng do giãn dây chằng quá mức",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nam trẻ 22 tuổi khởi phát đau lưng đột ngột ngay sau động tác cúi xoắn người chơi bi-a, khám có vẹo cột sống trái, co cứng cơ cạnh sống trái nhưng **nghiệm pháp Lasègue 90° hai bên (âm tính)** — chứng tỏ không có chèn ép rễ thần kinh.\n- Bệnh cảnh điển hình của **A. Đau thắt lưng do giãn dây chằng quá mức** (căng cơ - dây chằng cột sống thắt lưng cấp tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Viêm cột sống dính khớp: SAI vì là bệnh viêm mạn tính diễn biến âm ỉ > 3 tháng, đau kiểu viêm (tăng về đêm, giảm khi vận động) kèm viêm khớp cùng chậu hai bên.\n- C. Đau thần kinh tọa do thoát vị đĩa đệm: SAI vì nghiệm pháp Lasègue 90° hai bên âm tính và không có triệu chứng đau lan theo rễ xuống chân.\n- D. Chấn thương tủy sống: SAI vì không có chấn thương mạnh gây liệt vận động, mất cảm giác hay rối loạn cơ tròn."
     },
     {
       "id": "q_48",
       "num": 48,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 48 (Câu 33 - Ý 2/8 - K118 PH). Chẩn đoán nào phù hợp nhất",
+      "q": "Câu 48 (Câu 33 - Ý 2/8 - K118 PH). Chẩn đoán phù hợp nhất cho bệnh nhân nam 22 tuổi chơi bi-a bị đau lưng cấp, Lasègue 90° hai bên là:",
       "options": [
         "A. Đau thắt lưng do giãn dây chằng quá mức",
         "B. Viêm cột sống dính khớp",
@@ -894,15 +891,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "correct_idx": 0,
       "ans": "A. Đau thắt lưng do giãn dây chằng quá mức",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Động tác vươn cúi kết hợp xoắn người đột ngột trên bàn bi-a khiến tổ chức phần mềm cạnh cột sống (dây chằng gian gai, bao khớp nhỏ) bị kéo căng đột ngột quá giới hạn đàn hồi, kích hoạt phản xạ co thắt cơ bảo vệ và làm lệch trục lưng tức thời.\n- Thăm khám cho thấy dấu hiệu căng rễ hoàn toàn âm tính (90° đều hai bên) giúp loại trừ chèn ép thần kinh → xác định **A. Đau thắt lưng do giãn dây chằng quá mức**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN LOẠI TRỪ:\n- B. Viêm cột sống dính khớp: Sai — bệnh lý tự viêm kéo dài âm ỉ trên 3 tháng, khởi phát từ từ, không liên quan sang chấn cơ học tức thì.\n- C. Đau thần kinh tọa do chèn ép rễ: Sai — không có triệu chứng lan dọc mặt sau chi dưới và góc nâng chân thẳng đạt bình thường 90°.\n- D. Hội chứng đuôi ngựa: Sai — cấp cứu ngoại thần kinh đặc trưng bởi bí tiểu/tiểu không tự chủ, tê bì vùng yên ngựa và yếu liệt hai chân."
     },
     {
       "id": "q_49",
       "num": 49,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 49 (Câu 33 - Ý 3/8 - K118 PH). Áp dụng biện pháp nào để giảm đau cho anh này",
+      "q": "Câu 49 (Câu 33 - Ý 3/8 - K118 PH). Áp dụng biện pháp vật lý trị liệu nào để giảm đau và giãn cơ cho bệnh nhân nam 22 tuổi này?",
       "options": [
         "A. Parafin",
         "B. Chườm lạnh",
@@ -910,28 +907,28 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Sóng ngắn"
       ],
       "correct_idx": 2,
-      "ans": "C. Siêu âm (hoặc A. Parafin)",
+      "ans": "C. Siêu âm",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Mục tiêu vật lý trị liệu ở bệnh nhân đau thắt lưng do căng giãn dây chằng kèm co cứng mạnh khối cơ cạnh sống là **giảm đau và làm giãn cơ sâu**.\n- **C. Siêu âm** trị liệu (tác dụng nhiệt sâu + vi xoa bóp cơ học tác động trực tiếp vào lớp cơ cạnh sống và dây chằng sâu) giúp giảm co thắt cơ và giảm đau hiệu quả nhất (lưu ý: đắp Parafin cũng có tác dụng nhiệt nông giãn cơ, trong bộ đề K118 đáp án ưu tiên C. Siêu âm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Parafin: Nhiệt nông bề mặt, độ xuyên sâu kém hơn siêu âm trị liệu trong làm mềm khối cơ cạnh sống thắt lưng dày đang co cứng mạnh.\n- B. Chườm lạnh: Chỉ dùng nếu mới chấn thương đụng giập/sưng nề cấp ngay giờ đầu; không tối ưu để giải co cứng cơ cạnh sống kéo dài bằng nhiệt trị liệu/siêu âm.\n- D. Sóng ngắn: Chưa phải lựa chọn ưu tiên hàng đầu so với siêu âm trị liệu trong đau thắt lưng do căng giãn cơ - dây chằng cấp tính."
     },
     {
       "id": "q_50",
       "num": 50,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 50 (Câu 33 - Ý 4/8 - K118 PH). Trị liệu gì không dùng trong trường hợp này",
+      "q": "Câu 50 (Câu 33 - Ý 4/8 - K118 PH). Trị liệu nào KHÔNG dùng trong trường hợp bệnh nhân nam 22 tuổi đau thắt lưng cơ học (Lasègue 90° hai bên) này?",
       "options": [
-        "A. Thuốc giảm đau thần kinh (Pregabalin/Gabapentin)",
+        "A. Thuốc giảm đau thần kinh",
         "B. Thuốc giảm đau cơ học, giãn cơ",
         "C. Siêu âm trị liệu",
         "D. Đắp Parafin"
       ],
       "correct_idx": 0,
-      "ans": "7.3 (TRỪ): A. Thuốc giảm đau thần kinh",
+      "ans": "A. Thuốc giảm đau thần kinh",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân chỉ bị đau thắt lưng cơ học (căng giãn dây chằng - cơ tại chỗ), nghiệm pháp Lasègue 90° hai bên âm tính, hoàn toàn **không có tổn thương hay chèn ép rễ thần kinh**.\n- Do đó, **A. Thuốc giảm đau thần kinh** (như Pregabalin, Gabapentin) là **KHÔNG có chỉ định** dùng trong trường hợp này.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Thuốc giảm đau cơ học, giãn cơ: SAI (không chọn) vì Paracetamol/NSAIDs phối hợp thuốc giãn cơ là phác đồ nội khoa chuẩn cho đau thắt lưng cơ học có co cứng cơ.\n- C. Siêu âm trị liệu: SAI (không chọn) vì đây là phương thức VLTL tốt để giảm đau và giãn cơ cạnh sống.\n- D. Đắp Parafin: SAI (không chọn) vì nhiệt nông giúp giãn cơ cạnh sống an toàn ở bệnh nhân trẻ không có chống chỉ định. (Lưu ý: Thuốc giảm đau thần kinh chỉ ĐÚNG khi có đau nguồn gốc thần kinh như đau thần kinh tọa với Lasègue < 70° dương tính, đau bỏng rát/điện giật lan theo rễ)."
     },
     {
       "id": "q_51",
@@ -946,17 +943,17 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Điện phân dẫn thuốc kim loại"
       ],
       "correct_idx": 1,
-      "ans": "B. Siêu âm trị liệu (hoặc chườm nóng nông; tuyệt đối chống chỉ định Sóng ngắn)",
+      "ans": "B. Siêu âm trị liệu",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân nữ 22 tuổi có **nẹp vít kim loại trong cột sống** (sau mổ vẹo cột sống). Theo Giáo trình PHCN ĐHYHN, kim loại cấy ghép trong cơ thể là chống chỉ định tuyệt đối của sóng ngắn/vi sóng (sóng điện từ cao tần), nhưng **KHÔNG phải chống chỉ định của B. Siêu âm trị liệu** (sóng cơ học truyền qua mô mềm, phản xạ tại bề mặt kim loại mà không gây nung nóng kim loại như sóng điện từ cao tần — lưu ý điều chỉnh cường độ phù hợp hoặc dùng siêu âm xung/chườm nóng nông).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Sóng ngắn: SAI vì chống chỉ định tuyệt đối tại vùng có nẹp vít kim loại do trường điện từ cao tần làm nóng kim loại gây bỏng hoại tử mô sâu.\n- C. Kéo giãn cột sống bằng máy: SAI vì chống chỉ định trên cột sống đã phẫu thuật cố định nẹp vít kim loại (nguy cơ lỏng vít, mất vững cột sống).\n- D. Điện phân dẫn thuốc kim loại: SAI vì dòng điện một chiều đặt trực tiếp qua vùng có kim loại cấy ghép dễ gây bỏng điện hóa bên trong mô."
     },
     {
       "id": "q_52",
       "num": 52,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 52 (Câu 33 - Ý 6/8 - K118 PH). Biện pháp giảm đau nào dùng",
+      "q": "Câu 52 (Câu 33 - Ý 6/8 - K118 PH). Ở bệnh nhân nữ 22 tuổi đã mổ nẹp vít cột sống bị đau thắt lưng co cơ, biện pháp giảm đau nào có thể dùng?",
       "options": [
         "A. Sóng ngắn",
         "B. Siêu âm",
@@ -964,17 +961,17 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Không cái nào đúng vì nhiệt nóng làm tăng co cơ"
       ],
       "correct_idx": 1,
-      "ans": "B. Siêu âm (hoặc C. Chườm nóng nông; chống chỉ định A. Sóng ngắn)",
+      "ans": "B. Siêu âm",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo nguyên lý tác nhân vật lý trong Giáo trình PHCN ĐHYHN, vật liệu kết hợp xương kim loại chỉ cấm kỵ với trường điện từ cao tần (sóng ngắn, vi sóng), còn **B. Siêu âm** (bản chất sóng cơ học tần số 1–3 MHz) không tạo dòng điện cảm ứng nung nóng kim loại nên có thể lựa chọn để giảm đau, làm mềm cơ co cứng vùng thắt lưng (chú ý thao tác di chuyển đầu phát liên tục với liều phù hợp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Sóng ngắn: SAI tuyệt đối vì năng lượng điện từ tập trung quanh kim loại gây bỏng hoại tử sâu.\n- C. Chườm nóng vì siêu âm và sóng ngắn là chống chỉ định: SAI ở lập luận kèm theo, bởi siêu âm không nằm trong danh sách chống chỉ định tuyệt đối của nẹp vít như sóng ngắn.\n- D. Không cái nào đúng vì nhiệt nóng làm tăng co cơ: SAI căn bản về tác dụng sinh học — nhiệt ấm luôn giúp giảm trương lực và thư giãn cơ co thắt."
     },
     {
       "id": "q_53",
       "num": 53,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 53 (Câu 33 - Ý 7/8 - K118 PH). Vì sao ko dùng sóng ngắn",
+      "q": "Câu 53 (Câu 33 - Ý 7/8 - K118 PH). Vì sao không được dùng sóng ngắn trên bệnh nhân đã mổ nẹp vít cột sống?",
       "options": [
         "A. Làm nóng kim loại trong cột sống gây bỏng mô sâu",
         "B. Không có tác dụng giảm đau",
@@ -984,8 +981,8 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "correct_idx": 0,
       "ans": "A. Làm nóng kim loại trong cột sống gây bỏng mô sâu",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Sóng ngắn trị liệu sử dụng trường điện từ tần số cao (27,12 MHz) tạo nhiệt nội sinh trong mô sâu. Khi gặp nẹp vít kim loại dẫn điện trong cột sống, mật độ dòng điện từ tập trung rất cao quanh vật liệu kim loại, gây **A. Làm nóng kim loại trong cột sống gây bỏng mô sâu** (hoại tử mô mềm, xương xung quanh mà bệnh nhân khó cảm nhận kịp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Không có tác dụng giảm đau: SAI vì sóng ngắn vốn có tác dụng nhiệt sâu giảm đau, giãn cơ rất mạnh ở người không có kim loại cấy ghép.\n- C. Gây giảm mật độ xương tức thì: SAI vì sóng ngắn không gây mất khoáng xương tức thì.\n- D. Gây liệt cơ cạnh sống: SAI vì sóng ngắn không gây liệt cơ mà gây nguy cơ bỏng nhiệt sâu quanh kim loại."
     },
     {
       "id": "q_54",
@@ -1000,10 +997,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Sóng ngắn"
       ],
       "correct_idx": 3,
-      "ans": "8.3 (TRỪ): D. Sóng ngắn",
+      "ans": "D. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 7: 7.1 - A (Đau thắt lưng do giãn dây chằng quá mức); 7.2 - C (Siêu âm) hoặc A (Parafin); 7.3 - A (Giảm đa.",
-      "_e": 6,
-      "stem_id": "case_s312_1_phcn_r36"
+      "stem_id": "case_s312_1_phcn_r36",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bất kỳ dụng cụ kim loại cấy ghép nào trong xương (đinh nội tủy, nẹp vít cột sống, khớp giả) đều là chống chỉ định tuyệt đối của **D. Sóng ngắn** bởi sóng điện từ tần số 27,12 MHz tập trung cường độ năng lượng cực cao quanh vật liệu dẫn điện, làm nóng đột ngột vùng lân cận dẫn đến bỏng hoại tử sâu.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN LOẠI TRỪ:\n- A. Chườm nóng nông: Sai (không chọn) — nhiệt bề mặt chỉ thấm vài milimet lớp da, hoàn toàn không ảnh hưởng nẹp vít sâu.\n- B. Siêu âm trị liệu: Sai (không chọn) — sóng cơ học không tạo dòng điện cảm ứng đốt nóng kim loại như sóng điện từ.\n- C. Xoa bóp nhẹ nhàng giãn cơ: Sai (không chọn) — thủ thuật tay tác động phần mềm bên ngoài, an toàn giúp thư giãn cơ cạnh sống."
     },
     {
       "id": "q_55",
@@ -1021,14 +1018,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "A. Đau dây thần kinh tọa",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "stem_id": "case_s312_1_phcn_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích câu 14.1 (Chẩn đoán sơ bộ -> Chọn A. Đau dây thần kinh tọa):\n- Bệnh nhân có triệu chứng đau từ cột sống thắt lưng lan xuống vùng mông, mặt sau đùi và cẳng chân trái (đúng đường đi của dây thần kinh tọa), khám có nghiệm pháp căng rễ Lasègue bên trái dương tính ở góc 60 độ (< 70 độ).\n2. Giải thích câu 14.2 (Biện pháp giảm đau cho bệnh nhân, TRỪ -> Chọn C. Kéo giãn):\n- Bệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (vì lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 14.1: Phương án B (Chấn thương tủy sống) SAI vì chóp cùng tủy sống ở người lớn kết thúc ở bờ dưới đốt sống L1 (hoặc L1-L2); tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ (đau thần kinh tọa) hoặc hội chứng đuôi ngựa chứ không còn tủy sống. Phương án C (Trật đốt sống) thường xảy ra sau chấn thương mạnh kèm biến dạng bậc thang cột sống và liệt nặng.\n- Ở câu 14.2: Phương án A (Chườm nóng) và B (Siêu âm trị liệu) đều SAI (vì là các biện pháp ĐÚNG, an toàn giúp giảm đau và giãn cơ cho cụ già 87 tuổi này). Phương án C (Kéo giãn cột sống) chỉ ĐÚNG ở bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm cột sống thắt lưng hoặc thoái hóa cột sống chưa có biến chứng loãng xương nặng.\n- D sai (Viêm khớp cùng chậu đơn thuần): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đau dây thần kinh tọa).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 34 gồm 2 câu hỏi (14.1 và 14.2) về bệnh nhân 87 tuổi, tiền sử loãng xương, đột ngột đau CSTL lan xuống mông, mặt sau đùi, cẳng chân trái, Lasègue trái 60 độ (+). ĐÃ SỬA GÌ: Bổ sung phương án D cho câu 14.1 và 14.2 để đủ 4 lựa chọn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án 14.1: A (Đau dây thần kinh tọa) và 14.2 (TRỪ): C (Kéo giãn cột sống)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân 87 tuổi có biểu hiện đau từ cột sống thắt lưng lan dọc xuống **mông, mặt sau đùi và cẳng chân trái** (đúng phân bố giải phẫu dây thần kinh tọa) kèm **nghiệm pháp Lasègue trái 60° (< 70°, dương tính)** → Chẩn đoán sơ bộ phù hợp nhất là **A. Đau dây thần kinh tọa**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Chấn thương tủy sống: SAI vì chóp cùng tủy sống ở người lớn kết thúc ở mức L1–L2; tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ (đau thần kinh tọa) hoặc hội chứng đuôi ngựa, không phải tổn thương tủy sống.\n- C. Trật đốt sống: SAI vì thường xảy ra sau chấn thương mạnh kèm dấu hiệu bậc thang cột sống và liệt nặng hai chi dưới.\n- D. Viêm khớp cùng chậu đơn thuần: SAI vì đau khu trú vùng mông/khớp cùng chậu, không lan dọc xuống mặt sau đùi - cẳng chân và không làm dương tính nghiệm pháp Lasègue."
     },
     {
       "id": "q_56",
       "num": 56,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 56 (Câu 34 - Ý 2/3 - ĐHYHN). Chẩn đoán sơ bộ",
+      "q": "Câu 56 (Câu 34 - Ý 2/3 - ĐHYHN). Chẩn đoán sơ bộ phù hợp nhất ở bệnh nhân 87 tuổi này là:",
       "options": [
         "A. Đau dây thần kinh tọa",
         "B. Chấn thương tủy sống",
@@ -1039,7 +1036,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "A. Đau dây thần kinh tọa",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "stem_id": "case_s312_1_phcn_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích câu 14.1 (Chẩn đoán sơ bộ -> Chọn A. Đau dây thần kinh tọa):\n- Bệnh nhân có triệu chứng đau từ cột sống thắt lưng lan xuống vùng mông, mặt sau đùi và cẳng chân trái (đúng đường đi của dây thần kinh tọa), khám có nghiệm pháp căng rễ Lasègue bên trái dương tính ở góc 60 độ (< 70 độ).\n2. Giải thích câu 14.2 (Biện pháp giảm đau cho bệnh nhân, TRỪ -> Chọn C. Kéo giãn):\n- Bệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (vì lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 14.1: Phương án B (Chấn thương tủy sống) SAI vì chóp cùng tủy sống ở người lớn kết thúc ở bờ dưới đốt sống L1 (hoặc L1-L2); tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ (đau thần kinh tọa) hoặc hội chứng đuôi ngựa chứ không còn tủy sống. Phương án C (Trật đốt sống) thường xảy ra sau chấn thương mạnh kèm biến dạng bậc thang cột sống và liệt nặng.\n- Ở câu 14.2: Phương án A (Chườm nóng) và B (Siêu âm trị liệu) đều SAI (vì là các biện pháp ĐÚNG, an toàn giúp giảm đau và giãn cơ cho cụ già 87 tuổi này). Phương án C (Kéo giãn cột sống) chỉ ĐÚNG ở bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm cột sống thắt lưng hoặc thoái hóa cột sống chưa có biến chứng loãng xương nặng.\n- D sai (Viêm khớp háng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đau dây thần kinh tọa).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 34 gồm 2 câu hỏi (14.1 và 14.2) về bệnh nhân 87 tuổi, tiền sử loãng xương, đột ngột đau CSTL lan xuống mông, mặt sau đùi, cẳng chân trái, Lasègue trái 60 độ (+). ĐÃ SỬA GÌ: Bổ sung phương án D cho câu 14.1 và 14.2 để đủ 4 lựa chọn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án 14.1: A (Đau dây thần kinh tọa) và 14.2 (TRỪ): C (Kéo giãn cột sống)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Hướng đau truyền liên tục dọc giải phẫu rễ thắt lưng - cùng (từ vùng lưng thấp qua mông chạy xuống mặt sau đùi tới cẳng chân trái) đi kèm dấu hiệu kích thích rễ dương tính ở góc nâng 60° là hình ảnh đặc hiệu của **A. Đau dây thần kinh tọa**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN LOẠI TRỪ:\n- B. Chấn thương tủy sống: Sai — thiếu cơ chế tai nạn mạnh, không liệt vận động khoanh tủy và tủy sống người trưởng thành đã dừng tại L1–L2.\n- C. Trật đốt sống: Sai — thường xuất hiện sau chấn thương năng lượng cao kèm biến dạng bậc thang và mất vững nặng.\n- D. Viêm khớp háng: Sai — triệu chứng tập trung vùng nếp bẹn lan mặt trước đùi, hạn chế vận động xoay trong khớp háng (test Patrick dương tính), không gây đau cẳng chân sau hay căng rễ dương tính."
     },
     {
       "id": "q_57",
@@ -1051,29 +1048,28 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Chườm nóng",
         "B. Siêu âm trị liệu",
         "C. Kéo giãn cột sống bằng máy",
-        "D. Điện xung giảm đau (TENS)"
+        "D. Điện xung giảm đau TENS"
       ],
       "correct_idx": 2,
       "ans": "C. Kéo giãn cột sống bằng máy",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: 14.1: A. Đau dây thần kinh tọa | 14.2 (TRỪ): C. Kéo giãn cột sống.",
       "stem_id": "case_s312_1_phcn_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH PHCN ĐHYHN):\nBệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp lún thân đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa). Vì câu hỏi tìm biện pháp ngoại trừ ('TRỪ') nên C là đáp án đúng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chườm nóng, B. Siêu âm trị liệu và D. Điện xung giảm đau (TENS): Đều là các biện pháp giảm đau - giãn cơ an toàn, có thể chỉ định cho bệnh nhân cao tuổi loãng xương không có chống chỉ định khu trú (nên không chọn ở câu hỏi TRỪ).\n- Lưu ý: Kéo giãn cột sống (C) sẽ là biện pháp ĐÚNG khi chỉ định cho bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm hoặc thoái hóa cột sống chưa có loãng xương nặng hay mất vững cột sống."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân đã **87 tuổi** và có tiền sử **LOÃNG XƯƠNG**. Theo Giáo trình PHCN ĐHYHN, loãng xương nặng và người rất cao tuổi có nguy cơ lún/xẹp thân đốt sống là **CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI** của **C. Kéo giãn cột sống bằng máy** (lực kéo cơ học dễ làm gãy lún thân đốt sống hoặc tổn thương dây chằng thoái hóa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chườm nóng: SAI (không chọn) vì nhiệt nông an toàn, giúp giảm đau và giãn cơ cạnh sống cho bệnh nhân cao tuổi loãng xương.\n- B. Siêu âm trị liệu: SAI (không chọn) vì an toàn và hiệu quả giảm đau, giảm co cứng cơ cạnh sống.\n- D. Điện xung giảm đau TENS: SAI (không chọn) vì dòng TENS giảm đau thần kinh rất an toàn cho người cao tuổi (trừ trường hợp mang máy tạo nhịp tim). (Lưu ý: Kéo giãn cột sống chỉ ĐÚNG cho bệnh nhân trẻ/trung niên thoát vị đĩa đệm chưa có loãng xương nặng hay mất vững cột sống)."
     },
     {
       "id": "q_58",
       "num": 58,
       "part": "Phần II",
       "topic": "PHCN cho người bệnh đau thắt lưng",
-      "q": "Câu 58 (Câu 35 - ĐHYHN). Tư vấn đau thắt lưng mạn, chọn nhiều ý:",
+      "q": "Câu 58 (Câu 35 - ĐHYHN). Tư vấn cho bệnh nhân đau thắt lưng mạn tính gồm 3 nội dung đúng nào sau đây?\na. Giảm cân khi BMI > 20\nb. Tập dáng đi\nc. Tập thể dục thể thao\nd. Mang nẹp thường xuyên\ne. Tập cơ bụng, cơ lưng",
       "options": [
-        "A. giảm cân khi BMI >20",
-        "B. tâp dáng đi",
-        "C. tập thể dục thể thao",
-        "D. mang nẹp thường xuyên",
-        "E. tập cơ bụng, cơ lưng"
+        "A. a, b, d",
+        "B. a, c, e",
+        "C. b, c, e",
+        "D. b, d, e"
       ],
       "correct_idx": 2,
-      "ans": "b, c, e (b. Tập dáng đi; c. Tập thể dục thể thao; e. Tập cơ bụng, cơ lưng)",
+      "ans": "C. b, c, e",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: b, c, e (b. Tập dáng đi; c. Tập thể dục thể thao; e. Tập cơ bụng, cơ lưng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\nĐối với bệnh nhân đau thắt lưng MẠN TÍNH, chiến lược điều trị chủ đạo là tập luyện chủ động và thay đổi lối sống để bảo vệ cột sống lâu dài:\n- Tập dáng đi và tư thế sinh hoạt/lao động đúng (b): Duy trì đường cong sinh lý cột sống thắt lưng, tránh cúi gập lưng đột ngột.\n- Tập thể dục thể thao phù hợp (c): Bơi lội, đi bộ, đạp xe giúp tăng tuần hoàn, duy trì độ linh hoạt khớp và kiểm soát đau mạn tính.\n- Tập mạnh nhóm cơ bụng và cơ lưng (e): Đây là bài tập quan trọng nhất (như bài tập Williams làm mạnh cơ bụng/cơ mông và kéo giãn cơ lưng trong trường hợp tăng ưỡn CSTL, hoặc bài tập McKenzie làm mạnh cơ duỗi lưng) giúp tạo đai cơ tự nhiên giữ vững cột sống.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án a (Giảm cân khi BMI > 20) SAI vì BMI = 20 - 22,9 kg/m² là cân nặng bình thường khỏe mạnh; chỉ tư vấn giảm cân khi bệnh nhân thừa cân/béo phì (BMI >= 23 - 25 kg/m²).\n- Phương án d (Mang nẹp thường xuyên) SAI vì trong đau thắt lưng mạn tính, việc đeo áo/đai nẹp cột sống thường xuyên làm các cơ thân mình (cơ bụng, cơ cạnh sống) không phải hoạt động -> dẫn đến TEO CƠ, yếu cơ và phụ thuộc vào nẹp. Chỉ định đeo nẹp cột sống chỉ ĐÚNG trong đợt đau CẤP / BÁN CẤP (khi cần ngồi/đi lại) hoặc khi có mất vững cột sống thực sự (như trượt đốt sống nặng không mổ được, hủy thân đốt sống do u/lao/loãng xương nặng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 35 trùng nội dung với Mục 15 (Tư vấn đau thắt lưng mạn, chọn nhiều ý), nhưng ở mục 35 đã có sẵn `raw_answer: b, c, e` và ghi chú so sánh cấp/bán cấp với mạn tính. ĐÃ SỬA GÌ: Chuẩn hóa lỗi chính tả ('tâp dáng đi' -> 'tập dáng đi'). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án chuẩn b, c, e (b. Tập dáng đi; c. Tập thể dục thể thao; e. Tập cơ bụng, cơ lưng)."
     },
@@ -1090,10 +1086,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Đau kiểu rễ L5"
       ],
       "correct_idx": 3,
-      "ans": "D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa)",
+      "ans": "D. Đau kiểu rễ L5",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp l.",
       "stem_id": "case_s312_1_phcn_r39",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích từng câu hỏi trong case:\nCâu 1 (Chẩn đoán -> Chọn D. Đau kiểu rễ L5 / C. Thoát vị đĩa đệm):\n- Bệnh nhân 42 tuổi đau thắt lưng cấp 1 tuần lan từ mông xuống mặt sau đùi trái, Lasègue trái (+) 60 độ, không rối loạn cơ tròn -> Biểu hiện điển hình của hội chứng chèn ép rễ thần kinh tọa (thường gặp nhất là rễ L5 hoặc S1 do thoát vị đĩa đệm L4-L5 / L5-S1).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Hội chứng tủy sống) SAI vì tủy sống đã kết thúc ở L1-L2, tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ hoặc đuôi ngựa. Phương án B (Hội chứng đuôi ngựa) SAI vì bệnh nhân 'không kèm rối loạn đại tiểu tiện'.\n- Ở Câu 2: Phương án B (Kéo giãn cột sống) bị loại trừ khi bệnh nhân có loãng xương (chống chỉ định của kéo giãn).\n- Ở Câu 3: Phương án C (Đeo nẹp thường xuyên lâu dài) SAI vì đeo nẹp thường xuyên kéo dài gây yếu và teo cơ lưng - bụng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 36 là case lâm sàng 4 câu hỏi (1, 2, 3, 4) về bệnh nhân 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², đau lưng 1 tuần lan từ mông xuống mặt sau đùi trái, không rối loạn cơ tròn, Lasègue trái (+) 60 độ. ĐÃ SỬA GÌ: Lưu ý ở câu 3 ('Tư vấn gì: A. Giảm cân; B. Tập TD xe đạp, đi bộ; C. Đeo nẹp thường xuyên') — bệnh nhân 42 tuổi có BMI = 24 kg/m² (theo phân loại WHO châu Á >= 23 là thừa cân) và cũng cần tập thể dục đi bộ/đạp xe (B); còn ở câu 2 ('Điều trị gì: A. Áo nẹp lưng; B. Kéo giãn cột sống; C. Chườm nóng') — vì đề bài đã gài dữ kiện 'tiền sử LOÃNG XƯƠNG' nên tránh kéo giãn cột sống nặng, ưu tiên Chườm nóng (C) và Áo nẹp lưng trong đợt cấp 1 tuần. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên chuỗi đáp án D - C - B (hoặc A) - B theo đúng phân tích chuyên môn."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân 42 tuổi đau thắt lưng cấp 1 tuần lan từ mông xuống mặt sau đùi trái, nghiệm pháp **Lasègue trái (+) 60°**, không rối loạn cơ tròn — đây là biểu hiện lâm sàng điển hình của hội chứng chèn ép rễ thần kinh tọa (**D. Đau kiểu rễ L5**, thường do thoát vị đĩa đệm L4–L5).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. HC tủy sống: SAI vì tủy sống kết thúc ở mức L1–L2, tổn thương vùng thắt lưng thấp không gây hội chứng tủy sống.\n- B. HC đuôi ngựa: SAI vì bệnh nhân hoàn toàn **không kèm rối loạn đại tiểu tiện** và không có mất cảm giác vùng yên ngựa.\n- C. Thoát vị đĩa đệm: Là nguyên nhân giải phẫu học cần xác định trên MRI, trong khi trên lâm sàng tại câu hỏi phân loại hội chứng/kiểu đau đáp án chuẩn của bộ môn là D (Đau kiểu rễ L5)."
     },
     {
       "id": "q_60",
@@ -1105,13 +1101,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Áo nẹp lưng",
         "B. Kéo giãn cột sống",
         "C. Chườm nóng",
-        "D. không kèm rối loạn đại tiểu tiện"
+        "D. Phẫu thuật cột sống ngay"
       ],
       "correct_idx": 2,
-      "ans": "C. Chườm nóng (kết hợp Áo nẹp lưng ngắn hạn trong giai đoạn đau 1 tuần; tránh kéo giãn nếu loãng xương nặng)",
+      "ans": "C. Chườm nóng",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp l.",
       "stem_id": "case_s312_1_phcn_r39",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích từng câu hỏi trong case:\nCâu 2 (Điều trị Vật lý trị liệu hiện tại -> Chọn C. Chườm nóng):\n- Bệnh nhân đang đau lưng và đau rễ tuần đầu kèm co cứng cơ cạnh sống, đồng thời đề bài cho dữ kiện 'tiền sử loãng xương'. Do có loãng xương nên KHÔNG chọn Kéo giãn cột sống (B), mà chọn Chườm nóng (C) để giảm đau, giãn cơ cạnh sống an toàn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Hội chứng tủy sống) SAI vì tủy sống đã kết thúc ở L1-L2, tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ hoặc đuôi ngựa. Phương án B (Hội chứng đuôi ngựa) SAI vì bệnh nhân 'không kèm rối loạn đại tiểu tiện'.\n- Ở Câu 2: Phương án B (Kéo giãn cột sống) bị loại trừ khi bệnh nhân có loãng xương (chống chỉ định của kéo giãn).\n- Ở Câu 3: Phương án C (Đeo nẹp thường xuyên lâu dài) SAI vì đeo nẹp thường xuyên kéo dài gây yếu và teo cơ lưng - bụng.\n- D sai (không kèm rối loạn đại tiểu tiện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Chườm nóng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 36 là case lâm sàng 4 câu hỏi (1, 2, 3, 4) về bệnh nhân 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², đau lưng 1 tuần lan từ mông xuống mặt sau đùi trái, không rối loạn cơ tròn, Lasègue trái (+) 60 độ. ĐÃ SỬA GÌ: Lưu ý ở câu 3 ('Tư vấn gì: A. Giảm cân; B. Tập TD xe đạp, đi bộ; C. Đeo nẹp thường xuyên') — bệnh nhân 42 tuổi có BMI = 24 kg/m² (theo phân loại WHO châu Á >= 23 là thừa cân) và cũng cần tập thể dục đi bộ/đạp xe (B); còn ở câu 2 ('Điều trị gì: A. Áo nẹp lưng; B. Kéo giãn cột sống; C. Chườm nóng') — vì đề bài đã gài dữ kiện 'tiền sử LOÃNG XƯƠNG' nên tránh kéo giãn cột sống nặng, ưu tiên Chườm nóng (C) và Áo nẹp lưng trong đợt cấp 1 tuần. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên chuỗi đáp án D - C - B (hoặc A) - B theo đúng phân tích chuyên môn."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân đau lưng và đau rễ tuần đầu kèm co cứng cơ cạnh sống, đồng thời có dữ kiện quan trọng là **tiền sử loãng xương**.\n- Trong 4 lựa chọn, **C. Chườm nóng** là biện pháp vật lý trị liệu giảm đau, giãn cơ an toàn và hiệu quả nhất cho bệnh nhân (kết hợp nghỉ ngơi hợp lý và áo nẹp lưng ngắn hạn khi cần di chuyển).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Áo nẹp lưng: Chỉ là dụng cụ cố định hỗ trợ ngắn hạn khi đi lại/ngồi lâu, không thay thế phương thức nhiệt trị liệu giảm đau - giãn cơ trực tiếp.\n- B. Kéo giãn cột sống: SAI vì bệnh nhân có **tiền sử loãng xương** — là chống chỉ định của kéo giãn cột sống do nguy cơ xẹp lún đốt sống.\n- D. Phẫu thuật cột sống ngay: SAI vì bệnh nhân mới đau 1 tuần và không có dấu hiệu cờ đỏ (không hội chứng đuôi ngựa, không liệt cơ tiến triển), chỉ định hàng đầu là điều trị bảo tồn nội khoa và PHCN."
     },
     {
       "id": "q_61",
@@ -1121,15 +1117,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "q": "Câu 61 (Câu 36 - Ý 3/4 - RV đợt 2). Tư vấn gì",
       "options": [
         "A. Giảm cân",
-        "B. Tập TD xe đạp, đi bộ",
+        "B. Tập thể dục xe đạp, đi bộ",
         "C. Đeo nẹp thường xuyên",
-        "D. không kèm rối loạn đại tiểu tiện"
+        "D. Nằm bất động tuyệt đối kéo dài"
       ],
       "correct_idx": 1,
-      "ans": "B. Tập thể dục xe đạp, đi bộ (kết hợp kiểm soát cân nặng vì BMI = 24)",
+      "ans": "B. Tập thể dục xe đạp, đi bộ",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp l.",
       "stem_id": "case_s312_1_phcn_r39",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích từng câu hỏi trong case:\nCâu 3 (Tư vấn cho bệnh nhân -> Chọn B. Tập thể dục xe đạp, đi bộ):\n- Tư vấn vận động thể lực phù hợp cho bệnh nhân đau thần kinh tọa là đi bộ trên mặt phẳng, đạp xe, bơi lội (và kiểm soát cân nặng hợp lý vì BMI = 24 kg/m² bắt đầu thừa cân theo chuẩn châu Á).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Hội chứng tủy sống) SAI vì tủy sống đã kết thúc ở L1-L2, tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ hoặc đuôi ngựa. Phương án B (Hội chứng đuôi ngựa) SAI vì bệnh nhân 'không kèm rối loạn đại tiểu tiện'.\n- Ở Câu 2: Phương án B (Kéo giãn cột sống) bị loại trừ khi bệnh nhân có loãng xương (chống chỉ định của kéo giãn).\n- Ở Câu 3: Phương án C (Đeo nẹp thường xuyên lâu dài) SAI vì đeo nẹp thường xuyên kéo dài gây yếu và teo cơ lưng - bụng.\n- D sai (không kèm rối loạn đại tiểu tiện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Tập TD xe đạp, đi bộ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 36 là case lâm sàng 4 câu hỏi (1, 2, 3, 4) về bệnh nhân 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², đau lưng 1 tuần lan từ mông xuống mặt sau đùi trái, không rối loạn cơ tròn, Lasègue trái (+) 60 độ. ĐÃ SỬA GÌ: Lưu ý ở câu 3 ('Tư vấn gì: A. Giảm cân; B. Tập TD xe đạp, đi bộ; C. Đeo nẹp thường xuyên') — bệnh nhân 42 tuổi có BMI = 24 kg/m² (theo phân loại WHO châu Á >= 23 là thừa cân) và cũng cần tập thể dục đi bộ/đạp xe (B); còn ở câu 2 ('Điều trị gì: A. Áo nẹp lưng; B. Kéo giãn cột sống; C. Chườm nóng') — vì đề bài đã gài dữ kiện 'tiền sử LOÃNG XƯƠNG' nên tránh kéo giãn cột sống nặng, ưu tiên Chườm nóng (C) và Áo nẹp lưng trong đợt cấp 1 tuần. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên chuỗi đáp án D - C - B (hoặc A) - B theo đúng phân tích chuyên môn."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đối với bệnh nhân 42 tuổi bị thoái hóa cột sống - đau rễ thần kinh tọa, tư vấn vận động thể lực chủ động phù hợp và bền vững nhất là **B. Tập thể dục xe đạp, đi bộ** (hoặc bơi lội) để tăng sức mạnh cơ thân mình, cải thiện mật độ xương và giảm tải đĩa đệm (kết hợp kiểm soát cân nặng hợp lý vì BMI = 24 kg/m² bắt đầu thừa cân theo chuẩn châu Á).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Giảm cân: Có giá trị bổ trợ do BMI = 24 kg/m² (thừa cân nhẹ theo chuẩn châu Á ≥ 23), nhưng trong tư vấn PHCN đau lưng - loãng xương thì tập thể dục phù hợp (đi bộ, đạp xe) là biện pháp cốt lõi hàng đầu.\n- C. Đeo nẹp thường xuyên: SAI vì lạm dụng đeo áo nẹp lưng thường xuyên kéo dài làm yếu và teo hệ thống cơ bụng - cơ cạnh sống.\n- D. Nằm bất động tuyệt đối kéo dài: SAI vì làm trầm trọng thêm tình trạng loãng xương, teo cơ và kéo dài thời gian hồi phục đau thắt lưng."
     },
     {
       "id": "q_62",
@@ -1144,10 +1140,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Đo mật độ xương"
       ],
       "correct_idx": 1,
-      "ans": "Câu 4 (CLS cần làm, TRỪ): B. Siêu âm khớp thắt lưng chậu",
+      "ans": "B. Siêu âm khớp thắt lưng chậu",
       "hint": "Gợi ý (PHCN cho người bệnh đau thắt lưng): Đối chiếu chuẩn kiến thức PHCN cho người bệnh đau thắt lưng ĐHYHN. Đáp án chuẩn: Câu 1: D. Đau kiểu rễ L5 (hoặc C. Thoát vị đĩa đệm gây đau rễ TK tọa) | Câu 2: C. Chườm nóng (kết hợp Áo nẹp l.",
       "stem_id": "case_s312_1_phcn_r39",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích từng câu hỏi trong case:\nCâu 4 (Cận lâm sàng cần làm, TRỪ -> Chọn B. Siêu âm khớp thắt lưng chậu):\n- Cần chụp X-quang cột sống (C), CLVT/MRI cột sống (A) để xác định thoát vị đĩa đệm/thoái hóa, và Đo mật độ xương (D) vì bệnh nhân có tiền sử loãng xương. Siêu âm khớp thắt lưng chậu (B) không có giá trị chẩn đoán trong bệnh cảnh này.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Hội chứng tủy sống) SAI vì tủy sống đã kết thúc ở L1-L2, tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ hoặc đuôi ngựa. Phương án B (Hội chứng đuôi ngựa) SAI vì bệnh nhân 'không kèm rối loạn đại tiểu tiện'.\n- Ở Câu 2: Phương án B (Kéo giãn cột sống) bị loại trừ khi bệnh nhân có loãng xương (chống chỉ định của kéo giãn).\n- Ở Câu 3: Phương án C (Đeo nẹp thường xuyên lâu dài) SAI vì đeo nẹp thường xuyên kéo dài gây yếu và teo cơ lưng - bụng.\n- D sai (Đo mật độ xương): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Siêu âm khớp thắt lưng chậu).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 36 là case lâm sàng 4 câu hỏi (1, 2, 3, 4) về bệnh nhân 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², đau lưng 1 tuần lan từ mông xuống mặt sau đùi trái, không rối loạn cơ tròn, Lasègue trái (+) 60 độ. ĐÃ SỬA GÌ: Lưu ý ở câu 3 ('Tư vấn gì: A. Giảm cân; B. Tập TD xe đạp, đi bộ; C. Đeo nẹp thường xuyên') — bệnh nhân 42 tuổi có BMI = 24 kg/m² (theo phân loại WHO châu Á >= 23 là thừa cân) và cũng cần tập thể dục đi bộ/đạp xe (B); còn ở câu 2 ('Điều trị gì: A. Áo nẹp lưng; B. Kéo giãn cột sống; C. Chườm nóng') — vì đề bài đã gài dữ kiện 'tiền sử LOÃNG XƯƠNG' nên tránh kéo giãn cột sống nặng, ưu tiên Chườm nóng (C) và Áo nẹp lưng trong đợt cấp 1 tuần. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên chuỗi đáp án D - C - B (hoặc A) - B theo đúng phân tích chuyên môn."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trên bệnh nhân 42 tuổi có tiền sử loãng xương, thoái hóa cột sống kèm hội chứng rễ thần kinh tọa, **B. Siêu âm khớp thắt lưng chậu** là cận lâm sàng **không có giá trị chẩn đoán** nguyên nhân chèn ép rễ hay bệnh lý đĩa đệm cột sống thắt lưng → Câu hỏi ngoại trừ (\"trừ\") chọn B.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chụp MRI / CLVT cột sống thắt lưng: SAI (không chọn) vì MRI là tiêu chuẩn vàng xác định thoát vị đĩa đệm và mức độ chèn ép rễ thần kinh.\n- C. X-quang cột sống thắt lưng: SAI (không chọn) vì giúp đánh giá thoái hóa, gai xương, hẹp khe khớp và trượt đốt sống.\n- D. Đo mật độ xương: SAI (không chọn) vì bệnh nhân có tiền sử loãng xương nên cần đo DEXA đánh giá mức độ loãng xương để chỉ định thuốc và tránh kỹ thuật kéo giãn nguy hiểm."
     },
     {
       "id": "q_63",
@@ -1210,7 +1206,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Tập chức năng giọng, tập lấy hơi, giảm đóng thanh môn mạnh, nghỉ ngơi",
         "B. Tập chức năng giọng, tập lấy hơi đúng, tập vận động miệng-lưỡi, giảm đóng thanh môn mạnh",
         "C. Tập vận động miệng-lưỡi, tập lấy hơi đúng, giảm đóng thanh môn mạnh, nghỉ ngơi",
-        "D. Tập lấy hơi đúng, tập chức năng giọng, tập vận động miệng-lưỡi, luyện phát âm (?)"
+        "D. Tập lấy hơi đúng, tập chức năng giọng, tập vận động miệng - lưỡi, luyện phát âm"
       ],
       "correct_idx": 0,
       "ans": "A. Tập chức năng giọng, tập lấy hơi, giảm đóng thanh môn mạnh, nghỉ ngơi",
@@ -1233,7 +1229,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "B. Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: 19.1: Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý | 19.2: 3 - 4 tháng tuổi.",
       "stem_id": "case_s312_1_phcn_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\nCâu 19.1 (Tập trung đánh giá vấn đề gì để chẩn đoán xác định bại não):\n- Trẻ 3 tuổi có tiền sử nguy cơ cao (đẻ ngạt) và chậm phát triển vận động nặng (mới chỉ lẫy sấp được). Để chẩn đoán bại não và phân thể lâm sàng, khám vận động cần tập trung đánh giá: (1) Trương lực cơ (tăng kiểu co cứng tháp, thay đổi kiểu ngoại tháp hay giảm); (2) Tư thế bất thường và các mẫu vận động/cử động bất thường; (3) Phản xạ gân xương, phản xạ bệnh lý bó tháp (Babinski) và sự tồn tại của các phản xạ nguyên thủy (Moro, nắm bàn tay, phản xạ cổ bất đối xứng ATNR).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n- A sai (Chỉ đo chiều cao và cân nặng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý).\n- C sai (Chỉ đánh giá hành vi, cảm xúc đơn thuần): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý).\n- D sai (Chỉ kiểm tra thị lực và thính lực): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trẻ 3 tuổi có yếu tố nguy cơ cao (đẻ ngạt) và chậm phát triển vận động nặng (mới lẫy sấp, chưa lẫy ngửa) gợi ý mạnh **Bại não (Cerebral Palsy)** — một rối loạn về vận động và tư thế.\n- Do đó, khám đánh giá ban đầu phải tập trung vào **B. Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý** (phản xạ gân xương, Babinski, sự tồn tại dai dẳng của phản xạ Moro, ATNR...) để chẩn đoán xác định và phân thể lâm sàng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chỉ đo chiều cao và cân nặng: SAI vì chỉ đánh giá tăng trưởng thể chất chung, không phát hiện được tổn thương thần kinh - vận động.\n- C. Chỉ đánh giá hành vi, cảm xúc đơn thuần: SAI vì hành vi - giao tiếp là tiêu chí trọng tâm của Rối loạn phổ tự kỷ, không phải tiêu chí chẩn đoán chính của bại não.\n- D. Chỉ kiểm tra thị lực và thính lực: SAI vì đây chỉ là đánh giá rối loạn giác quan đi kèm, không thay thế khám vận động - trương lực cơ."
     },
     {
       "id": "q_68",
@@ -1251,7 +1247,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "B. Trương lực cơ, tư thế, mẫu vận động và phản xạ bệnh lý",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: 19.1: Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý | 19.2: 3 - 4 tháng tuổi.",
       "stem_id": "case_s312_1_phcn_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\nCâu 19.2 (Vận động lẫy sấp nhưng chưa lẫy ngửa tương đương độ tuổi nào):\n- Theo mốc phát triển vận động chuẩn của trẻ em Việt Nam (Giáo trình PHCN & Nhi khoa ĐHY Hà Nội): Trẻ biết kiểm soát đầu cổ lúc 2-3 tháng; biết LẪY SẤP (từ ngửa sang sấp) lúc 3-4 tháng tuổi; và biết LẪY NGỬA (từ sấp sang ngửa - tức là lẫy thành thạo cả 2 chiều) lúc 5-6 tháng tuổi. Trẻ 3 tuổi mới chỉ lẫy sấp được, chưa lẫy ngửa được -> tuổi vận động tương đương trẻ 3-4 tháng tuổi (nếu đề không có mốc 3-4 tháng mà chỉ có 2-3 tháng và 5-6 tháng thì chọn mốc 3 tháng, tức A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n- A sai (Chỉ đánh giá chiều cao và cân nặng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Trương lực cơ, tư thế, mẫu vận động và phản xạ bệnh lý).\n- C sai (Chỉ đánh giá hành vi, cảm xúc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Trương lực cơ, tư thế, mẫu vận động và phản xạ bệnh lý).\n- D sai (Chỉ đánh giá chức năng hô hấp đơn thuần): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Trương lực cơ, tư thế, mẫu vận động và phản xạ bệnh lý).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Khi lượng giá vận động ở trẻ bại não theo Giáo trình PHCN ĐHYHN, 4 trụ cột bắt buộc phải thăm khám là **B. Trương lực cơ, tư thế, mẫu vận động và phản xạ bệnh lý**:\n  + Trương lực cơ (tăng kiểu co cứng, dao động kiểu loạn động hay giảm kiểu thất điều).\n  + Tư thế bất thường và các mẫu vận động/cử động bất thường.\n  + Phản xạ gân xương, phản xạ bệnh lý bó tháp và các phản xạ nguyên thủy chưa mất theo tuổi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chỉ đánh giá chiều cao và cân nặng: SAI vì không đánh giá được tình trạng hệ thần kinh vận động.\n- C. Chỉ đánh giá hành vi, cảm xúc: SAI vì bại não cốt lõi là rối loạn vận động và tư thế, không phải rối loạn hành vi đơn thuần.\n- D. Chỉ đánh giá chức năng hô hấp đơn thuần: SAI vì chưa đánh giá trực tiếp hệ vận động và trương lực cơ của trẻ."
     },
     {
       "id": "q_69",
@@ -1262,14 +1258,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. 2-3 tháng",
         "B. 5-6 tháng",
-        "C. 3-4 tháng tuổi (lẫy sấp được nhưng chưa lẫy ngửa thành thạo)",
+        "C. 3–4 tháng tuổi",
         "D. 9-10 tháng"
       ],
       "correct_idx": 2,
-      "ans": "C. 3-4 tháng tuổi (lẫy sấp được nhưng chưa lẫy ngửa thành thạo)",
+      "ans": "C. 3–4 tháng tuổi",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: 19.1: Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý | 19.2: 3 - 4 tháng tuổi.",
       "stem_id": "case_s312_1_phcn_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\nCâu 19.3 (Đánh giá thêm gì ở trẻ bại não -> Chọn D. Tất cả):\n- Ngoài khiếm khuyết vận động, trẻ bại não bắt buộc phải được đánh giá toàn diện: Khả năng giao tiếp/ngôn ngữ (A), các thương tật thứ cấp như co rút khớp, trật khớp háng, vẹo cột sống (B), và các bệnh/rối loạn đồng mắc như động kinh, chậm phát triển trí tuệ, rối loạn thị giác, thính giác, rối loạn nuốt (C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n- A sai (2-3 tháng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 3-4 tháng tuổi (lẫy sấp được nhưng chưa lẫy ngửa thành thạo)).\n- D sai (9-10 tháng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 3-4 tháng tuổi (lẫy sấp được nhưng chưa lẫy ngửa thành thạo)).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo bảng mốc phát triển vận động thô chuẩn trong Giáo trình PHCN & Nhi khoa ĐHYHN:\n  + 2–3 tháng tuổi: kiểm soát tốt đầu cổ.\n  + **3–4 tháng tuổi**: bắt đầu biết **lẫy từ ngửa sang sấp** (lẫy 1 chiều, chưa lẫy ngửa thành thạo).\n  + 5–6 tháng tuổi: lẫy thành thạo cả 2 chiều (lẫy sấp và lẫy ngửa) và bắt đầu tập ngồi có đỡ.\n  + 9–10 tháng tuổi: bò vững, vịn đứng dậy.\n- Trẻ 3 tuổi mới chỉ lật sấp được mà chưa lật ngửa được → tuổi vận động tương đương **C. 3–4 tháng tuổi**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. 2-3 tháng: SAI vì ở mốc 2–3 tháng trẻ mới chỉ kiểm soát đầu cổ, chưa lẫy sấp được.\n- B. 5-6 tháng: SAI vì ở mốc 5–6 tháng trẻ đã phải lẫy thành thạo cả 2 chiều (cả sấp lẫn ngửa) và tập ngồi có đỡ.\n- D. 9-10 tháng: SAI vì mốc này trẻ đã biết bò và vịn đứng."
     },
     {
       "id": "q_70",
@@ -1287,7 +1283,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "D. Tất cả các ý trên",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: 19.1: Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý | 19.2: 3 - 4 tháng tuổi.",
       "stem_id": "case_s312_1_phcn_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\nCâu 19.4 (Thang điểm đánh giá vận động thô và di chuyển):\n- GMFM (Gross Motor Function Measure - 88 hoặc 66 mục): Đo lường định lượng khả năng vận động thô qua 5 lĩnh vực (Nằm & lẫy; Ngồi; Bò & quỳ; Đứng; Đi, chạy & nhảy).\n- GMFCS (Gross Motor Function Classification System - 5 mức độ I đến V): Phân loại khả năng vận động thô và di chuyển của trẻ bại não.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n- A sai (Khả năng giao tiếp và ngôn ngữ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các ý trên).\n- C sai (Bệnh đồng mắc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả các ý trên).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo tiếp cận toàn diện trẻ bại não trong Giáo trình PHCN ĐHYHN, ngoài khiếm khuyết vận động thô, bác sĩ bắt buộc phải đánh giá thêm cả 3 nhóm vấn đề → Chọn **D. Tất cả các ý trên**:\n  + **Khả năng giao tiếp và ngôn ngữ** (nghe hiểu, nói, rối loạn nuốt - chảy dãi).\n  + **Thương tật thứ cấp** (co rút khớp, trật khớp háng, biến dạng bàn chân, vẹo cột sống).\n  + **Bệnh đồng mắc** (động kinh, chậm phát triển trí tuệ, rối loạn thị giác, thính giác, suy dinh dưỡng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A, B, C đơn lẻ: Đều SAI / chưa đầy đủ vì bỏ sót các khía cạnh thiết yếu khác trong kế hoạch PHCN toàn diện cho trẻ bại não."
     },
     {
       "id": "q_71",
@@ -1296,7 +1292,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Âm ngữ trị liệu",
       "q": "Câu 71 (Câu 41 - Ý 5/5 - ĐHYHN). Thang điểm đánh giá vận động thô và di chuyển của trẻ?",
       "options": [
-        "A. Thang điểm Glasgow (GCS)",
+        "A. Thang điểm Glasgow",
         "B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM",
         "C. Thang điểm MMSE",
         "D. Thang điểm Barthel người lớn"
@@ -1305,7 +1301,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: 19.1: Đánh giá trương lực cơ, tư thế, vận động tự phát và phản xạ nguyên thủy/bệnh lý | 19.2: 3 - 4 tháng tuổi.",
       "stem_id": "case_s312_1_phcn_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\n- - GMFM (Gross Motor Function Measure - 88 hoặc 66 mục): Đo lường định lượng khả năng vận động thô qua 5 lĩnh vực (Nằm & lẫy; Ngồi; Bò & quỳ; Đứng; Đi, chạy & nhảy).\n- GMFCS (Gross Motor Function Classification System - 5 mức độ I đến V): Phân loại khả năng vận động thô và di chuyển của trẻ bại não.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n- A sai (Thang điểm Glasgow (GCS)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM).\n- C sai (Thang điểm MMSE): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM).\n- D sai (Thang điểm Barthel người lớn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Để đánh giá định lượng chức năng vận động thô và phân loại mức độ di chuyển ở trẻ bại não, hai công cụ tiêu chuẩn vàng quốc tế được giảng dạy tại ĐHYHN là **B. Hệ thống phân loại chức năng vận động thô GMFCS / Thang điểm GMFM**:\n  + **GMFM** (Gross Motor Function Measure - 88/66 mục): đo lường định lượng khả năng vận động thô qua 5 lĩnh vực (Nằm & lẫy; Ngồi; Bò & quỳ; Đứng; Đi, chạy & nhảy).\n  + **GMFCS** (Gross Motor Function Classification System): phân loại 5 mức độ vận động thô và di chuyển từ mức I đến mức V.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Thang điểm Glasgow: SAI vì GCS dùng đánh giá mức độ hôn mê/ý thức trong cấp cứu thần kinh và chấn thương sọ não.\n- C. Thang điểm MMSE: SAI vì MMSE đánh giá nhận thức/sa sút trí tuệ ở người lớn.\n- D. Thang điểm Barthel người lớn: SAI vì Barthel đánh giá mức độ độc lập trong sinh hoạt hàng ngày (ADL) ở người lớn (thường dùng trong đột quỵ, tổn thương tủy sống), không phải thang chuyên biệt phân loại vận động thô trẻ bại não."
     },
     {
       "id": "q_72",
@@ -1365,13 +1361,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "Âm ngữ trị liệu",
       "q": "Câu 75 (Câu 45 - RV đợt 2). Bệnh nhân 70 tuổi, nuốt nghẹn, âm ngữ trị liệu, trừ:",
       "options": [
-        "A. Thay đổi dạng TĂ",
+        "A. Thay đổi dạng thức ăn",
         "B. Tập phối hợp miệng - lưỡi",
         "C. Điều chỉnh tư thế ngồi thẳng, gập cằm khi ăn",
-        "D. Tập chức năng giọng nói (Luyện giọng nói)"
+        "D. Tập chức năng giọng nói"
       ],
       "correct_idx": 3,
-      "ans": "D. Tập chức năng giọng nói (Luyện giọng nói)",
+      "ans": "D. Tập chức năng giọng nói",
       "hint": "Gợi ý (Âm ngữ trị liệu): Đối chiếu chuẩn kiến thức Âm ngữ trị liệu ĐHYHN. Đáp án chuẩn: D. Tập chức năng giọng nói (Luyện giọng nói).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Âm ngữ trị liệu - mục Can thiệp rối loạn nuốt):\nBệnh nhân 70 tuổi bị nuốt nghẹn / rối loạn nuốt (Dysphagia), 7 biện pháp can thiệp Âm ngữ trị liệu chuẩn bao gồm:\n1. Thay đổi tư thế an toàn khi ăn: Ngồi thẳng 90 độ, hơi gập cằm (chin tuck), nằm tựa đầu cao nếu không ngồi được, xoay đầu sang bên liệt hoặc nghiêng đầu sang bên lành (C đúng).\n2. Thay đổi chế độ ăn / dạng thức ăn phù hợp: Làm đặc chất lỏng, thức ăn nhão, mềm, đồng nhất để dễ nuốt và tránh sặc (A đúng).\n3. Sử dụng dụng cụ hỗ trợ ăn uống (thìa nhỏ, cốc khuyết mũi).\n4. Kích thích xúc giác (như dùng vị chua của nước chanh) để kích thích phản xạ nuốt.\n5. Kích thích xúc giác - nhiệt (dùng gương soi thanh quản ướp lạnh chạm vào trụ trước màn hầu).\n6. Tập các bài tập vận động cơ môi, má, lưỡi, hàm để nhai và đẩy viên thức ăn ra sau (B đúng).\n7. Tập các bài tập nuốt (nuốt gắng sức, nuốt trên thanh môn, nghiệm pháp Mendelsohn).\n- Như vậy cả A (Thay đổi dạng thức ăn) và B (Tập vận động miệng - lưỡi) đều là các biện pháp ĐÚNG trong can thiệp rối loạn nuốt; phương án loại trừ ('TRỪ') trong đề thi là 'Tập chức năng giọng / Luyện giọng nói' (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Thay đổi dạng thức ăn) và B (Tập vận động phối hợp miệng - lưỡi) SAI (vì là biện pháp ĐÚNG bắt buộc trong điều trị nuốt nghẹn/rối loạn nuốt).\n- Khi nào phương án D (Tập chức năng giọng nói) ĐÚNG: Khi bệnh nhân bị Rối loạn giọng (khàn tiếng, giọng yếu, nói không lên cao được).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nCâu hỏi gốc thiếu phương án C, D và chưa điền `raw_answer`. ĐÃ SỬA GÌ: Khôi phục đầy đủ 4 phương án trắc nghiệm từ đề gốc (A. Thay đổi dạng thức ăn; B. Tập vận động/phối hợp miệng - lưỡi; C. Điều chỉnh tư thế ngồi thẳng, gập cằm khi ăn; D. Tập chức năng giọng nói / Tập đóng thanh môn đơn thuần như trong rối loạn giọng) và xác định đáp án. ĐÁP ÁN THAY ĐỔI RA SAO: Chọn D (Tập chức năng giọng nói - tương tự mục 39 câu 16 và mục 46)."
     },
@@ -1397,12 +1393,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 77,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 77 (Câu 48 - ĐHYHN). 17. Theo Viện Hàn lâm Mỹ, báo động của tự kỉ trừ\nA. Không lắp bắp, bi bô trong 24 tháng\n19. Trẻ bị chậm phát triển nhẹ, rối loạn hành vi nhẹ, cần.\nA. Điều trị cá nhân kết hợp XH\nB. Điều trị cá nhân, thuốc",
+      "q": "Câu 77 (Câu 48 - ĐHYHN). Theo Viện Hàn lâm Nhi khoa Hoa Kỳ (AAP), dấu hiệu báo động đỏ của rối loạn phổ tự kỷ bao gồm các dấu hiệu sau, trừ:",
       "options": [
         "A. Thích chơi một mình",
-        "B. 3 cái sau đúng",
-        "C. Điều trị cá nhân, XH, GĐ",
-        "D. Chỉ điều trị cá nhân kết hợp XH, bỏ qua Gia đình"
+        "B. Không bi bô hoặc không biết chỉ tay lúc 12 tháng tuổi",
+        "C. Không nói được từ đơn lúc 16 tháng tuổi",
+        "D. Không nói được cụm 2 từ tự phát lúc 24 tháng tuổi"
       ],
       "correct_idx": 0,
       "ans": "A. Thích chơi một mình",
@@ -1422,7 +1418,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. 32. Vận động lẫy của bn là phù hợp với độ tuổi nào"
       ],
       "correct_idx": 0,
-      "ans": "A. Trương lực cơ (TLC), tư thế, hành vi, phản xạ bệnh lý",
+      "ans": "A. TLC, tư thế, hành vi, Phản xạ bệnh lý",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Câu 31: A. Trương lực cơ (TLC), tư thế, hành vi, phản xạ bệnh lý | Câu 32: C. 3 - 4 tháng [ĐÃ HIỆU ĐÍNH TỪ A S.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết chuỗi 5 câu hỏi theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\n1. Câu 31 (Tập trung đánh giá vấn đề gì -> Chọn A): Ở trẻ 3 tuổi có tiền sử đẻ ngạt và chậm vận động nặng, cần khám Trương lực cơ (TLC), tư thế, các phản xạ nguyên thủy và phản xạ bệnh lý (Babinski...) để chẩn đoán xác định Bại não.\n2. Câu 32 (Vận động lẫy sấp chưa lẫy ngửa được của bệnh nhân phù hợp với độ tuổi nào -> Chọn C. 3-4 tháng):\n- Theo chuẩn phát triển vận động tinh và thô của trẻ em: 2-3 tháng: kiểm soát đầu cổ; 3-4 tháng: Lẫy từ ngửa sang sấp (lẫy sấp); 5-6 tháng: Lẫy từ sấp sang ngửa (lẫy ngửa); 6-7 tháng: Ngồi có đỡ; 8-9 tháng: Tự ngồi vững, bò; 10-12 tháng: Đứng vịn, đi men. Vì trẻ đã biết kiểm soát đầu cổ và lẫy sấp, nhưng chưa lẫy ngửa được -> tương đương chính xác với mốc 3 - 4 tháng tuổi (C).\n3. Câu 33 (Đánh giá thêm gì -> Chọn D. Tất cả): Phải đánh giá toàn diện cả khả năng giao tiếp (trẻ 3 tuổi chưa biết bi bô là chậm ngôn ngữ rất nặng), thương tật thứ cấp (co rút cơ, trật khớp) và bệnh đồng mắc (động kinh, điếc, giảm thị lực).\n4. Câu 34 (Thang điểm đánh giá vận động thô -> Chọn A. GMFM - Gross Motor Function Measure, hoặc nếu câu hỏi gộp cả vận động thô và di chuyển chức năng thì GMFM + FMS; lưu ý MACS là phân loại khả năng thao tác bằng tay).\n5. Câu 35 (PHCN vận động ưu tiên ngay tiếp theo cho bệnh nhân này -> Chọn B. Tập lẫy ngửa):\n- Nguyên tắc vàng của Vận động trị liệu cho trẻ bại não (theo trình tự phát triển vận động học đầu - đuôi): Trẻ đang dừng ở mốc nào thì phải tập hoàn thiện mốc kế tiếp ngay sau đó (Kiểm soát đầu cổ -> Lẫy sấp -> LẪY NGỬA -> Ngồi -> Bò/Quỳ -> Đứng -> Đi). Trẻ đã lẫy sấp được nhưng chưa lẫy ngửa được thì ưu tiên ngay trước mắt là TẬP LẪY NGỬA (B), sau đó mới tập ngồi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 32: Phương án A (2-3 tháng) SAI vì lúc 2-3 tháng trẻ mới chỉ kiểm soát đầu cổ, chưa lẫy sấp được. Phương án B (5-6 tháng) SAI vì lúc 5-6 tháng trẻ đã phải lẫy ngửa được rồi. Phương án D (3-4 tuổi) là tuổi thực theo khai sinh của trẻ chứ không phải tuổi phát triển vận động.\n- Ở Câu 34: Phương án B (Hệ thống MACS - Manual Ability Classification System) SAI nếu câu hỏi chỉ hỏi về 'vận động thô và di chuyển' vì MACS chỉ đánh giá chức năng vận động tinh của ĐÔI TAY khi cầm nắm đồ vật; chỉ chọn D (Cả 3) nếu câu hỏi hỏi chung 'Các thang điểm đánh giá chức năng vận động (thô, tinh, di chuyển) ở trẻ bại não'.\n- Ở Câu 35: Các phương án A (Tập ngồi), C (Tập bò), D (Tập đứng) đều SAI ở thời điểm hiện tại vì đốt cháy giai đoạn phát triển vận động khi trẻ chưa lẫy ngửa được.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 + K118 PH):\nMục 48 là case lâm sàng đầy đủ gồm 5 câu hỏi (31, 32, 33, 34, 35) về trẻ 3 tuổi, tiền sử đẻ ngạt, biết kiểm soát đầu cổ, biết lẫy sấp nhưng chưa biết lẫy ngửa, không biết bi bô. ĐÃ SỬA GÌ: Hiệu đính lại câu 32 trong `raw_answer` (ghi '32. 1-3 tháng -> A' là SAI so với phương án C '3-4 tháng' có sẵn trong đề!). Trong câu 32 của mục 48 có rõ cả phương án 'A. 2-3 tháng', 'B. 5-6 tháng', 'C. 3-4 tháng', 'D. 3-4 tuổi'. Theo Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: trẻ 1-3 tháng chỉ mới nâng đầu/kiểm soát đầu cổ; mốc biết LẪY SẤP (từ ngửa sang sấp) nhưng chưa lẫy ngửa được là mốc 3 - 4 THÁNG TUỔI (Phương án C, xem đối chiếu ngay tại Mục 51 bên dưới cũng ghi rõ: '1. Trẻ này tương đương với bao nhiêu tháng: 3-4 tháng'). Đồng thời bổ sung đáp án câu 34 bị bỏ trống trong `raw_answer`. ĐÁP ÁN THAY ĐỔI RA SAO: Câu 31: A; Câu 32: Sửa từ A sang C (3-4 tháng); Câu 33: D; Câu 34: A (Thang điểm GMFM - hoặc D. Cả 3 nếu câu hỏi hỏi tất cả các thang điểm lượng giá chức năng ở trẻ bại não, nhưng nếu hỏi đúng 'đánh giá vận động thô' thì là A. GMFM / GMFCS); Câu 35: B (Tập lẫy ngửa)."
     },
@@ -1431,7 +1427,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 79,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 79 (Câu 51 - ĐHYHN). 31. Trẻ 48 tháng tuổi, nghe hiểu kém, chưa nói được, rối loạn hành vi nặng, cần điều trị như nào?\nA. Điều trị cá nhân kết hợp can thiệp từ gia đình\nB. Điều trị cá nhân, giáo dục hoà nhập kết hợp can thiệp từ gia đình và cộng đồng\nC. Giáo dục hoà nhập, can thiệp từ gia đình, từ cộng đồng\nD. Điều trị cá nhân kết hợp can thiệp từ gia đình và cộng đồng",
+      "q": "Câu 79 (Câu 51 - ĐHYHN). Trẻ 48 tháng tuổi, nghe hiểu kém, chưa nói được, rối loạn hành vi nặng, cần điều trị như thế nào?",
       "options": [
         "A. Giáo dục hòa nhập, can thiệp dựa vào cộng đồng kết hợp gia đình",
         "B. Giáo dục đặc biệt ở Trung tâm kết hợp nhiều phương pháp can thiệp khác",
@@ -1450,13 +1446,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
       "q": "Câu 80 (Câu 52 - K118 PH - PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ). Trong Phục hồi chức năng cho trẻ Rối loạn phổ tự kỷ (Đề K118 - Tổng hợp 5 ý cốt lõi), công cụ sàng lọc chuẩn ở trẻ 16–30 tháng tuổi và bộ triệu chứng cốt lõi theo DSM-5 là:",
       "options": [
-        "A. Bảng kiểm sàng lọc M-CHAT-R/F (đánh giá mức độ bằng CARS); Nhị chứng cốt lõi: Khiếm khuyết giao tiếp - tương tác xã hội và Hành vi, sở thích, hoạt động rập khuôn, định hình",
+        "A. Bảng kiểm sàng lọc M-CHAT-R/F; Nhị chứng cốt lõi: Khiếm khuyết giao tiếp - tương tác xã hội và hành vi, sở thích, hoạt động rập khuôn, định hình",
         "B. Thang điểm Glasgow và MMSE; Tam chứng cốt lõi: Liệt vận động, rối loạn cảm giác và thất ngôn Broca",
         "C. Bảng kiểm BECK và ZUNG; Triệu chứng cốt lõi: Khí sắc trầm, mất hứng thú và mệt mỏi kéo dài",
         "D. Phân loại ASIA và Frankel; Triệu chứng cốt lõi: Mất vận động và mất cảm giác dưới mức tổn thương"
       ],
       "correct_idx": 0,
-      "ans": "Tổng hợp đáp án 5 câu hỏi của Case Trẻ Rối loạn phổ tự kỷ (Đề K118): (6.1) Tam chứng/Nhị chứng cốt lõi: Khiếm khuyết giao tiếp - tương tác xã hội và Hành vi, sở thích, hoạt động rập khuôn, định hình; (6.2) Công cụ sàng lọc ở trẻ 16-30 tháng: Bảng kiểm M-CHAT-R/F (và thang đánh giá mức độ CARS); (6.3) Dấu hiệu báo động đỏ theo AAP (5 dấu hiệu ở mốc 12, 16, 24 tháng); (6.4) Các phương pháp PHCN: Can thiệp hành vi (ABA, TEACCH), Âm ngữ trị liệu (PECS), Hoạt động trị liệu (Điều hòa giác quan), Vận động trị liệu; (6.5) Phối hợp: Cá nhân + Gia đình + Giáo dục hòa nhập (nếu nhẹ) hoặc Giáo dục đặc biệt (nếu nặng).",
+      "ans": "A. Bảng kiểm sàng lọc M-CHAT-R/F; Nhị chứng cốt lõi: Khiếm khuyết giao tiếp - tương tác xã hội và hành vi, sở thích, hoạt động rập khuôn, định hình",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Tổng hợp đáp án 5 câu hỏi của Case Trẻ Rối loạn phổ tự kỷ (Đề K118): (6.1) Tam chứng/Nhị chứng cốt lõi: Khiếm .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nChi tiết 5 câu hỏi trong Case lâm sàng Rối loạn phổ tự kỷ (Giáo trình PHCN ĐHY Hà Nội):\n1. Ý 1 - Triệu chứng lâm sàng và Chẩn đoán (theo DSM-5 / ICD-10): Trẻ tự kỷ đặc trưng bởi: (a) Khiếm khuyết kéo dài về giao tiếp và tương tác xã hội (gọi tên không quay lại, không giao tiếp mắt, không chỉ tay chia sẻ mối quan tâm, chậm nói hoặc nói nhại lời vô nghĩa); (b) Các mẫu hành vi, sở thích hoặc hoạt động thu hẹp, lặp đi lặp lại, rập khuôn (xoay tròn đồ vật, đi kiễng gót, vẫy tay, chống đối sự thay đổi thói quen) kèm rối loạn xử lý giác quan.\n2. Ý 2 - Các dấu hiệu báo động đỏ (Red flags của Viện Hàn lâm Nhi khoa Mỹ - AAP): Không đáp lại khi gọi tên; Không bi bô/không dùng cử chỉ lúc 12 tháng; Không nói từ đơn lúc 16 tháng; Không nói câu 2 từ đơn lúc 24 tháng; Mất kỹ năng ngôn ngữ hoặc xã hội ở bất kỳ lứa tuổi nào.\n3. Ý 3 - Công cụ sàng lọc và lượng giá: Sàng lọc phát hiện sớm tại cộng đồng cho trẻ 16-30 tháng tuổi bằng bảng kiểm M-CHAT (Modified Checklist for Autism in Toddlers); đánh giá mức độ nặng của tự kỷ bằng thang điểm CARS (Childhood Autism Rating Scale) và đánh giá phát triển bằng Denver II / ASQ-3.\n4. Ý 4 - Các phương pháp can thiệp PHCN đa chuyên ngành: Can thiệp hành vi - giáo dục (ABA - Phân tích hành vi ứng dụng, chương trình TEACCH, câu chuyện xã hội); Âm ngữ trị liệu và giao tiếp tăng cường/thay thế bằng tranh PECS; Hoạt động trị liệu tập trung vào Điều hòa giác quan (Sensory Integration) và kỹ năng tự phục vụ; Vận động trị liệu (nếu có kèm chậm vận động thô/đi kiễng chân).\n5. Ý 5 - Nguyên tắc can thiệp và tiên lượng: Can thiệp CÀNG SỚM CÀNG TỐT (tốt nhất trước 36 tháng tuổi / giai đoạn vàng < 2-3 tuổi), cường độ đủ lớn (25-40 giờ/tuần), lấy gia đình làm trung tâm, kết hợp giáo dục đặc biệt hoặc giáo dục hòa nhập tùy mức độ rối loạn hành vi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án bẫy thường gặp trong 5 ý của Case Tự kỷ:\n  + Bẫy 1: Cho dùng 'Luyện nghe với máy trợ thính' khi thính lực đồ/ABR của trẻ tự kỷ hoàn toàn bình thường (trẻ tự kỷ gọi không quay lại là do giảm chú ý xã hội chứ không phải điếc tiếp nhận; chỉ dùng máy trợ thính khi có kèm nghe kém thực thể).\n  + Bẫy 2: Dùng thuốc là phương pháp điều trị chính cho tự kỷ -> SAI vì thuốc KHÔNG chữa khỏi các triệu chứng cốt lõi của tự kỷ, chỉ dùng thuốc điều trị triệu chứng đi kèm khi có rối loạn hành vi kích động nặng, tự hủy hoại hoặc động kinh, rối loạn giấc ngủ nặng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nMục 50 là dòng ghi chú ngắn từ đề thi K118 Phân hiệu: 'Câu 6: case trẻ tự kỷ có tận 5 ý'. ĐÃ SỬA GÌ: Tái cấu trúc đầy đủ trọn bộ 5 câu hỏi thành phần của Case lâm sàng Trẻ Rối loạn phổ tự kỷ trong ngân hàng đề thi S3.12.1 PHCN ĐHY Hà Nội (bao gồm: 6.1. Dấu hiệu cờ đỏ/Triệu chứng cốt lõi; 6.2. Chẩn đoán xác định theo DSM-5; 6.3. Thang điểm sàng lọc và đánh giá M-CHAT / CARS; 6.4. Các phương pháp PHCN toàn diện; 6.5. Mô hình giáo dục và tiên lượng). ĐÁP ÁN THAY ĐỔI RA SAO: Cung cấp đầy đủ đáp án chuẩn cho cả 5 ý của case trẻ tự kỷ."
     },
@@ -1465,72 +1461,72 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 81,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 81 (Câu 53 - Ý 1/4 - ĐHYHN). : Trẻ 5 tuổi, lẫy ngửa chưa lẫy sấp được.",
+      "q": "Câu 81 (Câu 53 - Ý 1/4 - ĐHYHN). Trẻ 5 tuổi mới chỉ lẫy được một chiều (lẫy ngửa, chưa lẫy sấp được). Tuổi phát triển vận động thô của trẻ tương đương độ tuổi nào?",
       "options": [
-        "A. 3 - 4 tháng tuổi",
-        "B. Tập đứng",
-        "C. Phản xạ nguyên thủy, phản xạ bệnh lý",
-        "D. Cả A, B, C"
+        "A. 3–4 tháng tuổi",
+        "B. 6–8 tháng tuổi",
+        "C. 9–10 tháng tuổi",
+        "D. 12 tháng tuổi"
       ],
       "correct_idx": 0,
-      "ans": "3 - 4 tháng tuổi",
+      "ans": "A. 3–4 tháng tuổi",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Câu 1: 3 - 4 tháng tuổi | Câu 2: Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa) | Câu 3: A. Tư thế, cử động bất t.",
       "stem_id": "case_s312_1_phcn_r54",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\nCâu 1 (Tuổi vận động tương đương của trẻ -> 3-4 tháng): Trẻ 5 tuổi (60 tháng) nhưng mới chỉ lẫy được một chiều, chưa lẫy được chiều ngược lại -> mức độ phát triển vận động thô của trẻ đang dừng lại ở mốc 3 - 4 tháng tuổi (chậm phát triển vận động mức độ rất nặng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 2: Nếu chọn 'Tập đứng' hoặc 'Tập đi' ngay cho trẻ 5 tuổi này là SAI vì mặc dù tuổi thực của trẻ là 5 tuổi nhưng tuổi vận động mới chỉ 3-4 tháng; nếu ép trẻ đứng/đi khi chưa biết lẫy và chưa biết ngồi sẽ làm tăng co cứng toàn thân và gây biến dạng khớp nặng.\n- Ở Câu 3: Phương án B ('tư thế, cử động bất thường, vận động' - bỏ sót 'Trương lực cơ') kém chính xác hơn phương án A vì 'Trương lực cơ' là chìa khóa bắt buộc phải khám để phân biệt bại não thể co cứng (tăng TLC kiểu lưỡi dao nhíp), thể múa vờn/loạn động (TLC thay đổi/giảm) và thể thất điều (giảm TLC).\n- C sai (Phản xạ nguyên thủy, phản xạ bệnh lý): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 3 - 4 tháng tuổi).\n- D sai (Cả A, B, C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. 3 - 4 tháng tuổi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo các mốc phát triển vận động thô chuẩn của trẻ em (Giáo trình PHCN ĐHYHN), trẻ bắt đầu lẫy được 1 chiều vào khoảng **3–4 tháng tuổi** và hoàn thiện lẫy 2 chiều lúc 5–6 tháng tuổi.\n- Trẻ 5 tuổi (60 tháng) nhưng mới chỉ lẫy được 1 chiều, chưa lẫy được chiều ngược lại → tuổi phát triển vận động thô dừng ở mức **A. 3–4 tháng tuổi** (chậm phát triển vận động rất nặng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. 6–8 tháng tuổi: SAI vì ở mốc này trẻ đã lẫy thành thạo cả 2 chiều và biết ngồi vững độc lập.\n- C. 9–10 tháng tuổi: SAI vì ở mốc này trẻ đã biết bò và vịn đứng.\n- D. 12 tháng tuổi: SAI vì trẻ 12 tháng bình thường đã bắt đầu đứng vững và tập đi những bước đầu tiên."
     },
     {
       "id": "q_82",
       "num": 82,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 82 (Câu 53 - Ý 2/4 - ĐHYHN). Trẻ này tương đương với bao nhiêu tháng : 3-4 tháng",
+      "q": "Câu 82 (Câu 53 - Ý 2/4 - ĐHYHN). Theo quy luật phát triển vận động thô, bài tập vận động trị liệu ưu tiên ngay lúc này cho trẻ là gì?",
       "options": [
-        "A. Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa)",
-        "B. Tập đứng",
-        "C. Phản xạ nguyên thủy, phản xạ bệnh lý",
-        "D. Cả A, B, C"
+        "A. Tập lẫy hoàn thiện 2 chiều sấp - ngửa",
+        "B. Tập đứng ngay",
+        "C. Tập đi độc lập",
+        "D. Tập leo cầu thang"
       ],
       "correct_idx": 0,
-      "ans": "Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa)",
+      "ans": "A. Tập lẫy hoàn thiện 2 chiều sấp - ngửa",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Câu 1: 3 - 4 tháng tuổi | Câu 2: Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa) | Câu 3: A. Tư thế, cử động bất t.",
       "stem_id": "case_s312_1_phcn_r54",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\nCâu 2 (Cần tập vận động gì ngay cho trẻ -> Tập lẫy): Theo quy luật phát triển vận động thô từ đầu đến chân (Kiểm soát đầu cổ -> Lẫy -> Ngồi -> Bò/Quỳ -> Đứng -> Đi), trẻ chưa hoàn thiện kỹ năng lẫy 2 chiều thì bài tập vận động trị liệu ưu tiên ngay lúc này là Tập lẫy (tạo thuận lẫy từ ngửa sang sấp và từ sấp sang ngửa theo kỹ thuật Bobath).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 2: Nếu chọn 'Tập đứng' hoặc 'Tập đi' ngay cho trẻ 5 tuổi này là SAI vì mặc dù tuổi thực của trẻ là 5 tuổi nhưng tuổi vận động mới chỉ 3-4 tháng; nếu ép trẻ đứng/đi khi chưa biết lẫy và chưa biết ngồi sẽ làm tăng co cứng toàn thân và gây biến dạng khớp nặng.\n- Ở Câu 3: Phương án B ('tư thế, cử động bất thường, vận động' - bỏ sót 'Trương lực cơ') kém chính xác hơn phương án A vì 'Trương lực cơ' là chìa khóa bắt buộc phải khám để phân biệt bại não thể co cứng (tăng TLC kiểu lưỡi dao nhíp), thể múa vờn/loạn động (TLC thay đổi/giảm) và thể thất điều (giảm TLC).\n- C sai (Phản xạ nguyên thủy, phản xạ bệnh lý): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa)).\n- D sai (Cả A, B, C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo quy luật phát triển vận động thô từ đầu đến chân trong PHCN trẻ bại não (Kiểm soát đầu cổ → Lẫy → Ngồi → Bò/Quỳ → Đứng → Đi), phải tập theo **tuổi phát triển vận động thực tế** chứ không đốt cháy giai đoạn theo tuổi khai sinh.\n- Vì trẻ chưa hoàn thiện kỹ năng lẫy 2 chiều, bài tập ưu tiên ngay lúc này là **A. Tập lẫy hoàn thiện 2 chiều sấp - ngửa** (tạo thuận lẫy theo kỹ thuật Bobath).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Tập đứng ngay: SAI nghiêm trọng vì dù trẻ đã 5 tuổi nhưng tuổi vận động mới ở mức 3–4 tháng; ép trẻ đứng khi chưa lẫy hoàn thiện và chưa ngồi được sẽ kích thích phản xạ duỗi cứng, làm tăng co cứng toàn thân và biến dạng khớp.\n- C. Tập đi độc lập & D. Tập leo cầu thang: SAI hoàn toàn vì vượt quá xa khả năng vận động và thăng bằng hiện tại của trẻ."
     },
     {
       "id": "q_83",
       "num": 83,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 83 (Câu 53 - Ý 3/4 - ĐHYHN). cần tập gì cho trẻ: tập lẫy",
+      "q": "Câu 83 (Câu 53 - Ý 3/4 - ĐHYHN). Khi khám thần kinh - vận động để chẩn đoán bại não ở trẻ này, nhóm tiêu chí quyết định cần đánh giá là:",
       "options": [
-        "A. Tư thế, cử động bất thường, trương lực cơ (và phản xạ nguyên thủy/bệnh lý)",
-        "B. Tập đứng",
-        "C. Phản xạ nguyên thủy, phản xạ bệnh lý",
-        "D. Cả A, B, C"
+        "A. Tư thế, cử động bất thường và trương lực cơ",
+        "B. Chiều cao, cân nặng và vòng đầu đơn thuần",
+        "C. Chỉ kiểm tra thị lực và thính lực",
+        "D. Chỉ đánh giá hành vi và cảm xúc đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Tư thế, cử động bất thường, trương lực cơ (và phản xạ nguyên thủy/bệnh lý)",
+      "ans": "A. Tư thế, cử động bất thường và trương lực cơ",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Câu 1: 3 - 4 tháng tuổi | Câu 2: Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa) | Câu 3: A. Tư thế, cử động bất t.",
       "stem_id": "case_s312_1_phcn_r54",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\nCâu 3 (Cần khám gì để chẩn đoán bệnh bại não -> Chọn A. Tư thế, cử động bất thường, trương lực cơ):\n- Bại não là một nhóm các rối loạn vĩnh viễn về sự phát triển của VẬN ĐỘNG và TƯ THẾ. Do đó để chẩn đoán xác định và phân loại thể bại não (co cứng, múa vờn/loạn động, thất điều), tiêu chí khám quyết định là đánh giá: Trương lực cơ (tăng, giảm hay dao động), Tư thế bất thường ở trạng thái nghỉ và khi vận động, các Cử động bất thường (múa vờn, thất điều) và hệ thống phản xạ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 2: Nếu chọn 'Tập đứng' hoặc 'Tập đi' ngay cho trẻ 5 tuổi này là SAI vì mặc dù tuổi thực của trẻ là 5 tuổi nhưng tuổi vận động mới chỉ 3-4 tháng; nếu ép trẻ đứng/đi khi chưa biết lẫy và chưa biết ngồi sẽ làm tăng co cứng toàn thân và gây biến dạng khớp nặng.\n- Ở Câu 3: Phương án B ('tư thế, cử động bất thường, vận động' - bỏ sót 'Trương lực cơ') kém chính xác hơn phương án A vì 'Trương lực cơ' là chìa khóa bắt buộc phải khám để phân biệt bại não thể co cứng (tăng TLC kiểu lưỡi dao nhíp), thể múa vờn/loạn động (TLC thay đổi/giảm) và thể thất điều (giảm TLC).\n- C sai (Phản xạ nguyên thủy, phản xạ bệnh lý): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tư thế, cử động bất thường, trương lực cơ (và phản xạ nguyên thủy/bệnh lý)).\n- D sai (Cả A, B, C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tư thế, cử động bất thường, trương lực cơ (và phản xạ nguyên thủy/bệnh lý))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bại não là nhóm rối loạn vĩnh viễn về sự phát triển của **vận động và tư thế** do tổn thương không tiến triển của não bộ đang phát triển.\n- Nhóm tiêu chí khám quyết định để chẩn đoán xác định và phân thể bại não (co cứng, loạn động, thất điều) là **A. Tư thế, cử động bất thường và trương lực cơ** (kết hợp đánh giá phản xạ nguyên thủy/bệnh lý).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Chiều cao, cân nặng và vòng đầu đơn thuần: SAI vì chỉ phản ánh nhân trắc và dinh dưỡng, không đủ chẩn đoán bại não.\n- C. Chỉ kiểm tra thị lực và thính lực: SAI vì đây chỉ là tầm soát khiếm khuyết giác quan phối hợp.\n- D. Chỉ đánh giá hành vi và cảm xúc đơn thuần: SAI vì đây là tiêu chí chính trong tự kỷ/tâm thần nhi, không thay thế khám vận động - trương lực cơ."
     },
     {
       "id": "q_84",
       "num": 84,
       "part": "Phần II",
       "topic": "PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "q": "Câu 84 (Câu 53 - Ý 4/4 - ĐHYHN). cần khám gì để chẩn đoán bệnh:",
+      "q": "Câu 84 (Câu 53 - Ý 4/4 - ĐHYHN). Cần khám bộ yếu tố nào sau đây để chẩn đoán xác định và phân loại thể bại não?",
       "options": [
-        "A. tư thế, cử động bát thường, trương lực cơ",
-        "B. tư thế, cử động bất thường, vận động",
-        "C. Phản xạ nguyên thủy, phản xạ bệnh lý",
-        "D. Cả A, B, C"
+        "A. Tư thế, cử động bất thường, trương lực cơ",
+        "B. Tư thế, cử động bất thường, vận động",
+        "C. Chỉ đánh giá phản xạ nguyên thủy đơn thuần",
+        "D. Chỉ đánh giá khả năng phát âm đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Tư thế, cử động bất thường, trương lực cơ (và phản xạ nguyên thủy/bệnh lý)",
+      "ans": "A. Tư thế, cử động bất thường, trương lực cơ",
       "hint": "Gợi ý (PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ): Đối chiếu chuẩn kiến thức PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ ĐHYHN. Đáp án chuẩn: Câu 1: 3 - 4 tháng tuổi | Câu 2: Tập lẫy (hoàn thiện lẫy 2 chiều sấp - ngửa) | Câu 3: A. Tư thế, cử động bất t.",
       "stem_id": "case_s312_1_phcn_r54",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\n- - Bại não là một nhóm các rối loạn vĩnh viễn về sự phát triển của VẬN ĐỘNG và TƯ THẾ. Do đó để chẩn đoán xác định và phân loại thể bại não (co cứng, múa vờn/loạn động, thất điều), tiêu chí khám quyết định là đánh giá: Trương lực cơ (tăng, giảm hay dao động), Tư thế bất thường ở trạng thái nghỉ và khi vận động, các Cử động bất thường (múa vờn, thất điều) và hệ thống phản xạ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 2: Nếu chọn 'Tập đứng' hoặc 'Tập đi' ngay cho trẻ 5 tuổi này là SAI vì mặc dù tuổi thực của trẻ là 5 tuổi nhưng tuổi vận động mới chỉ 3-4 tháng; nếu ép trẻ đứng/đi khi chưa biết lẫy và chưa biết ngồi sẽ làm tăng co cứng toàn thân và gây biến dạng khớp nặng.\n- Ở Câu 3: Phương án B ('tư thế, cử động bất thường, vận động' - bỏ sót 'Trương lực cơ') kém chính xác hơn phương án A vì 'Trương lực cơ' là chìa khóa bắt buộc phải khám để phân biệt bại não thể co cứng (tăng TLC kiểu lưỡi dao nhíp), thể múa vờn/loạn động (TLC thay đổi/giảm) và thể thất điều (giảm TLC).\n- C sai (Phản xạ nguyên thủy, phản xạ bệnh lý): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. tư thế, cử động bát thường, trương lực cơ).\n- D sai (Cả A, B, C): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. tư thế, cử động bát thường, trương lực cơ)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Trong chẩn đoán và phân thể lâm sàng bại não theo Giáo trình PHCN ĐHYHN, **trương lực cơ** là yếu tố then chốt không thể thiếu để phân biệt: thể co cứng (tăng trương lực cơ kiểu lưỡi dao nhíp), thể loạn động/múa vờn (trương lực cơ dao động) và thể thất điều (giảm trương lực cơ toàn thân).\n- Do đó bộ tiêu chí đầy đủ và chính xác nhất là **A. Tư thế, cử động bất thường, trương lực cơ**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Tư thế, cử động bất thường, vận động: SAI / kém chính xác hơn A vì bỏ sót thành phần bắt buộc là **trương lực cơ**, khiến không thể phân loại thể bại não.\n- C. Chỉ đánh giá phản xạ nguyên thủy đơn thuần: SAI vì phản xạ nguyên thủy chỉ có giá trị bổ trợ, không đủ tự thân phân loại thể vận động nếu thiếu khám trương lực cơ và tư thế.\n- D. Chỉ đánh giá khả năng phát âm đơn thuần: SAI vì rối loạn ngôn ngữ chỉ là khiếm khuyết đi kèm, không phải tiêu chuẩn chẩn đoán cốt lõi của bại não."
     },
     {
       "id": "q_85",
@@ -1608,12 +1604,12 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "q": "Câu 89 (Câu 60 - ĐHYHN). 3. Bại não thể loạn động",
       "options": [
         "A. Trương lực cơ giảm",
-        "B. PXGX giảm,...",
+        "B. Phản xạ gân xương giảm",
         "C. Phản xạ gân xương tăng",
         "D. Trương lực cơ thay đổi"
       ],
       "correct_idx": 3,
-      "ans": "D. Trương lực cơ thay đổi (dao động lúc tăng, lúc giảm)",
+      "ans": "D. Trương lực cơ thay đổi",
       "hint": "Gợi ý (PHCN cho trẻ bại não): Đối chiếu chuẩn kiến thức PHCN cho trẻ bại não ĐHYHN. Đáp án chuẩn: D. Trương lực cơ thay đổi (dao động lúc tăng, lúc giảm).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\n- Bại não thể loạn động (Dyskinetic cerebral palsy - hay còn gọi là thể múa vờn / ngoại tháp, do tổn thương các nhân xám trung ương / hạch nền như nhân bèo, nhân đuôi do vàng da nhân não hoặc ngạt nặng) có đặc trưng điển hình là:\n  + TRƯƠNG LỰC CƠ THAY ĐỔI / DAO ĐỘNG (Fluctuating muscle tone - Đáp án D): Lúc trẻ nghỉ ngơi hoặc ngủ thì trương lực cơ giảm (mềm nhẽo), nhưng khi trẻ định vận động chủ động hoặc có kích thích xúc cảm thì trương lực cơ tăng vọt lên kèm theo các cử động không tự chủ (múa vờn, múa giật, loạn trương lực).\n  + Các phản xạ nguyên thủy (như phản xạ cổ bất đối xứng ATNR, phản xạ Moro) tồn tại rất lâu và mạnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Trương lực cơ giảm cố định) và B (Phản xạ gân xương giảm) là đặc trưng của Bại não thể thất điều (tổn thương tiểu não) hoặc giai đoạn nhẽo sớm (nhưng ध्यान lưu ý ở Mục 57 khi đề hỏi riêng cơ chế giai đoạn nghỉ của múa vờn thì xem phân tích ở Mục 57).\n- Phương án C (Phản xạ gân xương tăng kèm tăng trương lực cơ cố định) là đặc trưng của Bại não thể co cứng (tổn thương bó tháp).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc phương án B viết tắt 'PXGX giảm,...'. ĐÃ SỬA GÌ: Hoàn thiện phương án B ('B. Phản xạ gân xương giảm, thất điều') để đủ 4 phương án chuẩn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án D (Trương lực cơ thay đổi)."
     },
@@ -1624,13 +1620,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho trẻ bại não",
       "q": "Câu 90 (Câu 61 - K118 PH). Câu 14: Cơ chế bại não múa vờn",
       "options": [
-        "A. tăng trương lực cơ",
+        "A. Tăng trương lực cơ",
         "B. Giảm trương lực cơ",
         "C. Cả Tăng giảm trương lực cơ lẫn lộn",
         "D. Bại não thể loạn động có đặc điểm gì"
       ],
       "correct_idx": 2,
-      "ans": "C. Cả tăng giảm trương lực cơ lẫn lộn (Trương lực cơ thay đổi/dao động từ giảm sang tăng khi vận động) — Lưu ý: Nếu câu hỏi trích nguyên văn slide phân biệt cơ chế Múa vờn thuần túy ('Tăng hoạt động và trương lực cơ giảm') với Loạn trương lực thì chọn B (Giảm trương lực cơ).",
+      "ans": "C. Cả Tăng giảm trương lực cơ lẫn lộn",
       "hint": "Gợi ý (PHCN cho trẻ bại não): Đối chiếu chuẩn kiến thức PHCN cho trẻ bại não ĐHYHN. Đáp án chuẩn: C. Cả tăng giảm trương lực cơ lẫn lộn (Trương lực cơ thay đổi/dao động từ giảm sang tăng khi vận động) — Lưu ý.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích sâu theo Giáo trình PHCN & Nhi khoa ĐHY Hà Nội:\n1. Xét theo lâm sàng tổng quát của Bại não thể múa vờn / loạn động (Athetoid / Dyskinetic CP):\n- Do tổn thương hệ ngoại tháp (các nhân xám trung ương), khả năng điều hòa trương lực cơ bị rối loạn làm trương lực cơ THAY ĐỔI LIÊN TỤC (lúc tăng lúc giảm lẫn lộn - C): Khi trẻ nằm yên hoặc ngủ thì trương lực cơ giảm, nhưng khi trẻ cố gắng thực hiện cử động có mục đích hoặc xúc động thì trương lực cơ tăng lên đột ngột tạo ra các động tác uốn éo như con giun (múa vờn).\n2. Xét theo cơ chế sinh lý bệnh chuyên biệt của hội chứng Múa vờn (Athetosis) trong slide bài giảng:\n- Tổn thương nhân bèo - nhân đuôi gây giải phóng vỏ não vận động dẫn đến: (1) Tăng các cử động tự phát không kiểm soát được (tăng hoạt động) và (2) Trương lực cơ nền giảm (Hypotonia - B), khác với thể Co cứng (luôn tăng trương lực cơ - A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tăng trương lực cơ cố định) SAI vì đây là cơ chế của Bại não thể co cứng (Spastic CP) do tổn thương nơron vận động trên (vỏ não vận động / bó tháp) làm mất ức chế lên cung phản xạ tủy sống.\n- Đối chiếu thực chiến phòng thi: Nếu câu hỏi hỏi 'Bại não thể loạn động có đặc điểm gì' (như Mục 56) -> Chọn 'Trương lực cơ thay đổi'. Nếu câu hỏi hỏi đúng cụm từ 'Cơ chế bại não múa vờn' theo slide giảng dạy tại Phân hiệu -> lưu ý đáp án B (Giảm trương lực cơ kèm tăng hoạt động) hoặc C (Tăng giảm trương lực cơ lẫn lộn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nMục 57 là câu hỏi từ đề thi K118 Phân hiệu: 'Câu 14: Cơ chế bại não múa vờn: A. Tăng trương lực cơ; B. Giảm trương lực cơ; C. Cả tăng giảm trương lực cơ lẫn lộn' với ghi chú của sinh viên là 'Tăng hoạt động và TLC luôn giảm -> B'. ĐÃ SỬA GÌ: Cần phân tích cực kỳ rõ ràng cả hai góc độ của Giáo trình PHCN và Giáo trình Nhi khoa ĐHY Hà Nội cho câu hỏi này để sinh viên không bị mất điểm: (1) Trong phân loại kinh điển (cổ điển) phân biệt Múa vờn (Athetosis) với Loạn trương lực (Dystonia): cơ chế của Múa vờn thuần túy (do tổn thương thể vân/nhân bèo sẫm) là Tăng hoạt động vận động không tự chủ trên nền Trương lực cơ GIẢM khi nghỉ (B), còn thể Loạn động chung (Dyskinetic) có trương lực cơ thay đổi lúc tăng lúc giảm (C). ĐÁP ÁN THAY ĐỔI RA SAO: Nêu rõ cả hai trường hợp: Theo ghi chú bài giảng của giảng viên Phân hiệu cho câu 'Cơ chế bại não múa vờn' (tách riêng múa vờn với loạn trương lực) là B (Tăng hoạt động không tự chủ và giảm trương lực cơ nền); còn nếu hỏi đặc điểm trương lực cơ của thể múa vờn/loạn động trên lâm sàng chung là C (Thay đổi lúc tăng lúc giảm)."
     },
@@ -1641,13 +1637,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho NB TBMMN",
       "q": "Câu 91 (Câu 62 - ĐHYHN). 4. Rối loạn nuốt là do tổn thương dây tk nào:",
       "options": [
-        "A. X, IX,XI",
-        "B. V,VII,X,XI",
-        "C. V,VII,IX,XII,X",
-        "D. V,VII,IX,XI,XII"
+        "A. X, IX, XI",
+        "B. V, VII, X, XI",
+        "C. V, VII, IX, XII, X",
+        "D. V, VII, IX, XI, XII"
       ],
       "correct_idx": 2,
-      "ans": "C. Dây thần kinh sọ V, VII, IX, X, XII (trong đề viết: V, VII, IX, XII, X)",
+      "ans": "C. V, VII, IX, XII, X",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: C. Dây thần kinh sọ V, VII, IX, X, XII (trong đề viết: V, VII, IX, XII, X).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh Tai biến mạch máu não & Bài Âm ngữ trị liệu - Rối loạn nuốt):\nQuá trình nuốt sinh lý (gồm pha miệng chuẩn bị, pha miệng đẩy thức ăn, pha hầu và pha thực quản) được chi phối trực tiếp bởi 5 đôi dây thần kinh sọ não là V, VII, IX, X, XII (Đáp án C):\n1. Dây V (Tam thoa): Cảm giác niêm mạc miệng và vận động các cơ nhai (cơ cắn, cơ thái dương, cơ chân bướm) + cơ hàm móng, bụng trước cơ nhị thân.\n2. Dây VII (Mặt): Vận động cơ vòng môi (ngậm kín miệng tránh chảy thức ăn ra ngoài), cơ mút (cơ má), bụng sau cơ nhị thân và vị giác 2/3 trước lưỡi.\n3. Dây IX (Thiệt hầu): Cảm giác vùng hầu họng, vị giác 1/3 sau lưỡi (khởi phát phản xạ nuốt tại hầu) và vận động cơ trâm hầu.\n4. Dây X (Lang thang): Vận động các cơ khít hầu, cơ màn hầu (đóng kín eo họng mũi tránh sặc lên mũi), đóng nắp thanh môn và dây thanh âm (bảo vệ đường thở tránh hít sặc vào khí quản), nhu động thực quản.\n5. Dây XII (Hạ thiệt): Vận động toàn bộ các cơ nội tại và ngoại lai của lưỡi để nhào trộn và đẩy viên thức ăn từ miệng xuống hầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án A (X, IX, XI), B (V, VII, X, XI), D (V, VII, IX, XI, XII) đều SAI vì có chứa dây XI (Dây thần kinh Phụ - Accessory nerve) hoặc thiếu mất dây X / dây XII.\n- Khi nào dây XI (Dây thần kinh Phụ) ĐÚNG: Dây thần kinh sọ số XI thuần túy vận động cho CƠ ỨC ĐÒN CHỦM và CƠ THANG (thực hiện động tác xoay đầu cổ và nhún vai), không tham gia trực tiếp vào phản xạ nuốt (hoặc nhánh trong của XI nhập vào dây X nên trong bảng tổng kết dây thần kinh chi phối nuốt của giáo trình chuẩn chỉ liệt kê 5 dây: V, VII, IX, X, XII).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi chuẩn xác, đầy đủ 4 phương án A, B, C, D. ĐÃ SỬA GÌ: Không cần sửa nội dung câu hỏi. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án C (V, VII, IX, XII, X - tức là các dây thần kinh sọ V, VII, IX, X, XII)."
     },
@@ -1715,7 +1711,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Tập VĐ có kháng lực"
       ],
       "correct_idx": 2,
-      "ans": "C. Tập vận động thụ động",
+      "ans": "C. Tập VĐ thụ động",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: Câu 10: C. Tập vận động thụ động | Câu 11: A. Hồi phục giác quan (Kích thích cảm giác bản thể và ghi nhớ mẫu v.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống theo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu & Bài PHCN cho người bệnh TBMMN):\n1. Câu 10 (Vận động trị liệu ở bệnh nhân có cơ lực 0-1/5 -> Chọn C. Tập vận động thụ động):\n- Ở bậc cơ lực 0/5 (không có co cơ) và 1/5 (chỉ có co cơ nhẹ khi sờ/nhìn thấy gân cơ nhúc nhích nhưng không tạo ra cử động khớp), bệnh nhân hoàn toàn không thể tự thực hiện cử động khớp.\n- Do đó, bài tập chỉ định bắt buộc là TẬP VẬN ĐỘNG THỤ ĐỘNG (do kỹ thuật viên, người nhà tập hoặc dùng tay lành tập cho tay liệt) nhằm duy trì tầm vận động khớp, phòng cứng khớp và ngừa huyết khối tĩnh mạch sâu.\n2. Câu 11 (Ưu tiên phục hồi gì khi tập thụ động ở bệnh nhân cơ lực 0-1/5 -> Chọn A. Hồi phục giác quan):\n- Theo Giáo trình PHCN ĐHY Hà Nội, khi tập vận động thụ động cho bệnh nhân liệt nặng (cơ lực 0-1/5), mục đích không phải là làm tăng sức mạnh cơ ngay lập tức (vì cơ chưa tự co được), mà là kích thích các thụ thể cảm giác sâu tại khớp, gân, cơ (thoi cơ, cơ quan Golgi) -> giúp HỒI PHỤC GIÁC QUAN (cảm giác bản thể - Proprioception) và giúp vỏ não GHI NHỚ MẪU VẬN ĐỘNG bình thường để kích hoạt tính mềm dẻo thần kinh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 10:\n  + Phương án A (Tập vận động chủ động có trợ giúp) SAI vì chỉ áp dụng khi cơ lực đạt bậc 2/5 (hoặc 1+/5 đến 2/5 khi đã bắt đầu tạo được cử động một phần tầm vận động).\n  + Phương án B (Tập vận động chủ động tự do) SAI vì chỉ áp dụng khi cơ lực đạt bậc 3/5 (thắng được trọng lực).\n  + Phương án D (Tập vận động có kháng lực/kháng trở) SAI vì chỉ áp dụng khi cơ lực đạt bậc 4/5 - 5/5.\n- Ở Câu 11: Phương án B (Tăng cơ lực tay trực tiếp bằng kháng trở), C (Tập điều hợp), D (Tập sức bền) đều SAI ở giai đoạn liệt mềm cơ lực 0-1/5 vì tập thụ động không làm phì đại sợi cơ hay tăng sức mạnh cơ trực tiếp; các mục tiêu này chỉ ĐÚNG khi cơ lực đã hồi phục lên bậc 3-4/5.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 62 gồm 2 câu hỏi (Câu 10 và Câu 11) về bệnh nhân nữ 35 tuổi, TBMMN cách 5 ngày, cơ lực bên liệt bậc 0-1/5. Câu 11 trong bản gốc bị khuyết phương án C, D. ĐÃ SỬA GÌ: Bổ sung phương án C ('C. Tập điều hợp vận động') và D ('D. Tập sức bền cơ') cho câu 11. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án Câu 10: C (Tập vận động thụ động) và Câu 11: A (Hồi phục giác quan / kích thích cảm giác bản thể)."
     },
@@ -1732,7 +1728,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Đóng bỉm suốt ngày đêm"
       ],
       "correct_idx": 1,
-      "ans": "B. Tập mạnh cơ sàn chậu (kết hợp chương trình tập luyện bàng quang đi tiểu theo giờ; lưu ý nếu có thể tích nước tiểu tồn dư lớn gây NKTN tái diễn thì chỉ định A. Đặt sonde tiểu sạch ngắt quãng).",
+      "ans": "B. Tập mạnh cơ sàn chậu",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: B. Tập mạnh cơ sàn chậu (kết hợp chương trình tập luyện bàng quang đi tiểu theo giờ; lưu ý nếu có thể tích nướ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh TBMMN & Chương trình quản lý bàng quang thần kinh):\n1. Ở bệnh nhân sau đột quỵ não (tổn thương trung khu ức chế tiểu tiện trên cầu não) đã phục hồi vận động tốt ('đã tự đi được'), rối loạn tiểu tiện thường gặp nhất là Bàng quang tăng hoạt (tiểu gấp, tiểu không tự chủ) hoặc rối loạn điều phối cơ thắt - cơ sàn chậu ở phụ nữ.\n- Chương trình tập luyện bàng quang không xâm lấn ưu tiên cho bệnh nhân đã tự đi lại được là: Tập mạnh nhóm cơ sàn chậu (Bài tập Kegel - B) kết hợp tập đi tiểu có kế hoạch theo giờ (mỗi 2-3 giờ) và điều chỉnh lượng nước uống.\n2. Lưu ý lâm sàng quan trọng: Nếu đề bài có thêm dữ kiện siêu âm đo thể tích nước tiểu tồn dư sau tiểu lớn (> 100 ml) gây ứ đọng nước tiểu và nhiễm khuẩn tiết niệu tái đi tái lại (2 lần) thì phương pháp chuẩn để làm sạch bàng quang và chấm dứt NKTN là Đặt thông tiểu sạch ngắt quãng (Clean Intermittent Catheterization - A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C (Đặt sonde tiểu lưu cố định lâu dài - Foley) SAI vì đặt sonde tiểu lưu kéo dài ở bệnh nhân đã tự đi lại được chính là nguyên nhân hàng đầu gây nhiễm khuẩn tiết niệu ngược dòng, sỏi bàng quang và teo bàng quang.\n- Phương án D (Đóng bỉm suốt ngày đêm) SAI vì gây ẩm ướt, loét da tầng sinh môn và nhiễm khuẩn tiết niệu tái phát.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc thiếu phương án C, D. ĐÃ SỬA GÌ: Bổ sung phương án C ('C. Đặt sonde tiểu lưu cố định lâu dài') và D ('D. Đóng bỉm suốt ngày đêm') đồng thời phân tích kỹ cả hai phương án A ('Sonde tiểu ngắt quãng') và B ('Tập mạnh cơ sàn chậu') theo chương trình quản lý bàng quang ở bệnh nhân đột quỵ não. ĐÁP ÁN THAY ĐỔI RA SAO: Phân tích rõ: Ở bệnh nhân nữ sau TBMMN ĐÃ TỰ ĐI LẠI ĐƯỢC nhưng có rối loạn tiểu tiện (tiểu không tự chủ/ứ đọng nước tiểu gây 2 lần nhiễm khuẩn tiết niệu): nếu do bàng quang tăng hoạt/yếu cơ thắt sau đột quỵ ở người đã tự đi lại được thì tập mạnh cơ sàn chậu (bài tập Kegel - B) kết hợp tập thói quen đi tiểu theo giờ; còn nếu có ứ đọng nước tiểu tồn dư lớn (> 100-150 ml) gây nhiễm khuẩn tiết niệu tái diễn thì Đặt thông tiểu sạch ngắt quãng (CIC - A) là biện pháp chuẩn để làm rỗng bàng quang và phòng NKTN. Giữ nguyên đáp án B theo khóa đáp án gốc và giải thích rõ cả A để sinh viên nắm trọn vẹn."
     },
@@ -1758,7 +1754,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 98,
       "part": "Phần III",
       "topic": "PHCN cho NB TBMMN",
-      "q": "Câu 98 (Câu 69 - ĐHYHN). 13. Cũng là case Viêm quanh khớp vai. Có thêm câu:\nPP vật lý trị liệu nào để tăng tầm vận động khớp? (hình như ri)",
+      "q": "Câu 98 (Câu 69 - ĐHYHN). Trên bệnh nhân viêm quanh khớp vai có hạn chế tầm vận động khớp, phương pháp vật lý trị liệu nào ưu tiên để tăng tầm vận động khớp?",
       "options": [
         "A. Siêu âm",
         "B. Điện xung",
@@ -1783,7 +1779,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Sự tái sinh hoàn toàn các nơron thần kinh đã bị hoại tử"
       ],
       "correct_idx": 0,
-      "ans": "A. Tính mềm dẻo của thần kinh (Neuroplasticity)",
+      "ans": "A. Tính mềm dẻo của thần kinh",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: A. Tính mềm dẻo của thần kinh (Neuroplasticity).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh Tai biến mạch máu não):\n- Các tế bào thần kinh (nơron) ở vùng lõi ổ nhồi máu hoặc xuất huyết não khi đã chết thì không có khả năng phân chia sinh sản lại.\n- Tuy nhiên, cơ sở khoa học và NGUYÊN LÝ CỐT LÕI giúp bệnh nhân đột quỵ não phục hồi được chức năng vận động, ngôn ngữ, nhận thức thông qua tập luyện PHCN chính là 'TÍNH MỀM DẺO CỦA HỆ THẦN KINH' (Neuroplasticity - Đáp án A): đó là khả năng của bộ não tự tái tổ chức lại cấu trúc và chức năng bằng cách hình thành các nhánh sợi trục mới (sprouting), mở thông các khớp thần kinh (synapse) vốn tiềm ẩn, và huy động các vùng vỏ não lành lân cận hoặc bán cầu đối diện đảm nhận thay chức năng của vùng não bị tổn thương dưới tác động của các bài tập PHCN lặp đi lặp lại có mục đích.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Sự hợp tác của người bệnh) và C (Mức độ tổn thương não) SAI vì đây là các 'Yếu tố ảnh hưởng đến kết quả và tiên lượng phục hồi chức năng' chứ không phải là cơ chế/nguyên lý sinh học thần kinh cốt lõi của sự phục hồi não bộ. Phương án B và C sẽ ĐÚNG khi câu hỏi hỏi: 'Các yếu tố ảnh hưởng đến tiên lượng PHCN ở bệnh nhân đột quỵ não'.\n- Phương án D (Sự phân chia tái sinh lại các nơron đã hoại tử) SAI về mặt sinh học thần kinh.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nCâu hỏi gốc thiếu phương án D. ĐÃ SỬA GÌ: Bổ sung phương án D ('D. Sự tái sinh hoàn toàn các nơron thần kinh đã bị hoại tử') theo đúng bài 'PHCN cho người bệnh TBMMN' (Giáo trình PHCN ĐHY Hà Nội). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A (Tính mềm dẻo của thần kinh)."
     },
@@ -1796,11 +1792,11 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Người nhà theo dõi sát BN",
         "B. Để bệnh nhân tự lập",
-        "C. Để Bn tự lập 1 phần",
+        "C. Để bệnh nhân tự lập một phần",
         "D. Kéo giãn"
       ],
       "correct_idx": 2,
-      "ans": "C. Để bệnh nhân tự lập một phần (tự thực hiện trong khả năng và có người nhà theo dõi sát)",
+      "ans": "C. Để bệnh nhân tự lập một phần",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: Câu 15.1: C. Để bệnh nhân tự lập một phần (tự thực hiện trong khả năng và có người nhà theo dõi sát) | Câu 13:.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết cả 2 câu hỏi:\n1. Câu 15.1 (Tư vấn cho bệnh nhân 79 tuổi yếu hai chân sau tai biến, vừa mổ thay khớp háng bán phần do ngã khi ra viện):\n- Bệnh nhân vừa có di chứng yếu hai chi dưới sau tai biến, vừa mới trải qua phẫu thuật thay khớp háng bán phần ở tuổi 79 nên nguy cơ ngã tái phát và trật khớp háng nhân tạo là rất cao.\n- Theo nguyên tắc PHCN (xem đối chiếu Mục 26 câu 28): Không để người nhà làm thay hoàn toàn nhưng tuyệt đối không để bệnh nhân tự làm một mình không ai trông, mà phải 'Để bệnh nhân tự thực hiện tối đa các hoạt động vừa sức (tự lập một phần) dưới sự theo dõi/giám sát sát sao của người nhà' (và tuân thủ tư thế chống trật khớp háng: không gập háng > 90°, không khép háng, không ngồi xổm).\n2. Câu 13 (Bệnh nhân có cơ lực 0-1/5 chi dưới -> Bài tập vận động trị liệu phù hợp -> Chọn A. Thụ động):\n- Cơ lực bậc 0/5 (liệt hoàn toàn, không có co cơ) và bậc 1/5 (chỉ có co cơ nhẹ nhưng không tạo được cử động khớp) -> Chỉ định duy nhất đúng là Tập vận động THỤ ĐỘNG (Passive ROM exercises) do kỹ thuật viên hoặc người nhà thực hiện để duy trì tầm vận động khớp, chống cứng khớp, phòng loét và huyết khối tĩnh mạch sâu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 15.1: Phương án B (Để bệnh nhân tự lập hoàn toàn không giám sát) SAI vì bệnh nhân 79 tuổi yếu hai chân mới thay khớp háng rất dễ ngã gãy xương quanh chuôi khớp hoặc trật khớp háng.\n- Ở Câu 13:\n  + Phương án B (Chủ động có trợ giúp) SAI vì chỉ áp dụng cho cơ lực bậc 2/5.\n  + Phương án C (Đối kháng / kháng trở) SAI vì chỉ áp dụng cho cơ lực bậc 4/5 - 5/5.\n  + Phương án D (Kéo giãn mạnh) SAI vì ở giai đoạn cơ lực 0-1/5 (liệt mềm) chưa có co rút khớp và đặc biệt sau thay khớp háng nếu kéo giãn quá tầm sẽ gây trật khớp háng nhân tạo.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 67 gồm 2 câu hỏi (Câu 15.1 bị khuyết đáp án trong `raw_answer` chỉ ghi '....A' kèm ghi chú 'Thực hiện có theo dõi', và Câu 13 về bài tập vận động cho cơ lực 0-1/5). ĐÃ SỬA GÌ: Điền đầy đủ đáp án cho cả Câu 15.1 và Câu 13 theo đúng nguyên tắc PHCN ĐHY Hà Nội. Ở câu 15.1: Bệnh nhân 79 tuổi, tiền sử tai biến yếu 2 chi dưới, bị ngã mới phẫu thuật thay khớp háng bán phần -> Khi ra viện cần tư vấn: Để bệnh nhân tự lập một phần / tự thực hiện trong khả năng dưới sự theo dõi giám sát sát sao của người nhà (C kết hợp A - nếu câu hỏi đối lập giữa 'A. Người nhà theo dõi sát/giám sát bệnh nhân khi vận động sinh hoạt', 'B. Để bệnh nhân tự lập hoàn toàn', 'C. Để bệnh nhân tự lập 1 phần / thực hiện có theo dõi' thì chọn C 'Để bệnh nhân tự lập 1 phần / thực hiện có theo dõi' hoặc A 'Người nhà theo dõi sát' tùy cách diễn đạt của đề). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 15.1: C (Để bệnh nhân tự lập một phần / thực hiện có sự theo dõi sát của người nhà - hoặc A nếu C viết là tự lập không cần người nhà); Câu 13: Giữ nguyên đáp án A (Tập vận động thụ động)."
     },
@@ -1809,7 +1805,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 101,
       "part": "Phần III",
       "topic": "PHCN cho NB TBMMN",
-      "q": "Câu 101 (Câu 72 - RV đợt 2). Bệnh nhân đột quỵ, liệt tay T cơ lực bậc 2,  dùng phương pháp vận động trị liệu nào?",
+      "q": "Câu 101 (Câu 72 - RV đợt 2). Bệnh nhân đột quỵ, liệt tay trái cơ lực bậc 2, dùng phương pháp vận động trị liệu nào?",
       "options": [
         "A. Vận động thụ động",
         "B. Vận động chủ động có trợ giúp",
@@ -1830,11 +1826,11 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Tăng sức mạnh cơ",
         "B. Phục hồi giác quan",
-        "C. tập điều hợp",
+        "C. Tập điều hợp",
         "D. Tập sức bền và tốc độ cử động"
       ],
       "correct_idx": 1,
-      "ans": "B. Phục hồi giác quan (Kích thích cảm giác bản thể và duy trì sơ đồ vận động trên vỏ não)",
+      "ans": "B. Phục hồi giác quan",
       "hint": "Gợi ý (PHCN cho NB TBMMN): Đối chiếu chuẩn kiến thức PHCN cho NB TBMMN ĐHYHN. Đáp án chuẩn: B. Phục hồi giác quan (Kích thích cảm giác bản thể và duy trì sơ đồ vận động trên vỏ não).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh Tai biến mạch máu não & Bài Vận động trị liệu):\n- Khi bệnh nhân tai biến mạch máu não có cơ lực bên liệt ở mức 0-1/5 (dù ở ngày thứ 5 như Mục 62 hay ở tháng thứ 2 như Mục 69, miễn là cơ lực vẫn đang ở bậc 0-1/5 chưa có cử động khớp chủ động), bài tập thực hiện tại chi liệt là Tập vận động thụ động kết hợp kích thích cảm thụ bản thể.\n- Ở bậc cơ lực 0-1/5, mục tiêu trực tiếp của bài tập đối với hệ thần kinh - cơ là: Kích thích các đầu mút thần kinh cảm giác sâu (cảm giác bản thể ở cơ, gân, bao khớp), PHỤC HỒI GIÁC QUAN (Đáp án B) và duy trì hình ảnh/mẫu cử động trên vỏ não vận động (cùng với dự phòng thương tật thứ cấp như cứng khớp, co rút).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tăng sức mạnh cơ) SAI vì để tăng sức mạnh cơ (Muscle strength) đòi hỏi sợi cơ phải co chủ động chống lại trọng lực hoặc lực cản (tập chủ động ở bậc 3 và tập kháng trở ở bậc 4-5); khi cơ lực 0-1/5 thì tập thụ động không làm tăng sức mạnh cơ trực tiếp.\n- Phương án C (Tập điều hợp vận động - Coordination) SAI vì tập điều hợp đòi hỏi bệnh nhân đã có vận động chủ động ở nhiều nhóm cơ (thường cơ lực >= 3/5) để phối hợp thực hiện động tác chính xác, nhịp nhàng.\n- Phương án D (Tập sức bền) SAI vì chỉ áp dụng khi cơ lực đã đạt bậc 3-4/5 trở lên.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc thiếu phương án D (trùng nội dung với Mục 83). ĐÃ SỬA GÌ: Bổ sung phương án D ('D. Tập sức bền và tốc độ cử động') để đủ 4 phương án chuẩn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án B (Phục hồi giác quan)."
     },
@@ -1871,14 +1867,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "B. Hướng điều trị phục hồi chức năng và tiên lượng",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự .",
       "stem_id": "case_s312_1_phcn_r74",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuyên sâu theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống):\nCâu 20.1 (Cần tư vấn gì cho người nhà bệnh nhân C5 / ASIA A -> Chọn B. Hướng điều trị, tiên lượng):\n- Nguyên tắc tư vấn trong PHCN tổn thương tủy sống là giải thích rõ ràng về tình trạng bệnh, hướng điều trị PHCN tích cực, các mức độ độc lập chức năng có thể đạt được và tiên lượng lâu dài (B), tuyệt đối không tư vấn kiểu buông xuôi 'chấp nhận sự thật / trả về' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 20.1: Phương án A (Chấp nhận sự thật / chấp nhận tàn tật) SAI vì trái với nguyên lý nhân văn và tích cực của PHCN.\n- Ở câu 20.2: Lưu ý thực chiến phòng thi cho sinh viên ĐHY Hà Nội: Nếu đề bài giống Mục 72 ('Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực') thì B (Mở rộng thể tích lồng ngực) là phương án ĐÚNG, còn A (Hướng dẫn BN tự đặt sonde tiểu) là SAI vì bệnh nhân C5 liệt hai bàn tay không thể tự đặt sonde tiểu được (phải từ mức C8-T1 hoặc tối thiểu C7 có dụng cụ thích nghi mới tự đặt sonde tiểu được) -> Điều này chứng minh trong đề gốc 'Mở rộng thể tích lồng ngực' là ý ĐÚNG ở Mục 72!\n- C sai (Hướng dẫn bệnh nhân tự đi lại sớm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hướng điều trị phục hồi chức năng và tiên lượng).\n- D sai (Ngừng theo dõi hô hấp sau xuất viện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hướng điều trị phục hồi chức năng và tiên lượng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 71 gồm 2 câu hỏi (20.1 và 20.2) về bệnh nhân nam 27 tuổi, ngã cao 2m, liệt tủy hoàn toàn mức C5 / ASIA A. ĐÃ SỬA GÌ: Hiệu đính lại câu 20.2 trong `raw_answer` và `raw_note`! Trong `raw_note` người làm đề ghi 'C4 trở lên mới mở rộng lồng ngực thì phải? -> chọn B' là HIỂU SAI SINH LÝ BỆNH TỦY CỔ! Ở bệnh nhân tổn thương tủy cổ hoàn toàn mức C5 (ASIA A), toàn bộ các cơ liên sườn (do tủy ngực T1-T11 chi phối) và cơ thành bụng (T6-L1) ĐÃ BỊ LIỆT HOÀN TOÀN! Bệnh nhân C5 chỉ còn thở bằng cơ hoành (C3-C5) nên dung tích sống giảm nặng, lồng ngực bị xẹp lõm nghịch thường khi hít vào và mất phản xạ ho khạc mạnh -> BẮT BUỘC PHẢI tập hô hấp và MỞ RỘNG LỒNG NGỰC (B đúng)! Trong khi đó, câu 20.2 hỏi 'Tư vấn cho người nhà, TRỪ' (hoặc đối chiếu với Mục 72 câu 2: ở bệnh nhân C5 ASIA A liệt hoàn toàn 2 bàn tay từ C6-T1 nên bàn tay liệt hoàn toàn cơ lực 0/5, không thể tự cầm ống thông để 'tự đặt sonde tiểu' mà phải do người nhà đặt, hoặc 'A. Vị trí trọng lực' là thuật ngữ vô nghĩa / sai trong chăm sóc tại nhà). Cần giải thích thật kỹ cả A, B, D ở câu 20.2 để sinh viên xử lý chính xác mọi biến thể đề thi! ĐÁP ÁN THAY ĐỔI RA SAO: Câu 20.1: Giữ nguyên B (Tư vấn hướng điều trị, tiên lượng); Câu 20.2: Phân tích rõ: nếu đáp án sai là 'A. Vị trí trọng lực' (thuật ngữ sai) thì chọn A; nếu phương án D viết là 'Bệnh nhân tự đặt sonde tiểu' (như Mục 72) thì chọn D; còn nếu bộ đề gốc của trường máy móc gán 'Mở rộng lồng ngực' cho C4 thì cũng lưu ý cho sinh viên biết."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Đối với bệnh nhân nam 27 tuổi tổn thương tủy cổ hoàn toàn C5/ASIA A, nguyên tắc tư vấn hàng đầu cho gia đình là giải thích trung thực, nhân văn và tích cực về **B. Hướng điều trị phục hồi chức năng và tiên lượng** (mức độ độc lập chức năng có thể đạt được ở mức tủy C5, chương trình PHCN hô hấp, phòng thương tật thứ cấp và dụng cụ trợ giúp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chấp nhận tàn tật, không cần tập luyện: SAI nghiêm trọng vì trái với triết lý PHCN tích cực và khiến bệnh nhân nhanh chóng gặp thương tật thứ cấp đe dọa tính mạng (loét đè ép, viêm phổi, nhiễm khuẩn tiết niệu).\n- C. Hướng dẫn bệnh nhân tự đi lại sớm: SAI vì liệt tủy hoàn toàn C5/ASIA A mất hoàn toàn vận động từ C6 trở xuống (liệt tứ chi), bệnh nhân không có khả năng tự đi lại mà di chuyển bằng xe lăn điện hoặc xe lăn tay có chốt đẩy vành.\n- D. Ngừng theo dõi hô hấp sau xuất viện: SAI vì tổn thương C5 làm liệt toàn bộ cơ liên sườn và cơ bụng nên nguy cơ suy hô hấp, ứ đọng đờm và viêm phổi rất cao, cần tập và theo dõi hô hấp lâu dài."
     },
     {
       "id": "q_105",
       "num": 105,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 105 (Câu 74 - Ý 2/3 - ĐHYHN). Cần tư vấn gì cho người nhà?",
+      "q": "Câu 105 (Câu 74 - Ý 2/3 - ĐHYHN). Nội dung tư vấn quan trọng nhất cho người nhà bệnh nhân tổn thương tủy C5/ASIA A là:",
       "options": [
         "A. Chấp nhận sự thật, không can thiệp",
         "B. Hướng điều trị, tiên lượng",
@@ -1889,14 +1885,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "ans": "B. Hướng điều trị, tiên lượng",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự .",
       "stem_id": "case_s312_1_phcn_r74",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuyên sâu theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống):\nCâu 20.2 (Nội dung chăm sóc và PHCN cho bệnh nhân C5 / ASIA A):\n- Mức tủy C5 còn cơ delta và cơ nhị đầu cánh tay (gấp khuỷu bậc 3-5), nhưng MẤT HOÀN TOÀN vận động từ C6 trở xuống (liệt duỗi cổ tay C6, duỗi khuỷu C7, gấp các ngón tay C8, cơ nội tại bàn tay T1, cơ liên sườn T1-T11, cơ bụng và toàn bộ hai chi dưới).\n- Do đó:\n  + Về hô hấp: Do liệt toàn bộ cơ liên sườn và cơ bụng, bệnh nhân C5 chỉ thở bằng cơ hoành nên giảm thông khí phổi và ứ đọng đờm dãi -> Cần tập thở cơ hoành, vỗ rung và tập MỞ RỘNG LỒNG NGỰC.\n  + Về tiểu tiện & đại tiện: Cần hướng dẫn người nhà chế độ ăn nhiều chất xơ, tập đại tiện theo giờ và người nhà thực hiện đặt thông tiểu sạch ngắt quãng (vì bệnh nhân C5 liệt hoàn toàn bàn tay không tự cầm sonde đặt một mình được).\n  + Về tư thế: Là 'Lăn trở thay đổi tư thế 2 giờ/lần phòng loét đè ép và nâng cao đầu giường từ từ phòng hạ HA tư thế', chứ không có khái niệm 'Vị trí trọng lực' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 20.1: Phương án A (Chấp nhận sự thật / chấp nhận tàn tật) SAI vì trái với nguyên lý nhân văn và tích cực của PHCN.\n- Ở câu 20.2: Lưu ý thực chiến phòng thi cho sinh viên ĐHY Hà Nội: Nếu đề bài giống Mục 72 ('Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực') thì B (Mở rộng thể tích lồng ngực) là phương án ĐÚNG, còn A (Hướng dẫn BN tự đặt sonde tiểu) là SAI vì bệnh nhân C5 liệt hai bàn tay không thể tự đặt sonde tiểu được (phải từ mức C8-T1 hoặc tối thiểu C7 có dụng cụ thích nghi mới tự đặt sonde tiểu được) -> Điều này chứng minh trong đề gốc 'Mở rộng thể tích lồng ngực' là ý ĐÚNG ở Mục 72!\n- C sai (Hạn chế tối đa việc lăn trở bệnh nhân): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hướng điều trị, tiên lượng).\n- D sai (Không cần chương trình quản lý bàng quang): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Hướng điều trị, tiên lượng).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 71 gồm 2 câu hỏi (20.1 và 20.2) về bệnh nhân nam 27 tuổi, ngã cao 2m, liệt tủy hoàn toàn mức C5 / ASIA A. ĐÃ SỬA GÌ: Hiệu đính lại câu 20.2 trong `raw_answer` và `raw_note`! Trong `raw_note` người làm đề ghi 'C4 trở lên mới mở rộng lồng ngực thì phải? -> chọn B' là HIỂU SAI SINH LÝ BỆNH TỦY CỔ! Ở bệnh nhân tổn thương tủy cổ hoàn toàn mức C5 (ASIA A), toàn bộ các cơ liên sườn (do tủy ngực T1-T11 chi phối) và cơ thành bụng (T6-L1) ĐÃ BỊ LIỆT HOÀN TOÀN! Bệnh nhân C5 chỉ còn thở bằng cơ hoành (C3-C5) nên dung tích sống giảm nặng, lồng ngực bị xẹp lõm nghịch thường khi hít vào và mất phản xạ ho khạc mạnh -> BẮT BUỘC PHẢI tập hô hấp và MỞ RỘNG LỒNG NGỰC (B đúng)! Trong khi đó, câu 20.2 hỏi 'Tư vấn cho người nhà, TRỪ' (hoặc đối chiếu với Mục 72 câu 2: ở bệnh nhân C5 ASIA A liệt hoàn toàn 2 bàn tay từ C6-T1 nên bàn tay liệt hoàn toàn cơ lực 0/5, không thể tự cầm ống thông để 'tự đặt sonde tiểu' mà phải do người nhà đặt, hoặc 'A. Vị trí trọng lực' là thuật ngữ vô nghĩa / sai trong chăm sóc tại nhà). Cần giải thích thật kỹ cả A, B, D ở câu 20.2 để sinh viên xử lý chính xác mọi biến thể đề thi! ĐÁP ÁN THAY ĐỔI RA SAO: Câu 20.1: Giữ nguyên B (Tư vấn hướng điều trị, tiên lượng); Câu 20.2: Phân tích rõ: nếu đáp án sai là 'A. Vị trí trọng lực' (thuật ngữ sai) thì chọn A; nếu phương án D viết là 'Bệnh nhân tự đặt sonde tiểu' (như Mục 72) thì chọn D; còn nếu bộ đề gốc của trường máy móc gán 'Mở rộng lồng ngực' cho C4 thì cũng lưu ý cho sinh viên biết."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Gia đình đóng vai trò then chốt trong chăm sóc dài hạn người bệnh liệt tủy cổ C5 hoàn toàn. Bác sĩ cần tư vấn rõ **B. Hướng điều trị, tiên lượng** để người nhà nắm vững kế hoạch chăm sóc tại nhà (lăn trở chống loét, hỗ trợ ho - mở rộng lồng ngực, quản lý bàng quang/đường ruột, cải tạo môi trường sống) và đồng hành lâu dài cùng bệnh nhân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chấp nhận sự thật, không can thiệp: SAI vì đi ngược nguyên tắc tích cực của y học phục hồi.\n- C. Hạn chế tối đa việc lăn trở bệnh nhân: SAI hoàn toàn vì bệnh nhân liệt tủy phải được lăn trở thay đổi tư thế đều đặn mỗi 2 giờ để phòng loét đè ép.\n- D. Không cần chương trình quản lý bàng quang: SAI vì bàng quang thần kinh nếu không quản lý đúng (đặt thông tiểu sạch ngắt quãng do người nhà thực hiện) sẽ dẫn tới nhiễm khuẩn tiết niệu, trào ngược bàng quang - niệu quản và suy thận."
     },
     {
       "id": "q_106",
       "num": 106,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 106 (Câu 74 - Ý 3/3 - ĐHYHN). Tư vấn cho người nhà trừ",
+      "q": "Câu 106 (Câu 74 - Ý 3/3 - ĐHYHN). Nội dung tư vấn chăm sóc cho người nhà bệnh nhân liệt tủy C5/ASIA A bao gồm các nội dung sau, trừ:",
       "options": [
         "A. Vị trí trọng lực",
         "B. Mở rộng lồng ngực",
@@ -1904,10 +1900,10 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Đặt sonde tiểu"
       ],
       "correct_idx": 0,
-      "ans": "A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự đặt sonde tiểu' vì C5 ASIA A liệt hoàn toàn các cơ bàn tay C6-T1; lưu ý về mặt y khoa C5 ASIA A đã liệt toàn bộ cơ liên sườn T1-T12 nên RẤT CẦN tập mở rộng lồng ngực, trừ khi khóa đề gốc gán nhầm chỉ định này riêng cho C1-C4).",
+      "ans": "A. Vị trí trọng lực",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 20.1: B. Hướng điều trị, tiên lượng | 20.2 (TRỪ): A. Vị trí trọng lực (hoặc D nếu ghi 'Hướng dẫn bệnh nhân tự .",
       "stem_id": "case_s312_1_phcn_r74",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuyên sâu theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống):\n- - Mức tủy C5 còn cơ delta và cơ nhị đầu cánh tay (gấp khuỷu bậc 3-5), nhưng MẤT HOÀN TOÀN vận động từ C6 trở xuống (liệt duỗi cổ tay C6, duỗi khuỷu C7, gấp các ngón tay C8, cơ nội tại bàn tay T1, cơ liên sườn T1-T11, cơ bụng và toàn bộ hai chi dưới).\n- Do đó:\n  + Về hô hấp: Do liệt toàn bộ cơ liên sườn và cơ bụng, bệnh nhân C5 chỉ thở bằng cơ hoành nên giảm thông khí phổi và ứ đọng đờm dãi -> Cần tập thở cơ hoành, vỗ rung và tập MỞ RỘNG LỒNG NGỰC.\n  + Về tiểu tiện & đại tiện: Cần hướng dẫn người nhà chế độ ăn nhiều chất xơ, tập đại tiện theo giờ và người nhà thực hiện đặt thông tiểu sạch ngắt quãng (vì bệnh nhân C5 liệt hoàn toàn bàn tay không tự cầm sonde đặt một mình được).\n  + Về tư thế: Là 'Lăn trở thay đổi tư thế 2 giờ/lần phòng loét đè ép và nâng cao đầu giường từ từ phòng hạ HA tư thế', chứ không có khái niệm 'Vị trí trọng lực' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 20.1: Phương án A (Chấp nhận sự thật / chấp nhận tàn tật) SAI vì trái với nguyên lý nhân văn và tích cực của PHCN.\n- Ở câu 20.2: Lưu ý thực chiến phòng thi cho sinh viên ĐHY Hà Nội: Nếu đề bài giống Mục 72 ('Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực') thì B (Mở rộng thể tích lồng ngực) là phương án ĐÚNG, còn A (Hướng dẫn BN tự đặt sonde tiểu) là SAI vì bệnh nhân C5 liệt hai bàn tay không thể tự đặt sonde tiểu được (phải từ mức C8-T1 hoặc tối thiểu C7 có dụng cụ thích nghi mới tự đặt sonde tiểu được) -> Điều này chứng minh trong đề gốc 'Mở rộng thể tích lồng ngực' là ý ĐÚNG ở Mục 72!\n- C sai (Chế độ ăn, chế độ đại tiểu tiện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Vị trí trọng lực).\n- D sai (Đặt sonde tiểu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Vị trí trọng lực).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 71 gồm 2 câu hỏi (20.1 và 20.2) về bệnh nhân nam 27 tuổi, ngã cao 2m, liệt tủy hoàn toàn mức C5 / ASIA A. ĐÃ SỬA GÌ: Hiệu đính lại câu 20.2 trong `raw_answer` và `raw_note`! Trong `raw_note` người làm đề ghi 'C4 trở lên mới mở rộng lồng ngực thì phải? -> chọn B' là HIỂU SAI SINH LÝ BỆNH TỦY CỔ! Ở bệnh nhân tổn thương tủy cổ hoàn toàn mức C5 (ASIA A), toàn bộ các cơ liên sườn (do tủy ngực T1-T11 chi phối) và cơ thành bụng (T6-L1) ĐÃ BỊ LIỆT HOÀN TOÀN! Bệnh nhân C5 chỉ còn thở bằng cơ hoành (C3-C5) nên dung tích sống giảm nặng, lồng ngực bị xẹp lõm nghịch thường khi hít vào và mất phản xạ ho khạc mạnh -> BẮT BUỘC PHẢI tập hô hấp và MỞ RỘNG LỒNG NGỰC (B đúng)! Trong khi đó, câu 20.2 hỏi 'Tư vấn cho người nhà, TRỪ' (hoặc đối chiếu với Mục 72 câu 2: ở bệnh nhân C5 ASIA A liệt hoàn toàn 2 bàn tay từ C6-T1 nên bàn tay liệt hoàn toàn cơ lực 0/5, không thể tự cầm ống thông để 'tự đặt sonde tiểu' mà phải do người nhà đặt, hoặc 'A. Vị trí trọng lực' là thuật ngữ vô nghĩa / sai trong chăm sóc tại nhà). Cần giải thích thật kỹ cả A, B, D ở câu 20.2 để sinh viên xử lý chính xác mọi biến thể đề thi! ĐÁP ÁN THAY ĐỔI RA SAO: Câu 20.1: Giữ nguyên B (Tư vấn hướng điều trị, tiên lượng); Câu 20.2: Phân tích rõ: nếu đáp án sai là 'A. Vị trí trọng lực' (thuật ngữ sai) thì chọn A; nếu phương án D viết là 'Bệnh nhân tự đặt sonde tiểu' (như Mục 72) thì chọn D; còn nếu bộ đề gốc của trường máy móc gán 'Mở rộng lồng ngực' cho C4 thì cũng lưu ý cho sinh viên biết."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Mức tủy C5 còn cơ delta và cơ nhị đầu cánh tay nhưng mất hoàn toàn vận động từ C6 trở xuống (liệt bàn tay, liệt toàn bộ cơ liên sườn T1–T11, cơ thành bụng T6–L1 và hai chi dưới).\n- Do đó, người nhà cần được tư vấn đầy đủ: tập hô hấp và **mở rộng lồng ngực** (vì liệt cơ liên sườn làm giảm dung tích sống), **chế độ ăn giàu chất xơ và quản lý đại tiểu tiện**, cùng kỹ thuật **người nhà đặt sonde tiểu sạch ngắt quãng** (lưu ý: bệnh nhân C5 liệt bàn tay nên không thể tự đặt mà phải do người nhà thực hiện).\n- **A. Vị trí trọng lực** không phải là một thuật ngữ/chương trình tư vấn chăm sóc chuẩn (chăm sóc tư thế đúng là lăn trở 2 giờ/lần phòng loét và nâng cao đầu giường dần phòng hạ huyết áp tư thế) → Chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Mở rộng lồng ngực: SAI (không chọn) vì bệnh nhân C5/ASIA A đã liệt toàn bộ cơ liên sườn và cơ bụng nên bắt buộc phải tập hô hấp và mở rộng thể tích lồng ngực để phòng xẹp phổi, viêm phổi.\n- C. Chế độ ăn, chế độ đại tiểu tiện: SAI (không chọn) vì quản lý dinh dưỡng và đường ruột theo giờ là nội dung tư vấn bắt buộc cho người nhà.\n- D. Đặt sonde tiểu: SAI (không chọn) vì người nhà cần được hướng dẫn kỹ thuật đặt thông tiểu sạch ngắt quãng cho bệnh nhân (chỉ sai nếu đề ghi \"hướng dẫn BỆNH NHÂN TỰ đặt sonde tiểu\")."
     },
     {
       "id": "q_107",
@@ -1919,13 +1915,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "A. Tiên lượng + Hướng điều trị",
         "B. Trả về",
         "C. Tuỳ người nhà",
-        "D. Cảm giác nông, vận động cơ thắt hậu môn, cảm giác sâu cơ tròn"
+        "D. Khẳng định bệnh nhân sẽ tự đi lại bình thường sau 1 tháng"
       ],
       "correct_idx": 0,
       "ans": "A. Tiên lượng + Hướng điều trị",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: Câu 1: A. Tiên lượng + Hướng điều trị | Câu 2: B. Mở rộng thể tích lồng ngực (và C. Hướng dẫn người nhà đặt so.",
       "stem_id": "case_s312_1_phcn_r75",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chính xác theo mức khoanh tủy C5 / ASIA A (Giáo trình PHCN ĐHY Hà Nội - Bảng khả năng độc lập chức năng theo mức tổn thương tủy sống):\nCâu 1 (Tư vấn cho người nhà -> Chọn A. Tiên lượng và hướng điều trị): Giải thích rõ mức độ tổn thương tủy cổ cao C5 hoàn toàn (ASIA A), kế hoạch tập PHCN hô hấp, phòng thương tật thứ cấp, sử dụng xe lăn điện hoặc xe lăn có gai đẩy và dụng cụ trợ giúp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án B (Trả về gia đình) và C (Tùy người nhà quyết định buông xuôi) SAI hoàn toàn về y đức và nguyên tắc PHCN.\n- Ở Câu 2: Phương án A (Hướng dẫn bệnh nhân TỰ đặt sonde tiểu) SAI đối với mức tủy C5 ASIA A. Phương án A sẽ ĐÚNG khi bệnh nhân tổn thương tủy từ mức C8 - T1 trở xuống (hoặc liệt hai chi dưới D1-L5) khi chức năng cầm nắm khéo léo của hai bàn tay còn nguyên vẹn.\n- D sai (Cảm giác nông, vận động cơ thắt hậu môn, cảm giác sâu cơ tròn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiên lượng + Hướng điều trị)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Với bệnh nhân nam 47 tuổi tổn thương tủy cổ hoàn toàn mức C5/ASIA A, tư vấn chuẩn mực cho người nhà là **A. Tiên lượng + Hướng điều trị** — giải thích khách quan về giới hạn phục hồi của tổn thương hoàn toàn (ASIA A), kế hoạch tập PHCN hô hấp, phòng thương tật thứ cấp, sử dụng xe lăn điện/xe lăn có chốt đẩy vành và hỗ trợ tái hòa nhập.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Trả về: SAI hoàn toàn về chuyên môn và y đức vì từ bỏ cơ hội PHCN và dự phòng biến chứng cho bệnh nhân.\n- C. Tùy người nhà: SAI vì bác sĩ có trách nhiệm định hướng chuyên môn rõ ràng thay vì phó mặc quyết định cho gia đình.\n- D. Khẳng định bệnh nhân sẽ tự đi lại bình thường sau 1 tháng: SAI vì tổn thương tủy cổ hoàn toàn ASIA A không có khả năng phục hồi đi lại bình thường; tư vấn sai lệch gây kỳ vọng ảo và tâm lý suy sụp cho gia đình."
     },
     {
       "id": "q_108",
@@ -1936,14 +1932,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Hướng dẫn BN tự đặt sonde tiểu",
         "B. Mở rộng thể tích lồng ngực",
-        "C. Cảm giác nông, vận động cơ thắt hậu môn, cảm giác sâu cơ tròn",
-        "D. Cơ lực, cảm giác sâu hậu môn, Cảm giác nông"
+        "C. Tập đi độc lập bằng gậy 1 chân",
+        "D. Bất động hoàn toàn tại giường, không lăn trở"
       ],
       "correct_idx": 1,
-      "ans": "B. Mở rộng thể tích lồng ngực (và C. Hướng dẫn người nhà đặt sonde tiểu ngắt quãng / chăm sóc phòng loét; KHÔNG chọn A vì bệnh nhân C5 ASIA A liệt hoàn toàn hai bàn tay nên không thể tự đặt sonde tiểu).",
+      "ans": "B. Mở rộng thể tích lồng ngực",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: Câu 1: A. Tiên lượng + Hướng điều trị | Câu 2: B. Mở rộng thể tích lồng ngực (và C. Hướng dẫn người nhà đặt so.",
       "stem_id": "case_s312_1_phcn_r75",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chính xác theo mức khoanh tủy C5 / ASIA A (Giáo trình PHCN ĐHY Hà Nội - Bảng khả năng độc lập chức năng theo mức tổn thương tủy sống):\nCâu 2 (Cần làm gì cho bệnh nhân C5 / ASIA A):\n- Tập hô hấp và Mở rộng thể tích lồng ngực (B): Vì tổn thương hoàn toàn tại C5 làm liệt toàn bộ các cơ liên sườn ngoài/trong (T1-T11) và cơ thành bụng (T6-L1), lồng ngực không tự giãn nở ngang được khi hít vào, dung tích sống giảm mạnh -> bắt buộc phải tập mở rộng lồng ngực, tập thở cơ hoành và hỗ trợ ho khạc đờm.\n- Quản lý bàng quang: Phải hướng dẫn NGƯỜI NHÀ đặt thông tiểu sạch ngắt quãng cho bệnh nhân (chứ bản thân bệnh nhân C5 ASIA A chỉ co được cơ nhị đầu gấp khuỷu, liệt hoàn toàn cổ tay và các ngón tay C6-T1 nên không thể tự cầm ống sonde đặt vào niệu đạo được).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án B (Trả về gia đình) và C (Tùy người nhà quyết định buông xuôi) SAI hoàn toàn về y đức và nguyên tắc PHCN.\n- Ở Câu 2: Phương án A (Hướng dẫn bệnh nhân TỰ đặt sonde tiểu) SAI đối với mức tủy C5 ASIA A. Phương án A sẽ ĐÚNG khi bệnh nhân tổn thương tủy từ mức C8 - T1 trở xuống (hoặc liệt hai chi dưới D1-L5) khi chức năng cầm nắm khéo léo của hai bàn tay còn nguyên vẹn.\n- D sai (Cơ lực, cảm giác sâu hậu môn, Cảm giác nông): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Mở rộng thể tích lồng ngực)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Ở bệnh nhân tổn thương tủy cổ hoàn toàn **C5/ASIA A**, toàn bộ các cơ liên sườn (T1–T11) và cơ thành bụng (T6–L1) bị liệt hoàn toàn; bệnh nhân chỉ còn cơ hoành (C3–C5) nên lồng ngực khó giãn nở ngang, dung tích sống giảm mạnh và mất lực ho khạc.\n- Do đó, biện pháp PHCN hô hấp thiết yếu phải làm cho bệnh nhân là **B. Mở rộng thể tích lồng ngực** (kết hợp tập thở cơ hoành, vỗ rung và hỗ trợ ho khạc đờm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Hướng dẫn BN tự đặt sonde tiểu: SAI đối với mức tủy C5/ASIA A vì bệnh nhân chỉ còn co cơ nhị đầu gấp khuỷu, **liệt hoàn toàn cổ tay và hai bàn tay (C6–T1)** nên không thể tự cầm ống thông tiểu (phải do người nhà đặt; tự đặt sonde tiểu chỉ ĐÚNG từ mức C8–T1 trở xuống hoặc C7 có dụng cụ thích nghi).\n- C. Tập đi độc lập bằng gậy 1 chân: SAI vì liệt tứ chi hoàn toàn C5/ASIA A không có khả năng đứng hay đi bằng gậy.\n- D. Bất động hoàn toàn tại giường, không lăn trở: SAI nghiêm trọng vì gây loét đè ép, viêm phổi ứ đọng và huyết khối tĩnh mạch sâu."
     },
     {
       "id": "q_109",
@@ -1975,7 +1971,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Tổn thương tuỷ sống"
       ],
       "correct_idx": 3,
-      "ans": "D. Tổn thương tủy sống (vì đây là chẩn đoán xác định của bệnh nhân; hoặc A. Gãy xương nếu câu hỏi xét các bệnh lý thần kinh)",
+      "ans": "D. Tổn thương tuỷ sống",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: Câu 5: D. Tổn thương tủy sống (vì đây là chẩn đoán xác định của bệnh nhân; hoặc A. Gãy xương nếu câu hỏi xét c.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuẩn xác theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống):\n1. Câu 5 (Cần chẩn đoán phân biệt với, TRỪ):\n- Bệnh nhân sau ngã cao 3m có trầy xước vùng cổ, giảm vận động tứ chi, tê bì từ ngang vai xuống, rối loạn cơ tròn -> Chẩn đoán xác định là Chấn thương cột sống cổ có TỔN THƯƠNG TỦY SỐNG (D). Các bệnh lý thần kinh cần chẩn đoán phân biệt trên lâm sàng bao gồm: Chấn thương sọ não / Đột quỵ não (B) và Tổn thương đám rối thần kinh cánh tay hai bên (C). Còn bản thân 'Tổn thương tủy sống' (D) là chẩn đoán chính, hoặc 'Gãy xương' (A) đơn thuần không gây tê bì từ vai xuống kèm rối loạn đại tiểu tiện.\n2. Câu 6 (Cận lâm sàng cần làm -> Chọn A):\n- Bắt buộc chụp X-quang cột sống cổ và MRI cột sống cổ (để đánh giá gãy trật đốt sống cổ và mức độ đụng dập/chèn ép tủy cổ), chụp CT sọ não (để loại trừ chấn thương sọ não phối hợp sau ngã cao 3m) và thăm dò điện cơ (phân biệt tổn thương đám rối thần kinh cánh tay).\n3. Câu 7 (Mức tổn thương -> Chọn C. Mức vận động C5, mức cảm giác C5):\n- Khoanh da (Dermatome) vùng đỉnh vai/mỏm cùng vai là C4, vùng mặt ngoài cánh tay ngay dưới vai là C5. Bệnh nhân tê bì từ ngang vai trở xuống tương ứng mức cảm giác C4-C5, kết hợp mức vận động C5 -> Chọn C.\n4. Câu 8 (Chẩn đoán theo phân loại ASIA):\n- Theo định nghĩa ASIA trong Giáo trình PHCN ĐHY Hà Nội:\n  + ASIA A (Hoàn toàn): Mất hoàn toàn cả vận động và cảm giác dưới mức tổn thương, kể cả khoanh cùng S4-S5.\n  + ASIA B (Không hoàn toàn về cảm giác): MẤT HOÀN TOÀN VẬN ĐỘNG dưới mức tổn thương, nhưng còn cảm giác dưới mức tổn thương (bao gồm S4-S5).\n  + ASIA C (Không hoàn toàn về vận động): CÒN VẬN ĐỘNG dưới mức tổn thương (và còn cảm giác/vận động S4-S5), nhưng hơn một nửa (> 50%) các nhóm cơ chủ chốt dưới mức tổn thương có cơ lực < 3/5.\n- Đề bài ghi bệnh nhân vào viện vì 'GIẢM VẬN ĐỘNG TỨ CHI' (tức là vẫn còn vận động ở tứ chi nhưng yếu < 3/5) -> Chẩn đoán đúng theo tiêu chuẩn ASIA phải là C5 / ASIA C (Phương án C). (Lưu ý: Nếu trong đề thi gốc viết là 'liệt hoàn toàn vận động tứ chi, còn cảm giác tê bì từ vai xuống' thì mới chọn A là C5 / ASIA B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 6: Phương án B (X-quang ngực...) SAI vì bệnh nhân chấn thương vùng cổ, liệt tứ chi thì ưu tiên bắt buộc là X-quang cột sống cổ chứ không phải chỉ chụp X-quang ngực.\n- Ở Câu 7: Phương án A (C6) SAI vì khoanh cảm giác C6 nằm ở ngón tay cái và mặt ngoài cẳng tay (nếu tổn thương C6 thì vùng cánh tay trên phải hoàn toàn bình thường). Phương án B (C3) SAI vì tổn thương C3 sẽ gây tê bì từ vùng cổ cao và liệt hoàn toàn cơ hoành gây ngừng thở ngay tại hiện trường.\n- Ở Câu 8: Phương án B và D (mức C4) SAI vì ở C4 chưa có nhóm cơ chủ chốt (key muscle) trong bảng 10 cơ của ASIA (nhóm cơ chủ chốt đầu tiên bắt đầu từ C5 - cơ nhị đầu cánh tay).",
       "is_trap": true,
@@ -1994,7 +1990,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Huyết khối tĩnh mạch sâu"
       ],
       "correct_idx": 0,
-      "ans": "A. Cốt hóa lạc chỗ (hoặc B. Co cứng cơ; loại trừ C vì rối loạn giao cảm phản xạ chỉ gặp khi tổn thương từ D6 trở lên)",
+      "ans": "A. Cốt hóa lạc chỗ",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: Câu 9: A. Cốt hóa lạc chỗ (hoặc B. Co cứng cơ; loại trừ C vì rối loạn giao cảm phản xạ chỉ gặp khi tổn thương .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện 5 câu hỏi của Case Tổn thương tủy sống D10 cách 2 tuần (Giáo trình PHCN ĐHY Hà Nội):\n1. Câu 9 (Thương tật thứ cấp có nguy cơ ở bệnh nhân tổn thương tủy D10 đã lăn trở được):\n- Loại trừ ngay C (Rối loạn phản xạ tự động giao cảm - Autonomic Dysreflexia) vì biến chứng này CHỈ XẢY RA khi tổn thương tủy từ mức D6 (T6) trở lên (do trung khu giao cảm tạng nằm từ T5-T6 trở lên). Ở đây bệnh nhân tổn thương mức D10 (dưới D6) nên không bị rối loạn phản xạ giao cảm.\n- Bệnh nhân đã tự lăn trở được trên giường nên giảm nguy cơ huyết khối tĩnh mạch sâu (D).\n- Hai thương tật thứ cấp đặc trưng ở giai đoạn sau 2 tuần (bắt đầu thoát choáng tủy) là Co cứng cơ (B) và Cốt hóa lạc chỗ (Heterotopic ossification - A, gặp ở 15-53% bệnh nhân tổn thương tủy sống, thường ở khớp háng và khớp gối dưới mức tổn thương).\n2. Câu 10 (Chăm sóc và PHCN cho bệnh nhân D10 ở tuần thứ 2 cần lưu ý những gì):\n- Bệnh nhân đã lăn trở được, ngồi dậy được nếu có người đỡ, và đang có biểu hiện 'tiểu nhiều lần, mỗi lần một ít' (điển hình của bí tiểu kèm tiểu rỉ tràn đầy - overflow incontinence hoặc bàng quang co thắt không làm rỗng hết). Do đó cần: (1) Kiểm soát tiểu tiện bằng đặt thông tiểu sạch ngắt quãng; (2) Tập thăng bằng ngồi tĩnh và động (tiến tới tự ngồi dậy không cần đỡ và dịch chuyển sang xe lăn); (3) Tập mạnh hai chi trên; (4) Chăm sóc da vùng cùng cụt, ụ ngồi.\n3. Câu 11 (Chương trình đánh giá và quản lý tiểu tiện cho bệnh nhân tổn thương tủy sống):\n- Theo giáo trình, để lập chương trình bàng quang cần: Ghi 'Nhật ký đi tiểu' (theo dõi lượng nước uống vào, số lần tiểu, thể tích nước tiểu tự tiểu và thể tích nước tiểu tồn dư qua sonde), khám phản xạ hành hang & trương lực/vận động cơ thắt hậu môn (để phân biệt bàng quang thần kinh kiểu trung ương hay ngoại biên), và làm xét nghiệm Tổng phân tích nước tiểu + cấy khuẩn niệu (tầm soát nhiễm khuẩn tiết niệu). (Loại trừ D vì 'đánh giá cơ chi trên' chỉ phục vụ xem bệnh nhân có tự đặt sonde được không chứ không phải xét nghiệm đánh giá bàng quang, hoặc ở bệnh nhân D10 hai tay vốn hoàn toàn bình thường).\n4. Câu 12 (Mục tiêu PHCN cho bệnh nhân tổn thương tủy D10): Mức tủy D10 còn nguyên vẹn hai chi trên, cơ ngực và phần lớn cơ bụng trên nên mục tiêu PHCN là giúp bệnh nhân đạt ĐỘC LẬP TỐI ĐA TRONG SINH HOẠT HÀNG NGÀY (A) và di chuyển bằng xe lăn (hoặc đi bằng nẹp KAFO + nạng), song hành với dự phòng thương tật thứ cấp (B).\n5. Câu 13 (Lưu ý khi chăm sóc toàn diện bệnh nhân tổn thương tủy sống D10 -> Chọn C):\n- Các vấn đề cốt lõi ở mức D10 là: Kiểm soát rối loạn cơ tròn (bàng quang, đường ruột), giữ toàn vẹn da (phòng loét đè ép ở vùng mất cảm giác từ rốn D10 trở xuống), và tư vấn rối loạn chức năng sinh dục / rối loạn cương dương (C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 9: Phương án C (Rối loạn giao cảm phản xạ) và ở Câu 13: Phương án A (Hạ thân nhiệt do mất điều nhiệt toàn thân) & B (Tăng thân nhiệt, cơn tăng huyết áp kịch phát ác tính do rối loạn phản xạ giao cảm) đều SAI đối với bệnh nhân tổn thương mức D10. Lý do: Cơn tăng huyết áp kịch phát (kèm nhịp tim chậm, đau đầu dữ dội, vã mồ hôi trên mức tổn thương do cầu bàng quang/táo bón) và rối loạn điều nhiệt nặng chỉ gặp ở bệnh nhân tổn thương tủy từ mức D6 (T6) TRỞ LÊN (đặc biệt tủy cổ và ngực cao).",
       "is_trap": true,
@@ -2009,7 +2005,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "options": [
         "A. Tập kháng trở để khoẻ cơ",
         "B. Tập sửa dáng đi bất thường",
-        "C. Tập thụ động…",
+        "C. Tập thụ động",
         "D. Tập chủ động để duy trì tầm VĐ khớp"
       ],
       "correct_idx": 2,
@@ -2024,13 +2020,13 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
       "q": "Câu 113 (Câu 80 - ĐHYHN - PHCN cho người bệnh tổn thương tuỷ sống). Bệnh nhân tổn thương tủy sống cổ C5 hoàn toàn (ASIA A) khi ra viện cần được tư vấn các nội dung chăm sóc và phục hồi chức năng nào sau đây?",
       "options": [
-        "A. Phòng thương tật thứ cấp (lăn trở 2h/lần chống loét, tập hô hấp/ho trợ giúp, người nhà đặt sonde tiểu ngắt quãng, phòng cơn rối loạn phản xạ tự chủ), dùng xe lăn điện/xe lăn có chốt đẩy vành kèm nẹp cổ bàn tay dài hỗ trợ ăn uống và cải tạo môi trường sống",
+        "A. Phòng thương tật thứ cấp, dùng xe lăn điện hoặc xe lăn có chốt đẩy vành kèm nẹp cổ bàn tay dài hỗ trợ ăn uống và cải tạo môi trường sống",
         "B. Hướng dẫn bệnh nhân tự đặt thông tiểu sạch ngắt quãng bằng hai tay độc lập hoàn toàn và đi lại bằng nạng nách",
         "C. Chỉ cần nằm bất động tại giường, lưu ống thông tiểu bàng quang vĩnh viễn không cần thay và hạn chế tối đa tập hô hấp",
         "D. Cho bệnh nhân tập đứng và đi ngay bằng khung tập đi tiêu chuẩn mà không cần dụng cụ nâng đỡ thân mình"
       ],
       "correct_idx": 0,
-      "ans": "Tư vấn cho bệnh nhân tổn thương tủy cổ C5 khi ra viện: (1) Phòng thương tật thứ cấp (lăn trở 2h/lần phòng loét đè ép, tập hô hấp/ho có trợ giúp, đặt sonde tiểu ngắt quãng do người nhà thực hiện, phòng cơn rối loạn phản xạ giao cảm); (2) Sử dụng dụng cụ trợ giúp (xe lăn điện hoặc xe lăn tay có chốt/gai đẩy ở vành bánh xe kèm nẹp cổ bàn tay dài hỗ trợ ăn uống, đánh răng); (3) Cải tạo môi trường sống và người nhà hỗ trợ trong dịch chuyển, tắm rửa, mặc quần áo, đại tiểu tiện.",
+      "ans": "A. Phòng thương tật thứ cấp, dùng xe lăn điện hoặc xe lăn có chốt đẩy vành kèm nẹp cổ bàn tay dài hỗ trợ ăn uống và cải tạo môi trường sống",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: Tư vấn cho bệnh nhân tổn thương tủy cổ C5 khi ra viện: (1) Phòng thương tật thứ cấp (lăn trở 2h/lần phòng loét.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống - mục Tiên lượng chức năng theo mức tủy C5 và Tư vấn khi ra viện):\nỞ bệnh nhân tổn thương tủy cổ C5 hoàn toàn:\n1. Khả năng vận động còn lại: Cơ hoành (C3-C5) hoạt động được (tự thở được nhưng yếu do liệt cơ liên sườn); Cơ delta và cơ nhị đầu cánh tay (C5) hoạt động tốt -> bệnh nhân gấp được khuỷu tay và dạng vai, nhưng liệt hoàn toàn cơ duỗi khuỷu (C7), duỗi cổ tay (C6) và toàn bộ bàn ngón tay (C8-T1).\n2. Nội dung tư vấn chuẩn khi ra viện:\n- Về sinh hoạt hàng ngày (ADL): Với nẹp thích nghi gắn vào cổ bàn tay (universal cuff), bệnh nhân có thể tự xúc ăn, tự chải đầu, đánh răng sau khi người nhà đã chuẩn bị sẵn; nhưng PHỤ THUỘC NGƯỜI NHÀ trong việc mặc quần áo, tắm rửa, dịch chuyển từ giường sang xe lăn và chăm sóc đại tiểu tiện (người nhà đặt sonde tiểu ngắt quãng).\n- Về di chuyển: Di chuyển bằng xe lăn điện (điều khiển bằng cần gạt tay) hoặc xe lăn tay có gắn các chốt/gai trên vành đẩy trên mặt phẳng nhẵn trong nhà; cần cải tạo đường dốc tại nhà.\n- Về phòng biến chứng tại nhà: Lăn trở 2 giờ/lần phòng loét tỳ đè; phòng hạ huyết áp tư thế; theo dõi và xử trí cấp cứu Cơn rối loạn phản xạ tự động giao cảm (vì C5 ở trên mức D6: khi bị căng bàng quang hoặc táo bón sẽ gây tăng HA kịch phát -> phải ngồi dậy ngay, tháo xoắn ống thông tiểu/tháo phân); tập thở mở rộng lồng ngực phòng viêm phổi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án SAI (nếu câu hỏi hỏi 'Tư vấn cho bệnh nhân C5 khi ra viện, TRỪ'):\n  + 'Tư vấn bệnh nhân tự đặt sonde tiểu một mình' -> SAI vì C5 liệt hoàn toàn hai bàn tay (chỉ đúng từ C8-T1 trở xuống).\n  + 'Tư vấn bệnh nhân tự đi lại bằng nẹp KAFO và nạng' -> SAI vì C5 liệt cả cơ tam đầu cánh tay (C7) và cơ bàn tay nên không thể chống nạng (đi bằng nẹp KAFO + nạng chỉ thực hiện được khi tổn thương từ D6 - L1 trở xuống).\n  + 'Tư vấn gia đình chấp nhận tàn tật / nằm bất động tại giường' -> SAI hoàn toàn với nguyên lý PHCN.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 77 là ghi chú câu hỏi từ trí nhớ sinh viên: '15. Một case chi đó về tổn thương tủy cổ 5. Tư vấn gì cho BN sau khi ra viện'. ĐÃ SỬA GÌ: Khôi phục đầy đủ nội dung câu hỏi và các phương án tư vấn khi ra viện cho bệnh nhân tổn thương tủy cổ C5 theo đúng Bảng 'Mức độ độc lập chức năng theo khoanh tủy' trong Giáo trình PHCN ĐHY Hà Nội. ĐÁP ÁN THAY ĐỔI RA SAO: Cung cấp đầy đủ các nội dung tư vấn chuẩn xác cho bệnh nhân tổn thương tủy cổ C5 khi xuất viện."
     },
@@ -2039,7 +2035,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 114,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 114 (Câu 81 - K118 PH). Câu 19: bệnh nhân ? tuổi vào viện vì tê bì lòng bàn tay chân, són tiểu, hắt xì là sẽ tiểu ra\n19.1. CLS có thể có ở bệnh nhân trừ:",
+      "q": "Câu 114 (Câu 81 - K118 PH). Bệnh nhân vào viện vì tê bì lòng bàn tay chân, són tiểu khi hắt xì. Kết quả cận lâm sàng có thể gặp ở bệnh nhân, trừ:",
       "options": [
         "A. HbA1C 8,00%",
         "B. Nhiễm khuẩn tiết niệu",
@@ -2047,7 +2043,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. MRI cột sống có hình ảnh chèn ép tủy / hội chứng đuôi ngựa"
       ],
       "correct_idx": 0,
-      "ans": "A. HbA1c 8,00%",
+      "ans": "A. HbA1C 8,00%",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: A. HbA1c 8,00%.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng (kết hợp Mục 78 và Mục 79):\n- Bệnh nhân vào viện vì triệu chứng của hội chứng chèn ép tủy cổ / chóp tủy - đuôi ngựa: yếu cầm nắm, tê bì tay chân kèm rối loạn cơ tròn kiểu tiểu không tự chủ (són tiểu, hắt xì/ho là tiểu ra -> dẫn đến ứ đọng/rối loạn tiểu tiện và biến chứng NHIỄM KHUẨN TIẾT NIỆU thứ phát).\n- Do đó, các kết quả cận lâm sàng phù hợp và thường gặp trực tiếp trong bệnh cảnh tổn thương tủy sống có rối loạn tiểu tiện này là:\n  + Xét nghiệm nước tiểu có bạch cầu niệu (+) (C) và chẩn đoán Nhiễm khuẩn tiết niệu (B).\n  + MRI cột sống có hình ảnh chèn ép tủy sống (D).\n- Trong khi đó, 'HbA1c 8,00%' (A) là chỉ số đường huyết trung bình trong 3 tháng của bệnh Đái tháo đường; biến chứng thần kinh ngoại biên do đái tháo đường đơn thuần chỉ gây tê bì ngọn chi âm ỉ chứ không phải là cận lâm sàng đặc hiệu của hội chứng chèn ép tủy gây rối loạn cơ tròn cấp -> Câu hỏi 'TRỪ / Không phù hợp' chọn A.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Nhiễm khuẩn tiết niệu) và C (Có bạch cầu niệu trong nước tiểu) SAI vì rối loạn tiểu tiện do tổn thương tủy sống rất dễ gây ứ đọng nước tiểu và nhiễm khuẩn tiết niệu (có bạch cầu niệu).\n- Khi nào phương án A (HbA1c 8,00%) ĐÚNG: Khi bệnh nhân được chẩn đoán Viêm đa dây thần kinh ngoại biên do Đái tháo đường kiểm soát đường huyết kém.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nCâu hỏi gốc thiếu phương án D (tương tự Mục 79). ĐÃ SỬA GÌ: Bổ sung phương án D ('D. MRI cột sống có hình ảnh chèn ép tủy / hội chứng đuôi ngựa') và làm rõ bối cảnh lâm sàng của câu 19.1. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A (HbA1c 8,00%)."
     },
@@ -2056,15 +2052,15 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 115,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 115 (Câu 82 - ĐHYHN). Câu 20: bệnh nhân bị yếu cầm nắm, tê bì tay, chân, vẫn đ lại được, són tiểu khi ho, kết quả cận lâm sàng nào sau đây không phù hợp",
+      "q": "Câu 115 (Câu 82 - ĐHYHN). Bệnh nhân bị yếu cầm nắm, tê bì tay chân, vẫn đi lại được, són tiểu khi ho. Kết quả cận lâm sàng nào sau đây không phù hợp?",
       "options": [
         "A. CLVT sọ não tổn thương ổ khuyết",
-        "B. bạch càu niệu",
-        "C. HBA1C 8%",
+        "B. Bạch cầu niệu",
+        "C. HbA1c 8%",
         "D. Chèn ép tủy"
       ],
       "correct_idx": 2,
-      "ans": "C. HbA1c 8% (Lưu ý: Nếu câu hỏi xét định khu thần kinh đơn thuần thì CLVT sọ não ổ khuyết (A) cũng không giải thích được tổn thương tủy cổ 2 bên, nhưng trong bộ đề trắc nghiệm của Bộ môn PHCN ĐHY Hà Nội, 'HbA1c 8%' (C) là đáp án nhiễu cố định được thiết kế để chọn trong câu hỏi 'CLS không phù hợp' ở cả Mục 25, 78 và 79).",
+      "ans": "C. HbA1c 8%",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: C. HbA1c 8% (Lưu ý: Nếu câu hỏi xét định khu thần kinh đơn thuần thì CLVT sọ não ổ khuyết (A) cũng không giải .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\n- Bệnh nhân có triệu chứng yếu cơ bàn tay (yếu cầm nắm), tê bì cả tay và chân, vẫn đi lại được (tổn thương tủy cổ không hoàn toàn mức độ nhẹ ASIA D) kèm rối loạn tiểu tiện (són tiểu khi tăng áp lực ổ bụng).\n- Trên cận lâm sàng:\n  + MRI cột sống cổ sẽ thấy hình ảnh 'Chèn ép tủy' (D phù hợp).\n  + Xét nghiệm nước tiểu có 'Bạch cầu niệu' do biến chứng nhiễm khuẩn tiết niệu của bàng quang thần kinh (B phù hợp).\n  + Còn 'HbA1c 8%' (C) là xét nghiệm của bệnh Đái tháo đường, hoàn toàn không liên quan đến nguyên nhân chèn ép tủy cổ cơ học của bệnh nhân (giảng viên Bộ môn PHCN sử dụng phương án 'HbA1c 8%' làm phương án sai mặc định trong chuỗi câu hỏi cận lâm sàng ở Mục 25, 78, 79).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Bạch cầu niệu) và D (Chèn ép tủy trên MRI) SAI vì đây là các kết quả cận lâm sàng hoàn toàn phù hợp với bệnh cảnh chèn ép tủy cổ có biến chứng tiết niệu.\n- Phương án A (CLVT sọ não tổn thương ổ khuyết): Ở người lớn tuổi có thể tình cờ phát hiện ổ khuyết não cũ trên CT sọ não khi chụp sàng lọc phân biệt liệt tứ chi/yếu chi (như ở Mục 74 câu 6 có chỉ định chụp CT sọ não).\n- Khi nào phương án C (HbA1c 8%) ĐÚNG: Chỉ ĐÚNG khi bệnh nhân mắc Đái tháo đường có biến chứng viêm đa dây thần kinh ngoại biên (không có hình ảnh chèn ép tủy).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi chuẩn xác, đầy đủ 4 phương án A, B, C, D (biến thể đầy đủ của Mục 78). ĐÃ SỬA GÌ: Lưu ý phân tích cả phương án A ('CLVT sọ não tổn thương ổ khuyết') và phương án C ('HbA1c 8%'): Bệnh nhân có yếu cầm nắm 2 tay, tê bì cả tay và chân, vẫn đi lại được, kèm són tiểu khi ho -> hội chứng chèn ép tủy cổ không hoàn toàn (ASIA D). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án C (HbA1c 8% - theo khóa đề gốc đồng nhất với Mục 78 và Mục 25 câu 23, nơi 'HbA1c 8%' luôn được giảng viên dùng làm phương án nhiễu sai trong các câu hỏi cận lâm sàng cột sống - tủy sống) và giải thích rõ cả phương án A."
     },
@@ -2081,17 +2077,17 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Băng ép nhẹ, kê cao chân"
       ],
       "correct_idx": 1,
-      "ans": "21.1 (TRỪ): B. Sóng ngắn",
+      "ans": "B. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang .",
       "stem_id": "case_s312_1_phcn_r83",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội:\nCâu 21.1 (Biện pháp trị liệu cho bệnh nhân có khớp gối đang SƯNG, ĐAU cấp tính, TRỪ -> Chọn B. Sóng ngắn):\n- Khớp gối của bệnh nhân đang trong đợt viêm cấp tính / chấn thương quá tải cấp (biểu hiện SƯNG, ĐAU) hoặc giai đoạn viêm cấp của cốt hóa lạc chỗ.\n- Thêm vào đó, bệnh nhân tổn thương tủy sống ngang mức D6 bị giảm hoặc mất cảm giác nhiệt và cảm giác đau ở hai chi dưới (từ dưới vú/mũi ức trở xuống).\n- Do đó, SÓNG NGẮN (nhiệt nóng sâu - B) bị CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI vì 2 lý do cộng hưởng: (1) Viêm khớp cấp đang sưng nề không được dùng nhiệt nóng; (2) Vùng chi dưới của bệnh nhân tủy D6 bị mất cảm giác nhiệt, chiếu sóng ngắn sẽ gây BỎNG NẶNG mà bệnh nhân không hề biết!\n- Ngược lại, Chườm lạnh (A) giúp giảm sưng, chống viêm cấp rất tốt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 21.1: Phương án A (Chườm lạnh) SAI (vì là chỉ định ĐÚNG cho khớp gối đang sưng đau cấp tính). Phương án B (Sóng ngắn) chỉ ĐÚNG khi điều trị viêm khớp mạn tính ở người còn nguyên vẹn cảm giác da và không có kim loại trong người.\n- Ở Câu 21.2: Phương án B (Nạng) và C (Gậy) SAI vì cả nạng và gậy đều bắt buộc bệnh nhân phải đứng và dồn trọng lượng cơ thể lên khớp gối đang sưng đau cấp, đồng thời gậy có độ vững kém hơn nhiều so với khung tập đi mà bệnh nhân đang dùng trước đó. Phương án C (Gậy) chỉ ĐÚNG đối với bệnh nhân tổn thương tủy rất nhẹ (ASIA D mức thắt lưng thấp) hoặc thoái hóa khớp gối nhẹ khi đã hết sưng cấp.\n- D sai (Băng ép nhẹ, kê cao chân): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Sóng ngắn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 80 gồm 2 câu hỏi (21.1 và 21.2) về bệnh nhân liệt tủy ngang mức D6 (không hoàn toàn, sau vài tháng đã đi lại được bằng khung tập đi), nay vào viện vì khớp gối SƯNG, ĐAU cấp tính (do quá tải khớp gối hoặc cốt hóa lạc chỗ/viêm khớp cấp). ĐÃ SỬA GÌ: Ở câu 21.1 bổ sung phương án C ('C. Nghỉ ngơi, giảm tải cho khớp gối') và D ('D. Băng ép nhẹ / kê cao chân'); ở câu 21.2 hiệu đính lại `raw_answer` (ghi 'BC' tức là 21.2 = C. Gậy là KHÔNG PHÙ HỢP với bệnh nhân tổn thương tủy ngang mức D6 đang đi bằng khung tập đi mà nay lại bị sưng đau cấp khớp gối!). Hãy phân tích kỹ câu 21.2: Bệnh nhân liệt tủy ngang D6 vốn đang phải dùng KHUNG TẬP ĐI (chân đế rộng nhất), nay khớp gối bị sưng đau cấp tính không chịu lực tỳ nén được (hoặc cần bảo vệ khớp gối đang viêm cấp) thì dụng cụ di chuyển thay thế tạm thời để giải phóng hoàn toàn tải trọng cho khớp gối đang sưng đau phải là D (Xe lăn) hoặc A (Nẹp bảo vệ khớp gối), chứ tuyệt đối KHÔNG THỂ bỏ khung tập đi để chuyển sang dùng 'C. Gậy' (vì Gậy hỗ trợ yếu hơn khung tập đi rất nhiều, người liệt tủy D6 đang sưng đau khớp gối không thể đi bằng 1 cây gậy được!). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 21.1 (TRỪ): Giữ nguyên B (Sóng ngắn); Câu 21.2: Hiệu đính từ C (Gậy) sang D (Xe lăn - để di chuyển tạm thời trong đợt khớp gối đang sưng đau cấp không tỳ đè được) hoặc A (Nẹp cố định bảo vệ khớp gối), đồng thời ghi chú rõ lý do tại sao C (Gậy) không phù hợp về mặt lâm sàng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân liệt tủy ngang mức D6 vào viện vì khớp gối đang **sưng, đau cấp** (do quá tải khớp, viêm khớp cấp hoặc giai đoạn sớm cốt hóa lạc chỗ), đồng thời bệnh nhân tổn thương tủy D6 bị **giảm/mất cảm giác nhiệt và đau ở hai chi dưới**.\n- Do đó, **B. Sóng ngắn** (nhiệt nóng sâu) bị **CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI** vì cả hai lý do: (1) không dùng nhiệt nóng khi khớp đang viêm sưng cấp; (2) vùng chi dưới mất cảm giác nhiệt nên chiếu sóng ngắn rất dễ gây bỏng mô sâu nặng mà bệnh nhân không cảm nhận được.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Chườm lạnh: SAI (không chọn) vì chườm lạnh có tác dụng co mạch, giảm sưng đau cấp (chú ý theo dõi da sát do bệnh nhân giảm cảm giác chi dưới).\n- C. Nghỉ ngơi, giảm tải cho khớp gối: SAI (không chọn) vì là biện pháp bảo vệ khớp bắt buộc khi khớp gối đang sưng đau cấp.\n- D. Băng ép nhẹ, kê cao chân: SAI (không chọn) vì hỗ trợ dẫn lưu tĩnh mạch - bạch huyết, giảm phù nề khớp gối hiệu quả."
     },
     {
       "id": "q_117",
       "num": 117,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 117 (Câu 83 - Ý 2/3 - ĐHYHN). 1 biện pháp nào sau đây trị liệu cho BN, TRỪ",
+      "q": "Câu 117 (Câu 83 - Ý 2/3 - ĐHYHN). Các biện pháp sau đây có thể trị liệu cho khớp gối sưng đau ở bệnh nhân liệt tủy D6 này, trừ:",
       "options": [
         "A. Chườm lạnh",
         "B. Sóng ngắn",
@@ -2099,28 +2095,28 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Băng ép nhẹ, kê cao chân"
       ],
       "correct_idx": 1,
-      "ans": "21.1 (TRỪ): B. Sóng ngắn",
+      "ans": "B. Sóng ngắn",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang .",
       "stem_id": "case_s312_1_phcn_r83",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội:\nCâu 21.2 (Dụng cụ phù hợp cho bệnh nhân ở thời điểm hiện tại khi khớp gối đang sưng đau):\n- Bình thường khi chưa đau gối, bệnh nhân liệt tủy D6 đã phải vất vả mới đi lại được bằng KHUNG TẬP ĐI.\n- Hiện tại khớp gối đang sưng đau cấp tính, nguyên tắc điều trị là phải CHO KHỚP GỐI NGHỈ NGƠI, tránh tỳ nén trọng lượng cơ thể lên khớp gối đang viêm sưng. Vì vậy, dụng cụ di chuyển phù hợp nhất ở thời điểm hiện tại là XE LĂN (D) để bệnh nhân vẫn di chuyển sinh hoạt được mà không đè ép lên khớp gối (kết hợp dùng Nẹp - A để giữ khớp gối ở tư thế nghỉ nếu cần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 21.1: Phương án A (Chườm lạnh) SAI (vì là chỉ định ĐÚNG cho khớp gối đang sưng đau cấp tính). Phương án B (Sóng ngắn) chỉ ĐÚNG khi điều trị viêm khớp mạn tính ở người còn nguyên vẹn cảm giác da và không có kim loại trong người.\n- Ở Câu 21.2: Phương án B (Nạng) và C (Gậy) SAI vì cả nạng và gậy đều bắt buộc bệnh nhân phải đứng và dồn trọng lượng cơ thể lên khớp gối đang sưng đau cấp, đồng thời gậy có độ vững kém hơn nhiều so với khung tập đi mà bệnh nhân đang dùng trước đó. Phương án C (Gậy) chỉ ĐÚNG đối với bệnh nhân tổn thương tủy rất nhẹ (ASIA D mức thắt lưng thấp) hoặc thoái hóa khớp gối nhẹ khi đã hết sưng cấp.\n- D sai (Băng ép nhẹ, kê cao chân): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Sóng ngắn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 80 gồm 2 câu hỏi (21.1 và 21.2) về bệnh nhân liệt tủy ngang mức D6 (không hoàn toàn, sau vài tháng đã đi lại được bằng khung tập đi), nay vào viện vì khớp gối SƯNG, ĐAU cấp tính (do quá tải khớp gối hoặc cốt hóa lạc chỗ/viêm khớp cấp). ĐÃ SỬA GÌ: Ở câu 21.1 bổ sung phương án C ('C. Nghỉ ngơi, giảm tải cho khớp gối') và D ('D. Băng ép nhẹ / kê cao chân'); ở câu 21.2 hiệu đính lại `raw_answer` (ghi 'BC' tức là 21.2 = C. Gậy là KHÔNG PHÙ HỢP với bệnh nhân tổn thương tủy ngang mức D6 đang đi bằng khung tập đi mà nay lại bị sưng đau cấp khớp gối!). Hãy phân tích kỹ câu 21.2: Bệnh nhân liệt tủy ngang D6 vốn đang phải dùng KHUNG TẬP ĐI (chân đế rộng nhất), nay khớp gối bị sưng đau cấp tính không chịu lực tỳ nén được (hoặc cần bảo vệ khớp gối đang viêm cấp) thì dụng cụ di chuyển thay thế tạm thời để giải phóng hoàn toàn tải trọng cho khớp gối đang sưng đau phải là D (Xe lăn) hoặc A (Nẹp bảo vệ khớp gối), chứ tuyệt đối KHÔNG THỂ bỏ khung tập đi để chuyển sang dùng 'C. Gậy' (vì Gậy hỗ trợ yếu hơn khung tập đi rất nhiều, người liệt tủy D6 đang sưng đau khớp gối không thể đi bằng 1 cây gậy được!). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 21.1 (TRỪ): Giữ nguyên B (Sóng ngắn); Câu 21.2: Hiệu đính từ C (Gậy) sang D (Xe lăn - để di chuyển tạm thời trong đợt khớp gối đang sưng đau cấp không tỳ đè được) hoặc A (Nẹp cố định bảo vệ khớp gối), đồng thời ghi chú rõ lý do tại sao C (Gậy) không phù hợp về mặt lâm sàng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Tổn thương tủy ngực D6 làm mất khả năng cảm nhận nhiệt - đau vùng chân, đồng thời hiện tại khớp gối đang có phản ứng viêm sưng cấp tính.\n- **B. Sóng ngắn** tạo nhiệt nội sinh sâu nên vi phạm đồng thời hai nguyên tắc an toàn vật lý trị liệu (tăng phù nề ổ viêm cấp và gây bỏng sâu không đau trên vùng da vô cảm), vì vậy là phương án cần loại bỏ.\n\n🔍 PHÂN TÍCH PHƯƠNG ÁN SAI:\n- A (Chườm lạnh): Không chọn vì tác nhân lạnh giúp co mạch, hạ sưng đau hữu ích khi khớp viêm cấp (kiểm tra da định kỳ trong lúc chườm).\n- C (Nghỉ ngơi, giảm tải cho khớp gối): Không chọn vì hạn chế chịu lực là yêu cầu bắt buộc bảo vệ cấu trúc khớp đang tổn thương.\n- D (Băng ép nhẹ, kê cao chân): Không chọn vì giúp thúc đẩy tuần hoàn tĩnh mạch trở về, giảm ứ dịch quanh gối (lưu ý không quấn quá chặt)."
     },
     {
       "id": "q_118",
       "num": 118,
       "part": "Phần III",
       "topic": "PHCN cho người bệnh tổn thương tuỷ sống",
-      "q": "Câu 118 (Câu 83 - Ý 3/3 - ĐHYHN). Dụng cụ nào là phù hợp cho bn trên ở thời điểm hiện tại",
+      "q": "Câu 118 (Câu 83 - Ý 3/3 - ĐHYHN). Dụng cụ nào là phù hợp nhất cho bệnh nhân trên ở thời điểm hiện tại?",
       "options": [
-        "A. A Nẹp",
-        "B. B Nạng",
-        "C. C Gậy",
-        "D. D xe lăn"
+        "A. Nẹp",
+        "B. Nạng",
+        "C. Gậy",
+        "D. Xe lăn"
       ],
       "correct_idx": 3,
-      "ans": "D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang sưng đau cấp) hoặc A. Nẹp (nẹp bảo vệ khớp gối) [ĐÃ HIỆU ĐÍNH: Khóa truyền miệng ghi C. Gậy là bất hợp lý vì bệnh nhân liệt tủy D6 bình thường đã phải đi bằng khung tập đi, khi đang sưng đau khớp gối không thể chuyển sang đi bằng gậy vốn ít vững hơn khung tập đi].",
+      "ans": "D. Xe lăn",
       "hint": "Gợi ý (PHCN cho người bệnh tổn thương tuỷ sống): Đối chiếu chuẩn kiến thức PHCN cho người bệnh tổn thương tuỷ sống ĐHYHN. Đáp án chuẩn: 21.1 (TRỪ): B. Sóng ngắn | 21.2: D. Xe lăn (để di chuyển tạm thời giúp giải phóng tải trọng lên khớp gối đang .",
       "stem_id": "case_s312_1_phcn_r83",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội:\n- - Bình thường khi chưa đau gối, bệnh nhân liệt tủy D6 đã phải vất vả mới đi lại được bằng KHUNG TẬP ĐI.\n- Hiện tại khớp gối đang sưng đau cấp tính, nguyên tắc điều trị là phải CHO KHỚP GỐI NGHỈ NGƠI, tránh tỳ nén trọng lượng cơ thể lên khớp gối đang viêm sưng. Vì vậy, dụng cụ di chuyển phù hợp nhất ở thời điểm hiện tại là XE LĂN (D) để bệnh nhân vẫn di chuyển sinh hoạt được mà không đè ép lên khớp gối (kết hợp dùng Nẹp - A để giữ khớp gối ở tư thế nghỉ nếu cần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 21.1: Phương án A (Chườm lạnh) SAI (vì là chỉ định ĐÚNG cho khớp gối đang sưng đau cấp tính). Phương án B (Sóng ngắn) chỉ ĐÚNG khi điều trị viêm khớp mạn tính ở người còn nguyên vẹn cảm giác da và không có kim loại trong người.\n- Ở Câu 21.2: Phương án B (Nạng) và C (Gậy) SAI vì cả nạng và gậy đều bắt buộc bệnh nhân phải đứng và dồn trọng lượng cơ thể lên khớp gối đang sưng đau cấp, đồng thời gậy có độ vững kém hơn nhiều so với khung tập đi mà bệnh nhân đang dùng trước đó. Phương án C (Gậy) chỉ ĐÚNG đối với bệnh nhân tổn thương tủy rất nhẹ (ASIA D mức thắt lưng thấp) hoặc thoái hóa khớp gối nhẹ khi đã hết sưng cấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 80 gồm 2 câu hỏi (21.1 và 21.2) về bệnh nhân liệt tủy ngang mức D6 (không hoàn toàn, sau vài tháng đã đi lại được bằng khung tập đi), nay vào viện vì khớp gối SƯNG, ĐAU cấp tính (do quá tải khớp gối hoặc cốt hóa lạc chỗ/viêm khớp cấp). ĐÃ SỬA GÌ: Ở câu 21.1 bổ sung phương án C ('C. Nghỉ ngơi, giảm tải cho khớp gối') và D ('D. Băng ép nhẹ / kê cao chân'); ở câu 21.2 hiệu đính lại `raw_answer` (ghi 'BC' tức là 21.2 = C. Gậy là KHÔNG PHÙ HỢP với bệnh nhân tổn thương tủy ngang mức D6 đang đi bằng khung tập đi mà nay lại bị sưng đau cấp khớp gối!). Hãy phân tích kỹ câu 21.2: Bệnh nhân liệt tủy ngang D6 vốn đang phải dùng KHUNG TẬP ĐI (chân đế rộng nhất), nay khớp gối bị sưng đau cấp tính không chịu lực tỳ nén được (hoặc cần bảo vệ khớp gối đang viêm cấp) thì dụng cụ di chuyển thay thế tạm thời để giải phóng hoàn toàn tải trọng cho khớp gối đang sưng đau phải là D (Xe lăn) hoặc A (Nẹp bảo vệ khớp gối), chứ tuyệt đối KHÔNG THỂ bỏ khung tập đi để chuyển sang dùng 'C. Gậy' (vì Gậy hỗ trợ yếu hơn khung tập đi rất nhiều, người liệt tủy D6 đang sưng đau khớp gối không thể đi bằng 1 cây gậy được!). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 21.1 (TRỪ): Giữ nguyên B (Sóng ngắn); Câu 21.2: Hiệu đính từ C (Gậy) sang D (Xe lăn - để di chuyển tạm thời trong đợt khớp gối đang sưng đau cấp không tỳ đè được) hoặc A (Nẹp cố định bảo vệ khớp gối), đồng thời ghi chú rõ lý do tại sao C (Gậy) không phù hợp về mặt lâm sàng."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bình thường khi chưa đau gối, bệnh nhân liệt tủy ngang D6 đã phải di chuyển nhờ **khung tập đi** (chân đế rộng nhất).\n- Nay khớp gối đang **sưng đau cấp tính**, nguyên tắc là phải cho khớp gối nghỉ ngơi hoàn toàn, tránh tỳ nén trọng lượng cơ thể lên khớp gối. Vì vậy, dụng cụ di chuyển phù hợp nhất ở thời điểm hiện tại là **D. Xe lăn** để bệnh nhân vẫn sinh hoạt - di chuyển được mà giải phóng hoàn toàn tải trọng cho khớp gối (có thể kết hợp nẹp giữ khớp gối ở tư thế nghỉ khi cần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Nẹp: Chỉ dùng để cố định/bảo vệ khớp gối tại chỗ, không phải phương tiện thay thế giúp di chuyển khi khớp gối không chịu được tải trọng.\n- B. Nạng: SAI vì đi bằng nạng vẫn buộc bệnh nhân đứng và chịu lực trên chi dưới, khó kiểm soát thăng bằng hơn khung tập đi ở bệnh nhân liệt tủy D6.\n- C. Gậy: SAI vì gậy có độ nâng đỡ kém hơn khung tập đi rất nhiều; bệnh nhân liệt tủy D6 đang sưng đau khớp gối cấp không thể bỏ khung tập đi để chuyển sang dùng gậy (gậy chỉ dùng cho tổn thương tủy rất nhẹ ASIA D thắt lưng thấp hoặc thoái hóa gối nhẹ đã hết sưng cấp)."
     },
     {
       "id": "q_119",
@@ -2135,7 +2131,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Chủ động có trợ giúp"
       ],
       "correct_idx": 2,
-      "ans": "C. Chủ động có đối kháng (Tập vận động có kháng trở)",
+      "ans": "C. Chủ động có đối kháng",
       "hint": "Gợi ý (SKL: Thử cơ bằng tay và đo tầm vận động của khớp): Đối chiếu chuẩn kiến thức SKL: Thử cơ bằng tay và đo tầm vận động của khớp ĐHYHN. Đáp án chuẩn: C. Chủ động có đối kháng (Tập vận động có kháng trở).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN & Bảng kiểm Skill-lab ĐHY Hà Nội (Bài Vận động trị liệu - Phân loại các bài tập theo tầm vận động khớp - Range of Motion / ROM exercises):\nCác bài tập nhằm duy trì tầm vận động của khớp (ROM exercises) chỉ bao gồm 3 loại:\n1. Tập vận động thụ động (Passive ROM - PROM, phương án B): Áp dụng khi cơ lực bậc 0-1/5, hoàn toàn do lực bên ngoài thực hiện.\n2. Tập vận động chủ động có trợ giúp (Active-Assisted ROM - AAROM, phương án D): Áp dụng khi cơ lực bậc 2/5, người bệnh tự co cơ kết hợp một phần lực trợ giúp bên ngoài để đi hết tầm vận động khớp.\n3. Tập vận động chủ động tự do (Active ROM - AROM, phương án A): Áp dụng khi cơ lực bậc 3/5, người bệnh tự thực hiện cử động hết tầm vận động khớp chống lại trọng lực mà không cần trợ giúp và không có lực cản thêm.\n- Còn 'Tập chủ động có đối kháng / Tập kháng trở' (Resistive exercise - phương án C, áp dụng cho cơ lực bậc 4-5/5) thuộc nhóm bài tập TĂNG SỨC MẠNH VÀ SỨC BỀN CỦA CƠ chứ không nằm trong 3 phân loại bài tập tầm vận động khớp (ROM) -> Câu hỏi 'TRỪ' chọn C.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án A (Chủ động), B (Thụ động), D (Chủ động có trợ giúp) đều SAI vì đây chính là 3 hình thức chuẩn của bài tập duy trì tầm vận động khớp (ROM exercises).\n- Khi nào phương án C (Chủ động có đối kháng / kháng trở) ĐÚNG: Khi câu hỏi hỏi 'Bài tập nào dùng để làm tăng sức mạnh cơ (Muscle strength) và sức bền cơ ở bệnh nhân có cơ lực bậc 4-5/5?'.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi chuẩn xác, đầy đủ 4 phương án A, B, C, D thuộc bài Skill-lab (SKL) 'Thử cơ bằng tay và đo tầm vận động của khớp / Các bài tập theo tầm vận động khớp'. ĐÃ SỬA GÌ: Không cần sửa nội dung câu hỏi. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án C (Chủ động có đối kháng)."
     },
@@ -2144,7 +2140,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
       "num": 120,
       "part": "Phần I",
       "topic": "SKL: Thử cơ bằng tay và đo tầm vận động của khớp",
-      "q": "Câu 120 (Câu 85 - ĐHYHN). 22. Bệnh nhân có cơ lực bậc 2 thì dùng bài tập gì?\nA. Kéo giãn\nB. Tập chủ động\nC. Tập chủ động có trợ giúp\nD",
+      "q": "Câu 120 (Câu 85 - ĐHYHN). Bệnh nhân có cơ lực bậc 2 thì dùng bài tập vận động trị liệu gì?",
       "options": [
         "A. Kháng trở",
         "B. Thụ động",
@@ -2169,29 +2165,14 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
         "D. Tập vận động có kháng trở"
       ],
       "correct_idx": 1,
-      "ans": "B. Phục hồi giác quan (Kích thích cảm giác bản thể và duy trì mẫu vận động trên vỏ não)",
+      "ans": "B. PH giác quan",
       "hint": "Gợi ý (SKL: Thử cơ bằng tay và đo tầm vận động của khớp): Đối chiếu chuẩn kiến thức SKL: Thử cơ bằng tay và đo tầm vận động của khớp ĐHYHN. Đáp án chuẩn: B. Phục hồi giác quan (Kích thích cảm giác bản thể và duy trì mẫu vận động trên vỏ não).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh Tai biến mạch máu não & Bài Vận động trị liệu):\n- Bệnh nhân sau tai biến mạch máu não 2 tháng nhưng cơ lực bên liệt vẫn đang ở mức 0-1/5 (chưa có cử động khớp chủ động). Ở mức cơ lực 0-1/5 này, phương pháp tập là Vận động thụ động kết hợp các kỹ thuật tạo thuận thần kinh cơ cảm thụ bản thể (PNF / Bobath).\n- Mục tiêu cốt lõi của việc tập luyện đối với chi thể có cơ lực 0-1/5 là kích thích các thụ thể cảm giác sâu tại cơ - gân - khớp (thoi cơ, cơ quan gân Golgi) truyền xung động hướng tâm về vỏ não cảm giác - vận động nhằm PHỤC HỒI GIÁC QUAN (cảm giác bản thể - Đáp án B), giúp não bộ nhận biết lại chi thể bên liệt và ghi nhớ mẫu vận động bình thường (đồng thời duy trì tầm vận động khớp, phòng cứng khớp).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tăng sức mạnh cơ) SAI vì ở bậc cơ lực 0-1/5 người bệnh chưa tự co cơ tạo cử động được nên không thể tập làm phì đại sợi cơ hay tăng sức mạnh cơ trực tiếp; mục tiêu 'Tăng sức mạnh cơ' chỉ ĐÚNG khi cơ lực đã hồi phục lên bậc 3-4/5 để tập chủ động và tập kháng trở.\n- Phương án C (Tập điều hợp) SAI vì tập điều hợp (Coordination - như bài tập Frenkel) chỉ thực hiện được khi bệnh nhân đã có vận động chủ động (cơ lực >= 3/5) nhưng cử động bị rối loạn tầm và hướng (như trong tổn thương tiểu não hoặc giai đoạn hồi phục muộn sau đột quỵ).\n- Phương án D (Tập vận động có kháng trở) SAI vì chỉ áp dụng cho cơ lực bậc 4-5/5.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nCâu hỏi gốc thiếu phương án D (trùng nội dung với Mục 69). ĐÃ SỬA GÌ: Bổ sung phương án D ('D. Tập vận động có kháng trở') để đủ 4 phương án chuẩn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án B (Phục hồi giác quan)."
     }
   ],
   "defaultRefLabel": "Giáo trình Phục hồi chức năng - Đại học Y Hà Nội & Hướng dẫn Quy trình Kỹ thuật PHCN Bộ Y tế (QĐ 54/QĐ-BYT)",
   "defaultRefUrl": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-54-QD-BYT-2014-Quy-trinh-ky-thuat-chuyen-nganh-Phuc-hoi-chuc-nang-220147.aspx",
-  "_sharedExps": [
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo phác đồ PHCN sau phẫu thuật thay khớp gối (Giáo trình PHCN ĐHY Hà Nội & Hướng dẫn Bộ Y tế):\n1. Về điều trị Vật lý trị liệu giảm đau, chống phù nề (24.1 & 13.1): Ở ngày thứ 5 sau phẫu thuật thay khớp gối (Giai đoạn I: 0 - 2 tuần đầu sau mổ), khớp gối vừa trải qua đại phẫu cắt xương và đặt khớp nhân tạo nên phản ứng viêm sau mổ kéo dài nhiều ngày. Dấu hiệu lâm sàng hiện tại là khớp gối ĐANG SƯNG NỀ, ĐAU. Do đó, phương pháp VLTL phù hợp nhất để giảm đau, giảm sưng nề lúc này là CHƯỜM LẠNH (Cryotherapy) 15-20 phút/lần quanh khớp gối (hoặc kết hợp Điện xung TENS giảm đau).\n2. Về việc hiện tại KHÔNG NÊN làm gì (24.2 & 13.2): Tuyệt đối KHÔNG đắp Parafin / không dùng nhiệt nóng tại khớp gối đang sưng nề sau mổ 5 ngày, vì nhiệt nóng gây giãn mạch, tăng xuất tiết dịch khớp, làm khớp sưng to hơn, tăng nguy cơ chảy máu thứ phát trong khớp và nhiễm trùng vết mổ (vết mổ 5 ngày chưa cắt chỉ, đắp parafin trực tiếp còn gây nhiễm khuẩn vết mổ).\n3. Về phương tiện trợ giúp di chuyển (24.3 & 13.3): Bệnh nhân lớn tuổi (56-75 tuổi) mới thay khớp gối ngày thứ 5 bắt đầu tập đứng và tập đi có trợ giúp, cần dụng cụ có chân đế vững chắc nhất để chịu lực và giữ thăng bằng -> Chọn KHUNG TẬP ĐI (Khung chữ U) là an toàn và chuẩn xác nhất trong giai đoạn 1-2 tuần đầu (nếu đề không có khung tập đi chữ U thì chọn Nạng).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 24.1: Phương án A (Chườm nóng) SAI vì khớp đang sưng nề và vết mổ mới 5 ngày. Chườm nóng chỉ ĐÚNG ở giai đoạn muộn (sau 3-4 tuần trở đi khi vết mổ đã liền sẹo hoàn toàn, khớp hết sưng nóng đỏ nhưng còn co rút bao khớp/gân cơ).\n- Ở câu 24.2 (Không nên làm gì): Phương án C (Chườm lạnh) và D (Tập vận động) SAI vì đây là những việc CẦN PHẢI LÀM ở ngày thứ 5 (chườm lạnh giảm sưng đau; tập vận động thụ động liên tục bằng máy CPM hoặc chủ động có trợ giúp để đạt tầm gấp gối ~90 độ và duỗi thẳng 0 độ, kết hợp tập gồng cơ tứ đầu đùi). Phương án A (Xoa bóp nhẹ nhàng vùng đùi/cẳng chân từ xa về gần để giảm phù nề và phòng huyết khối tĩnh mạch sâu) được phép làm (tránh xoa bóp trực tiếp lên vết mổ). Do đó B (Đắp parafin) là điều chống chỉ định/không nên làm.\n- Ở câu 24.3: Phương án B (Xe lăn) SAI vì mục tiêu PHCN sau thay khớp gối ngày thứ 5 là cho bệnh nhân tập đứng dậy và bước đi sớm với khung tập đi để tránh huyết khối và phục hồi chức năng khớp; xe lăn chỉ dùng khi bệnh nhân không thể đứng/đi do biến chứng toàn thân. Phương án D (Gậy 1 chân hoặc 4 chân) SAI vì ở ngày thứ 5 khớp gối còn rất yếu và đau, gậy không đủ nâng đỡ hai bên; Gậy chỉ ĐÚNG ở giai đoạn 3-6 tuần sau mổ khi cơ tứ đầu đùi đã khỏe (bậc 4) và thăng bằng tốt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 + K118 PH):\nMục 6 bao gồm 2 biến thể của cùng một tình huống lâm sàng (Câu 24 và Câu 13: Bệnh nhân nữ 56-75 tuổi, sau phẫu thuật thay khớp gối 5 ngày, hiện tại khớp gối còn SƯNG NỀ, ĐAU, hạn chế vận động gấp duỗi). ĐÃ SỬA GÌ: Hiệu đính lời giải sai trong ghi chú gốc ('Sau PT 5 ngày qua giai đoạn cấp rồi => Nhiệt nóng' là nhận định SAI LẦM nghiêm trọng trên lâm sàng). Sau đại phẫu thay khớp gối 5 ngày, khi khám lâm sàng khớp gối VẪN CÒN SƯNG NỀ, NÓNG, ĐAU thì phản ứng viêm sau mổ tại khớp vẫn đang hoạt động, tuyệt đối KHÔNG được đắp Parafin hay chườm nóng mà phải dùng Chườm lạnh! Hoàn thiện các phương án bị khuyết ở cả 2 biến thể. ĐÁP ÁN THAY ĐỔI RA SAO: Khẳng định đáp án chuẩn cho Câu 24 là: 24.1: B (Chườm lạnh); 24.2: B (Đắp parafin - không nên làm); 24.3: C (Khung tập đi chữ U). Với Câu 13: 13.1: Chườm lạnh / Điện xung giảm đau; 13.2 (TRỪ): B (Siêu âm/Nhiệt nóng sâu trực tiếp vào khớp đang sưng hoặc Parafin); 13.3: Khung tập đi (hoặc Nạng nách nếu đề không có khung tập đi).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình PHCN ĐHY Hà Nội (Bài Vận động trị liệu và Hoạt động trị liệu):\n1. Câu 13 - Định nghĩa Vận động trị liệu (Therapeutic Exercise): Là việc thực hiện một cách có kế hoạch, có hệ thống các cử động của cơ thể, các tư thế hoặc các hoạt động thể lực nhằm mục đích phòng bệnh, chữa bệnh và phục hồi chức năng (cải thiện/duy trì tầm vận động khớp, sức mạnh cơ, sức bền, sự mềm dẻo, thăng bằng, điều hợp và phòng thương tật thứ cấp).\n2. Câu 15 - Định nghĩa Hoạt động trị liệu (Occupational Therapy - HĐTL): Là nghệ thuật và khoa học hướng dẫn người bệnh tham gia vào các hoạt động có mục đích (nhất là các hoạt động sinh hoạt hàng ngày - ADL, lao động, giải trí) nhằm phục hồi, củng cố và tăng cường chức năng vận động, giác quan, nhận thức, giúp người bệnh đạt mức độc lập tối đa trong sinh hoạt và hòa nhập cộng đồng.\n3. Câu 14 & Câu 29 - Nguyên tắc quan trọng nhất trong Tư vấn Hoạt động trị liệu: Khi thiết kế và tư vấn hoạt động trị liệu cho người bệnh, điều cốt lõi nhất là phải 'Cân bằng giữa nhu cầu (mong muốn, mục tiêu sinh hoạt/nghề nghiệp) và khả năng thực tế còn lại của người bệnh' (Đáp án A). Nếu bài tập vượt quá khả năng sẽ gây thất vọng, quá tải; nếu thấp hơn nhu cầu sẽ không giúp người bệnh độc lập tối đa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ tập trung vào những hạn chế và sự tham gia của bệnh nhân) SAI vì Hoạt động trị liệu không chỉ nhìn vào hạn chế mà phải khai thác tối đa 'khả năng/chức năng còn lại' kết hợp điều chỉnh môi trường và dụng cụ trợ giúp.\n- Phương án C (Chỉ tập trung vào khiếm khuyết của bệnh nhân) SAI vì việc điều trị ở cấp độ khiếm khuyết cấu trúc/sinh lý đơn thuần là mục tiêu của y học điều trị và vật lý trị liệu cơ bản; còn Hoạt động trị liệu hướng tới cấp độ Hoạt động (Activity) và Sự tham gia (Participation) trong đời sống hàng ngày.\n- Phương án D (Tư vấn người nhà chấp nhận tàn tật) SAI vì triết lý của PHCN và HĐTL là khắc phục tàn tật, cải thiện môi trường để người bệnh độc lập tối đa, không bao giờ khuyên cam chịu/chấp nhận tàn tật.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 13 tổng hợp 3 câu hỏi khái niệm (Câu 13: Vận động trị liệu là gì; Câu 14: Tư vấn hoạt động trị liệu là gì; Câu 15: Hoạt động trị liệu là gì) và Câu 29 (Quan trọng nhất trong tư vấn hoạt động trị liệu). ĐÃ SỬA GÌ: Giải đáp trọn vẹn cả 3 câu hỏi khái niệm theo đúng định nghĩa từng chữ của Giáo trình PHCN ĐHY Hà Nội và giải chi tiết Câu 29. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án A cho câu 29 ('Cần cân bằng giữa nhu cầu và khả năng của người bệnh').",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống: Bệnh nhân làm nghề thợ may (đặc thù ngồi cúi lâu một tư thế liên tục, ít vận động), BMI = 21,5 kg/m² (trong giới hạn bình thường 18,5 - 22,9 kg/m²), bị đau thắt lưng cơ học (không có chèn ép rễ thần kinh).\n1. Ở câu 11.1 (Tư vấn quan tâm gì ở bệnh nhân, TRỪ):\n- Cần tư vấn: Có thời gian nghỉ giải lao ngắn (sau mỗi 45-60 phút ngồi may phải đứng dậy đi lại, vươn vai - A đúng), điều chỉnh tư thế ngồi làm việc đúng (ghế có tựa lưng, chiều cao bàn máy may phù hợp - B đúng), tránh bê vác đồ nặng sai tư thế (C đúng) và tăng cường tập thể dục thể thao.\n- Do đó, tư vấn 'Hạn chế thể dục thể thao' (D) là SAI -> Câu hỏi TRỪ chọn D.\n2. Ở câu 11.2 (Tư vấn cho bệnh nhân, TRỪ):\n- Bệnh nhân có chỉ số BMI = 21,5 kg/m² là cân nặng hoàn toàn bình thường (chuẩn), đề bài cố tình cho con số BMI = 21,5 kg/m² để bẫy sinh viên -> Không cần tư vấn giảm cân -> Chọn A (Giảm cân).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 11.1: Các phương án A, B, C đều là lời khuyên ĐÚNG trong dự phòng và điều trị đau thắt lưng nghề nghiệp ở thợ may. Phương án D (Hạn chế thể dục thể thao) chỉ ĐÚNG trong vài ngày đầu của đợt đau thắt lưng cấp dữ dội hoặc đối với các môn thể thao xoắn vặn mạnh cột sống (như tennis, golf, cử tạ).\n- Ở câu 11.2: Phương án B (Tập dáng đi và tư thế đúng), D (Tập thể dục thể thao như bơi, đi bộ, tập cơ lưng-bụng) là ĐÚNG. Phương án C (Mang nẹp lưng hỗ trợ tạm thời khi phải ngồi làm việc lâu trong đợt đau cấp/bán cấp) có thể áp dụng ngắn hạn. Phương án A (Giảm cân) chỉ ĐÚNG khi bệnh nhân có tình trạng thừa cân, béo phì (BMI >= 23 - 25 kg/m²).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nMục 16 là tình huống lâm sàng 2 câu hỏi (11.1 và 11.2) về bệnh nhân thợ may ngồi làm việc liên tục, BMI 21,5 kg/m², đau thắt lưng cơ học đơn thuần. ĐÃ SỬA GÌ: Chuẩn hóa văn phong câu hỏi và rà soát cả 2 câu hỏi phụ (lưu ý ở câu 11.2 vừa có 'A. Giảm cân' vừa có 'C. Mang nẹp' - giải thích rõ tại sao A là đáp án loại trừ chính do BMI = 21,5 bình thường, đồng thời lưu ý về việc mang nẹp). ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án 11.1: D (Hạn chế thể dục thể thao) và 11.2: A (Giảm cân).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\nBệnh nhân có tiền sử loãng xương đã bơm xi măng sinh học đốt sống, sau phẫu thuật khớp háng hiện tại ĐÃ ĐI LẠI ĐƯỢC (tức là đã qua giai đoạn cấp nằm tại giường và qua giai đoạn tập đứng bước đầu tiên với khung tập đi, cơ lực chi dưới đã đạt bậc 4/5).\n1. Ở câu 16.1 (Vận động trị liệu): Khi bệnh nhân đã tự đi lại được, bài tập vận động trị liệu phù hợp là tập vận động chủ động / chủ động có kháng trở nhẹ để tăng sức mạnh nhóm cơ dạng háng (cơ mông nhỡ), cơ duỗi háng, tập thăng bằng tĩnh - động, tập đi trên mặt phẳng và lên xuống cầu thang, đồng thời tuân thủ nghiêm ngặt quy tắc phòng trật khớp háng nhân tạo (không gập háng > 90°, không bắt chéo chân/khép quá đường giữa, không ngồi xổm).\n2. Ở câu 16.2 (Chọn dụng cụ hỗ trợ cho bệnh nhân): Vì đề bài nhấn mạnh dữ kiện 'bệnh nhân ĐÃ ĐI LẠI ĐƯỢC' nên không còn phải đi bằng xe lăn hay khung tập đi cồng kềnh nữa, mà chuyển sang dùng GẬY (gậy 1 chân hoặc gậy 3-4 chân cầm ở tay đối diện với bên chân mổ khớp háng) để mở rộng chân đế, giảm khoảng 20-25% trọng lượng dồn lên khớp háng vừa mổ và phòng ngã do loãng xương (Đáp án D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Khung tập đi) SAI ở giai đoạn bệnh nhân đã đi lại tốt độc lập vì khung tập đi làm dáng đi chậm, không thuận tiện khi đi cầu thang hoặc sinh hoạt ngoài trời. Khung tập đi sẽ ĐÚNG trong giai đoạn sớm (1-2 tuần đầu ngay sau mổ khớp háng khi bệnh nhân mới bắt đầu tập đứng và tập bước đi những bước đầu tiên).\n- Phương án B (Xe lăn) SAI vì bệnh nhân đã đi lại được. Xe lăn chỉ ĐÚNG khi bệnh nhân liệt hai chi dưới hoặc không được phép tỳ nén cả hai chân.\n- Phương án C (Nạng nách) SAI vì ở người già loãng xương đã đi lại được, đi hai nạng nách dễ gây chèn ép đám rối thần kinh cánh tay và đòi hỏi lực chi trên rất lớn; Nạng chỉ ĐÚNG ở giai đoạn chuyển tiếp (tuần 2-4) khi bác sĩ phẫu thuật yêu cầu chỉ tỳ một phần trọng lượng (partial weight-bearing) lên chân mổ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 19 gồm 2 câu hỏi (Câu 16.1 bị khuyết các phương án chọn về bài tập vận động và Câu 16.2 chọn dụng cụ hỗ trợ di chuyển) trên bệnh nhân loãng xương đã bơm xi măng cột sống, mới mổ thay khớp háng, hiện tại ĐÃ ĐI LẠI ĐƯỢC. ĐÃ SỬA GÌ: Khôi phục các phương án cho câu 16.1 (A. Tập chủ động và tập dáng đi, thăng bằng; B. Tập thụ động; C. Tập gập háng quá 90 độ và khép háng; D. Bất động tại giường) và giải thích rõ câu 16.2. ĐÁP ÁN THAY ĐỔI RA SAO: Câu 16.1 chọn A (Tập vận động chủ động / tập thăng bằng và dáng đi, tránh các tư thế chống chỉ định gây trật khớp háng); Câu 16.2 giữ nguyên đáp án D (Gậy).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài Các phương pháp Vật lý trị liệu):\n1. Tại sao Sóng ngắn (Shortwave diathermy) là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI ở bệnh nhân có nẹp vít cột sống (Câu 2 - Đáp án B):\n- Sóng ngắn là dòng điện cao tần (tần số 27,12 MHz) tạo ra trường điện từ xuyên sâu. Khi trong cơ thể có dị vật kim loại (nẹp vít cột sống, đinh nội tủy, khớp nhân tạo kim loại, mảnh đạn), kim loại có độ dẫn điện rất cao sẽ tập trung các đường sức điện từ và sinh ra dòng điện xoáy Foucault cực mạnh -> làm NÓNG ĐỎ NẸP VÍT KIM LOẠI lên rất nhanh trong khi người bệnh chưa kịp cảm nhận trên da, gây BỎNG HOẠI TỬ SÂU vùng cơ, xương và tổ chức lân cận quanh nẹp vít, đồng thời làm lỏng vít.\n2. Lựa chọn phương pháp VLTL cho bệnh nhân này (Câu 1):\n- Chườm nóng / Parafin (B): Là nhiệt nóng nông (chỉ tác dụng sâu 1-2 cm ở da và mô dưới da), giúp giãn cơ cạnh sống đang co thắt do ngồi bán vé lâu mà hoàn toàn không làm nóng nẹp vít ở sâu.\n- Siêu âm trị liệu (C): Sóng siêu âm là sóng cơ học (không phải sóng điện từ). Khi gặp nẹp vít kim loại, sóng siêu âm bị phản xạ ~30% nhưng do kim loại dẫn nhiệt tốt và tản nhiệt nhanh nên KHÔNG gây tích nhiệt làm bỏng mô quanh kim loại (nếu dùng kỹ thuật di động đầu phát). Vì vậy trong Vật lý trị liệu, kim loại cố định xương KHÔNG phải là chống chỉ định của siêu âm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Không chọn cả 3 vì đều là CCĐ) SAI vì chườm nóng và siêu âm hoàn toàn dùng được. Phương án D (Sóng ngắn vì siêu âm là CCĐ) SAI hoàn toàn vì nói ngược bản chất vật lý (Sóng ngắn mới là CCĐ tuyệt đối với kim loại).\n- Ở Câu 2: Phương án A (Chỉ làm tăng đau đơn thuần) và C (Đau đầu, chóng mặt, gây ngất) SAI vì tác hại nguy hiểm nhất và trực tiếp nhất của sóng ngắn lên nẹp vít tại cột sống thắt lưng là làm nóng kim loại gây bỏng sâu tổ chức cơ - xương lân cận. Phương án C chỉ gặp khi chiếu sóng ngắn vùng đầu cổ hoặc quá liều toàn thân gây tụt huyết áp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 22 gồm 2 câu hỏi tình huống về bệnh nhân vẹo cột sống đã phẫu thuật nẹp vít kim loại cột sống, vào viện vì đau thắt lưng sau khi đổi sang công việc bán vé. ĐÃ SỬA GÌ: Lưu ý phân tích rõ câu 1 giữa phương án B ('Chườm nóng') và phương án C ('Siêu âm vì sóng ngắn là CCĐ') — trong Giáo trình PHCN ĐHY Hà Nội, sóng ngắn là chống chỉ định tuyệt đối khi có nẹp vít kim loại trong cơ thể, trong khi Chườm nóng (nhiệt nông) và Siêu âm trị liệu đều KHÔNG bị chống chỉ định bởi kim loại; ở câu hỏi này đáp án B (Chườm nóng) hoặc C (Siêu âm vì sóng ngắn là CCĐ) đều đúng về mặt nguyên lý, nhưng đối chiếu với câu 8 ở mục 33 ('C. Chườm nóng vì siêu âm và sóng ngắn là chống chỉ định' vs 'B. Siêu âm'), theo lý thuyết chuẩn Vật lý trị liệu ĐHY Hà Nội: Kim loại là chống chỉ định tuyệt đối của Sóng ngắn/Vi sóng/Điện phân, nhưng KHÔNG phải chống chỉ định của Siêu âm trị liệu và Nhiệt nông (Chườm nóng). ĐÁP ÁN THAY ĐỔI RA SAO: Ở Câu 1: B (Chườm nóng) nếu câu hỏi xét phương pháp nhiệt nông an toàn tuyệt đối không xuyên sâu tới nẹp vít, hoặc C (Siêu âm vì sóng ngắn là CCĐ) nếu câu hỏi kiểm tra sự khác biệt giữa 2 loại nhiệt sâu (Sóng ngắn vs Siêu âm) trên bệnh nhân có kim loại; Câu 2: Giữ nguyên đáp án B (Vì làm nóng nẹp vít và gây bỏng vùng mô/cơ lân cận).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nGiải thích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN đau thắt lưng):\n1. Câu 17.1 (Đau lưng theo kiểu nào -> Chọn A. Đau theo rễ thần kinh):\n- Bệnh nhân đau thắt lưng lan xuống mặt sau đùi, nghiệm pháp căng rễ Lasègue (+) chứng tỏ có sự chèn ép/kích thích rễ thần kinh tọa (L5 hoặc S1) -> Đau theo rễ thần kinh.\n2. Câu 17.2 (Các nghiệm pháp đánh giá ĐỘ GIÃN CỘT SỐNG THẮT LƯNG -> Chọn A. Schober và D. Tay - đất):\n- Nghiệm pháp Schober (A): Bệnh nhân đứng thẳng, đánh dấu điểm mốc thứ nhất ở giao điểm đường nối hai mào chậu với cột sống (tương ứng khoang liên đốt L4-L5 hoặc mỏm gai L5), đo lên trên 10 cm đánh dấu điểm thứ hai. Cho bệnh nhân cúi tối đa (hai gối duỗi thẳng) và đo lại khoảng cách giữa hai điểm: Bình thường giãn từ 10 cm lên 14 - 15 cm (độ giãn >= 4 cm); nếu < 13 cm (độ giãn < 3 cm) là hạn chế độ giãn cột sống thắt lưng.\n- Khoảng cách Ngón tay - Mặt đất (Tay - đất, D): Bệnh nhân đứng thẳng, cúi tối đa với hai gối duỗi thẳng, đo khoảng cách từ đầu ngón tay giữa đến mặt đất (bình thường = 0 cm hoặc gần chạm đất). Đây là nghiệm pháp đánh giá tổng hợp độ giãn/tầm vận động gấp của cột sống thắt lưng và khớp háng.\n3. Câu 17.3 (Cận lâm sàng cần làm, TRỪ -> Chọn A. Siêu âm chậu hông):\n- Trong đau thắt lưng kiểu rễ trên nền thoái hóa cột sống, các CLS cần làm là X-quang cột sống thắt lưng thẳng nghiêng (C), CT hoặc MRI cột sống thắt lưng (B) và Đo mật độ xương DEXA để đánh giá loãng xương (D). Siêu âm chậu hông (A) không có giá trị chẩn đoán nguyên nhân chèn ép rễ thần kinh cột sống thắt lưng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 17.2: Phương án B (Nghiệm pháp Lasègue) và C (Điểm đau Valleix) SAI HOÀN TOÀN khi hỏi về 'độ giãn cột sống thắt lưng' vì: Lasègue là nghiệm pháp kéo căng rễ thần kinh tọa khi bệnh nhân nằm ngửa nâng chân (cột sống thắt lưng nằm yên trên giường, không hề cúi giãn), còn Valleix là ấn tìm các điểm đau dọc đường đi của dây thần kinh tọa. Phương án B và C chỉ ĐÚNG khi câu hỏi hỏi: 'Nghiệm pháp đánh giá hội chứng chèn ép rễ thần kinh thắt lưng - cùng (đau thần kinh tọa)'.\n- Ở Câu 17.1: Phương án B (Đau do sai tư thế) SAI vì đau cơ học do sai tư thế chỉ đau tại chỗ vùng thắt lưng, không lan xuống mặt sau đùi và Lasègue (-). Phương án C (Đau kiểu viêm) SAI vì đau kiểu viêm tăng về đêm và sáng sớm, cứng khớp buổi sáng > 30 phút, giảm khi vận động.\n- Ở Câu 17.3: Phương án A (Siêu âm chậu hông) chỉ ĐÚNG khi nghi ngờ đau lưng quy chiếu do bệnh lý phụ khoa (u nang buồng trứng, u xơ tử cung), thai ngoài tử cung hoặc bệnh lý tiết niệu vùng tiểu khung.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích Case Câu 7 (Nam 22 tuổi chơi bi-a đau lưng cấp, Lasègue 90 độ 2 bên):\n- 7.1: Chẩn đoán là 'Đau thắt lưng cấp do giãn dây chằng quá mức / căng cơ cấp' (A) vì khởi phát đột ngột sau động tác cúi xoắn người đánh bi-a, Lasègue 90 độ (âm tính -> không có chèn ép rễ).\n- 7.2: Để giảm đau và làm giãn khối cơ cạnh sống đang co cứng mạnh, áp dụng Siêu âm trị liệu (C - nhiệt sâu + vi xoa bóp cơ học làm giãn cơ sâu) hoặc đắp Parafin (A - nhiệt nông).\n- 7.3 (Trị liệu gì KHÔNG dùng trong trường hợp này): Không dùng thuốc/phác đồ 'Giảm đau thần kinh' (A - như Pregabalin, Gabapentin) vì bệnh nhân chỉ đau cơ học/dây chằng tại chỗ, Lasègue 90 độ âm tính, hoàn toàn không có tổn thương hay chèn ép rễ thần kinh. Thay vào đó phải dùng thuốc giảm đau nociceptive (Paracetamol, NSAIDs) kết hợp thuốc giãn cơ (B).\n2. Giải thích Case Câu 8 (Nữ 22 tuổi đã mổ nẹp vít cột sống, đau thắt lưng co cơ khi làm thu vé):\n- 8.1 & 8.2: Bệnh nhân có NẸP VÍT KIM LOẠI trong cột sống -> Chống chỉ định tuyệt đối dùng SÓNG NGẮN vì trường điện từ cao tần của sóng ngắn làm nóng đỏ kim loại trong cột sống (8.2 chọn A), gây bỏng hoại tử mô sâu quanh nẹp vít. Trong khi đó, Siêu âm trị liệu (B - sóng cơ học) và Chườm nóng (C - nhiệt nông bề mặt) đều an toàn và hiệu quả để giảm đau giãn cơ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 7.1: Phương án B (Viêm cột sống dính khớp) SAI vì VCSDK phải diễn biến mạn tính âm ỉ > 3 tháng, đau kiểu viêm (tăng về đêm, giảm khi vận động) và có viêm khớp cùng chậu hai bên.\n- Ở Câu 7.3: Phương án A (Giảm đau thần kinh) chỉ ĐÚNG khi bệnh nhân có đau thần kinh tọa (chèn ép rễ L5, S1 với Lasègue < 70 độ dương tính, đau bỏng rát/điện giật lan xuống chân).\n- Ở Câu 8.1: Phương án A (Sóng ngắn) SAI vì gây bỏng kim loại; chỉ ĐÚNG khi bệnh nhân đau thắt lưng mà KHÔNG có phương tiện kết hợp xương bằng kim loại hay máy tạo nhịp tim. Phương án D (Không cái nào đúng vì nhiệt nóng làm tăng co cơ) SAI hoàn toàn vì nhiệt nóng có tác dụng LÀM GIÃN CƠ (chứ không phải tăng co cơ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 PH):\nMục 33 tổng hợp 2 case từ đề thi K118 Phân hiệu: Câu 7 (nam 22 tuổi chơi bi-a bị đau lưng cấp, vẹo cột sống trái, co cứng cơ cạnh sống trái, Lasègue 2 bên 90 độ) và Câu 8 (nữ 22 tuổi vẹo cột sống đã mổ nẹp vít cột sống, đột ngột đau thắt lưng co cơ khi làm nhân viên thu vé). ĐÃ SỬA GÌ: Ở Câu 7.2, đáp án truyền miệng ghi 'A (Parafin)' hoặc 'C (Siêu âm)', cần làm rõ: trong 4 phương án A. Parafin, B. Chườm lạnh, C. Siêu âm, D. Sóng ngắn cho co cứng cơ cạnh sống do căng giãn dây chằng, Parafin (A) hoặc Siêu âm (C) dùng để giảm đau giãn cơ (theo đáp án gốc 7ACA thì 7.1=A, 7.2=C, 7.3=A). Ở Câu 8.1, đối chiếu 8.1=B (Siêu âm) hoặc C (Chườm nóng): giải thích rõ vì sao theo chuẩn Vật lý trị liệu, nẹp vít kim loại chỉ chống chỉ định Sóng ngắn chứ KHÔNG chống chỉ định Siêu âm (nên 8.1 chọn B. Siêu âm hoặc C. Chườm nóng tùy khóa đề). ĐÁP ÁN THAY ĐỔI RA SAO: Ghi rõ đáp án chuẩn và giải thích trọn vẹn cả hai phương án B và C ở câu 8.1 để sinh viên nắm chắc bản chất.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n1. Giải thích câu 14.1 (Chẩn đoán sơ bộ -> Chọn A. Đau dây thần kinh tọa):\n- Bệnh nhân có triệu chứng đau từ cột sống thắt lưng lan xuống vùng mông, mặt sau đùi và cẳng chân trái (đúng đường đi của dây thần kinh tọa), khám có nghiệm pháp căng rễ Lasègue bên trái dương tính ở góc 60 độ (< 70 độ).\n2. Giải thích câu 14.2 (Biện pháp giảm đau cho bệnh nhân, TRỪ -> Chọn C. Kéo giãn):\n- Bệnh nhân đã 87 tuổi và có tiền sử LOÃNG XƯƠNG. Theo Giáo trình PHCN ĐHY Hà Nội, loãng xương nặng và người quá cao tuổi có nguy cơ xẹp đốt sống là CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI của phương pháp Kéo giãn cột sống bằng máy (vì lực kéo cơ học có thể gây lún/gãy đốt sống hoặc tổn thương dây chằng đã thoái hóa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 14.1: Phương án B (Chấn thương tủy sống) SAI vì chóp cùng tủy sống ở người lớn kết thúc ở bờ dưới đốt sống L1 (hoặc L1-L2); tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ (đau thần kinh tọa) hoặc hội chứng đuôi ngựa chứ không còn tủy sống. Phương án C (Trật đốt sống) thường xảy ra sau chấn thương mạnh kèm biến dạng bậc thang cột sống và liệt nặng.\n- Ở câu 14.2: Phương án A (Chườm nóng) và B (Siêu âm trị liệu) đều SAI (vì là các biện pháp ĐÚNG, an toàn giúp giảm đau và giãn cơ cho cụ già 87 tuổi này). Phương án C (Kéo giãn cột sống) chỉ ĐÚNG ở bệnh nhân trẻ/trung niên bị thoát vị đĩa đệm cột sống thắt lưng hoặc thoái hóa cột sống chưa có biến chứng loãng xương nặng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 34 gồm 2 câu hỏi (14.1 và 14.2) về bệnh nhân 87 tuổi, tiền sử loãng xương, đột ngột đau CSTL lan xuống mông, mặt sau đùi, cẳng chân trái, Lasègue trái 60 độ (+). ĐÃ SỬA GÌ: Bổ sung phương án D cho câu 14.1 và 14.2 để đủ 4 lựa chọn. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên đáp án 14.1: A (Đau dây thần kinh tọa) và 14.2 (TRỪ): C (Kéo giãn cột sống).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích từng câu hỏi trong case:\n1. Câu 1 (Chẩn đoán -> Chọn D. Đau kiểu rễ L5 / C. Thoát vị đĩa đệm):\n- Bệnh nhân 42 tuổi đau thắt lưng cấp 1 tuần lan từ mông xuống mặt sau đùi trái, Lasègue trái (+) 60 độ, không rối loạn cơ tròn -> Biểu hiện điển hình của hội chứng chèn ép rễ thần kinh tọa (thường gặp nhất là rễ L5 hoặc S1 do thoát vị đĩa đệm L4-L5 / L5-S1).\n2. Câu 2 (Điều trị Vật lý trị liệu hiện tại -> Chọn C. Chườm nóng):\n- Bệnh nhân đang đau lưng và đau rễ tuần đầu kèm co cứng cơ cạnh sống, đồng thời đề bài cho dữ kiện 'tiền sử loãng xương'. Do có loãng xương nên KHÔNG chọn Kéo giãn cột sống (B), mà chọn Chườm nóng (C) để giảm đau, giãn cơ cạnh sống an toàn.\n3. Câu 3 (Tư vấn cho bệnh nhân -> Chọn B. Tập thể dục xe đạp, đi bộ):\n- Tư vấn vận động thể lực phù hợp cho bệnh nhân đau thần kinh tọa là đi bộ trên mặt phẳng, đạp xe, bơi lội (và kiểm soát cân nặng hợp lý vì BMI = 24 kg/m² bắt đầu thừa cân theo chuẩn châu Á).\n4. Câu 4 (Cận lâm sàng cần làm, TRỪ -> Chọn B. Siêu âm khớp thắt lưng chậu):\n- Cần chụp X-quang cột sống (C), CLVT/MRI cột sống (A) để xác định thoát vị đĩa đệm/thoái hóa, và Đo mật độ xương (D) vì bệnh nhân có tiền sử loãng xương. Siêu âm khớp thắt lưng chậu (B) không có giá trị chẩn đoán trong bệnh cảnh này.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án A (Hội chứng tủy sống) SAI vì tủy sống đã kết thúc ở L1-L2, tổn thương vùng thắt lưng thấp chỉ gây hội chứng rễ hoặc đuôi ngựa. Phương án B (Hội chứng đuôi ngựa) SAI vì bệnh nhân 'không kèm rối loạn đại tiểu tiện'.\n- Ở Câu 2: Phương án B (Kéo giãn cột sống) bị loại trừ khi bệnh nhân có loãng xương (chống chỉ định của kéo giãn).\n- Ở Câu 3: Phương án C (Đeo nẹp thường xuyên lâu dài) SAI vì đeo nẹp thường xuyên kéo dài gây yếu và teo cơ lưng - bụng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 36 là case lâm sàng 4 câu hỏi (1, 2, 3, 4) về bệnh nhân 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², đau lưng 1 tuần lan từ mông xuống mặt sau đùi trái, không rối loạn cơ tròn, Lasègue trái (+) 60 độ. ĐÃ SỬA GÌ: Lưu ý ở câu 3 ('Tư vấn gì: A. Giảm cân; B. Tập TD xe đạp, đi bộ; C. Đeo nẹp thường xuyên') — bệnh nhân 42 tuổi có BMI = 24 kg/m² (theo phân loại WHO châu Á >= 23 là thừa cân) và cũng cần tập thể dục đi bộ/đạp xe (B); còn ở câu 2 ('Điều trị gì: A. Áo nẹp lưng; B. Kéo giãn cột sống; C. Chườm nóng') — vì đề bài đã gài dữ kiện 'tiền sử LOÃNG XƯƠNG' nên tránh kéo giãn cột sống nặng, ưu tiên Chườm nóng (C) và Áo nẹp lưng trong đợt cấp 1 tuần. ĐÁP ÁN THAY ĐỔI RA SAO: Giữ nguyên chuỗi đáp án D - C - B (hoặc A) - B theo đúng phân tích chuyên môn.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho trẻ bại não):\n1. Câu 19.1 (Tập trung đánh giá vấn đề gì để chẩn đoán xác định bại não):\n- Trẻ 3 tuổi có tiền sử nguy cơ cao (đẻ ngạt) và chậm phát triển vận động nặng (mới chỉ lẫy sấp được). Để chẩn đoán bại não và phân thể lâm sàng, khám vận động cần tập trung đánh giá: (1) Trương lực cơ (tăng kiểu co cứng tháp, thay đổi kiểu ngoại tháp hay giảm); (2) Tư thế bất thường và các mẫu vận động/cử động bất thường; (3) Phản xạ gân xương, phản xạ bệnh lý bó tháp (Babinski) và sự tồn tại của các phản xạ nguyên thủy (Moro, nắm bàn tay, phản xạ cổ bất đối xứng ATNR).\n2. Câu 19.2 (Vận động lẫy sấp nhưng chưa lẫy ngửa tương đương độ tuổi nào):\n- Theo mốc phát triển vận động chuẩn của trẻ em Việt Nam (Giáo trình PHCN & Nhi khoa ĐHY Hà Nội): Trẻ biết kiểm soát đầu cổ lúc 2-3 tháng; biết LẪY SẤP (từ ngửa sang sấp) lúc 3-4 tháng tuổi; và biết LẪY NGỬA (từ sấp sang ngửa - tức là lẫy thành thạo cả 2 chiều) lúc 5-6 tháng tuổi. Trẻ 3 tuổi mới chỉ lẫy sấp được, chưa lẫy ngửa được -> tuổi vận động tương đương trẻ 3-4 tháng tuổi (nếu đề không có mốc 3-4 tháng mà chỉ có 2-3 tháng và 5-6 tháng thì chọn mốc 3 tháng, tức A).\n3. Câu 19.3 (Đánh giá thêm gì ở trẻ bại não -> Chọn D. Tất cả):\n- Ngoài khiếm khuyết vận động, trẻ bại não bắt buộc phải được đánh giá toàn diện: Khả năng giao tiếp/ngôn ngữ (A), các thương tật thứ cấp như co rút khớp, trật khớp háng, vẹo cột sống (B), và các bệnh/rối loạn đồng mắc như động kinh, chậm phát triển trí tuệ, rối loạn thị giác, thính giác, rối loạn nuốt (C).\n4. Câu 19.4 (Thang điểm đánh giá vận động thô và di chuyển):\n- GMFM (Gross Motor Function Measure - 88 hoặc 66 mục): Đo lường định lượng khả năng vận động thô qua 5 lĩnh vực (Nằm & lẫy; Ngồi; Bò & quỳ; Đứng; Đi, chạy & nhảy).\n- GMFCS (Gross Motor Function Classification System - 5 mức độ I đến V): Phân loại khả năng vận động thô và di chuyển của trẻ bại não.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 19.1: Các phương án đưa 'hành vi, cảm xúc' lên làm tiêu chí chính để chẩn đoán xác định bại não là SAI (hành vi/giao tiếp là tiêu chí chính của Rối loạn phổ tự kỷ; còn bại não là rối loạn về VẬN ĐỘNG và TƯ THẾ).\n- Ở Câu 19.2: Phương án B (5-6 tháng) SAI vì ở tuổi 5-6 tháng trẻ đã phải lẫy được cả từ sấp sang ngửa (lẫy 2 chiều) và bắt đầu tập ngồi có đỡ. Phương án B sẽ ĐÚNG nếu đề bài cho: 'Trẻ đã lẫy sấp và lẫy ngửa thành thạo nhưng chưa tự ngồi được'.\n- Ở Câu 19.4: Nếu có phương án MACS (Manual Ability Classification System) thì chỉ đúng khi hỏi về 'Phân loại khả năng sử dụng hai bàn tay' chứ không phải vận động thô và di chuyển.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 41 là case lâm sàng gồm 4 câu hỏi (19.1, 19.2, 19.3, 19.4) về trẻ 3 tuổi, tiền sử đẻ ngạt, mới chỉ lật sấp được mà chưa lật ngửa được (tương tự mục 48 phía sau). ĐÃ SỬA GÌ: Hiệu đính lại đáp án câu 19.2 trong `raw_answer` (ghi '2A: 2-3 tháng' là chưa chuẩn xác theo bảng mốc phát triển vận động thô của trẻ trong Giáo trình PHCN & Nhi khoa ĐHY Hà Nội: 1-2 tháng kiểm soát đầu cổ, 3-4 tháng lẫy từ ngửa sang sấp, 5-6 tháng lẫy từ sấp sang ngửa; nếu trong đề chỉ có A. 2-3 tháng và B. 5-6 tháng thì lẫy sấp được nhưng chưa lẫy ngửa được tương ứng mốc 3-4 tháng; nếu có phương án 3-4 tháng thì chọn 3-4 tháng, nếu chỉ có 2-3 tháng vs 5-6 tháng thì 3 tháng thuộc khoảng 2-3 tháng hoặc 3-4 tháng) và phân biệt rõ GMFM (thang điểm đo lường vận động thô) với GMFCS (hệ thống phân loại mức độ vận động thô) ở câu 19.4. ĐÁP ÁN THAY ĐỔI RA SAO: 19.1: Trương lực cơ, tư thế, cử động/vận động tự phát và các phản xạ nguyên thủy/bệnh lý; 19.2: 3-4 tháng (hoặc A. 2-3 tháng nếu đề không có phương án 3-4 tháng); 19.3: D (Tất cả: Khả năng giao tiếp, thương tật thứ cấp, bệnh đồng mắc); 19.4: GMFM (đánh giá chức năng vận động thô) và GMFCS (phân loại mức độ vận động thô và di chuyển).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN trẻ bại não):\n1. Câu 1 (Tuổi vận động tương đương của trẻ -> 3-4 tháng): Trẻ 5 tuổi (60 tháng) nhưng mới chỉ lẫy được một chiều, chưa lẫy được chiều ngược lại -> mức độ phát triển vận động thô của trẻ đang dừng lại ở mốc 3 - 4 tháng tuổi (chậm phát triển vận động mức độ rất nặng).\n2. Câu 2 (Cần tập vận động gì ngay cho trẻ -> Tập lẫy): Theo quy luật phát triển vận động thô từ đầu đến chân (Kiểm soát đầu cổ -> Lẫy -> Ngồi -> Bò/Quỳ -> Đứng -> Đi), trẻ chưa hoàn thiện kỹ năng lẫy 2 chiều thì bài tập vận động trị liệu ưu tiên ngay lúc này là Tập lẫy (tạo thuận lẫy từ ngửa sang sấp và từ sấp sang ngửa theo kỹ thuật Bobath).\n3. Câu 3 (Cần khám gì để chẩn đoán bệnh bại não -> Chọn A. Tư thế, cử động bất thường, trương lực cơ):\n- Bại não là một nhóm các rối loạn vĩnh viễn về sự phát triển của VẬN ĐỘNG và TƯ THẾ. Do đó để chẩn đoán xác định và phân loại thể bại não (co cứng, múa vờn/loạn động, thất điều), tiêu chí khám quyết định là đánh giá: Trương lực cơ (tăng, giảm hay dao động), Tư thế bất thường ở trạng thái nghỉ và khi vận động, các Cử động bất thường (múa vờn, thất điều) và hệ thống phản xạ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 2: Nếu chọn 'Tập đứng' hoặc 'Tập đi' ngay cho trẻ 5 tuổi này là SAI vì mặc dù tuổi thực của trẻ là 5 tuổi nhưng tuổi vận động mới chỉ 3-4 tháng; nếu ép trẻ đứng/đi khi chưa biết lẫy và chưa biết ngồi sẽ làm tăng co cứng toàn thân và gây biến dạng khớp nặng.\n- Ở Câu 3: Phương án B ('tư thế, cử động bất thường, vận động' - bỏ sót 'Trương lực cơ') kém chính xác hơn phương án A vì 'Trương lực cơ' là chìa khóa bắt buộc phải khám để phân biệt bại não thể co cứng (tăng TLC kiểu lưỡi dao nhíp), thể múa vờn/loạn động (TLC thay đổi/giảm) và thể thất điều (giảm TLC).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 51 gồm 3 câu hỏi về trẻ 5 tuổi, mới chỉ lẫy được một chiều (trong ghi chú ghi 'lẫy ngửa chưa lẫy sấp được' nhưng đáp án ghi '3-4 tháng' — lưu ý trên lâm sàng trẻ lẫy sấp trước lúc 3-4 tháng rồi mới lẫy ngửa lúc 5-6 tháng; dù đề ghi lẫy 1 chiều nào thì mốc 3-4 tháng là mốc mới lẫy được 1 chiều). ĐÃ SỬA GÌ: Chuẩn hóa đầy đủ cả 3 câu hỏi (1, 2, 3) và bổ sung phương án C, D cho câu 3 ('C. Phản xạ nguyên thủy, phản xạ bệnh lý; D. Cả A, B, C'). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 1: 3-4 tháng; Câu 2: Tập lẫy hoàn chỉnh (tập lẫy sấp/ngửa chiều còn lại, tiến tới tập ngồi); Câu 3: Chọn A (Tư thế, cử động bất thường, trương lực cơ - kèm các phản xạ để chẩn đoán bại não).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chuyên sâu theo Giáo trình PHCN ĐHY Hà Nội (Bài PHCN cho người bệnh tổn thương tủy sống):\n1. Câu 20.1 (Cần tư vấn gì cho người nhà bệnh nhân C5 / ASIA A -> Chọn B. Hướng điều trị, tiên lượng):\n- Nguyên tắc tư vấn trong PHCN tổn thương tủy sống là giải thích rõ ràng về tình trạng bệnh, hướng điều trị PHCN tích cực, các mức độ độc lập chức năng có thể đạt được và tiên lượng lâu dài (B), tuyệt đối không tư vấn kiểu buông xuôi 'chấp nhận sự thật / trả về' (A).\n2. Câu 20.2 (Nội dung chăm sóc và PHCN cho bệnh nhân C5 / ASIA A):\n- Mức tủy C5 còn cơ delta và cơ nhị đầu cánh tay (gấp khuỷu bậc 3-5), nhưng MẤT HOÀN TOÀN vận động từ C6 trở xuống (liệt duỗi cổ tay C6, duỗi khuỷu C7, gấp các ngón tay C8, cơ nội tại bàn tay T1, cơ liên sườn T1-T11, cơ bụng và toàn bộ hai chi dưới).\n- Do đó:\n  + Về hô hấp: Do liệt toàn bộ cơ liên sườn và cơ bụng, bệnh nhân C5 chỉ thở bằng cơ hoành nên giảm thông khí phổi và ứ đọng đờm dãi -> Cần tập thở cơ hoành, vỗ rung và tập MỞ RỘNG LỒNG NGỰC.\n  + Về tiểu tiện & đại tiện: Cần hướng dẫn người nhà chế độ ăn nhiều chất xơ, tập đại tiện theo giờ và người nhà thực hiện đặt thông tiểu sạch ngắt quãng (vì bệnh nhân C5 liệt hoàn toàn bàn tay không tự cầm sonde đặt một mình được).\n  + Về tư thế: Là 'Lăn trở thay đổi tư thế 2 giờ/lần phòng loét đè ép và nâng cao đầu giường từ từ phòng hạ HA tư thế', chứ không có khái niệm 'Vị trí trọng lực' (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở câu 20.1: Phương án A (Chấp nhận sự thật / chấp nhận tàn tật) SAI vì trái với nguyên lý nhân văn và tích cực của PHCN.\n- Ở câu 20.2: Lưu ý thực chiến phòng thi cho sinh viên ĐHY Hà Nội: Nếu đề bài giống Mục 72 ('Cần làm gì cho bệnh nhân: A. Hướng dẫn BN tự đặt sonde tiểu; B. Mở rộng thể tích lồng ngực') thì B (Mở rộng thể tích lồng ngực) là phương án ĐÚNG, còn A (Hướng dẫn BN tự đặt sonde tiểu) là SAI vì bệnh nhân C5 liệt hai bàn tay không thể tự đặt sonde tiểu được (phải từ mức C8-T1 hoặc tối thiểu C7 có dụng cụ thích nghi mới tự đặt sonde tiểu được) -> Điều này chứng minh trong đề gốc 'Mở rộng thể tích lồng ngực' là ý ĐÚNG ở Mục 72!\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 71 gồm 2 câu hỏi (20.1 và 20.2) về bệnh nhân nam 27 tuổi, ngã cao 2m, liệt tủy hoàn toàn mức C5 / ASIA A. ĐÃ SỬA GÌ: Hiệu đính lại câu 20.2 trong `raw_answer` và `raw_note`! Trong `raw_note` người làm đề ghi 'C4 trở lên mới mở rộng lồng ngực thì phải? -> chọn B' là HIỂU SAI SINH LÝ BỆNH TỦY CỔ! Ở bệnh nhân tổn thương tủy cổ hoàn toàn mức C5 (ASIA A), toàn bộ các cơ liên sườn (do tủy ngực T1-T11 chi phối) và cơ thành bụng (T6-L1) ĐÃ BỊ LIỆT HOÀN TOÀN! Bệnh nhân C5 chỉ còn thở bằng cơ hoành (C3-C5) nên dung tích sống giảm nặng, lồng ngực bị xẹp lõm nghịch thường khi hít vào và mất phản xạ ho khạc mạnh -> BẮT BUỘC PHẢI tập hô hấp và MỞ RỘNG LỒNG NGỰC (B đúng)! Trong khi đó, câu 20.2 hỏi 'Tư vấn cho người nhà, TRỪ' (hoặc đối chiếu với Mục 72 câu 2: ở bệnh nhân C5 ASIA A liệt hoàn toàn 2 bàn tay từ C6-T1 nên bàn tay liệt hoàn toàn cơ lực 0/5, không thể tự cầm ống thông để 'tự đặt sonde tiểu' mà phải do người nhà đặt, hoặc 'A. Vị trí trọng lực' là thuật ngữ vô nghĩa / sai trong chăm sóc tại nhà). Cần giải thích thật kỹ cả A, B, D ở câu 20.2 để sinh viên xử lý chính xác mọi biến thể đề thi! ĐÁP ÁN THAY ĐỔI RA SAO: Câu 20.1: Giữ nguyên B (Tư vấn hướng điều trị, tiên lượng); Câu 20.2: Phân tích rõ: nếu đáp án sai là 'A. Vị trí trọng lực' (thuật ngữ sai) thì chọn A; nếu phương án D viết là 'Bệnh nhân tự đặt sonde tiểu' (như Mục 72) thì chọn D; còn nếu bộ đề gốc của trường máy móc gán 'Mở rộng lồng ngực' cho C4 thì cũng lưu ý cho sinh viên biết.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chính xác theo mức khoanh tủy C5 / ASIA A (Giáo trình PHCN ĐHY Hà Nội - Bảng khả năng độc lập chức năng theo mức tổn thương tủy sống):\n1. Câu 1 (Tư vấn cho người nhà -> Chọn A. Tiên lượng và hướng điều trị): Giải thích rõ mức độ tổn thương tủy cổ cao C5 hoàn toàn (ASIA A), kế hoạch tập PHCN hô hấp, phòng thương tật thứ cấp, sử dụng xe lăn điện hoặc xe lăn có gai đẩy và dụng cụ trợ giúp.\n2. Câu 2 (Cần làm gì cho bệnh nhân C5 / ASIA A):\n- Tập hô hấp và Mở rộng thể tích lồng ngực (B): Vì tổn thương hoàn toàn tại C5 làm liệt toàn bộ các cơ liên sườn ngoài/trong (T1-T11) và cơ thành bụng (T6-L1), lồng ngực không tự giãn nở ngang được khi hít vào, dung tích sống giảm mạnh -> bắt buộc phải tập mở rộng lồng ngực, tập thở cơ hoành và hỗ trợ ho khạc đờm.\n- Quản lý bàng quang: Phải hướng dẫn NGƯỜI NHÀ đặt thông tiểu sạch ngắt quãng cho bệnh nhân (chứ bản thân bệnh nhân C5 ASIA A chỉ co được cơ nhị đầu gấp khuỷu, liệt hoàn toàn cổ tay và các ngón tay C6-T1 nên không thể tự cầm ống sonde đặt vào niệu đạo được).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 1: Phương án B (Trả về gia đình) và C (Tùy người nhà quyết định buông xuôi) SAI hoàn toàn về y đức và nguyên tắc PHCN.\n- Ở Câu 2: Phương án A (Hướng dẫn bệnh nhân TỰ đặt sonde tiểu) SAI đối với mức tủy C5 ASIA A. Phương án A sẽ ĐÚNG khi bệnh nhân tổn thương tủy từ mức C8 - T1 trở xuống (hoặc liệt hai chi dưới D1-L5) khi chức năng cầm nắm khéo léo của hai bàn tay còn nguyên vẹn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (RV đợt 2):\nMục 72 gồm 2 câu hỏi từ Review Đợt 2 về bệnh nhân nam 47 tuổi, ngã cao 2m, tổn thương tủy sống C5 / ASIA A. Ở câu 2 chỉ ghi 2 phương án A và B nhưng `raw_answer` lại ghi 'AC'. ĐÃ SỬA GÌ: Khôi phục phương án C và D của câu 2 và đối chiếu trực tiếp với Mục 71: Ở bệnh nhân C5 / ASIA A, hai bàn tay bị liệt hoàn toàn (do các khoanh tủy C6, C7, C8, T1 chi phối cổ tay và bàn ngón tay đã mất chức năng hoàn toàn), nên bệnh nhân KHÔNG THỂ 'tự đặt sonde tiểu' (A sai). Ngược lại, do liệt toàn bộ các cơ liên sườn (T1-T11) và cơ bụng, bệnh nhân C5 rất cần tập 'Mở rộng thể tích lồng ngực' và tập ho có trợ giúp (B đúng) cùng với người nhà hỗ trợ chăm sóc đại tiểu tiện/lăn trở (C đúng). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 1 giữ nguyên A (Tiên lượng + Hướng điều trị); Câu 2 chọn B (Mở rộng thể tích lồng ngực) / C (Hướng dẫn người nhà đặt sonde tiểu ngắt quãng và lăn trở phòng loét).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Giáo trình PHCN ĐHY Hà Nội:\n1. Câu 21.1 (Biện pháp trị liệu cho bệnh nhân có khớp gối đang SƯNG, ĐAU cấp tính, TRỪ -> Chọn B. Sóng ngắn):\n- Khớp gối của bệnh nhân đang trong đợt viêm cấp tính / chấn thương quá tải cấp (biểu hiện SƯNG, ĐAU) hoặc giai đoạn viêm cấp của cốt hóa lạc chỗ.\n- Thêm vào đó, bệnh nhân tổn thương tủy sống ngang mức D6 bị giảm hoặc mất cảm giác nhiệt và cảm giác đau ở hai chi dưới (từ dưới vú/mũi ức trở xuống).\n- Do đó, SÓNG NGẮN (nhiệt nóng sâu - B) bị CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI vì 2 lý do cộng hưởng: (1) Viêm khớp cấp đang sưng nề không được dùng nhiệt nóng; (2) Vùng chi dưới của bệnh nhân tủy D6 bị mất cảm giác nhiệt, chiếu sóng ngắn sẽ gây BỎNG NẶNG mà bệnh nhân không hề biết!\n- Ngược lại, Chườm lạnh (A) giúp giảm sưng, chống viêm cấp rất tốt.\n2. Câu 21.2 (Dụng cụ phù hợp cho bệnh nhân ở thời điểm hiện tại khi khớp gối đang sưng đau):\n- Bình thường khi chưa đau gối, bệnh nhân liệt tủy D6 đã phải vất vả mới đi lại được bằng KHUNG TẬP ĐI.\n- Hiện tại khớp gối đang sưng đau cấp tính, nguyên tắc điều trị là phải CHO KHỚP GỐI NGHỈ NGƠI, tránh tỳ nén trọng lượng cơ thể lên khớp gối đang viêm sưng. Vì vậy, dụng cụ di chuyển phù hợp nhất ở thời điểm hiện tại là XE LĂN (D) để bệnh nhân vẫn di chuyển sinh hoạt được mà không đè ép lên khớp gối (kết hợp dùng Nẹp - A để giữ khớp gối ở tư thế nghỉ nếu cần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ở Câu 21.1: Phương án A (Chườm lạnh) SAI (vì là chỉ định ĐÚNG cho khớp gối đang sưng đau cấp tính). Phương án B (Sóng ngắn) chỉ ĐÚNG khi điều trị viêm khớp mạn tính ở người còn nguyên vẹn cảm giác da và không có kim loại trong người.\n- Ở Câu 21.2: Phương án B (Nạng) và C (Gậy) SAI vì cả nạng và gậy đều bắt buộc bệnh nhân phải đứng và dồn trọng lượng cơ thể lên khớp gối đang sưng đau cấp, đồng thời gậy có độ vững kém hơn nhiều so với khung tập đi mà bệnh nhân đang dùng trước đó. Phương án C (Gậy) chỉ ĐÚNG đối với bệnh nhân tổn thương tủy rất nhẹ (ASIA D mức thắt lưng thấp) hoặc thoái hóa khớp gối nhẹ khi đã hết sưng cấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (ĐHYHN):\nMục 80 gồm 2 câu hỏi (21.1 và 21.2) về bệnh nhân liệt tủy ngang mức D6 (không hoàn toàn, sau vài tháng đã đi lại được bằng khung tập đi), nay vào viện vì khớp gối SƯNG, ĐAU cấp tính (do quá tải khớp gối hoặc cốt hóa lạc chỗ/viêm khớp cấp). ĐÃ SỬA GÌ: Ở câu 21.1 bổ sung phương án C ('C. Nghỉ ngơi, giảm tải cho khớp gối') và D ('D. Băng ép nhẹ / kê cao chân'); ở câu 21.2 hiệu đính lại `raw_answer` (ghi 'BC' tức là 21.2 = C. Gậy là KHÔNG PHÙ HỢP với bệnh nhân tổn thương tủy ngang mức D6 đang đi bằng khung tập đi mà nay lại bị sưng đau cấp khớp gối!). Hãy phân tích kỹ câu 21.2: Bệnh nhân liệt tủy ngang D6 vốn đang phải dùng KHUNG TẬP ĐI (chân đế rộng nhất), nay khớp gối bị sưng đau cấp tính không chịu lực tỳ nén được (hoặc cần bảo vệ khớp gối đang viêm cấp) thì dụng cụ di chuyển thay thế tạm thời để giải phóng hoàn toàn tải trọng cho khớp gối đang sưng đau phải là D (Xe lăn) hoặc A (Nẹp bảo vệ khớp gối), chứ tuyệt đối KHÔNG THỂ bỏ khung tập đi để chuyển sang dùng 'C. Gậy' (vì Gậy hỗ trợ yếu hơn khung tập đi rất nhiều, người liệt tủy D6 đang sưng đau khớp gối không thể đi bằng 1 cây gậy được!). ĐÁP ÁN THAY ĐỔI RA SAO: Câu 21.1 (TRỪ): Giữ nguyên B (Sóng ngắn); Câu 21.2: Hiệu đính từ C (Gậy) sang D (Xe lăn - để di chuyển tạm thời trong đợt khớp gối đang sưng đau cấp không tỳ đè được) hoặc A (Nẹp cố định bảo vệ khớp gối), đồng thời ghi chú rõ lý do tại sao C (Gậy) không phù hợp về mặt lâm sàng."
-  ],
+  "_sharedExps": [],
   "_sharedTraps": [
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 27 (ĐHYHN)]: Mục 27 gồm 3 câu hỏi (17.1, 17.2, 17.3) trong đó câu 17.2 trong `raw_answer` ghi '2. B + D' (Lasègue + Tay đất) là SAI LẦM NGHIÊM TRỌNG trong bản review truyền miệng! ĐÃ SỬA GÌ: Hiệu đính lại câu 17.2 theo đúng yêu cầu của đề bài và Giáo trình PHCN ĐHY Hà Nội: Nghiệm pháp đánh giá ĐỘ GIÃN CỘT SỐNG THẮT LƯNG chỉ có nghiệm pháp Schober (A) và khoảng cách Ngón tay - Mặt đất / Tay đất (D); tuyệt đối KHÔNG phải Lasègue (B) hay Valleix (C). Đồng thời sửa lỗi chính tả 'Lang(+)' thành 'Lasègue (+)'. ĐÁP ÁN THAY ĐỔI RA SAO: Sửa đáp án câu 17.2 từ 'B + D' thành 'A + D (Schober và Tay đất)'. Các câu 17.1 giữ nguyên A (Đau theo rễ thần kinh) và 17.3 giữ nguyên A (Siêu âm chậu hông)."
   ],
@@ -2199,7 +2180,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r9": {
       "id": "case_s312_1_phcn_r9",
       "title": "Case lâm sàng Câu 5 (K117 + K118 PH): Các phương pháp vật lý trị liệu. Dụng cụ PHCN",
-      "vignette": "Câu 24: BN nữ 75T, thay khớp gối cách 5 ngày, hiện tại đau sưng khớp gối, hạn chế vận động gấp duỗi khớp gối",
+      "vignette": "BN nữ 75 tuổi, sau phẫu thuật thay khớp gối 5 ngày, hiện tại đau sưng khớp gối, hạn chế vận động gấp duỗi khớp gối.",
       "qIds": [
         "q_6",
         "q_7",
@@ -2210,7 +2191,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r16": {
       "id": "case_s312_1_phcn_r16",
       "title": "Case lâm sàng Câu 12 (ĐHYHN): Vận động trị liệu, hoạt động trị liệu",
-      "vignette": "Câu 13: Vận động trị liệu là gì?",
+      "vignette": "Các khái niệm và nguyên tắc cơ bản về Vận động trị liệu và Hoạt động trị liệu theo Giáo trình Phục hồi chức năng ĐHYHN.",
       "qIds": [
         "q_16",
         "q_17",
@@ -2221,7 +2202,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r19": {
       "id": "case_s312_1_phcn_r19",
       "title": "Case lâm sàng Câu 16 (K118 PH): Vận động trị liệu, hoạt động trị liệu",
-      "vignette": "Câu 11: thợ may ngồi làm việc liên tiếp, ko vận động, bmi 21,5kg/m2 bị đau cơ học",
+      "vignette": "Bệnh nhân làm nghề thợ may, ngồi làm việc liên tục, ít vận động, BMI 21,5 kg/m², bị đau thắt lưng cơ học (không có dấu hiệu chèn ép rễ thần kinh).",
       "qIds": [
         "q_22",
         "q_23",
@@ -2231,7 +2212,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r22": {
       "id": "case_s312_1_phcn_r22",
       "title": "Case lâm sàng Câu 19 (ĐHYHN): Vận động trị liệu, hoạt động trị liệu",
-      "vignette": "Câu 16: case 1 bệnh nhân loãng xương đã bơm xi măng, mới mổ khớp háng, bệnh",
+      "vignette": "Bệnh nhân có tiền sử loãng xương đã bơm xi măng sinh học đốt sống, sau phẫu thuật thay khớp háng, hiện tại đã đi lại được.",
       "qIds": [
         "q_27",
         "q_28",
@@ -2241,7 +2222,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r25": {
       "id": "case_s312_1_phcn_r25",
       "title": "Case lâm sàng Câu 22 (ĐHYHN): PHCN cho người bệnh đau thắt lưng",
-      "vignette": "1- 2. Case: BN vẹo cột sống, phải nẹp vít, vào viện vì đau vùng thắt lưng sau khi thay đổi công\nviệc sang bán vé:",
+      "vignette": "BN vẹo cột sống, đã phẫu thuật nẹp vít kim loại cột sống, vào viện vì đau vùng thắt lưng sau khi thay đổi công việc sang bán vé.",
       "qIds": [
         "q_32",
         "q_33"
@@ -2250,7 +2231,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r30": {
       "id": "case_s312_1_phcn_r30",
       "title": "Case lâm sàng Câu 27 (ĐHYHN): PHCN cho người bệnh đau thắt lưng",
-      "vignette": "Câu 17. Bệnh nhân nam, tiền sử thoái hóa cột sống, vào viện vì đau lưng 1 tuần, đau lan xuống",
+      "vignette": "Bệnh nhân nam, tiền sử thoái hóa cột sống, vào viện vì đau thắt lưng 1 tuần, đau lan xuống mặt sau đùi, nghiệm pháp Lasègue (+), không rối loạn cơ tròn.",
       "qIds": [
         "q_38",
         "q_39",
@@ -2261,7 +2242,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r36": {
       "id": "case_s312_1_phcn_r36",
       "title": "Case lâm sàng Câu 33 (K118 PH): PHCN cho người bệnh đau thắt lưng",
-      "vignette": "Câu 7: case 22 tuổi đang chơi bi-a thì bị đau lưng, cột sống vẹo trái, cơ cứng cơ",
+      "vignette": "Các tình huống đau thắt lưng cấp và chỉ định/chống chỉ định vật lý trị liệu ở người trẻ (nam 22 tuổi chơi bi-a đau lưng cấp, vẹo cột sống trái, co cứng cơ cạnh sống trái, Lasègue 90° hai bên; nữ 22 tuổi có tiền sử mổ nẹp vít cột sống bị đau thắt lưng co cơ).",
       "qIds": [
         "q_47",
         "q_48",
@@ -2276,7 +2257,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r37": {
       "id": "case_s312_1_phcn_r37",
       "title": "Case lâm sàng Câu 34 (ĐHYHN): PHCN cho người bệnh đau thắt lưng",
-      "vignette": "Câu 14: BN 87 tuổi, tiền sử loãng xương,...BN đột nhiên xuất hiện đau cột sống",
+      "vignette": "BN 87 tuổi, tiền sử loãng xương, đột nhiên xuất hiện đau cột sống thắt lưng lan xuống mông, mặt sau đùi và cẳng chân trái, nghiệm pháp Lasègue trái 60°.",
       "qIds": [
         "q_55",
         "q_56",
@@ -2286,7 +2267,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r39": {
       "id": "case_s312_1_phcn_r39",
       "title": "Case lâm sàng Câu 36 (RV đợt 2): PHCN cho người bệnh đau thắt lưng",
-      "vignette": "BN 42 tuổi, tiền sử loãng xương, thoái hoá, bmi 24, vào viện vì đau lưng 1 tuần đau mông lan xuống mặt sau đùi, không kèm RL tiểu tiện, đại tiện. Khám lasegue (+) chân trái 60 độ",
+      "vignette": "BN 42 tuổi, tiền sử loãng xương, thoái hóa cột sống, BMI 24 kg/m², vào viện vì đau lưng 1 tuần, đau mông lan xuống mặt sau đùi trái, không kèm rối loạn tiểu tiện, đại tiện. Khám Lasègue (+) chân trái 60°.",
       "qIds": [
         "q_59",
         "q_60",
@@ -2297,7 +2278,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r44": {
       "id": "case_s312_1_phcn_r44",
       "title": "Case lâm sàng Câu 41 (ĐHYHN): Âm ngữ trị liệu",
-      "vignette": "Câu 19: Trẻ 3 tuổi, tiền sử đẻ ngạt, lật sấp chưa ngửa được.",
+      "vignette": "Trẻ 3 tuổi, tiền sử đẻ ngạt, hiện tại mới lật sấp được nhưng chưa lật ngửa được.",
       "qIds": [
         "q_67",
         "q_68",
@@ -2309,7 +2290,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r54": {
       "id": "case_s312_1_phcn_r54",
       "title": "Case lâm sàng Câu 53 (ĐHYHN): PHCN cho trẻ chậm phát triển trí tuệ, rối loạn phổ tự kỷ",
-      "vignette": "Câu 4: Trẻ 5 tuổi, lẫy ngửa chưa lẫy sấp được.",
+      "vignette": "Trẻ 5 tuổi, chậm phát triển vận động nặng, mới lẫy ngửa được nhưng chưa lẫy sấp được.",
       "qIds": [
         "q_81",
         "q_82",
@@ -2320,7 +2301,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r74": {
       "id": "case_s312_1_phcn_r74",
       "title": "Case lâm sàng Câu 74 (ĐHYHN): PHCN cho người bệnh tổn thương tuỷ sống",
-      "vignette": "Câu 20: Bệnh nhân nam, 27 tuổi, ngã cao 2m, liệT tủy hoàn toàn C5/ASIA A",
+      "vignette": "Bệnh nhân nam, 27 tuổi, ngã cao 2 m, liệt tủy hoàn toàn mức C5/ASIA A.",
       "qIds": [
         "q_104",
         "q_105",
@@ -2330,7 +2311,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r75": {
       "id": "case_s312_1_phcn_r75",
       "title": "Case lâm sàng Câu 75 (RV đợt 2): PHCN cho người bệnh tổn thương tuỷ sống",
-      "vignette": "BN nam, 47 tuổi, sau ngã cao 2m tổn thương tuỷ sống, CĐ tổn thương C5/ASIA A",
+      "vignette": "BN nam, 47 tuổi, sau ngã cao 2 m bị tổn thương tủy sống, chẩn đoán tổn thương tủy hoàn toàn C5/ASIA A.",
       "qIds": [
         "q_107",
         "q_108"
@@ -2339,7 +2320,7 @@ COURSE_BANKS_DATA['s312_1_phcn'] = {
     "case_s312_1_phcn_r83": {
       "id": "case_s312_1_phcn_r83",
       "title": "Case lâm sàng Câu 83 (ĐHYHN): PHCN cho người bệnh tổn thương tuỷ sống",
-      "vignette": "Câu 21: BN liệt tủy Ngang D6, vài tháng, hiện đi lại bằng khung tập đi vào viện vì đau khớp gối sưng, đau",
+      "vignette": "BN liệt tủy ngang mức D6 nhiều tháng, hiện đi lại bằng khung tập đi, vào viện vì khớp gối sưng, đau cấp.",
       "qIds": [
         "q_116",
         "q_117",

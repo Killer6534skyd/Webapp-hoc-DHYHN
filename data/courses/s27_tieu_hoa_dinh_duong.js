@@ -1088,11 +1088,11 @@ COURSE_BANKS_DATA['s27_tieu_hoa_dinh_duong'] = {
       "options": [
         "A. Ung thư đại tràng",
         "B. Hội chứng ruột kích thích",
-        "C. Nhiễm ký sinh trùng (lỵ amip do Entamoeba histolytica)",
+        "C. Nhiễm ký sinh trùng",
         "D. Nhiễm virus đường ruột (Rotavirus)"
       ],
       "correct_idx": 2,
-      "ans": "C. Nhiễm ký sinh trùng (lỵ amip do Entamoeba histolytica)",
+      "ans": "C. Nhiễm ký sinh trùng",
       "hint": "Gợi ý: Yếu tố dịch tễ đi đến địa phương khác (lây truyền qua đường ăn uống thực phẩm/nước nhiễm bào nang) kết hợp triệu chứng đau bụng âm ỉ kéo dài 3 tháng và tính chất phân đặc trưng 'nhầy mũi, máu cá' là biểu hiện kinh đ…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nYếu tố dịch tễ đi đến địa phương khác (lây truyền qua đường ăn uống thực phẩm/nước nhiễm bào nang) kết hợp triệu chứng đau bụng âm ỉ kéo dài 3 tháng và tính chất phân đặc trưng 'nhầy mũi, máu cá' là biểu hiện kinh điển của bệnh lỵ amip mạn tính do ký sinh trùng đơn bào Entamoeba histolytica gây ra.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA (ung thư đại tràng) là chẩn đoán phân biệt cực kỳ quan trọng trên lâm sàng ở người lớn tuổi đi ngoài phân nhầy máu kéo dài (kèm gầy sút cân, thiếu máu, thay đổi thói quen đại tiện), nhưng không giải thích trực tiếp yếu tố dịch tễ di chuyển và phân máu cá kinh điển như lỵ amip. B (hội chứng ruột kích thích) là rối loạn cơ năng, KHÔNG gây đi ngoài phân máu. D (Rotavirus) chỉ gây tiêu chảy cấp phân lỏng toàn nước, thường gặp ở trẻ nhỏ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nĐề gốc khuyết phương án D; đã bổ sung phương án D ('Nhiễm virus đường ruột') và làm rõ căn nguyên ký sinh trùng điển hình là lỵ amip (Entamoeba histolytica).",
       "is_trap": false,
@@ -1574,10 +1574,10 @@ COURSE_BANKS_DATA['s27_tieu_hoa_dinh_duong'] = {
         "A. Xơ hóa bắc cầu luôn xuất hiện ngay từ giai đoạn cấp và là dấu hiệu đặc hiệu của thuốc",
         "B. Hoại tử bắc cầu chỉ xảy ra duy nhất trong viêm gan do thuốc",
         "C. Tế bào gan chỉ phì đại đơn thuần, không bao giờ có hoại tử hay ứ mật",
-        "D. Tế bào gan thoái hóa nhiễm mỡ hạt nhỏ (cùng các hình thái hoại tử tế bào gan hoặc ứ mật tùy loại thuốc)"
+        "D. Tế bào gan thoái hóa nhiễm mỡ hạt nhỏ"
       ],
       "correct_idx": 3,
-      "ans": "D. Tế bào gan thoái hóa nhiễm mỡ hạt nhỏ (cùng các hình thái hoại tử tế bào gan hoặc ứ mật tùy loại thuốc)",
+      "ans": "D. Tế bào gan thoái hóa nhiễm mỡ hạt nhỏ",
       "hint": "Gợi ý: Tổn thương giải phẫu bệnh gan do thuốc rất đa dạng tùy cơ chế và loại thuốc, trong đó hình thái đặc trưng thường được nhấn mạnh trong giáo trình Giải phẫu bệnh ĐHYHN là thoái hóa nhiễm mỡ hạt nhỏ (microvesicular ste…",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN):\nTổn thương giải phẫu bệnh gan do thuốc rất đa dạng tùy cơ chế và loại thuốc, trong đó hình thái đặc trưng thường được nhấn mạnh trong giáo trình Giải phẫu bệnh ĐHYHN là thoái hóa nhiễm mỡ hạt nhỏ (microvesicular steatosis — điển hình do tetracyclin, acid valproic, aspirin), hoại tử đông tế bào gan vùng trung tâm tiểu thùy (như paracetamol, halothan) hoặc viêm gan ứ mật (như chlorpromazin, thuốc tránh thai).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN KHÁC & KHI NÀO SẼ ĐÚNG:\nA sai vì xơ hóa bắc cầu (nối khoảng cửa – khoảng cửa hoặc khoảng cửa – tĩnh mạch trung tâm) là đặc điểm của viêm gan mạn tính kéo dài báo hiệu tiến triển thành xơ gan (nếu câu hỏi là về viêm gan mạn thì phát biểu 'xơ hóa bắc cầu báo hiệu xơ gan tiến triển' là đúng). B sai vì hoại tử bắc cầu gặp trong nhiều nguyên nhân viêm gan nặng (virus, tự miễn, thuốc). C sai vì tổn thương do thuốc thường gây hoại tử hoặc ứ mật rõ rệt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU TÀI LIỆU GỐC:\nTrang 14 bị cắt mép phải ở câu 9 ('GPB trong viêm gan do thuốc'). Đã phục dựng hoàn chỉnh câu hỏi và 4 phương án A–D bám sát giáo trình Giải phẫu bệnh ĐHYHN, đồng thời phân biệt rõ ý 'xơ hóa bắc cầu báo hiệu xơ gan tiến triển' (thuộc viêm gan mạn).",
       "is_trap": false,

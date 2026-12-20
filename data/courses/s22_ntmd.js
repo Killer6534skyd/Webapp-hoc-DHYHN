@@ -82,15 +82,15 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Vi sinh Y học",
       "q": "Câu 2 (Phần I). [Câu 2] Trong sơ đồ các giai đoạn nhân lên của virus HIV trong tế bào lympho T-CD4, giai đoạn 1 (tiếp xúc bề mặt tế bào) là giai đoạn gì?",
       "options": [
-        "A. Sự hấp phụ (Attachment / Binding: gp120 gắn đặc hiệu với thụ thể CD4 và đồng thụ thể CCR5/CXCR4)",
+        "A. Sự hấp phụ (Attachment / Binding)",
         "B. Sự xâm nhập và cởi vỏ (Uncoating)",
         "C. Sự sao chép ngược (Reverse Transcription)",
         "D. Sự tích hợp (Integration tạo provirus)"
       ],
       "correct_idx": 0,
-      "ans": "A. Sự hấp phụ (Attachment / Binding: gp120 gắn đặc hiệu với thụ thể CD4 và đồng thụ thể CCR5/CXCR4)",
+      "ans": "A. Sự hấp phụ (Attachment / Binding)",
       "hint": "Gợi ý (Vi sinh Y học): Chu kỳ nhân lên của virus HIV trong tế bào lympho T-CD4 gồm các bước tuần tự:\n• Bước 1 (Hấp phụ): Glycoprotein gp120 trên màng ngoài của HIV gắn đặc hiệu vào phân tử CD4 và đồng...",
-      "_e": 0
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH VI SINH ĐHYHN):\n- Chu trình nhân lên của virus HIV trong tế bào lympho T-CD4 khởi đầu bằng **Giai đoạn 1 — Sự hấp phụ (Attachment / Binding)**: glycoprotein bề mặt **gp120** trên vỏ ngoài của HIV gắn đặc hiệu vào thụ thể **CD4** và đồng thụ thể hóa hướng động (**CCR5** trên đại thực bào/T-CD4 hoặc **CXCR4** trên T-CD4), tạo điều kiện cho gp41 thực hiện hòa màng xâm nhập.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- B (Sự xâm nhập và cởi vỏ): Là giai đoạn tiếp theo sau khi hấp phụ hoàn tất (gp41 hòa màng, đưa lõi capsid chứa ARN vào bào tương).\n- C (Sự sao chép ngược): Diễn ra trong bào tương nhờ enzym Reverse Transcriptase chuyển ARN virus thành ADN sợi đôi.\n- D (Sự tích hợp): Xảy ra trong nhân tế bào chủ nhờ enzym Integrase gắn ADN virus (provirus) vào bộ gen tế bào chủ."
     },
     {
       "id": "q_3",
@@ -102,13 +102,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Sự sao chép ngược ARN thành ADN",
         "B. Sự tích hợp vào nhiễm sắc thể tế bào chủ",
-        "C. Sự lắp ráp (Assembly: tập hợp acid nucleic và protein cấu trúc sát màng tế bào để tạo hạt virion mới)",
+        "C. Sự lắp ráp (Assembly)",
         "D. Sự hấp phụ lên màng tế bào"
       ],
       "correct_idx": 2,
-      "ans": "C. Sự lắp ráp (Assembly: tập hợp acid nucleic và protein cấu trúc sát màng tế bào để tạo hạt virion mới)",
+      "ans": "C. Sự lắp ráp (Assembly)",
       "hint": "Gợi ý (Vi sinh Y học): Chu kỳ nhân lên của virus HIV trong tế bào lympho T-CD4 gồm các bước tuần tự:\n• Bước 1 (Hấp phụ): Glycoprotein gp120 trên màng ngoài của HIV gắn đặc hiệu vào phân tử CD4 và đồng...",
-      "_e": 0
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH VI SINH ĐHYHN):\n- Ở giai đoạn muộn của chu trình nhân lên virus HIV (ngay trước bước nảy chồi giải phóng ra khỏi tế bào chủ), các bản sao ARN bộ gen mới và các chuỗi polyprotein cấu trúc (Gag, Gag-Pol) di chuyển ra sát mặt trong màng sinh chất để tiến hành **Giai đoạn 7 — Sự lắp ráp (Assembly)** thành hạt tiền virion, sau đó nảy chồi lấy màng tế bào chủ làm vỏ ngoài và trưởng thành nhờ enzym Protease.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Sao chép ngược) và B (Tích hợp): Là các giai đoạn sớm diễn ra trước khi phiên mã – tổng hợp protein virus.\n- D (Hấp phụ): Là giai đoạn 1 khởi đầu chu trình xâm nhập."
     },
     {
       "id": "q_4",
@@ -355,13 +355,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
       "q": "Câu 17 (Phần I). [Câu 17] (Tiếp tình huống Mantoux) Kết quả phản ứng Mantoux dương tính sau 72 giờ cho thấy điều gì?",
       "options": [
-        "A. Có đáp ứng miễn dịch chống lao (đã từng tiếp xúc kháng nguyên lao hoặc tiêm vắc-xin BCG)",
+        "A. Có đáp ứng miễn dịch chống lao",
         "B. Chưa từng bị nhiễm lao",
         "C. Chắc chắn đang mắc bệnh lao tiến triển",
         "D. Suy giảm miễn dịch"
       ],
       "correct_idx": 0,
-      "ans": "A. Có đáp ứng miễn dịch chống lao (đã từng tiếp xúc kháng nguyên lao hoặc tiêm vắc-xin BCG)",
+      "ans": "A. Có đáp ứng miễn dịch chống lao",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Phản ứng Mantoux dương tính sau 72 giờ chứng tỏ trong cơ thể bệnh nhân đã có sẵn các tế bào lympho T nhớ đặc hiệu với kháng nguyên trực khuẩn lao (nhờ đã từng tiêm vắc-xin BCG h...",
       "exp": "Phản ứng Mantoux dương tính sau 72 giờ chứng tỏ trong cơ thể bệnh nhân đã có sẵn các tế bào lympho T nhớ đặc hiệu với kháng nguyên trực khuẩn lao (nhờ đã từng tiêm vắc-xin BCG hoặc đã từng phơi nhiễm với vi khuẩn lao trước đó). Nếu một người chưa từng tiếp xúc với kháng nguyên lao bao giờ, một liều kháng nguyên PPD tinh chế không đủ và không thể tạo ra đáp ứng quá mẫn muộn chỉ sau 72 giờ (đáp ứng tiên phát cần ít nhất 7–14 ngày). Lưu ý: Mantoux dương tính chỉ khẳng định đã có miễn dịch/mẫn cảm với kháng nguyên lao, chưa đủ để kết luận chắc chắn bệnh nhân đang mắc bệnh lao hoạt động (cần kết hợp lâm sàng, X-quang phổi và xét nghiệm đờm AFB/GeneXpert).\n\n• Ghi chú hiệu đính:\nĐã chỉnh sửa lại phương án A trong đề gốc từ 'Có đáp ứng miễn dịch với kháng thể lao' thành 'Có đáp ứng miễn dịch chống lao' (vì phản ứng Mantoux đánh giá miễn dịch tế bào chống kháng nguyên lao chứ không phải kháng thể dịch thể). Đáp án sau khi sửa giữ nguyên là A.",
       "stem_id": "case_s22_p1_mantoux"
@@ -584,11 +584,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Escherichia coli",
         "B. Proteus mirabilis",
-        "C. Shigella spp. (hoặc cả Salmonella và Shigella)",
+        "C. Shigella spp.",
         "D. Klebsiella pneumoniae"
       ],
       "correct_idx": 2,
-      "ans": "C. Shigella spp. (hoặc cả Salmonella và Shigella)",
+      "ans": "C. Shigella spp.",
       "hint": "Gợi ý (Vi sinh Y học): Trong họ vi khuẩn đường ruột (Enterobacteriaceae), E.",
       "exp": "Trong họ vi khuẩn đường ruột (Enterobacteriaceae), E. coli, Klebsiella, Proteus là các vi khuẩn cư trú bình thường trong đại tràng của người khỏe mạnh (vi hệ đường ruột). Ngược lại, Shigella (trực khuẩn lỵ) và Salmonella là các tác nhân gây bệnh thực sự từ bên ngoài xâm nhập vào qua đường tiêu hóa, không thuộc hệ vi khuẩn chí bình thường ở người.\n\n• Ghi chú hiệu đính:\nTrong đề gốc liệt kê: A. E. coli, B. Salmonella, C. Shigella sp, D. ... Theo Giáo trình Vi sinh Y học (Bài Họ vi khuẩn đường ruột - Enterobacteriaceae), các vi khuẩn đường ruột được chia làm 2 nhóm: (1) Nhóm luôn gây bệnh (không thuộc vi hệ đường ruột bình thường): Salmonella và Shigella (và Yersinia pestis); (2) Nhóm vi hệ bình thường ở ruột (chỉ gây bệnh cơ hội hoặc khi mang yếu tố độc lực đặc biệt): Escherichia coli, Klebsiella, Enterobacter, Proteus, Citrobacter... Vì vậy trong đề thi thực tế chỉ có 1 trong 2 con (Shigella hoặc Salmonella) nằm cùng 3 vi khuẩn vi hệ, hoặc nếu có cả Salmonella và Shigella thì Shigella hoàn toàn không có ở người lành (trong khi Salmonella có thể có tỷ lệ rất nhỏ người lành mang trùng sau khỏi bệnh). Đã hiệu đính rõ ràng."
     },
@@ -603,12 +603,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Staphylococcus aureus",
         "B. Haemophilus influenzae",
         "C. Neisseria meningitidis",
-        "D. Mycobacterium tuberculosis (hoặc Streptococcus pyogenes / Neisseria gonorrhoeae)"
+        "D. Mycobacterium tuberculosis"
       ],
       "correct_idx": 3,
-      "ans": "D. Mycobacterium tuberculosis (hoặc Streptococcus pyogenes / Neisseria gonorrhoeae)",
+      "ans": "D. Mycobacterium tuberculosis",
       "hint": "Gợi ý (Vi sinh Y học): Theo Giáo trình Vi sinh Y học:\n• Staphylococcus aureus (tụ cầu vàng), Haemophilus influenzae và Neisseria meningitidis (não mô cầu) đều có thể tồn tại ở niêm mạc mũi họng (tỵ hầ...",
-      "exp": "Theo Giáo trình Vi sinh Y học:\n• Staphylococcus aureus (tụ cầu vàng), Haemophilus influenzae và Neisseria meningitidis (não mô cầu) đều có thể tồn tại ở niêm mạc mũi họng (tỵ hầu) của người khỏe mạnh như những thành phần của vi hệ đường hô hấp trên (người lành mang trùng) và chỉ gây bệnh khi hàng rào bảo vệ suy giảm hoặc gặp chủng có độc lực cao.\n• Ngược lại, các vi khuẩn như Mycobacterium tuberculosis (trực khuẩn lao), Bordetella pertussis (ho gà) không bao giờ là thành phần của vi hệ bình thường; sự hiện diện của chúng luôn đồng nghĩa với tình trạng nhiễm trùng/gây bệnh.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết phương án D ('D. ...') trong khi cả 3 vi khuẩn A (S. aureus), B (H. influenzae) và C (N. meningitidis) đều có thể cư trú như vi hệ bình thường (người lành mang trùng) ở vùng tỵ hầu / mũi họng của người khỏe mạnh! Cụ thể: S. aureus cư trú ở tiền đình mũi của ~30% người lành; H. influenzae (không vỏ) cư trú ở họng của 40-80% trẻ em/người lớn; N. meningitidis cư trú ở tỵ hầu của 5-15% người lành. Do đó, phương án đúng của câu hỏi này trong đề thi chính là phương án D bị khuyết trong bản nhớ của sinh viên (thường là Mycobacterium tuberculosis - trực khuẩn lao, hoặc Corynebacterium diphtheriae, hoặc Bordetella pertussis). Đã bổ sung và giải thích tường tận."
+      "exp": "Theo Giáo trình Vi sinh Y học:\n• Staphylococcus aureus (tụ cầu vàng), Haemophilus influenzae và Neisseria meningitidis (não mô cầu) đều có thể tồn tại ở niêm mạc mũi họng (tỵ hầu) của người khỏe mạnh như những thành phần của vi hệ đường hô hấp trên (người lành mang trùng) và chỉ gây bệnh khi hàng rào bảo vệ suy giảm hoặc gặp chủng có độc lực cao.\n• Ngược lại, các vi khuẩn như Mycobacterium tuberculosis (trực khuẩn lao), Bordetella pertussis (ho gà) không bao giờ là thành phần của vi hệ bình thường; sự hiện diện của chúng luôn đồng nghĩa với tình trạng nhiễm trùng/gây bệnh.\n\n• Ghi chú hiệu đính:\nĐề gốc bị khuyết phương án D ('D. ...') trong khi cả 3 vi khuẩn A (S. aureus), B (H. influenzae) và C (N. meningitidis) đều có thể cư trú như vi hệ bình thường (người lành mang trùng) ở vùng tỵ hầu / mũi họng của người khỏe mạnh! Cụ thể: S. aureus cư trú ở tiền đình mũi của ~30% người lành; H. influenzae (không vỏ) cư trú ở họng của 40-80% trẻ em/người lớn; N. meningitidis cư trú ở tỵ hầu của 5-15% người lành. Do đó, phương án đúng của câu hỏi này trong đề thi chính là phương án D bị khuyết trong bản nhớ của sinh viên (thường là Mycobacterium tuberculosis - trực khuẩn lao, hoặc Corynebacterium diphtheriae, hoặc Bordetella pertussis). Đã bổ sung và giải thích tường tận.\n(Lưu ý: Ngoài Mycobacterium tuberculosis, Streptococcus pyogenes và Neisseria gonorrhoeae cũng không phải vi khuẩn chí bình thường.)"
     },
     {
       "id": "q_31",
@@ -672,13 +672,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 34 (Phần I). [Câu 34] Giun móc Ancylostoma duodenale trưởng thành có tuổi thọ tồn tại trong cơ thể người khoảng bao lâu?",
       "options": [
-        "A. Khoảng 4 - 6 năm (5 - 6 năm; tối đa 10 - 15 năm với giun mỏ N. americanus)",
+        "A. Khoảng 4 - 6 năm",
         "B. Chỉ khoảng 1 - 2 tháng như giun kim",
         "C. Chỉ khoảng 1 năm như giun đũa",
         "D. Sống vĩnh viễn suốt đời vật chủ trên 40 năm"
       ],
       "correct_idx": 0,
-      "ans": "A. Khoảng 4 - 6 năm (5 - 6 năm; tối đa 10 - 15 năm với giun mỏ N. americanus)",
+      "ans": "A. Khoảng 4 - 6 năm",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Theo Giáo trình Ký sinh trùng Y học:\n• Giun tóc (Trichuris trichiura) có tuổi thọ trung bình từ 5 – 6 năm.",
       "exp": "Theo Giáo trình Ký sinh trùng Y học:\n• Giun tóc (Trichuris trichiura) có tuổi thọ trung bình từ 5 – 6 năm.\n• Giun móc (Ancylostoma duodenale) có tuổi thọ trung bình khoảng 4 – 5 năm (hoặc 5 – 8 năm tùy tài liệu), trong khi giun mỏ (Necator americanus) có thể sống lâu hơn (từ 10 – 15 năm).\n\n• Ghi chú hiệu đính:\nĐã làm rõ tên khoa học 'Giun móc A.' là Ancylostoma duodenale (cũng cần lưu ý trong đề gốc Câu 34 này có thể sinh viên gõ nhầm từ 'Giun tóc' sang 'Giun móc', vì ở File 6 Câu 77 câu hỏi y hệt có đáp án 'Từ 5 - 6 năm' cho Giun tóc Trichuris trichiura, trong khi giáo trình ĐHYHN ghi tuổi thọ của Ancylostoma duodenale là khoảng 4 - 5 năm hoặc 5 - 8 năm). Đáp án 5 - 6 năm vẫn được giữ nguyên và giải thích rõ cả hai loài."
     },
@@ -708,13 +708,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 36 (Phần I). [Câu 36] Để chẩn đoán xác định và đánh giá cường độ nhiễm giun đũa (Ascaris lumbricoides) tại cộng đồng, người ta thường dùng kỹ thuật xét nghiệm phân nào?",
       "options": [
-        "A. Kỹ thuật xét nghiệm phân Kato (hoặc Kato-Katz)",
+        "A. Kỹ thuật xét nghiệm phân Kato",
         "B. Kỹ thuật giấy bóng kính dính hậu môn (Phương pháp Graham)",
         "C. Kỹ thuật cấy phân trên giấy thấm (Harada-Mori)",
         "D. Kỹ thuật soi máu ngoại vi ban đêm"
       ],
       "correct_idx": 0,
-      "ans": "A. Kỹ thuật xét nghiệm phân Kato (hoặc Kato-Katz)",
+      "ans": "A. Kỹ thuật xét nghiệm phân Kato",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Giun đũa cái đẻ số lượng trứng rất lớn tại ruột non (khoảng 200.",
       "exp": "Giun đũa cái đẻ số lượng trứng rất lớn tại ruột non (khoảng 200.000 trứng/con cái/ngày) và trứng được thải ra ngoài theo phân. Do đó, xét nghiệm phân trực tiếp hoặc dùng kỹ thuật tập trung trứng trên tiêu bản phân dày có tẩm glycerin - xanh malachit (phương pháp Kato và Kato-Katz) là phương pháp chuẩn xác, nhạy và kinh tế nhất để tìm trứng giun đũa cũng như đếm số lượng trứng trong 1 gam phân.\n\n• Ghi chú hiệu đính:\nCâu hỏi rõ ràng, chuẩn xác. Đáp án giữ nguyên: Kỹ thuật xét nghiệm phân Kato (hoặc Kato-Katz)."
     },
@@ -744,13 +744,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 38 (Phần I). [Câu 38] Để phòng nhiễm Toxoplasma gondii (đặc biệt ở phụ nữ mang thai), cần hạn chế tiếp xúc với phân của loài động vật nuôi nào?",
       "options": [
-        "A. Mèo (và các động vật thuộc họ Mèo - vật chủ chính thải nang trứng oocyst theo phân)",
+        "A. Mèo (và các động vật thuộc họ Mèo)",
         "B. Chó nhà",
         "C. Gia cầm (gà, vịt)",
         "D. Trâu, bò"
       ],
       "correct_idx": 0,
-      "ans": "A. Mèo (và các động vật thuộc họ Mèo - vật chủ chính thải nang trứng oocyst theo phân)",
+      "ans": "A. Mèo (và các động vật thuộc họ Mèo)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Trong chu kỳ phát triển của đơn bào Toxoplasma gondii, chỉ có mèo (và các loài thuộc họ Mèo) là vật chủ chính (vật chủ vĩnh viễn), nơi ký sinh trùng thực hiện chu kỳ sinh sản hữ...",
       "exp": "Trong chu kỳ phát triển của đơn bào Toxoplasma gondii, chỉ có mèo (và các loài thuộc họ Mèo) là vật chủ chính (vật chủ vĩnh viễn), nơi ký sinh trùng thực hiện chu kỳ sinh sản hữu tính tại biểu mô ruột và thải nang trứng (oocyst) ra ngoại cảnh theo phân mèo. Phụ nữ mang thai nếu ăn uống phải thực phẩm/nước nhiễm nang trứng từ phân mèo (hoặc ăn thịt nấu chưa chín chứa nang giả) sẽ có nguy cơ truyền Toxoplasma qua nhau thai gây sẩy thai, thai chết lưu hoặc dị tật bẩm sinh nặng nề (não úng thủy, vôi hóa não, viêm võng mạc).\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác. Đáp án giữ nguyên: Mèo."
     },
@@ -780,13 +780,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 40 (Phần I). [Câu 40] Thuốc lựa chọn hàng đầu để điều trị nhiễm đơn bào Giardia lamblia (Lamblia intestinalis) là gì?",
       "options": [
-        "A. Metronidazole (hoặc Tinidazole - nhóm dẫn xuất 5-nitroimidazol)",
+        "A. Metronidazole",
         "B. Mebendazole",
         "C. Praziquantel",
         "D. Piperazine"
       ],
       "correct_idx": 0,
-      "ans": "A. Metronidazole (hoặc Tinidazole - nhóm dẫn xuất 5-nitroimidazol)",
+      "ans": "A. Metronidazole",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Giardia lamblia là trùng roi ký sinh ở tá tràng và đầu ruột non gây tiêu chảy kéo dài, kém hấp thu.",
       "exp": "Giardia lamblia là trùng roi ký sinh ở tá tràng và đầu ruột non gây tiêu chảy kéo dài, kém hấp thu. Thuốc điều trị đặc hiệu hàng đầu là các dẫn xuất 5-nitroimidazol như Metronidazole (dùng 5–7 ngày) hoặc Tinidazole (liều duy nhất), cơ chế là nhóm nitro bị khử bởi protein vận chuyển điện tử ferredoxin của đơn bào tạo ra các gốc tự do gây đứt gãy cấu trúc xoắn ADN của ký sinh trùng.\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác. Đáp án giữ nguyên: Metronidazole (hoặc Tinidazole)."
     },
@@ -816,13 +816,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 42 (Phần I). [Câu 42] Đơn bào Giardia lamblia di chuyển bằng cơ quan vận động nào?",
       "options": [
-        "A. Roi (Flagella - thuộc lớp Trùng roi, thể hoạt động có 4 đôi roi)",
+        "A. Roi (Flagella)",
         "B. Chân giả (Pseudopodia)",
         "C. Lông tơ quanh thân (Cilia)",
         "D. Không có cơ quan vận động"
       ],
       "correct_idx": 0,
-      "ans": "A. Roi (Flagella - thuộc lớp Trùng roi, thể hoạt động có 4 đôi roi)",
+      "ans": "A. Roi (Flagella)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Giardia lamblia (tên khác: Giardia intestinalis / Lamblia intestinalis) thuộc lớp Trùng roi (Flagellata).",
       "exp": "Giardia lamblia (tên khác: Giardia intestinalis / Lamblia intestinalis) thuộc lớp Trùng roi (Flagellata). Thể hoạt động (trophozoite) có hình giống quả lê bổ dọc hoặc hình con diều, đối xứng hai bên, có 2 nhân và 8 roi (4 đôi roi: trước, bên, bụng và đuôi) giúp đơn bào chuyển động xoắn vặn rất nhanh trong dịch tá tràng.\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác. Đáp án giữ nguyên: Roi (Trùng roi)."
     },
@@ -834,13 +834,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 43 (Phần I). [Câu 43] Bệnh phẩm thông dụng nhất để phát hiện nhiễm Entamoeba histolytica tại ruột là gì?",
       "options": [
-        "A. Xét nghiệm phân (soi tươi tìm thể hoạt động ăn hồng cầu ở chỗ nhầy máu hoặc tìm bào nang 4 nhân)",
+        "A. Xét nghiệm phân",
         "B. Xét nghiệm nước tiểu giữa dòng",
         "C. Dán băng dính trong ở rìa hậu môn (Graham)",
         "D. Kéo lam máu ngoại vi nhuộm Giemsa"
       ],
       "correct_idx": 0,
-      "ans": "A. Xét nghiệm phân (soi tươi tìm thể hoạt động ăn hồng cầu ở chỗ nhầy máu hoặc tìm bào nang 4 nhân)",
+      "ans": "A. Xét nghiệm phân",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Để chẩn đoán lỵ amip cấp do Entamoeba histolytica, người ta lấy bệnh phẩm phân tại chỗ có nhầy máu và soi tươi ngay khi phân còn ấm (trong vòng 2 giờ) để tìm thể hoạt động lớn ă...",
       "exp": "Để chẩn đoán lỵ amip cấp do Entamoeba histolytica, người ta lấy bệnh phẩm phân tại chỗ có nhầy máu và soi tươi ngay khi phân còn ấm (trong vòng 2 giờ) để tìm thể hoạt động lớn ăn hồng cầu (thể Magna) di chuyển bằng chân giả. Đối với người lành mang trùng hoặc thể mạn tính, xét nghiệm phân tìm thấy thể bào nang (kén) 4 nhân.\n\n• Ghi chú hiệu đính:\nĐã sửa lỗi chính tả 'E.histolyrica' thành 'Entamoeba histolytica'. Đáp án giữ nguyên: Xét nghiệm phân."
     },
@@ -962,13 +962,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 50 (Phần I). [Câu 50] Thuốc kháng virus đặc hiệu dùng điều trị cúm A (bao gồm cúm A/H1N1, A/H5N1) và cúm B hiện nay là?",
       "options": [
-        "A. Oseltamivir (hoặc Zanamivir - nhóm ức chế enzym Neuraminidase)",
+        "A. Oseltamivir",
         "B. Acyclovir",
         "C. Tenofovir",
         "D. Lamivudin"
       ],
       "correct_idx": 0,
-      "ans": "A. Oseltamivir (hoặc Zanamivir - nhóm ức chế enzym Neuraminidase)",
+      "ans": "A. Oseltamivir",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Oseltamivir là thuốc ức chế chọn lọc enzym Neuraminidase (NA) trên bề mặt virus cúm A và cúm B.",
       "exp": "Oseltamivir là thuốc ức chế chọn lọc enzym Neuraminidase (NA) trên bề mặt virus cúm A và cúm B. Enzym Neuraminidase giúp virus mới hình thành cắt đứt liên kết với acid sialic trên màng tế bào chủ để thoát ra ngoài và lây nhiễm sang tế bào khác. Do các chủng cúm A/H1N1 và A/H5N1 hiện nay đã kháng cao với nhóm ức chế kênh M2 (Amantadin, Rimantadin), nên Oseltamivir là thuốc lựa chọn hàng đầu để điều trị cúm A/H1N1.\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác. Đáp án giữ nguyên: Oseltamivir (Tamiflu)."
     },
@@ -1016,13 +1016,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 53 (Phần I). [Câu 53] Nhóm kháng sinh nào sau đây có tác dụng hậu kháng sinh (PAE - Post-Antibiotic Effect) NGẮN hoặc không đáng kể (đặc biệt trên trực khuẩn Gram âm)?",
       "options": [
-        "A. Nhóm Beta-lactam (Penicillin, Cephalosporin - trừ Carbapenem trên trực khuẩn mủ xanh)",
+        "A. Nhóm Beta-lactam (Penicillin, Cephalosporin)",
         "B. Nhóm Aminoglycosid (Gentamicin, Amikacin)",
         "C. Nhóm Fluoroquinolon (Ciprofloxacin, Levofloxacin)",
         "D. Nhóm Macrolid (Azithromycin)"
       ],
       "correct_idx": 0,
-      "ans": "A. Nhóm Beta-lactam (Penicillin, Cephalosporin - trừ Carbapenem trên trực khuẩn mủ xanh)",
+      "ans": "A. Nhóm Beta-lactam (Penicillin, Cephalosporin)",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Tác dụng hậu kháng sinh (PAE - Post-Antibiotic Effect) là khả năng tiếp tục ức chế sự phát triển của vi khuẩn sau khi nồng độ kháng sinh tại ổ nhiễm trùng đã giảm xuống thấp hơn...",
       "exp": "Tác dụng hậu kháng sinh (PAE - Post-Antibiotic Effect) là khả năng tiếp tục ức chế sự phát triển của vi khuẩn sau khi nồng độ kháng sinh tại ổ nhiễm trùng đã giảm xuống thấp hơn nồng độ ức chế tối thiểu (MIC).\n• Kháng sinh có PAE ngắn (hoặc hầu như không có PAE đối với vi khuẩn Gram âm): Nhóm Beta-lactam (Penicillin, Cephalosporin, Monobactam) và Glycopeptid (Vancomycin). Đây là các kháng sinh phụ thuộc thời gian (Time-dependent, thông số PK/PD quyết định là T > MIC), cần dùng nhiều lần trong ngày hoặc truyền tĩnh mạch kéo dài để duy trì nồng độ thuốc luôn trên MIC.\n\n• Ghi chú hiệu đính:\nCâu 53 và 54 trong đề gốc bị bỏ trống phương án ('-> Tự đọc rồi tìm hiểu nhóm KS mô có PAE dài ngắn nha'). Đã bổ sung hoàn chỉnh bộ phương án chuẩn theo Giáo trình Dược lý học (Bài Đại cương kháng sinh - thông số PK/PD). Đáp án đúng cho Câu 53 (PAE ngắn) là A. Nhóm Beta-lactam."
     },
@@ -1052,13 +1052,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 55 (Phần I). [Câu 55] Thuốc kháng sinh nào sau đây thường gây độc tính trên thận, TRỪ:",
       "options": [
-        "A. Tetracyclin (đặc biệt thuốc quá hạn hoặc tích lũy ở người suy thận - ngoại trừ Doxycyclin)",
+        "A. Tetracyclin",
         "B. Vancomycin",
         "C. Aminoglycosid (Gentamicin, Amikacin)",
-        "D. Macrolid (Erythromycin, Azithromycin) hoặc Clindamycin / Ceftriaxon / Doxycyclin"
+        "D. Nhóm Macrolid (Erythromycin, Azithromycin)"
       ],
       "correct_idx": 3,
-      "ans": "D. Macrolid (Erythromycin, Azithromycin) hoặc Clindamycin / Ceftriaxon / Doxycyclin",
+      "ans": "D. Nhóm Macrolid (Erythromycin, Azithromycin)",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): • Các kháng sinh gây độc thận điển hình (Nephrotoxicity): Nhóm Aminoglycosid (gây hoại tử ống thận cấp), Vancomycin (đặc biệt khi phối hợp với Aminoglycosid), Amphotericin B, Po...",
       "exp": "• Các kháng sinh gây độc thận điển hình (Nephrotoxicity): Nhóm Aminoglycosid (gây hoại tử ống thận cấp), Vancomycin (đặc biệt khi phối hợp với Aminoglycosid), Amphotericin B, Polymyxin/Colistin, Sulfonamid (kết tinh ở ống thận), và các Tetracyclin thế hệ cũ (gây hội chứng Fanconi ở ống thận nếu thuốc quá hạn hoặc làm nặng thêm suy thận).\n• Các kháng sinh KHÔNG gây độc thận (thải trừ chủ yếu qua mật/phân, không cần chỉnh liều ở bệnh nhân suy thận): Doxycyclin, nhóm Macrolid (Erythromycin, Azithromycin), Lincosamid (Clindamycin), Rifampicin.\n\n• Ghi chú hiệu đính:\nTrong đề gốc, sinh viên ghi nhớ: 'A. Tetracyclin (kh phải đáp án ni), B. Vancomycin (kh phải đáp án ni), C. ...'. Điều này hoàn toàn hợp lý vì câu hỏi là 'Thuốc nào gây độc tính ở thận, TRỪ?', mà cả Tetracyclin (thế hệ 1) và Vancomycin (cùng Aminoglycosid) ĐỀU gây độc cho thận, nên chúng không phải là đáp án cần chọn cho câu hỏi TRỪ! Đáp án cần chọn (thuốc KHÔNG gây độc thận, an toàn cho người suy thận) là các kháng sinh thải trừ chủ yếu qua gan/mật như Doxycyclin, nhóm Macrolid (Erythromycin, Azithromycin), Clindamycin hoặc Chloramphenicol."
     },
@@ -1071,7 +1071,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 56 (Phần I). [Câu 56] Tác dụng không mong muốn của Glucocorticoid khi dùng kéo dài bao gồm các biểu hiện sau, TRỪ:",
       "options": [
         "A. Loãng xương (thưa xương)",
-        "B. Phù (do giữ muối và nước)",
+        "B. Phù",
         "C. Tăng huyết áp",
         "D. Hạ đường huyết"
       ],
@@ -1128,11 +1128,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Bàn tay không có trang sức",
         "B. Bàn tay không có vết xước",
-        "C. Bàn tay khô và không có vết bẩn (hoặc dịch tiết/máu) nhìn thấy được bằng mắt thường",
+        "C. Bàn tay khô và không có vết bẩn nhìn thấy được bằng mắt thường",
         "D. Bàn tay vừa mới tháo găng có bột"
       ],
       "correct_idx": 2,
-      "ans": "C. Bàn tay khô và không có vết bẩn (hoặc dịch tiết/máu) nhìn thấy được bằng mắt thường",
+      "ans": "C. Bàn tay khô và không có vết bẩn nhìn thấy được bằng mắt thường",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Theo Hướng dẫn vệ sinh tay của WHO và Bộ Y tế, chà tay bằng dung dịch chứa cồn là phương pháp tiêu chuẩn trong chăm sóc y tế, NHƯNG cồn sẽ bị giảm tác dụng nhanh chóng và không ...",
       "exp": "Theo Hướng dẫn vệ sinh tay của WHO và Bộ Y tế, chà tay bằng dung dịch chứa cồn là phương pháp tiêu chuẩn trong chăm sóc y tế, NHƯNG cồn sẽ bị giảm tác dụng nhanh chóng và không thể loại bỏ được các chất hữu cơ bẩn trên da. Do đó, dung dịch sát khuẩn tay nhanh chứa cồn chỉ được sử dụng khi bàn tay khô và KHÔNG có vết bẩn nhìn thấy được bằng mắt thường (hoặc không dính máu, dịch cơ thể). Nếu tay có vết bẩn nhìn thấy được hoặc sau khi chăm sóc bệnh nhân nhiễm tác nhân tạo nha bào (như C. difficile), bắt buộc phải rửa tay bằng xà phòng và nước sạch.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D thay cho '...'. Đáp án giữ nguyên là C."
     },
@@ -1182,13 +1182,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 62 (Phần I). [Câu 62] Chỉ định chính của thuốc Pyrantel pamoat trên lâm sàng là gì?",
       "options": [
-        "A. Dùng điều trị (hoặc thay thế dẫn xuất Benzimidazol) trong nhiễm giun đũa, giun kim và giun móc/mỏ",
+        "A. Dùng điều trị nhiễm giun đũa, giun kim và giun móc/mỏ",
         "B. Dùng đặc hiệu để điều trị sán lá gan lớn và sán dây lợn",
         "C. Dùng điều trị lỵ amip và trùng roi âm đạo",
         "D. Dùng điều trị sốt rét kháng thuốc"
       ],
       "correct_idx": 0,
-      "ans": "A. Dùng điều trị (hoặc thay thế dẫn xuất Benzimidazol) trong nhiễm giun đũa, giun kim và giun móc/mỏ",
+      "ans": "A. Dùng điều trị nhiễm giun đũa, giun kim và giun móc/mỏ",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Pyrantel pamoat ít hấp thu qua đường tiêu hóa (~85% thải nguyên dạng qua phân) nên tác dụng chọn lọc trên các loại giun tròn sống trong lòng ruột như giun đũa (Ascaris lumbricoi...",
       "exp": "Pyrantel pamoat ít hấp thu qua đường tiêu hóa (~85% thải nguyên dạng qua phân) nên tác dụng chọn lọc trên các loại giun tròn sống trong lòng ruột như giun đũa (Ascaris lumbricoides), giun kim (Enterobius vermicularis) và giun móc (Ancylostoma duodenale). Lưu ý: Pyrantel pamoat KHÔNG có tác dụng trên giun tóc (Trichuris trichiura) và tuyệt đối không phối hợp đồng thời với Piperazin vì hai thuốc có cơ chế đối kháng nhau (một thuốc gây liệt cứng, một thuốc gây liệt mềm).\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác. Đáp án giữ nguyên."
     },
@@ -1218,7 +1218,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Miễn dịch học",
       "q": "Câu 64 (Phần I). [Câu 64] Các bằng chứng thực nghiệm và lâm sàng chứng minh vai trò của hệ miễn dịch chống ung thư bao gồm các yếu tố sau, TRỪ:",
       "options": [
-        "A. Tỷ lệ mắc ung thư tăng cao ở những người suy giảm miễn dịch (như bệnh nhân AIDS hoặc người dùng thuốc ức chế miễn dịch sau ghép tạng)",
+        "A. Tỷ lệ mắc ung thư tăng cao ở những người suy giảm miễn dịch",
         "B. Sự thâm nhiễm nhiều tế bào lympho (T, NK) và đại thực bào quanh khối u gắn liền với tiên lượng tốt hơn",
         "C. Khối u đôi khi có thể tự thoái triển và phát hiện được kháng thể/lympho T đặc hiệu với kháng nguyên ung thư trong máu bệnh nhân",
         "D. Tế bào ung thư không bao giờ mang kháng nguyên lạ và luôn kích thích làm tăng cường hệ miễn dịch của cơ thể"
@@ -1275,12 +1275,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 67 (Phần I). [Câu 67] Khi có dịch sốt rét đang xảy ra tại một địa phương, biện pháp can thiệp vector khẩn cấp đầu tiên cần phải làm để dập dịch là:",
       "options": [
         "A. Cách ly tuyệt đối người bị sốt rét trong phòng kín",
-        "B. Phun thuốc diệt muỗi truyền bệnh (phun tồn lưu và phun không gian kết hợp điều trị bệnh nhân)",
+        "B. Phun thuốc diệt muỗi truyền bệnh",
         "C. Chỉ phát quang bụi rậm và vệ sinh môi trường",
         "D. Tiêm vắc-xin sốt rét đại trà"
       ],
       "correct_idx": 1,
-      "ans": "B. Phun thuốc diệt muỗi truyền bệnh (phun tồn lưu và phun không gian kết hợp điều trị bệnh nhân)",
+      "ans": "B. Phun thuốc diệt muỗi truyền bệnh",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Vệ sinh môi trường và ngủ màn là các biện pháp dự phòng thường xuyên trước khi có dịch.",
       "exp": "Vệ sinh môi trường và ngủ màn là các biện pháp dự phòng thường xuyên trước khi có dịch. Khi dịch sốt rét đã bùng phát, để cắt đứt nhanh chóng mắt xích lây truyền từ muỗi nhiễm thoa trùng sang cộng đồng, biện pháp xử lý ổ dịch ưu tiên hàng đầu về mặt kiểm soát vector là phun hóa chất diệt muỗi (phun tồn lưu trên tường vách và tẩm màn bằng nhóm Pyrethroid), song song với việc phát hiện sớm và điều trị tiệt căn cho bệnh nhân sốt rét.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D thay cho '...'. Đáp án giữ nguyên là B."
     },
@@ -1344,12 +1344,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "part": "Phần I",
       "part_title": "PHẦN I: REVIEW S2.2 NHIỄM TRÙNG - MIỄN DỊCH (2020 - 2021)",
       "topic": "Ký sinh trùng & Nấm Y học",
-      "q": "Câu 71 (Phần I). [Câu 71] Mèo, chó và động vật gặm nhấm (chuột) hoặc thú ăn cá/cua là nguồn dự trữ (vật chủ保 tàng) tự nhiên của các loài sán nào sau đây?",
+      "q": "Câu 71 (Phần I). [Câu 71] Mèo, chó và động vật gặm nhấm (chuột) hoặc thú ăn cá/cua là nguồn dự trữ (vật chủ bảo tàng) tự nhiên của các loài sán nào sau đây?",
       "options": [
         "A. Clonorchis sinensis (Sán lá gan nhỏ)",
         "B. Trichuris trichiura (Giun tóc)",
         "C. Paragonimus spp. (Sán lá phổi)",
-        "D. Cả A và C (hoặc Hymenolepis nana / Hymenolepis diminuta nếu xét riêng chuột)"
+        "D. Cả A và C"
       ],
       "correct_idx": 0,
       "ans": "A. Clonorchis sinensis (Sán lá gan nhỏ)",
@@ -1390,7 +1390,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Người bị suy dinh dưỡng (thiếu protein - năng lượng và vi chất) sẽ bị suy giảm đáp ứng miễn dịch",
       "hint": "Gợi ý (Miễn dịch học): Theo bài giảng 'Các yếu tố ảnh hưởng đến đáp ứng miễn dịch':\n• Dinh dưỡng (B): Suy dinh dưỡng thiếu protein - năng lượng và thiếu các vi chất (kẽm, sắt, vitamin A, C, D, E) làm ...",
-      "exp": "Theo bài giảng 'Các yếu tố ảnh hưởng đến đáp ứng miễn dịch':\n• Dinh dưỡng (B): Suy dinh dưỡng thiếu protein - năng lượng và thiếu các vi chất (kẽm, sắt, vitamin A, C, D, E) làm teo tuyến ức và các mô lympho, giảm số lượng và chức năng tế bào lympho T, giảm hoạt tính thực bào và giảm nồng độ bổ thể, dẫn đến suy giảm miễn dịch rõ rệt (chứ không phải chỉ do vệ sinh cá nhân kém như câu C).\n• Vận động thể lực (A): Tập thể dục điều độ làm tăng cường miễn dịch, nhưng tập luyện quá sức với cường độ nặng kéo dài làm tăng tiết cortisol và catecholamin gây ức chế chức năng tế bào NK, giảm tiết sIgA niêm mạc và làm tăng nguy cơ nhiễm trùng hô hấp trên.\nTài liệu gốc: [EC] 2122 Review S2.2.docx\nTổng hợp đầy đủ 57 câu đánh số và 3 câu bổ sung ('Trung.') trong tài liệu Review S2.2 năm học 2021-2022, kèm đính chính các lỗi sai/nhầm lẫn của người làm đề và giải thích y học chi tiết.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D ('Cả A và B đều đúng') thay cho dấu '...' trong đề gốc. Lưu ý: Trong các đề thi năm sau (xem File 2 Câu 32 và File 3 Câu 35), câu hỏi này được tách rõ câu dẫn thành: 'Chế độ dinh dưỡng kém, suy dinh dưỡng ảnh hưởng tới hệ miễn dịch như thế nào?' -> Khi câu dẫn hỏi riêng về suy dinh dưỡng thì chọn B ('Gây suy giảm miễn dịch'); còn nếu câu dẫn hỏi chung 'Xét về các yếu tố ảnh hưởng đến miễn dịch' thì cả A và B đều là các phát biểu đúng trong bài giảng!"
+      "exp": "Theo bài giảng 'Các yếu tố ảnh hưởng đến đáp ứng miễn dịch':\n• Dinh dưỡng (B): Suy dinh dưỡng thiếu protein - năng lượng và thiếu các vi chất (kẽm, sắt, vitamin A, C, D, E) làm teo tuyến ức và các mô lympho, giảm số lượng và chức năng tế bào lympho T, giảm hoạt tính thực bào và giảm nồng độ bổ thể, dẫn đến suy giảm miễn dịch rõ rệt (chứ không phải chỉ do vệ sinh cá nhân kém như câu C).\n• Vận động thể lực (A): Tập thể dục điều độ làm tăng cường miễn dịch, nhưng tập luyện quá sức với cường độ nặng kéo dài làm tăng tiết cortisol và catecholamin gây ức chế chức năng tế bào NK, giảm tiết sIgA niêm mạc và làm tăng nguy cơ nhiễm trùng hô hấp trên.\nTổng hợp đầy đủ 57 câu đánh số và 3 câu bổ sung ('Trung.') trong tài liệu Review S2.2 năm học 2021-2022, kèm đính chính các lỗi sai/nhầm lẫn của người làm đề và giải thích y học chi tiết.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D ('Cả A và B đều đúng') thay cho dấu '...' trong đề gốc. Lưu ý: Trong các đề thi năm sau (xem File 2 Câu 32 và File 3 Câu 35), câu hỏi này được tách rõ câu dẫn thành: 'Chế độ dinh dưỡng kém, suy dinh dưỡng ảnh hưởng tới hệ miễn dịch như thế nào?' -> Khi câu dẫn hỏi riêng về suy dinh dưỡng thì chọn B ('Gây suy giảm miễn dịch'); còn nếu câu dẫn hỏi chung 'Xét về các yếu tố ảnh hưởng đến miễn dịch' thì cả A và B đều là các phát biểu đúng trong bài giảng!"
     },
     {
       "id": "q_74",
@@ -1408,7 +1408,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 0,
       "ans": "A. Leishmania spp.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): • Strongyloides stercoralis (Giun lươn - B) và Trichinella spiralis (Giun xoắn - C, từng gây nhiều vụ dịch ở Điện Biên, Sơn La, Lai Châu, Thanh Hóa do ăn thịt lợn sống/lạp xưởng...",
-      "exp": "• Strongyloides stercoralis (Giun lươn - B) và Trichinella spiralis (Giun xoắn - C, từng gây nhiều vụ dịch ở Điện Biên, Sơn La, Lai Châu, Thanh Hóa do ăn thịt lợn sống/lạp xưởng tái) đều lưu hành nội địa tại Việt Nam.\n• Leishmania spp. (A - trùng roi đường máu và mô gây bệnh Kala-azar / mụn phương Đông truyền qua muỗi cát Phlebotomus) và Schistosoma spp. (D - sán máng ký sinh mạch máu người) không có ổ dịch lưu hành nội địa tại Việt Nam (chỉ gặp các ca bệnh xâm nhập/ngoại lai từ nước ngoài về).\n\n• Ghi chú hiệu đính:\nĐã khôi phục tên đầy đủ ở phương án C từ '…. Spiralis' thành 'Trichinella spiralis' (giun xoắn). Lưu ý chuyên môn quan trọng: Theo Giáo trình Ký sinh trùng Y học (ĐHYHN), tại Việt Nam hiện nay KHÔNG có bệnh Sán máng truyền cho người (Schistosoma mansoni, S. haematobium, S. japonicum) lưu hành nội địa vì ở Việt Nam không có các loài ốc vật chủ trung gian thích hợp (chỉ có ấu trùng sán máng gia cầm/vịt gây viêm da do ấu trùng sán vịt Trichobilharzia). Đồng thời, đơn bào đường máu/nội tạng Leishmania spp. (truyền qua muỗi cát Phlebotomus) cũng được ghi nhận trong nhiều bài giảng của bộ môn là bệnh ký sinh trùng chưa lưu hành nội địa ở Việt Nam (hoặc cực kỳ hiếm). Trong các đề review của sinh viên ĐHYHN (xem File 7 Câu 5 phần KST), đáp án thường chọn là A. Leishmania hoặc D. Schistosoma spp. (trong đó Schistosoma nhân체 chưa có ổ bệnh nội địa tại VN do thiếu ốc trung gian Oncomelania/Biomphalaria/Bulinus). Giải thích rõ cả A và D."
+      "exp": "• Strongyloides stercoralis (Giun lươn - B) và Trichinella spiralis (Giun xoắn - C, từng gây nhiều vụ dịch ở Điện Biên, Sơn La, Lai Châu, Thanh Hóa do ăn thịt lợn sống/lạp xưởng tái) đều lưu hành nội địa tại Việt Nam.\n• Leishmania spp. (A - trùng roi đường máu và mô gây bệnh Kala-azar / mụn phương Đông truyền qua muỗi cát Phlebotomus) và Schistosoma spp. (D - sán máng ký sinh mạch máu người) không có ổ dịch lưu hành nội địa tại Việt Nam (chỉ gặp các ca bệnh xâm nhập/ngoại lai từ nước ngoài về).\n\n• Ghi chú hiệu đính:\nĐã khôi phục tên đầy đủ ở phương án C từ '…. Spiralis' thành 'Trichinella spiralis' (giun xoắn). Lưu ý chuyên môn quan trọng: Theo Giáo trình Ký sinh trùng Y học (ĐHYHN), tại Việt Nam hiện nay KHÔNG có bệnh Sán máng truyền cho người (Schistosoma mansoni, S. haematobium, S. japonicum) lưu hành nội địa vì ở Việt Nam không có các loài ốc vật chủ trung gian thích hợp (chỉ có ấu trùng sán máng gia cầm/vịt gây viêm da do ấu trùng sán vịt Trichobilharzia). Đồng thời, đơn bào đường máu/nội tạng Leishmania spp. (truyền qua muỗi cát Phlebotomus) cũng được ghi nhận trong nhiều bài giảng của bộ môn là bệnh ký sinh trùng chưa lưu hành nội địa ở Việt Nam (hoặc cực kỳ hiếm). Trong các đề review của sinh viên ĐHYHN (xem File 7 Câu 5 phần KST), đáp án thường chọn là A. Leishmania hoặc D. Schistosoma spp. (trong đó Schistosoma ký sinh ở người chưa có ổ bệnh nội địa tại VN do thiếu ốc trung gian Oncomelania/Biomphalaria/Bulinus). Giải thích rõ cả A và D."
     },
     {
       "id": "q_75",
@@ -1454,13 +1454,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 77 (Phần II). [Câu 4] Tiết túc y học nào sau đây có khả năng truyền mầm bệnh cho thế hệ sau qua trứng (truyền dọc - transovarial transmission) và chỉ ký sinh hút máu ở giai đoạn ấu trùng:",
       "options": [
-        "A. Mò (Trombiculidae - ấu trùng mò truyền bệnh sốt mò Orientia tsutsugamushi)",
+        "A. Mò (Trombiculidae)",
         "B. Bọ chét",
         "C. Chấy rận",
         "D. Muỗi"
       ],
       "correct_idx": 0,
-      "ans": "A. Mò (Trombiculidae - ấu trùng mò truyền bệnh sốt mò Orientia tsutsugamushi)",
+      "ans": "A. Mò (Trombiculidae)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Trong chu kỳ sống của Mò (họ Trombiculidae, thuộc lớp Nhện Arachnida), mò trưởng thành và thiếu trùng sống tự do ăn thực vật thối rữa dưới đất, CHỈ CÓ ẤU TRÙNG MÒ mới ký sinh hú...",
       "exp": "Trong chu kỳ sống của Mò (họ Trombiculidae, thuộc lớp Nhện Arachnida), mò trưởng thành và thiếu trùng sống tự do ăn thực vật thối rữa dưới đất, CHỈ CÓ ẤU TRÙNG MÒ mới ký sinh hút máu động vật có xương sống và người (và cũng chỉ hút máu 1 lần duy nhất trong đời). Do chỉ hút máu 1 lần ở giai đoạn ấu trùng, mầm bệnh Rickettsia sốt mò (Orientia tsutsugamushi) bắt buộc phải được truyền từ mò mẹ sang thế hệ con qua trứng (truyền dọc qua buồng trứng) thì ấu trùng mò thế hệ sau mới mang mầm bệnh để truyền cho người.\n\n• Ghi chú hiệu đính:\nCâu hỏi đầy đủ và chuẩn xác. Đáp án giữ nguyên là A (Mò - ngoài ra Ve cũng truyền qua trứng, nhưng trong 4 đáp án này chỉ có Mò)."
     },
@@ -1491,12 +1491,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 79 (Phần II). [Câu 6] Trong quy trình rửa tay (vệ sinh tay) của nhân viên y tế, yếu tố nào đóng vai trò quan trọng nhất quyết định hiệu quả làm sạch mọi vùng của bàn tay?",
       "options": [
         "A. Thời gian rửa tay",
-        "B. Động tác rửa tay (Kỹ thuật thực hiện đầy đủ 6 bước chà sát các vùng bàn tay)",
+        "B. Động tác rửa tay",
         "C. Dung dịch rửa tay",
         "D. Thứ tự các bước"
       ],
       "correct_idx": 1,
-      "ans": "B. Động tác rửa tay (Kỹ thuật thực hiện đầy đủ 6 bước chà sát các vùng bàn tay)",
+      "ans": "B. Động tác rửa tay",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Theo Hướng dẫn thực hành vệ sinh tay trong các cơ sở khám bệnh, chữa bệnh của Bộ Y tế:\n• Mục đích của 6 bước rửa tay là đảm bảo dung dịch sát khuẩn/xà phòng tiếp xúc và làm sạch...",
       "exp": "Theo Hướng dẫn thực hành vệ sinh tay trong các cơ sở khám bệnh, chữa bệnh của Bộ Y tế:\n• Mục đích của 6 bước rửa tay là đảm bảo dung dịch sát khuẩn/xà phòng tiếp xúc và làm sạch toàn bộ diện tích bề mặt da bàn tay (đặc biệt là các vùng rất hay bị bỏ sót như ngón tay cái, kẽ ngón tay và các đầu ngón tay). Thứ tự giữa các bước từ bước 2 đến bước 6 có thể thay đổi miễn là thực hiện đúng và đủ cả 6 động tác với thời gian tối thiểu (20–30 giây với cồn, 40–60 giây với xà phòng).\n• Do đó, 'Động tác' (kỹ thuật chà sát đúng và đủ các vùng bàn tay) là yếu tố kỹ thuật cốt lõi nhất, chứ không phải thứ tự cứng nhắc hay chỉ dựa vào loại dung dịch.\n\n• Ghi chú hiệu đính:\nĐính chính nhận định của sinh viên trong đề gốc: Trong đề gốc sinh viên ghi chú ở câu C là '(hình như đáp án này đúng nhưng mà chọn sai mấy rồi)'. Theo bài giảng Kiểm soát nhiễm khuẩn (Quy trình vệ sinh tay thường quy 6 bước của Bộ Y tế & WHO), các nghiên cứu thực nghiệm cho thấy nếu không thực hiện đúng và đủ KỸ THUẬT / ĐỘNG TÁC chà sát 6 vị trí (lòng bàn tay, mu bàn tay, kẽ ngón tay, mu các ngón, ngón cái, đầu ngón tay), thì dù dùng dung dịch sát khuẩn tốt đến đâu vẫn bỏ sót vi khuẩn ở đầu ngón tay, ngón cái và kẽ ngón! Ngoài ra, một số đề câu hỏi nhấn mạnh sự phối hợp giữa 'Động tác (kỹ thuật) và Thời gian tiếp xúc đủ'. Giữa 4 đáp án đơn lẻ, B (Động tác / Kỹ thuật thực hiện các bước) hoặc A (Thời gian) là yếu tố thực hành quyết định nhất (không phải C và không bắt buộc cứng nhắc thứ tự D).",
       "is_trap": true,
@@ -1528,13 +1528,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 81 (Phần II). [Câu 8] Kháng sinh nào được lựa chọn hàng đầu (đặc hiệu) để điều trị viêm đại tràng giả mạc do Clostridium difficile?",
       "options": [
-        "A. Vancomycin (dùng đường uống) — hoặc Fidaxomicin / Metronidazol",
+        "A. Vancomycin (dùng đường uống)",
         "B. Clindamycin",
         "C. Ampicillin",
         "D. Cefotaxim"
       ],
       "correct_idx": 0,
-      "ans": "A. Vancomycin (dùng đường uống) — hoặc Fidaxomicin / Metronidazol",
+      "ans": "A. Vancomycin (dùng đường uống)",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Clostridium difficile là trực khuẩn kỵ khí Gram dương sinh nha bào và tiết độc tố A, B gây viêm đại tràng giả mạc (thường xảy ra sau khi dùng kháng sinh phổ rộng như Clindamycin...",
       "exp": "Clostridium difficile là trực khuẩn kỵ khí Gram dương sinh nha bào và tiết độc tố A, B gây viêm đại tràng giả mạc (thường xảy ra sau khi dùng kháng sinh phổ rộng như Clindamycin, Cephalosporin, Fluoroquinolon làm loạn khuẩn ruột). Theo các hướng dẫn điều trị quốc tế hiện hành (IDSA/SHEA) và Dược lý học, Vancomycin đường uống (không hấp thu qua ruột nên đạt nồng độ rất cao tại lòng đại tràng) là kháng sinh hàng đầu điều trị C. difficile (cùng với Fidaxomicin; trước đây Metronidazol cũng được dùng cho thể nhẹ).\n\n• Ghi chú hiệu đính:\nĐã bổ sung các phương án nhiễu B, C, D. Đáp án giữ nguyên là A (Vancomycin)."
     },
@@ -1567,7 +1567,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Oxacillin",
         "B. Cloxacillin",
         "C. Clindamycin",
-        "D. Mezlocillin (hoặc Vancomycin)"
+        "D. Mezlocillin"
       ],
       "correct_idx": 2,
       "ans": "C. Clindamycin",
@@ -1657,7 +1657,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Tế bào lympho Tc (T cytotoxic - CD8+)",
         "B. Tế bào lympho Th",
         "C. Đại thực bào",
-        "D. Tế bào lympho B (hoặc Ts)"
+        "D. Tế bào lympho B"
       ],
       "correct_idx": 0,
       "ans": "A. Tế bào lympho Tc (T cytotoxic - CD8+)",
@@ -1748,11 +1748,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Bắt buộc phải có sự trình diện kháng nguyên trên MHC lớp I giống tế bào Tc",
         "B. Phụ thuộc vào sự trình diện kháng nguyên trên MHC lớp II",
-        "C. Không bị giới hạn (không phụ thuộc) bởi sự trình diện kháng nguyên đặc hiệu trên MHC lớp I (thậm chí tiêu diệt mạnh các tế bào bị mất/giảm biểu lộ MHC lớp I)",
+        "C. Không bị giới hạn bởi sự trình diện kháng nguyên đặc hiệu trên MHC lớp I",
         "D. Chỉ tiêu diệt được vi khuẩn ngoại bào"
       ],
       "correct_idx": 2,
-      "ans": "C. Không bị giới hạn (không phụ thuộc) bởi sự trình diện kháng nguyên đặc hiệu trên MHC lớp I (thậm chí tiêu diệt mạnh các tế bào bị mất/giảm biểu lộ MHC lớp I)",
+      "ans": "C. Không bị giới hạn bởi sự trình diện kháng nguyên đặc hiệu trên MHC lớp I",
       "hint": "Gợi ý (Miễn dịch học): Khác với tế bào lympho Tc (bắt buộc phải nhận diện đặc hiệu phức hợp peptide kháng nguyên gắn trên phân tử MHC lớp I mới gây độc được — gọi là tính giới hạn MHC lớp I), tế bào N...",
       "exp": "Khác với tế bào lympho Tc (bắt buộc phải nhận diện đặc hiệu phức hợp peptide kháng nguyên gắn trên phân tử MHC lớp I mới gây độc được — gọi là tính giới hạn MHC lớp I), tế bào NK (Natural Killer) không có thụ thể TCR đặc hiệu kháng nguyên nên khả năng gây độc tự nhiên của nó không đòi hỏi kháng nguyên phải được trình diện bởi MHC lớp I hay MHC lớp II. Thực tế, các phân tử MHC lớp I trên bề mặt tế bào bình thường đóng vai trò là tín hiệu 'bản thân' gắn vào thụ thể ức chế của NK để ngăn NK tấn công tế bào lành; khi tế bào ung thư hoặc nhiễm virus làm giảm/mất biểu lộ MHC lớp I, tín hiệu ức chế mất đi và tế bào NK sẽ tiêu diệt ngay tế bào bất thường đó.\n\n• Ghi chú hiệu đính:\nLàm rõ ý nghĩa câu 20 (và Câu 27 của File 3): Trong miễn dịch học, tế bào Tc diệt tế bào đích bị 'giới hạn bởi MHC lớp I' (MHC class I restricted - bắt buộc phải nhận diện đúng phức hợp peptide-MHC I đặc hiệu qua TCR). Ngược lại, tế bào NK là tế bào miễn dịch bẩm sinh, tiêu diệt tế bào nhiễm virus/ung thư KHÔNG bị giới hạn bởi MHC (không cần trình diện kháng nguyên đặc hiệu qua MHC I hay II). Tuy nhiên, tế bào NK lại có thụ thể ức chế nhận diện phân tử MHC lớp I bình thường trên tế bào lành: khi tế bào lành có đủ MHC lớp I thì NK bị ức chế (không giết); khi tế bào nhiễm virus/ung thư bị MẤT hoặc GIẢM biểu lộ MHC lớp I ('missing-self hypothesis') thì NK được giải phóng ức chế và tiêu diệt tế bào đó. Trong đề thi trắc nghiệm ĐHYHN, câu hỏi 'Tế bào NK diệt tế bào đích như thế nào?' thường có đáp án là 'Không phụ thuộc MHC lớp I' (C - hiểu theo nghĩa không cần kháng nguyên trình diện trên MHC lớp I như Tc) hoặc nếu xét cơ chế nhận diện sự vắng mặt MHC lớp I thì liên quan đến MHC lớp I.",
       "is_trap": true,
@@ -1824,13 +1824,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Sinh lý bệnh & Dị ứng",
       "q": "Câu 97 (Phần II). [Câu 24] Đặc điểm nào sau đây là ĐÚNG với giai đoạn SỐT LÊN (giai đoạn tăng thân nhiệt) trong cơn sốt?",
       "options": [
-        "A. Tăng chuyển hóa, tăng hoạt động hô hấp và tuần hoàn (nhưng co mạch ngoại vi, giảm tiết mồ hôi, da tái lạnh, sởn gai ốc, rét run)",
+        "A. Tăng chuyển hóa, tăng hoạt động hô hấp và tuần hoàn, co mạch ngoại vi",
         "B. Mạch da giãn rộng nhưng không thoát được nhiệt",
         "C. Tăng đồng thời cả nhiệt độ bên trong (trung tâm) và nhiệt độ da ngoại vi ngay từ đầu",
         "D. Tăng tiết mồ hôi và tăng bài tiết nước tiểu"
       ],
       "correct_idx": 0,
-      "ans": "A. Tăng chuyển hóa, tăng hoạt động hô hấp và tuần hoàn (nhưng co mạch ngoại vi, giảm tiết mồ hôi, da tái lạnh, sởn gai ốc, rét run)",
+      "ans": "A. Tăng chuyển hóa, tăng hoạt động hô hấp và tuần hoàn, co mạch ngoại vi",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Quá trình sốt trải qua 3 giai đoạn: Sốt lên (Tăng thân nhiệt) -> Sốt đứng -> Sốt lui (Hạ thân nhiệt).",
       "exp": "Quá trình sốt trải qua 3 giai đoạn: Sốt lên (Tăng thân nhiệt) -> Sốt đứng -> Sốt lui (Hạ thân nhiệt).\nỞ giai đoạn SỐT LÊN, dưới tác dụng của chất gây sốt nội sinh (IL-1, IL-6, TNF-α) thông qua Prostaglandin E2 làm điểm đặt nhiệt (set-point) ở trung tâm điều nhiệt vùng dưới đồi bị đẩy lên cao hơn thân nhiệt thực tế. Cơ thể phản ứng như đang bị nhiễm lạnh bằng cách: (1) TĂNG SẢN NHIỆT: Tăng chuyển hóa cơ sở, tăng oxy hóa ở mô, tăng trương lực cơ gây rùng mình, rét run, kèm theo tăng nhịp tim và tăng thông khí hô hấp (A đúng); (2) GIẢM THẢI NHIỆT: Co mạch da ngoại vi (làm da tái nhợt, nhiệt độ da ngoại vi giảm lạnh dù nhiệt độ trung tâm đang tăng -> B, C sai), ngừng tiết mồ hôi, dựng lông (nổi da gà).\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D (tương ứng File 3 Câu 16). Đáp án giữ nguyên là A."
     },
@@ -2112,13 +2112,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 113 (Phần II). [Câu 37] Nhóm thuốc kháng virus nào được sử dụng để ức chế sự nhân lên của virus viêm gan B (HBV)?",
       "options": [
-        "A. Thuốc ức chế enzym sao chép ngược (Reverse Transcriptase inhibitors - tương tự nucleosid/nucleotid như Tenofovir, Entecavir, Lamivudin)",
+        "A. Thuốc ức chế enzym sao chép ngược (Reverse Transcriptase inhibitors)",
         "B. Thuốc ức chế enzym protease",
         "C. Thuốc ức chế kênh protein M2",
         "D. Thuốc ức chế enzym neuraminidase"
       ],
       "correct_idx": 0,
-      "ans": "A. Thuốc ức chế enzym sao chép ngược (Reverse Transcriptase inhibitors - tương tự nucleosid/nucleotid như Tenofovir, Entecavir, Lamivudin)",
+      "ans": "A. Thuốc ức chế enzym sao chép ngược (Reverse Transcriptase inhibitors)",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Mặc dù virus viêm gan B (HBV, họ Hepadnaviridae) là virus mang vật liệu di truyền ADN, nhưng trong chu kỳ nhân lên của nó tại tế bào gan có một giai đoạn đặc biệt: sao chép từ k...",
       "exp": "Mặc dù virus viêm gan B (HBV, họ Hepadnaviridae) là virus mang vật liệu di truyền ADN, nhưng trong chu kỳ nhân lên của nó tại tế bào gan có một giai đoạn đặc biệt: sao chép từ khuôn mẫu ARN tiền bộ gen (pregenomic RNA) ngược trở lại thành sợi ADN nhờ hoạt tính enzym Sao chép ngược (Reverse Transcriptase) của ADN polymerase virus. Do đó, các thuốc tương tự nucleosid/nucleotid ức chế enzym sao chép ngược (NRTIs) như Tenofovir, Entecavir, Lamivudin, Adefovir là nhóm thuốc đặc hiệu để điều trị viêm gan B.\n\n• Ghi chú hiệu đính:\nCâu hỏi đầy đủ (khớp với File 3 Câu 37). Đáp án giữ nguyên là A."
     },
@@ -2310,16 +2310,16 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
       "q": "Câu 124 (Phần II). [Câu 48] (Tình huống Mantoux 1/3) Một nam thanh niên bị ho, sốt nhẹ 1 tuần nay, đến viện làm xét nghiệm Mantoux. Sau 3 ngày, vùng da tiêm sưng tấy đỏ và nổi cục cứng đường kính 8–10mm. Phản ứng miễn dịch nào dẫn tới tình trạng này?",
       "options": [
-        "A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)",
+        "A. Miễn dịch qua trung gian tế bào",
         "B. Miễn dịch dịch thể",
         "C. Miễn dịch tự nhiên",
         "D. Miễn dịch thụ động"
       ],
       "correct_idx": 0,
-      "ans": "A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)",
+      "ans": "A. Miễn dịch qua trung gian tế bào",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
       "stem_id": "case_s22_p2_mantoux",
-      "exp": "• Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Miễn dịch dịch thể): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)).\n- C sai (Miễn dịch tự nhiên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV)).\n- D sai (Miễn dịch thụ động): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Miễn dịch tế bào (Miễn dịch qua trung gian tế bào - quá mẫn muộn typ IV))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Khi tiêm trong da kháng nguyên PPD (Purified Protein Derivative của vi khuẩn lao), sẩn cục cứng sưng tấy đỏ xuất hiện chậm sau 48–72 giờ là biểu hiện kinh điển của **Quá mẫn muộn týp IV (Delayed-Type Hypersensitivity)** — hoàn toàn do **Miễn dịch qua trung gian tế bào (A)** thực hiện (tế bào lympho T nhớ nhận diện kháng nguyên và huy động đại thực bào, không cần kháng thể tự do).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- B (Miễn dịch dịch thể): Thực hiện qua kháng thể do lympho B/tương bào tiết ra (quá mẫn týp I, II, III), đáp ứng nhanh hơn và không tạo cục cứng thâm nhiễm đơn nhân đặc trưng ở giờ thứ 72.\n- C (Miễn dịch tự nhiên): Là đáp ứng không đặc hiệu bẩm sinh ngay lập tức, không đòi hỏi quá trình mẫn cảm trước với kháng nguyên lao.\n- D (Miễn dịch thụ động): Có được khi truyền trực tiếp huyết thanh chứa kháng thể từ ngoài vào (như SAT, SAR), không tạo trí nhớ tế bào T cho phản ứng Mantoux."
     },
     {
       "id": "q_125",
@@ -2338,7 +2338,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "ans": "A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
       "stem_id": "case_s22_p2_mantoux",
-      "exp": "• Câu 49: Sau 48–72 giờ tiêm PPD, tế bào lympho Th1 (T_DTH) nhận diện kháng nguyên lao trên MHC lớp II của APC, tiết IFN-γ và các lymphokin thu hút Đại thực bào đến tập trung dày đặc tại nơi tiêm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Đại thực bào (ĐTB) + Tế bào lympho Tc (T-CD8)): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)).\n- C sai (Bạch cầu đa nhân trung tính + Tế bào lympho Th): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)).\n- D sai (Bạch cầu đa nhân trung tính + Tế bào lympho Tc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Tại ổ tiêm PPD sau 48–72 giờ, tế bào trình diện kháng nguyên (APC) trình diện peptid lao trên MHC lớp II cho **lympho T hỗ trợ nhớ Th1 / T-CD4 (còn gọi là T_DTH)**. Các tế bào này tiết IFN-γ, IL-2, TNF-β và yếu tố ức chế di cư đại thực bào (MIF) kéo theo sự tập trung và hoạt hóa dày đặc của **Đại thực bào (ĐTB)** tại mô da, tạo nên sẩn cục cứng đặc trưng -> chọn **A. Đại thực bào (ĐTB) + Tế bào lympho Th (T-CD4 / T_DTH)**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- B (ĐTB + Tc) và D (BCTT + Tc): Tế bào Tc (T-CD8) chủ yếu gây độc trực tiếp tế bào đích nhiễm virus/ung thư qua MHC lớp I, không phải tế bào điều phối trung tâm trong phản ứng Mantoux.\n- C (BCTT + Th): Bạch cầu đa nhân trung tính chỉ xuất hiện thoáng qua trong vài giờ đầu của viêm cấp, đến mốc 72 giờ đã nhường chỗ hoàn toàn cho quần thể tế bào đơn nhân (Đại thực bào và lympho T-CD4)."
     },
     {
       "id": "q_126",
@@ -2349,15 +2349,15 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 126 (Phần II). [Câu 50] (Tình huống Mantoux 3/3) Phản ứng Mantoux dương tính này chứng tỏ bệnh nhân:",
       "options": [
         "A. Chắc chắn đang bị bệnh lao phổi tiến triển",
-        "B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)",
+        "B. Đã có đáp ứng miễn dịch chống lao",
         "C. Hoàn toàn không có nguy cơ mắc lao",
         "D. Bị suy giảm miễn dịch bẩm sinh"
       ],
       "correct_idx": 1,
-      "ans": "B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)",
+      "ans": "B. Đã có đáp ứng miễn dịch chống lao",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.",
       "stem_id": "case_s22_p2_mantoux",
-      "exp": "• Câu 50: Kết quả dương tính sau 72 giờ chứng tỏ cơ thể đã có sẵn trí nhớ miễn dịch tế bào chống lại kháng nguyên lao (do đã từng tiêm vắc-xin BCG hoặc đã từng nhiễm lao).\n\n• Ghi chú hiệu đính:\nĐã khôi phục nguyên văn 3 câu hỏi 48, 49, 50 từ bộ đề gốc (khớp với Câu 42-44 của File 3 và Câu 16-18 của File 1). Đáp án giữ nguyên chuẩn xác.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (Chắc chắn đang bị bệnh lao phổi tiến triển): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)).\n- C sai (Hoàn toàn không có nguy cơ mắc lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG)).\n- D sai (Bị suy giảm miễn dịch bẩm sinh): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đã có đáp ứng miễn dịch chống lao (từng tiếp xúc kháng nguyên lao hoặc đã tiêm vắc-xin BCG))."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Phản ứng Mantoux dương tính (sẩn cứng ≥ 10 mm ở người bình thường) chỉ khẳng định cơ thể **đã có sẵn đáp ứng miễn dịch đặc hiệu chống lao (B)** (tức đã có tế bào T nhớ do từng tiêm phòng vắc-xin BCG, từng nhiễm lao tiềm ẩn hoặc đang mắc lao hoạt động), tự bản thân test Mantoux không đủ phân biệt lao nhiễm với lao bệnh.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Chắc chắn đang bị lao phổi tiến triển): Sai vì người khỏe mạnh đã tiêm BCG hoặc nhiễm lao tiềm ẩn vẫn cho Mantoux dương tính; muốn chẩn đoán lao phổi hoạt động phải phối hợp lâm sàng, X-quang phổi và xét nghiệm tìm vi khuẩn lao (AFB/GeneXpert/cấy).\n- C (Hoàn toàn không có nguy cơ mắc lao): Sai vì Mantoux dương tính không đồng nghĩa với miễn dịch bảo vệ tuyệt đối suốt đời.\n- D (Suy giảm miễn dịch bẩm sinh): Ngược lại, suy giảm miễn dịch tế bào T nặng (HIV/AIDS giai đoạn muộn, hội chứng DiGeorge) thường gây âm tính giả (mất khả năng tạo sẩn cứng)."
     },
     {
       "id": "q_127",
@@ -2515,11 +2515,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Dung dịch sát khuẩn",
         "B. Thời gian",
-        "C. Động tác (thực hiện đúng và đủ kỹ thuật 6 bước chà sát các vùng bàn tay)",
+        "C. Động tác rửa tay",
         "D. Thứ tự các bước"
       ],
       "correct_idx": 2,
-      "ans": "C. Động tác (thực hiện đúng và đủ kỹ thuật 6 bước chà sát các vùng bàn tay)",
+      "ans": "C. Động tác rửa tay",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Mục tiêu của quy trình rửa tay 6 bước là làm sạch toàn bộ bề mặt da tay, đặc biệt là những vùng thường bị bỏ sót (ngón cái, kẽ các ngón tay, đầu ngón tay và móng tay).",
       "exp": "Mục tiêu của quy trình rửa tay 6 bước là làm sạch toàn bộ bề mặt da tay, đặc biệt là những vùng thường bị bỏ sót (ngón cái, kẽ các ngón tay, đầu ngón tay và móng tay). Thứ tự các bước (D) có thể linh hoạt miễn là thực hiện đúng kỹ thuật động tác (C) và đủ thời gian tiếp xúc tối thiểu (B: 20–30 giây với cồn, 40–60 giây với xà phòng).\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ. Lưu ý: Trong thực hành 6 bước vệ sinh tay, 'Động tác' (chà sát đủ 6 vị trí giải phẫu trên bàn tay) kết hợp đảm bảo đủ 'Thời gian' là yếu tố quyết định hiệu quả sạch khuẩn, không phụ thuộc cứng nhắc vào thứ tự từ bước 2 đến bước 6."
     },
@@ -2730,7 +2730,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 147 (Phần III). [Câu 14] Các đường lây truyền của ký sinh trùng Toxoplasma gondii, TRỪ:",
       "options": [
         "A. Qua nhau thai (từ mẹ sang thai nhi)",
-        "B. Qua đường tiêu hóa (ăn thịt nấu chưa chín chứa nang giả hoặc rau/nước nhiễm nang trứng từ phân mèo)",
+        "B. Qua đường tiêu hóa",
         "C. Qua đường hô hấp",
         "D. Qua đường máu (truyền máu, ghép tạng)"
       ],
@@ -2791,7 +2791,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Viêm mũi dị ứng + Viêm kết mạc dị ứng",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Viêm mũi dị ứng và viêm kết mạc dị ứng là hai bệnh lý đồng mắc phổ biến nhất đi kèm với hen phế quản trên nền cơ địa dị ứng (Atopy).",
-      "_e": 2
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH - SINH LÝ BỆNH ĐHYHN):\n- Hen phế quản dị ứng nằm trong 'bộ ba cơ địa dị ứng' (Atopic triad / Atopic march) cùng qua trung gian **IgE (quá mẫn týp I)**, do đó các bệnh lý dị ứng thường xuyên đồng mắc nhất là **Viêm mũi dị ứng và Viêm kết mạc dị ứng (B)** (cùng viêm da cơ địa).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Viêm mũi dị ứng đơn thuần): Chưa đầy đủ vì bỏ sót viêm kết mạc dị ứng cũng rất thường đồng mắc.\n- C và D (có Nhịp tim nhanh, Suy tim): Sai vì nhịp tim nhanh chỉ là biểu hiện đáp ứng giao cảm hoặc tác dụng phụ thuốc giãn phế quản, còn suy tim (tâm phế mạn) là biến chứng muộn chứ không phải bệnh lý dị ứng đồng mắc."
     },
     {
       "id": "q_151",
@@ -2819,13 +2819,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Sinh lý bệnh & Dị ứng",
       "q": "Câu 152 (Phần III). [Câu 19] Các yếu tố/cơ chế sau đây thuộc cơ chế bệnh sinh của bệnh tự miễn, TRỪ:",
       "options": [
-        "A. Dị nguyên ngoài cơ thể (gây phản ứng quá mẫn với chính dị nguyên ngoại lai đó)",
+        "A. Dị nguyên ngoài cơ thể",
         "B. Tác nhân vật lý, hóa học hoặc sinh học làm thay đổi cấu trúc kháng nguyên tự thân",
         "C. Kháng nguyên tự thân khu trú (như tinh trùng, nhân mắt, tuyến giáp) thoát vào máu kích thích hệ miễn dịch",
         "D. Sự bắt chước phân tử giữa kháng nguyên vi sinh vật và kháng nguyên tự thân"
       ],
       "correct_idx": 0,
-      "ans": "A. Dị nguyên ngoài cơ thể (gây phản ứng quá mẫn với chính dị nguyên ngoại lai đó)",
+      "ans": "A. Dị nguyên ngoài cơ thể",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Bệnh tự miễn (Autoimmune disease) là tình trạng hệ miễn dịch mất khả năng dung thứ với kháng nguyên của chính cơ thể, sản xuất tự kháng thể hoặc lympho T tự phản ứng tấn công và...",
       "exp": "Bệnh tự miễn (Autoimmune disease) là tình trạng hệ miễn dịch mất khả năng dung thứ với kháng nguyên của chính cơ thể, sản xuất tự kháng thể hoặc lympho T tự phản ứng tấn công vào KHÁNG NGUYÊN TỰ THÂN (do kháng nguyên tự thân bị biến đổi cấu trúc bởi tia xạ/hóa chất - B, hoặc kháng nguyên khu trú ở các cơ quan biệt lập giải phóng vào máu - C, hoặc do phản ứng chéo với vi sinh vật có cấu trúc giống kháng nguyên bản thân - D). Còn đáp ứng quá mức đối với 'Dị nguyên ngoài cơ thể' (phấn hoa, bụi nhà, thức ăn...) là cơ chế của BỆNH DỊ ỨNG, không phải bệnh tự miễn.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D và làm rõ phương án C. Đáp án giữ nguyên là A."
     },
@@ -3274,12 +3274,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 177 (Phần III). [Câu 44] (Tiếp tình huống Mantoux) Phản ứng này chứng tỏ bệnh nhân:",
       "options": [
         "A. Chắc chắn đang bị mắc bệnh lao tiến triển",
-        "B. Đã có đáp ứng miễn dịch chống lao (do đã từng tiếp xúc với vi khuẩn lao hoặc đã tiêm vắc-xin BCG)",
+        "B. Đã có đáp ứng miễn dịch chống lao",
         "C. Không bị mắc lao",
         "D. Chưa từng tiếp xúc với kháng nguyên lao"
       ],
       "correct_idx": 1,
-      "ans": "B. Đã có đáp ứng miễn dịch chống lao (do đã từng tiếp xúc với vi khuẩn lao hoặc đã tiêm vắc-xin BCG)",
+      "ans": "B. Đã có đáp ứng miễn dịch chống lao",
       "hint": "Gợi ý (Miễn dịch học): Phản ứng Mantoux dương tính chứng tỏ cơ thể đã có tế bào T nhớ đặc hiệu với kháng nguyên lao (tức là đã có đáp ứng miễn dịch chống lao nhờ tiêm BCG hoặc từng nhiễm lao trước đó).",
       "exp": "Phản ứng Mantoux dương tính chứng tỏ cơ thể đã có tế bào T nhớ đặc hiệu với kháng nguyên lao (tức là đã có đáp ứng miễn dịch chống lao nhờ tiêm BCG hoặc từng nhiễm lao trước đó).\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ, giữ nguyên nội dung và đáp án.",
       "stem_id": "case_s22_p3_mantoux"
@@ -3566,7 +3566,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Bacitracin",
         "B. Vancomycin (uống)",
-        "C. Metronidazol (lựa chọn thay thế khi không có Vancomycin hoặc Fidaxomicin)",
+        "C. Metronidazol",
         "D. Gentamicin"
       ],
       "correct_idx": 1,
@@ -3986,12 +3986,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "D. Miễn dịch dịch thể"
       ],
       "correct_idx": 1,
-      "ans": "B. Miễn dịch qua trung gian tế bào (Đáp án chính xác nhất - quá mẫn muộn typ IV)",
+      "ans": "B. Miễn dịch qua trung gian tế bào (quá mẫn muộn typ IV)",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): • 12.",
-      "_e": 3,
       "is_trap": true,
       "trap_note": "Bẫy đề gốc: Bản review gốc khoanh xanh nhầm vào C (Miễn dịch tự nhiên). Phản ứng Mantoux là quá mẫn muộn typ IV do lympho T nhớ (T-CD4/T_DTH) và đại thực bào thực hiện → phải chọn B (Miễn dịch qua trung gian tế bào, thuộc nhánh Miễn dịch thu được).",
-      "stem_id": "case_s22_p4_mantoux"
+      "stem_id": "case_s22_p4_mantoux",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Sự hình thành nốt sẩn đỏ cứng xuất hiện muộn sau 72 giờ tiêm trong da PPD là phản ứng **quá mẫn muộn týp IV**, được xếp chính xác vào **Miễn dịch qua trung gian tế bào (B)** (thuộc nhánh miễn dịch thu được đặc hiệu do tế bào lympho T nhớ đảm nhiệm).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Miễn dịch thu được nói chung): Quá rộng và không đặc hiệu bằng phương án B vì miễn dịch thu được bao gồm cả nhánh dịch thể lẫn nhánh tế bào.\n- C (Miễn dịch tự nhiên): Phản ứng bẩm sinh không đặc hiệu không phụ thuộc vào tiền sử mẫn cảm với kháng nguyên lao và không khởi phát đặc trưng sau 48–72 giờ.\n- D (Miễn dịch dịch thể): Do kháng thể thực hiện, không phải cơ chế sinh lý bệnh của test Mantoux."
     },
     {
       "id": "q_217",
@@ -4009,10 +4009,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 2,
       "ans": "C. Đại thực bào (ĐTB) + T-CD4 (Th / T_DTH)",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): • 12.",
-      "_e": 3,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s22_p4_mantoux"
+      "stem_id": "case_s22_p4_mantoux",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Ở thời điểm đọc kết quả sau 72 giờ, mô bệnh học vùng sẩn cứng cho thấy sự xâm nhập áp đảo của hai quần thể tế bào đơn nhân là **Tế bào lympho T-CD4 (Th1 / T_DTH)** và **Đại thực bào (ĐTB)** -> chọn **C**.\n- Cơ chế: T-CD4 nhận diện kháng nguyên PPD qua phân tử MHC lớp II, phóng thích IFN-γ và các chemokin lôi kéo, giữ chân và hoạt hóa mạnh đại thực bào tại chỗ gây phản ứng viêm hạt – cứng da.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (ĐTB + T-CD8) và D (BCTT + T-CD8): T-CD8 (Tc) chuyên biệt cho diệt tế bào đích qua MHC lớp I chứ không đóng vai trò chủ đạo điều phối ổ viêm quá mẫn tuberculin.\n- B (BCTT + T-CD4): Bạch cầu trung tính không phải thành phần chủ yếu ở mốc 72 giờ (chỉ tăng thoáng qua sớm ở giai đoạn viêm cấp vài giờ đầu)."
     },
     {
       "id": "q_218",
@@ -4030,10 +4030,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Đã có đáp ứng miễn dịch chống lao",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): • 12.",
-      "_e": 3,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s22_p4_mantoux"
+      "stem_id": "case_s22_p4_mantoux",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH ĐHYHN):\n- Kết quả Mantoux dương tính khẳng định anh A **đã có đáp ứng miễn dịch tế bào chống lao (B)** (cơ thể đã mẫn cảm trước đó do tiêm vắc-xin BCG, nhiễm lao tiềm ẩn hoặc mắc lao bệnh). Để khẳng định anh A có bị lao phổi hoạt động hay không cần phối hợp chụp X-quang phổi và soi/cấy/GeneXpert đờm tìm vi khuẩn lao.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Suy giảm miễn dịch nặng): Sai vì suy giảm miễn dịch tế bào làm test Mantoux âm tính giả (anergy) thay vì dương tính.\n- C (Chắc chắn đang mắc bệnh lao hoạt động): Sai vì người đã tiêm BCG hoặc mang lao tiềm ẩn vẫn dương tính dù không mắc lao tiến triển.\n- D (Chưa từng tiếp xúc kháng nguyên lao và chưa tiêm BCG): Nếu chưa từng tiếp xúc và chưa tiêm BCG thì cơ thể không có tế bào T nhớ -> phản ứng Mantoux phải âm tính."
     },
     {
       "id": "q_219",
@@ -4158,10 +4158,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Trầm cảm / rối loạn khí sắc",
         "B. Lo âu, mất ngủ",
         "C. Bồn chồn, kích thích",
-        "D. Chán ăn (Thực tế Glucocorticoid gây TĂNG cảm giác thèm ăn)"
+        "D. Chán ăn"
       ],
       "correct_idx": 3,
-      "ans": "D. Chán ăn (Thực tế Glucocorticoid gây TĂNG cảm giác thèm ăn)",
+      "ans": "D. Chán ăn",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Glucocorticoid tác động lên hệ thần kinh trung ương gây ra các biến đổi tâm thần kinh như mất ngủ, bồn chồn (C), lo âu (B), hưng phấn hoặc trầm cảm (A).",
       "exp": "Glucocorticoid tác động lên hệ thần kinh trung ương gây ra các biến đổi tâm thần kinh như mất ngủ, bồn chồn (C), lo âu (B), hưng phấn hoặc trầm cảm (A). Đồng thời, thuốc kích thích mạnh cảm giác thèm ăn (D) dẫn đến ăn nhiều, tăng cân và phân bố lại mỡ kiểu hội chứng Cushing.\n\n• Ghi chú hiệu đính:\nĐã hiệu đính lỗi gõ máy 'Ahicocosticoid trừ, chống' thành câu hỏi về tác dụng của Glucocorticoid. Lưu ý: Glucocorticoid gây kích thích thần kinh trung ương (bồn chồn, lo âu, mất ngủ, hưng cảm hoặc trầm cảm) và kích thích trung tâm đói gây TĂNG CẢM GIÁC THÈM ĂN (gây tăng cân, béo phì kiểu Cushing). Do đó nếu câu hỏi hỏi 'Glucocorticoid gây ra tác dụng nào trên cảm giác ăn uống?' thì chọn D (Cảm giác thèm ăn); còn nếu hỏi 'Đâu là triệu chứng rối loạn tâm thần kinh của Glucocorticoid, TRỪ:' thì chọn D (vì A, B, C là các rối loạn tâm thần kinh còn D là tác dụng chuyển hóa/ăn uống)."
     },
@@ -4192,12 +4192,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 227 (Phần IV). [Câu 21] Kháng nguyên không phụ thuộc tuyến ức (T-independent antigen) có đặc điểm nào sau đây?",
       "options": [
         "A. Cần sự hoạt hóa hỗ trợ của tế bào lympho Th",
-        "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid (hoặc Lipopolysaccharid)",
+        "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid",
         "C. Tạo ra trí nhớ miễn dịch rất mạnh và chuyển lớp kháng thể sang IgG, IgA",
         "D. Phải được trình diện trên phân tử MHC lớp II"
       ],
       "correct_idx": 1,
-      "ans": "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid (hoặc Lipopolysaccharid)",
+      "ans": "B. Bản chất hóa học thường là các phân tử trùng hợp lặp lại như Polysaccharid",
       "hint": "Gợi ý (Miễn dịch học): Kháng nguyên được chia thành 2 nhóm theo sự phụ thuộc tế bào T:\n• Kháng nguyên phụ thuộc tuyến ức (T-dependent antigen): Bản chất là Protein, bắt buộc phải có sự hỗ trợ của tế b...",
       "exp": "Kháng nguyên được chia thành 2 nhóm theo sự phụ thuộc tế bào T:\n• Kháng nguyên phụ thuộc tuyến ức (T-dependent antigen): Bản chất là Protein, bắt buộc phải có sự hỗ trợ của tế bào Th (CD4+) mới kích thích lympho B tạo kháng thể (đủ các lớp IgM, IgG, IgA, IgE) và tạo trí nhớ miễn dịch.\n• Kháng nguyên KHÔNG phụ thuộc tuyến ức (T-independent antigen): Bản chất thường là các Polysaccharid (vỏ phế cầu, vỏ H. influenzae, vỏ não mô cầu), Lipopolysaccharid (LPS) hoặc trùng hợp flagellin có cấu trúc quyết định kháng nguyên lặp đi lặp lại nhiều lần, có khả năng liên kết chéo trực tiếp các thụ thể BCR trên bề mặt lympho B để kích thích tạo kháng thể (chủ yếu là IgM) mà KHÔNG cần tế bào Th.\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH ĐÁP ÁN KHOANH XANH BỊ SAI TRONG ĐỀ GỐC:\nTrong file PDF gốc (trang 4), người làm đề khoanh xanh vào 'A. Cần sự hoạt hóa của tb Th' — đây là đáp án SAI NGƯỢC HOÀN TOÀN! Kháng nguyên KHÔNG phụ thuộc tuyến ức là kháng nguyên có thể hoạt hóa trực tiếp tế bào lympho B sản xuất kháng thể (IgM) mà KHÔNG cần sự hỗ trợ của tế bào Th (tuyến ức), và bản chất hóa học đặc trưng của nó là POLYSACCHARID (phương án B). Do đó, đáp án sau khi đính chính phải đổi từ A sang B.",
       "is_trap": true,
@@ -4232,12 +4232,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 229 (Phần IV). [Câu 23] Ăn thịt lợn hoặc thịt bò chưa nấu chín (thịt tái, nem chua) có thể bị nhiễm ký sinh trùng nào sau đây?",
       "options": [
         "A. Giun đũa (Ascaris lumbricoides)",
-        "B. Sán dây (Taenia solium - sán dây lợn / Taenia saginata - sán dây bò, và Giun xoắn Trichinella spiralis)",
+        "B. Sán dây (Taenia solium, Taenia saginata)",
         "C. Sán lá gan lớn (Fasciola hepatica)",
         "D. Giun tóc (Trichuris trichiura)"
       ],
       "correct_idx": 1,
-      "ans": "B. Sán dây (Taenia solium - sán dây lợn / Taenia saginata - sán dây bò, và Giun xoắn Trichinella spiralis)",
+      "ans": "B. Sán dây (Taenia solium, Taenia saginata)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): • Ăn thịt lợn tái/sống có chứa nang ấu trùng sán dây lợn (Cysticercus cellulosae - 'lợn gạo') sẽ mắc bệnh Sán dây lợn trưởng thành (Taenia solium); ăn thịt lợn tái chứa kén ấu t...",
       "exp": "• Ăn thịt lợn tái/sống có chứa nang ấu trùng sán dây lợn (Cysticercus cellulosae - 'lợn gạo') sẽ mắc bệnh Sán dây lợn trưởng thành (Taenia solium); ăn thịt lợn tái chứa kén ấu trùng giun xoắn sẽ mắc bệnh Giun xoắn (Trichinella spiralis).\n• Ăn thịt bò tái/bít tết chưa chín có chứa nang ấu trùng sán dây bò (Cysticercus bovis) sẽ mắc bệnh Sán dây bò trưởng thành (Taenia saginata).\n\n• Ghi chú hiệu đính:\nĐã bổ sung tên khoa học tiếng Latin theo gợi ý '(ĐA tiếng latin)' của đề gốc. Đáp án khoanh xanh (B. Sán dây - Taenia spp.) là ĐÚNG, giữ nguyên."
     },
@@ -4295,7 +4295,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Chứa nhiều kháng thể dịch thể và tiết nhiều kháng thể IgA tiết (sIgA) phủ trên bề mặt",
       "hint": "Gợi ý (Miễn dịch học): • Hàng rào DA bảo vệ cơ thể bằng: Lớp tế bào biểu bì sừng hóa dày xếp chặt và liên tục bong ra (A, D), độ pH acid (pH ~ 5) do acid lactic và các acid béo không bão hòa từ tuyến ...",
-      "exp": "• Hàng rào DA bảo vệ cơ thể bằng: Lớp tế bào biểu bì sừng hóa dày xếp chặt và liên tục bong ra (A, D), độ pH acid (pH ~ 5) do acid lactic và các acid béo không bão hòa từ tuyến mồ hôi và tuyến bã nhờn (C), cùng hệ vi khuẩn chí trên da.\n• Còn sự bài tiết dồi dào kháng thể IgA tiết (sIgA) trong lớp dịch nhầy là cơ chế bảo vệ đặc trưng của hàng rào NIÊM MẠC (hô hấp, tiêu hóa, tiết niệu - sinh dục).\n\n• Ghi chú hiệu đính:\nĐã sửa lỗi chính tả 'Dacó' -> 'Da có', 'Hàm rào' -> 'Hàng rào'. Đáp án khoanh xanh (B) là ĐÚNG, giữ nguyên."
+      "exp": "• Hàng rào DA bảo vệ cơ thể bằng: Lớp tế bào biểu bì sừng hóa dày xếp chặt và liên tục bong ra (A, D), độ pH acid (pH ~ 5) do acid lactic và các acid béo không bão hòa từ tuyến mồ hôi và tuyến bã nhờn (C), cùng hệ vi khuẩn chí trên da.\n• Còn sự bài tiết dồi dào kháng thể IgA tiết (sIgA) trong lớp dịch nhầy là cơ chế bảo vệ đặc trưng của hàng rào NIÊM MẠC (hô hấp, tiêu hóa, tiết niệu - sinh dục).\n\n• Ghi chú hiệu đính:\nĐáp án khoanh xanh (B) là ĐÚNG, giữ nguyên."
     },
     {
       "id": "q_233",
@@ -4343,13 +4343,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
       "q": "Câu 235 (Phần IV). [Câu 30] Tuổi tác và tình trạng sang chấn ảnh hưởng đến hệ miễn dịch như thế nào?",
       "options": [
-        "A. Khi tuổi cao (người già), đáp ứng miễn dịch suy giảm (đặc biệt miễn dịch tế bào giảm rõ rệt do thoái hóa tuyến ức và giảm cả đáp ứng tạo kháng thể dịch thể với kháng nguyên mới)",
+        "A. Khi tuổi cao, đáp ứng miễn dịch suy giảm rõ rệt",
         "B. Mọi sang chấn nặng, phẫu thuật lớn đều làm hoạt hóa tăng cường hệ miễn dịch",
         "C. Trẻ sơ sinh có hệ miễn dịch trưởng thành hoàn thiện hơn người trưởng thành",
         "D. Stress và sang chấn không ảnh hưởng đến miễn dịch"
       ],
       "correct_idx": 0,
-      "ans": "A. Khi tuổi cao (người già), đáp ứng miễn dịch suy giảm (đặc biệt miễn dịch tế bào giảm rõ rệt do thoái hóa tuyến ức và giảm cả đáp ứng tạo kháng thể dịch thể với kháng nguyên mới)",
+      "ans": "A. Khi tuổi cao, đáp ứng miễn dịch suy giảm rõ rệt",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): • Ảnh hưởng của tuổi: Ở người cao tuổi, tuyến ức thoái hóa và mỡ hóa gần như hoàn toàn làm giảm mạnh sản xuất tế bào lympho T mới, dẫn đến suy giảm miễn dịch tế bào và giảm khả ...",
       "exp": "• Ảnh hưởng của tuổi: Ở người cao tuổi, tuyến ức thoái hóa và mỡ hóa gần như hoàn toàn làm giảm mạnh sản xuất tế bào lympho T mới, dẫn đến suy giảm miễn dịch tế bào và giảm khả năng tạo kháng thể đặc hiệu với các kháng nguyên mới hoặc vắc-xin (A đúng).\n• Ảnh hưởng của sang chấn, phẫu thuật (B sai): Sang chấn nặng, bỏng, phẫu thuật kích hoạt trục dưới đồi - tuyến yên - thượng thận tăng tiết Cortisol và Catecholamin gây ỨC CHẾ miễn dịch, làm bệnh nhân dễ bị nhiễm trùng hậu phẫu.\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án C, D và làm rõ phương án A, B. Lưu ý: Phương án B chắc chắn SAI vì các sang chấn nặng, bỏng rộng, phẫu thuật lớn đều gây ỨC CHẾ miễn dịch (chứ không phải hoạt hóa miễn dịch). Do đó phương án A (sự suy giảm miễn dịch khi tuổi cao) là đáp án đúng.",
       "is_trap": true,
@@ -4419,11 +4419,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Stress tâm lý, lao động gắng sức",
         "B. Suy tim",
-        "C. Một số thuốc (như Aspirin, NSAID, thuốc chẹn beta giao cảm không chọn lọc)",
-        "D. Tiếp xúc với dị nguyên (bụi nhà, phấn hoa, lông thú, nấm mốc) — (Hoặc tổ hợp A + C + D)"
+        "C. Một số thuốc (Aspirin, NSAID, chẹn beta không chọn lọc)",
+        "D. Tiếp xúc với dị nguyên (bụi nhà, phấn hoa, lông thú, nấm mốc)"
       ],
       "correct_idx": 3,
-      "ans": "D. Tiếp xúc với dị nguyên (bụi nhà, phấn hoa, lông thú, nấm mốc) — (Hoặc tổ hợp A + C + D)",
+      "ans": "D. Tiếp xúc với dị nguyên (bụi nhà, phấn hoa, lông thú, nấm mốc)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Các yếu tố khởi phát (trigger factors) cơn hen phế quản cấp bao gồm:\n1.",
       "exp": "Các yếu tố khởi phát (trigger factors) cơn hen phế quản cấp bao gồm:\n1. Dị nguyên (quan trọng nhất trong hen dị ứng): Mạt bụi nhà, phấn hoa, lông chó mèo, nấm mốc, gián.\n2. Nhiễm trùng hô hấp (đặc biệt là virus đường hô hấp).\n3. Gắng sức thể lực, thay đổi thời tiết (không khí lạnh và khô), khói thuốc lá, ô nhiễm không khí.\n4. Cảm xúc mạnh / Stress.\n5. Thuốc: Aspirin, thuốc kháng viêm không steroid (NSAIDs) và thuốc chẹn thụ thể beta-adrenergic (như Propranolol).\nSuy tim (B) gây cơn 'hen tim' (phù phổi cấp huyết động), không phải là nguyên nhân kích phát hen phế quản.\n\n• Ghi chú hiệu đính:\nLưu ý: Câu 34 này và Câu 49 bên dưới thực chất là cùng một câu hỏi tổ hợp! Cụ thể ở Câu 49 trang 8 ghi rõ: 'Câu 49: Dị nguyên / Yếu tố kích phát gây hen phế quản: a) thuốc, b) suy tim, c) stress, d) lao động gắng sức — đáp án sẽ có dạng A. a+b+c, B. a+c+d...'. Nếu câu hỏi là câu đơn chọn hỏi 'Nguyên nhân dị ứng chính gây khởi phát cơn hen phế quản' thì chọn D. Dị nguyên; còn nếu là câu tổ hợp các yếu tố kích phát cơn hen (giữa a. Thuốc, b. Suy tim, c. Stress, d. Gắng sức) thì chọn tổ hợp a + c + d (vì Suy tim không phải yếu tố kích phát hen phế quản!)."
     },
@@ -4472,7 +4472,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 242 (Phần IV). [Câu 37] Đặc điểm nào sau đây của vỏ (Capsule) vi khuẩn là ĐÚNG, TRỪ (hoặc: Đặc điểm nào đúng về sự hình thành vỏ của vi khuẩn):",
       "options": [
         "A. Bản chất hóa học của vỏ vi khuẩn là polysaccharid hoặc polypeptid",
-        "B. Sự hình thành vỏ phụ thuộc vào điều kiện môi trường (thường chỉ hình thành vỏ rõ khi ký sinh trong cơ thể sống hoặc môi trường giàu dinh dưỡng)",
+        "B. Sự hình thành vỏ phụ thuộc vào điều kiện môi trường",
         "C. Vỏ là thành phần bắt buộc phải có ở tất cả mọi loài vi khuẩn",
         "D. Gặp ở một số loài thuộc cả vi khuẩn Gram âm và Gram dương"
       ],
@@ -4690,7 +4690,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 254 (Phần IV). [Câu 51] Các triệu chứng sau đây là triệu chứng điển hình của cơn hen phế quản, TRỪ:",
       "options": [
         "A. Khó thở (khó thở ra, chậm)",
-        "B. Ho khan (hoặc ho khạc đờm trắng dính cuối cơn)",
+        "B. Ho khan",
         "C. Thở rít, khò khè (cò cử)",
         "D. Phù hai chân"
       ],
@@ -4743,7 +4743,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Kiểm soát nhiễm khuẩn & Dịch tễ",
       "q": "Câu 257 (Phần IV). [Câu 54] Khoảng cách tối thiểu giữa các giường bệnh (hoặc khoảng cách an toàn khi tiếp xúc) đối với phòng ngừa chuẩn bệnh nhân nhiễm trùng hô hấp lây qua đường giọt bắn (Droplet precautions) là:",
       "options": [
-        "A. Tối thiểu 1m (hoặc ≥ 1m - 2m tùy quy định buồng cách ly)",
+        "A. 2m",
         "B. 1m",
         "C. 1,5m",
         "D. 0,5m"
@@ -4799,7 +4799,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Th (T hỗ trợ)",
         "B. Tc (T gây độc)",
-        "C. ĐTB (Đại thực bào - lưu ý: ĐTB cũng có một lượng thấp thụ thể CD4 nhưng không phải là tế bào T-CD4)",
+        "C. ĐTB (Đại thực bào)",
         "D. Ts (T ức chế CD8+)"
       ],
       "correct_idx": 0,
@@ -4833,13 +4833,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Miễn dịch học",
       "q": "Câu 262 (Phần IV). [Câu 59] Virus HIV xâm nhập và phá hủy chủ yếu loại tế bào nào của cơ thể?",
       "options": [
-        "A. Tế bào miễn dịch (đặc biệt là tế bào lympho T-CD4, đại thực bào, tế bào tua)",
+        "A. Tế bào miễn dịch (lympho T-CD4, đại thực bào, tế bào tua)",
         "B. Tế bào biểu mô các mô cơ quan",
         "C. Tế bào thần kinh ngoại biên",
         "D. Tế bào hồng cầu"
       ],
       "correct_idx": 0,
-      "ans": "A. Tế bào miễn dịch (đặc biệt là tế bào lympho T-CD4, đại thực bào, tế bào tua)",
+      "ans": "A. Tế bào miễn dịch (lympho T-CD4, đại thực bào, tế bào tua)",
       "hint": "Gợi ý (Miễn dịch học): HIV có tính hướng chọn lọc vào các tế bào của hệ thống miễn dịch có biểu lộ phân tử CD4 cùng đồng thụ thể CCR5/CXCR4 trên màng tế bào, mà đích tấn công và phá hủy chủ yếu là tế ...",
       "exp": "HIV có tính hướng chọn lọc vào các tế bào của hệ thống miễn dịch có biểu lộ phân tử CD4 cùng đồng thụ thể CCR5/CXCR4 trên màng tế bào, mà đích tấn công và phá hủy chủ yếu là tế bào lympho T hỗ trợ (T-CD4+).\n\n• Ghi chú hiệu đính:\nĐã sửa lỗi chính tả 'miễm dịch' -> 'miễn dịch' và bổ sung phương án D. Đáp án khoanh xanh (A) là ĐÚNG, giữ nguyên."
     },
@@ -4852,7 +4852,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 263 (Phần IV). [Câu 60] Đặc điểm lâm sàng của thể Hồng ban đa dạng (Erythema multiforme) / Hội chứng Stevens-Johnson có bọng nước do dị ứng thuốc là:",
       "options": [
         "A. Có tổn thương hình bia bắn (target lesions), phẳng hoặc lồi, có thể có bọng nước ở trung tâm",
-        "B. Diện tích tổn thương bong trợt thượng bì > 30% diện tích cơ thể (đây là tiêu chuẩn của hội chứng Lyell / TEN)",
+        "B. Diện tích tổn thương bong trợt thượng bì > 30% diện tích cơ thể",
         "C. Bắt đầu sau một vài ngày dùng thuốc, có tổn thương bọng nước da - niêm mạc và các thể nặng có thể tiến triển từ SJS thành hội chứng Lyell (TEN)",
         "D. Xuất hiện ngay lập tức sau 5 phút tiêm thuốc"
       ],
@@ -4870,7 +4870,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 264 (Phần IV). [Câu 61] Biện pháp phòng chống muỗi truyền bệnh (hoặc ngăn ngừa nguy cơ mắc sốt rét / loại bỏ nơi sinh sản của muỗi):",
       "options": [
         "A. Ngủ màn",
-        "B. Vệ sinh môi trường (phát quang bụi rậm, khơi thông cống rãnh, loại bỏ ổ nước đọng diệt bọ gậy)",
+        "B. Vệ sinh môi trường",
         "C. Phun thuốc diệt muỗi",
         "D. Dùng hương xua muỗi"
       ],
@@ -4925,7 +4925,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 267 (Phần IV). [Câu 64] Bệnh ký sinh trùng Toxoplasma gondii (hoặc Sán dây/Giun xoắn) lây truyền sang người qua các con đường nào sau đây?",
       "options": [
-        "A. Ăn thịt động vật nấu chưa chín (thịt tái/sống chứa nang giả hoặc nang ấu trùng)",
+        "A. Ăn thịt động vật nấu chưa chín",
         "B. Ăn rau sống, hoa quả, uống nước nhiễm mầm bệnh (nang trứng/trứng)",
         "C. Cả A và B đều đúng (đối với Toxoplasma gondii và Sán dây lợn)",
         "D. Lây qua đường hô hấp"
@@ -4943,13 +4943,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 268 (Phần IV). [Câu 65] Thuốc kháng virus cúm Amantadin (và Rimantadin) có cơ chế tác dụng là:",
       "options": [
-        "A. Ức chế kênh ion protein M2 của virus cúm A (ngăn cản quá trình acid hóa và cởi vỏ của virus)",
+        "A. Ức chế kênh ion protein M2 của virus cúm A",
         "B. Ức chế enzym Neuraminidase",
         "C. Ức chế enzym sao chép ngược",
         "D. Ức chế enzym Protease"
       ],
       "correct_idx": 0,
-      "ans": "A. Ức chế kênh ion protein M2 của virus cúm A (ngăn cản quá trình acid hóa và cởi vỏ của virus)",
+      "ans": "A. Ức chế kênh ion protein M2 của virus cúm A",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Amantadin và Rimantadin tác động đặc hiệu bằng cách gắn và phong bế kênh ion H+ là protein M2 trên màng vỏ của virus cúm A.",
       "exp": "Amantadin và Rimantadin tác động đặc hiệu bằng cách gắn và phong bế kênh ion H+ là protein M2 trên màng vỏ của virus cúm A. Khi kênh M2 bị khóa, ion H+ từ endosome của tế bào chủ không thể đi vào bên trong hạt virus để làm giảm pH, khiến phức hợp ribonucleoprotein không tách rời khỏi protein nền M1 được — tức là ngăn cản giai đoạn CỞI VỎ (uncoating) giải phóng ARN của virus cúm A vào bào tương.\n\n• Ghi chú hiệu đính:\nĐã sửa lỗi chính tả 'Amntin' thành 'Amantadin' và bổ sung các phương án nhiễu B, C, D. Đáp án khoanh xanh (A. Ức chế M2) là ĐÚNG, giữ nguyên."
     },
@@ -5061,7 +5061,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Khởi phát cơn hen và làm tăng nguy cơ hen phế quản mất kiểm soát",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Tiếp xúc với dị nguyên ở người bệnh hen dị ứng sẽ kích hoạt phản ứng quá mẫn typ I trên niêm mạc đường thở, gây co thắt phế quản cấp tính, tăng viêm mạn tính đường thở và làm bệ...",
-      "exp": "Tiếp xúc với dị nguyên ở người bệnh hen dị ứng sẽ kích hoạt phản ứng quá mẫn typ I trên niêm mạc đường thở, gây co thắt phế quản cấp tính, tăng viêm mạn tính đường thở và làm bệnh hen phế quản mất kiểm soát.\nTài liệu gốc: Một-cậu-bé-chơi-đá-bóng.docx\nPhân tích tình huống lâm sàng: 'Một cậu bé chơi đá bóng, bị ngã dập, xước chảy máu ở đầu gối. Do mải chơi không để ý nên ngày hôm sau, cậu thấy tại chỗ xước tấy đỏ, và đau tức. Ngày tiếp theo, cậu bé cảm thấy mệt và sốt nhẹ, tại chỗ vết thương sưng tấy đỏ nhiều hơn và đi lại rất khó khăn.'\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D. Đáp án khoanh xanh (B. Tăng hen phế quản mất kiểm soát) là ĐÚNG, giữ nguyên."
+      "exp": "Tiếp xúc với dị nguyên ở người bệnh hen dị ứng sẽ kích hoạt phản ứng quá mẫn typ I trên niêm mạc đường thở, gây co thắt phế quản cấp tính, tăng viêm mạn tính đường thở và làm bệnh hen phế quản mất kiểm soát.\nPhân tích tình huống lâm sàng: 'Một cậu bé chơi đá bóng, bị ngã dập, xước chảy máu ở đầu gối. Do mải chơi không để ý nên ngày hôm sau, cậu thấy tại chỗ xước tấy đỏ, và đau tức. Ngày tiếp theo, cậu bé cảm thấy mệt và sốt nhẹ, tại chỗ vết thương sưng tấy đỏ nhiều hơn và đi lại rất khó khăn.'\n\n• Ghi chú hiệu đính:\nĐã bổ sung phương án D. Đáp án khoanh xanh (B. Tăng hen phế quản mất kiểm soát) là ĐÚNG, giữ nguyên."
     },
     {
       "id": "q_275",
@@ -5090,13 +5090,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Sinh lý bệnh & Dị ứng",
       "q": "Câu 276 (Phần V). [Câu 2] Các hoạt động liên quan chặt chẽ nhất với bản chất sinh học (ý nghĩa bảo vệ) của phản ứng viêm là:",
       "options": [
-        "A. Tập trung bạch cầu, tạo điều kiện thực bào (và Bao vây, khu trú tác nhân gây viêm để loại trừ)",
+        "A. Tập trung bạch cầu, tạo điều kiện thực bào và khu trú tác nhân gây viêm",
         "B. Sung huyết động mạch",
         "C. Sưng, nóng, đỏ, đau",
         "D. Bao vây, khu trú tác nhân gây viêm để loại trừ"
       ],
       "correct_idx": 0,
-      "ans": "A. Tập trung bạch cầu, tạo điều kiện thực bào (và Bao vây, khu trú tác nhân gây viêm để loại trừ)",
+      "ans": "A. Tập trung bạch cầu, tạo điều kiện thực bào và khu trú tác nhân gây viêm",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Theo Giáo trình Sinh lý bệnh (ĐHYHN):\n• Về bản chất cơ chế: Trung tâm của phản ứng viêm là sự tập trung bạch cầu tới ổ viêm và thực hiện chức năng thực bào (A) — các biến đổi tu...",
       "exp": "Theo Giáo trình Sinh lý bệnh (ĐHYHN):\n• Về bản chất cơ chế: Trung tâm của phản ứng viêm là sự tập trung bạch cầu tới ổ viêm và thực hiện chức năng thực bào (A) — các biến đổi tuần hoàn (sung huyết, ứ máu) cũng đều phục vụ cho việc đưa bạch cầu đến ổ viêm và tạo môi trường thuận lợi cho thực bào.\n• Về ý nghĩa sinh học bảo vệ đối với toàn cơ thể: Phản ứng viêm nhằm bao vây, khu trú tác nhân gây viêm tại chỗ để tiêu diệt và loại trừ chúng (D), ngăn không cho vi sinh vật lan tràn vào máu gây nhiễm khuẩn huyết.\n\n• Ghi chú hiệu đính:\nPhân tích theo Giáo trình Sinh lý bệnh (Trường Đại học Y Hà Nội - Bài Sinh lý bệnh quá trình Viêm): Giáo trình ĐHYHN nhấn mạnh: 'Thực chất của viêm là phản ứng tế bào mà trung tâm là hoạt động thực bào nhằm loại trừ tác nhân gây viêm; mọi biến đổi khác (như rối loạn vận mạch, tạo dịch rỉ viêm) đều nhằm mục đích tập trung bạch cầu tới ổ viêm và tạo điều kiện cho thực bào, đồng thời bao vây khu trú không cho tác nhân gây viêm lan rộng'. Trong câu hỏi trắc nghiệm của Bộ môn Sinh lý bệnh - Miễn dịch ĐHYHN, cả A ('Tập trung bạch cầu, tạo điều kiện thực bào' — thể hiện bản chất trung tâm của viêm) và D ('Bao vây, khu trú tác nhân gây viêm để loại trừ' — thể hiện ý nghĩa sinh học bảo vệ của viêm) đều là câu chữ trích từ giáo trình, trong đó A phản ánh trực tiếp nhất bản chất hoạt động tế bào của viêm (hoặc D nếu hỏi mục đích sinh học cuối cùng). Dưới đây phân tích rõ cả A và D.",
       "stem_id": "case_s22_p5_viem_cap"
@@ -5224,12 +5224,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 283 (Phần V). [Câu 9] Yếu tố đóng vai trò chính làm tăng nhiệt độ (Nóng - Calor) tại ổ viêm là:",
       "options": [
         "A. Tăng hoạt động của bạch cầu tại ổ viêm",
-        "B. Sung huyết động mạch (tăng lượng máu động mạch mang nhiệt từ trung tâm ra ngoại vi kèm tăng chuyển hóa)",
+        "B. Sung huyết động mạch",
         "C. Tăng oxy hóa tại ổ viêm",
         "D. Xuất hiện nhiều chất gây sốt nội sinh"
       ],
       "correct_idx": 1,
-      "ans": "B. Sung huyết động mạch (tăng lượng máu động mạch mang nhiệt từ trung tâm ra ngoại vi kèm tăng chuyển hóa)",
+      "ans": "B. Sung huyết động mạch",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Theo Giáo trình Sinh lý bệnh (ĐHYHN), triệu chứng NÓNG (tăng nhiệt độ tại ổ viêm da/ngoại vi) là hậu quả trực tiếp và chủ yếu của hiện tượng SUNG HUYẾT ĐỘNG MẠCH (B): các tiểu đ...",
       "exp": "Theo Giáo trình Sinh lý bệnh (ĐHYHN), triệu chứng NÓNG (tăng nhiệt độ tại ổ viêm da/ngoại vi) là hậu quả trực tiếp và chủ yếu của hiện tượng SUNG HUYẾT ĐỘNG MẠCH (B): các tiểu động mạch giãn rộng đưa một lượng lớn máu động mạch có nhiệt độ cao (37°C từ trung tâm cơ thể) đến vùng mô ngoại vi (vốn bình thường chỉ khoảng 32–34°C), đồng thời quá trình tăng chuyển hóa và oxy hóa tại ổ viêm (C) cũng góp phần sinh nhiệt tại chỗ. (Còn chất gây sốt nội sinh ở phương án D tác động lên trung tâm điều nhiệt vùng dưới đồi gây SỐT toàn thân chứ không phải cơ chế trực tiếp làm nóng tại chỗ ổ viêm).\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ. Giải thích rõ mối liên hệ giữa Sung huyết động mạch (B) và Tăng chuyển hóa/oxy hóa tại ổ viêm (C) theo giáo trình ĐHYHN.",
       "stem_id": "case_s22_p5_viem_cap"
@@ -5250,7 +5250,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 0,
       "ans": "A. IL-1, IL-6, TNF (TNF-α)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Các chất gây sốt nội sinh (Endogenous pyrogens) quan trọng nhất được đại thực bào và bạch cầu tiết ra tại ổ viêm là bộ ba cytokin tiền viêm: Interleukin-1 (IL-1), Interleukin-6 ...",
-      "exp": "Các chất gây sốt nội sinh (Endogenous pyrogens) quan trọng nhất được đại thực bào và bạch cầu tiết ra tại ổ viêm là bộ ba cytokin tiền viêm: Interleukin-1 (IL-1), Interleukin-6 (IL-6) và Yếu tố hoại tử u (TNF-α) (ngoài ra còn có IFN). Chúng theo máu lên tác động vào các tế bào nội mô mạch máu vùng cơ quan quanh não thất ở vùng dưới đồi (Hypothalamus), kích hoạt enzym Cyclooxygenase-2 (COX-2) tổng hợp Prostaglandin E2 (PGE2), làm nâng điểm đặt nhiệt (set-point) của trung tâm điều nhiệt và gây sốt toàn thân. (Bradykinin ở B và D là chất trung gian gây đau và giãn mạch tại chỗ, không phải cytokin gây sốt).\nTài liệu gốc: Giun-sán-ký-sinh-đáp-án.docx\nGiải chi tiết toàn bộ 91 câu hỏi trắc nghiệm trong file 'Giun-sán-ký-sinh-đáp-án.docx', bao gồm việc bổ sung đáp án cho các câu bị khuyết và đính chính các câu có đáp án gốc bị sai lệch so với chuẩn chuyên môn Ký sinh trùng Y học.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ và chính xác, giữ nguyên nội dung và đáp án.",
+      "exp": "Các chất gây sốt nội sinh (Endogenous pyrogens) quan trọng nhất được đại thực bào và bạch cầu tiết ra tại ổ viêm là bộ ba cytokin tiền viêm: Interleukin-1 (IL-1), Interleukin-6 (IL-6) và Yếu tố hoại tử u (TNF-α) (ngoài ra còn có IFN). Chúng theo máu lên tác động vào các tế bào nội mô mạch máu vùng cơ quan quanh não thất ở vùng dưới đồi (Hypothalamus), kích hoạt enzym Cyclooxygenase-2 (COX-2) tổng hợp Prostaglandin E2 (PGE2), làm nâng điểm đặt nhiệt (set-point) của trung tâm điều nhiệt và gây sốt toàn thân. (Bradykinin ở B và D là chất trung gian gây đau và giãn mạch tại chỗ, không phải cytokin gây sốt).\nGiải chi tiết toàn bộ 91 câu hỏi trắc nghiệm trong bộ câu hỏi Ký sinh trùng, bao gồm việc bổ sung đáp án cho các câu bị khuyết và đính chính các câu có đáp án gốc bị sai lệch so với chuẩn chuyên môn Ký sinh trùng Y học.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ và chính xác, giữ nguyên nội dung và đáp án.",
       "stem_id": "case_s22_p5_viem_cap"
     },
     {
@@ -5299,14 +5299,14 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 287 (Phần VI). [Câu 3] Bạch cầu ái toan (Eosinophil) thường KHÔNG tăng khi người nhiễm loại KST nào sau đây:",
       "options": [
-        "A. Giardia intestinalis (Trùng roi thìa) — và E. Plasmodium falciparum.",
+        "A. Giardia intestinalis (Trùng roi thìa).",
         "B. Ascaris lumbricoides (Giun đũa).",
         "C. Ancylostoma duodenale (Giun móc).",
         "D. Toxocara canis (Giun đũa chó).",
         "E. Plasmodium falciparum (KST sốt rét)."
       ],
       "correct_idx": 0,
-      "ans": "A. Giardia intestinalis (Trùng roi thìa) — và E. Plasmodium falciparum.",
+      "ans": "A. Giardia intestinalis (Trùng roi thìa).",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Quy luật miễn dịch ký sinh trùng: Bạch cầu hạt ái toan (Eosinophil) tăng cao (nhờ IL-5 của tế bào Th2) là đặc trưng của nhiễm GIUN SÁN đa bào (Helminths), nhất là khi ấu trùng g...",
       "exp": "Quy luật miễn dịch ký sinh trùng: Bạch cầu hạt ái toan (Eosinophil) tăng cao (nhờ IL-5 của tế bào Th2) là đặc trưng của nhiễm GIUN SÁN đa bào (Helminths), nhất là khi ấu trùng giun sán di chuyển trong mô và máu (Giun đũa B, Giun móc C, Toxocara D). Trong khi đó, nhiễm ĐƠN BÀO (Protozoa) như Giardia intestinalis (A), Entamoeba histolytica hay KST sốt rét Plasmodium falciparum (E) hầu như không gây tăng bạch cầu ái toan trong máu.\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH ĐÁP ÁN GỐC BỊ SAI NGHIÊM TRỌNG:\nTrong file gốc, đáp án được gõ sẵn là 'B' (Ascaris lumbricoides - Giun đũa). Đây là đáp án SAI về mặt Y học! Theo Giáo trình Ký sinh trùng Y học và Huyết học: Nhiễm các loài GIUN SÁN đa bào (đặc biệt là giun có giai đoạn ấu trùng chu du qua máu/phổi/mô như Giun đũa Ascaris lumbricoides - B, Giun móc Ancylostoma duodenale - C, và Ấu trùng giun đũa chó Toxocara canis - D) gây phản ứng tăng bạch cầu ái toan rất mạnh (có thể lên tới 20–50% trong hội chứng Loeffler do ấu trùng giun đũa!).\nNgược lại, nhiễm ĐƠN BÀO (Protozoa) như Giardia intestinalis (A - chỉ bám bề mặt niêm mạc ruột) và Plasmodium falciparum (E - KST sốt rét nội hồng cầu) THƯỜNG KHÔNG LÀM TĂNG BẠCH CẦU ÁI TOAN. Do đó đáp án đúng phải đổi từ B sang A (Giardia intestinalis) và E (Plasmodium falciparum)!",
       "is_trap": true,
@@ -5587,7 +5587,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 302 (Phần VI). [Câu 18] Vật chủ phụ (vật chủ trung gian) là:",
       "options": [
         "A. Vật chủ chứa KST ở dạng trưởng thành.",
-        "B. Vật chủ chứa KST ở giai đoạn ấu trùng (hoặc dạng nang ấu trùng).",
+        "B. Vật chủ chứa KST ở giai đoạn ấu trùng.",
         "C. Vật chủ chứa KST thực hiện sinh sản bằng hình thức vô tính.",
         "D. Câu B và C đúng.",
         "E. Câu A và C đúng."
@@ -5644,7 +5644,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 305 (Phần VI). [Câu 21] Phương thức sinh sản của ký sinh trùng có thể là:",
       "options": [
         "A. Phương thức sinh sản hữu tính.",
-        "B. Sinh sản đơn tính (trinh sản - parthenogenesis, như ở giun lươn cái ký sinh).",
+        "B. Sinh sản đơn tính (trinh sản).",
         "C. Sinh sản vô tính.",
         "D. Tất cả đúng."
       ],
@@ -5661,9 +5661,9 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 306 (Phần VI). [Câu 22] Phương thức sinh sản của ký sinh trùng còn có thể bao gồm:",
       "options": [
-        "A. Sinh sản đa phôi (Polyembryony - từ 1 trứng đẻ ra tạo hàng ngàn ấu trùng đuôi ở sán lá).",
+        "A. Sinh sản đa phôi (Polyembryony).",
         "B. Sinh sản tái sinh / phân cắt.",
-        "C. Sinh sản nảy chồi (như nang sán dây chó Echinococcus granulosus hoặc nấm men).",
+        "C. Sinh sản nảy chồi.",
         "D. Tất cả đúng."
       ],
       "correct_idx": 3,
@@ -5699,13 +5699,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 308 (Phần VI). [Câu 24] Chu kỳ đơn giản nhất của ký sinh trùng là chu kỳ:",
       "options": [
         "A. Kiểu chu kỳ: Mầm bệnh từ người ra ngoại cảnh vào 1 vật chủ trung gian rồi vật chủ trung gian đưa mầm bệnh vào người.",
-        "B. Kiểu chu kỳ 1: Mầm bệnh từ người thải ra ngoại cảnh 1 thời gian ngắn (hoặc tiếp xúc trực tiếp) rồi lại xâm nhập thẳng vào người (không cần vật chủ trung gian).",
+        "B. Kiểu chu kỳ 1: Mầm bệnh từ người thải ra ngoại cảnh thời gian ngắn rồi xâm nhập thẳng vào người.",
         "C. Kiểu chu kỳ: Mầm bệnh từ người hoặc động vật vào vật chủ trung gian rồi VCTG đưa mầm bệnh vào người.",
         "D. Mầm bệnh ở người hoặc động vật được thải ra ngoại cảnh, sau đó xâm nhập vào vật chủ trung gian truyền bệnh (các loại giáp xác hoặc thủy sinh)...",
         "E. Tất cả các câu trên đều sai."
       ],
       "correct_idx": 1,
-      "ans": "B. Kiểu chu kỳ 1: Mầm bệnh từ người thải ra ngoại cảnh 1 thời gian ngắn (hoặc tiếp xúc trực tiếp) rồi lại xâm nhập thẳng vào người (không cần vật chủ trung gian).",
+      "ans": "B. Kiểu chu kỳ 1: Mầm bệnh từ người thải ra ngoại cảnh thời gian ngắn rồi xâm nhập thẳng vào người.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Chu kỳ đơn giản nhất của ký sinh trùng chỉ cần 1 vật chủ duy nhất là người (không cần vật chủ phụ/trung gian): Ví dụ trực tiếp từ người sang người (Trichomonas vaginalis, cái gh...",
       "exp": "Chu kỳ đơn giản nhất của ký sinh trùng chỉ cần 1 vật chủ duy nhất là người (không cần vật chủ phụ/trung gian): Ví dụ trực tiếp từ người sang người (Trichomonas vaginalis, cái ghẻ) hoặc từ người thải ra ngoại cảnh phát triển một thời gian ngắn rồi xâm nhập lại vào người (Giun kim, Giun đũa, Giun tóc, Giun móc, Amip lỵ, Giardia).\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án B."
     },
@@ -5745,7 +5745,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 4,
       "ans": "E. Thường xuyên gây các biến chứng cấp tính nghiêm trọng.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Bốn đặc điểm A (phổ biến theo vùng), B (có thời hạn), C (kéo dài lâu dài do tái nhiễm) và D (diễn biến âm thầm, lặng lẽ) đều là các đặc điểm kinh điển của bệnh ký sinh trùng.",
-      "exp": "Bốn đặc điểm A (phổ biến theo vùng), B (có thời hạn), C (kéo dài lâu dài do tái nhiễm) và D (diễn biến âm thầm, lặng lẽ) đều là các đặc điểm kinh điển của bệnh ký sinh trùng. Bệnh KST thường gây hao손 sức khỏe từ từ chứ không thường xuyên gây biến chứng cấp tính rầm rộ (trừ một số trường hợp đặc biệt).\n\n• Ghi chú hiệu đính:\nBỔ SUNG ĐÁP ÁN BỊ KHUYẾT TRONG FILE GỐC: Trong file gốc, Câu 26 này bị mất ký tự đáp án ở cuối dòng E (do bị dính liền với Câu 27). Đã tách riêng Câu 26 và bổ sung đáp án chuẩn xác là E."
+      "exp": "Bốn đặc điểm A (phổ biến theo vùng), B (có thời hạn), C (kéo dài lâu dài do tái nhiễm) và D (diễn biến âm thầm, lặng lẽ) đều là các đặc điểm kinh điển của bệnh ký sinh trùng. Bệnh KST thường gây hao tổn sức khỏe từ từ chứ không thường xuyên gây biến chứng cấp tính rầm rộ (trừ một số trường hợp đặc biệt).\n\n• Ghi chú hiệu đính:\nBỔ SUNG ĐÁP ÁN BỊ KHUYẾT TRONG FILE GỐC: Trong file gốc, Câu 26 này bị mất ký tự đáp án ở cuối dòng E (do bị dính liền với Câu 27). Đã tách riêng Câu 26 và bổ sung đáp án chuẩn xác là E."
     },
     {
       "id": "q_311",
@@ -5873,11 +5873,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Đúng vì giun ký sinh đường ruột sẽ gây nên các kích thích làm rối loạn nhu động ruột.",
         "B. Sai vì không phải tất cả các loại giun đường ruột đều gây rối loạn tiêu hóa.",
         "C. Đúng vì giun đường ruột hấp thu các chất dinh dưỡng trong ruột sẽ làm rối loạn hấp thu của ruột.",
-        "D. Sai vì không chỉ có giun ký sinh đường ruột mới biểu hiện lâm sàng bằng rối loạn tiêu hóa (triệu chứng không đặc hiệu, muốn chẩn đoán xác định phải dựa vào xét nghiệm).",
+        "D. Sai vì không chỉ có giun ký sinh đường ruột mới biểu hiện lâm sàng bằng rối loạn tiêu hóa.",
         "E. Đúng nếu kết hợp với yếu tố dịch tễ."
       ],
       "correct_idx": 3,
-      "ans": "D. Sai vì không chỉ có giun ký sinh đường ruột mới biểu hiện lâm sàng bằng rối loạn tiêu hóa (triệu chứng không đặc hiệu, muốn chẩn đoán xác định phải dựa vào xét nghiệm).",
+      "ans": "D. Sai vì không chỉ có giun ký sinh đường ruột mới biểu hiện lâm sàng bằng rối loạn tiêu hóa.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Trong chẩn đoán bệnh ký sinh trùng đường ruột:\n• Triệu chứng lâm sàng (rối loạn tiêu hóa) và dịch tễ chỉ có giá trị gợi ý, định hướng chẩn đoán vì rất dễ nhầm với các bệnh tiêu ...",
       "exp": "Trong chẩn đoán bệnh ký sinh trùng đường ruột:\n• Triệu chứng lâm sàng (rối loạn tiêu hóa) và dịch tễ chỉ có giá trị gợi ý, định hướng chẩn đoán vì rất dễ nhầm với các bệnh tiêu hóa khác (D).\n• Để chẩn đoán xác định, bắt buộc phải dựa vào xét nghiệm cận lâm sàng (xét nghiệm phân tìm trứng/ấu trùng hoặc thấy giun trưởng thành).\n\n• Ghi chú hiệu đính:\nNHẬN XÉT & ĐÍNH CHÍNH CHUYÊN MÔN: Trong file gốc đáp án để là 'A', nhưng xét nghiêm ngặt theo Giáo trình Ký sinh trùng Y học (Bài Chẩn đoán bệnh ký sinh trùng): Các triệu chứng rối loạn tiêu hóa (đau bụng, buồn nôn, tiêu chảy...) hoàn toàn KHÔNG ĐẶC HIỆU (rất nhiều bệnh nhiễm khuẩn, virus, bệnh lý nội ngoại khoa tiêu hóa đều có triệu chứng này, và nhiều người nhiễm giun nhẹ không có triệu chứng), nên lâm sàng chỉ có giá trị ĐỊNH HƯỚNG chứ không thể là yếu tố điển hình để chẩn đoán xác định! Do đó về mặt học thuật chuẩn xác, phương án D ('Sai vì không chỉ có giun ký sinh đường ruột mới biểu hiện lâm sàng bằng rối loạn tiêu hóa') là câu trả lời đúng đắn nhất (hoặc chỉ chọn A nếu câu hỏi hiểu theo nghĩa 'triệu chứng lâm sàng thường gặp nhất của giun đường ruột').",
       "is_trap": true,
@@ -6140,12 +6140,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Xét nghiệm dịch tá tràng.",
         "B. Phương pháp giấy bóng kính (Graham).",
-        "C. Xét nghiệm phong phú Kato (hoặc Kato-Katz).",
+        "C. Xét nghiệm phong phú Kato.",
         "D. Cấy phân.",
         "E. Chẩn đoán miễn dịch."
       ],
       "correct_idx": 2,
-      "ans": "C. Xét nghiệm phong phú Kato (hoặc Kato-Katz).",
+      "ans": "C. Xét nghiệm phong phú Kato.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Kỹ thuật phết phân dày Kato (và Kato-Katz) dùng giấy bóng kính ngâm hỗn hợp glycerin - xanh malachit làm trong phân giúp quan sát và đếm trứng giun đũa, giun tóc rất rõ và hiệu ...",
       "exp": "Kỹ thuật phết phân dày Kato (và Kato-Katz) dùng giấy bóng kính ngâm hỗn hợp glycerin - xanh malachit làm trong phân giúp quan sát và đếm trứng giun đũa, giun tóc rất rõ và hiệu quả.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án C."
     },
@@ -6418,10 +6418,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "B. Hình bầu dục, vỏ dày, xù xì, bên ngoài là lớp albumin.",
         "C. Hình cầu, vỏ dày, có tia.",
         "D. Hình bầu dục, hơi lép một bên, bên trong có sẵn ấu trùng.",
-        "E. Hình bầu dục dài đối xứng giống như quả cau (hoặc khay trà), vỏ dày nhẵn màu vàng nâu, hai đầu có hai nút nhầy trong suốt."
+        "E. Hình bầu dục dài đối xứng giống quả cau, vỏ dày nhẵn màu vàng nâu, hai đầu có hai nút nhầy."
       ],
       "correct_idx": 4,
-      "ans": "E. Hình bầu dục dài đối xứng giống như quả cau (hoặc khay trà), vỏ dày nhẵn màu vàng nâu, hai đầu có hai nút nhầy trong suốt.",
+      "ans": "E. Hình bầu dục dài đối xứng giống quả cau, vỏ dày nhẵn màu vàng nâu, hai đầu có hai nút nhầy.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Đặc điểm nhận dạng trứng các loài giun sán:\n• Trứng giun tóc (Trichuris trichiura - E): Hình quả cau (hoặc hình thoi/khay trà), kích thước 50 × 22 µm, vỏ dày nhẵn màu vàng bắt m...",
       "exp": "Đặc điểm nhận dạng trứng các loài giun sán:\n• Trứng giun tóc (Trichuris trichiura - E): Hình quả cau (hoặc hình thoi/khay trà), kích thước 50 × 22 µm, vỏ dày nhẵn màu vàng bắt màu sắc tố mật, hai cực có 2 nút nhầy sáng trong, bên trong là khối nhân mịn.\n• A là trứng giun móc/mỏ; B là trứng giun đũa điển hình; C là trứng sán dây Taenia; D là trứng giun kim.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án E."
     },
@@ -6434,13 +6434,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 347 (Phần VI). [Câu 63] Khi nhiễm nhiều giun tóc (Trichuris trichiura cường độ nặng), triệu chứng lâm sàng điển hình thường thấy là:",
       "options": [
         "A. Đau bụng và có cảm giác nóng rát ở vùng thượng vị.",
-        "B. Hội chứng giống lỵ (đau bụng, mót rặn, tiêu chảy phân nhầy máu kéo dài, có thể kèm sa trực tràng).",
+        "B. Hội chứng giống lỵ (đau bụng, mót rặn, tiêu chảy phân nhầy máu kéo dài).",
         "C. Chỉ sa trực tràng đơn độc không tiêu chảy.",
         "D. Đau vùng hố chậu phải cấp tính do giun chui ống mật.",
         "E. Ói ra giun."
       ],
       "correct_idx": 1,
-      "ans": "B. Hội chứng giống lỵ (đau bụng, mót rặn, tiêu chảy phân nhầy máu kéo dài, có thể kèm sa trực tràng).",
+      "ans": "B. Hội chứng giống lỵ (đau bụng, mót rặn, tiêu chảy phân nhầy máu kéo dài).",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Khi nhiễm nhẹ giun tóc thường không có triệu chứng.",
       "exp": "Khi nhiễm nhẹ giun tóc thường không có triệu chứng. Nhưng khi nhiễm nặng (hàng trăm đến hàng ngàn con), giun tóc ký sinh khắp đại tràng đến tận trực tràng, cắm sâu phần đầu vào niêm mạc gây viêm loét, kích thích đám rối thần kinh ruột làm bệnh nhân xuất hiện HỘI CHỨNG GIỐNG LỴ (đau quặn bụng, mót rặn liên tục, đi ngoài nhiều lần phân có nhầy và máu tươi), lâu ngày dẫn tới sa trực tràng và thiếu máu nhược sắc.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án B."
     },
@@ -6528,14 +6528,14 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 352 (Phần VI). [Câu 68] Giun tóc trưởng thành ký sinh ở đoạn nào của ống tiêu hóa?",
       "options": [
-        "A. Ruột già (Đại tràng, chủ yếu ở vùng manh tràng và ruột thừa).",
+        "A. Ruột già (Đại tràng, chủ yếu ở manh tràng và ruột thừa).",
         "B. Ruột non.",
         "C. Đường mật.",
         "D. Đường bạch huyết.",
         "E. Tá tràng."
       ],
       "correct_idx": 0,
-      "ans": "A. Ruột già (Đại tràng, chủ yếu ở vùng manh tràng và ruột thừa).",
+      "ans": "A. Ruột già (Đại tràng, chủ yếu ở manh tràng và ruột thừa).",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Giun tóc trưởng thành ký sinh ở RUỘT GIÀ (đại tràng), trong đó vị trí tập trung chủ yếu là vùng manh tràng; khi nhiễm rất nhiều có thể lan dọc khắp khung đại tràng xuống tới trự...",
       "exp": "Giun tóc trưởng thành ký sinh ở RUỘT GIÀ (đại tràng), trong đó vị trí tập trung chủ yếu là vùng manh tràng; khi nhiễm rất nhiều có thể lan dọc khắp khung đại tràng xuống tới trực tràng.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án A."
     },
@@ -6566,14 +6566,14 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 354 (Phần VI). [Câu 70] Giun tóc có chu kỳ phát triển thuộc kiểu chu kỳ:",
       "options": [
-        "A. Đơn giản (1 vật chủ là người, không qua chu du gan phổi).",
+        "A. Chu kỳ đơn giản (1 vật chủ là người, không qua chu du gan phổi).",
         "B. Phức tạp.",
         "C. Phải có điều kiện yếm khí.",
         "D. Cần môi trường nước.",
         "E. Cần có 2 vật chủ."
       ],
       "correct_idx": 0,
-      "ans": "A. Đơn giản (1 vật chủ là người, không qua chu du gan phổi).",
+      "ans": "A. Chu kỳ đơn giản (1 vật chủ là người, không qua chu du gan phổi).",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Chu kỳ của giun tóc thuộc kiểu chu kỳ đơn giản (Người → Ngoại cảnh → Người), thậm chí còn đơn giản hơn giun đũa vì khi ấu trùng giun tóc thoát vỏ ở ruột non, nó KHÔNG chu du qua...",
       "exp": "Chu kỳ của giun tóc thuộc kiểu chu kỳ đơn giản (Người → Ngoại cảnh → Người), thậm chí còn đơn giản hơn giun đũa vì khi ấu trùng giun tóc thoát vỏ ở ruột non, nó KHÔNG chu du qua gan - tim - phổi mà chỉ chui vào nhung mao ruột non vài ngày rồi đi thẳng xuống manh tràng phát triển thành giun trưởng thành.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án A."
     },
@@ -6587,12 +6587,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Quinin.",
         "B. Diethylcarbamazine (DEC).",
-        "C. Albendazole (hoặc Mebendazole).",
+        "C. Albendazole.",
         "D. Yomesan (Niclosamid).",
         "E. Fansidar."
       ],
       "correct_idx": 2,
-      "ans": "C. Albendazole (hoặc Mebendazole).",
+      "ans": "C. Albendazole.",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Thuốc điều trị giun tóc hiệu quả hiện nay là các dẫn xuất Benzimidazol gồm Mebendazole và Albendazole (thường dùng đợt 3 ngày nếu nhiễm nặng vì đầu giun tóc cắm sâu vào niêm mạc...",
       "exp": "Thuốc điều trị giun tóc hiệu quả hiện nay là các dẫn xuất Benzimidazol gồm Mebendazole và Albendazole (thường dùng đợt 3 ngày nếu nhiễm nặng vì đầu giun tóc cắm sâu vào niêm mạc đại tràng). Quinin và Fansidar là thuốc trị sốt rét; DEC trị giun chỉ; Yomesan trị sán dây.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án C."
     },
@@ -6852,7 +6852,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 369 (Phần VI). [Câu 85] Ấu trùng thực quản hình phình (Rhabditiform larva - giai đoạn I) của giun móc được hình thành ở đâu?",
       "options": [
         "A. Ở ruột non từ trứng do giun cái đẻ trong ruột.",
-        "B. Do giun cái đẻ trực tiếp ra ấu trùng ở ruột non (đây là đặc điểm của giun lươn, không phải giun móc).",
+        "B. Do giun cái đẻ trực tiếp ra ấu trùng ở ruột non.",
         "C. Nở ra từ trứng giun móc ở ngoại cảnh (sau 24 giờ trong điều kiện đất ẩm ấm).",
         "D. Ở ruột non, từ trứng do người nuốt vào.",
         "E. Từ ấu trùng thực quản hình ống ở ngoại cảnh."
@@ -6870,14 +6870,14 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 370 (Phần VI). [Câu 86] Tác hại bệnh lý nghiêm trọng và đặc trưng nhất của bệnh giun móc/mỏ mạn tính kéo dài là:",
       "options": [
-        "A. Thiếu máu nhược sắc, hồng cầu nhỏ (do thiếu sắt mạn tính).",
-        "B. Thiếu máu ưu sắc, hồng cầu to (đây là đặc điểm của sán dây cá Diphyllobothrium latum do chiếm Vitamin B12).",
+        "A. Thiếu máu nhược sắc, hồng cầu nhỏ.",
+        "B. Thiếu máu ưu sắc, hồng cầu to.",
         "C. Viêm tá tràng đưa đến thủng tá tràng cấp.",
         "D. Viêm tá tràng đưa đến ung thư tá tràng.",
         "E. Suy tim thực thể không thể bồi hoàn."
       ],
       "correct_idx": 0,
-      "ans": "A. Thiếu máu nhược sắc, hồng cầu nhỏ (do thiếu sắt mạn tính).",
+      "ans": "A. Thiếu máu nhược sắc, hồng cầu nhỏ.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Giun móc/mỏ dùng các móc răng hoặc mảnh sắc ở bao miệng ngoạm chặt vào niêm mạc tá tràng để hút máu, đồng thời tiết ra chất chống đông máu (ức chế yếu tố Xa và VIIa) làm vết cắn...",
       "exp": "Giun móc/mỏ dùng các móc răng hoặc mảnh sắc ở bao miệng ngoạm chặt vào niêm mạc tá tràng để hút máu, đồng thời tiết ra chất chống đông máu (ức chế yếu tố Xa và VIIa) làm vết cắn tiếp tục rỉ máu ngay cả khi giun đã chuyển sang cắn chỗ khác. Mất máu rỉ rả kéo dài làm cạn kiệt kho dự trữ sắt của cơ thể, dẫn tới THIẾU MÁU THIẾU SẮT với đặc điểm huyết học là thiếu máu NHƯỢC SẮC, HỒNG CẦU NHỎ.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án A."
     },
@@ -6891,12 +6891,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Bệnh lý thực thể tại van tim, có khả năng bồi hoàn.",
         "B. Bệnh lý thực thể của tim, không có khả năng bồi hoàn.",
-        "C. Bệnh lý cơ năng của tim (do thiếu máu mạn tính nặng làm tim phải tăng cung lượng bù trừ), có khả năng hồi phục (bồi hoàn) hoàn toàn khi điều trị hết giun và bù đủ máu/sắt.",
+        "C. Bệnh lý cơ năng của tim, có khả năng bồi hoàn hoàn toàn khi điều trị hết giun và thiếu máu.",
         "D. Bệnh lý cơ năng của tim, không có khả năng bồi hoàn.",
         "E. Bệnh tim bẩm sinh phát triển khi nhiễm giun."
       ],
       "correct_idx": 2,
-      "ans": "C. Bệnh lý cơ năng của tim (do thiếu máu mạn tính nặng làm tim phải tăng cung lượng bù trừ), có khả năng hồi phục (bồi hoàn) hoàn toàn khi điều trị hết giun và bù đủ máu/sắt.",
+      "ans": "C. Bệnh lý cơ năng của tim, có khả năng bồi hoàn hoàn toàn khi điều trị hết giun và thiếu máu.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Suy tim ở bệnh nhân nhiễm giun móc nặng là suy tim cung lượng cao mang tính chất CƠ NĂNG hậu quả của tình trạng thiếu máu thiếu sắt mạn tính trầm trọng (cấu trúc giải phẫu van t...",
       "exp": "Suy tim ở bệnh nhân nhiễm giun móc nặng là suy tim cung lượng cao mang tính chất CƠ NĂNG hậu quả của tình trạng thiếu máu thiếu sắt mạn tính trầm trọng (cấu trúc giải phẫu van tim hoàn toàn bình thường, tiếng thổi tâm thu ở tim chỉ là tiếng thổi cơ năng do máu loãng), vì vậy hoàn toàn CÓ KHẢ NĂNG BỒI HOÀN (hồi phục hoàn toàn) sau khi tẩy sạch giun móc và điều trị bù sắt/truyền máu.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án C."
     },
@@ -6967,14 +6967,14 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. DEC (Diethylcarbamazine).",
         "B. Quinin.",
-        "C. Mebendazole (hoặc Albendazole, Pyrantel pamoate).",
+        "C. Mebendazole.",
         "D. Metronidazole.",
         "E. Piperazine."
       ],
       "correct_idx": 2,
-      "ans": "C. Mebendazole (hoặc Albendazole, Pyrantel pamoate).",
+      "ans": "C. Mebendazole.",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Thuốc lựa chọn hàng đầu để tẩy giun móc/mỏ là nhóm Benzimidazol (Albendazole 400mg liều duy nhất hoặc Mebendazole 500mg liều duy nhất / 100mg × 2 lần/ngày trong 3 ngày) hoặc Pyr...",
-      "exp": "Thuốc lựa chọn hàng đầu để tẩy giun móc/mỏ là nhóm Benzimidazol (Albendazole 400mg liều duy nhất hoặc Mebendazole 500mg liều duy nhất / 100mg × 2 lần/ngày trong 3 ngày) hoặc Pyrantel pamoate, kết hợp bổ sung viên sắt và acid folic để điều trị thiếu máu.\nTài liệu gốc: Bản sao của [K118] (S2.2) Review lần 1.docx\nGiải chi tiết toàn bộ 53 mục câu hỏi thuộc 5 chủ đề (I. Vi khuẩn và Miễn dịch; II. Virus; III. Ký sinh trùng; IV. Thuốc; V. Bệnh lý) trong tài liệu Review lần 1 của K118.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án C."
+      "exp": "Thuốc lựa chọn hàng đầu để tẩy giun móc/mỏ là nhóm Benzimidazol (Albendazole 400mg liều duy nhất hoặc Mebendazole 500mg liều duy nhất / 100mg × 2 lần/ngày trong 3 ngày) hoặc Pyrantel pamoate, kết hợp bổ sung viên sắt và acid folic để điều trị thiếu máu.\nGiải chi tiết toàn bộ 53 mục câu hỏi thuộc 5 chủ đề (I. Vi khuẩn và Miễn dịch; II. Virus; III. Ký sinh trùng; IV. Thuốc; V. Bệnh lý) trong tài liệu Review lần 1 của K118.\n\n• Ghi chú hiệu đính:\nCâu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án C."
     },
     {
       "id": "q_376",
@@ -7057,12 +7057,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 380 (Phần VII). [Chủ đề I - Câu 5] [Vi khuẩn & Miễn dịch] Tế bào NK tiêu diệt tế bào đích bằng cơ chế:",
       "options": [
         "A. Phụ thuộc MHC I",
-        "B. Không phụ thuộc (không bị giới hạn bởi sự trình diện kháng nguyên trên) MHC I",
+        "B. Không phụ thuộc sự trình diện kháng nguyên trên MHC I",
         "C. Không phụ thuộc MHC II",
         "D. Phụ thuộc MHC II"
       ],
       "correct_idx": 1,
-      "ans": "B. Không phụ thuộc (không bị giới hạn bởi sự trình diện kháng nguyên trên) MHC I",
+      "ans": "B. Không phụ thuộc sự trình diện kháng nguyên trên MHC I",
       "hint": "Gợi ý (Miễn dịch học): Tế bào NK tiêu diệt tế bào nhiễm virus và tế bào ung thư mà không đòi hỏi kháng nguyên phải được trình diện đặc hiệu trên phân tử MHC lớp I như tế bào Tc.",
       "exp": "Tế bào NK tiêu diệt tế bào nhiễm virus và tế bào ung thư mà không đòi hỏi kháng nguyên phải được trình diện đặc hiệu trên phân tử MHC lớp I như tế bào Tc.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ, giữ nguyên nội dung và đáp án."
     },
@@ -7095,10 +7095,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Xâm nhập",
         "B. Hấp phụ",
         "C. Giải phóng",
-        "D. Sinh tổng hợp (tổng hợp các thành phần protein và acid nucleic của virus)"
+        "D. Sinh tổng hợp"
       ],
       "correct_idx": 3,
-      "ans": "D. Sinh tổng hợp (tổng hợp các thành phần protein và acid nucleic của virus)",
+      "ans": "D. Sinh tổng hợp",
       "hint": "Gợi ý (Vi sinh Y học): Interferon kích hoạt tế bào chủ tổng hợp Protein kinase R (ức chế dịch mã protein virus) và 2',5'-oligoadenylate synthetase (hoạt hóa RNase L cắt mARN virus), qua đó ức chế giai...",
       "exp": "Interferon kích hoạt tế bào chủ tổng hợp Protein kinase R (ức chế dịch mã protein virus) và 2',5'-oligoadenylate synthetase (hoạt hóa RNase L cắt mARN virus), qua đó ức chế giai đoạn sinh tổng hợp của virus.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ, giữ nguyên nội dung và đáp án."
     },
@@ -7274,13 +7274,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 392 (Phần VII). [Chủ đề III - Câu 3] [Ký sinh trùng] Loại ký sinh trùng nào KHÔNG phòng tránh được hoàn toàn chỉ bằng biện pháp ăn chín uống sôi?",
       "options": [
-        "A. Giun lươn (Strongyloides stercoralis - do ấu trùng từ đất chủ động xuyên qua da khi đi chân đất)",
+        "A. Giun lươn (Strongyloides stercoralis)",
         "B. Giun đũa (Ascaris lumbricoides)",
         "C. Giun tóc (Trichuris trichiura)",
         "D. Sán lá gan lớn (Fasciola hepatica)"
       ],
       "correct_idx": 0,
-      "ans": "A. Giun lươn (Strongyloides stercoralis - do ấu trùng từ đất chủ động xuyên qua da khi đi chân đất)",
+      "ans": "A. Giun lươn (Strongyloides stercoralis)",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Ấu trùng giun lươn xâm nhập chủ động qua da khi đi chân đất tiếp xúc với đất ẩm, nên dù ăn chín uống sôi vẫn có thể bị nhiễm nếu không mang giày dép bảo hộ.",
       "exp": "Ấu trùng giun lươn xâm nhập chủ động qua da khi đi chân đất tiếp xúc với đất ẩm, nên dù ăn chín uống sôi vẫn có thể bị nhiễm nếu không mang giày dép bảo hộ.\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác (khớp với File 3 Câu 57). Đáp án giữ nguyên: Giun lươn (Strongyloides stercoralis)."
     },
@@ -7311,12 +7311,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 394 (Phần VII). [Chủ đề III - Câu 5] [Ký sinh trùng] Loài ký sinh trùng chưa phát hiện ổ lưu hành nội địa ở Việt Nam (trừ ngoại lai):",
       "options": [
         "A. Giun lươn (Strongyloides stercoralis)",
-        "B. Leishmania spp. (hoặc Schistosoma spp.)",
+        "B. Leishmania spp.",
         "C. Giun xoắn (Trichinella spiralis)",
         "D. Sán lá gan lớn (Fasciola)"
       ],
       "correct_idx": 1,
-      "ans": "B. Leishmania spp. (hoặc Schistosoma spp.)",
+      "ans": "B. Leishmania spp.",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Đơn bào Leishmania (truyền qua muỗi cát) và sán máng người Schistosoma chưa có ổ lưu hành nội địa tại Việt Nam.",
       "exp": "Đơn bào Leishmania (truyền qua muỗi cát) và sán máng người Schistosoma chưa có ổ lưu hành nội địa tại Việt Nam.\n\n• Ghi chú hiệu đính:\nĐã hoàn thiện tên 'leish…' thành 'Leishmania spp.' và bổ sung C, D. Đáp án giữ nguyên là B."
     },
@@ -7346,13 +7346,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Ký sinh trùng & Nấm Y học",
       "q": "Câu 396 (Phần VII). [Chủ đề III - Câu 7] [Ký sinh trùng] Loại bệnh phẩm nào giúp phát hiện được nhiều loài ký sinh trùng phổ biến nhất ở người?",
       "options": [
-        "A. Bệnh phẩm Phân (giúp phát hiện trứng, ấu trùng, đốt sán, bào nang và thể hoạt động của đa số giun sán, đơn bào)",
+        "A. Bệnh phẩm Phân",
         "B. Bệnh phẩm Nước tiểu",
         "C. Bệnh phẩm Đờm",
         "D. Bệnh phẩm Dịch não tủy"
       ],
       "correct_idx": 0,
-      "ans": "A. Bệnh phẩm Phân (giúp phát hiện trứng, ấu trùng, đốt sán, bào nang và thể hoạt động của đa số giun sán, đơn bào)",
+      "ans": "A. Bệnh phẩm Phân",
       "hint": "Gợi ý (Ký sinh trùng & Nấm Y học): Phần lớn các loài giun sán (giun đũa, giun tóc, giun móc, giun lươn, sán lá gan, sán lá ruột, sán dây) và đơn bào đường ruột (amip, trùng roi Giardia, trùng lông Balantidium col...",
       "exp": "Phần lớn các loài giun sán (giun đũa, giun tóc, giun móc, giun lươn, sán lá gan, sán lá ruột, sán dây) và đơn bào đường ruột (amip, trùng roi Giardia, trùng lông Balantidium coli) đều thải trứng, ấu trùng, đốt sán hoặc bào nang/thể hoạt động qua phân. Do đó xét nghiệm phân là kỹ thuật phát hiện được nhiều loài ký sinh trùng nhất.\n\n• Ghi chú hiệu đính:\nCâu hỏi chuẩn xác, giữ nguyên nội dung và đáp án."
     },
@@ -7536,7 +7536,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 3,
       "ans": "D. Clindamycin",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Clindamycin ức chế tổng hợp protein qua gắn tiểu phần 50S nên là kháng sinh kìm khuẩn.",
-      "_e": 4
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH DƯỢC LÝ ĐHYHN):\n- **Clindamycin (D)** thuộc nhóm Lincosamid, cơ chế gắn vào tiểu đơn vị **50S của ribosom** vi khuẩn làm ức chế giai đoạn kéo dài chuỗi polypeptid -> hoạt tính chủ yếu là **kìm khuẩn (Bacteriostatic)** (chỉ có thể diệt khuẩn ở nồng độ rất cao với một số chủng rất nhạy cảm).\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Mezlocillin) và B (Cloxacillin): Đều thuộc nhóm Penicillin (Beta-lactam) ức chế tổng hợp vách tế bào peptidoglycan -> là kháng sinh **diệt khuẩn**.\n- C (Vancomycin): Thuộc nhóm Glycopeptid ức chế tổng hợp vách tế bào vi khuẩn Gram dương -> là kháng sinh **diệt khuẩn**."
     },
     {
       "id": "q_407",
@@ -7554,7 +7554,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 1,
       "ans": "B. Vancomycin (dùng đường uống)",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Clindamycin ức chế tổng hợp protein qua gắn tiểu phần 50S nên là kháng sinh kìm khuẩn.",
-      "_e": 4
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH DƯỢC LÝ ĐHYHN):\n- **Vancomycin dùng đường uống (B)** hầu như KHÔNG hấp thu qua niêm mạc ống tiêu hóa nên đạt nồng độ rất cao tại lòng đại tràng, trở thành kháng sinh lựa chọn hàng đầu (first-line, cùng Fidaxomicin) diệt trực khuẩn kỵ khí *Clostridium difficile* (nay gọi là *Clostridioides difficile*) gây viêm đại tràng giả mạc.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A (Bacitracin): Độc tính cao trên thận, chủ yếu dùng bôi ngoài da, không phải lựa chọn hàng đầu cho viêm đại tràng giả mạc.\n- C (Mebendazol): Là thuốc tẩy giun nhóm Benzimidazol, không có tác dụng diệt vi khuẩn *C. difficile*.\n- D (Ampicillin): Ngược lại, Ampicillin và các kháng sinh phổ rộng (Clindamycin, Cephalosporin, Fluoroquinolon) chính là tác nhân làm loạn khuẩn ruột gây bùng phát viêm đại tràng giả mạc."
     },
     {
       "id": "q_408",
@@ -7567,12 +7567,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Sát khuẩn ngoài da",
         "B. Sát khuẩn da và niêm mạc",
         "C. Sát khuẩn vết thương kín và hở",
-        "D. Tác dụng tức thời mạnh hơn cồn iod đơn chất (hoặc: Dùng để ngâm sát khuẩn dụng cụ y tế kim loại)"
+        "D. Tác dụng tức thời mạnh hơn cồn iod đơn chất"
       ],
       "correct_idx": 3,
-      "ans": "D. Tác dụng tức thời mạnh hơn cồn iod đơn chất (hoặc: Dùng để ngâm sát khuẩn dụng cụ y tế kim loại)",
+      "ans": "D. Tác dụng tức thời mạnh hơn cồn iod đơn chất",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Povidon-iod giải phóng iod tự do từ từ nên tác dụng sát khuẩn êm dịu hơn, ít kích ứng hơn nhưng cường độ tức thời nhẹ hơn cồn iod đơn chất (vô cơ) và không dùng để ngâm dụng cụ ...",
-      "exp": "Povidon-iod giải phóng iod tự do từ từ nên tác dụng sát khuẩn êm dịu hơn, ít kích ứng hơn nhưng cường độ tức thời nhẹ hơn cồn iod đơn chất (vô cơ) và không dùng để ngâm dụng cụ kim loại.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ (gộp giữa Câu 3 và Câu 23 của File 3). Đáp án giữ nguyên là D."
+      "exp": "Povidon-iod giải phóng iod tự do từ từ nên tác dụng sát khuẩn êm dịu hơn, ít kích ứng hơn nhưng cường độ tức thời nhẹ hơn cồn iod đơn chất (vô cơ) và không dùng để ngâm dụng cụ kim loại.\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ (gộp giữa Câu 3 và Câu 23 của File 3). Đáp án giữ nguyên là D.\n(Lưu ý thêm: Cồn iod/povidon iod cũng không dùng ngâm sát khuẩn dụng cụ y tế bằng kim loại do tính ăn mòn.)\n(Lưu ý thêm: Cồn iod/povidon iod cũng không dùng ngâm sát khuẩn dụng cụ y tế bằng kim loại do tính ăn mòn.)"
     },
     {
       "id": "q_409",
@@ -7729,12 +7729,12 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 417 (Phần VII). [Chủ đề IV - Câu 12] [Thuốc & Vắc-xin] Vắc-xin phòng bệnh phát huy hiệu lực bảo vệ cá nhân và cộng đồng tốt nhất khi nào?",
       "options": [
         "A. Khi tỷ lệ tiêm chủng cao giúp cộng đồng xung quanh đã có miễn dịch (Miễn dịch cộng đồng) và tiêm chủ động trước khi phơi nhiễm",
-        "B. Khi người tiêm chưa mắc bệnh trước đây (tiêm dự phòng chủ động trước khi tiếp xúc mầm bệnh)",
+        "B. Khi người tiêm chưa mắc bệnh trước đây",
         "C. Tiêm nhắc lại đúng lịch để duy trì nồng độ kháng thể bảo vệ",
         "D. Tất cả các yếu tố trên đều góp phần đảm bảo hiệu lực tối ưu của vắc-xin"
       ],
       "correct_idx": 1,
-      "ans": "B. Khi người tiêm chưa mắc bệnh trước đây (tiêm dự phòng chủ động trước khi tiếp xúc mầm bệnh)",
+      "ans": "B. Khi người tiêm chưa mắc bệnh trước đây",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Nguyên lý của vắc-xin là đưa kháng nguyên đã làm giảm độc lực hoặc bất hoạt vào cơ thể người LÀNH (chưa mắc bệnh) để hệ miễn dịch cần 2–4 tuần chủ động sinh kháng thể và tế bào ...",
       "exp": "Nguyên lý của vắc-xin là đưa kháng nguyên đã làm giảm độc lực hoặc bất hoạt vào cơ thể người LÀNH (chưa mắc bệnh) để hệ miễn dịch cần 2–4 tuần chủ động sinh kháng thể và tế bào nhớ. Nếu người bệnh đã mắc bệnh toàn phát thì tiêm vắc-xin không còn hiệu lực điều trị (trừ vắc-xin dại tiêm ngay sau phơi nhiễm do thời gian ủ bệnh dại dài). Đồng thời, đối với các vắc-xin bất hoạt/giải độc tố, cần tiêm nhắc lại định kỳ để duy trì hiệu giá kháng thể bảo vệ.\n\n• Ghi chú hiệu đính:\nPhân tích câu 12: Vắc-xin là biện pháp tạo miễn dịch chủ động nhân tạo, có hiệu lực phòng bệnh cho một cá thể khi được tiêm TRƯỚC khi người đó mắc bệnh (B) và tiêm đủ liều/nhắc lại đúng lịch (C), đồng thời đạt hiệu quả kiểm soát dịch bệnh cao nhất khi tạo được miễn dịch cộng đồng (A). Giải thích rõ từng ý."
     },
@@ -7766,11 +7766,11 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "options": [
         "A. Dung dịch sát khuẩn",
         "B. Thời gian",
-        "C. Động tác (thực hiện đúng và đủ 6 bước chà sát các vùng bàn tay)",
+        "C. Động tác rửa tay",
         "D. Thứ tự các bước"
       ],
       "correct_idx": 2,
-      "ans": "C. Động tác (thực hiện đúng và đủ 6 bước chà sát các vùng bàn tay)",
+      "ans": "C. Động tác rửa tay",
       "hint": "Gợi ý (Kiểm soát nhiễm khuẩn & Dịch tễ): Thực hiện đúng và đủ động tác chà sát ở cả 6 vị trí (lòng bàn tay, mu tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay) trong thời gian tối thiểu quy định giúp không bỏ sót vùng da...",
       "exp": "Thực hiện đúng và đủ động tác chà sát ở cả 6 vị trí (lòng bàn tay, mu tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay) trong thời gian tối thiểu quy định giúp không bỏ sót vùng da bẩn trên bàn tay.\n\n• Ghi chú hiệu đính:\nCâu 14 trong đề gốc chỉ đánh số '14.' rồi bỏ trống; đã khôi phục từ Câu 2 của File 3 (Review S2.2 CF K118). Đáp án đúng là C (kết hợp B)."
     },
@@ -7809,7 +7809,7 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "correct_idx": 4,
       "ans": "E. Cả A và B (Viêm mũi dị ứng + Viêm kết mạc dị ứng)",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Viêm mũi dị ứng và viêm kết mạc dị ứng là hai bệnh lý đồng mắc phổ biến nhất đi kèm với hen phế quản trên nền cơ địa dị ứng (Atopy).",
-      "_e": 2
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH MIỄN DỊCH - SINH LÝ BỆNH ĐHYHN):\n- Theo khái niệm 'một đường thở, một bệnh lý' và cơ địa dị ứng qua trung gian IgE (quá mẫn týp I), bệnh nhân hen phế quản thường đồng mắc cả **Viêm mũi dị ứng (A)** lẫn **Viêm kết mạc dị ứng (B)** -> chọn **E. Cả A và B**.\n\n🔍 PHÂN TÍCH CÁC PHƯƠNG ÁN SAI:\n- A và B riêng lẻ: Mỗi phương án chỉ kể đúng một bệnh đồng mắc, chưa đầy đủ bằng E.\n- C (Tăng nhịp tim/thở): Là dấu hiệu thực thể trong cơn hen cấp hoặc tác dụng phụ thuốc cường beta-2, không phải bệnh lý dị ứng đồng mắc.\n- D (Suy tim): Là biến chứng tim mạch mạn tính hoặc bệnh lý cần chẩn đoán phân biệt (hen tim), không phải bệnh dị ứng đồng mắc."
     },
     {
       "id": "q_422",
@@ -7837,13 +7837,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Sinh lý bệnh & Dị ứng",
       "q": "Câu 423 (Phần VII). [Chủ đề V - Câu 4] [Bệnh lý] Tổn thương mày đay (và phù mạch) có thể xuất hiện ở đâu:",
       "options": [
-        "A. Cả a + b + c + d (Mặt, bộ phận sinh dục, niêm mạc đường tiêu hóa/ruột, và da mu bàn chân/thân mình)",
+        "A. Cả a + b + c + d",
         "B. Chỉ ở vùng da mặt đơn thuần",
         "C. Chỉ ở mu bàn chân và lòng bàn tay",
         "D. Không bao giờ xuất hiện ở bộ phận sinh dục hay niêm mạc"
       ],
       "correct_idx": 0,
-      "ans": "A. Cả a + b + c + d (Mặt, bộ phận sinh dục, niêm mạc đường tiêu hóa/ruột, và da mu bàn chân/thân mình)",
+      "ans": "A. Cả a + b + c + d",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Mày đay và phù Quincke có thể xuất hiện ở khắp các vùng da (mặt, mu bàn chân, thân mình), vùng tổ chức lỏng lẻo (mi mắt, môi, bộ phận sinh dục) và cả ở niêm mạc đường hô hấp, ti...",
       "exp": "Mày đay và phù Quincke có thể xuất hiện ở khắp các vùng da (mặt, mu bàn chân, thân mình), vùng tổ chức lỏng lẻo (mi mắt, môi, bộ phận sinh dục) và cả ở niêm mạc đường hô hấp, tiêu hóa (đường ruột).\n\n• Ghi chú hiệu đính:\nCâu hỏi tương ứng với Câu 63 của File 3. Đáp án giữ nguyên."
     },
@@ -7858,10 +7858,10 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
         "A. Do các yếu tố vật lý, hóa học, sinh học tác động làm biến đổi cấu trúc kháng nguyên bản thân",
         "B. Sự bắt chước phân tử (phản ứng chéo) giữa kháng nguyên của vi sinh vật xâm nhập với kháng nguyên bản thân",
         "C. Kháng nguyên tự thân khu trú giải phóng vào tuần hoàn hoặc rối loạn kiểm soát tự kích thích dòng lympho",
-        "D. Đáp ứng quá mức với dị nguyên ngoại lai thông thường (như phấn hoa, bụi nhà — đây là cơ chế bệnh dị ứng)"
+        "D. Đáp ứng quá mức với dị nguyên ngoại lai thông thường"
       ],
       "correct_idx": 3,
-      "ans": "D. Đáp ứng quá mức với dị nguyên ngoại lai thông thường (như phấn hoa, bụi nhà — đây là cơ chế bệnh dị ứng)",
+      "ans": "D. Đáp ứng quá mức với dị nguyên ngoại lai thông thường",
       "hint": "Gợi ý (Sinh lý bệnh & Dị ứng): Bệnh tự miễn hình thành do sự phá vỡ dung thứ miễn dịch đối với kháng nguyên tự thân thông qua: (1) Biến đổi cấu trúc kháng nguyên tự thân bởi tia xạ, nhiệt, hóa chất, thuốc, vi...",
       "exp": "Bệnh tự miễn hình thành do sự phá vỡ dung thứ miễn dịch đối với kháng nguyên tự thân thông qua: (1) Biến đổi cấu trúc kháng nguyên tự thân bởi tia xạ, nhiệt, hóa chất, thuốc, virus (A); (2) Phản ứng chéo do sự bắt chước kháng nguyên (molecular mimicry) giữa vi sinh vật (như liên cầu beta tan huyết nhóm A) với mô cơ thể (van tim, cầu thận, khớp) (B); (3) Giải phóng các kháng nguyên tự thân vốn bị cô lập (nhân mắt, tinh trùng, tuyến giáp) vào máu hoặc suy giảm chức năng tế bào Treg (C).\n\n• Ghi chú hiệu đính:\nĐã đối chiếu với Câu 19 của File 3 ('19. Cơ chế bệnh sinh của bệnh tự miễn, TRỪ: A. Dị nguyên ngoài cơ thể / B. Tác nhân vật lý làm thay đổi KN tự thân / C. KN tự thân kích thích'). Giải thích rõ cả chiều khẳng định (A, B, C) và chiều phủ định (D)."
     },
@@ -7927,13 +7927,13 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "topic": "Dược lý học Nhiễm trùng - Miễn dịch",
       "q": "Câu 428 (Phần VII). [Chủ đề V - Câu 9] [Bệnh lý & Dược lý] Tác dụng phụ (tác dụng không mong muốn) của Glucocorticoid, TRỪ:",
       "options": [
-        "A. Thiếu máu (hoặc Hạ đường huyết)",
+        "A. Thiếu máu",
         "B. Thưa xương, loãng xương",
         "C. Teo cơ",
         "D. Đái tháo đường (Tăng đường huyết), phù, tăng huyết áp"
       ],
       "correct_idx": 0,
-      "ans": "A. Thiếu máu (hoặc Hạ đường huyết)",
+      "ans": "A. Thiếu máu",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Glucocorticoid làm tăng hồng cầu (không gây thiếu máu) và làm tăng glucose máu (gây đái tháo đường chứ không gây hạ đường huyết).",
       "exp": "Glucocorticoid làm tăng hồng cầu (không gây thiếu máu) và làm tăng glucose máu (gây đái tháo đường chứ không gây hạ đường huyết).\n\n• Ghi chú hiệu đính:\nĐã khôi phục đầy đủ 4 phương án từ Câu 7 của File 3 (và Câu 56 của File 1). Đáp án đúng là A."
     },
@@ -7946,25 +7946,18 @@ COURSE_BANKS_DATA['s22_ntmd'] = {
       "q": "Câu 429 (Phần VII). [Chủ đề V - Câu 10] [Bệnh lý & Dược lý] Thuốc nào sau đây là thuốc kháng Histamin tại thụ thể H1?",
       "options": [
         "A. Cimetidin",
-        "B. Loratadin (hoặc Chlorpheniramin, Cetirizin, Fexofenadin)",
+        "B. Loratadin",
         "C. Ranitidin",
         "D. Famotidin"
       ],
       "correct_idx": 1,
-      "ans": "B. Loratadin (hoặc Chlorpheniramin, Cetirizin, Fexofenadin)",
+      "ans": "B. Loratadin",
       "hint": "Gợi ý (Dược lý học Nhiễm trùng - Miễn dịch): Loratadin là thuốc kháng Histamin H1 thế hệ 2 dùng chống dị ứng; các thuốc có đuôi '-tidin' (Cimetidin, Ranitidin, Famotidin) là thuốc kháng thụ thể Histamin H2 điều trị loét dạ...",
-      "exp": "Loratadin là thuốc kháng Histamin H1 thế hệ 2 dùng chống dị ứng; các thuốc có đuôi '-tidin' (Cimetidin, Ranitidin, Famotidin) là thuốc kháng thụ thể Histamin H2 điều trị loét dạ dày - tá tràng.\n\n• Ghi chú hiệu đính:\nĐã khôi phục đầy đủ 4 phương án từ Câu 10 của File 3. Đáp án đúng là B."
+      "exp": "Loratadin là thuốc kháng Histamin H1 thế hệ 2 dùng chống dị ứng; các thuốc có đuôi '-tidin' (Cimetidin, Ranitidin, Famotidin) là thuốc kháng thụ thể Histamin H2 điều trị loét dạ dày - tá tràng.\n\n• Ghi chú hiệu đính:\nĐã khôi phục đầy đủ 4 phương án từ Câu 10 của File 3. Đáp án đúng là B.\n(Lưu ý: Các thuốc kháng histamin H1 khác như Chlorpheniramin, Cetirizin, Fexofenadin cũng cùng nhóm với Loratadin.)"
     }
   ],
   "defaultRefLabel": "Giáo trình Module S2.2 (Vi sinh - KST - Miễn dịch - SLB - Dược lý) Đại học Y Hà Nội",
   "defaultRefUrl": "https://hmu.edu.vn",
-  "_sharedExps": [
-    "Chu kỳ nhân lên của virus HIV trong tế bào lympho T-CD4 gồm các bước tuần tự:\n• Bước 1 (Hấp phụ): Glycoprotein gp120 trên màng ngoài của HIV gắn đặc hiệu vào phân tử CD4 và đồng thụ thể (CCR5 hoặc CXCR4) trên bề mặt tế bào đích.\n• Bước 2 (Xâm nhập & Cởi vỏ): Nhờ gp41, màng vỏ HIV hòa nhập với màng tế bào chủ, giải phóng capsid và lõi ARN cùng các enzym vào bào tương.\n• Bước 3 (Sao chép ngược): Enzym sao chép ngược (Reverse Transcriptase) tổng hợp sợi ADN mạch kép từ khuôn mẫu ARN của virus.\n• Bước 4 (Tích hợp): ADN virus di chuyển vào nhân và gắn vào nhiễm sắc thể tế bào chủ nhờ enzym Integrase (tạo thành provirus).\n• Bước 5 & 6 (Sao mã, Dịch mã & Cắt tiền protein): Tổng hợp ARN hệ gen mới và các chuỗi polyprotein, sau đó enzym Protease cắt thành các protein cấu trúc và chức năng hoàn chỉnh.\n• Bước 7 (Lắp ráp - Assembly): Các thành phần acid nucleic và protein cấu trúc tập hợp sát màng tế bào chủ để tạo hạt virus mới.\n• Bước 8 (Nảy chồi & Giải phóng - Budding): Virus lấy màng tế bào chủ làm vỏ bao ngoài và thoát ra ngoài.\n\n• Ghi chú hiệu đính:\nĐã hiệu đính thuật ngữ trong đề gốc từ 'phân chia của virus HIV' thành 'nhân lên (sao chép) của virus HIV' vì virus không sinh sản bằng cách phân chia tế bào (trực phân/nguyên phân) mà nhân lên trong tế bào cảm thụ. Đáp án sau khi sửa vẫn giữ nguyên: Giai đoạn 1 là Hấp phụ (Bám dính) và Giai đoạn 7 là Lắp ráp.",
-    "• Câu 48: Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) đặc trưng cho đáp ứng miễn dịch qua trung gian tế bào.\n• Câu 49: Sau 48–72 giờ tiêm PPD, tế bào lympho Th1 (T_DTH) nhận diện kháng nguyên lao trên MHC lớp II của APC, tiết IFN-γ và các lymphokin thu hút Đại thực bào đến tập trung dày đặc tại nơi tiêm.\n• Câu 50: Kết quả dương tính sau 72 giờ chứng tỏ cơ thể đã có sẵn trí nhớ miễn dịch tế bào chống lại kháng nguyên lao (do đã từng tiêm vắc-xin BCG hoặc đã từng nhiễm lao).\n\n• Ghi chú hiệu đính:\nĐã khôi phục nguyên văn 3 câu hỏi 48, 49, 50 từ bộ đề gốc (khớp với Câu 42-44 của File 3 và Câu 16-18 của File 1). Đáp án giữ nguyên chuẩn xác.",
-    "Viêm mũi dị ứng và viêm kết mạc dị ứng là hai bệnh lý đồng mắc phổ biến nhất đi kèm với hen phế quản trên nền cơ địa dị ứng (Atopy).\n\n• Ghi chú hiệu đính:\nCâu hỏi nguyên bản đầy đủ, giữ nguyên nội dung và đáp án.",
-    "• 12.1: Phản ứng Mantoux dựa trên cơ chế quá mẫn muộn (typ IV) do tế bào lympho T nhớ (T-CD4 / T_DTH) thực hiện, nên là đáp ứng miễn dịch qua trung gian tế bào (thuộc miễn dịch thu được đặc hiệu).\n• 12.2: Tại vị trí tiêm sau 48–72 giờ có sự tập trung dày đặc của Đại thực bào (ĐTB) và tế bào lympho T hỗ trợ (T-CD4 / Th1).\n• 12.3: Phản ứng dương tính chứng tỏ cơ thể đã có miễn dịch tế bào chống lại kháng nguyên lao (do đã tiêm BCG hoặc từng nhiễm lao).\n\n• Ghi chú hiệu đính:\nĐÍNH CHÍNH ĐÁP ÁN KHOANH XANH BỊ SAI Ở CÂU 12.1 TRONG ĐỀ GỐC:\n- Ở câu 12.1, trong file PDF gốc (trang 3), người làm đề khoanh xanh vào 'C. MD tự nhiên' — đây là đáp án SAI HOÀN TOÀN! Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) thuộc đáp ứng MIỄN DỊCH QUA TRUNG GIAN TẾ BÀO (B) (vốn là một nhánh của Miễn dịch thu được - A). Đã đổi đáp án câu 12.1 từ C sang B (Miễn dịch trung gian tế bào).\n- Câu 12.2 (khoanh xanh C: ĐTB + T-CD4) và Câu 12.3 (khoanh xanh: Đã có miễn dịch chống lao) trong đề gốc là ĐÚNG, giữ nguyên.",
-    "Clindamycin ức chế tổng hợp protein qua gắn tiểu phần 50S nên là kháng sinh kìm khuẩn. Vancomycin uống không hấp thu qua ruột nên là thuốc hàng một diệt Clostridium difficile tại đại tràng.\n\n• Ghi chú hiệu đính:\nTrong đề gốc Câu 2 chỉ ghi '2. Hỏi đặc điểm thuốc'; đã khôi phục 2 câu hỏi kháng sinh tương ứng trong đề K118 (Câu 12, 59, 60 của File 3)."
-  ],
   "_sharedTraps": [
     "ĐÍNH CHÍNH ĐÁP ÁN KHOANH XANH BỊ SAI Ở CÂU 12.1 TRONG ĐỀ GỐC:\n- Ở câu 12.1, trong file PDF gốc (trang 3), người làm đề khoanh xanh vào 'C. MD tự nhiên' — đây là đáp án SAI HOÀN TOÀN! Phản ứng Mantoux là phản ứng quá mẫn muộn (typ IV) thuộc đáp ứng MIỄN DỊCH QUA TRUNG GIAN TẾ BÀO (B) (vốn là một nhánh của Miễn dịch thu được - A). Đã đổi đáp án câu 12.1 từ C sang B (Miễn dịch trung gian tế bào).\n- Câu 12.2 (khoanh xanh C: ĐTB + T-CD4) và Câu 12.3 (khoanh xanh: Đã có miễn dịch chống lao) trong đề gốc là ĐÚNG, giữ nguyên.",
     "Câu hỏi và đáp án gốc chuẩn xác. Giữ nguyên đáp án B (Sai)."

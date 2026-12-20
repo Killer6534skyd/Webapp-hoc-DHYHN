@@ -89,7 +89,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Giảm không đáng kể (> 500)"
       ],
       "correct_idx": 2,
-      "ans": "C. Nặng (< 200 tế bào/mm³)",
+      "ans": "C. Nặng (< 200)",
       "hint": "Gợi ý: Các mốc phân loại miễn dịch theo T-CD4 ở người lớn là >500, 350–499, 200–349 và <200 tế bào/mm³.",
       "exp": "Theo phân loại mức độ suy giảm miễn dịch ở người nhiễm HIV (cho trẻ ≥ 5 tuổi và người lớn) của WHO và Quyết định 5968/QĐ-BYT dựa trên số lượng tế bào T-CD4: Bình thường/Suy giảm không đáng kể (> 500 tế bào/mm³); Suy giảm nhẹ (350 – 499 tế bào/mm³); Suy giảm tiến triển (200 – 349 tế bào/mm³); và Suy giảm miễn dịch nặng (< 200 tế bào/mm³ hoặc < 15%). Bệnh nhân có T-CD4 = 134 tế bào/mm³ (< 200) thuộc giai đoạn suy giảm miễn dịch nặng (đủ tiêu chuẩn miễn dịch chẩn đoán AIDS).\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân loại giai đoạn miễn dịch ở người lớn và trẻ em ≥ 5 tuổi nhiễm HIV của WHO và Bộ Y tế (QĐ 5968/QĐ-BYT) dựa trên số lượng tế bào T-CD4 (tế bào/mm³):\n- Không suy giảm miễn dịch (hoặc giảm không đáng kể): CD4 > 500 tế bào/mm³.\n- Suy giảm miễn dịch nhẹ: CD4 từ 350 – 499 tế bào/mm³.\n- Suy giảm miễn dịch tiến triển: CD4 từ 200 – 349 tế bào/mm³.\n- Suy giảm miễn dịch nặng: CD4 < 200 tế bào/mm³ (hoặc tỷ lệ % CD4 < 15%).\nBệnh nhân nữ 34 tuổi có CD4 = 134 tế bào/mm³ (< 200 tế bào/mm³) nên thuộc giai đoạn suy giảm miễn dịch nặng (tương đương tiêu chuẩn miễn dịch của giai đoạn AIDS).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhẹ): Sai vì suy giảm miễn dịch nhẹ ở người ≥ 5 tuổi tương ứng với mức CD4 từ 350 – 499 tế bào/mm³.\n- Phương án B (Tiến triển): Sai vì suy giảm miễn dịch tiến triển ở người ≥ 5 tuổi tương ứng với mức CD4 từ 200 – 349 tế bào/mm³.\n- Phương án D (Giảm không đáng kể): Sai vì không suy giảm miễn dịch (giảm không đáng kể) ở người ≥ 5 tuổi tương ứng với mức CD4 > 500 tế bào/mm³.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc viết tắt 'th phân giai đoạn miễn dịch nào?', hiệu đính lại câu chữ chuẩn ngữ pháp Y khoa: 'Chị A 34 tuổi, nhiễm HIV có số lượng tế bào T-CD4 là 134 tế bào/mm³ thì được phân loại ở giai đoạn miễn dịch nào?'. ĐÁP ÁN VẪN GIỮ NGUYÊN là C (Nặng).",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -103,13 +103,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "HIV/AIDS",
       "q": "Câu 3. Trẻ 5 tuổi tiêu chảy kéo dài > 14 ngày và có lao hạch thì giai đoạn lâm sàng nào?",
       "options": [
-        "A. Giai đoạn lâm sàng 1 (Sưng hạch toàn thân dai dẳng, không triệu chứng)",
-        "B. Giai đoạn lâm sàng 2 (Gan lách to dai dẳng; Da niêm: Zona; Viêm phổi/hô hấp trên tái phát)",
-        "C. Giai đoạn lâm sàng 3 (SDD trung bình không đáp ứng, tiêu chảy > 14 ngày, sốt > 30 ngày, Lao phổi và lao hạch, viêm phổi nặng tái phát)",
-        "D. Giai đoạn lâm sàng 4 (Các bệnh lý chỉ điểm AIDS nặng còn lại)"
+        "A. Giai đoạn lâm sàng 1",
+        "B. Giai đoạn lâm sàng 2",
+        "C. Giai đoạn lâm sàng 3",
+        "D. Giai đoạn lâm sàng 4"
       ],
       "correct_idx": 2,
-      "ans": "C. Giai đoạn lâm sàng 3 (Lưu ý đính chính: File gốc tô vàng đáp án D là sai)",
+      "ans": "C. Giai đoạn lâm sàng 3",
       "hint": "Gợi ý: Lưu ý sự khác biệt giữa phân loại giai đoạn lâm sàng HIV ở trẻ em (< 15 tuổi) và người lớn đối với Lao hạch ngoại vi.",
       "exp": "Theo Phụ lục phân giai đoạn lâm sàng HIV cho trẻ em (< 15 tuổi) tại Quyết định 5968/QĐ-BYT của Bộ Y tế: Ở trẻ em, các biểu hiện gồm tiêu chảy kéo dài không rõ nguyên nhân (≥ 14 ngày), sốt kéo dài không rõ nguyên nhân (> 1 tháng), lao phổi và lao hạch ngoại vi đều được xếp vào Giai đoạn lâm sàng 3. (Điểm cần phân biệt với người lớn: ở người lớn lao hạch được tính là lao ngoài phổi thuộc GĐLS 4, nhưng ở trẻ em lao hạch ngoại vi thuộc GĐLS 3, chỉ lao kê/lao màng não/lao lan tỏa mới thuộc GĐLS 4).\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Phân loại giai đoạn lâm sàng bệnh HIV/AIDS ở trẻ em của WHO và Bộ Y tế (QĐ 5968/QĐ-BYT):\n- Ở trẻ em nhiễm HIV, 'Tiêu chảy kéo dài không rõ nguyên nhân (từ 14 ngày trở lên)' và 'Lao hạch ngoại vi' (cũng như lao phổi) đều là các bệnh lý chỉ điểm thuộc Giai đoạn lâm sàng 3.\n- Lưu ý sự khác biệt quan trọng giữa người lớn và trẻ em theo bảng phân loại của WHO/Bộ Y tế:\n  + Ở người lớn: Lao phổi thuộc giai đoạn lâm sàng 3, còn Lao ngoài phổi (bao gồm lao hạch, lao màng não, lao kê...) thuộc giai đoạn lâm sàng 4; tiêu chảy kéo dài > 1 tháng thuộc giai đoạn lâm sàng 3.\n  + Ở trẻ em: Tiêu chảy kéo dài ≥ 14 ngày thuộc giai đoạn lâm sàng 3; Lao hạch và lao phổi thuộc giai đoạn lâm sàng 3 (chỉ các thể lao ngoài phổi nặng khác như lao màng não, lao kê, lao xương khớp... mới xếp vào giai đoạn lâm sàng 4 ở trẻ em).\nDo đó, cả hai triệu chứng tiêu chảy kéo dài > 14 ngày và lao hạch ở trẻ 5 tuổi đều thống nhất xếp bệnh nhi vào Giai đoạn lâm sàng 3.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Giai đoạn lâm sàng 1): Sai. Giai đoạn lâm sàng 1 chỉ đúng khi trẻ không có triệu chứng hoặc chỉ có hội chứng hạch to toàn thân dai dẳng (PGL).\n- Phương án B (Giai đoạn lâm sàng 2): Sai. Giai đoạn lâm sàng 2 chỉ đúng khi trẻ có gan lách to dai dẳng không rõ nguyên nhân, sưng tuyến mang tai dai dẳng không rõ nguyên nhân, nhiễm Zona, loét miệng tái diễn, phát ban sẩn ngứa, nấm móng, nhiễm khuẩn hô hấp trên tái diễn.\n- Phương án D (Giai đoạn lâm sàng 4): Sai. Giai đoạn lâm sàng 4 ở trẻ em chỉ đúng khi có gầy sút/suy dinh dưỡng nặng không đáp ứng điều trị chuẩn, viêm phổi PCP, nhiễm nấm Candida thực quản, lao ngoài phổi (trừ lao hạch), viêm não Toxoplasma, nhiễm Cryptococcus ngoài phổi, bệnh lý não do HIV...\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc và các lựa chọn đã đầy đủ, rõ nghĩa. Hiệu đính nhẹ câu chữ: 'Trẻ 5 tuổi nhiễm HIV, có biểu hiện tiêu chảy kéo dài không rõ nguyên nhân > 14 ngày và lao hạch thì được phân loại ở giai đoạn lâm sàng nào?'. ĐÁP ÁN VẪN GIỮ NGUYÊN là C (Giai đoạn lâm sàng 3).",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -172,7 +172,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Cả B và C"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả B và C (Người bị HCV và Người bị lao)",
+      "ans": "D. Cả B và C",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 5968/QĐ-BYT của Bộ Y tế, tư vấn và xét nghiệm HIV do nhân viên y tế đề xuất (PITC) được chỉ định bắt buộc cho: (1) Tất cả người bệnh được chẩn đoán mắc bệnh Lao (vì Lao là bệnh đồng nhiễm và nhiễm trùng cơ hội phổ biến nhất ở người nhiễm HIV); (2) Người bệnh viêm gan virus C (HCV) và viêm gan virus B (HBV) vì có cùng đường lây truyền qua đường máu (tiêm chích ma túy) và đường tình dục với HIV.\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Luật Phòng, chống HIV/AIDS và Hướng dẫn Điều trị và Chăm sóc HIV/AIDS của Bộ Y tế (QĐ 5968/QĐ-BYT), tư vấn và xét nghiệm HIV do cán bộ y tế đề xuất (PITC - Provider-Initiated Testing and Counseling) được chỉ định thường quy cho các đối tượng:\n1. Người bệnh Lao (tất cả các thể lao): Vì Lao là bệnh nhiễm trùng cơ hội phổ biến nhất và là nguyên nhân tử vong hàng đầu ở người nhiễm HIV; đồng nhiễm Lao/HIV rất thường gặp.\n2. Người bệnh nhiễm virus viêm gan B (HBV), viêm gan C (HCV): Vì HBV, HCV và HIV có cùng đường lây truyền (đường máu, tiêm chích ma túy, quan hệ tình dục không an toàn, mẹ truyền sang con). Đặc biệt tỷ lệ đồng nhiễm HIV/HCV ở nhóm tiêm chích ma túy rất cao.\n3. Người mắc các bệnh lây truyền qua đường tình dục (STIs), phụ nữ mang thai, người có hành vi nguy cơ cao (tiêm chích ma túy, MSM, phụ nữ bán dâm) và bạn tình/bạn chích của người nhiễm HIV.\nDo đó, cả người nhiễm HCV (B) và người bị lao (C) đều thuộc nhóm bắt buộc tư vấn xét nghiệm HIV.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Người bị Covid-19): Sai vì SARS-CoV-2 lây truyền qua đường hô hấp (giọt bắn, không khí), không có chung đường lây truyền với HIV và không phải bệnh chỉ điểm của suy giảm miễn dịch HIV.\n- Phương án B (Người bị HCV) và C (Người bị lao): Đúng nhưng chưa đầy đủ nếu chọn riêng lẻ vì cả hai nhóm này đều có chỉ định tư vấn xét nghiệm HIV thường quy; chỉ đúng khi gộp lại ở phương án D.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án rõ ràng. Hiệu đính câu chữ chuẩn mực hơn: 'Theo Hướng dẫn của Bộ Y tế, cần tư vấn và cung cấp xét nghiệm HIV thường quy cho nhóm đối tượng nào sau đây?'. ĐÁP ÁN VẪN GIỮ NGUYÊN là D (Cả B và C: Người bị HCV và Người bị lao).",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -206,8 +206,8 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Thủy đậu",
       "q": "Câu 8. Chị A mang thai tuần 38, vào viện vì sốt và nổi phỏng nước, được chẩn đoán mắc thủy đậu. Cùng ngày chị chuyển dạ và đẻ ra bé 3.4kg. Đứa trẻ dễ mắc?",
       "options": [
-        "A. Thủy đậu sơ sinh (mẹ mắc trong khoảng 5 ngày trước sinh đến 2 ngày sau sinh)",
-        "B. Thủy đậu bẩm sinh (3 tháng đầu/giữa thai kỳ)",
+        "A. Thủy đậu sơ sinh",
+        "B. Thủy đậu bẩm sinh",
         "C. Điếc tai",
         "D. Suy dinh dưỡng"
       ],
@@ -248,7 +248,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "E. Viêm não"
       ],
       "correct_idx": 0,
-      "ans": "A. Cam tẩu mã (Viêm loét hoại tử hàm mặt - Noma)",
+      "ans": "A. Cam tẩu mã",
       "hint": "Gợi ý: Tổn thương niêm mạc miệng trong sởi bội nhiễm vi khuẩn kỵ khí ở trẻ suy dinh dưỡng gây biến chứng hoại tử vùng hàm mặt (Noma).",
       "exp": "Theo Giáo trình Truyền nhiễm Đại học Y Hà Nội và Quyết định 1327/QĐ-BYT, virus sởi gây suy giảm miễn dịch tế bào nặng nề và làm tổn thương biểu mô niêm mạc miệng. Nếu trẻ không được vệ sinh răng miệng sạch sẽ kết hợp với tình trạng suy dinh dưỡng/ăn kiêng khem quá mức, vi khuẩn kỵ khí trong khoang miệng (Fusobacterium necrophorum, Borrelia vincentii) sẽ bội nhiễm gây biến chứng Cam tẩu mã (Noma) — viêm loét hoại tử lan rộng làm thủng má, hoại tử lợi và xương hàm.\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN và Hướng dẫn Chẩn đoán, Điều trị bệnh Sởi của Bộ Y tế (QĐ 1327/QĐ-BYT):\n- Virus Sởi (*Measles morbillivirus*) gây suy giảm miễn dịch tế bào nghiêm trọng và kéo dài (hiện tượng 'xóa trí nhớ miễn dịch' và giảm lympho T), đồng thời gây tổn thương toàn bộ niêm mạc đường tiêu hóa, niêm mạc miệng.\n- Nếu trẻ mắc sởi (đặc biệt từ giai đoạn phát ban ngày thứ 4 trở đi) bị kiêng khem quá mức dẫn đến **suy dinh dưỡng cấp, thiếu vitamin A** và **không được vệ sinh răng miệng sạch sẽ**, các vi khuẩn kỵ khí hoại sinh ở khoang miệng (như *Fusobacterium necrophorum*, *Prevotella intermedia*, xoắn khuẩn *Borrelia vincentii*) sẽ bội nhiễm gây **Viêm loét hoại tử niêm mạc miệng - hàm mặt tiến triển nhanh**, gọi là **Cam tẩu mã (Noma / Cancrum oris)**.\n- Tổn thương làm hoại tử xuyên thủng má, môi, xương hàm với mùi hôi thối đặc trưng, tỷ lệ tử vong và biến dạng vùng mặt rất nặng nề.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm dạ dày mạn tính): Sai vì sởi chỉ gây viêm ruột cấp tính (tiêu chảy cấp do sởi) chứ không gây viêm dạ dày mạn tính (thường do *Helicobacter pylori*).\n- Phương án C (Viêm phổi) và D/E (Viêm não): Đều là các biến chứng nặng của bệnh Sởi (trong đó Viêm phổi là biến chứng phổ biến nhất và là nguyên nhân gây tử vong hàng đầu trong bệnh sởi; Viêm não cấp là biến chứng thần kinh nặng gặp ở 0,1% ca sởi), NHƯNG khi đề bài nhấn mạnh trực tiếp nguyên nhân do **'không chăm sóc vệ sinh (răng miệng) kỹ và thiếu dinh dưỡng'** thì biến chứng đặc hiệu tương ứng là **Cam tẩu mã (A)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc có 4 phương án nhưng đánh thứ tự 'A, B, C, E' (khuyết chữ D do lỗi gõ thứ tự đáp án). ĐÃ SỬA: Chuẩn hóa thứ tự thành A, B, C, D:\n'Trẻ được chẩn đoán mắc Sởi, phát ban ngày thứ 4. Nếu không được chăm sóc vệ sinh răng miệng kỹ và đảm bảo dinh dưỡng, trẻ có nguy cơ gặp biến chứng đặc trưng nào sau đây?\nA. Cam tẩu mã (Noma)\nB. Viêm dạ dày mạn tính\nC. Viêm phổi\nD. Viêm não'.\nĐÁP ÁN VẪN GIỮ NGUYÊN là A (Cam tẩu mã).",
       "ref_label": "Quyết định 1327/QĐ-BYT năm 2014 của Bộ Y tế",
@@ -456,7 +456,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Anti HBe"
       ],
       "correct_idx": 1,
-      "ans": "B. HBV DNA (kết hợp HBeAg nếu cơ sở không làm được HBV-DNA)",
+      "ans": "B. HBV DNA",
       "hint": "Gợi ý: Ở thai phụ đã có HBsAg (+), định lượng tải lượng HBV-DNA vào tuần 24–28 quyết định nguy cơ lây truyền và chỉ định uống Tenofovir.",
       "exp": "Ở thai phụ đã biết mắc viêm gan B mạn tính (đã có HBsAg dương tính), nguy cơ lây truyền dọc từ mẹ sang con tỷ lệ thuận với tải lượng virus trong máu mẹ. Theo Quyết định 3310/QĐ-BYT của Bộ Y tế, thai phụ nhiễm HBV mạn cần được định lượng HBV-DNA vào tuần thứ 24–28 của thai kỳ: nếu tải lượng HBV-DNA > 200.000 IU/mL (hoặc > 10^6 copies/mL), thai phụ có nguy cơ lây cho con rất cao và bắt buộc dùng thuốc kháng virus Tenofovir (TDF) dự phòng từ tuần 24–28 thai kỳ.",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -536,7 +536,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Kháng histamin"
       ],
       "correct_idx": 0,
-      "ans": "A. Oseltamivir (Lưu ý phân tích chuyên môn: Theo hướng dẫn Bộ Y tế cho cúm mùa nhẹ ở người trẻ khỏe mạnh không yếu tố nguy cơ thì không chỉ định Oseltamivir thường quy; nếu xét chống chỉ định NSAID khi sốt chưa loại trừ SXH thì tránh Ibuprofen; trong đề review sinh viên tô vàng D. Kháng histamin)",
+      "ans": "A. Oseltamivir",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Phân tích theo từng góc độ chuyên môn để xử lý chính xác bài thi: (1) Theo Hướng dẫn chẩn đoán và điều trị Cúm mùa của Bộ Y tế (Quyết định 2078/QĐ-BYT), thuốc kháng virus Oseltamivir chỉ định cho cúm có biến chứng/nặng hoặc cúm trên cơ địa nguy cơ cao (trẻ nhỏ < 2 tuổi, người già > 65 tuổi, phụ nữ mang thai, bệnh nền mạn tính). Bệnh nhân nữ 35 tuổi khỏe mạnh, cúm nhẹ chỉ cần điều trị triệu chứng (hạ sốt bằng Paracetamol, giảm chảy mũi bằng Kháng histamin), không chỉ định Oseltamivir thường quy; (2) Nếu xét thuốc chống viêm NSAID (Ibuprofen): không ưu tiên dùng hạ sốt trong nhiễm virus cấp (đặc biệt khi tại vùng dịch tễ chưa loại trừ SXH Dengue); (3) Một số giảng viên lưu ý hạn chế dùng kháng histamin thế hệ 1 gây khô quánh đờm ở đường hô hấp dưới.\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện nguyên tắc điều trị Cúm mùa ở người trưởng thành khỏe mạnh theo Giáo trình ĐHYHN và Hướng dẫn Bộ Y tế:\n1. **Góc độ 1 — Vì sao đáp án ngân hàng câu hỏi chọn D (Kháng histamin)**:\n- Trong bệnh Cúm A, cơ chế gây hắt hơi, chảy mũi là do virus nhân lên và gây tổn thương trực tiếp tế bào biểu mô trụ có lông chuyển của niêm mạc đường hô hấp kèm phản ứng viêm cấp (không phải cơ chế dị ứng qua trung gian phóng thích Histamin từ tế bào Mast như trong Viêm mũi dị ứng).\n- Việc dùng thuốc Kháng histamin (đặc biệt kháng histamin H1 thế hệ 1) không giải quyết cơ chế bệnh sinh của cúm mà còn gây tác dụng kháng tiết cholinergic làm khô và quánh đặc dịch tiết phế quản, làm giảm hoạt động hệ thống lông chuyển và cản trở phản xạ ho khạc đờm tự nhiên, tăng nguy cơ xẹp phổi/bội nhiễm vi khuẩn đường hô hấp dưới.\n2. **Góc độ 2 — Lưu ý quan trọng về chỉ định Oseltamivir (A) và Ibuprofen (B)**:\n- Theo Hướng dẫn Bộ Y tế, bệnh nhân nữ 35 tuổi, tiền sử hoàn toàn khỏe mạnh, mắc cúm thể nhẹ không biến chứng (chỉ sốt, ho, sổ mũi, không khó thở) chỉ cần cách ly và điều trị triệu chứng (hạ sốt bằng **Paracetamol** khi sốt ≥ 38,5°C, bù nước điện giải, vệ sinh mũi họng), không bắt buộc chỉ định Oseltamivir (Oseltamivir dành cho cúm nặng/viêm phổi hoặc cơ địa nguy cơ cao dùng sớm trong 48 giờ đầu).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Oseltamivir): Đúng (được chỉ định) khi bệnh nhân mắc cúm A trong vòng 48 giờ đầu thuộc nhóm nguy cơ cao (trẻ < 5 tuổi, người già > 65 tuổi, phụ nữ có thai, người có bệnh nền mạn tính, suy giảm miễn dịch) hoặc cúm diễn biến nặng/viêm phổi.\n- Phương án B (Ibuprofen): Là thuốc kháng viêm không steroid (NSAID) có tác dụng hạ sốt, giảm đau cơ nhưng không được ưu tiên đầu tay bằng Paracetamol trong sốt virus cấp tính tại vùng dịch tễ Dengue.\n- Phương án C (Paracetamol): Là thuốc hạ sốt, giảm đau an toàn và chuẩn mực nhất được chỉ định cho bệnh nhân đang sốt 38–39°C.\n- Phương án D (Kháng histamin): Chỉ đúng và là thuốc điều trị chính trong **Viêm mũi dị ứng**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D ('BN nữ 35 tuổi, TS khỏe mạnh, bị cúm A ngày thứ hai, sốt 38-39 độ, ho, hắt hơi, chảy nước mũi, điều trị nào sau đây không phù hợp: A. Oseltamivir B. Ibuprofen C. Paracetamol D. Kháng histamin').\nĐÃ SỬA & PHÂN TÍCH HIỆU ĐÍNH:\n- Đáp án review ghi `D` (Kháng histamin), tuy nhiên trong bài giảng Cúm của Bộ môn Truyền nhiễm ĐHYHN và Hướng dẫn Chẩn đoán, Điều trị Cúm mùa của Bộ Y tế (QĐ 2078/QĐ-BYT & QĐ 1840/QĐ-BYT), cần lưu ý phân tích cả 3 phương án D, A và B:\n  1. Tại sao đáp án đề thi của Bộ môn chọn **D (Kháng histamin)** hoặc **A (Oseltamivir)** / **B (Ibuprofen)**:\n  - Trong điều trị triệu chứng viêm long đường hô hấp của Cúm, giáo trình nhấn mạnh không lạm dụng thuốc kháng histamin thế hệ 1 (D) vì tác dụng kháng cholinergic làm quánh đặc đờm dịch ở đường hô hấp dưới, gây ứ đọng đờm và dễ bội nhiễm phổi.\n  - Tuy nhiên, nếu xét theo đúng Hướng dẫn của Bộ Y tế về chỉ định thuốc kháng virus **Oseltamivir (A)**: Oseltamivir CHỈ chỉ định cho bệnh nhân cúm có biến chứng (viêm phổi, suy hô hấp) hoặc bệnh nhân thuộc nhóm nguy cơ cao (trẻ < 5 tuổi, người > 65 tuổi, phụ nữ mang thai, người có bệnh mạn tính); đối với người trưởng thành trẻ tuổi (35 tuổi), tiền sử hoàn toàn khỏe mạnh, mắc cúm mùa thể nhẹ không biến chứng (chỉ sốt, ho, hắt hơi, sổ mũi) thì chỉ điều trị triệu chứng (hạ sốt bằng Paracetamol, kháng histamin giảm hắt hơi sổ mũi nếu cần), KHÔNG chỉ định dùng Oseltamivir đại trà để tránh kháng thuốc!\n  - Đồng thời, đối với **Ibuprofen (B)**: Trong các sốt cấp tính chưa loại trừ Sốt xuất huyết Dengue hoặc ở trẻ em (nguy cơ hội chứng Reye với salicylat), ưu tiên dùng Paracetamol hơn NSAIDs.\nVì vậy, ta giữ đáp án D theo bộ đề gốc và phân tích rõ cả A (không chỉ định Oseltamivir cho cúm nhẹ ở người khỏe mạnh không yếu tố nguy cơ) và B (tránh NSAIDs) để sinh viên nắm trọn vẹn."
     },
@@ -692,7 +692,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 60mg/kg/24h"
       ],
       "correct_idx": 3,
-      "ans": "D. 60mg/kg/24h (Lưu ý: tính theo cân nặng lý tưởng/hiệu chỉnh và tổng liều người lớn không quá 4g/24h)",
+      "ans": "D. 60mg/kg/24h",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 2760/QĐ-BYT của Bộ Y tế, khi bệnh nhân SXH Dengue sốt ≥ 38,5°C thì dùng thuốc hạ sốt Paracetamol đơn chất với liều 10 – 15 mg/kg cân nặng/lần, cách nhau mỗi 4 – 6 giờ, và tổng liều không quá 60 mg/kg cân nặng/24 giờ (trên bệnh nhân béo phì cần tra bảng cân nặng hiệu chỉnh/lý tưởng theo chiều cao và tổng liều tuyệt đối ở người lớn không quá 4g/ngày để tránh ngộ độc gan).",
       "ref_label": "Quyết định 2760/QĐ-BYT năm 2023 của Bộ Y tế",
@@ -712,7 +712,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Tiêm vacxin"
       ],
       "correct_idx": 1,
-      "ans": "B. Mặc quần áo dài tay (Lưu ý đính chính: File gốc ở câu 32 tô vàng A là sai; ở câu 29 cuối file đã sửa lại thành Mặc quần áo dài tay)",
+      "ans": "B. Mặc quần áo dài tay",
       "hint": "Gợi ý: SXH Dengue lây qua muỗi vằn Aedes đốt ban ngày, không lây qua đường hô hấp hay tiếp xúc trực tiếp.",
       "exp": "Bệnh Sốt xuất huyết Dengue không lây truyền trực tiếp từ người sang người qua đường hô hấp hay tiếp xúc thông thường, mà lây truyền qua vết đốt của muỗi vằn Aedes aegypti. Vì vậy, nằm chung màn không làm lây bệnh (trái lại nằm trong màn mới giúp tránh muỗi đốt!). Để phòng muỗi đốt khi chăm sóc người bệnh tại bệnh viện, cần tư vấn người nhà mặc quần áo dài tay, ngủ màn kể cả ban ngày và dùng kem/thuốc xua muỗi.\n\n📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN và Hướng dẫn của Bộ Y tế:\n- Bệnh Sốt xuất huyết Dengue KHÔNG lây truyền trực tiếp từ người sang người qua đường hô hấp hay tiếp xúc thông thường, mà lây truyền qua trung gian truyền bệnh là **muỗi vằn cái thuộc chi Aedes** (chủ yếu là *Aedes aegypti* và *Aedes albopictus*).\n- Đặc tính sinh học của muỗi *Aedes aegypti*: Thường hoạt động đốt người vào **ban ngày** (cao điểm vào sáng sớm và chiều tối), trú đậu ở nơi tối, quần áo treo trong phòng.\n- Do đó, khi người mẹ đi chăm con mắc SXH Dengue trong bệnh viện/tại nhà, biện pháp dự phòng đúng cơ chế đường lây là **phòng tránh bị muỗi đốt**: Mặc quần áo dài tay, nằm màn (kể cả ban ngày), dùng kem xua muỗi và diệt lăng quăng/bọ gậy.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Không nằm chung giường, chung màn): Sai vì virus Dengue không lây qua tiếp xúc da - da hay hơi thở khi nằm chung giường; ngược lại, nằm chung trong màn giúp ngăn muỗi đốt cho cả mẹ (và ngăn muỗi đốt bệnh nhi đang trong giai đoạn nhiễm virus huyết 5 ngày đầu rồi truyền sang người khác).\n- Phương án C (Đeo khẩu trang): Sai vì SXH Dengue không lây qua đường hô hấp giọt bắn (Đeo khẩu trang đúng khi chăm sóc bệnh nhân Cúm, COVID-19, Sởi, Thủy đậu, Quai bị, Não mô cầu).\n- Phương án D (Tiêm vacxin): Sai vì tiêm vắc xin tại thời điểm đang chăm con không tạo được miễn dịch tức thì để phòng bệnh ngay trong đợt chăm sóc này.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là B (Mặc quần áo dài tay).",
       "ref_label": "Quyết định 2760/QĐ-BYT năm 2023 của Bộ Y tế",
@@ -852,7 +852,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Phối hợp 1 thuốc nhóm NRTI + 1 thuốc kháng sinh Cotrimoxazol"
       ],
       "correct_idx": 0,
-      "ans": "Phác đồ ARV bậc 1 chuẩn: 2 thuốc nhóm NRTI + 1 thuốc nhóm INSTI (ưu tiên DTG) hoặc NNRTI (EFV) hoặc PI (LPV/r)",
+      "ans": "A. Phối hợp 2 thuốc nhóm NRTI + 1 thuốc nhóm INSTI (như DTG) hoặc NNRTI (như EFV) hoặc PI (LPV/r)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 5968/QĐ-BYT, nguyên tắc điều trị ARV là phối hợp tối thiểu 3 loại thuốc ARV từ ít nhất 2 nhóm khác nhau. Phác đồ bậc 1 ưu tiên cho người lớn hiện nay là TDF + 3TC (hoặc FTC) + DTG. Đính chính ghi chú trong file gốc: DTG (Dolutegravir) và RAL (Raltegravir) thuộc nhóm Ức chế men tích hợp (Integrase Inhibitors - INSTIs), không phải nhóm ức chế hòa màng (ức chế hòa màng là Enfuvirtide - T20)."
     },
@@ -905,7 +905,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Sau 5 – 10 năm kể từ khi khỏi bệnh"
       ],
       "correct_idx": 1,
-      "ans": "2 – 16 tuần sau khi mất HBsAg",
+      "ans": "B. Sau 2 – 16 tuần kể từ khi HBsAg biến mất khỏi huyết thanh",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Trong viêm gan B cấp hồi phục điển hình, kháng nguyên HBsAg biến mất sau 1–3 tháng kể từ khi khởi phát vàng da, và sau đó khoảng 2 – 16 tuần thì kháng thể bảo vệ Anti-HBs xuất hiện (khoảng thời gian HBsAg đã âm tính nhưng Anti-HBs chưa xuất hiện gọi là 'giai đoạn cửa sổ huyết thanh', chẩn đoán bằng Anti-HBc IgM)."
     },
@@ -923,7 +923,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Trên 2 năm"
       ],
       "correct_idx": 2,
-      "ans": "3 – 12 tuần",
+      "ans": "C. 3 – 12 tuần",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Sau khi HIV xâm nhập cơ thể, hệ miễn dịch cần từ 3 đến 12 tuần (21 – 90 ngày) để tổng hợp lượng kháng thể kháng HIV đủ lớn nhằm phát hiện được bằng các xét nghiệm huyết thanh học (giai đoạn cửa sổ)."
     },
@@ -941,7 +941,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Khi hết sưng"
       ],
       "correct_idx": 3,
-      "ans": "D. Khi hết sưng (hoặc cách ly đủ 9–10 ngày kể từ lúc bắt đầu sưng tuyến mang tai, tối đa 2 tuần)",
+      "ans": "D. Khi hết sưng",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Giáo trình Truyền nhiễm ĐHYHN và Quyết định 5642/QĐ-BYT, virus quai bị lây truyền từ 6 ngày trước khi sưng tuyến mang tai đến 7–9 ngày (tối đa 2 tuần) sau khi bắt đầu sưng. Người bệnh cần được nghỉ học/nghỉ làm và cách ly cho đến khi tuyến mang tai hết sưng (thường tối thiểu 9–10 ngày kể từ khi bắt đầu sưng)."
     },
@@ -995,7 +995,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Thay thế hoàn toàn thuốc hạ sốt và chế độ nghỉ ngơi"
       ],
       "correct_idx": 1,
-      "ans": "Chống viêm, giảm phù nề và giảm đau",
+      "ans": "B. Chống viêm, giảm phù nề giải áp và giảm đau nhanh",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Trong viêm tinh hoàn do quai bị, Corticoid (Prednisolon khoảng 1 mg/kg/ngày dùng ngắn ngày trong 5 – 7 ngày) có tác dụng chống viêm mạnh, giảm phù nề căng tức bên trong lớp màng trắng tinh hoàn, từ đó giúp giảm đau nhanh cho người bệnh (nhưng không có tác dụng diệt virus và không ngăn chặn hoàn toàn được biến chứng teo tinh hoàn)."
     },
@@ -1013,7 +1013,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Uống kháng sinh Ciprofloxacin dự phòng hàng tháng cho toàn dân"
       ],
       "correct_idx": 1,
-      "ans": "Đảm bảo vệ sinh an toàn thực phẩm – nguồn nước (ăn chín, uống sôi, rửa tay xà phòng), cách ly xử lý chất thải người bệnh và uống vắc-xin tả tại vùng dịch",
+      "ans": "B. Vệ sinh an toàn thực phẩm – nguồn nước (ăn chín uống sôi, rửa tay xà phòng), cách ly xử lý chất thải và uống vắc-xin tả tại vùng dịch",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Bệnh tả lây qua đường tiêu hóa (phân – miệng) nên việc cắt đứt đường lây bằng vệ sinh ăn uống, nước sạch, quản lý phân/chất thải kết hợp vắc-xin tả đường uống là nền tảng dự phòng."
     },
@@ -1031,7 +1031,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Chỉ dùng sau khi trẻ đã khỏi bệnh sởi 1 tháng"
       ],
       "correct_idx": 1,
-      "ans": "Tất cả bệnh nhân trẻ em mắc sởi (uống ngay 2 liều trong 2 ngày liên tiếp)",
+      "ans": "B. Tất cả trẻ em mắc sởi (uống ngay 2 liều trong 2 ngày liên tiếp) và các ca sởi có biến chứng/suy dinh dưỡng",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 1327/QĐ-BYT của Bộ Y tế, mọi trẻ em mắc sởi (dù chưa có biến chứng hay đã có biến chứng) đều cần được bổ sung ngay Vitamin A liều cao trong 2 ngày đầu để bảo vệ biểu mô giác mạc, niêm mạc hô hấp - tiêu hóa và giảm tỷ lệ tử vong."
     },
@@ -1067,7 +1067,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Cúm C"
       ],
       "correct_idx": 0,
-      "ans": "A. Cúm A(H5N1) (Lưu ý đính chính: File gốc tô vàng A(H1N1) là sai)",
+      "ans": "A. Cúm A(H5N1)",
       "hint": "Gợi ý: Phân biệt chủng cúm gia cầm độc lực cao gây ARDS nặng (tỷ lệ tử vong > 50%) với chủng cúm đại dịch lây lan nhanh.",
       "exp": "Cúm gia cầm độc lực cao A(H5N1) khi lây sang người gây tổn thương phổi lan tỏa cấp tính (ARDS), bão cytokine và suy đa tạng với tỷ lệ tử vong cao nhất trong các chủng cúm (khoảng 50% – 60%). Ngược lại, Cúm A(H1N1) có tốc độ lây lan từ người sang người mạnh nhất nhưng tỷ lệ tử vong thấp hơn rất nhiều.",
       "is_trap": true,
@@ -1087,7 +1087,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Trượt KN"
       ],
       "correct_idx": 1,
-      "ans": "B. Tái tổ hợp (Tái tổ hợp các phân đoạn gen gây biến đổi lớn / Trượt kháng nguyên - Antigenic Shift)",
+      "ans": "B. Tái tổ hợp",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Do bộ gen của virus cúm A gồm 8 phân đoạn ARN tách biệt, khi 2 chủng virus cúm A khác nhau cùng nhiễm vào một tế bào vật chủ trung gian (như lợn hoặc người), chúng có thể trao đổi các phân đoạn ARN cho nhau (hiện tượng Tái tổ hợp phân đoạn gen - Genetic Reassortment) để tạo ra chủng virus mới mang gen H của chủng năm 1997 và gen N của chủng năm 2001."
     },
@@ -1203,7 +1203,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Ban thường không xuất hiện ở lòng bàn tay, lòng bàn chân"
       ],
       "correct_idx": 0,
-      "ans": "A. Ban xuất hiện muộn vào cuối tuần thứ 2 của bệnh (Nhận định này SAI vì ban sốt mò mọc vào cuối tuần thứ 1, ngày 4–7)",
+      "ans": "A. Ban xuất hiện muộn vào cuối tuần thứ 2 của bệnh",
       "hint": "Gợi ý: Ban sốt mò xuất hiện vào cuối tuần thứ nhất (ngày thứ 4–7 của bệnh), dạng dát sẩn đỏ nhạt, không ngứa, không mọc ở lòng bàn tay/chân.",
       "exp": "Ban trong bệnh sốt mò thường mọc vào ngày thứ 4 – 7 (cuối tuần thứ nhất), là ban dạng dát sẩn màu hồng/đỏ nhạt, không ngứa, mọc ở thân mình (ngực, bụng, lưng) rồi lan ra các chi nhưng không mọc ở lòng bàn tay, lòng bàn chân."
     },
@@ -1221,7 +1221,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Đường truyền máu và chế phẩm máu"
       ],
       "correct_idx": 1,
-      "ans": "Đường tiết niệu – sinh dục (và đường tiêu hóa)",
+      "ans": "B. Đường tiết niệu – sinh dục và đường tiêu hóa – mật",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Liên cầu nhóm D cư trú tự nhiên ở đường ruột và đường niệu - sinh dục nên thường xâm nhập vào máu gây nhiễm khuẩn huyết/viêm nội tâm mạc sau các thủ thuật đường tiết niệu - sinh dục hoặc tổn thương đường tiêu hóa."
     },
@@ -1275,7 +1275,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Tất cả đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "D. Tất cả đáp án trên (Lưu ý: Nếu câu hỏi tách riêng thể viêm tuyến mang tai đơn thuần không biến chứng thì không dùng Corticoid mà chọn A/C; trong bộ đề tổng hợp nguyên tắc điều trị quai bị của bộ môn, đáp án là Tất cả đáp án trên)",
+      "ans": "D. Tất cả đáp án trên",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Điều trị quai bị là điều trị triệu chứng và dự phòng biến chứng: cách ly tối thiểu 7–10 ngày, nằm nghỉ tại giường hạn chế vận động trong giai đoạn đang sốt để giảm nguy cơ viêm tinh hoàn, chườm ấm vùng góc hàm, vệ sinh răng miệng, dùng thuốc giảm đau - hạ sốt - an thần nhẹ (và dùng Corticoid khi có biến chứng viêm tinh hoàn)."
     },
@@ -1346,7 +1346,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "C. Hiện đã có vaccin phòng bệnh"
       ],
       "correct_idx": 0,
-      "ans": "A (hoặc B theo ngân hàng đề cũ trước năm 2024)",
+      "ans": "A. Hiện chưa có thuốc điều trị đặc hiệu. Phòng bệnh chủ yếu bằng cách phòng tránh muỗi đốt",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Bệnh SXH Dengue hiện chưa có thuốc kháng virus điều trị đặc hiệu, điều trị chủ yếu là điều trị triệu chứng và bù dịch. Về vắc-xin: Từ tháng 5/2024 Bộ Y tế Việt Nam đã cấp phép vắc-xin phòng SXH Dengue (Qdenga/TAK-003), nên xét theo y học hiện tại đáp án A chuẩn xác nhất; còn trong ngân hàng đề chương trình cũ (dựa theo Quyết định 3705/QĐ-BYT 2019), câu nguyên văn trong hướng dẫn cũ là phương án B."
     },
@@ -1399,7 +1399,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Không tiêm loại nào"
       ],
       "correct_idx": 2,
-      "ans": "C. Cả 2 loại trên (HBIG và Vaccin viêm gan B trong vòng 24 giờ đầu sau sinh)",
+      "ans": "C. Cả 2 loại trên",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 3310/QĐ-BYT, trẻ sơ sinh sinh ra từ mẹ có HBsAg (+) phải được tiêm đồng thời huyết thanh kháng viêm gan B (HBIG) và vắc-xin viêm gan B mũi sơ sinh ở 2 vị trí tiêm bắp khác nhau trong vòng 24 giờ đầu sau sinh."
     },
@@ -1453,7 +1453,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Phục hồi chức năng miễn dịch (Mục đích)"
       ],
       "correct_idx": 0,
-      "ans": "A. Giảm tỷ lệ mắc bệnh (NT) và tử vong liên quan tới HIV (kèm B và giảm lây truyền)",
+      "ans": "A. Giảm tỷ lệ mắc bệnh (nhiễm trùng cơ hội) và tử vong liên quan tới HIV",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo bài giảng ĐHYHN: C và D là 'Mục đích (Mục tiêu)' của điều trị ARV; còn A, B và giảm lây truyền HIV sang người khác là 'Lợi ích' của việc điều trị ARV sớm."
     },
@@ -1507,7 +1507,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Cúm C"
       ],
       "correct_idx": 2,
-      "ans": "C. Cúm A H1N1 (Lưu ý đính chính: File gốc tô vàng A. Cúm A H5N1 là sai)",
+      "ans": "C. Cúm A H1N1",
       "hint": "Gợi ý: Chủng cúm A(H1N1) gắn đặc hiệu với thụ thể α-2,6 sialic acid ở biểu mô đường hô hấp trên của người, gây đại dịch.",
       "exp": "Cúm A(H1N1) gắn đặc hiệu với thụ thể sialic acid α-2,6 ở biểu mô đường hô hấp trên của người nên lây truyền từ người sang người cực kỳ mạnh mẽ, gây ra các vụ đại dịch toàn cầu. Trong khi đó Cúm A(H5N1) gắn với thụ thể α-2,3 ở phế nang sâu nên rất khó lây từ người sang người (nhưng tỷ lệ tử vong lại cao nhất).",
       "is_trap": true,
@@ -1688,7 +1688,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Tất cả đáp án trên"
       ],
       "correct_idx": 1,
-      "ans": "B. Bụng chướng, óc ách hố chậu (hoặc D. Tất cả đáp án trên nếu tính cuối tuần 1)",
+      "ans": "B. Bụng chướng, óc ách hố chậu",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Giáo trình Truyền nhiễm ĐHYHN: Giai đoạn khởi phát (tuần thứ 1) của thương hàn có sốt tăng dần hình bậc thang, nhức đầu, mất ngủ, rối loạn tiêu hóa (táo bón hoặc lỏng, bụng chướng nhẹ, tiếng óc ách hố chậu phải) và có thể có biểu hiện viêm phế quản ở cuối tuần 1; còn gan to, lách to và đào ban là triệu chứng điển hình của giai đoạn toàn phát (tuần thứ 2)."
     },
@@ -1778,7 +1778,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Ampicillin và Metronidazol"
       ],
       "correct_idx": 0,
-      "ans": "A. Ceftriaxone và Metronidazol (hoặc B. Metronidazol và Clindamycin nếu hỏi đơn thuần hai thuốc diệt kỵ khí)",
+      "ans": "A. Ceftriaxone và Metronidazol",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Trong lâm sàng nhiễm khuẩn huyết có vi khuẩn kỵ khí (thường từ đường tiêu hóa, gan mật, sinh dục), thường là nhiễm trùng phối hợp cả trực khuẩn Gram âm hiếu khí và vi khuẩn kỵ khí (Bacteroides fragilis), nên phác đồ phối hợp chuẩn được giảng dạy là Cephalosporin thế hệ 3 (Ceftriaxone) + Metronidazol."
     },
@@ -1850,7 +1850,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Liên cầu lợn"
       ],
       "correct_idx": 1,
-      "ans": "B. Haemophilus influenzae (hoặc C. Phế cầu ở nơi đã tiêm chủng Hib rộng rãi)",
+      "ans": "B. Haemophilus influenzae",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Giáo trình Truyền nhiễm ĐHYHN, ở lứa tuổi trẻ nhỏ (từ 2 tháng đến dưới 5 tuổi), căn nguyên gây viêm màng não mủ thường gặp nhất khi chưa tiêm vắc-xin Hib là Haemophilus influenzae typ b (Hib) và Phế cầu (Streptococcus pneumoniae); ở người lớn Việt Nam hàng đầu là Liên cầu lợn (S. suis) và Phế cầu."
     },
@@ -1940,7 +1940,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Lao màng não, Xoắn khuẩn Giang mai và Leptospira"
       ],
       "correct_idx": 0,
-      "ans": "E. coli, Liên cầu nhóm B (S. agalactiae) và Listeria monocytogenes",
+      "ans": "A. E. coli, Liên cầu nhóm B (Streptococcus agalactiae) và Listeria monocytogenes",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Ở trẻ sơ sinh (< 1 tháng tuổi), 3 căn nguyên hàng đầu gây viêm màng não mủ lây từ đường sinh dục - tiêu hóa của mẹ trong cuộc đẻ là E. coli, Liên cầu nhóm B (GBS) và Listeria monocytogenes."
     },
@@ -1976,7 +1976,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Dùng kháng histamin"
       ],
       "correct_idx": 1,
-      "ans": "b. Dùng kháng sinh (kết hợp bù nước và điện giải tích cực)",
+      "ans": "b. Dùng kháng sinh (Ciprofloxacin → Ceftriaxone → Azithromycin)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Điều trị bệnh tả gồm bù nước - điện giải và dùng kháng sinh diệt phẩy khuẩn tả (nhóm Fluoroquinolon, Azithromycin hoặc Doxycyclin). Chống chỉ định tuyệt đối thuốc giảm nhu động ruột nhóm Opioid (Loperamid, Morphin)."
     },
@@ -2030,7 +2030,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Nốt phỏng (Thủy đậu)"
       ],
       "correct_idx": 1,
-      "ans": "b. Dát sẩn",
+      "ans": "b. Dát sẩn (Sốt mò)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Ban trong sốt mò là ban dạng dát sẩn màu hồng đỏ, xuất hiện vào cuối tuần thứ nhất của bệnh."
     },
@@ -2066,7 +2066,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Cả 3"
       ],
       "correct_idx": 2,
-      "ans": "c. Hematocrit (Hct)",
+      "ans": "c. Hematocrit",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Trong điều trị Sốc SXH Dengue (Dengue nặng), chỉ số Hematocrit (Hct) bắt buộc phải được làm lại ngay sau mỗi giai đoạn truyền dịch chống sốc để đánh giá đáp ứng cô đặc máu và quyết định giảm tốc độ dịch truyền hay chuyển sang cao phân tử/truyền máu."
     },
@@ -2114,13 +2114,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Quai bị",
       "q": "Câu phụ 15. Virus quai bị còn trong nước bọt sau sưng mang tai bao lâu?",
       "options": [
-        "a. 1 tuần (7–9 ngày thời kỳ lây truyền chính)",
-        "b. 2 tuần (thời gian tối đa còn phân lập được virus trong nước bọt)",
+        "a. 1 tuần",
+        "b. 2 tuần",
         "c. 3 tuần",
         "d. 4 tuần"
       ],
       "correct_idx": 0,
-      "ans": "a. 1 tuần (hoặc b. 2 tuần nếu hỏi thời gian tối đa phân lập được virus trong nước bọt)",
+      "ans": "a. 1 tuần",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Sau khi sưng tuyến mang tai, khả năng lây truyền mạnh qua nước bọt kéo dài khoảng 1 tuần (6–9 ngày); tuy nhiên virus vẫn có thể tìm thấy trong nước bọt tới 2 tuần sau khi sưng."
     },
@@ -2155,7 +2155,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. E. coli"
       ],
       "correct_idx": 2,
-      "ans": "c. Amip (Entamoeba histolytica)",
+      "ans": "c. Amip",
       "hint": "Gợi ý: Hội chứng lỵ (đau quặn bụng, mót rặn, phân nhầy máu) nhưng KHÔNG sốt là đặc trưng của Lỵ amip xâm nhập niêm mạc đại tràng.",
       "exp": "Hội chứng lỵ (đau quặn bụng, mót rặn, đi ngoài phân nhầy máu) nhưng KHÔNG sốt là bệnh cảnh điển hình của Lỵ amip (do Entamoeba histolytica gây loét đại tràng nhưng ít gây phản ứng viêm nhiễm độc toàn thân)."
     },
@@ -2186,12 +2186,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 6. Bệnh nhân vào viện được chẩn đoán sốt xuất huyết Dengue có dấu hiệu cảnh báo (sốt, đau bụng vùng gan, ấn tức) ngày thứ 4. Điều trị như thế nào:",
       "options": [
         "a. Cho uống Oresol",
-        "b. Truyền dịch đẳng trương tốc độ 6-7ml/kg/giờ (nếu không uống được, nôn nhiều, có dấu hiệu mất nước, Hct tăng nhanh)",
+        "b. Truyền dịch đẳng trương tốc độ 6-7 ml/kg/giờ",
         "c. Truyền dịch đẳng trương 10ml/kg/h",
         "d. Truyền dịch đẳng trương 3ml/kg/h"
       ],
       "correct_idx": 1,
-      "ans": "b. Truyền dịch đẳng trương tốc độ 6-7ml/kg/giờ",
+      "ans": "b. Truyền dịch đẳng trương tốc độ 6-7 ml/kg/giờ",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Theo Quyết định 2760/QĐ-BYT, phác đồ truyền dịch khởi đầu cho SXH Dengue có dấu hiệu cảnh báo (khi bệnh nhân nôn nhiều/không uống được hoặc Hct tăng cao) là truyền dịch tinh thể đẳng trương (Ringer lactat hoặc NaCl 0,9%) tốc độ 6 – 7 ml/kg/giờ trong 1 – 3 giờ đầu."
     },
@@ -2226,7 +2226,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "c. Acyclovir truyền tĩnh mạch"
       ],
       "correct_idx": 2,
-      "ans": "c. Acyclovir truyền tĩnh mạch (Lưu ý: Trong file gốc sinh viên tô vàng b. Acyclovir uống, nhưng theo chuẩn chuyên môn bệnh học cho cơ địa suy giảm miễn dịch đang điều trị Lupus ban đỏ thì ưu tiên Acyclovir tĩnh mạch)",
+      "ans": "c. Acyclovir truyền tĩnh mạch",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Bệnh nhân đang điều trị Lupus ban đỏ hệ thống (dùng thuốc ức chế miễn dịch/corticoid) thuộc nhóm suy giảm miễn dịch, khi mắc thủy đậu có nguy cơ rất cao bị thủy đậu lan tỏa nội tạng (viêm phổi, viêm não, viêm gan) nên theo hướng dẫn chuyên môn cần nhập viện dùng Acyclovir đường tĩnh mạch (10 mg/kg mỗi 8h). Trường hợp nhẹ/cơ địa miễn dịch chưa suy giảm nặng mới dùng Acyclovir đường uống (800mg × 5 lần/ngày).",
       "is_trap": true,
@@ -2277,7 +2277,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 12.1. Thai phụ đến viện vì chuyển dạ sắp sinh. Hôm chuyển dạ thì bệnh nhân bị thủy đậu. Đứa trẻ sinh ra có nguy cơ bị:",
       "options": [
         "a. Thủy đậu bẩm sinh",
-        "b. Thủy đậu sơ sinh (mẹ phát bệnh 5 ngày trước đến 2 ngày sau sinh)",
+        "b. Thủy đậu sơ sinh",
         "c. Điếc bẩm sinh"
       ],
       "correct_idx": 1,
@@ -2298,7 +2298,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "C. Khám lại sau 4-6 tuần"
       ],
       "correct_idx": 2,
-      "ans": "C. Khám lại sau 4-6 tuần (và mặc quần lót nâng đỡ tinh hoàn, hạn chế vận động nặng)",
+      "ans": "C. Khám lại sau 4-6 tuần",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Sau đợt viêm tinh hoàn cấp do quai bị, quá trình teo tinh hoàn có thể diễn tiến âm thầm sau 1 – 6 tháng, vì vậy cần tư vấn bệnh nhân khám đánh giá lại sau 4 – 6 tuần."
     },
@@ -2316,7 +2316,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Lui bệnh"
       ],
       "correct_idx": 1,
-      "ans": "b. Khởi phát (Giai đoạn viêm long)",
+      "ans": "b. Khởi phát",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Hạt Koplik (các chấm trắng nhỏ như hạt muối trên nền niêm mạc má xung huyết đỏ ngang răng hàm) là dấu hiệu đặc hiệu xuất hiện ở giai đoạn khởi phát (viêm long) của bệnh sởi và thường biến mất nhanh sau 24–48 giờ khi ban sởi bắt đầu mọc."
     },
@@ -2334,7 +2334,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Phân lập virus"
       ],
       "correct_idx": 2,
-      "ans": "c. PCR tổn thương ban (dịch nốt phỏng, cạo sẩn) (hoặc ELISA IgM nếu làm huyết thanh học thường quy)",
+      "ans": "c. PCR tổn thương ban (dịch nốt phỏng, cạo sẩn)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Ở ngày thứ 2 của phát ban thủy đậu, xét nghiệm PCR dịch phỏng nước hoặc mảnh cạo tổn thương da là tiêu chuẩn vàng có độ nhạy và độ đặc hiệu cao nhất để phát hiện ADN của virus VZV."
     },
@@ -2351,7 +2351,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "c. Viêm màng não mủ"
       ],
       "correct_idx": 1,
-      "ans": "b. Viêm màng não nước trong (Lưu ý: Trong file gốc sinh viên tô vàng a. Lao màng não; tuy nhiên về mặt lâm sàng bệnh mới sốt cấp tính 2 ngày và chưa có thông số Glucose/Clorua DNT giảm nên chẩn đoán ban đầu chính xác nhất là Viêm màng não nước trong, sau đó mới phân biệt căn nguyên Virus như HSV và Lao màng não)",
+      "ans": "b. Viêm màng não nước trong",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Dịch não tủy trong suốt, tế bào tăng vừa (300 tb/mm³) với công thức bạch cầu Lympho chiếm ưu thế (70%) và protein tăng nhẹ - vừa (1,1 g/L) là định nghĩa kinh điển của 'Viêm màng não nước trong' (viêm màng não tăng lympho). Do bệnh mới diễn biến cấp tính 2 ngày kèm rối loạn ý thức (Glasgow 13), cần nghĩ đầu tiên đến Viêm màng não - não do virus (như Herpes simplex virus) bên cạnh Lao màng não và Viêm màng não mủ mất đầu.",
       "is_trap": true,
@@ -2371,7 +2371,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "d. Lao màng não"
       ],
       "correct_idx": 0,
-      "ans": "a. Viêm màng não mủ (do tụ cầu vàng S. aureus)",
+      "ans": "a. Viêm màng não mủ",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Nặn mụn mủ/đinh râu vùng cánh mũi (tam giác nguy hiểm ở mặt có hệ tĩnh mạch không van thông với xoang hang) làm vi khuẩn tụ cầu vàng lan vào màng não gây Viêm màng não mủ cấp tính (sốt cao kèm Hội chứng màng não dương tính)."
     },
@@ -2637,7 +2637,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Xuất huyết hoại tử đầu ngón chân (kèm mụn mủ/bọng mủ da)"
       ],
       "correct_idx": 3,
-      "ans": "D. Xuất huyết hoại tử đầu ngón chân",
+      "ans": "D. Xuất huyết hoại tử đầu ngón chân (kèm mụn mủ/bọng mủ da)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Nhiễm khuẩn huyết do tụ cầu vàng (S. aureus) hay gây biến chứng viêm nội tâm mạc nhiễm khuẩn và huyết khối tắc mạch nhiễm trùng ngoại vi, tạo nên các tổn thương xuất huyết hoại tử ở đầu ngón tay, đầu ngón chân (tổn thương Janeway, nốt Osler) và các mụn mủ trên da. (Hoại tử hình sao là não mô cầu; hoại tử dạng mảng là liên cầu lợn).",
       "ref_label": "Quyết định 2760/QĐ-BYT năm 2023 và Quyết định 5642/QĐ-BYT của Bộ Y tế",
@@ -2657,7 +2657,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Doxycyclin uống 200mg/tuần"
       ],
       "correct_idx": 1,
-      "ans": "Truyền tĩnh mạch Vancomycin (điều trị tụ cầu kháng Methicillin - MRSA) kết hợp hồi sức và kiểm soát ổ nhiễm khuẩn",
+      "ans": "B. Vancomycin truyền tĩnh mạch (đơn trị hoặc phối hợp) để bao phủ tụ cầu kháng Methicillin (MRSA)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Do nhiễm khuẩn huyết tụ cầu vàng diễn biến nặng trên người cao tuổi có bệnh nền và nguy cơ cao là chủng tụ cầu kháng Methicillin (MRSA), kháng sinh lựa chọn hàng đầu là Vancomycin truyền tĩnh mạch (liều 30–40 mg/kg/24h chia 2–3 lần, hiệu chỉnh theo chức năng thận), sau đó điều chỉnh theo kháng sinh đồ.",
       "ref_label": "Quyết định 2760/QĐ-BYT năm 2023 và Quyết định 5642/QĐ-BYT của Bộ Y tế",
@@ -2717,7 +2717,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. 4 ngày"
       ],
       "correct_idx": 1,
-      "ans": "B. 2 ngày (sau 48 giờ điều trị kháng sinh)",
+      "ans": "B. 2 ngày (48 giờ)",
       "hint": "Gợi ý: Đối chiếu cơ chế bệnh sinh, đường lây truyền và phác đồ chẩn đoán - điều trị chuẩn của Bộ Y tế Việt Nam.",
       "exp": "Trong viêm màng não mủ, cần chọc kiểm tra lại dịch não tủy sau 48 giờ (2 ngày) điều trị kháng sinh để đánh giá đáp ứng sinh hóa, tế bào và vi sinh.",
       "ref_label": "Quyết định 2760/QĐ-BYT năm 2023 và Quyết định 5642/QĐ-BYT của Bộ Y tế",
@@ -2976,7 +2976,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. HBc-IgM (Anti-HBc IgM)"
       ],
       "correct_idx": 2,
-      "ans": "C. HBc-IgG (Anti-HBc IgG) (Lưu ý: Nếu câu hỏi hỏi đã có kháng thể bảo vệ sau mắc hoặc sau tiêm vắc-xin mới chọn B. HBsAb)",
+      "ans": "C. HBc-IgG (Anti-HBc IgG / Anti-HBc total)",
       "hint": "Gợi ý: Kháng thể kháng lõi (Anti-HBc IgG) chỉ xuất hiện khi cơ thể từng nhiễm virus HBV tự nhiên và tồn tại suốt đời; còn HBsAb xuất hiện cả khi tiêm vắc-xin.",
       "exp": "Theo Quyết định 3310/QĐ-BYT của Bộ Y tế: Kháng thể kháng kháng nguyên lõi Anti-HBc IgG (HBc-IgG) là dấu ấn huyết thanh đặc hiệu chứng tỏ người bệnh đã từng phơi nhiễm/mắc virus viêm gan B tự nhiên trong quá khứ (vì vắc-xin viêm gan B chỉ chứa kháng nguyên bề mặt HBsAg tái tổ hợp nên người tiêm vắc-xin chỉ có Anti-HBs dương tính mà không bao giờ có Anti-HBc). Trong khi đó, HBsAg (+) chỉ điểm đang nhiễm, và Anti-HBc IgM (+) chỉ điểm nhiễm cấp hoặc đợt bùng phát cấp.",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -3013,12 +3013,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 3 (K117PH). Bệnh nhân có chồng và con vừa được chẩn đoán mắc viêm gan E (HEV). Đợt này bệnh nhân xuất hiện mệt mỏi, xét nghiệm men gan tăng cao. Xét nghiệm huyết thanh học để chẩn đoán xác định viêm gan E cấp cho bệnh nhân là:",
       "options": [
         "A. Anti-HEV IgG đơn độc",
-        "B. Anti-HEV IgM (hoặc kết hợp cả Anti-HEV IgM và Anti-HEV IgG)",
+        "B. Anti-HEV IgM",
         "C. HBeAg",
         "D. Cả Anti-HEV IgM và Anti-HEV IgG"
       ],
       "correct_idx": 3,
-      "ans": "D. Cả Anti-HEV IgM và Anti-HEV IgG (trong đó Anti-HEV IgM là dấu ấn quyết định nhiễm HEV cấp)",
+      "ans": "D. Cả Anti-HEV IgM và Anti-HEV IgG",
       "hint": "Gợi ý: Viêm gan E lây qua đường tiêu hóa; chẩn đoán huyết thanh học dựa vào kháng thể đặc hiệu kháng HEV lớp IgM và IgG.",
       "exp": "Virus viêm gan E (HEV) lây truyền qua đường tiêu hóa (phân – miệng), thường gây dịch nhỏ trong gia đình hoặc tập thể. Khi bệnh nhân có yếu tố dịch tễ tiếp xúc và tăng men gan cấp, chỉ định xét nghiệm huyết thanh tìm kháng thể đặc hiệu Anti-HEV IgM (xuất hiện sớm trong giai đoạn cấp) kết hợp Anti-HEV IgG để chẩn đoán xác định và đánh giá động học miễn dịch."
     },
@@ -3036,7 +3036,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Đang mắc viêm gan C mạn tính"
       ],
       "correct_idx": 0,
-      "ans": "A. Chưa đủ điều kiện/dữ kiện để chẩn đoán xác định",
+      "ans": "A. Chưa đủ điều kiện/dữ kiện để chẩn đoán xác định (cần làm thêm HCV-RNA hoặc HCV core Ag)",
       "hint": "Gợi ý: Anti-HCV chỉ là xét nghiệm kháng thể sàng lọc, vẫn dương tính cả khi người bệnh đã tự khỏi virus hoặc đang nhiễm.",
       "exp": "Theo Hướng dẫn chẩn đoán và điều trị bệnh Viêm gan vi rút C của Bộ Y tế: Xét nghiệm Anti-HCV chỉ là xét nghiệm sàng lọc ban đầu. Anti-HCV dương tính có thể gặp ở cả 3 tình huống: (1) Đang nhiễm HCV cấp; (2) Đang nhiễm HCV mạn; hoặc (3) Đã từng nhiễm HCV trong quá khứ nhưng đã tự khỏi (15–45%) hoặc đã điều trị khỏi mà kháng thể vẫn tồn tại lâu dài. Do đó, chỉ dựa vào Anti-HCV (+) và tăng men gan là CHƯA ĐỦ dữ kiện chẩn đoán xác định, bắt buộc phải làm thêm xét nghiệm tải lượng HCV-RNA (hoặc kháng nguyên lõi HCVcAg).",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -3056,7 +3056,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Hội chứng màng não và liệt thần kinh khu trú"
       ],
       "correct_idx": 1,
-      "ans": "B. Hội chứng nhiễm trùng – nhiễm độc toàn thân (sốt cao, đau mỏi cơ) kèm hội chứng viêm long đường hô hấp",
+      "ans": "B. Hội chứng nhiễm trùng – nhiễm độc toàn thân (sốt cao, đau nhức đầu và đau mỏi cơ toàn thân) kèm hội chứng viêm long đường hô hấp",
       "hint": "Gợi ý: Lâm sàng cúm mùa điển hình ở giai đoạn toàn phát gồm sốt cao liên tục, đau nhức đầu, đau mỏi cơ xương khớp và các triệu chứng đường hô hấp.",
       "exp": "Theo Giáo trình Truyền nhiễm ĐHYHN, sau giai đoạn ủ bệnh ngắn (24–48h, tối đa 3 ngày), bệnh cúm khởi phát đột ngột và bước vào giai đoạn toàn phát với 2 nhóm triệu chứng nổi bật: (1) Hội chứng nhiễm trùng – nhiễm độc toàn thân (sốt cao 39–40°C, đau đầu, đau nhức mỏi cơ toàn thân, mệt lả) và (2) Hội chứng tổn thương đường hô hấp (viêm long hô hấp trên: hắt hơi, chảy mũi, đau rát họng, ho khan, đau tức ngực)."
     },
@@ -3128,7 +3128,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Làm co thắt cơ trơn đại tràng gây hội chứng mót rặn dữ dội"
       ],
       "correct_idx": 2,
-      "ans": "C. Hoạt hóa enzyme Adenylate cyclase làm tăng AMP vòng (cAMP) nội bào, gây bài tiết ồ ạt nước và điện giải vào lòng ruột",
+      "ans": "C. Hoạt hóa enzyme Adenylate cyclase làm tăng AMP vòng (cAMP) nội bào, gây bài tiết ồ ạt nước và điện giải vào lòng ruột mà không gây tổn thương mô học tế bào ruột",
       "hint": "Gợi ý: Độc tố tả không gây hoại tử mô học tế bào ruột mà tác động qua chất truyền tin thứ hai là cAMP.",
       "exp": "Độc tố tả (Cholera toxin) gồm 5 tiểu đơn vị B (gắn vào thụ thể GM1 ganglioside trên bề mặt tế bào biểu mô ruột) và 1 tiểu đơn vị A (A1 có hoạt tính enzyme). Tiểu phần A1 hoạt hóa liên tục Adenylate cyclase làm tăng vọt cAMP nội bào, dẫn đến mở kênh bài tiết Cl- và kéo Na+, HCO3-, K+ cùng nước ra lòng ruột non nhưng hoàn toàn không gây hoại tử tế bào biểu mô ruột."
     },
@@ -3140,7 +3140,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Tiêu chảy, Tả & Lỵ",
       "q": "Câu 10 (K117PH). Lý do sinh lý bệnh học quan trọng giúp dung dịch Oresol (ORS) được sử dụng hiệu quả để bù nước – điện giải đường uống cho bệnh nhân tả là:",
       "options": [
-        "A. Có tỷ lệ thành phần Glucose và Natri hợp lý giúp dễ hấp thu nước và điện giải qua niêm mạc ruột (nhờ kênh đồng vận chuyển Na+ - Glucose không bị độc tố tả ức chế)",
+        "A. Có tỷ lệ thành phần Glucose và Natri hợp lý giúp dễ hấp thu nước và điện giải qua niêm mạc ruột",
         "B. Có tác dụng ức chế enzyme Adenylate cyclase của phẩy khuẩn tả",
         "C. Có tính sát khuẩn tiêu diệt phẩy khuẩn tả trong lòng ruột",
         "D. Làm đông đặc phân trong đại tràng"
@@ -3179,7 +3179,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Rối loạn ý thức (Glasgow 13 điểm) trong bệnh cảnh hội chứng màng não",
         "B. Tiền sử dịch tễ hay ăn gỏi thịt lợn sống",
         "C. Tổn thương ban xuất huyết hoại tử dạng mảng trên da",
-        "D. Kết hợp cả 3 yếu tố trên (trong đó đặc hiệu nhất là tiền sử ăn gỏi lợn sống và ban hoại tử dạng mảng)"
+        "D. Kết hợp cả 3 yếu tố trên"
       ],
       "correct_idx": 3,
       "ans": "D. Kết hợp cả 3 yếu tố trên",
@@ -3235,10 +3235,10 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Viêm nội tâm mạc nhiễm khuẩn van hai lá",
         "B. Viêm màng não nước trong",
         "C. Tràn dịch màng phổi đơn thuần",
-        "D. Nhiễm khuẩn huyết Gram âm / Tổn thương thận (hoặc Hội chứng tan máu tăng ure máu cao - HUS)"
+        "D. Nhiễm khuẩn huyết Gram âm gây tổn thương thận cấp"
       ],
       "correct_idx": 3,
-      "ans": "D. Nhiễm khuẩn huyết Gram âm / Tổn thương thận (hoặc Hội chứng tan máu tăng ure máu cao - HUS)",
+      "ans": "D. Nhiễm khuẩn huyết Gram âm gây tổn thương thận cấp",
       "hint": "Gợi ý: Vi khuẩn E. coli đường tiết niệu/tiêu hóa gây nhiễm khuẩn huyết Gram âm suy thận cấp và một số chủng sinh độc tố Shiga gây hội chứng tan máu tăng ure máu (HUS).",
       "exp": "Nhiễm khuẩn tiết niệu do E. coli dễ dẫn đến nhiễm khuẩn huyết/sốc nhiễm khuẩn Gram âm gây tổn thương thận cấp; đồng thời trong bệnh học truyền nhiễm, E. coli (đặc biệt chủng sinh độc tố Shiga STEC/EHEC) là tác nhân kinh điển gây Hội chứng tan máu – tăng ure máu (Hemolytic Uremic Syndrome - HUS), khác với tụ cầu hay liên cầu gây viêm nội tâm mạc."
     },
@@ -3271,12 +3271,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 17 (K117). Chẩn đoán thất bại điều trị về mặt virus học và xác định kháng thuốc ARV ở bệnh nhân HIV dựa vào yếu tố chính nào?",
       "options": [
         "A. Chỉ dựa vào số lượng tế bào T-CD4",
-        "B. Tải lượng virus HIV-RNA (kết hợp xét nghiệm giải trình tự gen kháng thuốc HIV)",
+        "B. Tải lượng virus HIV-RNA",
         "C. Số lượng bạch cầu lympho tổng số",
         "D. Xét nghiệm lại 3 test nhanh kháng thể HIV"
       ],
       "correct_idx": 1,
-      "ans": "B. Tải lượng virus HIV-RNA (kết hợp xét nghiệm giải trình tự gen kháng thuốc HIV)",
+      "ans": "B. Tải lượng virus HIV-RNA",
       "hint": "Gợi ý: Thất bại điều trị ARV được phát hiện sớm và chính xác nhất qua chỉ số tải lượng HIV-RNA (≥ 1.000 bản sao/mL) và đột biến gen kháng thuốc.",
       "exp": "Theo Quyết định 5968/QĐ-BYT của Bộ Y tế, theo dõi đáp ứng điều trị ARV và chẩn đoán thất bại điều trị dựa trên xét nghiệm định lượng tải lượng HIV (HIV-RNA). Thất bại virus học được xác định khi tải lượng HIV ≥ 1.000 bản sao/mL ở 2 lần xét nghiệm liên tiếp cách nhau 3 tháng sau khi đã tư vấn tăng cường tuân thủ điều trị; từ đó chỉ định xét nghiệm kiểu gen (trình tự gen kháng thuốc) để đổi phác đồ ARV bậc 2/bậc 3.",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -3291,12 +3291,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 18 (K117). Kỹ thuật xét nghiệm nào sau đây được dùng để phát hiện trực tiếp KHÁNG NGUYÊN p24 của virus HIV trong huyết thanh?",
       "options": [
         "A. Kỹ thuật PCR",
-        "B. Kỹ thuật miễn dịch gắn men ELISA (hoặc hóa phát quang tìm kháng nguyên p24)",
+        "B. Kỹ thuật miễn dịch gắn men ELISA",
         "C. Kỹ thuật Western blot",
         "D. Kỹ thuật đếm tế bào dòng chảy (Flow cytometry)"
       ],
       "correct_idx": 1,
-      "ans": "B. Kỹ thuật miễn dịch gắn men ELISA (hoặc hóa phát quang tìm kháng nguyên p24)",
+      "ans": "B. Kỹ thuật miễn dịch gắn men ELISA",
       "hint": "Gợi ý: Phân biệt rõ: PCR tìm axit nucleic (ARN/ADN); Western blot tìm kháng thể; còn kháng nguyên protein p24 được phát hiện bằng kỹ thuật miễn dịch ELISA.",
       "exp": "Kháng nguyên vỏ capsid p24 của HIV xuất hiện sớm trong máu từ khoảng 2 tuần sau khi nhiễm và được phát hiện bằng kỹ thuật miễn dịch gắn men ELISA (thường kết hợp trong sinh phẩm ELISA thế hệ 4 Ag/Ab). Trong khi đó, PCR phát hiện axit nucleic (ADN/ARN), Western blot tìm kháng thể kháng các protein của HIV, và Flow cytometry dùng để đếm tế bào T-CD4.",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -3311,12 +3311,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "q": "Câu 19 (K117). Bệnh nhân sau ăn 6 giờ đột ngột xuất hiện tiêu chảy phân lỏng vàng số lượng nhiều (6 lần/ngày), không nhầy máu, không sốt, kèm buồn nôn. Cơ chế gây tiêu chảy phù hợp nhất ở bệnh nhân này là:",
       "options": [
         "A. Vi khuẩn xâm nhập và phá hủy niêm mạc đại tràng",
-        "B. Do độc tố ruột (ngoại độc tố vi khuẩn gây xuất tiết nước và điện giải)",
+        "B. Do độc tố ruột của vi khuẩn",
         "C. Cơ chế thẩm thấu do suy tụy ngoại tiết",
         "D. Cơ chế giảm diện tích hấp thu do teo nhung mao mạn tính"
       ],
       "correct_idx": 1,
-      "ans": "B. Do độc tố ruột (ngoại độc tố vi khuẩn gây xuất tiết nước và điện giải)",
+      "ans": "B. Do độc tố ruột của vi khuẩn",
       "hint": "Gợi ý: Ủ bệnh rất ngắn (sau ăn 1–6 giờ), phân lỏng nước không nhầy máu và không sốt là đặc trưng của tiêu chảy xuất tiết do độc tố vi khuẩn.",
       "exp": "Khởi phát cấp tính sau ăn 6 giờ với tiêu chảy phân lỏng toàn nước, không có máu mũi và không sốt là bệnh cảnh điển hình của nhiễm độc thức ăn do ngoại độc tố ruột của vi khuẩn (như độc tố tụ cầu vàng S. aureus, B. cereus hoặc ETEC), gây rối loạn bài tiết nước - điện giải tại ruột non mà không xâm nhập phá hủy niêm mạc."
     },
@@ -3390,7 +3390,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Cho bệnh nhân xuất viện điều trị ngoại trú"
       ],
       "correct_idx": 1,
-      "ans": "B. Hồi sức chống sốc ổn định huyết động, chụp CT/MRI sọ não đánh giá biến chứng nội sọ và điều chỉnh kháng sinh",
+      "ans": "B. Hồi sức chống sốc ổn định huyết động, chụp CT/MRI sọ não đánh giá biến chứng nội sọ (áp xe não/phù não) và điều chỉnh kháng sinh",
       "hint": "Gợi ý: Sốc/tụt huyết áp và nghi ngờ tăng áp lực nội sọ nặng là chống chỉ định của chọc dò dịch não tủy.",
       "exp": "Khi bệnh nhân đang có tụt huyết áp (sốc nhiễm khuẩn) kèm đau đầu tăng và sốt kéo dài, tuyệt đối không chọc dịch não tủy ngay vì nguy cơ tụt kẹt não và trụy mạch. Cần ưu tiên hồi sức huyết động, chụp CT hoặc MRI sọ não để phát hiện các biến chứng nội sọ (tụ mủ dưới màng cứng, áp xe não, nhồi máu não/phù não nặng) và điều chỉnh phác đồ kháng sinh."
     },
@@ -3456,13 +3456,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 27 (Đợt 1 K119 - Câu 2.2). Với bệnh nhân viêm màng não mủ có dịch não tủy đục (bạch cầu 4.300/mm³, protein 3 g/L, soi thấy song cầu Gram dương) nêu trên, kháng sinh đường tĩnh mạch được lựa chọn là:",
       "options": [
-        "A. Ceftriaxone 4 g/ngày (phối hợp Vancomycin nếu nghi Phế cầu kháng thuốc; hoặc Ampicillin 12 g/ngày nếu do Liên cầu lợn)",
+        "A. Ceftriaxone 4 g/ngày đường tĩnh mạch",
         "B. Gentamicin đơn trị liệu đường tiêm bắp",
         "C. Metronidazol 1,5 g/ngày đơn trị liệu",
         "D. Ciprofloxacin uống 1g/ngày"
       ],
       "correct_idx": 0,
-      "ans": "A. Ceftriaxone 4 g/ngày (kết hợp Vancomycin nếu nghi Phế cầu; hoặc Ampicillin 12 g/ngày nếu do S. suis)",
+      "ans": "A. Ceftriaxone 4 g/ngày đường tĩnh mạch",
       "hint": "Gợi ý: Cephalosporin thế hệ 3 liều màng não (Ceftriaxone 4g/ngày) là nền tảng điều trị viêm màng não mủ do song cầu Gram dương.",
       "exp": "Theo phác đồ Bộ Y tế, liều Ceftriaxone điều trị viêm màng não mủ ở người lớn là 4 g/ngày (2g mỗi 12 giờ) truyền tĩnh mạch (phối hợp thêm Vancomycin khi nghĩ tới Phế cầu có nguy cơ kháng Penicillin/Cephalosporin, hoặc dùng Ampicillin 12 g/ngày khi xác định là Liên cầu lợn S. suis)."
     },
@@ -3498,7 +3498,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Bạn E"
       ],
       "correct_idx": 2,
-      "ans": "C. Bạn D (bị quai bị cách đây 2 tuần)",
+      "ans": "C. Bạn D",
       "hint": "Gợi ý: Thời gian ủ bệnh của quai bị là 14 – 21 ngày (khoảng 2 – 3 tuần).",
       "exp": "Thời gian ủ bệnh của bệnh quai bị kéo dài từ 14 – 21 ngày (trung bình 16 – 18 ngày). Bạn A (và bạn E) mới sưng tuyến mang tai ngày thứ 4, nghĩa là thời điểm nhiễm virus cách đây khoảng 2 – 3 tuần. Do đó nguồn lây trực tiếp cho bạn A và bạn E chính là bạn D (người mắc quai bị cách đây 2 tuần)."
     },
@@ -3546,13 +3546,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 32 (Đợt 1 K119 - Câu 7.2). Ở bệnh nhân nhiễm khuẩn huyết do tiêm chích ma túy có tiếng thổi tâm thu van 3 lá nêu trên, cận lâm sàng chẩn đoán hình ảnh cần làm ngay để xác định tổn thương van tim (và tầm soát ổ di bệnh) là:",
       "options": [
-        "A. Siêu âm tim (kết hợp siêu âm ổ bụng/khớp nếu nghi ngờ ổ di bệnh xa)",
+        "A. Siêu âm tim",
         "B. Chụp X-quang khớp gối đơn thuần",
         "C. Nội soi đại tràng",
         "D. Điện não đồ"
       ],
       "correct_idx": 0,
-      "ans": "A. Siêu âm tim (hoặc kết hợp siêu âm toàn diện tìm ổ di bệnh)",
+      "ans": "A. Siêu âm tim",
       "hint": "Gợi ý: Khi khám lâm sàng phát hiện tiếng thổi tâm thu mới xuất hiện ở van 3 lá trên bệnh nhân nhiễm khuẩn huyết, cần tìm mảnh sùi nội tâm mạc.",
       "exp": "Siêu âm tim (qua thành ngực và/hoặc qua thực quản) là cận lâm sàng bắt buộc phải thực hiện ngay khi nghi ngờ viêm nội tâm mạc nhiễm khuẩn để phát hiện mảnh sùi (vegetation) trên van 3 lá, áp xe vòng van và mức độ hở van tim."
     },
@@ -3586,11 +3586,11 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Xét nghiệm Western blot tìm kháng thể",
         "B. Test nhanh kháng thể HIV",
-        "C. Kỹ thuật PCR tìm ADN (hoặc ARN) của HIV",
+        "C. Kỹ thuật PCR tìm ADN/ARN của HIV",
         "D. Chiến lược 3 xét nghiệm kháng thể ELISA"
       ],
       "correct_idx": 2,
-      "ans": "C. Kỹ thuật PCR tìm ADN (hoặc ARN) của HIV",
+      "ans": "C. Kỹ thuật PCR tìm ADN/ARN của HIV",
       "hint": "Gợi ý: Ở trẻ < 18 tháng tuổi, kháng thể IgG của mẹ truyền sang vẫn tồn tại nên phải dùng xét nghiệm sinh học phân tử tìm axit nucleic của virus.",
       "exp": "Theo Quyết định 5968/QĐ-BYT của Bộ Y tế, đối với tất cả trẻ em dưới 18 tháng tuổi phơi nhiễm HIV từ mẹ (như trẻ 3 tháng tuổi), chẩn đoán xác định nhiễm HIV bắt buộc phải thực hiện bằng xét nghiệm PCR phát hiện ADN hoặc ARN của HIV.",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -3610,7 +3610,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Bệnh lây truyền chủ yếu từ mẹ sang con trong thai kỳ và gây dị tật bẩm sinh đặc hiệu cao như Rubella"
       ],
       "correct_idx": 3,
-      "ans": "D. Bệnh lây truyền chủ yếu từ mẹ sang con trong thai kỳ và gây dị tật bẩm sinh đặc hiệu cao như Rubella (Nhận định KHÔNG ĐÚNG)",
+      "ans": "D. Bệnh lây truyền chủ yếu từ mẹ sang con trong thai kỳ và gây dị tật bẩm sinh đặc hiệu cao như Rubella",
       "hint": "Gợi ý: Virus sởi thuộc họ Paramyxoviridae, chỉ có 1 type huyết thanh, chỉ gây bệnh ở người, miễn dịch bền vững suốt đời và lây qua đường hô hấp.",
       "exp": "Các đặc điểm A, B, C đều hoàn toàn đúng về virus sởi. Riêng nhận định D là không đúng vì bệnh sởi lây truyền chủ yếu qua đường hô hấp (giọt bắn và không khí); khác với virus Rubella, virus sởi không gây hội chứng dị tật bẩm sinh đặc hiệu (dù mẹ mắc sởi khi mang thai có thể gây sẩy thai, đẻ non hoặc sởi sơ sinh nếu mắc lúc chuyển dạ).",
       "ref_label": "Quyết định 1327/QĐ-BYT năm 2014 của Bộ Y tế",
@@ -3630,7 +3630,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Chỉ dùng thuốc hạ sốt Paracetamol"
       ],
       "correct_idx": 1,
-      "ans": "B. Phối hợp Corticoid toàn thân, thuốc ức chế thụ thể Interleukin-6 (Tocilizumab) và/hoặc lọc máu hấp phụ cytokine",
+      "ans": "B. Phối hợp Corticoid toàn thân, thuốc ức chế thụ thể Interleukin-6 (như Tocilizumab) và/hoặc lọc máu hấp phụ cytokine",
       "hint": "Gợi ý: Khi SpO2 < 94%, nhịp thở > 30 l/p kèm bão cytokine (tăng IL-6, Ferritin, CRP), cần phối hợp Corticoid với thuốc kháng thể đơn dòng kháng IL-6 và lọc máu hấp phụ.",
       "exp": "Theo Quyết định 2671/QĐ-BYT của Bộ Y tế, ở bệnh nhân COVID-19 mức độ nặng – nguy kịch (SpO2 < 94%, tần số thở > 30 lần/phút) có hội chứng giải phóng cytokine (bão cytokine), chỉ định điều trị ức chế miễn dịch gồm Corticoid (Dexamethasone/Methylprednisolone) kết hợp thuốc kháng thụ thể IL-6 (Tocilizumab) và lọc máu hấp phụ cytokine tại khoa Hồi sức tích cực.",
       "ref_label": "Quyết định 2671/QĐ-BYT năm 2023 của Bộ Y tế",
@@ -3644,13 +3644,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Thương hàn",
       "q": "Câu 37 (Đợt 2 K119 - Câu 3). Theo dịch tễ học, những nguồn lây truyền bệnh thương hàn dai dẳng từ đầu bếp, nhân viên chế biến thực phẩm cho nhiều người ăn là do đối tượng này là:",
       "options": [
-        "A. Người lành mang trùng (mang vi khuẩn Salmonella typhi mạn tính trong túi mật và thải qua phân)",
+        "A. Người lành mang trùng",
         "B. Người đang trong ngày đầu tiên của thời kỳ ủ bệnh",
         "C. Người đã tiêm vắc-xin thương hàn Vi",
         "D. Người mắc bệnh tả đã khỏi"
       ],
       "correct_idx": 0,
-      "ans": "A. Người lành mang trùng (mang vi khuẩn Salmonella typhi mạn tính trong túi mật và thải qua phân)",
+      "ans": "A. Người lành mang trùng",
       "hint": "Gợi ý: Khoảng 1–4% người sau mắc thương hàn trở thành người lành mang trùng mạn tính tại túi mật mà không có triệu chứng.",
       "exp": "Người lành mang trùng mạn tính (như trường hợp kinh điển 'Mary Typhoid' trong lịch sử y học) không có triệu chứng lâm sàng nhưng vi khuẩn Salmonella typhi vẫn cư trú trong túi mật và bài tiết liên tục qua phân. Nếu họ làm nghề đầu bếp hoặc chế biến thực phẩm mà không đảm bảo vệ sinh tay sẽ làm lây nhiễm thức ăn và gây dịch thương hàn."
     },
@@ -3701,10 +3701,10 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Do độc tố của virus",
         "B. Do vi khuẩn xâm nhập phá hủy niêm mạc ruột",
         "C. Do kết hợp tổn thương niêm mạc ruột và độc tố",
-        "D. Do độc tố của vi khuẩn (ngoại độc tố ruột của phẩy khuẩn tả Vibrio cholerae)"
+        "D. Do ngoại độc tố ruột của vi khuẩn"
       ],
       "correct_idx": 3,
-      "ans": "D. Do độc tố của vi khuẩn (ngoại độc tố ruột của phẩy khuẩn tả Vibrio cholerae)",
+      "ans": "D. Do ngoại độc tố ruột của vi khuẩn",
       "hint": "Gợi ý: Phân lỏng đục như nước vo gạo 20 lần/ngày, không sốt là bệnh cảnh của Tả do ngoại độc tố vi khuẩn.",
       "exp": "Đi ngoài phân lỏng toàn nước đục như nước vo gạo 20 lần/ngày, không sốt, không đau quặn bụng sau ủ bệnh 3 ngày là bệnh cảnh điển hình của bệnh Tả, gây ra bởi ngoại độc tố ruột (Cholera toxin) của vi khuẩn Vibrio cholerae."
     },
@@ -3716,13 +3716,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Quai bị",
       "q": "Câu 41 (Đợt 2 K119 - Câu 8). Bệnh nhân nam vào viện vì đau đầu dữ dội, nôn vọt; khai thác cách đây mấy ngày có sưng nhẹ tuyến nước bọt mang tai. Khám hiện tại tỉnh táo (Glasgow 15 điểm), không liệt khu trú, có dấu hiệu gáy cứng (+). Chẩn đoán hợp lý nhất là:",
       "options": [
-        "A. Viêm màng não (do virus quai bị)",
+        "A. Viêm màng não do virus quai bị",
         "B. Viêm não cấp do virus quai bị",
         "C. Áp xe não do tụ cầu",
         "D. U hố sau"
       ],
       "correct_idx": 0,
-      "ans": "A. Viêm màng não (do virus quai bị)",
+      "ans": "A. Viêm màng não do virus quai bị",
       "hint": "Gợi ý: Bệnh nhân có hội chứng màng não rõ (đau đầu, nôn vọt, gáy cứng) nhưng ý thức hoàn toàn tỉnh táo (Glasgow 15 điểm) và không có dấu hiệu thần kinh khu trú.",
       "exp": "Khi người bệnh quai bị xuất hiện tam chứng màng não và gáy cứng (+) nhưng tri giác hoàn toàn tỉnh táo (Glasgow 15 điểm), không co giật và không có liệt thần kinh khu trú, chẩn đoán chính xác là Viêm màng não nước trong do virus quai bị (chứ chưa phải Viêm não thực sự)."
     },
@@ -3772,13 +3772,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 44 (Đợt 2 K119 - Câu 11 & 29). Trên bệnh nhân lâm sàng có hội chứng màng não cấp, kết quả xét nghiệm dịch não tủy nào sau đây có ý nghĩa đặc trưng nhất để hướng tới chẩn đoán Viêm màng não mủ (phân biệt với viêm màng não virus)?",
       "options": [
-        "A. Glucose dịch não tủy giảm thấp rõ rệt (ví dụ: Glucose DNT 0,64 mmol/L so với Glucose máu 5,6 mmol/L; tỷ lệ < 0,4) kèm tăng bạch cầu đa nhân trung tính",
+        "A. Glucose dịch não tủy giảm thấp rõ rệt kèm tăng bạch cầu đa nhân trung tính",
         "B. Glucose dịch não tủy bình thường (> 2,8 mmol/L)",
         "C. Bạch cầu dịch não tủy = 3 tế bào/mm³",
         "D. Protein dịch não tủy = 0,25 g/L"
       ],
       "correct_idx": 0,
-      "ans": "A. Glucose dịch não tủy giảm thấp rõ rệt (tỷ lệ Glucose DNT / Glucose máu < 0,4) kèm tăng bạch cầu đa nhân trung tính",
+      "ans": "A. Glucose dịch não tủy giảm thấp rõ rệt kèm tăng bạch cầu đa nhân trung tính",
       "hint": "Gợi ý: Trong viêm màng não virus, Glucose dịch não tủy hoàn toàn bình thường; còn trong viêm màng não mủ, vi khuẩn và bạch cầu tiêu thụ mạnh làm Glucose DNT giảm sâu.",
       "exp": "Trong Viêm màng não mủ, sự tiêu thụ đường của vi khuẩn và bạch cầu hạt trung tính kèm rối loạn vận chuyển qua hàng rào máu não làm nồng độ Glucose dịch não tủy giảm rất sâu (thường < 2,2 mmol/L hoặc tỷ lệ Glucose DNT / Glucose máu đồng thời < 0,4), trong khi ở viêm màng não virus nồng độ Glucose dịch não tủy bình thường."
     },
@@ -3790,13 +3790,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 45 (Đợt 2 K119 - Câu 12). Bệnh nhân cách đây mấy tháng bị chấn thương sọ não có rò dịch não tủy qua mũi; đợt này vào viện vì sốt cao, đau đầu, nôn, gáy cứng (+), được chẩn đoán viêm màng não mủ. Căn nguyên vi khuẩn phù hợp nhất là:",
       "options": [
-        "A. Phế cầu (Streptococcus pneumoniae) (hoặc Tụ cầu vàng Staphylococcus aureus nếu đề chỉ có S. aureus và S. suis sau chấn thương/phẫu thuật sọ não)",
+        "A. Phế cầu (Streptococcus pneumoniae)",
         "B. Liên cầu lợn (Streptococcus suis)",
         "C. Trực khuẩn lỵ (Shigella)",
         "D. Phẩy khuẩn tả (Vibrio cholerae)"
       ],
       "correct_idx": 0,
-      "ans": "A. Phế cầu (Streptococcus pneumoniae) / Staphylococcus aureus (tùy phương án trong đề thi; loại trừ S. suis)",
+      "ans": "A. Phế cầu (Streptococcus pneumoniae)",
       "hint": "Gợi ý: Rò dịch não tủy qua mũi (thông với khoang mũi họng) hay gặp nhất là Phế cầu; còn chấn thương sọ não xuyên thấu/phẫu thuật sọ não (hoặc khi so sánh giữa S. aureus và S. suis) thì chọn S. aureus.",
       "exp": "Về mặt bệnh học: (1) Vỡ nền sọ gây rò dịch não tủy qua mũi/tai tạo đường thông từ vùng tỵ hầu lên khoang dưới nhện, căn nguyên hàng đầu là Phế cầu (Streptococcus pneumoniae); (2) Chấn thương sọ não hở/phẫu thuật thần kinh hoặc trong câu hỏi trắc nghiệm chỉ có 2 phương án S. aureus và S. suis (như trong đề review Đợt 2 K119) thì chọn Staphylococcus aureus vì S. suis chỉ lây qua đường tiếp xúc/ăn thịt lợn sống."
     },
@@ -3864,11 +3864,11 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Viêm tủy cắt ngang cấp",
         "B. Viêm não cấp do virus quai bị",
-        "C. Viêm màng não nước trong (do virus quai bị)",
+        "C. Viêm màng não nước trong do virus quai bị",
         "D. Hội chứng Guillain-Barré"
       ],
       "correct_idx": 2,
-      "ans": "C. Viêm màng não nước trong (do virus quai bị)",
+      "ans": "C. Viêm màng não nước trong do virus quai bị",
       "hint": "Gợi ý: Tổn thương hệ thần kinh trung ương phổ biến nhất trong bệnh quai bị là Viêm màng não nước trong (chiếm tới 10% số ca lâm sàng), bệnh nhân vẫn tỉnh táo (G15) và không có dấu thần kinh khu trú.",
       "exp": "Virus quai bị là virus có tính hướng thần kinh rất mạnh. Trong các tổn thương hệ thần kinh trung ương do quai bị: (1) Viêm màng não nước trong (Aseptic meningitis) là thể phổ biến nhất (gặp ở 5–10% bệnh nhân trên lâm sàng và tới 50% có biến đổi dịch não tủy không triệu chứng), thường xuất hiện vào ngày thứ 4–10 sau khi sưng tuyến mang tai với đau đầu, buồn nôn, nôn nhưng tri giác hoàn toàn tỉnh táo (Glasgow 15 điểm), không có dấu thần kinh khu trú, dấu hiệu kích thích màng não (cứng gáy, Kernig) có thể nhẹ hoặc kín đáo, diễn biến lành tính tự khỏi sau 7–10 ngày; (2) Ngược lại, Viêm não do quai bị rất hiếm gặp (chỉ 0,5–1%) và luôn có rối loạn ý thức nặng (lơ mơ, hôn mê), co giật hoặc liệt khu trú."
     },
@@ -3898,13 +3898,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 51 (Đợt 2 K119 - G5Y5 Câu 28 & YK3 Câu 37 - Phân tích bẫy đơn vị). Bệnh nhân nam 30 tuổi, vào viện vì sốt 38–39°C, đau đầu, buồn nôn; khám có hội chứng nhiễm trùng và hội chứng màng não rõ, được chẩn đoán là Viêm màng não mủ. Xét nghiệm dịch não tủy nào dưới đây phù hợp nhất với chẩn đoán Viêm màng não mủ?",
       "options": [
-        "A. Glucose DNT 0,63 mmol/L (khi Glucose máu mao mạch 6,4 mmol/L) — HOẶC chọn 'Bạch cầu DNT 340 tế bào/mm³' nếu đề ghi Glucose DNT là 0,63 g/L (= 3,5 mmol/L, tức bình thường)",
-        "B. Protein dịch não tủy 0,65 mmol/L (hoặc 0,35 g/L - bình thường)",
-        "C. Clo dịch não tủy 115–120 mmol/L (bình thường)",
+        "A. Glucose DNT 0,63 mmol/L (khi Glucose máu mao mạch 6,4 mmol/L)",
+        "B. Protein dịch não tủy 0,35 g/L",
+        "C. Clo dịch não tủy 115–120 mmol/L",
         "D. Bạch cầu dịch não tủy 3 tế bào/mm³"
       ],
       "correct_idx": 0,
-      "ans": "A. Lưu ý nhìn kỹ ĐƠN VỊ của Glucose DNT trên đề thi: Nếu ghi 0,63 mmol/L thì chọn Glucose DNT giảm sâu; nếu ghi 0,63 g/L (= 3,5 mmol/L, bình thường) thì chọn Bạch cầu DNT 340 tế bào/mm³",
+      "ans": "A. Glucose DNT 0,63 mmol/L (khi Glucose máu mao mạch 6,4 mmol/L)",
       "hint": "Gợi ý: Chú ý bẫy đơn vị giữa hai bản đề K119: 0,63 g/L đổi ra hệ SI (nhân 5,55) bằng 3,5 mmol/L (> 50% so với đường máu 6,4 mmol/L nên chưa giảm); còn 0,63 mmol/L là giảm rất sâu (< 10% đường máu).",
       "exp": "Câu hỏi này có 2 biến thể đơn vị trong các ca thi K119 mà sinh viên bắt buộc phải đọc kỹ đơn vị trên màn hình máy tính: (1) Trong đề YK3 K119 (Câu 37): Đáp án ghi 'Glucose DNT 0,63 mmol/L, Glucose máu mao mạch 6,4 mmol/L' — khi đó tỷ lệ Glucose DNT / Glucose máu = 0,63 / 6,4 ≈ 0,098 (< 0,4), biểu hiện tình trạng giảm đường DNT cực kỳ điển hình của viêm màng não mủ; (2) Trong đề A6 K119 (Câu 28): Đáp án lại đổi đơn vị thành 'Glucose DNT 0,63 g/L, Glucose máu 6,4 mmol/L' — vì 1 g/L Glucose = 5,55 mmol/L nên 0,63 g/L = 3,5 mmol/L (chiếm 55% đường máu 6,4 mmol/L, tức là hoàn toàn bình thường, chưa giảm < 50% đường máu!), khi đó phải chọn đáp án 'Bạch cầu DNT tăng 340 tế bào/mm³ (hoặc 0,34 G/L)'. Ngoài ra Clo DNT 115 mmol/L nằm gần giới hạn bình thường (115–125 mmol/L) và không đặc hiệu cho VMN mủ.",
       "is_trap": true,
@@ -3918,13 +3918,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Thủy đậu",
       "q": "Câu 52 (Đợt 3 YK2 K119 - G5Y5 tr.18 & tr.20). Virus Varicella-Zoster (VZV - Human Herpesvirus 3) là căn nguyên gây ra các bệnh cảnh lâm sàng sau đây trên người, NGOẠI TRỪ:",
       "options": [
-        "A. Bệnh thủy đậu (Varicella - nhiễm VZV tiên phát)",
-        "B. Bệnh Zona thần kinh (Herpes Zoster - tái hoạt VZV tiềm ẩn tại hạch thần kinh cảm giác)",
-        "C. Viêm màng não nước trong (biến chứng thần kinh của VZV)",
+        "A. Bệnh thủy đậu (Varicella)",
+        "B. Bệnh Zona thần kinh (Herpes Zoster)",
+        "C. Viêm màng não nước trong",
         "D. Herpes môi – miệng (Herpes labialis)"
       ],
       "correct_idx": 3,
-      "ans": "D. Herpes môi – miệng (Herpes labialis — do virus HSV-1 gây ra)",
+      "ans": "D. Herpes môi – miệng (Herpes labialis)",
       "hint": "Gợi ý: VZV (HHV-3) gây Thủy đậu khi nhiễm tiên phát, gây Zona khi tái hoạt và có thể biến chứng viêm màng não nước trong; còn Herpes môi – miệng là do HSV-1 (HHV-1).",
       "exp": "Trong họ Herpesviridae ở người: Virus Varicella-Zoster (VZV hay HHV-3) khi nhiễm tiên phát gây bệnh Thủy đậu (Varicella), sau khi khỏi bệnh virus tồn tại tiềm ẩn tại các hạch thần kinh cảm giác sừng sau tủy sống/dây thần kinh sọ và khi suy giảm miễn dịch sẽ tái hoạt gây bệnh Zona (Herpes Zoster); cả thủy đậu và Zona đều có thể gây biến chứng Viêm màng não nước trong (hoặc viêm não - màng não). Trong khi đó, bệnh Herpes môi – miệng (Herpes labialis) là do Herpes Simplex Virus týp 1 (HSV-1 hay HHV-1) gây ra (còn HSV-2 chủ yếu gây Herpes sinh dục)."
     },
@@ -3936,13 +3936,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Thương hàn",
       "q": "Câu 53 (Đợt 3 YK2 K119 - G5Y5 tr.18, tr.21 & YK4). Trong bệnh thương hàn do Salmonella typhi, xét nghiệm cấy dịch tá tràng (dịch mật) tìm vi khuẩn có đặc điểm dương tính như thế nào?",
       "options": [
-        "A. Có thể dương tính ở bất kỳ thời điểm nào của bệnh khi chưa dùng kháng sinh (từ tuần thứ 1 đến tuần thứ 4 và ở cả người lành mang trùng), trong đó dương tính sớm ngay từ tuần đầu cùng với cấy máu và tủy xương",
+        "A. Có thể dương tính ở bất kỳ thời điểm nào của bệnh khi chưa dùng kháng sinh",
         "B. Chỉ dương tính duy nhất ở tuần thứ 2 của bệnh",
         "C. Chỉ dương tính sau tuần thứ 3 của bệnh",
         "D. Không bao giờ dương tính ở người lành mang trùng"
       ],
       "correct_idx": 0,
-      "ans": "A. Có thể dương tính ở bất kỳ thời điểm nào của bệnh khi chưa dùng kháng sinh (từ tuần 1 đến tuần 4 và ở người lành mang trùng; nếu đề chỉ hỏi tuần bắt đầu dương tính cao cùng máu/tủy xương thì chọn Tuần đầu của bệnh)",
+      "ans": "A. Có thể dương tính ở bất kỳ thời điểm nào của bệnh khi chưa dùng kháng sinh",
       "hint": "Gợi ý: Vi khuẩn thương hàn nhân lên rất mạnh trong túi mật rồi theo dịch mật đổ xuống tá tràng ngay từ tuần 1 suốt đến tuần 4 và tồn tại lâu dài ở người mang trùng mạn tính.",
       "exp": "Theo Giáo trình Truyền nhiễm Đại học Y Hà Nội: Sau khi xâm nhập vào máu (giai đoạn nhiễm khuẩn huyết tuần 1), vi khuẩn Salmonella typhi đến gan và theo đường mật xuống khu trú, nhân lên với mật độ rất cao tại túi mật (vì muối mật là môi trường thuận lợi cho vi khuẩn thương hàn phát triển), sau đó theo dịch mật bài xuất liên tục xuống tá tràng. Vì vậy: (1) Cấy dịch tá tràng (dịch mật hút qua sonde) có khả năng dương tính ở bất kỳ thời điểm nào của bệnh (suốt từ tuần 1 đến tuần 4 khi chưa dùng kháng sinh) cũng như ở người lành mang trùng mạn tính; (2) Lưu ý cách chọn theo bộ đáp án của từng ca thi: Nếu đề có đáp án 'Bất kỳ thời điểm nào (khi chưa dùng kháng sinh)' (như G5Y5 tr.21) thì chọn đáp án đó; nếu đề chia theo mốc 'Tuần 1 / Tuần 2 / Tuần 3' (như G5Y5 tr.18: tuần 1 máu - tủy xương - dịch tá tràng; tuần 2 đào ban; tuần 3 phân - nước tiểu) thì chọn 'Tuần đầu của bệnh'."
     },
@@ -4013,13 +4013,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 57 (Case NKH cầu tay lọc máu 2/2 - Đợt 3 YK2 K119). Trên bệnh nhân nữ 40 tuổi suy thận mạn chạy thận chu kỳ được chẩn đoán Nhiễm khuẩn huyết từ ổ nhiễm trùng vùng cầu tay nêu trên, xét nghiệm quan trọng nhất cần làm ngay để xác định căn nguyên gây nhiễm khuẩn huyết là:",
       "options": [
-        "A. Cấy máu (lấy ít nhất 2 mẫu máu trước khi dùng kháng sinh, kết hợp cấy dịch mủ tại cầu tay)",
+        "A. Cấy máu trước khi dùng kháng sinh",
         "B. Chỉ cấy dịch da vùng sưng đỏ đơn thuần",
         "C. Cấy dịch mật",
         "D. Chọc dò dịch não tủy"
       ],
       "correct_idx": 0,
-      "ans": "A. Cấy máu (tiêu chuẩn vàng xác định căn nguyên nhiễm khuẩn huyết)",
+      "ans": "A. Cấy máu trước khi dùng kháng sinh",
       "hint": "Gợi ý: Để khẳng định căn nguyên vi sinh gây nhiễm khuẩn huyết, tiêu chuẩn vàng bắt buộc là Cấy máu trước khi tiêm kháng sinh.",
       "exp": "Trong nhiễm khuẩn huyết, Cấy máu (Blood culture) là xét nghiệm tiêu chuẩn vàng quan trọng nhất để xác định chính xác căn nguyên vi khuẩn lưu hành trong máu và làm kháng sinh đồ định hướng điều trị đích (ở bệnh nhân chạy thận nhân tạo qua cầu tay FAV, căn nguyên hàng đầu là Tụ cầu vàng Staphylococcus aureus, bao gồm cả MRSA, và tụ cầu coagulase âm tính S. epidermidis). Việc chỉ cấy dịch bề mặt da vùng sưng đỏ có thể bị tạp nhiễm vi khuẩn chí trên da nên không thay thế được cấy máu.",
       "stem_id": "case_p5_ckd_fav"
@@ -4051,13 +4051,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm màng não & NKH",
       "q": "Câu 59 (Case NKH đường tiết niệu 2/2 - Đợt 3 YK2 K119). Trên bệnh nhân nam 50 tuổi được chẩn đoán Nhiễm khuẩn huyết có đường vào từ đường tiết niệu (chưa có sốc nhiễm khuẩn) nêu trên, kháng sinh điều trị kinh nghiệm ban đầu được ưu tiên lựa chọn là:",
       "options": [
-        "A. Ceftriaxone (Cephalosporin thế hệ 3 đường tĩnh mạch; có thể phối hợp Fluoroquinolone/Aminoglycoside hoặc nâng bậc Carbapenem như Meropenem nếu lâm sàng nặng/nghi ESBL)",
+        "A. Ceftriaxone đường tĩnh mạch",
         "B. Fosfomycin đường uống đơn thuần",
         "C. Amikacin đơn trị liệu",
         "D. Vancomycin đơn trị liệu"
       ],
       "correct_idx": 0,
-      "ans": "A. Ceftriaxone (Cephalosporin thế hệ 3 đường tĩnh mạch)",
+      "ans": "A. Ceftriaxone đường tĩnh mạch",
       "hint": "Gợi ý: Phác đồ kháng sinh kinh nghiệm đầu tay cho nhiễm khuẩn huyết từ đường tiết niệu cộng đồng (do trực khuẩn Gram âm đường ruột) theo bài giảng ĐHYHN là Cephalosporin thế hệ 3 (Ceftriaxone/Cefotaxime) hoặc Fluoroquinolone; chỉ dùng Carbapenem (Meropenem/Ertapenem) khi có sốc NK hoặc nguy cơ cao nhiễm chủng sinh ESBL.",
       "exp": "Theo bài giảng Nhiễm khuẩn huyết của Bộ môn Truyền nhiễm ĐHYHN và Hướng dẫn điều trị của Bộ Y tế: Với nhiễm khuẩn huyết từ đường tiết niệu mắc phải tại cộng đồng (hướng tới trực khuẩn Gram âm đường ruột như E. coli) khi chưa có sốc nhiễm khuẩn, kháng sinh kinh nghiệm ban đầu là Cephalosporin thế hệ 3 đường tĩnh mạch (như Ceftriaxone 2g/ngày) hoặc Fluoroquinolone (Ciprofloxacin/Levofloxacin). Nếu bệnh nhân diễn biến nặng, có sốc nhiễm khuẩn hoặc có yếu tố nguy cơ nhiễm vi khuẩn Gram âm sinh men beta-lactamase phổ rộng (ESBL) mới chỉ định nhóm Carbapenem (Meropenem, Imipenem, Ertapenem).",
       "stem_id": "case_p5_uti_sepsis"
@@ -4096,7 +4096,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Bước 5"
       ],
       "correct_idx": 2,
-      "ans": "C. Bước 4 (Sao mã và dịch mã / giải mã tổng hợp thành phần virus)",
+      "ans": "C. Bước 4",
       "hint": "Gợi ý: Nhớ đúng 5 bước chu trình nhân lên của HIV trong bài giảng ĐHYHN: B1 Hòa màng xâm nhập → B2 Sao chép ngược → B3 Tích hợp (Gắn vào ADN tế bào chủ) → B4 Sao mã & Dịch mã (Giải mã) → B5 Lắp ráp & Nảy chồi.",
       "exp": "Theo bài giảng Nhiễm HIV/AIDS của Bộ môn Truyền nhiễm Đại học Y Hà Nội, chu trình nhân lên của virus HIV gồm 5 bước tuần tự: (1) Bước 1: Gắn thụ thể CD4 + đồng thụ thể CCR5/CXCR4 và hòa màng xâm nhập tế bào; (2) Bước 2: Sao chép ngược ARN virus thành ADN sợi kép nhờ enzyme Reverse Transcriptase; (3) Bước 3: Tích hợp (gắn) ADN tiền virus (provirus) vào hệ gen nhân tế bào chủ nhờ enzyme Integrase; (4) Bước 4: Sao mã và dịch mã (giải mã) từ ADN provirus để tổng hợp các sợi ARN virus mới và các chuỗi tiền protein virus; (5) Bước 5: Lắp ráp, nảy chồi qua màng tế bào và phân cắt trưởng thành nhờ enzyme Protease.",
       "ref_label": "Quyết định 5968/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -4136,7 +4136,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Sốt nhẹ và hoàn toàn không có triệu chứng viêm long hô hấp"
       ],
       "correct_idx": 0,
-      "ans": "A. Ban xuất hiện và bay theo đúng trình tự từ trên xuống dưới (kèm viêm long rõ, hạt Koplik và vết thâm vằn da hổ khi ban bay)",
+      "ans": "A. Ban dát sẩn xuất hiện và bay theo đúng trình tự từ trên xuống dưới (sau tai → mặt → cổ → ngực, lưng → chi) để lại vết thâm vằn da hổ, kèm hội chứng viêm long rõ và hạt Koplik",
       "hint": "Gợi ý: Ban Sởi mọc tuần tự trong 3 ngày từ sau tai → mặt → thân mình → chân tay và khi bay để lại vết thâm vằn da hổ; còn Rubella mọc nhanh trong 24h, không để lại vết thâm và nổi bật hạch sau tai/chẩm.",
       "exp": "Theo Giáo trình Truyền nhiễm ĐHYHN và Quyết định 1327/QĐ-BYT: Điểm cốt lõi giúp phân biệt Sởi (Measles) với Rubella là: (1) Trong bệnh Sởi: Có hội chứng viêm long 3C rất rõ (ho, chảy mũi, viêm kết mạc mắt), có hạt Koplik đặc hiệu ở niêm mạc má, và ban dát sẩn mọc theo đúng trình tự thời gian và không gian từ trên xuống dưới trong 3 ngày (Ngày 1: sau tai, chân tóc, mặt, cổ → Ngày 2: ngực, lưng, hai tay → Ngày 3: bụng và hai chân), khi ban bay cũng theo trình tự trên và để lại vết thâm trên da ('vằn da hổ'); (2) Trong bệnh Rubella: Sốt nhẹ, viêm long rất nhẹ hoặc không có, nổi bật hạch sau tai - vùng chẩm sưng đau, ban mọc nhanh lan toàn thân chỉ trong 24 giờ và khi bay không để lại vết thâm.",
       "ref_label": "Quyết định 1327/QĐ-BYT năm 2014 của Bộ Y tế",
@@ -4168,13 +4168,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm gan virus",
       "q": "Câu 65 (Review YK1 & YK2 K118 - G5Y5 tr.25 Câu 10 & tr.31 Câu 17). Xét nghiệm nào sau đây có giá trị chính xác nhất để khẳng định bệnh nhân hiện đang nhiễm virus Viêm gan C (HCV) hoạt động?",
       "options": [
-        "A. Định lượng tải lượng virus HCV-RNA (hoặc phối hợp sàng lọc Anti-HCV và khẳng định bằng HCV-RNA)",
+        "A. Định lượng tải lượng virus HCV-RNA",
         "B. Chỉ làm xét nghiệm kháng thể Anti-HCV đơn thuần",
         "C. Siêu âm đàn hồi mô gan (FibroScan)",
         "D. Định lượng men gan AST, ALT"
       ],
       "correct_idx": 0,
-      "ans": "A. Định lượng tải lượng virus HCV-RNA (hoặc phối hợp Anti-HCV và tải lượng HCV-RNA)",
+      "ans": "A. Định lượng tải lượng virus HCV-RNA",
       "hint": "Gợi ý: Anti-HCV (+) chỉ là xét nghiệm sàng lọc (không phân biệt được đang nhiễm hay đã khỏi tự nhiên/đã điều trị khỏi); muốn khẳng định đang nhiễm HCV bắt buộc phải có HCV-RNA (+).",
       "exp": "Theo Quyết định 2065/QĐ-BYT của Bộ Y tế về Hướng dẫn chẩn đoán và điều trị bệnh viêm gan vi rút C: Xét nghiệm Anti-HCV chỉ là xét nghiệm huyết thanh học dùng để sàng lọc ban đầu; kết quả Anti-HCV (+) có thể gặp ở cả người đang nhiễm HCV lẫn người đã tự đào thải virus hoặc đã điều trị khỏi hoàn toàn. Để chẩn đoán xác định người bệnh hiện đang nhiễm HCV (nhiễm HCV hiện mắc), xét nghiệm chính xác nhất và bắt buộc là phát hiện trực tiếp axit nucleic của virus bằng kỹ thuật sinh học phân tử: HCV-RNA định tính hoặc định lượng tải lượng HCV-RNA (hoặc kháng nguyên lõi HCVcAg).",
       "ref_label": "Quyết định 2065/QĐ-BYT năm 2021 của Bộ Y tế",
@@ -4210,11 +4210,11 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Hồi sức nội khoa, truyền dịch cân bằng nước - điện giải và duy trì đường huyết",
         "B. Truyền huyết tương tươi đông lạnh (FFP) khi có rối loạn đông máu nặng kèm xuất huyết hoặc trước thủ thuật xâm lấn",
-        "C. Truyền khối tiểu cầu thường quy (hoặc lạm dụng truyền dịch Ringer lactat lượng lớn do gan suy không chuyển hóa được lactat gây nhiễm toan lactic)",
+        "C. Truyền khối tiểu cầu thường quy",
         "D. Chỉ định ngay thuốc kháng virus đường uống có hàng rào kháng thuốc cao (Entecavir hoặc Tenofovir)"
       ],
       "correct_idx": 2,
-      "ans": "C. Truyền khối tiểu cầu thường quy (Lưu ý học thuật: Trong suy gan tối cấp do HBV, thuốc kháng virus NAs bắt buộc dùng sớm; không truyền tiểu cầu thường quy nếu không có chảy máu hoạt động/TC > 10–20 G/L, và tránh dùng dịch Ringer lactat vì gan suy mất khả năng chuyển hóa lactat)",
+      "ans": "C. Truyền khối tiểu cầu thường quy",
       "hint": "Gợi ý: Viêm gan B thể tối cấp (suy gan cấp) bắt buộc phải dùng ngay thuốc kháng virus (ETV/TDF/TAF) theo QĐ 3310/QĐ-BYT; không truyền tiểu cầu dự phòng thường quy và tránh truyền dịch chứa Lactate (Ringer lactat).",
       "exp": "Theo Quyết định 3310/QĐ-BYT của Bộ Y tế về Hướng dẫn chẩn đoán và điều trị bệnh viêm gan vi rút B: (1) Trong Viêm gan virus B cấp thể tối cấp (suy gan cấp có bệnh não gan, INR ≥ 1,5, Bilirubin tăng cao), BẮT BUỘC chỉ định ngay thuốc kháng virus Nucleos(t)ide analogues (Entecavir, TDF hoặc TAF) càng sớm càng tốt để ức chế virus và tăng tỷ lệ sống sót (D đúng); (2) Hồi sức nội khoa hỗ trợ, chống phù não, điều chỉnh đông máu bằng huyết tương tươi đông lạnh khi có chảy máu hoặc làm thủ thuật (B đúng); (3) KHÔNG truyền khối tiểu cầu thường quy trong suy gan cấp nếu không có xuất huyết hoạt động hoặc tiểu cầu chưa giảm cực nặng (< 10–20 G/L) vì nguy cơ huyết khối vi mạch và tăng áp lực tĩnh mạch cửa (C là chỉ định không đúng). Ngoài ra trên lâm sàng hồi sức gan: ở bệnh nhân suy gan tối cấp, gan mất khả năng chuyển hóa lactate (chu trình Cori) nên tránh truyền dịch Ringer lactat (ưu tiên Glucose 10–20% và NaCl 0,9%).",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -4233,7 +4233,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Do chảy máu vi thể từ thành ruột",
         "B. Do số lượng phân bài tiết quá nhiều",
         "C. Do thành ruột bị hoại tử bong tróc",
-        "D. Do thành phần các chất đào thải trong phân (giàu dịch kiềm Na+, K+, HCO3-, chất nhầy mucin, tế bào biểu mô bong sinh lý và không có sắc tố mật hay sản phẩm lên men thối của vi khuẩn chí đường ruột)"
+        "D. Do thành phần các chất đào thải trong phân"
       ],
       "correct_idx": 3,
       "ans": "D. Do thành phần các chất đào thải trong phân",
@@ -4254,7 +4254,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Streptococcus pneumoniae (Phế cầu)"
       ],
       "correct_idx": 2,
-      "ans": "C. Burkholderia pseudomallei (Bệnh Whitmore / Melioidosis)",
+      "ans": "C. Burkholderia pseudomallei (Trực khuẩn Whitmore / Bệnh Melioidosis)",
       "hint": "Gợi ý: Nông dân tiếp xúc bùn đất ở vùng dịch tễ Bắc Trung Bộ (Hà Tĩnh, Nghệ An) + Áp xe đa ổ (cẳng chân, cơ đùi, phổi) + Đề kháng tự nhiên hoàn toàn với Vancomycin (vì là trực khuẩn Gram âm) = Burkholderia pseudomallei (Whitmore).",
       "exp": "Bệnh cảnh lâm sàng cực kỳ điển hình của bệnh Whitmore (Melioidosis) do trực khuẩn Gram âm Burkholderia pseudomallei gây ra: (1) Dịch tễ: nông dân tiếp xúc trực tiếp với bùn đất, nước nhiễm khuẩn tại vùng dịch tễ lưu hành cao (các tỉnh Bắc Trung Bộ như Nghệ An, Hà Tĩnh, Quảng Bình); (2) Lâm sàng: nhiễm khuẩn huyết kèm hình thành các ổ áp xe đa cơ quan (viêm mô tế bào/áp xe dưới da cẳng chân, áp xe cơ đùi, viêm phổi hoại tử tạo hang/áp xe phổi, áp xe gan, lách); (3) Đặc điểm kháng thuốc: Vì B. pseudomallei là trực khuẩn Gram âm nên đề kháng tự nhiên hoàn toàn với Vancomycin (kháng sinh glycopeptide chỉ diệt cầu khuẩn Gram dương) cũng như kháng Aminoglycoside và Polymyxin. Nếu do S. aureus, S. suis hay S. pneumoniae thì đã đáp ứng với Vancomycin. Phác đồ điều trị tấn công Whitmore bắt buộc dùng Ceftazidime liều cao hoặc Meropenem/Imipenem đường tĩnh mạch ít nhất 2–4 tuần.",
       "ref_label": "Quyết định 6101/QĐ-BYT năm 2019 của Bộ Y tế (Hướng dẫn chẩn đoán và điều trị bệnh Whitmore)",
@@ -4268,13 +4268,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Sốt mò",
       "q": "Câu 70 (Review YK2 K118 - G5Y5 tr.29 Câu 7 & Slide 29 ĐHYHN). Đặc điểm biến đổi cận lâm sàng sinh hóa máu phổ biến và phù hợp nhất ở bệnh nhân mắc bệnh sốt mò (Orientia tsutsugamushi) là:",
       "options": [
-        "A. Hoạt độ men gan AST, ALT tăng (thường tăng > 2 lần giới hạn trên bình thường, kèm tăng bilirubin và giảm albumin máu)",
+        "A. Hoạt độ men gan AST, ALT tăng",
         "B. INR > 1,5 đơn độc ở mọi bệnh nhân nhẹ",
         "C. APTT kéo dài > 60 giây đơn độc",
         "D. Tăng Bilirubin gián tiếp > 30 µmol/L do tan máu ồ ạt"
       ],
       "correct_idx": 0,
-      "ans": "A. Hoạt độ men gan AST, ALT tăng (thường tăng trên 2 lần giới hạn bình thường)",
+      "ans": "A. Hoạt độ men gan AST, ALT tăng",
       "hint": "Gợi ý: Theo Slide 29 bài giảng Sốt mò của Bộ môn Truyền nhiễm ĐHYHN: 'Rối loạn chức năng gan rất phổ biến: Tăng AST, ALT; tăng bilirubin, giảm albumin máu'.",
       "exp": "Theo Giáo trình và bài giảng Sốt mò của Bộ môn Truyền nhiễm Đại học Y Hà Nội (Slide 29): Vi khuẩn Orientia tsutsugamushi gây viêm nội mạc mạch máu nhỏ toàn thân dẫn đến tổn thương đa cơ quan, trong đó rối loạn chức năng gan rất phổ biến (gặp ở 70–90% bệnh nhân): xét nghiệm sinh hóa máu ghi nhận tăng men gan AST và ALT (thường tăng trên 2 lần giới hạn bình thường, khoảng 80–300 U/L), có thể kèm tăng Bilirubin và giảm Albumin máu; về chức năng thận thường gặp nhất là Protein niệu (albumin niệu) và có thể tăng ure, creatinin máu."
     },
@@ -4288,11 +4288,11 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Viêm gan B (HBV) và Viêm gan C (HCV)",
         "B. Viêm gan B (HBV) và Viêm gan D (HDV)",
-        "C. Viêm gan C (HCV) và Viêm gan D (HDV) (mà không có HBV)",
+        "C. Viêm gan C (HCV) và Viêm gan D (HDV)",
         "D. Viêm gan B (HBV) và Viêm gan E (HEV)"
       ],
       "correct_idx": 2,
-      "ans": "C. Viêm gan C (HCV) và Viêm gan D (HDV) (khi không nhiễm HBV)",
+      "ans": "C. Viêm gan C (HCV) và Viêm gan D (HDV)",
       "hint": "Gợi ý: Virus viêm gan D (HDV) là một virus ARN khuyết thiếu (defective satellite virus) bắt buộc phải mượn vỏ HBsAg của virus viêm gan B (HBV) mới có thể lắp ráp và nhân lên gây bệnh.",
       "exp": "Trong các virus gây viêm gan ở người, Virus viêm gan D (HDV - Hepatitis Delta Virus) là một virus ARN khuyết thiếu (chỉ có lõi ARN và kháng nguyên HDAg), hoàn toàn không tự tổng hợp được lớp vỏ ngoài mà bắt buộc phải sử dụng kháng nguyên bề mặt HBsAg của virus viêm gan B (HBV) làm vỏ bọc để xâm nhập tế bào gan và nhân lên. Do đó, HDV chỉ có thể tồn tại dưới dạng đồng nhiễm (co-infection) hoặc bội nhiễm (superinfection) cùng với HBV; một bệnh nhân chỉ nhiễm 2 loại virus không bao giờ có thể mắc cặp HCV + HDV khi không có HBV.",
       "ref_label": "Quyết định 3310/QĐ-BYT năm 2019 của Bộ Y tế",
@@ -4352,7 +4352,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Zona (Herpes zoster) và CD4 400 tế bào/mm³"
       ],
       "correct_idx": 0,
-      "ans": "A. Lao màng não và CD4 210 tế bào/mm³",
+      "ans": "A. Lao màng não và CD4 210",
       "hint": "Gợi ý (HIV): Đối chiếu chuẩn kiến thức HIV ĐHYHN. Đáp án chuẩn: A. Lao màng não và CD4 210 tế bào/mm³.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn của WHO và Bộ Y tế (QĐ 5968/QĐ-BYT), tiêu chuẩn chẩn đoán bệnh HIV tiến triển / giai đoạn AIDS ở người lớn khi thỏa mãn MỘT trong hai tiêu chuẩn (Lâm sàng HOẶC Miễn dịch):\n1. Tiêu chuẩn lâm sàng: Người bệnh thuộc Giai đoạn lâm sàng 4 (bất kể số lượng tế bào T-CD4 là bao nhiêu).\n2. Tiêu chuẩn miễn dịch: Số lượng tế bào T-CD4 < 200 tế bào/mm³ (bất kể giai đoạn lâm sàng nào).\nỞ phương án A: Mặc dù bệnh nhân có CD4 = 210 tế bào/mm³ (≥ 200 tế bào/mm³), nhưng bệnh nhân mắc 'Lao màng não' (thuộc nhóm Lao ngoài phổi). Ở người lớn, Lao ngoài phổi là bệnh lý chỉ điểm của Giai đoạn lâm sàng 4 (bệnh chỉ điểm AIDS). Vì vậy, bệnh nhân này được chẩn đoán xác định là AIDS theo tiêu chuẩn lâm sàng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Loét miệng tái phát và CD4 260): Sai vì loét miệng tái phát thuộc Giai đoạn lâm sàng 2 và CD4 = 260 (≥ 200, giai đoạn miễn dịch tiến triển), chưa đủ tiêu chuẩn chẩn đoán AIDS. Phương án B sẽ đúng là AIDS nếu CD4 < 200 tế bào/mm³.\n- Phương án C (Hạch to toàn thân dai dẳng và CD4 ≥ 200): Sai vì hạch to toàn thân dai dẳng (PGL) thuộc Giai đoạn lâm sàng 1. Chỉ được chẩn đoán AIDS nếu CD4 < 200 tế bào/mm³.\n- Phương án D (Zona và CD4 400): Sai vì Zona thuộc Giai đoạn lâm sàng 2 và CD4 = 400 (suy giảm miễn dịch nhẹ).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc bị khuyết phương án D và khuyết số liệu CD4 ở phương án C ('C. Hạch dai dẳng toàn thân và CD4'). ĐÃ SỬA: Phục dựng đầy đủ câu hỏi hoàn chỉnh: 'Trường hợp nào sau đây ở người lớn nhiễm HIV đủ tiêu chuẩn chẩn đoán giai đoạn AIDS?\nA. Lao màng não và CD4 210 tế bào/mm³\nB. Loét miệng tái phát và CD4 260 tế bào/mm³\nC. Hạch to toàn thân dai dẳng và CD4 350 tế bào/mm³\nD. Zona (Herpes zoster) và CD4 400 tế bào/mm³'. ĐÁP ÁN VẪN GIỮ NGUYÊN là A.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4366,13 +4366,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "HIV",
       "q": "Câu 232 (Câu 9 - K118 đợt 1). Hạch dai dẳng toàn thân. Phân loại lâm sàng mấy?",
       "options": [
-        "A. 1 (Giai đoạn lâm sàng 1)",
-        "B. 2",
-        "C. 3",
-        "D. 4"
+        "A. Giai đoạn lâm sàng 1",
+        "B. Giai đoạn lâm sàng 2",
+        "C. Giai đoạn lâm sàng 3",
+        "D. Giai đoạn lâm sàng 4"
       ],
       "correct_idx": 0,
-      "ans": "A. 1 (Giai đoạn lâm sàng 1)",
+      "ans": "A. Giai đoạn lâm sàng 1",
       "hint": "Gợi ý (HIV): Đối chiếu chuẩn kiến thức HIV ĐHYHN. Đáp án chuẩn: A. 1 (Giai đoạn lâm sàng 1).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Phân loại giai đoạn lâm sàng nhiễm HIV của WHO và Bộ Y tế (QĐ 5968/QĐ-BYT), Giai đoạn lâm sàng 1 bao gồm 2 biểu hiện:\n1. Không có triệu chứng.\n2. Hội chứng hạch to toàn thân dai dẳng (Persistent Generalized Lymphadenopathy - PGL): được định nghĩa là sự xuất hiện hạch to > 1 cm ở từ 2 vị trí trở lên (không kể vùng bẹn), không rõ nguyên nhân và tồn tại kéo dài trên 3 tháng.\nVề cơ chế bệnh sinh: Trong giai đoạn nhiễm HIV mạn tính sớm, virus HIV khu trú và nhân lên mạnh mẽ trên bề mặt các tế bào tua nang (Follicular Dendritic Cells - FDCs) tại các trung tâm mầm của hạch bạch huyết, kích thích tăng sinh mạnh tế bào lympho B và huy động lympho T CD8+, dẫn đến phản ứng phì đại nang bạch huyết gây hạch to toàn thân dai dẳng trong khi bệnh nhân chưa có các nhiễm trùng cơ hội.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Giai đoạn lâm sàng 2): Sai. Giai đoạn lâm sàng 2 khi có sút cân mức độ vừa (< 10% trọng lượng cơ thể), nhiễm trùng hô hấp trên tái diễn, Zona, viêm khóe miệng, loét miệng tái diễn, phát ban sẩn ngứa, viêm da bã nhờn, nấm móng.\n- Phương án C (Giai đoạn lâm sàng 3): Sai. Giai đoạn lâm sàng 3 khi có sút cân nặng (> 10% trọng lượng cơ thể), tiêu chảy kéo dài > 1 tháng, sốt kéo dài > 1 tháng, nấm Candida miệng, bạch sản lông ở lưỡi, lao phổi, nhiễm khuẩn nặng (viêm phổi, viêm mủ màng phổi...). Lưu ý: ở trẻ em, lao hạch cũng thuộc giai đoạn 3.\n- Phương án D (Giai đoạn lâm sàng 4): Sai. Giai đoạn lâm sàng 4 (AIDS lâm sàng) khi có hội chứng suy mòn do HIV, viêm phổi PCP, nấm Candida thực quản, lao ngoài phổi (trong đó có lao hạch ở người lớn), Toxoplasma não, Cryptococcus ngoài phổi, Talaromyces marneffei, CMV, Sarcoma Kaposi, u lympho...\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc ngắn gọn nhưng đủ 4 lựa chọn A, B, C, D. Hiệu đính câu chữ hoàn chỉnh: 'Bệnh nhân nhiễm HIV chỉ có triệu chứng hạch to toàn thân dai dẳng (PGL) được phân loại vào giai đoạn lâm sàng mấy?'. ĐÁP ÁN VẪN GIỮ NGUYÊN là A (Giai đoạn lâm sàng 1).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4389,7 +4389,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. Thời gian điều trị ARV",
         "B. Triệu chứng lâm sàng và các bệnh nhiễm trùng cơ hội",
         "C. Số lượng tế bào lympho T-CD4 trong máu",
-        "D. Tỷ lệ phần trăm tế bào T-CD4 (ở trẻ em dưới 5 tuổi)"
+        "D. Tỷ lệ phần trăm tế bào T-CD4 ở trẻ dưới 5 tuổi"
       ],
       "correct_idx": 0,
       "ans": "A. Thời gian điều trị ARV",
@@ -4412,7 +4412,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Test nhanh tìm kháng thể"
       ],
       "correct_idx": 2,
-      "ans": "C. PCR (Phản ứng chuỗi polymerase phát hiện ARN/ADN của HIV)",
+      "ans": "C. pcr",
       "hint": "Gợi ý (HIV): Đối chiếu chuẩn kiến thức HIV ĐHYHN. Đáp án chuẩn: C. PCR (Phản ứng chuỗi polymerase phát hiện ARN/ADN của HIV).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nCác xét nghiệm chẩn đoán HIV được chia làm 2 nhóm chính:\n1. Xét nghiệm gián tiếp (Huyết thanh học - tìm kháng thể kháng HIV): Bao gồm ELISA thế hệ 3, Test nhanh kháng thể, Hóa phát quang, và Western Blot. Các xét nghiệm này phát hiện kháng thể do cơ thể sinh ra đáp ứng với HIV chứ không phát hiện trực tiếp bản thân hạt virus.\n2. Xét nghiệm trực tiếp (Phát hiện thành phần của virus HIV): Bao gồm:\n- Xét nghiệm sinh học phân tử NAT (Nucleic Acid Test) bằng kỹ thuật PCR / RT-PCR để phát hiện trực tiếp vật liệu di truyền của virus (HIV ARN tự do trong huyết tương hoặc HIV ADN tiền virus tích hợp trong bạch cầu).\n- Xét nghiệm kháng nguyên p24 hoặc nuôi cấy phân lập virus.\nDo đó, trong các lựa chọn trên, chỉ có PCR là xét nghiệm phát hiện trực tiếp virus HIV, có giá trị chẩn đoán sớm trong giai đoạn cửa sổ, chẩn đoán nhiễm HIV cho trẻ < 18 tháng tuổi và đo tải lượng virus theo dõi điều trị ARV.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Western Blot): Sai vì Western Blot là kỹ thuật điện di miễn dịch dùng để phát hiện các kháng thể kháng lại các protein đặc hiệu của HIV (gp160, gp120, gp41, p24, p31...), không phát hiện trực tiếp virus. Đúng khi dùng làm xét nghiệm khẳng định sự hiện diện của kháng thể kháng HIV.\n- Phương án B (ELISA tìm kháng thể) và D (Test nhanh kháng thể): Sai vì đây là các xét nghiệm sàng lọc phát hiện kháng thể kháng HIV trong huyết thanh (ngoại trừ ELISA thế hệ 4 Ag/Ab combo có kết hợp tìm thêm kháng nguyên p24). Đúng khi dùng để sàng lọc HIV ở người lớn và trẻ ≥ 18 tháng tuổi sau giai đoạn cửa sổ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc thiếu phương án D và câu chữ chưa chặt chẽ ('Dùng xét nghiệm gì để phát hiện virus HIV? A. western blot B. elisa C. pcr'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án và chuẩn hóa thuật ngữ: 'Xét nghiệm nào sau đây dùng để phát hiện trực tiếp bản thân virus HIV (vật liệu di truyền của virus)?\nA. Western Blot\nB. ELISA tìm kháng thể\nC. PCR (NAT - phát hiện axit nucleic của HIV)\nD. Test nhanh tìm kháng thể'. ĐÁP ÁN VẪN GIỮ NGUYÊN là C.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4432,7 +4432,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Xét nghiệm kháng thể HIV và đếm tế bào T-CD4"
       ],
       "correct_idx": 2,
-      "ans": "C. Giải trình tự gen (giải mã gen) + Tải lượng virus (HIV ARN)",
+      "ans": "C. giải mã gen + tải lượng virus",
       "hint": "Gợi ý (HIV): Đối chiếu chuẩn kiến thức HIV ĐHYHN. Đáp án chuẩn: C. Giải trình tự gen (giải mã gen) + Tải lượng virus (HIV ARN).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn Điều trị và Chăm sóc HIV/AIDS của Bộ Y tế (QĐ 5968/QĐ-BYT):\n1. Tiêu chuẩn vàng để phát hiện sớm thất bại điều trị ARV (nghi ngờ kháng thuốc) là xét nghiệm đo Tải lượng virus HIV (HIV ARN). Thất bại điều trị về virus học được xác định khi người bệnh đã điều trị ARV ≥ 6 tháng có tải lượng HIV ≥ 1000 bản sao/mL trong 2 lần xét nghiệm liên tiếp cách nhau 3 tháng (sau khi đã được tư vấn tăng cường tuân thủ điều trị).\n2. Để xác định chính xác chủng HIV kháng với loại thuốc ARV nào và tìm đột biến kháng thuốc cụ thể (trên các gen mã hóa Reverse Transcriptase, Protease, Integrase), người ta sử dụng xét nghiệm kiểu gen kháng thuốc HIV (HIV Genotypic Drug Resistance Testing - giải trình tự gen / giải mã gen). Lưu ý kỹ thuật giải trình tự gen kháng thuốc chỉ thực hiện được khi tải lượng HIV trong máu đủ ngưỡng (thường ≥ 1000 bản sao/mL).\nVì vậy, bộ đôi xét nghiệm dùng để phát hiện và khẳng định HIV kháng thuốc là Giải trình tự gen (giải mã gen) + Đo tải lượng virus.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Giải mã gen + Kháng thể): Sai vì kháng thể kháng HIV luôn dương tính suốt đời ở người nhiễm HIV bất kể virus còn nhạy cảm hay đã kháng thuốc ARV.\n- Phương án B (Giải mã gen + CD4): Sai vì số lượng tế bào T-CD4 phản ánh tình trạng miễn dịch (thất bại miễn dịch xảy ra muộn hơn rất nhiều so với thất bại virus học và có độ nhạy, độ đặc hiệu thấp trong phát hiện kháng thuốc). Đếm CD4 chỉ đúng khi dùng để phân loại giai đoạn miễn dịch và quyết định bắt đầu/ngừng dự phòng các nhiễm trùng cơ hội.\n- Phương án D (Kháng thể + CD4): Sai vì chỉ dùng trong chẩn đoán ban đầu và đánh giá mức độ suy giảm miễn dịch.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc thiếu phương án D ('Xét nghiệm phát hiện hiv kháng thuốc. A. giải mã gen + kháng thể B. giải mã gen + cd4 C. giải mã gen + tải lượng virus'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án: 'Để phát hiện và chẩn đoán HIV kháng thuốc ARV trên lâm sàng, cần sử dụng phối hợp các xét nghiệm nào sau đây?\nA. Giải trình tự gen kháng thuốc và xét nghiệm kháng thể HIV\nB. Giải trình tự gen kháng thuốc và đếm tế bào T-CD4\nC. Giải trình tự gen kháng thuốc và đo tải lượng virus HIV (HIV ARN)\nD. Xét nghiệm kháng thể HIV và đếm tế bào T-CD4'. ĐÁP ÁN VẪN GIỮ NGUYÊN là C.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4452,7 +4452,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. PCP"
       ],
       "correct_idx": 0,
-      "ans": "A. Lao (hoặc D. PCP nếu đề gốc nhấn mạnh khó thở tăng dần và X-quang thâm nhiễm kẽ lan tỏa đối xứng 2 bên rốn phổi)",
+      "ans": "A. Lao",
       "hint": "Gợi ý (HIV): Đối chiếu chuẩn kiến thức HIV ĐHYHN. Đáp án chuẩn: A. Lao (hoặc D. PCP nếu đề gốc nhấn mạnh khó thở tăng dần và X-quang thâm nhiễm kẽ lan tỏa đối xứng 2 bên rốn .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích biện luận lâm sàng theo Giáo trình Bệnh Truyền nhiễm ĐHYHN và Hướng dẫn Bộ Y tế (QĐ 5968/QĐ-BYT):\n1. Vì sao nghĩ tới LAO PHỔI (Phương án A):\n- Dịch tễ học tại Việt Nam: Lao là bệnh nhiễm trùng cơ hội phổ biến nhất ở người nhiễm HIV (gặp ở bất kỳ mức CD4 nào, và càng phổ biến khi CD4 giảm thấp).\n- Triệu chứng diễn biến bán cấp/mạn tính (1 tháng): Sốt nhẹ (37,8°C, thường sốt về chiều), ho khạc đờm trắng kéo dài > 2 tuần (bệnh nhân đã diễn biến 1 tháng). Theo Bộ Y tế, mọi bệnh nhân HIV có bất kỳ 1 trong 4 triệu chứng (ho hiện tại, sốt, sụt cân, ra mồ hôi đêm) đều phải được nghĩ tới Lao đầu tiên và chỉ định xét nghiệm Xpert MTB/RIF.\n- X-quang phổi của Lao trên cơ địa suy giảm miễn dịch nặng (CD4 = 100 tế bào/mm³): Thường không còn hình ảnh hang lao điển hình ở đỉnh phổi mà biểu hiện không điển hình như thâm nhiễm lan tỏa 2 bên phổi (hạ đòn, thuỳ dưới), lao kê hoặc hạch trung thất.\n2. Vì sao cũng cần nghĩ tới PCP - Viêm phổi do Pneumocystis jirovecii (Phương án D):\n- PCP xảy ra điển hình ở bệnh nhân HIV có suy giảm miễn dịch nặng với CD4 < 200 tế bào/mm³ (bệnh nhân này có CD4 = 100 tế bào/mm³).\n- Khởi phát của PCP ở bệnh nhân HIV cũng thường bán cấp (kéo dài vài tuần đến 1 tháng) với sốt nhẹ hoặc vừa, ho khan hoặc khạc ít đờm trắng quánh bọt, đặc biệt nổi bật là triệu chứng KHÓ THỞ tăng dần khi gắng sức, nghe phổi nghèo nàn (ít rale) nhưng SpO2 giảm mạnh và X-quang phổi có hình ảnh thâm nhiễm kẽ dạng kính mờ đối xứng 2 bên từ rốn phổi lan ra ngoại vi (hình cánh bướm).\n-> Chốt kinh nghiệm làm bài thi S3.10 ĐHYHN: Nếu đề bài mô tả 'ho khạc đờm trắng, sốt 37,8°C kéo dài 1 tháng, thâm nhiễm phổi' (không nhấn mạnh khó thở/SpO2 giảm), chọn A (Lao). Nếu đề bài có thêm chi tiết 'khó thở tăng dần, nghe phổi bình thường, thâm nhiễm kẽ đối xứng 2 bên phổi', chọn D (PCP).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C (Cúm): Sai hoàn toàn vì Cúm là bệnh nhiễm virus đường hô hấp cấp tính, thời gian diễn biến sốt và triệu chứng hô hấp thường chỉ kéo dài 3–7 ngày, không kéo dài âm ỉ 1 tháng với sốt nhẹ 37,8°C. Cúm đúng khi bệnh cảnh cấp tính (< 7 ngày) với sốt cao đột ngột, đau mỏi cơ toàn thân, đau họng, chảy mũi và có yếu tố dịch tễ.\n- Phương án B (Nấm - như nấm Talaromyces marneffei, Cryptococcus, Histoplasma, Aspergillus): T. marneffei và Histoplasma thường xảy ra khi CD4 < 100 tế bào/mm³ nhưng triệu chứng điển hình phải kèm theo tổn thương da (mụn sẩn lõm giữa hoại tử trung tâm giống u mềm lây), gan lách hạch to, thiếu máu. Nấm Candida chỉ gây tưa miệng/thực quản chứ rất hiếm gây viêm phổi tiên phát.\n- Phân biệt A (Lao) và D (PCP): Lao đặc trưng bởi ho khạc đờm kéo dài, sốt nhẹ về chiều, sụt cân, mồ hôi đêm, Xpert MTB/RIF đờm (+); PCP đặc trưng bởi ho khan, khó thở tiến triển nặng không tương xứng với triệu chứng thực thể nghèo nàn ở phổi, LDH huyết thanh tăng cao, PaO2 giảm, đáp ứng với Cotrimoxazol (TMP-SMX) liều cao.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và dữ kiện lâm sàng cần làm rõ ('Bệnh nhân Nam xx tuổi vào viện vì ho đờm trắng, sốt 37.8 trong vòng 1 tháng vào viện thấy hình ảnh x quang thâm nhiễm 2 bên phổi, HIV (+), CD4 100. Căn nguyên nghĩ tới là: A. Lao B. Nấm C. Cúm D. PCP').\nĐÃ SỬA & PHÂN TÍCH HIỆU ĐÍNH:\nTrong thực hành lâm sàng HIV/AIDS tại Việt Nam (QĐ 5968/QĐ-BYT & Giáo trình ĐHYHN), khi bệnh nhân HIV (+) có CD4 = 100 tế bào/mm³ (< 200 tế bào/mm³), sốt nhẹ (37,8°C) kéo dài 1 tháng, ho khạc đờm trắng (hoặc ho khan/ít đờm), X-quang phổi có hình ảnh thâm nhiễm (tổn thương kẽ/kính mờ) đối xứng lan tỏa 2 bên phổi: hai căn nguyên quan trọng nhất cần phân biệt là Viêm phổi do Pneumocystis jirovecii (PCP - bản chất là một loại nấm không điển hình trước đây xếp vào đơn bào) và Lao phổi (MTB).\n- Nếu câu hỏi nhấn mạnh 'sốt nhẹ kéo dài, ho khan hoặc đờm trắng bọt, khó thở tăng dần, X-quang thâm nhiễm kẽ đối xứng 2 bên từ rốn phổi lan ra, CD4 < 200 (100 tế bào/mm³)' thì căn nguyên cổ điển đặc trưng cho cơ địa CD4 < 200 là PCP (Phương án D), hoặc Lao phổi (Phương án A - căn nguyên phổ biến nhất gây sốt nhẹ về chiều và ho kéo dài ≥ 2 tuần – 1 tháng ở bệnh nhân HIV tại Việt Nam).\n- Theo ngân hàng câu hỏi S3.10 ĐHYHN: Với bệnh cảnh 'ho đờm trắng, sốt nhẹ 37,8°C kéo dài 1 tháng, X-quang thâm nhiễm 2 bên phổi' trên nền HIV tại Việt Nam, căn nguyên hàng đầu cần nghĩ tới và sàng lọc đầu tay theo quy trình Bộ Y tế (4 triệu chứng sàng lọc lao: ho, sốt, ra mồ hôi đêm, sụt cân) là LAO PHỔI (A); đồng thời nếu đề nhấn mạnh tổn thương kẽ lan tỏa 2 bên ở CD4 = 100 kèm khó thở tăng dần thì đáp án là PCP (D). Ở đây ta xác lập đáp án chuẩn là A (Lao phổi) / D (PCP - tùy theo từ khóa X-quang 'thâm nhiễm' hay 'tổn thương kẽ mờ 2 bên' trong đề gốc) và phân tích tường tận tiêu chuẩn phân biệt cả A và D để sinh viên nắm chắc tuyệt đối.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4472,7 +4472,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Thời gian điều trị kháng sinh tiệt trừ phẩy khuẩn tả là 5 ngày"
       ],
       "correct_idx": 0,
-      "ans": "A. Thời gian ủ bệnh tối đa của bệnh tả là 5 ngày",
+      "ans": "A. Thời gian ủ bệnh tả 5 ngày",
       "hint": "Gợi ý (Tiêu chảy nhiễm khuẩn): Đối chiếu chuẩn kiến thức Tiêu chảy nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A. Thời gian ủ bệnh tối đa của bệnh tả là 5 ngày.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Dịch tễ học và Truyền nhiễm học, nguyên tắc xác định thời gian cách ly kiểm dịch y tế (Quarantine) đối với người tiếp xúc hoặc người đi từ vùng dịch về luôn dựa vào THỜI GIAN Ủ BỆNH TỐI ĐA của bệnh đó.\n- Đối với bệnh Tả (Cholera): Thời gian ủ bệnh ngắn, trung bình từ vài giờ (12–24 giờ) đến 2–3 ngày, và TỐI ĐA là 5 ngày.\n- Vì vậy, Điều lệ Y tế Quốc tế (IHR) và Bộ Y tế quy định thời gian giám sát/cách ly kiểm dịch đối với bệnh Tả là 5 ngày tính từ lần phơi nhiễm cuối cùng. Nếu sau 5 ngày không xuất hiện triệu chứng lâm sàng thì có thể loại trừ khả năng phát bệnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B, C, D: Đều sai vì thời gian kiểm dịch cho người lành tiếp xúc không dựa vào thời gian toàn phát, thời gian tồn tại ngoài môi trường hay thời gian dùng kháng sinh.\n- Khi nào áp dụng các mốc thời gian kiểm dịch khác: Ví dụ bệnh Dịch hạch có thời gian ủ bệnh tối đa là 6 ngày nên kiểm dịch 6 ngày; bệnh Sốt vàng kiểm dịch 6 ngày; COVID-19 (chủng Vũ Hán ban đầu) có thời gian ủ bệnh tối đa 14 ngày nên cách ly kiểm dịch 14 ngày.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc bị khuyết phương án C, D ('Thời gian kiểm dịch tả là 5 ngày. Dựa vào đâu có số 5 ngày đó? A. Thời gian ủ bệnh tả 5 ngày B. Theo nghiên cứu'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án chuẩn dịch tễ học truyền nhiễm:\n'Theo quy định kiểm dịch y tế quốc tế và Bộ Y tế, thời gian cách ly kiểm dịch đối với bệnh Tả là 5 ngày. Cơ sở khoa học để quy định mốc 5 ngày này là dựa vào đâu?\nA. Thời gian ủ bệnh tối đa của bệnh tả là 5 ngày\nB. Thời gian toàn phát trung bình của bệnh tả là 5 ngày\nC. Thời gian phẩy khuẩn tả tồn tại trong ngoại cảnh là 5 ngày\nD. Thời gian điều trị kháng sinh tiệt trừ phẩy khuẩn tả là 5 ngày'.\nĐÁP ÁN VẪN GIỮ NGUYÊN là A.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4492,7 +4492,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Chưa ghi nhận tình trạng vi khuẩn thương hàn kháng thuốc"
       ],
       "correct_idx": 0,
-      "ans": "A. Hiệu quả cao (thấm sâu vào nội bào đại thực bào và mật, cắt sốt nhanh, giảm tỷ lệ tái phát và mang trùng mạn tính)",
+      "ans": "A. Hiệu quả cao",
       "hint": "Gợi ý (Tiêu chảy nhiễm khuẩn): Đối chiếu chuẩn kiến thức Tiêu chảy nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A. Hiệu quả cao (thấm sâu vào nội bào đại thực bào và mật, cắt sốt nhanh, giảm tỷ lệ tái phát và mang trùng mạ.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN, vi khuẩn thương hàn (Salmonella typhi, Salmonella paratyphi A, B, C) là vi khuẩn ký sinh NỘI BÀO tùy nghi (sống và nhân lên bên trong các đại thực bào của hệ võng nội mô tại mảng Peyer, hạch mạc treo, gan, lách và tồn tại lâu dài trong túi mật).\nKháng sinh nhóm Fluoroquinolon (như Ciprofloxacin, Ofloxacin, Levofloxacin) đối với chủng còn nhạy cảm có ưu điểm vượt trội:\n1. Khả năng khuếch tán và đạt nồng độ rất cao ở NỘI BÀO (trong đại thực bào) và trong DỊCH MẬT (cao gấp nhiều lần nồng độ trong huyết thanh).\n2. Tác dụng diệt khuẩn nhanh thông qua ức chế enzyme DNA gyrase và Topoisomerase IV của vi khuẩn.\n3. Nhờ đó đạt hiệu quả điều trị rất cao: thời gian cắt sốt nhanh (trung bình 3–5 ngày), thời gian điều trị ngắn (7–14 ngày), tỷ lệ tái phát rất thấp và giảm tối đa tỷ lệ người lành mang trùng sau điều trị.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ít tác dụng phụ): Sai vì Fluoroquinolon có nhiều tác dụng không mong muốn đáng lưu ý (tổn thương sụn tiếp hợp gây hạn chế phát triển chiều cao ở trẻ em, viêm gân/đứt gân Achilles, kéo dài khoảng QT, rối loạn thần kinh trung ương) và chống chỉ định tương đối ở phụ nữ có thai, phụ nữ cho con bú và trẻ em (chỉ dùng khi đa kháng không còn lựa chọn khác).\n- Phương án C (Giá rẻ): Sai vì các kháng sinh cổ điển trước đây (Chloramphenicol, Ampicillin, Cotrimoxazol) rẻ hơn nhưng hiện nay bị kháng thuốc tỷ lệ cao và tỷ lệ tái phát/mang trùng cao.\n- Phương án D (Chưa ghi nhận kháng thuốc): Sai vì hiện nay tại Việt Nam và Nam Á đã xuất hiện nhiều chủng S. typhi giảm nhạy cảm với Ciprofloxacin (kháng Acid Nalidixic - NARST) cần phải dùng Cephalosporin thế hệ 3 (Ceftriaxone) hoặc Azithromycin.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc thiếu phương án D ('Điều trị thương hàn dùng Quinolon có lợi ích gì? A. Hiệu quả cao B. Ít tác dụng phụ C. Giá rẻ'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án theo bài giảng Thương hàn - ĐHYHN:\n'Ưu điểm nổi bật của việc sử dụng kháng sinh nhóm Fluoroquinolon trong điều trị bệnh Thương hàn là gì?\nA. Hiệu quả lâm sàng cao, thấm tốt vào nội bào và giảm tỷ lệ người lành mang trùng\nB. Ít tác dụng phụ nhất, dùng an toàn cho cả phụ nữ có thai và trẻ nhỏ\nC. Giá thành rẻ nhất so với các kháng sinh cổ điển\nD. Chưa ghi nhận tình trạng vi khuẩn thương hàn kháng thuốc'.\nĐÁP ÁN VẪN GIỮ NGUYÊN là A.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4512,7 +4512,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Chỉ tiêm cho người đã từng mắc bệnh thương hàn để phòng tái phát"
       ],
       "correct_idx": 0,
-      "ans": "A. Cân nhắc theo khuyến cáo của cơ quan y tế dự phòng dựa trên đặc điểm dịch tễ vùng lưu hành, nhóm đối tượng nguy cơ cao và thời hạn bảo vệ của vắc xin",
+      "ans": "A. Theo Trung tâm y tế dự phòng",
       "hint": "Gợi ý (Tiêu chảy nhiễm khuẩn): Đối chiếu chuẩn kiến thức Tiêu chảy nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A. Cân nhắc theo khuyến cáo của cơ quan y tế dự phòng dựa trên đặc điểm dịch tễ vùng lưu hành, nhóm đối tượng .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm và Dịch tễ học ĐHYHN:\n- Vắc xin phòng bệnh Thương hàn hiện hành (như vắc xin polysaccharide vỏ Vi tiêm bắp/dưới da cho trẻ ≥ 2 tuổi, hoặc vắc xin sống giảm độc lực Ty21a dạng uống cho trẻ ≥ 5 tuổi) chỉ có hiệu lực bảo vệ trung bình từ 50–80% và thời gian bảo vệ ngắn (khoảng 2–3 năm, cần tiêm nhắc lại mỗi 3 năm nếu vẫn còn nguy cơ phơi nhiễm), đồng thời vắc xin Vi chỉ bảo vệ chống lại S. typhi chứ không bảo vệ chống lại S. paratyphi A, B, C.\n- Vì vậy, việc chỉ định tiêm vắc xin thương hàn phải cân nhắc dựa trên tình hình dịch tễ địa phương (vùng có dịch thương hàn lưu hành nặng, vùng lũ lụt thiếu nước sạch), nhóm đối tượng nguy cơ cao (trẻ em từ 2–15 tuổi tại vùng dịch, người làm nghề chế biến ăn uống/thực phẩm, nhân viên phòng xét nghiệm vi sinh, khách du lịch đến vùng dịch lưu hành) kết hợp đồng bộ với biện pháp vệ sinh an toàn thực phẩm và nguồn nước.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B: Sai vì vắc xin thương hàn (Polysaccharide Vi) là kháng nguyên không phụ thuộc tuyến ức (T-independent antigen), không tạo được đáp ứng miễn dịch hiệu quả ở trẻ < 2 tuổi nên không thể tiêm cho trẻ sơ sinh (khác với vắc xin Viêm gan B và BCG tiêm cho trẻ sơ sinh).\n- Phương án C: Sai vì vắc xin thương hàn không tạo miễn dịch suốt đời (chỉ kéo dài khoảng 2–3 năm). Miễn dịch bền vững suốt đời sau tiêm chủng thường gặp ở các vắc xin virus sống giảm độc lực như Sởi, Rubella.\n- Phương án D: Sai vì vắc xin dùng để dự phòng chủ động cho người chưa mắc bệnh trước khi phơi nhiễm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc bị khuyết nội dung ('Tiêm vaccine thương hàn cần cân nhắc? A. Theo Trung tâm y tế dự phòng B. Theo nghiên cứu … Ans: Ý đầy đủ nhất'). ĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo bài giảng Dự phòng bệnh Thương hàn - ĐHYHN:\n'Khi triển khai tiêm vắc xin phòng bệnh Thương hàn trong cộng đồng, cần cân nhắc chỉ định ưu tiên dựa trên yếu tố nào?\nA. Theo khuyến cáo của cơ quan y tế dự phòng dựa trên tình hình dịch tễ tại địa phương, nhóm đối tượng nguy cơ cao (trẻ em vùng dịch lưu hành, người chế biến thực phẩm, người đi du lịch đến vùng dịch) và hiệu lực bảo vệ có thời hạn của vắc xin\nB. Tiêm đại trà bắt buộc cho tất cả trẻ sơ sinh ngay sau đẻ trong chương trình Tiêm chủng mở rộng toàn quốc\nC. Chỉ tiêm một mũi duy nhất tạo miễn dịch bảo vệ suốt đời cho mọi lứa tuổi\nD. Chỉ tiêm cho người đã từng mắc bệnh thương hàn để phòng tái phát'.\nĐÁP ÁN: A (Ý đầy đủ và chuẩn xác nhất theo nguyên tắc dịch tễ học dự phòng).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4552,7 +4552,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Tiêm vắc xin thương hàn liều cao để loại bỏ vi khuẩn"
       ],
       "correct_idx": 0,
-      "ans": "A. Dùng đúng kháng sinh (ưu tiên nhóm Fluoroquinolon đủ thời gian, kết hợp cắt túi mật nếu có sỏi mật mạn tính)",
+      "ans": "A. Dùng đúng kháng sinh",
       "hint": "Gợi ý (Tiêu chảy nhiễm khuẩn): Đối chiếu chuẩn kiến thức Tiêu chảy nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A. Dùng đúng kháng sinh (ưu tiên nhóm Fluoroquinolon đủ thời gian, kết hợp cắt túi mật nếu có sỏi mật mạn tính.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n- Khoảng 1–5% bệnh nhân sau khi khỏi bệnh thương hàn cấp tính vẫn tiếp tục đào thải vi khuẩn Salmonella typhi qua phân hoặc nước tiểu kéo dài trên 1 năm, trở thành 'người lành mang trùng mạn tính' (Chronic carrier) — đây là nguồn truyền nhiễm cực kỳ nguy hiểm trong cộng đồng (kinh điển là trường hợp 'Mary Thương hàn').\n- Cơ chế mang trùng mạn tính: Vi khuẩn S. typhi khu trú và tạo màng sinh học (biofilm) trong túi mật, đường mật (đặc biệt ở người có sỏi mật hoặc viêm túi mật mạn tính) và theo dịch mật đổ xuống ruột đào thải ra ngoài.\n- Để loại bỏ (tiệt trừ) tình trạng mang trùng thương hàn: Bắt buộc phải điều trị bằng kháng sinh có khả năng thấm nồng độ cao vào dịch mật và nội bào — hàng đầu là nhóm Fluoroquinolon (như Ciprofloxacin 500–750 mg × 2 lần/ngày kéo dài 4 tuần / 28 ngày), đạt tỷ lệ sạch khuẩn > 80–90%. Nếu có sỏi mật kèm theo mà điều trị kháng sinh đơn thuần thất bại thì cần phối hợp phẫu thuật cắt túi mật.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B: Sai vì người lành mang trùng thương hàn mạn tính không tự hết nếu chỉ theo dõi mà sẽ tiếp tục thải khuẩn ra môi trường gây dịch. Phương án 'theo dõi không dùng kháng sinh' chỉ đúng đối với người lành mang trùng Salmonella KHÔNG thương hàn (Non-typhoidal Salmonella) không biến chứng ở người khỏe mạnh (vì dùng kháng sinh trong NTS thông thường có thể kéo dài thời gian thải khuẩn).\n- Phương án C: Sai vì thuốc cầm tiêu chảy (như Loperamid) và men vi sinh không có tác dụng diệt vi khuẩn S. typhi trong túi mật.\n- Phương án D: Sai vì vắc xin chỉ có tác dụng dự phòng trước phơi nhiễm cho người chưa nhiễm, không có tác dụng tiệt trừ vi khuẩn ở người đang mang trùng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc bị khuyết phương án C, D ('Người lành mang trùng thương hàn cần làm gì để loại bỏ nó? A. Dùng đúng kháng sinh B. Để ý tình trạng của người bệnh C. .. D. ..'). ĐÃ SỬA: Phục dựng đầy đủ 4 phương án theo bài giảng Thương hàn - ĐHYHN:\n'Biện pháp điều trị để tiệt trừ vi khuẩn ở người lành mang trùng thương hàn mạn tính là gì?\nA. Dùng đúng kháng sinh đặc hiệu (ưu tiên nhóm Fluoroquinolon) đủ liều, đủ thời gian (kết hợp xử trí sỏi mật nếu có)\nB. Chỉ cần theo dõi tình trạng lâm sàng của người bệnh, không cần dùng kháng sinh\nC. Chỉ dùng thuốc cầm tiêu chảy và men vi sinh kéo dài\nD. Tiêm vắc xin thương hàn liều cao để loại bỏ vi khuẩn'.\nĐÁP ÁN VẪN GIỮ NGUYÊN là A.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4572,7 +4572,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Rối loạn nhu động ruột"
       ],
       "correct_idx": 0,
-      "ans": "A. Độc tố (Ngoại độc tố ruột có sẵn trong thức ăn)",
+      "ans": "A. Độc tố",
       "hint": "Gợi ý (Tiêu chảy nhiễm khuẩn): Đối chiếu chuẩn kiến thức Tiêu chảy nhiễm khuẩn ĐHYHN. Đáp án chuẩn: A. Độc tố (Ngoại độc tố ruột có sẵn trong thức ăn).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tình huống lâm sàng:\n1. Thời gian ủ bệnh rất ngắn (6 giờ sau ăn): Đây là dấu hiệu chìa khóa cho thấy bệnh gây ra bởi NGOẠI ĐỘC TỐ RUỘT (Enterotoxin) đã được vi khuẩn tiết sẵn vào thức ăn trước khi ăn (điển hình là độc tố ruột Staphylococcal enterotoxin của tụ cầu vàng Staphylococcus aureus hoặc độc tố gây nôn của Bacillus cereus), hoặc độc tố ruột của ETEC.\n2. Đặc điểm triệu chứng: Khởi phát đột ngột với NÔN NHIỀU (do độc tố kích thích trực tiếp các thụ thể thần kinh phế vị ở dạ dày - ruột truyền tín hiệu lên trung tâm nôn ở hành não), kèm theo đi ngoài phân lỏng 5–6 lần, phân vàng toàn nước, KHÔNG nhầy máu, bệnh nhân không có hội chứng lỵ.\n3. Phân tích cơ chế: Độc tố ruột tác động làm tăng bài tiết nước - điện giải và kích thích phản xạ thần kinh ruột gây nôn - tiêu chảy cấp mà KHÔNG xâm nhập hay phá hủy tế bào biểu mô niêm mạc ruột (do đó phân không có hồng cầu, bạch cầu hay nhầy máu). Vì vậy cơ chế chính xác là do Độc tố (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Tổn thương tế bào niêm mạc ruột) và C (Độc tố + Tổn thương tế bào niêm mạc ruột): Sai vì nếu có tổn thương phá hủy tế bào niêm mạc ruột (như Shigella, EIEC, EHEC, Salmonella xâm nhập, Campylobacter) thì thời gian ủ bệnh phải dài hơn (thường 12–72 giờ để vi khuẩn kịp nhân lên và xâm nhập niêm mạc) và lâm sàng phải có sốt, đau bụng quặn, phân có nhầy máu hoặc bạch cầu đa nhân trong phân.\n- Phương án D (Rối loạn nhu động ruột): Sai vì tăng nhu động ruột chỉ là hiện tượng thứ phát, cơ chế gốc rễ của nhiễm độc thức ăn ủ bệnh ngắn (6 giờ) là do Độc tố vi khuẩn. Cơ chế rối loạn nhu động ruột tiên phát đúng trong Hội chứng ruột kích thích (IBS) hoặc cường giáp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) ('Bệnh nhân nữ trẻ sau ăn thức ăn được 6 tiếng thì xuất hiện nôn nhiều, đi ngoài phân lỏng 5 -6 lần, phân vàng không nhầy máu. Cơ chế: A. Độc tố B. Tổn thương tế bào nm ruột C. Độc tố + Tổn thương tế bào niêm mạc ruột D. Rối loạn nhu động ruột').\nĐÃ SỬA: Bổ sung đáp án chuẩn là A (Độc tố). Tình huống lâm sàng mô tả điển hình Nhiễm độc thức ăn do ngoại độc tố ruột có sẵn trong thức ăn (ủ bệnh ngắn 1–6 giờ, nổi bật nôn nhiều và tiêu chảy phân lỏng nước vàng không nhầy máu, không sốt).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4612,7 +4612,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. chưa xác định được."
       ],
       "correct_idx": 3,
-      "ans": "D. Chưa xác định được (nếu đề chỉ cho Anti-HBc total (+)); hoặc A. Cấp + thể đột biến (nếu đề gốc ghi rõ Anti-HBc IgM (+) và HBV DNA cao)",
+      "ans": "D. chưa xác định được.",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: D. Chưa xác định được (nếu đề chỉ cho Anti-HBc total (+)); hoặc A. Cấp + thể đột biến (nếu đề gốc ghi rõ Anti-.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích huyết thanh học HBV theo Giáo trình Bệnh Truyền nhiễm ĐHYHN và QĐ 3310/QĐ-BYT:\n1. Phân biệt Viêm gan B cấp và Viêm gan B mạn (hoặc đợt bùng phát của VGB mạn):\n- Bệnh nhân chưa từng xét nghiệm trước đây (không biết HBsAg đã tồn tại > 6 tháng hay chưa).\n- `HBsAg (+)` và `Anti-HBc (+)` (Anti-HBc tổng số bao gồm cả IgM và IgG) có mặt ở CẢ viêm gan B cấp lẫn viêm gan B mạn. Để chẩn đoán xác định Viêm gan B cấp, tiêu chuẩn bắt buộc là phải có **Anti-HBc IgM (+)** (với hiệu giá cao). Nếu không có kết quả Anti-HBc IgM thì chưa thể khẳng định là cấp hay mạn (Phương án D).\n2. Phân biệt Thể hoang dại (Wild-type) và Thể đột biến (Precore / Basal Core Promoter mutant):\n- Chủng HBV hoang dại bình thường khi nhân lên sẽ tiết đồng thời cả HBsAg và HBeAg vào máu -> `HBeAg (+), Anti-HBe (-)`.\n- Chủng HBV đột biến vùng tiền nhân (Precore - thường gặp nhất là đột biến điểm G1896A tạo bộ ba kết thúc sớm TAG) hoặc đột biến vùng khởi động nhân (Basal Core Promoter - A1762T/G1764A) làm virus mất hoặc giảm khả năng tổng hợp HBeAg mặc dù virus vẫn nhân lên rất mạnh -> Xét nghiệm có `HBeAg (-), Anti-HBe (+)` nhưng `HBV DNA tăng cao` và men gan tăng, vàng da.\n- Tuy nhiên, nếu chỉ có `HBeAg (-), Anti-HBe (+)` mà chưa định lượng `HBV DNA`, ta cũng chưa phân biệt được đây là nhiễm thể đột biến đang nhân lên hay là thể hoang dại đã bước vào giai đoạn chuyển đảo huyết thanh HBeAg (lui bệnh/nhiễm HBV không hoạt động).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Cấp + thể đột biến): Chỉ đúng khi đề bài cho rõ `Anti-HBc IgM (+)` (khẳng định cấp) kết hợp với `HBeAg (-), Anti-HBe (+)` và `HBV DNA dương tính cao` (khẳng định virus đang nhân lên nhưng không tạo HBeAg do đột biến Precore/Core promoter).\n- Phương án B (Cấp + thể hoang dại): Đúng khi bệnh nhân có biểu hiện viêm gan cấp với `HBsAg (+), Anti-HBc IgM (+)` kèm theo `HBeAg (+), Anti-HBe (-)`.\n- Phương án C (Mạn + thể hoang dại): Đúng khi bệnh nhân có `HBsAg (+)` kéo dài > 6 tháng (hoặc `Anti-HBc IgM (-), Anti-HBc IgG (+)`) kèm theo `HBeAg (+), Anti-HBe (-)`.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4634,7 +4634,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. HbeAg"
       ],
       "correct_idx": 1,
-      "ans": "B. HBsAg + HBsAb (Anti-HBs)",
+      "ans": "B. HbsAg + HbsAb",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: B. HBsAg + HBsAb (Anti-HBs).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn xử trí phơi nhiễm nghề nghiệp với máu và dịch cơ thể (Bộ Y tế & CDC):\nKhi nhân viên y tế hoặc sinh viên y khoa bị phơi nhiễm (kim đâm, vật sắc nhọn, bắn máu/dịch vào niêm mạc) với nguồn nghi nhiễm HBV, cần làm ngay bộ đôi xét nghiệm **HBsAg và Anti-HBs (HBsAb)** cho người bị phơi nhiễm để xác định tình trạng nhiễm và tình trạng miễn dịch nền, từ đó quyết định phác đồ dự phòng sau phơi nhiễm (PEP):\n1. Xét nghiệm **HBsAg**: Để biết sinh viên đó đã nhiễm HBV từ trước khi phơi nhiễm hay chưa.\n2. Xét nghiệm định lượng **Anti-HBs (HBsAb)**: Để đánh giá xem sinh viên đã có kháng thể bảo vệ chống HBV đủ ngưỡng hay chưa:\n- Nếu `HBsAg (-)` và `Anti-HBs ≥ 10 mIU/mL`: Sinh viên đã có miễn dịch bảo vệ đầy đủ, KHÔNG cần tiêm HBIG hay vắc xin.\n- Nếu `HBsAg (-)` và `Anti-HBs < 10 mIU/mL` (chưa tiêm vắc xin hoặc chưa có đáp ứng miễn dịch): Bắt buộc phải tiêm huyết thanh kháng viêm gan B đặc hiệu (**HBIG**) kết hợp tiêm **vắc xin viêm gan B** càng sớm càng tốt (tốt nhất trong vòng 24 giờ đầu sau phơi nhiễm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chỉ làm HBsAg): Sai vì nếu chỉ làm HBsAg và kết quả âm tính, ta không biết sinh viên đã có kháng thể bảo vệ (Anti-HBs ≥ 10 mIU/mL) hay chưa để quyết định có phải tiêm HBIG và vắc xin hay không.\n- Phương án C (Tải lượng virus - HBV DNA) và D (HBeAg): Sai vì ở thời điểm vừa mới phơi nhiễm, virus chưa kịp nhân lên trong máu người bị phơi nhiễm nên HBV DNA và HBeAg hoàn toàn không có giá trị đánh giá ban đầu. C và D chỉ đúng khi chỉ định cho bệnh nhân đã có HBsAg (+) để đánh giá mức độ nhân lên của virus.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Chuẩn hóa ký hiệu huyết thanh học: 'Sinh viên Y khoa bị phơi nhiễm máu/dịch cơ thể nghi nhiễm virus viêm gan B cần được chỉ định làm ngay bộ xét nghiệm nào? A. HBsAg B. HBsAg và Anti-HBs (HBsAb) C. Tải lượng virus (HBV DNA) D. HBeAg'. ĐÁP ÁN VẪN GIỮ NGUYÊN là B.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4648,13 +4648,13 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "topic": "Viêm gan virus",
       "q": "Câu 246 (Câu 30 - K118 đợt 2). Bệnh nhân đi xin làm việc tại nhà hàng, trường hợp nhiễm virus nào tạm thời không được\nnhận:",
       "options": [
-        "A. A (Viêm gan virus A)",
-        "B. D",
-        "C. C",
-        "D. B"
+        "A. Viêm gan virus A",
+        "B. Viêm gan virus D",
+        "C. Viêm gan virus C",
+        "D. Viêm gan virus B"
       ],
       "correct_idx": 0,
-      "ans": "A. A (Viêm gan virus A)",
+      "ans": "A. Viêm gan virus A",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: A. A (Viêm gan virus A).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy định về Vệ sinh an toàn thực phẩm và Phòng chống bệnh truyền nhiễm của Bộ Y tế:\n- Người làm việc trực tiếp trong dây chuyền chế biến, phục vụ ăn uống tại nhà hàng, bếp ăn tập thể nếu đang mắc các bệnh truyền nhiễm lây qua **đường tiêu hóa (đường phân - miệng)** sẽ có nguy cơ phát tán mầm bệnh trực tiếp vào thực phẩm, thức ăn, nguồn nước và gây bùng phát dịch cho thực khách.\n- Trong 4 loại virus viêm gan A, B, C, D: Chỉ có **Virus viêm gan A (HAV)** được bài tiết với số lượng lớn qua phân của người bệnh (từ 2 tuần trước khi vàng da đến 1–2 tuần sau khi vàng da) và lây truyền qua đường phân - miệng.\n- Vì vậy, người đang mắc Viêm gan virus A cấp tính tạm thời KHÔNG được phép làm việc trực tiếp tại bộ phận chế biến/phục vụ nhà hàng cho đến khi khỏi bệnh hoàn toàn và hết giai đoạn thải virus qua phân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm gan D), C (Viêm gan C), D (Viêm gan B): Sai vì HBV, HCV, HDV lây truyền qua đường máu, đường tình dục và mẹ truyền sang con, KHÔNG lây qua đường tiêu hóa hay tiếp xúc thông thường khi chế biến/phục vụ thức ăn nên người nhiễm HBV, HCV, HDV mạn tính ổn định không bị cấm làm việc tại nhà hàng.\n- Khi nào B, C, D bị hạn chế: Người nhiễm HBV, HCV, HDV không được hiến máu nhân đạo, hoặc nhân viên y tế làm thủ thuật xâm lấn có nguy cơ phơi nhiễm cao khi tải lượng virus quá cao cần tuân thủ quy định kiểm soát nhiễm khuẩn nghiêm ngặt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là A (Viêm gan virus A).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4674,7 +4674,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Người lành mang virus viêm gan C"
       ],
       "correct_idx": 2,
-      "ans": "C. Chưa đủ điều kiện chẩn đoán (cần xét nghiệm thêm HCV RNA để khẳng định đang nhiễm HCV và theo dõi thời gian để phân biệt cấp/mạn)",
+      "ans": "C. Chưa đủ điều kiện chẩn đoán",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: C. Chưa đủ điều kiện chẩn đoán (cần xét nghiệm thêm HCV RNA để khẳng định đang nhiễm HCV và theo dõi thời gian.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn Chẩn đoán và Điều trị bệnh Viêm gan vi rút C của Bộ Y tế (QĐ 2065/QĐ-BYT năm 2021):\n1. Xét nghiệm **Anti-HCV** chỉ là xét nghiệm huyết thanh học SÀNG LỌC kháng thể kháng HCV. Khi `Anti-HCV (+)` đơn thuần, có 3 khả năng có thể xảy ra:\n- Người bệnh đang nhiễm HCV hoạt động (cấp hoặc mạn).\n- Người bệnh đã từng nhiễm HCV trong quá khứ nhưng đã tự khỏi hoàn toàn (khoảng 15–45% trường hợp nhiễm HCV cấp tự đào thải được virus) hoặc đã điều trị khỏi, nhưng kháng thể Anti-HCV vẫn tồn tại dương tính lâu dài trong máu.\n- Dương tính giả.\n2. Khác với HBV (có Anti-HBc IgM) và HAV (có Anti-HAV IgM), trong nhiễm HCV KHÔNG có xét nghiệm kháng thể IgM đặc hiệu để phân biệt giai đoạn cấp và mạn tính.\n3. Để chẩn đoán xác định người bệnh hiện đang nhiễm HCV, BẮT BUỘC phải làm xét nghiệm tải lượng **HCV RNA** (hoặc kháng nguyên lõi HCV core-Ag). Đồng thời để phân biệt viêm gan C cấp (< 6 tháng) và viêm gan C mạn (> 6 tháng) cần dựa vào thời gian nhiễm, biểu hiện lâm sàng và dấu hiệu xơ hóa gan.\nDo đó, chỉ với men gan cao và Anti-HCV (+) thì chưa đủ điều kiện để chẩn đoán xác định Viêm gan C cấp hay mạn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Viêm gan C cấp): Chỉ đúng khi đã có `HCV RNA (+)` kèm theo bằng chứng mới phơi nhiễm trong vòng 6 tháng (ví dụ chuyển đảo huyết thanh Anti-HCV từ âm tính sang dương tính trong vòng 6 tháng gần đây, hoặc có triệu chứng viêm gan cấp rõ rệt sau phơi nhiễm mới và loại trừ các nguyên nhân khác).\n- Phương án B (Viêm gan C mạn): Chỉ đúng khi có cả `Anti-HCV (+)` VÀ `HCV RNA (+)` kéo dài trên 6 tháng (hoặc có bằng chứng xơ hóa gan tiến triển/xơ gan trên lâm sàng, FibroScan, APRI).\n- Phương án D: Sai vì trong nhiễm HCV không dùng khái niệm 'người lành mang trùng' khi men gan đang tăng cao.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc có lỗi ghi nhớ của sinh viên: 'BN có tiền sử tiêm chích ma túy, đợt này men gan cao, anti HBV, chẩn đoán là gì: A. VG C cấp B. VG C mạn C. Chưa đủ điều kiện chẩn đoán'. Chữ 'anti HBV' thực chất trong đề gốc là '**Anti-HCV (+)**' (vì các đáp án A, B đều hỏi về Viêm gan C cấp hay Viêm gan C mạn!).\nĐÃ SỬA: Phục dựng chính xác câu hỏi gốc và đủ 4 phương án:\n'Bệnh nhân có tiền sử tiêm chích ma túy, đợt này đi khám phát hiện men gan tăng cao và xét nghiệm Anti-HCV (+). Chẩn đoán phù hợp ở thời điểm hiện tại là gì?\nA. Viêm gan C cấp\nB. Viêm gan C mạn\nC. Chưa đủ điều kiện chẩn đoán xác định (cần làm thêm HCV RNA)\nD. Người lành mang virus viêm gan C'.\nĐÁP ÁN VẪN GIỮ NGUYÊN là C (Chưa đủ điều kiện chẩn đoán).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4694,7 +4694,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Định lượng men gan AST, ALT"
       ],
       "correct_idx": 1,
-      "ans": "B. PCR ARN (Định tính/định lượng HCV RNA bằng kỹ thuật Real-time RT-PCR) — Lưu ý: nếu đề hỏi quy trình 2 bước chẩn đoán bệnh viêm gan C (sàng lọc + khẳng định) thì chọn C (Anti-HCV và HCV RNA)",
+      "ans": "B. Pcr arn",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: B. PCR ARN (Định tính/định lượng HCV RNA bằng kỹ thuật Real-time RT-PCR) — Lưu ý: nếu đề hỏi quy trình 2 bước .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN và Hướng dẫn Chẩn đoán, Điều trị Viêm gan vi rút C của Bộ Y tế (QĐ 2065/QĐ-BYT):\n- Virus viêm gan C (HCV) là virus ARN sợi đơn thuộc họ Flaviviridae.\n- Xét nghiệm phát hiện trực tiếp bản thân virus HCV trong máu là xét nghiệm sinh học phân tử tìm vật liệu di truyền của virus: **HCV RNA** (bằng kỹ thuật khuếch đại axit nucleic Real-time RT-PCR) hoặc xét nghiệm kháng nguyên lõi (HCV core-Ag).\n- HCV RNA phát hiện được trong máu rất sớm (chỉ sau 1–2 tuần kể từ khi phơi nhiễm, trước cả khi xuất hiện kháng thể Anti-HCV nhiều tuần), là tiêu chuẩn vàng để:\n  1. Khẳng định người bệnh đang thực sự mang virus HCV nhân lên hoạt động.\n  2. Theo dõi và đánh giá đáp ứng virus bền vững (SVR12 - không phát hiện HCV RNA ở tuần thứ 12 sau khi kết thúc điều trị thuốc kháng virus trực tiếp DAAs).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Anti-HCV): Sai nếu hỏi xét nghiệm phát hiện trực tiếp virus, vì Anti-HCV chỉ là kháng thể của cơ thể chống lại HCV (xét nghiệm gián tiếp). Anti-HCV có thể âm tính trong giai đoạn cửa sổ (4–12 tuần đầu hoặc ở người suy giảm miễn dịch nặng như HIV/chạy thận nhân tạo) và vẫn dương tính sau khi đã khỏi bệnh hoàn toàn. Phương án A đúng khi hỏi 'Xét nghiệm đầu tay dùng để sàng lọc nhiễm HCV trong cộng đồng'.\n- Phương án C (Anti-HCV và PCR ARN): Đúng khi câu hỏi hỏi 'Đầy đủ các bước xét nghiệm vi sinh để sàng lọc và chẩn đoán xác định bệnh nhân nhiễm HCV mạn tính theo Hướng dẫn Bộ Y tế'.\n- Phương án D (AST, ALT): Chỉ phản ánh tình trạng hủy hoại tế bào gan, không đặc hiệu cho căn nguyên virus.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và thiếu phương án D ('Xét nghiệm nào phát hiện virus viêm gan C: A. Anti hcv B. Pcr arn C. Anti hcv và pcr arn').\nĐÃ SỬA: Phục dựng đầy đủ 4 phương án và chuẩn hóa câu hỏi:\n'Xét nghiệm nào sau đây dùng để phát hiện trực tiếp sự hiện diện của virus viêm gan C (HCV) trong máu (chẩn đoán xác định đang nhiễm HCV)?\nA. Anti-HCV\nB. HCV RNA (bằng kỹ thuật RT-PCR)\nC. Phối hợp cả Anti-HCV và HCV RNA\nD. Định lượng men gan AST, ALT'.\nPhân tích hiệu đính: Tương tự câu 11 (hỏi xét nghiệm phát hiện virus HIV -> đáp án là PCR), câu hỏi này hỏi xét nghiệm **phát hiện virus** viêm gan C (tức phát hiện trực tiếp bản thân hạt virus/vật liệu di truyền của virus): đáp án chính xác là **B. PCR ARN (HCV RNA)**. (Lưu ý: Nếu câu hỏi hỏi 'Quy trình xét nghiệm chẩn đoán xác định bệnh viêm gan vi rút C theo Bộ Y tế gồm những xét nghiệm nào?' thì mới chọn C: Sàng lọc bằng Anti-HCV và khẳng định bằng HCV RNA). Ở đây câu hỏi hỏi 'Xét nghiệm nào phát hiện virus viêm gan C', đáp án chuẩn là B (và giải thích rõ cả C).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4711,10 +4711,10 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "A. A và B",
         "B. B và D",
         "C. B và C",
-        "D. Cả A, B, C đều có thể xảy ra (trong đó HDV bắt buộc phải đi kèm HBV)"
+        "D. Cả A, B, C đều có thể xảy ra"
       ],
       "correct_idx": 1,
-      "ans": "B. B và D (nếu hỏi cặp đồng nhiễm/bội nhiễm phụ thuộc bắt buộc về mặt sinh học); hoặc D. Tất cả các đáp án A, B, C đều có thể xảy ra (nếu phương án D là 'Cả 3 đáp án trên')",
+      "ans": "B. B và D",
       "hint": "Gợi ý (Viêm gan virus): Đối chiếu chuẩn kiến thức Viêm gan virus ĐHYHN. Đáp án chuẩn: B. B và D (nếu hỏi cặp đồng nhiễm/bội nhiễm phụ thuộc bắt buộc về mặt sinh học); hoặc D. Tất cả các đáp án A, .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích đặc điểm đồng nhiễm và bội nhiễm các virus viêm gan theo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n1. **Cặp Viêm gan B và Viêm gan D (HBV + HDV - Phương án B)**:\n- Virus viêm gan D (HDV - Delta virus) là một virus ARN khuyết thiếu (defective satellite virus), tự bản thân nó KHÔNG thể tổng hợp được lớp vỏ bao ngoài mà BẮT BUỘC phải sử dụng kháng nguyên bề mặt **HBsAg** của virus viêm gan B (HBV) làm vỏ bọc để lắp ráp hạt virus hoàn chỉnh và xâm nhập tế bào gan (qua thụ thể NTCP).\n- Do đó, nhiễm HDV chỉ xảy ra ở người có `HBsAg (+)` dưới 2 hình thức:\n  + **Đồng nhiễm (Co-infection)**: Nhiễm cùng lúc HBV và HDV cấp tính (thường tự giới hạn > 90%, nhưng làm tăng nguy cơ viêm gan tối cấp).\n  + **Bội nhiễm (Superinfection)**: Nhiễm HDV cấp tính trên nền bệnh nhân đã nhiễm HBV mạn tính từ trước (gây đợt bùng phát viêm gan nặng, suy gan cấp và đẩy nhanh tiến triển tới xơ gan, ung thư gan ở 70–90% trường hợp).\n2. **Cặp Viêm gan B và C (HBV + HCV - Phương án C)** và **Viêm gan A và B (HAV + HBV - Phương án A)**:\n- HBV và HCV có chung đường lây truyền (máu, tiêm chích ma túy, tình dục) nên đồng nhiễm HBV/HCV khá phổ biến trên lâm sàng.\n- Bệnh nhân viêm gan B mạn tính nếu ăn phải thức ăn/nước uống nhiễm HAV vẫn có thể mắc thêm viêm gan A cấp (bội nhiễm HAV trên nền HBV mạn).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (A và B): Hai virus khác đường lây truyền (HAV lây đường tiêu hóa, HBV lây đường máu/tình dục/mẹ-con), chỉ gặp khi người nhiễm HBV mạn ăn uống phải nguồn nhiễm HAV (vì vậy khuyến cáo tiêm vắc xin phòng HAV cho bệnh nhân viêm gan B/C mạn tính).\n- Phương án B (B và D): Đúng tuyệt đối khi đề bài nhấn mạnh mối quan hệ đồng nhiễm/bội nhiễm bắt buộc (HDV chỉ tồn tại khi có HBV).\n- Phương án C (B và C): Đúng khi đề bài hỏi về cặp đồng nhiễm qua đường máu/tiêm chích ma túy phổ biến khiến khi điều trị HCV bằng thuốc kháng virus trực tiếp (DAAs) có nguy cơ làm tái hoạt động (reactivation) virus viêm gan B.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và thiếu phương án D ('Bệnh nhân đi xét nghiệm mắc 2 loại viêm gan, khả năng nào có thể xảy ra: A. A và B B. B và D C. B và C').\nĐÃ SỬA: Phục dựng đầy đủ 4 phương án:\n'Bệnh nhân đi xét nghiệm phát hiện mắc đồng thời 2 loại virus viêm gan. Khả năng phối hợp nào sau đây có mối liên hệ phụ thuộc sinh học đặc hiệu (hoặc thường gặp trên lâm sàng)?\nA. Viêm gan A và Viêm gan B\nB. Viêm gan B và Viêm gan D\nC. Viêm gan B và Viêm gan C\nD. Cả A, B, C đều có thể xảy ra (trong đó HDV bắt buộc phải đi kèm HBV)'.\nPhân tích hiệu đính:\n- Nếu câu hỏi gốc hỏi 'Virus viêm gan nào chỉ có thể gây bệnh khi đồng nhiễm hoặc bội nhiễm với một virus viêm gan khác?' -> Đáp án chuẩn là **B (Viêm gan B và D)** vì HDV là virus khuyết thiếu (defective virus) bắt buộc phải mượn vỏ HBsAg của HBV.\n- Nếu câu hỏi gốc hỏi 'Một bệnh nhân tiêm chích ma túy / truyền máu thường đồng nhiễm 2 loại viêm gan nào?' -> **C (B và C)** hoặc **B (B và D)**.\n- Nếu phương án D trong đề gốc là 'Tất cả các trường hợp trên đều có thể xảy ra' -> Chọn **D** vì trên lâm sàng một người hoàn toàn có thể đồng nhiễm/bội nhiễm HAV+HBV, HBV+HDV, hoặc HBV+HCV.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4730,7 +4730,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "options": [
         "A. Ceftriaxone + Vancomycin",
         "B. Ceftriaxone",
-        "C. Vanco..",
+        "C. Vancomycin đơn độc",
         "D. Ampicillin + Gentamicin"
       ],
       "correct_idx": 0,
@@ -4739,7 +4739,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Viêm màng não mủ theo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n1. **Biện luận căn nguyên vi sinh**:\n- Bệnh nhân có sốt cao, hội chứng màng não rõ, kèm theo 2 dấu hiệu lâm sàng cực kỳ đặc trưng gợi ý căn nguyên **Phế cầu khuẩn (Streptococcus pneumoniae)**:\n  + **Viêm phổi thùy dưới phổi phải** trên X-quang (đường vào hô hấp dưới điển hình của phế cầu).\n  + **Mụn phỏng nước quanh môi (Herpes labialis)** do sự tái hoạt của virus Herpes simplex (HSV-1) khi sốt cao nhiễm khuẩn phế cầu.\n2. **Giải thích Câu 1 — Lựa chọn kháng sinh (Đáp án A: Ceftriaxone + Vancomycin)**:\n- Hiện nay, tỷ lệ *Streptococcus pneumoniae* giảm nhạy cảm hoặc kháng Penicillin và kháng cả Cephalosporin thế hệ 3 (Ceftriaxone/Cefotaxime) do biến đổi protein gắn penicillin (PBPs) ngày càng gia tăng.\n- Vì vậy, phác đồ kháng sinh kinh nghiệm chuẩn quốc tế và Bộ Y tế/ĐHYHN cho Viêm màng não mủ ở người lớn nghi do Phế cầu là phải phối hợp: **Ceftriaxone (2g × 2 lần/ngày, tổng 4g/ngày) + Vancomycin (15–20 mg/kg mỗi 8–12 giờ)** (kèm theo Dexamethasone 0,15 mg/kg mỗi 6 giờ trong 4 ngày đầu để giảm viêm màng não và giảm di chứng điếc/thần kinh).\n3. **Giải thích Câu 2 — Thời điểm chọc lại dịch não tủy (Đáp án B: 3 ngày / 48–72 giờ)**:\n- Theo Giáo trình Truyền nhiễm ĐHYHN, chọc dịch não tủy kiểm tra lần 2 được thực hiện sau **48 – 72 giờ (2 – 3 ngày)** điều trị kháng sinh đặc hiệu nhằm đánh giá đáp ứng điều trị (số lượng tế bào giảm, chuyển ưu thế từ bạch cầu đa nhân sang lympho, protein giảm, glucose DNT tăng lên và nhuộm Gram/nuôi cấy âm tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ceftriaxone đơn độc): Sai trong giai đoạn ban đầu khi chưa có kháng sinh đồ vì nếu gặp chủng phế cầu kháng Cephalosporin thế hệ 3 sẽ thất bại điều trị. Chỉ đúng khi đã có kết quả kháng sinh đồ xác nhận phế cầu nhạy cảm hoàn toàn với Ceftriaxone (MIC ≤ 0,5 µg/mL) hoặc căn nguyên là Não mô cầu (*Neisseria meningitidis*) / *Haemophilus influenzae*.\n- C sai (Vanco..): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ceftriaxone + Vancomycin).\n- D sai (Ampicillin + Gentamicin): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ceftriaxone + Vancomycin)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Bệnh nhân sốt cao, hội chứng màng não rõ kèm 2 dấu hiệu gợi ý rất mạnh căn nguyên **Phế cầu khuẩn (*Streptococcus pneumoniae*)**: (1) ổ **viêm phổi thùy dưới phổi phải** trên X-quang (đường vào hô hấp dưới kinh điển của phế cầu) và (2) **mụn phỏng nước quanh môi (Herpes labialis)** do tái hoạt HSV-1 khi nhiễm phế cầu.\n- Do tỷ lệ *S. pneumoniae* giảm nhạy cảm hoặc kháng Penicillin và Cephalosporin thế hệ 3 (do biến đổi protein gắn penicillin — PBPs) ngày càng cao, phác đồ kháng sinh kinh nghiệm chuẩn cho viêm màng não mủ người lớn nghi phế cầu là **Ceftriaxone (2g × 2 lần/ngày, tổng 4g/ngày) + Vancomycin (15–20 mg/kg mỗi 8–12 giờ)** (kèm Dexamethasone 0,15 mg/kg mỗi 6 giờ trong 4 ngày đầu để giảm phản ứng viêm và di chứng thần kinh).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Ceftriaxone đơn độc): Không bao phủ được chủng phế cầu kháng Cephalosporin thế hệ 3 trong giai đoạn điều trị kinh nghiệm; chỉ dùng đơn độc sau khi kháng sinh đồ khẳng định phế cầu nhạy cảm hoàn toàn (MIC ≤ 0,5 µg/mL) hoặc căn nguyên là Não mô cầu (*Neisseria meningitidis*) / *Haemophilus influenzae*.\n- C sai (Vancomycin đơn độc): Vancomycin thấm qua hàng rào máu não kém hơn beta-lactam, tốc độ diệt khuẩn chậm hơn và không bao phủ trực khuẩn Gram âm hay não mô cầu; luôn phải phối hợp cùng Ceftriaxone/Cefotaxime.\n- D sai (Ampicillin + Gentamicin): Là phác đồ cổ điển cho viêm màng não sơ sinh (bao phủ *Listeria monocytogenes*, *E. coli*, Liên cầu nhóm B), không phù hợp với người lớn viêm màng não mủ nghi do phế cầu."
     },
     {
       "id": "q_251",
@@ -4760,7 +4760,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r37",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Viêm màng não mủ theo Giáo trình Bệnh Truyền nhiễm ĐHYHN:\n1. **Biện luận căn nguyên vi sinh**:\n- Bệnh nhân có sốt cao, hội chứng màng não rõ, kèm theo 2 dấu hiệu lâm sàng cực kỳ đặc trưng gợi ý căn nguyên **Phế cầu khuẩn (Streptococcus pneumoniae)**:\n  + **Viêm phổi thùy dưới phổi phải** trên X-quang (đường vào hô hấp dưới điển hình của phế cầu).\n  + **Mụn phỏng nước quanh môi (Herpes labialis)** do sự tái hoạt của virus Herpes simplex (HSV-1) khi sốt cao nhiễm khuẩn phế cầu.\n2. **Giải thích Câu 1 — Lựa chọn kháng sinh (Đáp án A: Ceftriaxone + Vancomycin)**:\n- Hiện nay, tỷ lệ *Streptococcus pneumoniae* giảm nhạy cảm hoặc kháng Penicillin và kháng cả Cephalosporin thế hệ 3 (Ceftriaxone/Cefotaxime) do biến đổi protein gắn penicillin (PBPs) ngày càng gia tăng.\n- Vì vậy, phác đồ kháng sinh kinh nghiệm chuẩn quốc tế và Bộ Y tế/ĐHYHN cho Viêm màng não mủ ở người lớn nghi do Phế cầu là phải phối hợp: **Ceftriaxone (2g × 2 lần/ngày, tổng 4g/ngày) + Vancomycin (15–20 mg/kg mỗi 8–12 giờ)** (kèm theo Dexamethasone 0,15 mg/kg mỗi 6 giờ trong 4 ngày đầu để giảm viêm màng não và giảm di chứng điếc/thần kinh).\n3. **Giải thích Câu 2 — Thời điểm chọc lại dịch não tủy (Đáp án B: 3 ngày / 48–72 giờ)**:\n- Theo Giáo trình Truyền nhiễm ĐHYHN, chọc dịch não tủy kiểm tra lần 2 được thực hiện sau **48 – 72 giờ (2 – 3 ngày)** điều trị kháng sinh đặc hiệu nhằm đánh giá đáp ứng điều trị (số lượng tế bào giảm, chuyển ưu thế từ bạch cầu đa nhân sang lympho, protein giảm, glucose DNT tăng lên và nhuộm Gram/nuôi cấy âm tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án C (5 ngày) và D (7 ngày): Sai vì quá muộn để phát hiện thất bại điều trị hoặc kháng thuốc sớm.\n- A sai (2 ngày): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 3 ngày)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Theo Giáo trình Bệnh Truyền nhiễm ĐHYHN, ở bệnh nhân viêm màng não mủ nghi do phế cầu khuẩn hoặc có nguy cơ kháng thuốc, mốc thời gian chuẩn để **chọc dò dịch não tủy (DNT) kiểm tra lại** là sau **48 – 72 giờ (khoảng 3 ngày)** điều trị kháng sinh tĩnh mạch đặc hiệu.\n- Mục đích của lần chọc lại ở mốc 3 ngày là đánh giá đáp ứng vi sinh và sinh hóa sớm: số lượng bạch cầu DNT giảm rõ, tỷ lệ bạch cầu chuyển từ ưu thế đa nhân trung tính sang lympho, protein giảm, glucose DNT tăng trở lại và nhuộm Gram/nuôi cấy trở về âm tính.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai (2 ngày): Trong thực hành lâm sàng và chuẩn đáp án ĐHYHN, mốc 48 giờ là ngưỡng tối thiểu nhưng thường chọn mốc 3 ngày (72 giờ) để thấy rõ chuyển biến tế bào – sinh hóa dịch não tủy sau khi kháng sinh đạt nồng độ ổn định.\n- C sai (5 ngày): Chờ đến ngày thứ 5 là quá muộn để phát hiện sớm tình trạng thất bại điều trị hoặc phế cầu kháng thuốc cần đổi phác đồ.\n- D sai (7 ngày): Quá chậm trễ cho việc đánh giá đáp ứng ban đầu; mốc 7–10 ngày thường chỉ dùng khi cần kiểm tra trước khi kết thúc liệu trình kháng sinh nếu diễn biến kéo dài."
     },
     {
       "id": "q_252",
@@ -4776,7 +4776,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Đeo khẩu trang"
       ],
       "correct_idx": 2,
-      "ans": "C. Azithromycin 500mg (uống 1 liều duy nhất)",
+      "ans": "C. Azithromycin 500mg",
       "hint": "Gợi ý (Viêm màng não mủ): Đối chiếu chuẩn kiến thức Viêm màng não mủ ĐHYHN. Đáp án chuẩn: C. Azithromycin 500mg (uống 1 liều duy nhất).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích dự phòng sau phơi nhiễm (Chemoprophylaxis) đối với bệnh nhân nhiễm Não mô cầu (*Neisseria meningitidis*):\n1. **Chỉ định dự phòng**: Vợ là người tiếp xúc gần, sống cùng nhà với bệnh nhân nhiễm não mô cầu nên bắt buộc phải dùng kháng sinh dự phòng khẩn cấp (tốt nhất trong vòng 24 giờ sau khi xác định ca bệnh chỉ điểm) để tiệt trừ não mô cầu vùng hầu họng, ngăn ngừa phát bệnh.\n2. **Lựa chọn thuốc trên cơ địa Phụ nữ mang thai 14 tuần**:\n- Các thuốc chuẩn dùng dự phòng não mô cầu bao gồm: Rifampicin, Ciprofloxacin, Ceftriaxone và Azithromycin.\n- Tuy nhiên, trên phụ nữ đang mang thai (14 tuần):\n  + **Ciprofloxacin (Phương án B - nhóm Fluoroquinolon)** và **Rifampicin** KHÔNG được khuyến cáo / chống chỉ định trong thai kỳ do nguy cơ gây độc cho thai nhi (tổn thương sụn khớp, quái thai).\n  + Hai kháng sinh an toàn và hiệu quả được khuyến cáo cho phụ nữ mang thai là **Ceftriaxone 250 mg tiêm bắp liều duy nhất** hoặc **Azithromycin 500 mg uống 1 liều duy nhất** (thuộc nhóm Macrolid, phân loại an toàn B trong thai kỳ).\n- Trong 4 phương án của đề bài không có Ceftriaxone nên **C. Azithromycin 500mg** là đáp án chính xác duy nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tiêm vaccine não mô cầu): Sai vì vắc xin cần ít nhất 7–14 ngày để cơ thể tạo kháng thể bảo vệ, trong khi thời gian ủ bệnh của não mô cầu rất ngắn (2–10 ngày, trung bình 3–4 ngày) nên tiêm vắc xin đơn thuần không kịp ngăn chặn bệnh khởi phát ngay sau phơi nhiễm.\n- Phương án B (Ciprofloxacin 500mg uống liều duy nhất): Sai ở bệnh nhân này vì đang mang thai 14 tuần. Phương án B là lựa chọn đầu tay đúng cho **người lớn không mang thai**.\n- Phương án D (Đeo khẩu trang): Chỉ là biện pháp phòng hộ bổ trợ, không thể thay thế kháng sinh dự phòng khi người vợ đã tiếp xúc gần sinh hoạt chung với chồng trước khi chẩn đoán.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là C (Azithromycin 500mg).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4796,7 +4796,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Phối hợp với vanco"
       ],
       "correct_idx": 0,
-      "ans": "A. Chọc dịch não tủy (kiểm tra lại dịch não tủy sau 48–72 giờ điều trị)",
+      "ans": "A. Chọc dịch não tuỷ",
       "hint": "Gợi ý (Viêm màng não mủ): Đối chiếu chuẩn kiến thức Viêm màng não mủ ĐHYHN. Đáp án chuẩn: A. Chọc dịch não tủy (kiểm tra lại dịch não tủy sau 48–72 giờ điều trị).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm Đại học Y Hà Nội (Bài Viêm màng não mủ):\n1. **Diễn biến đáp ứng điều trị thông thường**: Khi điều trị đúng kháng sinh đặc hiệu (Ceftriaxone 4g/ngày) kết hợp chống viêm Corticoid (Dexamethasone), triệu chứng sốt thường giảm và cắt sau 2–4 ngày, trong khi các triệu chứng cơ năng và thực thể của hội chứng màng não (như đau đầu, cứng gáy) thường tồn tại lâu hơn và cải thiện từ từ trong 5–10 ngày.\n2. **Quy trình theo dõi dịch não tủy**: Sau **48 – 72 giờ (2 – 3 ngày)** điều trị kháng sinh, cần tiến hành **chọc dịch não tủy kiểm tra lần 2** để đánh giá khách quan sự cải thiện các chỉ số sinh hóa - tế bào (tế bào giảm, tỷ lệ bạch cầu đa nhân trung tính giảm và chuyển dần sang lympho bào, protein giảm, glucose tăng về bình thường) và vi sinh (nhuộm soi, nuôi cấy âm tính), từ đó quyết định giữ nguyên phác đồ kháng sinh hiện tại cho đủ liệu trình (10–14 ngày).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chụp MRI/CLVT sọ não loại trừ dày dính): Sai vì mới điều trị ngày thứ 3 và bệnh nhân đã hết sốt, không có dấu hiệu thần kinh khu trú hay rối loạn ý thức. Chụp CLVT/MRI sọ não chỉ đúng khi bệnh nhân sốt kéo dài không đáp ứng, xuất hiện dấu thần kinh khu trú, co giật, rối loạn ý thức tăng lên (nghi ngờ áp xe não, tụ mủ dưới màng cứng, viêm tắc tĩnh mạch nội sọ hoặc não úng thủy tắc nghẽn do dày dính màng não ở giai đoạn muộn).\n- Phương án C (Chuyển sang Vancomycin) và D (Phối hợp với Vancomycin): Sai vì bệnh nhân đã hết sốt sau 3 ngày dùng Ceftriaxone (đáp ứng tốt) và không bao giờ chuyển sang dùng Vancomycin đơn độc (C). Phương án D chỉ đúng khi sau 48–72 giờ bệnh nhân vẫn sốt cao, lâm sàng không cải thiện, chọc lại DNT tế bào và protein không giảm hoặc kết quả vi sinh xác định Phế cầu khuẩn kháng/giảm nhạy cảm Cephalosporin thế hệ 3.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) ('Viêm màng não đtrij ceftriaxon 4g + dexa20mg sau điều trị 3 ngày hết sốt còn đau đầu làm gì tiếp theo: A. Chọc dịch não tuỷ B. Mri/clvt loại trừ day dính C. Chuyển sang vanco D. Phối hợp với vanco').\nĐÃ SỬA: Chuẩn hóa câu chữ: 'Bệnh nhân viêm màng não mủ được điều trị bằng Ceftriaxone 4g/ngày + Dexamethasone 20mg/ngày. Sau 3 ngày điều trị, bệnh nhân hết sốt nhưng vẫn còn đau đầu. Xử trí tiếp theo phù hợp là gì?'.\nPhân tích đáp án chuẩn:\nTheo phác đồ điều trị và theo dõi Viêm màng não mủ của Bộ môn Truyền nhiễm ĐHYHN:\n- Sau 48–72 giờ (3 ngày) điều trị kháng sinh, bệnh nhân đã cắt sốt (chứng tỏ có đáp ứng lâm sàng bước đầu với Ceftriaxone), triệu chứng đau đầu trong viêm màng não mủ thường giảm chậm hơn triệu chứng sốt. Tại thời điểm 48–72 giờ (3 ngày), chỉ định chuẩn theo quy trình là **A. Chọc dịch não tủy kiểm tra lại** (để đánh giá sự giảm số lượng bạch cầu, protein, sự phục hồi glucose dịch não tủy và khẳng định sạch khuẩn).\n- Lưu ý: Không đổi hay thêm Vancomycin (C, D) khi bệnh nhân đã cắt sốt tốt và chưa có kết quả DNT/kháng sinh đồ báo kháng thuốc; không chụp MRI/CLVT loại trừ dày dính màng não ở ngày thứ 3 (vì dày dính màng não/não úng thủy là biến chứng muộn, chỉ chụp CLVT/MRI khi có dấu hiệu thần kinh khu trú, phù gai thị, rối loạn ý thức hoặc đau đầu tăng nặng kèm nôn vọt). Do đó đáp án chuẩn là **A. Chọc dịch não tủy**.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4816,7 +4816,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Chụp X-quang sọ thẳng nghiêng"
       ],
       "correct_idx": 0,
-      "ans": "A. Chọc dịch não tủy (nếu chỉ có hội chứng màng não đơn thuần, không có dấu hiệu tăng ALNS nặng/dấu TK khu trú); hoặc C. Chụp CLVT/MRI sọ não / B. Cấy máu trước (nếu có kèm dấu hiệu tăng ALNS nặng đe dọa tụt kẹt hoặc dấu TK khu trú)",
+      "ans": "A. Chọc dịch não tuỷ",
       "hint": "Gợi ý (Viêm màng não mủ): Đối chiếu chuẩn kiến thức Viêm màng não mủ ĐHYHN. Đáp án chuẩn: A. Chọc dịch não tủy (nếu chỉ có hội chứng màng não đơn thuần, không có dấu hiệu tăng ALNS nặng/dấu TK khu trú.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm ĐHYHN và Hướng dẫn thực hành lâm sàng Viêm màng não:\n1. **Trường hợp 1 — Bệnh nhân có đầy đủ Hội chứng màng não điển hình (Tam chứng cơ năng: đau đầu, nôn, táo bón + Tam chứng thực thể: cứng gáy, Kernig, Brudzinski) nhưng KHÔNG có chống chỉ định chọc DNT**:\n- **Chọc dịch não tủy (Phương án A)** là xét nghiệm CẤP CỨU đầu tay và là tiêu chuẩn vàng duy nhất để khẳng định có viêm màng não hay không, phân biệt viêm màng não mủ với viêm màng não nước trong (do virus, lao) và xác định căn nguyên vi sinh.\n2. **Trường hợp 2 — Bệnh nhân có dấu hiệu cảnh báo nguy cơ tụt kẹt não (Chống chỉ định chọc DNT ngay lập tức)**:\n- Nếu bệnh nhân có một trong các dấu hiệu: Dấu hiệu thần kinh khu trú, Phù gai thị / Tăng áp lực nội sọ nặng (mạch chậm, huyết áp tăng, rối loạn nhịp thở - tam chứng Cushing), Hôn mê sâu (GCS ≤ 10), Co giật mới khởi phát, hoặc Suy giảm miễn dịch nặng -> Bắt buộc phải **Lấy máu cấy (B) + Tiêm kháng sinh kinh nghiệm sớm + Chụp CLVT/MRI sọ não (C)** để loại trừ khối choán chỗ nội sọ/phù não nặng trước khi tiến hành chọc dịch não tủy.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chọc dịch não tủy): Đúng khi bệnh nhân có hội chứng màng não rõ và không có chống chỉ định chọc DNT. Sai (nguy hiểm) nếu chọc ngay khi bệnh nhân đang có dấu thần kinh khu trú hoặc phù não/khối choán chỗ gây tụt kẹt não.\n- Phương án B (Cấy máu): Luôn được thực hiện song hành trước khi tiêm kháng sinh liều đầu tiên, đặc biệt trở thành xét nghiệm vi sinh đầu tiên phải lấy ngay tại giường khi việc chọc DNT bị trì hoãn do phải đi chụp CLVT/MRI sọ não.\n- Phương án C (Chụp MRI/CLVT não): Không chỉ định thường quy cho mọi ca viêm màng não không biến chứng vì làm trì hoãn thời gian chọc DNT và dùng kháng sinh; chỉ đúng khi có nghi ngờ khối choán chỗ, dấu thần kinh khu trú, phù gai thị, rối loạn ý thức nặng hoặc co giật.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và khuyết phương án D ('Bn vào viện có hcmn rõ:( có đủ cả ) xử trí gì đầu tiên: A. Chọc dịch não tuỷ B. Cấy máu C. Mri não D. ….').\nĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo chuẩn đề thi S3.10 ĐHYHN:\n'Bệnh nhân vào viện vì sốt cao và có hội chứng màng não rõ (đau đầu, nôn vọt, táo bón, gáy cứng, Kernig dương tính; tỉnh táo, không có dấu hiệu thần kinh khu trú, không phù gai thị). Chỉ định cận lâm sàng quan trọng đầu tiên để chẩn đoán xác định là gì?\nA. Chọc dịch não tủy\nB. Cấy máu\nC. Chụp MRI/CLVT sọ não\nD. Chụp X-quang sọ thẳng nghiêng'.\nPhân tích hiệu đính:\n- Trong y văn và Giáo trình ĐHYHN: Khi bệnh nhân có Hội chứng màng não rõ và KHÔNG có chống chỉ định chọc dịch não tủy (không có dấu hiệu thần kinh khu trú, không hôn mê sâu Glasgow < 10, không phù gai thị/nguy cơ tụt kẹt não), thủ thuật quyết định đầu tiên để chẩn đoán xác định Viêm màng não là **A. Chọc dịch não tủy** (kết hợp lấy máu cấy trước khi tiêm kháng sinh).\n- NGƯỢC LẠI, nếu trong đề gốc câu chữ '(có đủ cả)' có nghĩa là bệnh nhân có đầy đủ cả **hội chứng màng não + hội chứng tăng áp lực nội sọ nặng / rối loạn ý thức / dấu thần kinh khu trú**: khi đó chưa được chọc dịch não tủy ngay vì nguy cơ tụt kẹt hạnh nhân tiểu não, mà phải **C. Chụp CLVT/MRI sọ não** (và **B. Cấy máu** + dùng kháng sinh/chống phù não sớm) trước khi chọc dịch não tủy! Ta trình bày rõ cả 2 tình huống này để đảm bảo độ chính xác tuyệt đối.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4841,7 +4841,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r41",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Câu 1 — Xác định đường vào (Đáp án A: Tiêu hóa)**:\n- Bệnh nhân khởi phát cấp tính từ đầu với **sốt cao 3 ngày kèm đi ngoài phân lỏng nước 5–6 lần/ngày** -> Triệu chứng tiêu hóa là triệu chứng khởi đầu tiên phát, chỉ điểm ổ nhiễm khuẩn nguyên phát nằm ở **đường tiêu hóa** (vi khuẩn Gram âm họ đường ruột như *E. coli*, *Klebsiella pneumoniae*, *Salmonella* không thương hàn xuyên qua hàng rào niêm mạc ruột bị viêm vào máu gây nhiễm khuẩn huyết).\n- Các biểu hiện 'nghe phổi có ít rale ẩm đáy phổi, gan to 2cm, hoàng đản nhẹ' xuất hiện sau là biểu hiện tổn thương cơ quan thứ phát trong bệnh cảnh Nhiễm khuẩn huyết (tổn thương phổi thứ phát / sung huyết phổi và viêm gan nhiễm trùng - nhiễm độc thứ phát do nội độc tố LPS của vi khuẩn Gram âm làm ứ mật trong gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Hô hấp): Sai vì bệnh nhân khởi phát bằng sốt và tiêu chảy cấp 5–6 lần/ngày chứ không khởi phát bằng ho, khạc đờm mủ hay đau ngực; ít rale ẩm ở đáy phổi là tổn thương thứ phát. Đường vào hô hấp đúng khi khởi phát bằng triệu chứng viêm phổi/viêm phế quản cấp.\n- C sai (Đường mật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Xác định đường vào (Đáp án A: Tiêu hóa)**:\n- Bệnh nhân khởi phát cấp tính từ đầu với **sốt cao 3 ngày kèm đi ngoài phân lỏng nước 5–6 lần/ngày** -> Triệu chứng tiêu hóa là triệu chứng khởi đầu tiên phát, chỉ điểm ổ nhiễm khuẩn nguyên phát nằm ở **đường tiêu hóa** (vi khuẩn Gram âm họ đường ruột như *E. coli*, *Klebsiella pneumoniae*, *Salmonella* không thương hàn xuyên qua hàng rào niêm mạc ruột bị viêm vào máu gây nhiễm khuẩn huyết).\n- Các biểu hiện 'nghe phổi có ít rale ẩm đáy phổi, gan to 2cm, hoàng đản nhẹ' xuất hiện sau là biểu hiện tổn thương cơ quan thứ phát trong bệnh cảnh Nhiễm khuẩn huyết (tổn thương phổi thứ phát / sung huyết phổi và viêm gan nhiễm trùng - nhiễm độc thứ phát do nội độc tố LPS của vi khuẩn Gram âm làm ứ mật trong gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Hô hấp): Sai vì bệnh nhân khởi phát bằng sốt và tiêu chảy cấp 5–6 lần/ngày chứ không khởi phát bằng ho, khạc đờm mủ hay đau ngực; ít rale ẩm ở đáy phổi là tổn thương thứ phát. Đường vào hô hấp đúng khi khởi phát bằng triệu chứng viêm phổi/viêm phế quản cấp.\n- C sai (Đường mật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Tiêu hoá)."
     },
     {
       "id": "q_256",
@@ -4862,7 +4862,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r41",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Câu 2 — Xử trí khi tiểu cầu giảm và xuất hiện khó thở (Đáp án B: Làm lại CTM, CRP, XQ phổi...)**:\n- Khi bệnh nhân đang điều trị Ceftriaxone 2g/ngày mà xuất hiện **tiểu cầu giảm** (dấu hiệu gợi ý rối loạn đông máu nội mạch rải rác - DIC hoặc tiến triển nặng của Sepsis theo thang điểm SOFA) và **khó thở** (gợi ý biến chứng viêm phổi thứ phát tiến triển hoặc Hội chứng suy hô hấp cấp tiến triển - ARDS / sốc nhiễm khuẩn):\n- Cần khẩn trương đánh giá lại toàn diện các chỉ số cận lâm sàng (**Công thức máu, marker viêm CRP/Procalcitonin, đông máu cơ bản, chức năng gan thận, khí máu động mạch và chụp X-quang ngực**) để xác định biến chứng suy tạng/DIC/viêm phổi nặng và nâng bậc kháng sinh phù hợp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chỉ tăng Ceftriaxone lên 4g): Sai vì chưa đánh giá lại tình trạng suy tạng/biến chứng phổi và nếu do trực khuẩn Gram âm sinh ESBL (rất hay gặp ở bệnh nhân ĐTĐ) thì tăng liều Ceftriaxone vẫn bị thủy phân, cần phải đánh giá lại để đổi sang nhóm Carbapenem (Meropenem/Imipenem).\n- C sai (Xét nghiệm AFB,.. xét điều trị lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng Nhiễm khuẩn huyết (Sepsis) trên cơ địa Đái tháo đường:\n**Xử trí khi tiểu cầu giảm và xuất hiện khó thở (Đáp án B: Làm lại CTM, CRP, XQ phổi...)**:\n- Khi bệnh nhân đang điều trị Ceftriaxone 2g/ngày mà xuất hiện **tiểu cầu giảm** (dấu hiệu gợi ý rối loạn đông máu nội mạch rải rác - DIC hoặc tiến triển nặng của Sepsis theo thang điểm SOFA) và **khó thở** (gợi ý biến chứng viêm phổi thứ phát tiến triển hoặc Hội chứng suy hô hấp cấp tiến triển - ARDS / sốc nhiễm khuẩn):\n- Cần khẩn trương đánh giá lại toàn diện các chỉ số cận lâm sàng (**Công thức máu, marker viêm CRP/Procalcitonin, đông máu cơ bản, chức năng gan thận, khí máu động mạch và chụp X-quang ngực**) để xác định biến chứng suy tạng/DIC/viêm phổi nặng và nâng bậc kháng sinh phù hợp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chỉ tăng Ceftriaxone lên 4g): Sai vì chưa đánh giá lại tình trạng suy tạng/biến chứng phổi và nếu do trực khuẩn Gram âm sinh ESBL (rất hay gặp ở bệnh nhân ĐTĐ) thì tăng liều Ceftriaxone vẫn bị thủy phân, cần phải đánh giá lại để đổi sang nhóm Carbapenem (Meropenem/Imipenem).\n- C sai (Xét nghiệm AFB,.. xét điều trị lao): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi).\n- D sai (Đường tiết niệu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Làm lại CTM, CRP, XQ phổi)."
     },
     {
       "id": "q_257",
@@ -4878,7 +4878,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. tràn khí dưới da cổ"
       ],
       "correct_idx": 0,
-      "ans": "A. Hoại tử ngọn chi (do huyết khối tắc mạch nhiễm trùng / DIC trong nhiễm khuẩn huyết tụ cầu vàng)",
+      "ans": "A. Hoại tử ngọn chi",
       "hint": "Gợi ý (Nhiễm khuẩn huyết): Đối chiếu chuẩn kiến thức Nhiễm khuẩn huyết ĐHYHN. Đáp án chuẩn: A. Hoại tử ngọn chi (do huyết khối tắc mạch nhiễm trùng / DIC trong nhiễm khuẩn huyết tụ cầu vàng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích bệnh cảnh và biến chứng của Nhiễm khuẩn huyết do Tụ cầu vàng (*Staphylococcus aureus*) trên nền Đái tháo đường:\n1. **Đường vào và cơ chế bệnh sinh**:\n- Bệnh nhân đái tháo đường có chích nặn mụn mủ ở vùng cổ (thao tác thô bạo làm phá vỡ hàng rào khu trú của ổ mủ ngoài da), tạo điều kiện cho *Staphylococcus aureus* xâm nhập ồ ạt vào máu gây Nhiễm khuẩn huyết.\n- Tụ cầu vàng tiết ra enzyme **Coagulase** (làm đông huyết tương bằng cách hoạt hóa prothrombin thành staphylothrombin chuyển fibrinogen thành fibrin) và các ngoại độc tố (Alpha-toxin, Panton-Valentine leukocidin - PVL), gây hình thành các **cục huyết khối nhiễm trùng (septic thrombi / septic emboli)**, viêm nội tâm mạc nhiễm khuẩn và kích hoạt đông máu nội mạch rải rác (DIC).\n2. **Nguy cơ biến chứng**:\n- Trên bệnh nhân ĐTĐ lâu năm vốn đã có bệnh lý mạch máu ngoại vi (xơ vữa động mạch nhỏ và lớn), sự kết hợp của các cục **tắc mạch nhiễm trùng (septic emboli)** từ ổ viêm nội tâm mạc/huyết khối tĩnh mạch, tình trạng **DIC** và dùng thuốc vận mạch khi sốc nhiễm khuẩn sẽ dẫn đến thiếu máu cục bộ cấp tính và gây **Hoại tử ngọn chi (A)** (hoại tử khô/ướt các đầu ngón tay, ngón chân).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ban xuất huyết hoại tử): Trong nhiễm khuẩn huyết tụ cầu vàng thường gặp là các **mụn mủ dưới da** hoặc ổ áp xe di bệnh ở da - cơ, còn thuật ngữ 'Ban xuất huyết hoại tử' (Purpura fulminans - ban xuất huyết hình bản đồ/hình sao hoại tử trung tâm lan nhanh) là dấu hiệu kinh điển đặc trưng nhất của **Nhiễm khuẩn huyết tối cấp do Não mô cầu (Neisseria meningitidis)** hoặc liên cầu lợn (*Streptococcus suis*).\n- Phương án C (Hội chứng ure máu cao): Là hội chứng của suy thận mạn giai đoạn cuối (hoặc hội chứng huyết tán ure máu cao - HUS đặc trưng cho nhiễm *E. coli* O157:H7 sinh độc tố Shiga và *Shigella dysenteriae* type 1).\n- Phương án D (Tràn khí dưới da cổ): Chỉ gặp khi có vỡ khí quản/thực quản hoặc viêm mô tế bào hoại tử sinh hơi do vi khuẩn kỵ khí (*Clostridium perfringens*).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là A (Hoại tử ngọn chi) — đồng thời giải thích rõ cơ chế tắc mạch nhiễm trùng / DIC gây hoại tử ngọn chi và phân biệt với ban xuất huyết hoại tử hình sao trong nhiễm khuẩn huyết do não mô cầu.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4898,7 +4898,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Phế cầu khuẩn (Streptococcus pneumoniae)"
       ],
       "correct_idx": 0,
-      "ans": "A. Whitmore (Melioidosis do trực khuẩn Gram âm Burkholderia pseudomallei)",
+      "ans": "A. Whitmore",
       "hint": "Gợi ý (Nhiễm khuẩn huyết): Đối chiếu chuẩn kiến thức Nhiễm khuẩn huyết ĐHYHN. Đáp án chuẩn: A. Whitmore (Melioidosis do trực khuẩn Gram âm Burkholderia pseudomallei).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích các dữ kiện vàng giúp chẩn đoán xác định hướng tới bệnh **Whitmore (Melioidosis)** do vi khuẩn *Burkholderia pseudomallei*:\n1. **Yếu tố dịch tễ đặc trưng**: Bệnh nhân làm nghề nông (tiếp xúc trực tiếp bùn đất, nước ruộng qua da trầy xước ở chân) tại **Hà Tĩnh** — các tỉnh Bắc Trung Bộ (Nghệ An, Hà Tĩnh, Quảng Bình) là vùng dịch tễ lưu hành rất cao của vi khuẩn *B. pseudomallei* tại Việt Nam.\n2. **Bệnh cảnh lâm sàng điển hình**: Nhiễm khuẩn huyết kèm theo **đa ổ áp xe** ở nhiều cơ quan (áp xe cơ/dưới da vùng cẳng chân lan lên áp xe đùi) và **viêm phổi hoại tử / rale ẩm 2 phổi** (phổi là cơ quan bị tổn thương phổ biến nhất trong bệnh Whitmore, kèm áp xe gan, lách, tuyến tiền liệt, mô mềm).\n3. **Dữ kiện quyết định về đáp ứng kháng sinh**: Bệnh nhân được điều trị bằng **Vancomycin 5 ngày nhưng thất bại hoàn toàn** (xuất hiện thêm áp xe mới và tổn thương phổi). Lý do: Vancomycin là kháng sinh nhóm Glycopeptide CHỈ có tác dụng trên vi khuẩn Gram dương (như tụ cầu vàng MRSA), hoàn toàn VÔ HIỆU đối với *Burkholderia pseudomallei* (là trực khuẩn Gram âm hiếu khí, đề kháng tự nhiên với Vancomycin, Penicillin, Cephalosporin thế hệ 1–2, Aminoglycoside và Polymyxin). Điều trị đặc hiệu giai đoạn tấn công của Whitmore bắt buộc phải dùng **Ceftazidime** hoặc **Meropenem / Imipenem** tĩnh mạch ít nhất 2–4 tuần, sau đó duy trì bằng **Cotrimoxazol (TMP-SMX)** uống 3–6 tháng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Tụ cầu vàng - Staphylococcus aureus): Sai vì mặc dù tụ cầu vàng cũng gây nhiễm khuẩn huyết kèm đa ổ áp xe cơ và phổi (nên ban đầu bác sĩ tuyến trước đã nhầm với tụ cầu vàng và cho dùng Vancomycin), nhưng nếu căn nguyên là Tụ cầu vàng (kể cả chủng kháng Methicillin - MRSA) thì đã phải đáp ứng với Vancomycin sau 5 ngày điều trị.\n- Phương án C (Liên cầu khuẩn) và D (Phế cầu khuẩn): Sai vì đây đều là các cầu khuẩn Gram dương nhạy cảm rất mạnh với Vancomycin; nếu do các căn nguyên này thì điều trị Vancomycin 5 ngày sẽ không diễn biến nặng thêm với đa ổ áp xe cơ sâu như trên.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và thiếu phương án C, D ('Bệnh nhân nam làm nông ở Hà Tĩnh, 10 ngày trc xuất hiện sốt sau đó xuất hiện áp xe vùng cẳng chân -> điều trị vancomycin 5 ngày xuất hiện thêm áp xe đùi và ral ẩm 2 phổi -> theo dõi nkh. Căn nguyên nào nghĩ đến: A. Whitmore B. Tụ cầu vàng C. …..').\nĐÃ SỬA: Phục dựng đầy đủ 4 phương án chuẩn đề thi S3.10 ĐHYHN:\n'Bệnh nhân nam làm ruộng ở Hà Tĩnh, 10 ngày trước xuất hiện sốt cao, sau đó sưng tấy áp xe vùng cẳng chân. Bệnh nhân được điều trị bằng Vancomycin 5 ngày nhưng không đỡ, xuất hiện thêm ổ áp xe vùng đùi và nghe phổi có rale ẩm 2 bên, theo dõi nhiễm khuẩn huyết. Căn nguyên vi sinh nào cần nghĩ đến hàng đầu?\nA. Bệnh Whitmore (Burkholderia pseudomallei)\nB. Tụ cầu vàng (Staphylococcus aureus)\nC. Liên cầu khuẩn nhóm A (Streptococcus pyogenes)\nD. Phế cầu khuẩn (Streptococcus pneumoniae)'.\nBổ sung đáp án chuẩn là **A. Whitmore (Burkholderia pseudomallei)**.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -4923,7 +4923,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Giải thích Câu 1 — Chỉ định nhập viện và bù dịch (Đáp án B: Nhập viện, uống Oresol, theo dõi)**:\n- Bệnh nhân được chẩn đoán **Sốt xuất huyết Dengue không có dấu hiệu cảnh báo (ngày thứ 6)**, huyết động ổn định (M 110, HA 140/90 mmHg).\n- Thông thường, SXH Dengue không có DHCB được điều trị ngoại trú và bù dịch đường uống. TUY NHIÊN, bệnh nhân này có **nhiều yếu tố cơ địa nguy cơ cao**: Tuổi cao (60 tuổi), Béo phì độ III (nặng 94kg, cao 160cm, BMI = 36,7 – 40 kg/m²), có bệnh lý nền mạn tính là Đái tháo đường, kèm Hct 51% và Tiểu cầu 80 G/L.\n- Theo Hướng dẫn của Bộ Y tế: Người bệnh SXH Dengue không có DHCB nhưng thuộc nhóm cơ địa đặc biệt (phụ nữ có thai, trẻ nhũ nhi, **người béo phì**, **người cao tuổi ≥ 60 tuổi**, **người có bệnh mạn tính kèm theo như đái tháo đường**, bệnh tim, gan, thận...) cần được **nhập viện để theo dõi sát** và **bù dịch sớm bằng đường uống (Oresol, nước trái cây, nước cháo loãng)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhập viện, truyền dịch theo dõi): Sai vì bệnh nhân được chẩn đoán SXH Dengue KHÔNG có dấu hiệu cảnh báo, vẫn uống được và không nôn nhiều. Truyền dịch tĩnh mạch chỉ chỉ định khi có Dấu hiệu cảnh báo (không uống được, nôn nhiều, lừ đừ, đau gan, Hct tăng cao nhanh) hoặc Sốc SXH Dengue.\n- C sai (Kê thuốc về nhà, tái khám): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi).\n- D sai (Nhập viện và theo dõi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Chỉ định nhập viện và bù dịch (Đáp án B: Nhập viện, uống Oresol, theo dõi)**:\n- Bệnh nhân được chẩn đoán **Sốt xuất huyết Dengue không có dấu hiệu cảnh báo (ngày thứ 6)**, huyết động ổn định (M 110, HA 140/90 mmHg).\n- Thông thường, SXH Dengue không có DHCB được điều trị ngoại trú và bù dịch đường uống. TUY NHIÊN, bệnh nhân này có **nhiều yếu tố cơ địa nguy cơ cao**: Tuổi cao (60 tuổi), Béo phì độ III (nặng 94kg, cao 160cm, BMI = 36,7 – 40 kg/m²), có bệnh lý nền mạn tính là Đái tháo đường, kèm Hct 51% và Tiểu cầu 80 G/L.\n- Theo Hướng dẫn của Bộ Y tế: Người bệnh SXH Dengue không có DHCB nhưng thuộc nhóm cơ địa đặc biệt (phụ nữ có thai, trẻ nhũ nhi, **người béo phì**, **người cao tuổi ≥ 60 tuổi**, **người có bệnh mạn tính kèm theo như đái tháo đường**, bệnh tim, gan, thận...) cần được **nhập viện để theo dõi sát** và **bù dịch sớm bằng đường uống (Oresol, nước trái cây, nước cháo loãng)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhập viện, truyền dịch theo dõi): Sai vì bệnh nhân được chẩn đoán SXH Dengue KHÔNG có dấu hiệu cảnh báo, vẫn uống được và không nôn nhiều. Truyền dịch tĩnh mạch chỉ chỉ định khi có Dấu hiệu cảnh báo (không uống được, nôn nhiều, lừ đừ, đau gan, Hct tăng cao nhanh) hoặc Sốc SXH Dengue.\n- C sai (Kê thuốc về nhà, tái khám): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi).\n- D sai (Nhập viện và theo dõi): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nhập viện, uống Oresol, theo dõi)."
     },
     {
       "id": "q_260",
@@ -4944,7 +4944,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r44",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Giải thích Câu 2 — Liều hạ sốt Paracetamol tối đa (Đáp án D: 60 mg/kg/24h)**:\n- Trong nguyên văn Hướng dẫn Chẩn đoán, Điều trị SXH Dengue của Bộ Y tế quy định rõ: Thuốc hạ sốt chỉ được dùng **Paracetamol đơn chất**, liều dùng từ **10 – 15 mg/kg cân nặng/lần**, cách nhau mỗi 4–6 giờ khi sốt ≥ 38,5°C, và **\"Tổng liều paracetamol không quá 60 mg/kg cân nặng/24 giờ\"**.\n- Lưu ý thực hành lâm sàng trên người lớn béo phì (94 kg): Mọi tính toán thuốc và dịch truyền ở bệnh nhân béo phì phải dựa trên **cân nặng hiệu chỉnh (Adjusted/Ideal Body Weight)** chứ không nhân trực tiếp với 94 kg, và tổng liều Paracetamol ở người lớn không bao giờ vượt quá 4 g/24 giờ (hoặc 3 g/24 giờ nếu có tổn thương gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (15 mg/kg/24h): Sai vì 10–15 mg/kg là liều cho **1 lần uống** (mỗi 4–6 giờ), không phải tổng liều tối đa trong 24 giờ.\n- B sai (30mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h).\n- C sai (45mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích xử trí theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT năm 2019 và QĐ 2760/QĐ-BYT năm 2023):\n**Liều hạ sốt Paracetamol tối đa (Đáp án D: 60 mg/kg/24h)**:\n- Trong nguyên văn Hướng dẫn Chẩn đoán, Điều trị SXH Dengue của Bộ Y tế quy định rõ: Thuốc hạ sốt chỉ được dùng **Paracetamol đơn chất**, liều dùng từ **10 – 15 mg/kg cân nặng/lần**, cách nhau mỗi 4–6 giờ khi sốt ≥ 38,5°C, và **\"Tổng liều paracetamol không quá 60 mg/kg cân nặng/24 giờ\"**.\n- Lưu ý thực hành lâm sàng trên người lớn béo phì (94 kg): Mọi tính toán thuốc và dịch truyền ở bệnh nhân béo phì phải dựa trên **cân nặng hiệu chỉnh (Adjusted/Ideal Body Weight)** chứ không nhân trực tiếp với 94 kg, và tổng liều Paracetamol ở người lớn không bao giờ vượt quá 4 g/24 giờ (hoặc 3 g/24 giờ nếu có tổn thương gan).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (15 mg/kg/24h): Sai vì 10–15 mg/kg là liều cho **1 lần uống** (mỗi 4–6 giờ), không phải tổng liều tối đa trong 24 giờ.\n- B sai (30mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h).\n- C sai (45mg/kg/24h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. 60mg/kg/24h)."
     },
     {
       "id": "q_261",
@@ -4967,7 +4967,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s310_k117_118_r46",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 1 — Chẩn đoán (C. SXH Dengue có sốc / B. SXH Dengue nặng)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6–7, vào viện có đầy đủ tiêu chuẩn của **Hội chứng Sốc SXH Dengue (Sốc còn bù / Sốc SXH Dengue)**:\n  + Mạch nhanh nhỏ: 100 lần/phút.\n  + Huyết áp tụt và kẹt: HA = 80/60 mmHg (Huyết áp tâm thu < 90 mmHg và hiệu압 ΔP = 80 - 60 = 20 mmHg ≤ 20 mmHg).\n  + Giảm tưới máu ngoại vi: Thân nhiệt hạ (36°C), da lạnh ẩm.\n- Đồng thời bệnh nhân có **Xuất huyết tiêu hóa cao** (đi ngoài phân đen bã cà phê 1 ngày trước). Theo bảng phân độ của Bộ Y tế, Sốc SXH Dengue và Xuất huyết nặng đều thuộc mức độ **SXH Dengue nặng (B)**; cụ thể thể lâm sàng quyết định phác đồ hồi sức dịch ngay lúc vào viện là **SXH Dengue có sốc (C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (SXH Dengue có dấu hiệu cảnh báo): Sai vì bệnh nhân đã rơi vào tình trạng Sốc (HA 80/60 mmHg, da lạnh ẩm) và xuất huyết tiêu hóa.\n- B sai (Sxh dengue nặng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sxh dengue có sốc).\n- D sai (Sxh dengue nhẹ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Sxh dengue có sốc)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Chẩn đoán (C. SXH Dengue có sốc / B. SXH Dengue nặng)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6–7, vào viện có đầy đủ tiêu chuẩn của **Hội chứng Sốc SXH Dengue (Sốc còn bù / Sốc SXH Dengue)**:\n  + Mạch nhanh nhỏ: 100 lần/phút.\n  + Huyết áp tụt và kẹt: HA = 80/60 mmHg (Huyết áp tâm thu < 90 mmHg và hiệu áp ΔP = 80 - 60 = 20 mmHg ≤ 20 mmHg).\n  + Giảm tưới máu ngoại vi: Thân nhiệt hạ (36°C), da lạnh ẩm.\n- Đồng thời bệnh nhân có **Xuất huyết tiêu hóa cao** (đi ngoài phân đen bã cà phê 1 ngày trước). Theo bảng phân độ của Bộ Y tế, Sốc SXH Dengue và Xuất huyết nặng đều thuộc mức độ **SXH Dengue nặng (B)**; cụ thể thể lâm sàng quyết định phác đồ hồi sức dịch ngay lúc vào viện là **SXH Dengue có sốc (C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (SXH Dengue có dấu hiệu cảnh báo): Sai vì bệnh nhân đã rơi vào tình trạng Sốc (HA 80/60 mmHg, da lạnh ẩm) và xuất huyết tiêu hóa.\n- B (SXH Dengue nặng): Tuy sốc và xuất huyết nặng nằm trong nhóm SXH Dengue nặng theo phân độ WHO/BYT, phương án C (SXH Dengue có sốc) đặc hiệu hơn và chỉ rõ trực tiếp thể bệnh quyết định phác đồ truyền dịch chống sốc ngay lúc vào viện.\n- D sai (SXH Dengue nhẹ): Hoàn toàn trái ngược vì bệnh nhân đã có sốc (HA 80/60 mmHg, da lạnh ẩm) và xuất huyết tiêu hóa cao (phân đen)."
     },
     {
       "id": "q_262",
@@ -4990,7 +4990,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s310_k117_118_r46",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 2 — Chỉ định tốc độ truyền dịch ban đầu (B. 15–20 ml/kg/giờ)**:\n- Đối với **Sốc SXH Dengue** (sốc còn bù, mạch nhanh nhỏ, HA tụt hoặc kẹt), phác đồ chống sốc ban đầu bắt buộc của Bộ Y tế là:\n  + Truyền ngay dung dịch tinh thể đẳng trương (**Ringer lactat** hoặc **NaCl 0,9%**) với tốc độ **15 – 20 ml/kg cân nặng/giờ** truyền trong **1 giờ đầu**.\n  + Sau 1 giờ đánh giá lại: Nếu cải thiện (mạch giảm, HA hết kẹt, chi ấm) thì giảm tốc độ xuống 10 ml/kg/h trong 1–2 giờ, rồi giảm dần 7,5 ml/kg/h -> 5 ml/kg/h -> 3 ml/kg/h.\n  + Đặc biệt, vì bệnh nhân có đi ngoài phân đen (xuất huyết tiêu hóa nặng), cần kiểm tra ngay Hct: nếu truyền dịch cao phân tử/tinh thể mà Hct giảm nhanh (ví dụ < 35%) mặc dù còn sốc thì phải chỉ định truyền máu (khối hồng cầu hoặc máu toàn phần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h): Đây là tốc độ giảm liều sau khi đã truyền 15–20 ml/kg/h trong 1 giờ đầu mà bệnh nhân cải thiện khỏi sốc, hoặc tốc độ truyền dung dịch cao phân tử (HES 200.000) khi không cải thiện sau giờ đầu.\n- C sai (6-7ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h).\n- D sai (3ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Chỉ định tốc độ truyền dịch ban đầu (B. 15–20 ml/kg/giờ)**:\n- Đối với **Sốc SXH Dengue** (sốc còn bù, mạch nhanh nhỏ, HA tụt hoặc kẹt), phác đồ chống sốc ban đầu bắt buộc của Bộ Y tế là:\n  + Truyền ngay dung dịch tinh thể đẳng trương (**Ringer lactat** hoặc **NaCl 0,9%**) với tốc độ **15 – 20 ml/kg cân nặng/giờ** truyền trong **1 giờ đầu**.\n  + Sau 1 giờ đánh giá lại: Nếu cải thiện (mạch giảm, HA hết kẹt, chi ấm) thì giảm tốc độ xuống 10 ml/kg/h trong 1–2 giờ, rồi giảm dần 7,5 ml/kg/h -> 5 ml/kg/h -> 3 ml/kg/h.\n  + Đặc biệt, vì bệnh nhân có đi ngoài phân đen (xuất huyết tiêu hóa nặng), cần kiểm tra ngay Hct: nếu truyền dịch cao phân tử/tinh thể mà Hct giảm nhanh (ví dụ < 35%) mặc dù còn sốc thì phải chỉ định truyền máu (khối hồng cầu hoặc máu toàn phần).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h): Đây là tốc độ giảm liều sau khi đã truyền 15–20 ml/kg/h trong 1 giờ đầu mà bệnh nhân cải thiện khỏi sốc, hoặc tốc độ truyền dung dịch cao phân tử (HES 200.000) khi không cải thiện sau giờ đầu.\n- C sai (6-7ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h).\n- D sai (3ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. 15-20ml/kg/h)."
     },
     {
       "id": "q_263",
@@ -5011,7 +5011,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r47",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 1 — Chẩn đoán mức độ bệnh (Đáp án A: SXH Dengue có dấu hiệu cảnh báo)**:\n- Bệnh nhân sống trong vùng dịch tễ SXH Dengue, sốt ngày thứ 4 (bắt đầu bước vào giai đoạn nguy hiểm từ ngày thứ 3 đến ngày thứ 7).\n- Bệnh nhân có các **Dấu hiệu cảnh báo (DHCB)** điển hình:\n  + **Nôn nhiều** (≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ).\n  + **Đau tức vùng gan / hạ sườn phải** (do thoát huyết tương vào bao Glisson làm căng bao gan).\n  + **Hct tăng cao (49%)** kèm **Tiểu cầu giảm (100 G/L)**.\n- Bệnh nhân chưa có dấu hiệu sốc, không suy tạng và không xuất huyết nặng -> Chẩn đoán xác định là **SXH Dengue có dấu hiệu cảnh báo (A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (SXH Dengue nặng) và C (SXH Dengue có sốc): Sai vì bệnh nhân chưa có dấu hiệu sốc (mạch, huyết áp ổn định), không xuất huyết nặng và không suy tạng nặng.\n- D sai (Sxh dengue nhẹ): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sxh dengue có dấu hiệu cảnh báo)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Người bệnh sống trong vùng dịch tễ sốt xuất huyết, đang ở **ngày thứ 4 của bệnh** (giai đoạn nguy hiểm) với các biểu hiện lâm sàng và cận lâm sàng đặc trưng của nhóm **SXH Dengue có dấu hiệu cảnh báo**:\n  + Nôn nhiều (≥ 3 lần/giờ hoặc ≥ 4 lần/6 giờ), không dung nạp đường uống.\n  + Đau bụng vùng hạ sườn phải (vùng gan).\n  + Cô đặc máu rõ (**Hct tăng 49%**) kèm **giảm tiểu cầu (100 G/L)**.\n- Huyết động còn ổn định (chưa tụt/kẹt huyết áp), không xuất huyết nặng và không suy tạng nặng nên xếp loại chính xác là **SXH Dengue có dấu hiệu cảnh báo**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (SXH Dengue nặng): Chỉ chẩn đoán khi có thoát huyết tương nặng gây sốc/suy hô hấp, xuất huyết nặng đe dọa tính mạng, hoặc suy tạng nặng (AST/ALT ≥ 1000 U/L, rối loạn ý thức, suy thận cấp, viêm cơ tim).\n- C sai (SXH Dengue có sốc): Loại trừ vì mạch và huyết áp chưa có biểu hiện sốc (hiệu áp chưa ≤ 20 mmHg, không vật vã lừ đừ hay chi lạnh ẩm).\n- D sai (SXH Dengue nhẹ): Phân độ không có dấu hiệu cảnh báo chỉ áp dụng khi bệnh nhân tỉnh táo, uống được nước, không nôn nhiều, không đau bụng vùng gan và chưa cô đặc máu."
     },
     {
       "id": "q_264",
@@ -5032,7 +5032,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r47",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT):\n**Giải thích Câu 2 — Chỉ định truyền dịch ban đầu (Đáp án A: Ringer lactat 6–7 ml/kg/giờ)**:\n- Theo phác đồ Bộ Y tế, bệnh nhân SXH Dengue có dấu hiệu cảnh báo kèm **nôn nhiều** (không uống được nước/Oresol) và **Hct tăng cao (49%)** có chỉ định truyền dịch tĩnh mạch ngay.\n- Dịch truyền lựa chọn ban đầu là dung dịch tinh thể đẳng trương (**Ringer lactat** hoặc **NaCl 0,9%**) với tốc độ khởi đầu chuẩn là **6 – 7 ml/kg cân nặng/giờ** trong **1 – 3 giờ**, sau đó nếu lâm sàng và Hct cải thiện thì giảm xuống 5 ml/kg/h trong 2–4 giờ, rồi 3 ml/kg/h trong 2–4 giờ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ringer lactat 5 ml/kg/h): Là tốc độ bước 2 sau khi đã truyền 6–7 ml/kg/h trong 1–3 giờ và bệnh nhân có đáp ứng tốt.\n- C sai (Dùng Oresol): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ringer lactat 6-7ml/kg/h).\n- D sai (Ringer lactat 10-15ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Ringer lactat 6-7ml/kg/h)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\n- Căn cứ Phác đồ Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT), bệnh nhân có nôn ói liên tục không thể bù dịch đường uống kèm Hct tăng cao (49%) bắt buộc phải **truyền tĩnh mạch dung dịch tinh thể đẳng trương** (**Ringer lactat** hoặc **NaCl 0,9%**).\n- Tốc độ truyền khởi đầu tiêu chuẩn cho nhóm có dấu hiệu cảnh báo là **6 – 7 ml/kg cân nặng/giờ trong 1 – 3 giờ đầu**, sau đó đánh giá lại sinh hiệu và Hct để hạ bậc dần xuống 5 ml/kg/giờ (2–4 giờ) rồi 3 ml/kg/giờ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B sai (Ringer lactat 5 ml/kg/h): Đây là tốc độ bước giảm liều tiếp theo sau khi đã truyền khởi đầu 6–7 ml/kg/h và thấy đáp ứng lâm sàng – Hct cải thiện.\n- C sai (Dùng Oresol): Bù dịch đường uống chỉ dành cho bệnh nhân SXH Dengue không có dấu hiệu cảnh báo hoặc còn uống được; bệnh nhân này nôn nhiều nên không thể hấp thu Oresol.\n- D sai (Ringer lactat 10–15 ml/kg/h): Tốc độ cao 10–15 ml/kg/h (hoặc 15–20 ml/kg/h) dành cho chống sốc ở bệnh nhân đã tụt/kẹt huyết áp; truyền quá nhanh khi chưa sốc dễ gây quá tải tuần hoàn và phù phổi cấp."
     },
     {
       "id": "q_265",
@@ -5048,7 +5048,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. PCR"
       ],
       "correct_idx": 1,
-      "ans": "B. IgM (Xét nghiệm kháng thể Dengue IgM bằng MAC-ELISA hoặc test nhanh)",
+      "ans": "B. IgM",
       "hint": "Gợi ý (SXH): Đối chiếu chuẩn kiến thức SXH ĐHYHN. Đáp án chuẩn: B. IgM (Xét nghiệm kháng thể Dengue IgM bằng MAC-ELISA hoặc test nhanh).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế (QĐ 3705/QĐ-BYT & QĐ 2760/QĐ-BYT), động học của virus và kháng thể trong SXH Dengue quyết định việc lựa chọn xét nghiệm theo ngày bệnh:\n1. **Trong 5 ngày đầu của bệnh (từ ngày 1 đến ngày 5)**: Đây là giai đoạn nhiễm virus huyết (viremia), nồng độ virus và kháng nguyên **NS1** trong máu rất cao -> Chỉ định xét nghiệm tìm kháng nguyên **Dengue NS1** hoặc **RT-PCR**.\n2. **Từ ngày thứ 5 của bệnh trở đi (Bệnh nhân này sốt ngày thứ 6)**: Tải lượng virus và kháng nguyên NS1 trong máu giảm nhanh và thường âm tính, trong khi đáp ứng miễn dịch dịch thể bắt đầu tạo ra kháng thể **IgM kháng virus Dengue** (xuất hiện từ ngày thứ 4–5, đạt đỉnh vào tuần thứ 2 và tồn tại khoảng 2–3 tháng).\nDo đó, ở bệnh nhân sốt ngày thứ 6, xét nghiệm chẩn đoán phù hợp nhất là tìm kháng thể **Dengue IgM (B)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Dengue NS1) và D (PCR): Sai ở ngày thứ 6 vì lúc này giai đoạn virus huyết đã kết thúc hoặc giảm rất thấp, làm độ nhạy của NS1 và RT-PCR giảm mạnh (dễ âm tính giả). Phương án A và D đúng khi bệnh nhân đến khám sớm trong **5 ngày đầu của sốt (ngày 1 – ngày 5)**.\n- Phương án C (IgG): Trong nhiễm Dengue tiên phát, IgG xuất hiện muộn (sau ngày thứ 7–10) và tồn tại suốt đời nên một mẫu IgG dương tính đơn độc ở ngày thứ 6 thường chỉ phản ánh tiền sử đã từng nhiễm Dengue (hoặc Flavivirus khác) trước đây. IgG chỉ có giá trị chẩn đoán cấp khi làm hiệu giá kháng thể IgG ở 2 mẫu huyết thanh kép cách nhau 1–2 tuần thấy tăng gấp ≥ 4 lần, hoặc dùng tỷ số IgM/IgG để phân biệt nhiễm tiên phát và thứ phát.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 2):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là B (IgM).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5073,7 +5073,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r49",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Giải thích Câu 1 — Chẩn đoán (Đáp án A: SXH Dengue có dấu hiệu cảnh báo)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6, huyết động hiện tại CHƯA vào sốc (Mạch 90 lần/phút, Huyết áp 100/70 mmHg, hiệu áp ΔP = 30 mmHg > 20 mmHg).\n- Tuy nhiên, bệnh nhân có hàng loạt **Dấu hiệu cảnh báo (DHCB)** rất rõ rệt:\n  + Đau âm ỉ vùng gan.\n  + Tiểu ít.\n  + Men gan AST, ALT tăng (nhưng chưa ≥ 1000 U/L).\n  + Cô đặc máu với **Hct tăng cao (51%)** kèm theo **Tiểu cầu giảm nhanh và sâu (30 G/L)**.\n-> Vì vậy chẩn đoán chính xác là **SXH Dengue có dấu hiệu cảnh báo (A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Dengue nặng): Chỉ đúng khi có 1 trong 3 tiêu chuẩn: (1) Sốc SXH Dengue; (2) Xuất huyết nặng; (3) Suy tạng nặng (ví dụ AST hoặc ALT ≥ 1000 U/L, suy thận cấp, rối loạn ý thức/viêm não, viêm cơ tim).\n- C sai (Dengue có sốc): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. SXH Dengue có DHCB).\n- D sai (Dengue): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. SXH Dengue có DHCB)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Chẩn đoán (Đáp án A: SXH Dengue có dấu hiệu cảnh báo)**:\n- Bệnh nhân nam 23 tuổi, mắc SXH Dengue ngày thứ 6, huyết động hiện tại CHƯA vào sốc (Mạch 90 lần/phút, Huyết áp 100/70 mmHg, hiệu áp ΔP = 30 mmHg > 20 mmHg).\n- Tuy nhiên, bệnh nhân có hàng loạt **Dấu hiệu cảnh báo (DHCB)** rất rõ rệt:\n  + Đau âm ỉ vùng gan.\n  + Tiểu ít.\n  + Men gan AST, ALT tăng (nhưng chưa ≥ 1000 U/L).\n  + Cô đặc máu với **Hct tăng cao (51%)** kèm theo **Tiểu cầu giảm nhanh và sâu (30 G/L)**.\n-> Vì vậy chẩn đoán chính xác là **SXH Dengue có dấu hiệu cảnh báo (A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Dengue nặng): Chỉ đúng khi có 1 trong 3 tiêu chuẩn: (1) Sốc SXH Dengue; (2) Xuất huyết nặng; (3) Suy tạng nặng (ví dụ AST hoặc ALT ≥ 1000 U/L, suy thận cấp, rối loạn ý thức/viêm não, viêm cơ tim).\n- C sai (Dengue có sốc): Bệnh nhân chưa có dấu hiệu sốc vì mạch 90 lần/phút và huyết áp 100/70 mmHg (hiệu áp 30 mmHg > 20 mmHg).\n- D sai (Dengue không có DHCB): Bệnh nhân đã có rõ đau vùng gan, tiểu ít, tăng men gan, Hct 51% và tiểu cầu 30 G/L."
     },
     {
       "id": "q_267",
@@ -5094,7 +5094,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r49",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Giải thích Câu 2 — Tốc độ truyền dịch ban đầu (Đáp án C: 6–7 ml/kg/giờ)**:\n- Bệnh nhân SXH Dengue có DHCB (tiểu ít, đau vùng gan, Hct tăng cao 51%) được chỉ định truyền dịch tinh thể đẳng trương (Ringer lactat hoặc NaCl 0,9%) với tốc độ khởi đầu là **6 – 7 ml/kg cân nặng/giờ** trong 1–3 giờ đầu, sau đó đánh giá lại lâm sàng, lượng nước tiểu và Hct để giảm dần tốc độ (5 ml/kg/h -> 3 ml/kg/h).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h) và B (15–20 ml/kg/h): Sai vì đây là tốc độ truyền dịch chống sốc dành cho bệnh nhân đã có **Sốc SXH Dengue**.\n- D sai (3-4ml/kg/h): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. 6-7ml/kg/h)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng theo Hướng dẫn Chẩn đoán, Điều trị Sốt xuất huyết Dengue của Bộ Y tế:\n**Tốc độ truyền dịch ban đầu (Đáp án C: 6–7 ml/kg/giờ)**:\n- Bệnh nhân SXH Dengue có DHCB (tiểu ít, đau vùng gan, Hct tăng cao 51%) được chỉ định truyền dịch tinh thể đẳng trương (Ringer lactat hoặc NaCl 0,9%) với tốc độ khởi đầu là **6 – 7 ml/kg cân nặng/giờ** trong 1–3 giờ đầu, sau đó đánh giá lại lâm sàng, lượng nước tiểu và Hct để giảm dần tốc độ (5 ml/kg/h -> 3 ml/kg/h).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (10–15 ml/kg/h) và B (15–20 ml/kg/h): Sai vì đây là tốc độ truyền dịch chống sốc dành cho bệnh nhân đã có **Sốc SXH Dengue**.\n- D sai (3–4 ml/kg/h): Quá chậm so với tốc độ khởi đầu 6–7 ml/kg/h ở bệnh nhân đang cô đặc máu (Hct 51%) và tiểu ít; tốc độ 3 ml/kg/h chỉ dùng ở bước giảm liều sau khi đã ổn định."
     },
     {
       "id": "q_268",
@@ -5110,7 +5110,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Giải trình tự gen"
       ],
       "correct_idx": 1,
-      "ans": "B. RT-PCR (Phản ứng chuỗi polymerase sao chép ngược thời gian thực)",
+      "ans": "B. RT-PCR",
       "hint": "Gợi ý (Cúm): Đối chiếu chuẩn kiến thức Cúm ĐHYHN. Đáp án chuẩn: B. RT-PCR (Phản ứng chuỗi polymerase sao chép ngược thời gian thực).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn giám sát Cúm của Tổ chức Y tế Thế giới (WHO) và Bộ Y tế Việt Nam:\n- Virus cúm (Influenza virus A, B, C) là virus ARN thuộc họ Orthomyxoviridae.\n- Kỹ thuật **Real-time RT-PCR** từ bệnh phẩm dịch tỵ hầu / dịch ngoáy họng là **tiêu chuẩn vàng** được các nhà dịch tễ học và hệ thống giám sát cúm trọng điểm quốc gia (Sentinel surveillance) sử dụng để xác định và đo lường dịch cúm vì:\n  1. Độ nhạy và độ đặc hiệu rất cao (> 95–99%), vượt trội hoàn toàn so với test nhanh kháng nguyên.\n  2. Cho phép định danh chính xác **týp (Cúm A, Cúm B)** và **phân týp (Subtype)** dựa trên kháng nguyên Hemagglutinin (H) và Neuraminidase (N) như A/H1N1pdm09, A/H3N2, hay các chủng cúm gia cầm độc lực cao lây sang người như A/H5N1, A/H7N9.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Test nhanh) và C (Xét nghiệm kháng nguyên): Sai trong giám sát dịch tễ học chuẩn xác vì test nhanh tìm kháng nguyên cúm có độ nhạy thấp (chỉ khoảng 50–70%, tỷ lệ âm tính giả cao) và không phân biệt được các phân týp cúm A (như H1N1 hay H3N2). Phương án A và C chỉ đúng khi dùng để sàng lọc nhanh tại phòng khám lâm sàng.\n- Phương án D (Giải trình tự gen - Next-Generation Sequencing / Sanger): Không dùng để đo lường quy mô số ca mắc trong dịch vì chi phí cao và thời gian lâu; Giải trình tự gen chỉ đúng khi dùng trên một số mẫu đại diện để theo dõi **sự biến đổi kháng nguyên (Antigenic drift / Antigenic shift)**, phát hiện đột biến kháng thuốc Oseltamivir (như đột biến H275Y) và lựa chọn chủng virus để sản xuất vắc xin cúm mùa hàng năm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 2):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là B (RT-PCR).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5130,7 +5130,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Sốt Dengue"
       ],
       "correct_idx": 0,
-      "ans": "A. Covid-19",
+      "ans": "A. Covid",
       "hint": "Gợi ý (Cúm): Đối chiếu chuẩn kiến thức Cúm ĐHYHN. Đáp án chuẩn: A. Covid-19.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chẩn đoán phân biệt hội chứng cúm ở trẻ 5 tuổi:\n- Bệnh nhi 5 tuổi có biểu hiện sốt cao 38–39°C trong 3 ngày kèm viêm long đường hô hấp trên (ho, sổ mũi) -> Đây là bệnh cảnh **Hội chứng cúm (Influenza-Like Illness - ILI)** cấp tính.\n- Trong bối cảnh dịch tễ hiện nay, tác nhân hàng đầu có bệnh cảnh lâm sàng, đường lây truyền và thời gian ủ bệnh hoàn toàn trùng lấp với Cúm A cần phải chẩn đoán phân biệt (hoặc phát hiện đồng nhiễm Cúm A + SARS-CoV-2, hay kiểm tra khi test nhanh cúm có thể dương tính giả) là **COVID-19 (do virus SARS-CoV-2 - Phương án A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm mũi dị ứng): Sai vì viêm mũi dị ứng chỉ có hắt hơi, ngứa mũi, chảy nước mũi trong, ngạt mũi mà **KHÔNG có sốt cao 38–39°C**.\n- Phương án C (Viêm phổi): Viêm phổi là **biến chứng** của cúm A ở trẻ nhỏ (cần theo dõi dấu hiệu thở nhanh rút lõm lồng ngực, rale ẩm nhỏ hạt ở phổi) chứ không phải là căn nguyên chẩn đoán phân biệt ngang hàng với hội chứng viêm long hô hấp trên đơn thuần.\n- Phương án D (Sốt Dengue): Sai vì Sốt xuất huyết Dengue điển hình có sốt cao đột ngột, đau đầu, đau mỏi cơ - hố mắt, xung huyết da/xuất huyết nhưng **không có triệu chứng viêm long đường hô hấp trên (ho, sổ mũi)** nổi bật như trong Cúm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D rõ ràng. KHÔNG CẦN SỬA câu hỏi. ĐÁP ÁN VẪN GIỮ NGUYÊN là A (Covid-19).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5150,7 +5150,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Kháng thể"
       ],
       "correct_idx": 2,
-      "ans": "C. Kháng nguyên, PCR (Test nhanh kháng nguyên SARS-CoV-2 và Real-time RT-PCR)",
+      "ans": "C. Kháng nguyên, PCR",
       "hint": "Gợi ý (Covid): Đối chiếu chuẩn kiến thức Covid ĐHYHN. Đáp án chuẩn: C. Kháng nguyên, PCR (Test nhanh kháng nguyên SARS-CoV-2 và Real-time RT-PCR).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022), tiêu chuẩn cận lâm sàng để chẩn đoán xác định ca bệnh COVID-19 bao gồm 1 trong 2 loại xét nghiệm phát hiện trực tiếp virus SARS-CoV-2 từ bệnh phẩm đường hô hấp (dịch tỵ hầu, dịch họng):\n1. **Xét nghiệm sinh học phân tử phát hiện ARN của SARS-CoV-2 (Real-time RT-PCR)**: Là tiêu chuẩn vàng có độ nhạy và độ đặc hiệu cao nhất.\n2. **Xét nghiệm nhanh phát hiện kháng nguyên (Ag-RDT) của SARS-CoV-2**: Được Bộ Y tế công nhận để chẩn đoán xác định COVID-19 trong giai đoạn cấp tính (đặc biệt trong 5–7 ngày đầu khởi phát triệu chứng khi tải lượng virus cao) hoặc khi có yếu tố dịch tễ/triệu chứng lâm sàng phù hợp.\nDo đó, bộ đôi cận lâm sàng dùng để chẩn đoán xác định COVID-19 là **Kháng nguyên và PCR (Phương án C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Kháng thể, kháng nguyên), B (Kháng thể, PCR), D (Kháng thể): Đều sai vì có chứa xét nghiệm **Kháng thể (Anti-SARS-CoV-2 IgM/IgG)**.\n- Khi nào xét nghiệm Kháng thể được sử dụng: Theo Bộ Y tế và WHO, xét nghiệm kháng thể KHÔNG dùng để chẩn đoán xác định người bệnh đang nhiễm SARS-CoV-2 cấp tính (vì kháng thể xuất hiện muộn sau 1–2 tuần và dương tính ở cả người đã tiêm vắc xin COVID-19 hoặc đã khỏi bệnh từ trước). Xét nghiệm kháng thể chỉ đúng khi dùng trong **điều tra dịch tễ học đánh giá tỷ lệ miễn dịch cộng đồng (seroprevalence)** hoặc hỗ trợ chẩn đoán **Hội chứng viêm đa hệ thống ở trẻ em (MIS-C)** hậu COVID-19.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Hiệu đính câu chữ rõ hơn: 'Xét nghiệm cận lâm sàng nào sau đây được dùng để chẩn đoán xác định nhiễm SARS-CoV-2 (COVID-19) cấp tính theo Hướng dẫn của Bộ Y tế?'. ĐÁP ÁN VẪN GIỮ NGUYÊN là C (Kháng nguyên, PCR).",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5170,12 +5170,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Thở oxy gọng"
       ],
       "correct_idx": 1,
-      "ans": "B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Corticoid)",
+      "ans": "B. Corticoid",
       "hint": "Gợi ý (Covid): Đối chiếu chuẩn kiến thức Covid ĐHYHN. Đáp án chuẩn: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Cortic.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r56",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Giải thích Câu 1 — Đánh giá phân độ và chỉ định điều trị**:\n- Bệnh nhân nữ 73 tuổi, mắc Đái tháo đường 7 năm (thuộc nhóm nguy cơ cao tiến triển nặng), khởi phát giai đoạn sớm với sốt, ho, đau họng, **SpO2 = 95%** (> 94%), nhịp thở 23 lần/phút.\n- **Về Corticoid (Phương án B)**: Theo QĐ 250/QĐ-BYT và thử nghiệm lâm sàng RECOVERY, Corticoid toàn thân (Dexamethasone 6 mg/ngày) CHỈ có lợi ích và được chỉ định khi bệnh nhân COVID-19 có suy hô hấp giảm oxy máu cần thở oxy (SpO2 ≤ 94%). Ở bệnh nhân giai đoạn đầu khởi phát virus đang nhân lên mạnh mà SpO2 vẫn đạt 95% (chưa suy hô hấp), đặc biệt trên nền **Đái tháo đường 7 năm**, việc dùng Corticoid sớm là **chống chỉ định / không chỉ định** vì làm ức chế miễn dịch tạo điều kiện cho virus bùng phát, gây mất kiểm soát đường huyết nặng (nguy cơ nhiễm toan ceton / tăng áp lực thẩm thấu) và làm xấu tiên lượng.\n- **Về Thở oxy gọng (Phương án D)**: Ngưỡng chỉ định thở oxy ở bệnh nhân COVID-19 thông thường (không mắc COPD) là khi **SpO2 ≤ 94%** (hoặc nhịp thở > 25 lần/phút / khó thở gắng sức). Hiện tại SpO2 của bệnh nhân là 95% nên cũng chưa cần thở oxy gọng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Molnupiravir): Là thuốc kháng virus đường uống (800 mg × 2 lần/ngày trong 5 ngày) ĐƯỢC CHỈ ĐỊNH chuẩn xác cho bệnh nhân này vì bệnh nhân ở giai đoạn sớm (≤ 5 ngày), mức độ nhẹ - trung bình (SpO2 > 94%) và có yếu tố nguy cơ cao (73 tuổi, ĐTĐ).\n- C sai (Thuốc chống đông máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid).\n- D sai (Thở oxy gọng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Đánh giá phân độ và chỉ định điều trị**:\n- Bệnh nhân nữ 73 tuổi, mắc Đái tháo đường 7 năm (thuộc nhóm nguy cơ cao tiến triển nặng), khởi phát giai đoạn sớm với sốt, ho, đau họng, **SpO2 = 95%** (> 94%), nhịp thở 23 lần/phút.\n- **Về Corticoid (Phương án B)**: Theo QĐ 250/QĐ-BYT và thử nghiệm lâm sàng RECOVERY, Corticoid toàn thân (Dexamethasone 6 mg/ngày) CHỈ có lợi ích và được chỉ định khi bệnh nhân COVID-19 có suy hô hấp giảm oxy máu cần thở oxy (SpO2 ≤ 94%). Ở bệnh nhân giai đoạn đầu khởi phát virus đang nhân lên mạnh mà SpO2 vẫn đạt 95% (chưa suy hô hấp), đặc biệt trên nền **Đái tháo đường 7 năm**, việc dùng Corticoid sớm là **chống chỉ định / không chỉ định** vì làm ức chế miễn dịch tạo điều kiện cho virus bùng phát, gây mất kiểm soát đường huyết nặng (nguy cơ nhiễm toan ceton / tăng áp lực thẩm thấu) và làm xấu tiên lượng.\n- **Về Thở oxy gọng (Phương án D)**: Ngưỡng chỉ định thở oxy ở bệnh nhân COVID-19 thông thường (không mắc COPD) là khi **SpO2 ≤ 94%** (hoặc nhịp thở > 25 lần/phút / khó thở gắng sức). Hiện tại SpO2 của bệnh nhân là 95% nên cũng chưa cần thở oxy gọng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Molnupiravir): Là thuốc kháng virus đường uống (800 mg × 2 lần/ngày trong 5 ngày) ĐƯỢC CHỈ ĐỊNH chuẩn xác cho bệnh nhân này vì bệnh nhân ở giai đoạn sớm (≤ 5 ngày), mức độ nhẹ - trung bình (SpO2 > 94%) và có yếu tố nguy cơ cao (73 tuổi, ĐTĐ).\n- C sai (Thuốc chống đông máu): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid).\n- D sai (Thở oxy gọng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Corticoid)."
     },
     {
       "id": "q_272",
@@ -5191,12 +5191,12 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Mệt mỏi, đau cơ"
       ],
       "correct_idx": 3,
-      "ans": "D. Mệt mỏi, đau cơ (hoặc A. Mất khứu giác, vị giác nếu hỏi triệu chứng đặc hiệu)",
+      "ans": "D. Mệt mỏi, đau cơ",
       "hint": "Gợi ý (Covid): Đối chiếu chuẩn kiến thức Covid ĐHYHN. Đáp án chuẩn: Câu 1: B. Corticoid (hoặc D. Thở oxy gọng vì SpO2 = 95% > 94% chưa có chỉ định thở oxy và chưa chỉ định Cortic.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
       "ref_url": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5456-QD-BYT-2019-Huong-dan-dieu-tri-va-cham-soc-HIV-AIDS-430189.aspx",
       "stem_id": "case_s310_k117_118_r56",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Giải thích Câu 2 — Triệu chứng phổ biến sau sốt, ho (Đáp án D: Mệt mỏi, đau cơ)**:\n- Theo dữ liệu lâm sàng trong bài giảng COVID-19 của Bộ môn Truyền nhiễm ĐHYHN và WHO, tần suất các triệu chứng phổ biến nhất theo thứ tự là: Sốt (80–88%) -> Ho khan (60–70%) -> **Mệt mỏi, đau mỏi cơ (40–60%)** -> Đau họng, đau đầu -> Tiêu chảy. Do đó sau sốt và ho, triệu chứng phổ biến hay gặp nhất là **Mệt mỏi, đau cơ (D)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Mất khứu giác, vị giác): Đúng khi câu hỏi hỏi về triệu chứng **đặc hiệu / gợi ý điển hình** giúp phân biệt nhiễm SARS-CoV-2 (đặc biệt biến chủng Alpha/Delta) với các cảm lạnh thông thường.\n- B sai (Đau đầu, buồn nôn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ).\n- C sai (Đau họng, co giật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết theo Hướng dẫn Chẩn đoán và Điều trị COVID-19 của Bộ Y tế (QĐ 250/QĐ-BYT năm 2022):\n**Triệu chứng phổ biến sau sốt, ho (Đáp án D: Mệt mỏi, đau cơ)**:\n- Theo dữ liệu lâm sàng trong bài giảng COVID-19 của Bộ môn Truyền nhiễm ĐHYHN và WHO, tần suất các triệu chứng phổ biến nhất theo thứ tự là: Sốt (80–88%) -> Ho khan (60–70%) -> **Mệt mỏi, đau mỏi cơ (40–60%)** -> Đau họng, đau đầu -> Tiêu chảy. Do đó sau sốt và ho, triệu chứng phổ biến hay gặp nhất là **Mệt mỏi, đau cơ (D)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Mất khứu giác, vị giác): Đúng khi câu hỏi hỏi về triệu chứng **đặc hiệu / gợi ý điển hình** giúp phân biệt nhiễm SARS-CoV-2 (đặc biệt biến chủng Alpha/Delta) với các cảm lạnh thông thường.\n- B sai (Đau đầu, buồn nôn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ).\n- C sai (Đau họng, co giật): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Mệt mỏi, đau cơ)."
     },
     {
       "id": "q_273",
@@ -5212,7 +5212,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Ủ bệnh"
       ],
       "correct_idx": 2,
-      "ans": "C. Lui bệnh (Giai đoạn hồi phục)",
+      "ans": "C. Lui bệnh",
       "hint": "Gợi ý (Thuỷ đậu): Đối chiếu chuẩn kiến thức Thuỷ đậu ĐHYHN. Đáp án chuẩn: C. Lui bệnh (Giai đoạn hồi phục).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm Đại học Y Hà Nội, diễn biến tự nhiên của bệnh Thủy đậu thông thường qua 4 giai đoạn:\n1. **Giai đoạn ủ bệnh**: Kéo dài từ 10 – 21 ngày (trung bình 14 – 15 ngày), hoàn toàn không có triệu chứng lâm sàng.\n2. **Giai đoạn khởi phát**: Kéo dài 24 – 48 giờ với sốt nhẹ, mệt mỏi, đau đầu, có thể có phát ban tiền triệu dạng hồng ban thoáng qua.\n3. **Giai đoạn toàn phát (Giai đoạn mọc ban)**: Kéo dài khoảng 5 – 7 ngày. Đặc trưng bởi sốt và xuất hiện các nốt phỏng nước mọc nhiều đợt cách nhau 2–3 ngày trên cùng một vùng da (tạo hình ảnh đa hình thái độ tuổi của ban: dát đỏ -> sẩn -> phỏng nước trong -> phỏng nước đục -> đóng vảy tiết).\n4. **Giai đoạn lui bệnh (Hồi phục)**: Thường từ ngày thứ 7 – 12 trở đi. Bệnh nhân hết sốt, không mọc thêm nốt phỏng mới, các nốt phỏng cũ khô lại, đóng vảy tiết màu nâu sẫm và **bong vảy** (thường không để lại sẹo nếu không bị bội nhiễm vi khuẩn, chỉ để lại vết thâm nhẹ rồi bay hết).\nDo đó, ở ngày thứ 12 khi các nốt phỏng đã bong vảy, bệnh nhân đang ở **Giai đoạn lui bệnh (Phương án C)** và đã hết khả năng lây nhiễm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Khởi phát): Sai. Đúng trong 1–2 ngày đầu khi bệnh nhân mới sốt nhẹ, mệt mỏi, chuẩn bị nổi những nốt dát sẩn đầu tiên.\n- Phương án B (Toàn phát): Sai. Đúng trong khoảng ngày thứ 2 đến ngày thứ 7 của bệnh khi các nốt phỏng nước đang mọc rầm rộ nhiều lứa tuổi khác nhau.\n- Phương án D (Ủ bệnh): Sai. Đúng trong khoảng 10–21 ngày kể từ khi tiếp xúc nguồn lây đến trước khi xuất hiện sốt/phát ban.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 2):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) ('Bệnh nhân nữ 28 tuổi, chẩn đoán mắc thủy đậu, nay ngày thứ 12 thì bong các nốt phỏng. Giai đoạn nào: A. Khởi phát B. Toàn phát C. Lui bệnh D. Ủ bệnh').\nĐÃ SỬA: Bổ sung đáp án chuẩn là **C. Lui bệnh** theo đúng phân kỳ các giai đoạn lâm sàng của bệnh Thủy đậu trong Giáo trình Bệnh Truyền nhiễm ĐHYHN.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5232,7 +5232,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. Pcr"
       ],
       "correct_idx": 3,
-      "ans": "D. PCR (tìm VZV DNA từ dịch nốt phỏng — xét nghiệm có độ nhạy và độ đặc hiệu cao nhất ở ngày thứ 2); hoặc B. Huyết thanh IgM (nếu xét theo thói quen chỉ định huyết thanh học thường quy trên lâm sàng)",
+      "ans": "D. Pcr",
       "hint": "Gợi ý (Thuỷ đậu): Đối chiếu chuẩn kiến thức Thuỷ đậu ĐHYHN. Đáp án chuẩn: D. PCR (tìm VZV DNA từ dịch nốt phỏng — xét nghiệm có độ nhạy và độ đặc hiệu cao nhất ở ngày thứ 2); hoặc B. H.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích giá trị các xét nghiệm chẩn đoán Thủy đậu (Varicella-Zoster Virus - VZV) ở ngày thứ 2 của bệnh theo Giáo trình ĐHYHN và CDC/Bộ Y tế:\n1. **Xét nghiệm PCR (Phương án D - Chuẩn xác nhất về mặt khoa học ở ngày thứ 2)**:\n- Ở ngày thứ 2 của bệnh (giai đoạn đầu toàn phát), các nốt phỏng nước mới hình thành chứa lượng lớn hạt virus VZV sống và ADN của virus.\n- Kỹ thuật **PCR (Polymerase Chain Reaction)** lấy bệnh phẩm từ dịch nốt phỏng (hoặc vảy tiết, dịch não tủy, máu) là phương pháp nhạy nhất, nhanh nhất và đặc hiệu nhất để chẩn đoán xác định nhiễm VZV ngay từ ngày thứ 1–2 của phát ban, đồng thời phân biệt được chủng VZV hoang dại với chủng vắc xin.\n2. **Xét nghiệm huyết thanh học Anti-VZV IgM (Phương án B - Xét nghiệm huyết thanh học cấp tính)**:\n- Trong thực hành lâm sàng tại nhiều bệnh viện khi không lấy dịch nốt phỏng làm PCR, bác sĩ lâm sàng thường chỉ định xét nghiệm máu tìm kháng thể **ELISA Anti-VZV IgM** để hỗ trợ chẩn đoán nhiễm VZV cấp tính (tuy nhiên cần lưu ý ở ngày thứ 2, IgM có thể âm tính giả do chưa kịp đạt ngưỡng và thường dương tính rõ hơn từ ngày thứ 4–5 trở đi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Huyết thanh IgG): Sai để chẩn đoán cấp ở ngày thứ 2 vì một mẫu Anti-VZV IgG đơn độc chỉ dùng để đánh giá tình trạng miễn dịch đã có từ trước (sau tiêm vắc xin hoặc đã từng mắc thủy đậu trong quá khứ). IgG chỉ dùng chẩn đoán cấp khi lấy 2 mẫu huyết thanh kép cách nhau 2 tuần thấy hiệu giá IgG tăng gấp ≥ 4 lần.\n- Phương án C (Phân lập virus): Sai vì nuôi cấy phân lập virus VZV trên tế bào rất khó thực hiện, độ nhạy thấp, tốn nhiều thời gian (1–2 tuần) và chỉ thực hiện trong phòng thí nghiệm nghiên cứu chuyên sâu, bác sĩ lâm sàng không sử dụng thường quy.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) ('Xét nghiệm nào bs lâm sàng hay sử dụng nhát để chẩn đoán thuỷ đậu ngày 2: A. Huyết thanh IgG B. Huyết thanh IgM C. Phân lập virus D. Pcr').\nĐÃ SỬA & PHÂN TÍCH HIỆU ĐÍNH:\nChuẩn hóa câu hỏi: 'Xét nghiệm vi sinh nào có giá trị và được sử dụng để chẩn đoán xác định bệnh Thủy đậu ở ngày thứ 2 của bệnh?\nA. Huyết thanh học tìm kháng thể IgG\nB. Huyết thanh học tìm kháng thể IgM\nC. Nuôi cấy phân lập virus\nD. Xét nghiệm PCR (tìm ADN của VZV từ dịch nốt phỏng/máu)'.\nPhân tích chuyên môn:\n- Về mặt động học vi sinh ở **ngày thứ 2 của bệnh**: Tại thời điểm ngày thứ 2 mới nổi nốt phỏng, kháng thể IgM trong máu thường chưa kịp xuất hiện hoặc còn ở dưới ngưỡng phát hiện (IgM thường dương tính rõ từ ngày thứ 3–5 sau phát ban), trong khi dịch trong nốt phỏng nước mới mọc ngày thứ 2 chứa nồng độ virus VZV cực kỳ cao -> Xét nghiệm **D. PCR (Real-time PCR tìm VZV DNA từ dịch nốt phỏng)** có độ nhạy và độ đặc hiệu cao nhất (tiêu chuẩn vàng khẳng định sớm ở ngày thứ 2).\n- Tuy nhiên, nếu câu hỏi trong đề thi trắc nghiệm hỏi theo thói quen chỉ định xét nghiệm huyết thanh thường quy tại các khoa lâm sàng ở Việt Nam để chẩn đoán đợt cấp ('bs lâm sàng hay sử dụng nhất'): một số câu hỏi cũ chọn **B. Huyết thanh IgM (Anti-VZV IgM)**.\nChúng ta ghi nhận rõ cả **D (PCR - chuẩn xác nhất ở ngày thứ 2)** và **B (Huyết thanh IgM - xét nghiệm huyết thanh học cấp tính thông dụng)** để đảm bảo không sai sót trong mọi bộ đáp án chấm thi.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",
@@ -5252,7 +5252,7 @@ COURSE_BANKS_DATA['s310_truyen_nhiem'] = {
         "D. APTT > 60"
       ],
       "correct_idx": 0,
-      "ans": "A. ALT, AST > 2 lần giới hạn bình thường (Tăng men gan hủy hoại tế bào gan mức độ nhẹ - vừa là biểu hiện tổn thương gan phổ biến nhất trong Sốt mò)",
+      "ans": "A. ALT, AST > 2 lần giới hạn bth",
       "hint": "Gợi ý (Sốt mò): Đối chiếu chuẩn kiến thức Sốt mò ĐHYHN. Đáp án chuẩn: A. ALT, AST > 2 lần giới hạn bình thường (Tăng men gan hủy hoại tế bào gan mức độ nhẹ - vừa là biểu hiện tổn t.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Bệnh Truyền nhiễm Đại học Y Hà Nội và các nghiên cứu lâm sàng về bệnh Sốt mò (Scrub typhus do vi khuẩn nội bào bắt buộc *Orientia tsutsugamushi* gây ra):\n1. **Cơ chế bệnh sinh tổn thương gan trong Sốt mò**:\n- *Orientia tsutsugamushi* xâm nhập và nhân lên trong các **tế bào nội mô mạch máu nhỏ** và đại thực bào trên khắp cơ thể (gây viêm mạch và quanh mạch hệ thống - perivasculitis), trong đó có hệ thống mao mạch xoang gan và khoảng cửa, gây viêm gan phản ứng và hoại tử rải rác tế bào gan.\n2. **Đặc điểm cận lâm sàng tổn thương gan hay gặp nhất**:\n- Biểu hiện tổn thương gan rất thường gặp (chiếm tới **70 – 90%** tổng số bệnh nhân sốt mò), trong đó dấu hiệu sớm nhất và phổ biến nhất là **tăng hoạt độ enzyme AST (GOT) và ALT (GPT) trong huyết thanh ở mức độ nhẹ đến trung bình (thường tăng > 2 lần đến 5 lần giới hạn trên của bình thường - Phương án A)**.\n- Đa số các trường hợp chỉ tăng AST, ALT đơn thuần mà không có vàng da lâm sàng hay suy gan nặng; men gan sẽ nhanh chóng trở về bình thường sau khi điều trị kháng sinh đặc hiệu (**Doxycycline** hoặc **Azithromycin**).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (INR > 1,5): Sai vì `INR > 1,5` là tiêu chuẩn chẩn đoán **Suy gan cấp (Acute Liver Failure)** hoặc rối loạn đông máu nặng (DIC). Trong bệnh sốt mò, suy gan cấp chỉ gặp ở một tỷ lệ rất nhỏ các ca biến chứng suy đa tạng muộn không được điều trị kịp thời, không phải là biểu hiện hay gặp nhất.\n- Phương án C (Bilirubin tăng cao > 50 µmol/L): Sai vì tăng Bilirubin gây vàng da rõ trên lâm sàng chỉ gặp ở khoảng 5–15% bệnh nhân sốt mò thể nặng (ít gặp hơn rất nhiều so với tăng AST, ALT chiếm 70–90%).\n- Phương án D (APTT > 60 giây): Sai vì APTT kéo dài > 60 giây phản ánh rối loạn đông máu đường nội sinh nặng hoặc DIC giai đoạn mất bù, không phải là biểu hiện tổn thương gan phổ biến nhất.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 đợt 3):\nCâu hỏi gốc BỊ KHUYẾT ĐÁP ÁN (`raw_answer` trống) và phương án C bị bỏ lửng ('Tổn thương gan hay gặp nhất ở bệnh nhân sốt mò: A. ALT, AST > 2 lần giới hạn bth B. INR > 1,5 C. Bill > D. APTT > 60').\nĐÃ SỬA: Phục dựng đầy đủ câu hỏi và 4 phương án theo chuẩn đề thi S3.10 ĐHYHN:\n'Biểu hiện cận lâm sàng phản ánh tổn thương gan hay gặp nhất ở bệnh nhân mắc bệnh Sốt mò (Orientia tsutsugamushi) là gì?\nA. Men gan AST, ALT tăng > 2 lần giới hạn trên của bình thường\nB. Chỉ số đông máu INR > 1,5\nC. Bilirubin toàn phần tăng > 50 µmol/L\nD. Thời gian APTT kéo dài > 60 giây'.\nBổ sung đáp án chuẩn là **A. ALT, AST > 2 lần giới hạn bình thường**.",
       "ref_label": "Giáo trình Bệnh Truyền nhiễm - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị Bộ Y tế",

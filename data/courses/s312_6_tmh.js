@@ -85,13 +85,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 1: Chảy máu mũi (chẩn đoán)",
       "q": "Câu 3 (Câu 3 - K117 - PH). Đặc điểm của chảy máu mũi sau",
       "options": [
-        "A. Bn ho khạc ra máu",
+        "A. Bệnh nhân ho khạc ra máu",
         "B. Mức độ trung bình, nặng",
-        "C. A&B (Cả hai đặc điểm: BN khạc/nhổ ra máu ở họng và mức độ chảy máu trung bình - nặng)",
-        "D. . Hiệu đính hoàn chỉnh: cả hai đặc điểm"
+        "C. Cả A và B",
+        "D. Máu chỉ chảy nhỏ giọt ra cửa mũi trước, tự cầm nhanh"
       ],
       "correct_idx": 2,
-      "ans": "A&B (Cả hai đặc điểm: BN khạc/nhổ ra máu ở họng và mức độ chảy máu trung bình - nặng)",
+      "ans": "C. Cả A và B",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: A&B (Cả hai đặc điểm: BN khạc/nhổ ra máu ở họng và mức độ chảy máu trung bình - nặng).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nChảy máu mũi sau (Posterior epistaxis) xuất phát từ phần sau hốc mũi, chủ yếu do tổn thương các nhánh của động mạch bướm khẩu cái (đám rối Woodruff ở vùng sau cuốn mũi dưới/giữa hoặc phần sau vách ngăn). Đặc điểm lâm sàng kinh điển: (1) Máu chảy ngược qua cửa mũi sau xuống thành sau họng khiến bệnh nhân liên tục nuốt máu hoặc ho khạc/nhổ ra máu đỏ tươi; (2) Nghiệm pháp xác định chảy máu mũi sau: cho bệnh nhân ngồi dậy, cúi đầu về phía trước, nhổ hết máu trong khoang miệng, chờ 1-2 phút thấy máu không chảy ra cửa mũi trước nhưng khám thành sau họng vẫn thấy dòng máu chảy từ trên vòm xuống hoặc bệnh nhân tiếp tục nhổ ra máu; (3) Do mạch máu ở phía sau có khẩu kính lớn (nhánh ĐM bướm khẩu cái) và nằm sâu khó tự co mạch, mức độ chảy máu thường từ vừa (trung bình) đến nặng, khó tự cầm.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Đúng): Máu chảy qua cửa mũi sau xuống họng kích thích phản xạ khạc nhổ hoặc ho ra máu.\n- Phương án B (Đúng): Chảy máu mũi sau đa số ở mức độ vừa hoặc nặng, thường gặp ở người lớn tuổi có tăng huyết áp, xơ vữa mạch và đòi hỏi phải nhét bấc mũi sau (hoặc sonde Foley kết hợp bấc mũi trước, đốt/thắt ĐM bướm khẩu cái) mới cầm được máu.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi recall từ đợt thi K117 chỉ nhớ được 2 mệnh đề đúng là A và B (khuyết các phương án nhiễu C, D). Hiệu đính hoàn chỉnh: cả hai đặc điểm 'Bệnh nhân ho/khạc nhổ ra máu tươi' và 'Mức độ chảy máu thường trung bình hoặc nặng' đều là đặc điểm điển hình của chảy máu mũi sau. Đáp án chuẩn: Cả A và B đều đúng."
     },
@@ -102,7 +102,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 1: Chảy máu mũi (chẩn đoán)",
       "q": "Câu 4 (Câu 4 - K117 - YK đợt 1). Điểm chảy máu thường gặp nhất ở chảy máu mũi trước:",
       "options": [
-        "A. Kisselbach",
+        "A. Điểm mạch Kiesselbach",
         "B. Cuốn dưới",
         "C. khe giữa",
         "D. Đám rối Woodruff"
@@ -119,12 +119,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 5,
       "part": "Phần I",
       "topic": "Lec 1: Chảy máu mũi (chẩn đoán)",
-      "q": "Câu 5 (Câu 5 - K117 - PH). Chảy máu mũi ở bệnh nhân hemophilia có đặc điểm gì,trừ",
+      "q": "Câu 5 (Câu 5 - K117 - PH). Chảy máu mũi ở bệnh nhân Hemophilia có đặc điểm gì, trừ:",
       "options": [
         "A. Tiểu cầu bình thường",
         "B. Yếu tố đông máu giảm",
         "C. Chảy máu mũi 2 bên",
-        "D. Aptt, pt bình thường"
+        "D. APTT, PT bình thường"
       ],
       "correct_idx": 3,
       "ans": "D. APTT, PT bình thường",
@@ -144,10 +144,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh"
       ],
       "correct_idx": 3,
-      "ans": "1D (Chảy máu 1 bên khu trú tự cầm)",
+      "ans": "D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (Chảy máu 1 bên khu trú tự cầm), 2B (Giảm yếu tố đông máu).",
       "stem_id": "case_s312_6_tmh_r9",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh Sốt xuất huyết Dengue, cơ chế gây chảy máu mũi là sự phối hợp của 2 yếu tố: tăng tính thấm thành mạch (tổn thương tế bào nội mô mao mạch) và giảm số lượng kèm rối loạn chức năng tiểu cầu (do ức chế tủy xương và kháng thể kháng tiểu cầu). Về lâm sàng, chảy máu mũi trong SXH mang đặc điểm của chảy máu do nguyên nhân toàn thân: thường chảy máu cả 2 bên hốc mũi, máu chảy rỉ rả ở nhiều điểm trên nền niêm mạc mũi xung huyết đỏ rực (không khu trú đơn độc ở một điểm mạch), khó tự cầm, kèm sốt cao và ban xuất huyết/chấm xuất huyết dưới da. Về cận lâm sàng (khi chưa có biến chứng sốc nặng gây đông máu rải rác trong lòng mạch - DIC hay suy gan cấp): số lượng tiểu cầu giảm (< 100 G/L, thường < 50 G/L khi có chảy máu niêm mạc), Hematocrit tăng do thoát huyết tương, trong khi các yếu tố đông máu huyết tương không giảm nên PT và APTT vẫn nằm trong giới hạn bình thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Đúng về SXH nên không chọn): Chảy máu mũi do bệnh toàn thân (SXH) thường chảy cả 2 bên.\n- B sai (Chảy máu rỉ rả nhiều điểm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh).\n- C sai (Kèm theo sốt cao và xuất huyết dưới da): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội (Bài: Chảy máu mũi), trong bệnh Sốt xuất huyết Dengue, chảy máu mũi xảy ra do nguyên nhân toàn thân (tăng tính thấm thành mạch phối hợp giảm số lượng và rối loạn chức năng tiểu cầu). Vì vậy máu thường chảy cả hai bên, rỉ rả từ nhiều điểm trên nền niêm mạc xung huyết và khó tự cầm, kèm sốt cao, xuất huyết dưới da. Do đó đặc điểm **chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh** (D) KHÔNG phải của sốt xuất huyết mà là biểu hiện điển hình của chảy máu mũi trước nguyên nhân tại chỗ (chấn thương điểm mạch Kiesselbach).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chảy máu 2 bên): Là đặc trưng thực tế của chảy máu mũi do bệnh lý toàn thân như sốt xuất huyết Dengue.\n- Phương án B (Chảy máu rỉ rả nhiều điểm): Đúng với cơ chế tổn thương nội mô mao mạch và giảm tiểu cầu lan tỏa toàn bộ niêm mạc mũi.\n- Phương án C (Kèm theo sốt cao và xuất huyết dưới da): Là bệnh cảnh lâm sàng đi kèm điển hình của sốt xuất huyết Dengue."
     },
     {
       "id": "q_7",
@@ -159,13 +159,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Giảm tiểu cầu",
         "B. Giảm yếu tố đông máu",
         "C. PT, APTT bình thường",
-        "D. Dựa trên ngân hàng câu hỏi Bộ môn TMH ĐHYHN, câu 1 hỏi:"
+        "D. Hematocrit tăng cao do cô đặc máu"
       ],
       "correct_idx": 1,
-      "ans": "2B (Giảm yếu tố đông máu)",
+      "ans": "B. Giảm yếu tố đông máu",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (Chảy máu 1 bên khu trú tự cầm), 2B (Giảm yếu tố đông máu).",
       "stem_id": "case_s312_6_tmh_r9",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh Sốt xuất huyết Dengue, cơ chế gây chảy máu mũi là sự phối hợp của 2 yếu tố: tăng tính thấm thành mạch (tổn thương tế bào nội mô mao mạch) và giảm số lượng kèm rối loạn chức năng tiểu cầu (do ức chế tủy xương và kháng thể kháng tiểu cầu). Về lâm sàng, chảy máu mũi trong SXH mang đặc điểm của chảy máu do nguyên nhân toàn thân: thường chảy máu cả 2 bên hốc mũi, máu chảy rỉ rả ở nhiều điểm trên nền niêm mạc mũi xung huyết đỏ rực (không khu trú đơn độc ở một điểm mạch), khó tự cầm, kèm sốt cao và ban xuất huyết/chấm xuất huyết dưới da. Về cận lâm sàng (khi chưa có biến chứng sốc nặng gây đông máu rải rác trong lòng mạch - DIC hay suy gan cấp): số lượng tiểu cầu giảm (< 100 G/L, thường < 50 G/L khi có chảy máu niêm mạc), Hematocrit tăng do thoát huyết tương, trong khi các yếu tố đông máu huyết tương không giảm nên PT và APTT vẫn nằm trong giới hạn bình thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Đúng về SXH nên không chọn): Giảm tiểu cầu là dấu hiệu cận lâm sàng đặc trưng nhất của SXH Dengue.\n- C sai (PT, APTT bình thường): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Giảm yếu tố đông máu).\n- D sai (Dựa trên ngân hàng câu hỏi Bộ môn TMH ĐHYHN, câu 1 hỏi:): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Giảm yếu tố đông máu)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Sốt xuất huyết Dengue chưa biến chứng sốc nặng gây đông máu rải rác trong lòng mạch (DIC) hay suy gan cấp, xét nghiệm đông cầm máu đặc trưng bởi giảm tiểu cầu và tăng Hematocrit do cô đặc máu, trong khi các yếu tố đông máu huyết tương không bị thiếu hụt nên **giảm yếu tố đông máu** (B) là đặc điểm KHÔNG đúng (cần chọn ở câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Giảm tiểu cầu): Sai (không chọn) vì giảm tiểu cầu (< 100 G/L) là biểu hiện cận lâm sàng kinh điển của sốt xuất huyết Dengue.\n- Phương án C (PT, APTT bình thường): Sai (không chọn) vì ở giai đoạn thông thường không có rối loạn các yếu tố đông máu huyết tương nên PT và APTT vẫn bình thường (chỉ kéo dài khi đã có DIC hoặc suy gan nặng).\n- Phương án D (Hematocrit tăng cao do cô đặc máu): Sai (không chọn) vì thoát huyết tương gây tăng Hct ≥ 20% là dấu hiệu cận lâm sàng đặc trưng của sốt xuất huyết Dengue."
     },
     {
       "id": "q_8",
@@ -227,14 +227,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Tổng phân tích máu ngoại vi",
         "B. Đông máu cơ bản",
-        "C. Hay gặp khi giao mùa",
-        "D. Hay gặp ở trẻ em và thanh niên"
+        "C. X-quang ngực thẳng",
+        "D. Siêu âm ổ bụng"
       ],
       "correct_idx": 1,
-      "ans": "1B (Đông máu cơ bản)",
+      "ans": "B. Đông máu cơ bản",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1B (Đông máu cơ bản), 2D (APTT).",
       "stem_id": "case_s312_6_tmh_r13",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích bệnh cảnh: Bệnh nhân nam 10 tuổi, có tiền sử dễ bầm tím dưới da khi va chạm nhẹ, 1 tháng nay chảy máu mũi rỉ rả vài giọt nhưng không tự cầm. Đây là bệnh cảnh điển hình của bệnh lý rối loạn đông máu huyết tương di truyền lặn liên kết NST X - bệnh Hemophilia (thiếu yếu tố VIII hoặc IX).\n- Ý 1: Do lượng máu chảy mỗi lần chỉ vài giọt nên chưa gây thiếu máu cấp nặng trên tổng phân tích tế bào máu ngoại vi, nhưng tính chất 'không tự cầm' kèm dễ bầm tím đòi hỏi xét nghiệm không thể thiếu để chẩn đoán bản chất bệnh là Đông máu cơ bản (1B).\n- Ý 2: Trong bệnh Hemophilia, sự thiếu hụt yếu tố VIII (Hemophilia A) hoặc yếu tố IX (Hemophilia B) làm rối loạn con đường đông máu nội sinh, biểu hiện đặc trưng trên xét nghiệm là chỉ số APTT (Activated Partial Thromboplastin Time) kéo dài đơn độc (rB/C > 1,25), trong khi PT/INR (đường ngoại sinh) và số lượng tiểu cầu bình thường (2D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Tổng phân tích máu ngoại vi - Không phải ưu tiên quyết định nhất trong câu hỏi chọn 1 xét nghiệm): CTM chỉ cho biết Hb và số lượng tiểu cầu; ở bệnh nhân chảy vài giọt và gợi ý Hemophilia thì Đông máu cơ bản quan trọng hơn để phát hiện APTT kéo dài. Phương án A sẽ đúng nếu bệnh nhân có hội chứng xuất huyết dạng chấm/nốt nghi xuất huyết giảm tiểu cầu hoặc chảy máu nhiều gây thiếu máu cấp.\n- Ý 2 - Phương án A (Máu lắng - Sai): Tốc độ máu lắng (VSS) chỉ phản ánh tình trạng viêm mạn tính, không đánh giá đông cầm máu.\n- Ý 2 - Phương án B, C (%PT và PT, INR - Sai): Khảo sát con đường đông máu ngoại sinh (yếu tố VII) và đường chung; các chỉ số này chỉ bất thường khi bệnh nhân dùng thuốc kháng vitamin K, suy gan, thiếu vitamin K hoặc thiếu yếu tố VII.\n- D sai (Hay gặp ở trẻ em và thanh niên): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Đông máu cơ bản)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrẻ 10 tuổi có tiền sử dễ bầm tím dưới da khi va chạm nhẹ, 1 tháng nay chảy máu mũi vài giọt nhưng **không tự cầm** là bệnh cảnh rất gợi ý rối loạn đông máu huyết tương di truyền (như bệnh Hemophilia thiếu yếu tố VIII hoặc IX). Do lượng máu mất mỗi lần ít nhưng tính chất khó cầm kéo dài, xét nghiệm không thể thiếu để xác định rối loạn đông cầm máu là **Đông máu cơ bản** (B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tổng phân tích máu ngoại vi): Chưa quyết định nhất bằng đông máu cơ bản trong nghi ngờ Hemophilia vì tiểu cầu vẫn bình thường và máu chảy vài giọt chưa gây thiếu máu cấp nặng; CTM ưu tiên hơn khi nghi xuất huyết giảm tiểu cầu hoặc mất máu nhiều.\n- Phương án C (X-quang ngực thẳng): Sai vì không có giá trị khảo sát nguyên nhân chảy máu mũi hay rối loạn đông máu.\n- Phương án D (Siêu âm ổ bụng): Sai vì không liên quan trực tiếp tới chẩn đoán căn nguyên chảy máu mũi do bệnh lý đông máu."
     },
     {
       "id": "q_12",
@@ -249,10 +249,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. APTT"
       ],
       "correct_idx": 3,
-      "ans": "2D (APTT)",
+      "ans": "D. APTT",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1B (Đông máu cơ bản), 2D (APTT).",
-      "_e": 1,
-      "stem_id": "case_s312_6_tmh_r13"
+      "stem_id": "case_s312_6_tmh_r13",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên bệnh nhi 10 tuổi dễ bầm tím khi va chạm và chảy máu mũi rỉ rả không tự cầm (bệnh cảnh kinh điển của Hemophilia A/B - thiếu hụt yếu tố VIII hoặc IX thuộc con đường đông máu nội sinh), chỉ số cần đặc biệt chú ý trên xét nghiệm đông máu cơ bản là **APTT** (Activated Partial Thromboplastin Time) (D) kéo dài đơn độc (tỷ số rAPTT > 1,25) trong khi PT và tiểu cầu bình thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Máu lắng): Sai vì tốc độ máu lắng (VSS) chỉ phản ánh phản ứng viêm mạn tính, không đánh giá hệ đông máu.\n- Phương án B (%PT) và C (PT, INR): Sai vì đánh giá con đường đông máu ngoại sinh và đường chung; các chỉ số này chỉ bất thường khi thiếu yếu tố VII, suy gan, thiếu vitamin K hoặc đang dùng thuốc kháng vitamin K."
     },
     {
       "id": "q_13",
@@ -267,10 +267,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. CT hàm mặt"
       ],
       "correct_idx": 0,
-      "ans": "1A (Nội soi TMH)",
+      "ans": "A. Nội soi TMH",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1A (Nội soi TMH), 2A (U xơ vòm mũi họng).",
-      "_e": 2,
-      "stem_id": "case_s312_6_tmh_r14"
+      "stem_id": "case_s312_6_tmh_r14",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam thiếu niên 17 tuổi có ngạt mũi mạn tính kèm chảy máu mũi tái diễn nhiều đợt, đợt này không tự cầm dẫn tới thiếu máu (da xanh, niêm mạc nhợt). Để nhanh chóng xác định vị trí chảy máu và phát hiện khối choáng chỗ vùng cửa mũi sau/vòm mũi họng (đặc biệt nghi ngờ u xơ vòm mũi họng ở nam tuổi dậy thì), thăm khám chuyên khoa cần làm đầu tiên trong 4 phương án là **Nội soi TMH** (A) (song song với hồi sức và cầm máu tạm thời).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (XN máu): Cần làm để đánh giá mức độ thiếu máu và đông máu nhưng không trực tiếp xác định được vị trí chảy máu hay khối u tại hốc mũi - vòm.\n- Phương án C (Thở oxy): Chỉ đặt ra khi bệnh nhân có suy hô hấp hoặc sốc mất máu nặng giảm SpO2.\n- Phương án D (CT hàm mặt): Là cận lâm sàng hình ảnh đánh giá mức độ lan rộng của khối u sau khi khám nội soi TMH đã định hướng chẩn đoán."
     },
     {
       "id": "q_14",
@@ -282,13 +282,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. U xơ vòm mũi họng",
         "B. UT vòm mũi họng",
         "C. Viêm VA quá phát",
-        "D. lờ lờ máu cá"
+        "D. Polyp mũi xoang"
       ],
       "correct_idx": 0,
-      "ans": "2A (U xơ vòm mũi họng)",
+      "ans": "A. U xơ vòm mũi họng",
       "hint": "Gợi ý (Lec 1: Chảy máu mũi (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 1: Chảy máu mũi (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1A (Nội soi TMH), 2A (U xơ vòm mũi họng).",
-      "_e": 2,
-      "stem_id": "case_s312_6_tmh_r14"
+      "stem_id": "case_s312_6_tmh_r14",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, bệnh nhân nam 17 tuổi (độ tuổi đặc hiệu 12–25 tuổi) có tam chứng kinh điển: ngạt mũi tăng dần, chảy máu mũi tái diễn mức độ nặng gây thiếu máu và nội soi thấy khối lớn choáng chỗ cửa mũi sau, đẩy vồng thành sau họng, có giả mạc, mật độ chắc, hạn chế di động và rất dễ chảy máu khi thăm khám ('máu theo găng') là chẩn đoán điển hình của **U xơ vòm mũi họng** (Juvenile Nasopharyngeal Angiofibroma - JNA) (A). (Lưu ý tuyệt đối không bấm sinh thiết tại phòng khám vì u rất giàu mạch máu gây chảy máu ồ ạt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Ung thư vòm mũi họng): Sai vì NPC thường gặp ở người lớn tuổi (40–60 tuổi), chảy dịch nhầy lẫn máu 'lờ lờ máu cá' mùi hôi, ù tai 1 bên và nổi hạch cổ góc hàm sớm.\n- Phương án C (Viêm VA quá phát): Sai vì VA quá phát gặp ở trẻ nhỏ (1–6 tuổi), tổ chức mềm có rãnh dọc, thoái triển sau dậy thì và không gây chảy máu mũi ồ ạt thiếu máu nặng.\n- Phương án D (Polyp mũi xoang): Sai vì polyp mũi có màu trắng hồng nhẵn bóng, mọng nước, mềm, di động và không dễ chảy máu ồ ạt khi chạm vào."
     },
     {
       "id": "q_15",
@@ -329,9 +329,9 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 17,
       "part": "Phần I",
       "topic": "Lec 2: Chảy máu mũi (Xử trí)",
-      "q": "Câu 17 (Câu 14 - K117 - PH). Các biện pháp giúp cầm máu mũi,TRỪ:",
+      "q": "Câu 17 (Câu 14 - K117 - PH). Các biện pháp giúp cầm máu mũi, TRỪ:",
       "options": [
-        "A. Chụp mạch(Angiography)",
+        "A. Chụp mạch (Angiography)",
         "B. Thắt động mạch cảnh ngoài",
         "C. Thắt động mạch hàm trong",
         "D. Thắt động mạch vách ngăn của động mạch môi trên"
@@ -346,7 +346,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 18,
       "part": "Phần I",
       "topic": "Lec 2: Chảy máu mũi (Xử trí)",
-      "q": "Câu 18 (Câu 15 - K117 - PH). Nếu chảy máu mũi nhiều không cầm được thì ưu tiên thắt động mạch nào\nRV khác:  Nếu thắt động mạch thì chọn động mạch nào\nA. Cảnh ngoài\nB. Cảnh trong\nC. Bướm khẩu cái\nD. Mối trên",
+      "q": "Câu 18 (Câu 15 - K117 - PH). Nếu chảy máu mũi nhiều không cầm được và phải chỉ định thắt động mạch thì ưu tiên thắt động mạch nào?",
       "options": [
         "A. Thắt đm cảnh ngoài",
         "B. Thắt đm cảnh trong",
@@ -354,7 +354,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thắt đm lưỡi"
       ],
       "correct_idx": 0,
-      "ans": "Đề 1: A (Thắt ĐM cảnh ngoài)",
+      "ans": "A. Thắt đm cảnh ngoài",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: Đề 1: A (Thắt ĐM cảnh ngoài) | Đề 2: C (Thắt ĐM bướm khẩu cái).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nNguyên tắc phẫu thuật thắt động mạch trong chảy máu mũi nặng không đáp ứng với nhét bấc là ưu tiên thắt mạch máu cấp máu chính và càng gần vị trí chảy máu càng đạt hiệu quả cầm máu cao (do hạn chế tối đa dòng máu chảy ngược từ các vòng nối thông bàng hệ đối bên hoặc từ hệ cảnh trong). Động mạch cấp máu chính cho hốc mũi là ĐM bướm khẩu cái (nhánh tận của ĐM hàm trong, thuộc hệ ĐM cảnh ngoài). Do đó:\n1. Nếu trong các lựa chọn có 'Động mạch bướm khẩu cái' (Đề 2): Bắt buộc chọn **C. Động mạch bướm khẩu cái** (phẫu thuật nội soi thắt/đốt ĐM bướm khẩu cái tại lỗ bướm khẩu cái hiện nay là tiêu chuẩn vàng trong ngoại khoa cầm máu mũi sau).\n2. Nếu trong các lựa chọn chỉ có các thân động mạch vùng cổ (Đề 1: ĐM cảnh ngoài, ĐM cảnh trong, ĐM mặt, ĐM lưỡi): Chọn **A. Thắt động mạch cảnh ngoài** (vị trí thắt kinh điển là trên nhánh ĐM giáp trên). Tuyệt đối không được thắt ĐM cảnh trong vì gây thiếu máu não/nhồi máu não bán cầu cùng bên.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Thắt ĐM cảnh trong - Sai tuyệt đối ở cả 2 đề): ĐM cảnh trong không phân nhánh ở vùng cổ và cấp máu trực tiếp cho não bộ; thắt ĐM cảnh trong gây tử vong hoặc liệt nửa người nặng nề. Nếu chảy máu mũi do vỡ giả phình ĐM cảnh trong đoạn xoang hang sau chấn thương sọ não thì phải can thiệp nội mạch đặt stent/coil nút giả phình (DSA).\n- Phương án C, D ở Đề 1 (ĐM mặt, ĐM lưỡi - Sai): ĐM lưỡi cấp máu cho lưỡi - sàn miệng, ĐM mặt chỉ cho nhánh môi trên nhỏ vào tiền đình mũi, thắt các mạch này không cầm được chảy máu mũi nặng.\n- Phương án A ở Đề 2 (ĐM cảnh ngoài - Kém ưu tiên hơn C): Khi đã có phương án thắt ĐM bướm khẩu cái qua nội soi thì không ưu tiên thắt ĐM cảnh ngoài ở cổ trước vì thắt ở xa dễ tái chảy máu do tuần hoàn bàng hệ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nHiệu đính sự khác biệt giữa 2 đợt review: Câu hỏi có 2 biến thể đáp án tùy theo danh sách phương án cho trước. Ở Đề 1 (A. Thắt ĐM cảnh ngoài, B. Thắt ĐM cảnh trong, C. Thắt ĐM mặt, D. Thắt ĐM lưỡi - không có ĐM bướm khẩu cái), đáp án đúng là A (Thắt ĐM cảnh ngoài). Ở Đề 2 (A. Cảnh ngoài, B. Cảnh trong, C. Bướm khẩu cái, D. Môi trên - có ĐM bướm khẩu cái), đáp án đúng ưu tiên cao nhất là C (ĐM bướm khẩu cái) vì nguyên tắc thắt mạch cầm máu mũi là ưu tiên thắt càng gần vị trí chảy máu càng tốt để tránh tuần hoàn bàng hệ."
     },
@@ -371,10 +371,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nhét bấc mũi sau"
       ],
       "correct_idx": 0,
-      "ans": "1A (Truyền dịch, hồi sức)",
+      "ans": "A. Truyền dịch, hồi sức",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Truyền dịch, hồi sức), 2A (Hướng dẫn BN nuốt máu nếu có chảy xuống họng).",
-      "_e": 3,
-      "stem_id": "case_s312_6_tmh_r19"
+      "stem_id": "case_s312_6_tmh_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam sau tai nạn giao thông có da xanh, niêm mạc nhợt, mạch nhanh 120 lần/phút và huyết áp tụt sâu 60/40 mmHg (chỉ số sốc SI = 2,0) — đang trong tình trạng **sốc mất máu nặng**. Theo nguyên tắc cấp cứu ABC, ưu tiên sống còn đầu tiên là **Truyền dịch, hồi sức** (A) (đặt 2 đường truyền tĩnh mạch lớn truyền nhanh dịch và chuẩn bị truyền máu, đồng thời phối hợp cầm máu tại chỗ) để cứu tính mạng trước khi làm các thăm dò hình ảnh.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chụp CLVT sọ não): Sai nghiêm trọng nếu làm đầu tiên vì di chuyển bệnh nhân đang tụt HA 60/40 mmHg đi chụp CT sẽ gây ngừng tuần hoàn; chỉ chụp sau khi hồi sức huyết động ổn định.\n- Phương án C (Nhét bấc mũi trước) và D (Nhét bấc mũi sau): Thực hiện phối hợp ngay sau/song song với hồi sức, không thể thay thế ưu tiên số 1 là hồi sức chống sốc vì bệnh nhân đa chấn thương TNGT có thể còn mất máu ẩn ở các tạng khác."
     },
     {
       "id": "q_20",
@@ -386,13 +386,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Hướng dẫn BN nuốt máu nếu có chảy xuống họng",
         "B. Loại trừ CT sọ não",
         "C. Loại trừ CT nơi khác",
-        "D. Cảnh trong"
+        "D. Theo dõi sát mạch, huyết áp và tình trạng mất máu"
       ],
       "correct_idx": 0,
-      "ans": "2A (Hướng dẫn BN nuốt máu nếu có chảy xuống họng)",
+      "ans": "A. Hướng dẫn BN nuốt máu nếu có chảy xuống họng",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Truyền dịch, hồi sức), 2A (Hướng dẫn BN nuốt máu nếu có chảy xuống họng).",
-      "_e": 3,
-      "stem_id": "case_s312_6_tmh_r19"
+      "stem_id": "case_s312_6_tmh_r19",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, trong xử trí chảy máu mũi, tuyệt đối KHÔNG được **hướng dẫn bệnh nhân nuốt máu nếu có chảy xuống họng** (A — là phương án cần chọn cho câu hỏi TRỪ). Nuốt máu vào dạ dày vừa làm thầy thuốc không đánh giá được lượng máu đang chảy tiếp diễn, vừa kích thích niêm mạc dạ dày gây nôn ra máu cục dễ sặc vào đường thở (gây hội chứng Mendelson hoặc ngạt thở) và gây nhầm lẫn với xuất huyết tiêu hóa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Loại trừ chấn thương sọ não) và C (Loại trừ chấn thương nơi khác): Đều là nguyên tắc bắt buộc không thể thiếu ở bệnh nhân TNGT đang sốc nặng (HA 60/40 mmHg) trong khi máu mũi chỉ chảy rỉ rả.\n- Phương án D (Theo dõi sát mạch, huyết áp và tình trạng mất máu): Bắt buộc phải thực hiện liên tục trong hồi sức bệnh nhân sốc mất máu."
     },
     {
       "id": "q_21",
@@ -407,12 +407,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nhẹ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Mức độ nặng)",
+      "ans": "A. Nặng",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Mức độ nặng), 2B (Chảy máu mũi do vỡ giả phình mạch).",
       "is_trap": true,
       "_t": 0,
       "stem_id": "case_s312_6_tmh_r20",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử chấn thương hàm mặt/sọ mặt cách đây 3 tuần có chảy máu mũi tự cầm. Hiện tại đột ngột chảy máu mũi thành dòng không tự cầm, kèm biến đổi huyết động: mạch nhanh 110 lần/phút, huyết áp giảm 90/60 mmHg.\n- Ý 1 (Mức độ chảy máu): Máu chảy thành dòng không tự cầm kèm ảnh hưởng toàn trạng/huyết động (mạch > 100 l/p, HA tâm thu 90 mmHg) được phân loại là **Chảy máu mũi mức độ nặng (1A)**.\n- Ý 2 (Nguyên nhân): Hiện tượng chảy máu mũi ồ ạt, dữ dội ('chảy máu mũi sét đánh') xuất hiện muộn sau chấn thương sọ mặt từ vài tuần đến vài tháng (điển hình là 2-4 tuần) là bệnh cảnh kinh điển của **Chảy máu mũi do vỡ túi giả phình mạch (Traumatic pseudoaneurysm) (2B)** - thường là giả phình động mạch cảnh trong đoạn trong xoang hang (nứt thành xương bướm làm máu phun qua xoang bướm ra mũi) hoặc giả phình động mạch hàm trong/bướm khẩu cái. Ở thời điểm chấn thương ban đầu, thành động mạch bị rách không hoàn toàn được bao bọc bởi cục máu đông và mô xung quanh tạo thành túi giả phình; sau 3 tuần khối máu tụ tiêu đi hoặc áp lực máu làm vỡ túi giả phình gây chảy máu ồ ạt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án C, D (Vừa, Nhẹ - Sai): Chảy máu mũi nhẹ/vừa không làm tụt huyết áp (90/60 mmHg) kết hợp mạch nhanh 110 l/p và chảy thành dòng không tự cầm.\n- Ý 2 - Phương án A (Chảy máu mũi do chấn thương trực tiếp - Chưa phản ánh đúng bản chất muộn): Chảy máu mũi do rách niêm mạc/gãy xương trực tiếp xảy ra ngay tại thời điểm chấn thương (hoặc trong vài ngày đầu). Khi đã qua 3 tuần yên lặng rồi chảy lại thành dòng dữ dội thì cơ chế đặc hiệu phải nghĩ tới hàng đầu là vỡ túi giả phình mạch sau chấn thương (cần chụp mạch DSA cấp cứu để nút mạch).\n- B sai (Rất nặng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Nặng)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân độ chảy máu mũi của Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, bệnh nhân có máu chảy thành dòng không tự cầm kèm ảnh hưởng toàn trạng và rối loạn huyết động rõ (mạch nhanh 110 lần/phút > 100, huyết áp tụt 90/60 mmHg) được phân loại là chảy máu mũi mức độ **Nặng** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Rất nặng): Sai vì hệ thống phân độ chuẩn trong Giáo trình TMH ĐHYHN chia chảy máu mũi thành 3 mức độ: Nhẹ, Vừa và Nặng (không dùng bậc 'Rất nặng').\n- Phương án C (Vừa): Sai vì mức độ vừa có mạch nhanh nhẹ nhưng huyết áp còn ổn định chưa tụt xuống 90/60 mmHg.\n- Phương án D (Nhẹ): Sai vì mức độ nhẹ máu chỉ chảy vài giọt, tự cầm và không thay đổi mạch, huyết áp."
     },
     {
       "id": "q_22",
@@ -422,17 +422,17 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "q": "Câu 22 (Câu 17 - Ý 2/2 - K117 - YK đợt 2). Nguyên nhân chảy máu mũi",
       "options": [
         "A. Chảy máu mũi do chấn thương",
-        "B. Chảy máu mũi do vỡ giả phình mạc",
-        "C. Cảnh trong",
-        "D. Cảnh ngoài"
+        "B. Chảy máu mũi do vỡ giả phình mạch",
+        "C. Chảy máu mũi do tăng huyết áp",
+        "D. Chảy máu mũi do rối loạn đông máu"
       ],
       "correct_idx": 1,
-      "ans": "2B (Chảy máu mũi do vỡ giả phình mạch)",
+      "ans": "B. Chảy máu mũi do vỡ giả phình mạch",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Mức độ nặng), 2B (Chảy máu mũi do vỡ giả phình mạch).",
-      "_e": 4,
       "is_trap": true,
       "_t": 0,
-      "stem_id": "case_s312_6_tmh_r20"
+      "stem_id": "case_s312_6_tmh_r20",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nHiện tượng chảy máu mũi ồ ạt, thành dòng dữ dội ('chảy máu mũi sét đánh') xuất hiện muộn khoảng 2–4 tuần sau chấn thương sọ mặt (có khoảng yên lặng sau đợt chảy máu tự cầm ban đầu) là bệnh cảnh kinh điển của **Chảy máu mũi do vỡ giả phình mạch** (Traumatic pseudoaneurysm) (B) — thường ở động mạch cảnh trong đoạn xoang hang vỡ qua thành xoang bướm hoặc động mạch hàm trong/bướm khẩu cái. Cần chụp mạch DSA cấp cứu để nút mạch.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chảy máu mũi do chấn thương): Chưa đúng với cơ chế muộn sau 3 tuần vì chảy máu do rách niêm mạc/gãy xương trực tiếp xảy ra ngay tại thời điểm chấn thương hoặc vài ngày đầu.\n- Phương án C (Chảy máu mũi do tăng huyết áp): Sai vì huyết áp bệnh nhân hiện tụt 90/60 mmHg và có tiền sử chấn thương hàm mặt đặc hiệu cách 3 tuần.\n- Phương án D (Chảy máu mũi do rối loạn đông máu): Sai vì không có bệnh sử xuất huyết toàn thân mà chỉ có tiền sử chấn thương hàm mặt 3 tuần trước."
     },
     {
       "id": "q_23",
@@ -447,10 +447,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nội soi TMH"
       ],
       "correct_idx": 0,
-      "ans": "1A (X-quang tim phổi)",
+      "ans": "A. Xquang tim phổi",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (X-quang tim phổi), 2A (Đốt điểm mạch bằng bạc nitrat).",
-      "_e": 5,
-      "stem_id": "case_s312_6_tmh_r21"
+      "stem_id": "case_s312_6_tmh_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ trẻ nam 8 tuổi chảy máu mũi tái diễn nhiều lần trong 1 tháng do ngoáy mũi giãn điểm mạch Kiesselbach, việc thăm khám cần đo mạch - huyết áp, nội soi TMH kiểm tra hốc mũi và làm công thức máu + đông máu cơ bản để loại trừ bệnh lý huyết học tiềm ẩn. Chụp **X-quang tim phổi** (A) là cận lâm sàng không cần thiết (đáp án đúng của câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (CTM, Đông máu): Cần làm ở trẻ chảy máu mũi tái diễn nhiều lần trong 1 tháng để loại trừ giảm tiểu cầu hoặc rối loạn đông máu.\n- Phương án C (Đo HA, M): Luôn cần thực hiện bước đầu để đánh giá huyết động và mức độ mất máu.\n- Phương án D (Nội soi TMH): Rất cần thiết để xác định điểm mạch giãn ở vách ngăn và loại trừ dị vật hay khối u mũi."
     },
     {
       "id": "q_24",
@@ -465,10 +465,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thắt mạch"
       ],
       "correct_idx": 0,
-      "ans": "2A (Đốt điểm mạch bằng bạc nitrat)",
+      "ans": "A. Đốt điểm mạch bằng bạc nitrat",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (X-quang tim phổi), 2A (Đốt điểm mạch bằng bạc nitrat).",
-      "_e": 5,
-      "stem_id": "case_s312_6_tmh_r21"
+      "stem_id": "case_s312_6_tmh_r21",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nKhi đã nội soi xác định nguyên nhân chảy máu mũi trước tái diễn mức độ nhẹ ở trẻ em là giãn điểm mạch Kiesselbach ở vách ngăn mũi trái (do thói quen ngoáy mũi), phương pháp điều trị đặc hiệu, an toàn và hiệu quả cao tại phòng khám là **Đốt điểm mạch bằng bạc nitrat** (AgNO₃) (A) giúp đông vón bề mặt và xơ hóa các mao mạch nông, kết hợp bôi mỡ làm ẩm và hướng dẫn trẻ bỏ thói quen ngoáy mũi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Nút mạch), C (Chụp mạch) và D (Thắt mạch): Đều là các thủ thuật/phẫu thuật xâm lấn lớn chỉ định cho chảy máu mũi nặng, chảy máu mũi sau không đáp ứng nhét bấc hoặc vỡ giả phình mạch/u mạch lớn, tuyệt đối không chỉ định cho giãn điểm mạch Kiesselbach mức độ nhẹ."
     },
     {
       "id": "q_25",
@@ -483,10 +483,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chảy máu mũi sau mức độ nhẹ"
       ],
       "correct_idx": 0,
-      "ans": "1A (Chảy máu mũi trước mức độ nhẹ)",
+      "ans": "A. Chảy máu mũi trước mức độ nhẹ",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Chảy máu mũi trước mức độ nhẹ), 2B (Đốt nitrat bạc).",
-      "_e": 6,
-      "stem_id": "case_s312_6_tmh_r22"
+      "stem_id": "case_s312_6_tmh_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo tiêu chuẩn phân độ của Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, trẻ nam có thói quen cậy mũi, máu chảy ra cửa mũi trước, tự cầm nhanh sau 2 phút ép mũi và đã hết chảy khi đến khám, không rối loạn toàn trạng được chẩn đoán là **Chảy máu mũi trước mức độ nhẹ** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chảy máu mũi trước mức độ vừa): Sai vì mức độ vừa máu chảy thành dòng, không tự cầm (phải nhét bấc), mạch nhanh nhẹ, da niêm mạc hơi nhợt.\n- Phương án C (Chảy máu mũi trước mức độ nặng): Sai vì mức độ nặng có thay đổi toàn trạng rõ, tụt huyết áp, mạch nhanh nhỏ hoặc Hb giảm nặng.\n- Phương án D (Chảy máu mũi sau mức độ nhẹ): Sai vì máu chảy ra cửa mũi trước do cậy mũi (vùng điểm mạch Kiesselbach), không phải chảy xuống thành sau họng."
     },
     {
       "id": "q_26",
@@ -501,10 +501,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chụp mạch"
       ],
       "correct_idx": 1,
-      "ans": "2B (Đốt nitrat bạc)",
+      "ans": "B. Đốt nitrat bạc",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1A (Chảy máu mũi trước mức độ nhẹ), 2B (Đốt nitrat bạc).",
-      "_e": 6,
-      "stem_id": "case_s312_6_tmh_r22"
+      "stem_id": "case_s312_6_tmh_r22",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nVới chảy máu mũi trước mức độ nhẹ ở trẻ hay cậy mũi do tổn thương điểm mạch Kiesselbach ở phần trước vách ngăn, xử trí tại chỗ đặc hiệu để dự phòng tái phát là **Đốt nitrat bạc** (AgNO₃) (B) tại điểm mạch giãn, kết hợp dưỡng ẩm niêm mạc mũi và tư vấn bỏ thói quen ngoáy mũi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Thắt ĐM), C (Nút mạch) và D (Chụp mạch): Sai hoàn toàn vì đây là các biện pháp cầm máu bậc cao dành cho chảy máu mũi nặng, chảy máu mũi sau thất bại với nhét bấc hoặc tổn thương động mạch lớn/giả phình mạch."
     },
     {
       "id": "q_27",
@@ -515,14 +515,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Nhét bấc cầm máu cho bệnh nhân",
         "B. Nội soi tai mũi họng tìm nguyên nhân chảy máu",
-        "C. Cảnh trong",
-        "D. Cảnh ngoài"
+        "C. Thắt động mạch cảnh ngoài",
+        "D. Chụp CLVT sọ não"
       ],
       "correct_idx": 1,
-      "ans": "1B (Nội soi tai mũi họng tìm nguyên nhân chảy máu)",
+      "ans": "B. Nội soi tai mũi họng tìm nguyên nhân chảy máu",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1B (Nội soi tai mũi họng tìm nguyên nhân chảy máu), 2C (Gắp dị vật ra ngoài qua đường mũi trước).",
       "stem_id": "case_s312_6_tmh_r23",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Trẻ nhỏ 3 tuổi, chảy mủ thối một bên mũi (bên trái) kèm chảy máu mũi trước bên trái thành giọt tự cầm. Trong Tai Mũi Họng nhi khoa, triệu chứng **'chảy mủ thối lẳn máu một bên hốc mũi ở trẻ nhỏ'** được coi là do **Dị vật hốc mũi** cho đến khi chứng minh được nguyên nhân khác.\n- Ý 1: Khi trẻ đến khám máu đã tự cầm, không có chỉ định nhét bấc mũi ngay (vì nếu có dị vật mà nhét bấc sẽ đẩy dị vật tụt sâu vào cửa mũi sau/đường thở). Xử trí tiếp theo đúng đắn nhất là **Nội soi Tai Mũi Họng tìm nguyên nhân chảy máu (1B)**.\n- Ý 2: Khi nội soi phát hiện dị vật đồ chơi ở hốc mũi trái, nguyên tắc lấy dị vật hốc mũi là cố định tốt đầu trẻ, đặt thuốc co mạch - gây tê tại chỗ, sử dụng dụng cụ thích hợp (móc tù cho dị vật tròn nhẵn hoặc kẹp/pince cho dị vật dẹt/mềm) luồn qua phía trên và ra sau dị vật để **kéo/gắp dị vật ra ngoài qua đường cửa mũi trước (2C)**, sau đó hút sạch mủ, rửa mũi và dùng kháng sinh/chống viêm tại chỗ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Nhét bấc cầm máu - Sai): Máu chỉ chảy thành giọt và đã tự cầm; hơn nữa nhét bấc khi chưa soi kiểm tra sẽ đẩy dị vật vào họng - thanh khí quản gây tắc nghẽn đường thở cấp tính.\n- Ý 2 - Phương án A (Đẩy dị vật ra thành sau họng để tự rơi - Sai nghiêm trọng): Đẩy dị vật qua cửa mũi sau xuống họng ở trẻ 3 tuổi đang khóc/hít vào sâu sẽ làm dị vật rơi thẳng vào thanh - khí - phế quản gây hội chứng xâm nhập và ngạt thở tối cấp.\n- Ý 2 - Phương án B (Rửa mũi để dị vật trôi ra ngoài - Sai): Bơm rửa nước vào bên mũi có dị vật cứng (đồ chơi) không làm dị vật trôi ra trước được mà còn dễ đẩy dị vật tụt ra sau và gây sặc mủ/dị vật vào phổi.\n- C sai (Cảnh trong): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nội soi tai mũi họng tìm nguyên nhân chảy máu).\n- D sai (Cảnh ngoài): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nội soi tai mũi họng tìm nguyên nhân chảy máu)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ trẻ nhỏ 3 tuổi có biểu hiện **chảy mủ một bên mũi kéo dài 3 ngày kèm chảy máu mũi trước cùng bên thành giọt tự cầm**, dấu hiệu kinh điển này phải nghĩ ngay đến dị vật hốc mũi. Vì máu đã tự cầm, bước xử trí đúng đắn nhất tiếp theo là **Nội soi tai mũi họng tìm nguyên nhân chảy máu** (B) để quan sát trực tiếp dị vật và tổn thương niêm mạc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhét bấc cầm máu): Sai nguy hiểm vì máu đã tự cầm, hơn nữa nhét bấc khi chưa soi sẽ đẩy dị vật tụt sâu ra cửa mũi sau rơi vào đường thở gây ngạt.\n- Phương án C (Thắt động mạch cảnh ngoài): Sai hoàn toàn vì đây là chảy máu mũi nhẹ thành giọt tự cầm do nguyên nhân tại chỗ.\n- Phương án D (Chụp CLVT sọ não): Sai vì không có triệu chứng thần kinh hay chấn thương sọ não, nội soi mũi là phương pháp trực tiếp và nhanh nhất."
     },
     {
       "id": "q_28",
@@ -534,13 +534,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Đẩy dị vật ra thành sau họng để tự rơi",
         "B. Rửa mũi để dị vật trôi ra ngoài",
         "C. Gắp dị vật ra ngoài qua đường mũi trước",
-        "D. Cảnh trong"
+        "D. Cho kháng sinh đường uống và theo dõi tại nhà"
       ],
       "correct_idx": 2,
-      "ans": "2C (Gắp dị vật ra ngoài qua đường mũi trước)",
+      "ans": "C. Gắp dị vật ra ngoài qua đường mũi trước",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1B (Nội soi tai mũi họng tìm nguyên nhân chảy máu), 2C (Gắp dị vật ra ngoài qua đường mũi trước).",
       "stem_id": "case_s312_6_tmh_r23",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Trẻ nhỏ 3 tuổi, chảy mủ thối một bên mũi (bên trái) kèm chảy máu mũi trước bên trái thành giọt tự cầm. Trong Tai Mũi Họng nhi khoa, triệu chứng **'chảy mủ thối lẳn máu một bên hốc mũi ở trẻ nhỏ'** được coi là do **Dị vật hốc mũi** cho đến khi chứng minh được nguyên nhân khác.\n- Ý 1: Khi trẻ đến khám máu đã tự cầm, không có chỉ định nhét bấc mũi ngay (vì nếu có dị vật mà nhét bấc sẽ đẩy dị vật tụt sâu vào cửa mũi sau/đường thở). Xử trí tiếp theo đúng đắn nhất là **Nội soi Tai Mũi Họng tìm nguyên nhân chảy máu (1B)**.\n- Ý 2: Khi nội soi phát hiện dị vật đồ chơi ở hốc mũi trái, nguyên tắc lấy dị vật hốc mũi là cố định tốt đầu trẻ, đặt thuốc co mạch - gây tê tại chỗ, sử dụng dụng cụ thích hợp (móc tù cho dị vật tròn nhẵn hoặc kẹp/pince cho dị vật dẹt/mềm) luồn qua phía trên và ra sau dị vật để **kéo/gắp dị vật ra ngoài qua đường cửa mũi trước (2C)**, sau đó hút sạch mủ, rửa mũi và dùng kháng sinh/chống viêm tại chỗ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Nhét bấc cầm máu - Sai): Máu chỉ chảy thành giọt và đã tự cầm; hơn nữa nhét bấc khi chưa soi kiểm tra sẽ đẩy dị vật vào họng - thanh khí quản gây tắc nghẽn đường thở cấp tính.\n- Ý 2 - Phương án A (Đẩy dị vật ra thành sau họng để tự rơi - Sai nghiêm trọng): Đẩy dị vật qua cửa mũi sau xuống họng ở trẻ 3 tuổi đang khóc/hít vào sâu sẽ làm dị vật rơi thẳng vào thanh - khí - phế quản gây hội chứng xâm nhập và ngạt thở tối cấp.\n- Ý 2 - Phương án B (Rửa mũi để dị vật trôi ra ngoài - Sai): Bơm rửa nước vào bên mũi có dị vật cứng (đồ chơi) không làm dị vật trôi ra trước được mà còn dễ đẩy dị vật tụt ra sau và gây sặc mủ/dị vật vào phổi.\n- D sai (Cảnh trong): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Gắp dị vật ra ngoài qua đường mũi trước)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, nguyên tắc lấy dị vật hốc mũi ở trẻ em là cố định tốt đầu trẻ, đặt thuốc co mạch - gây tê tại chỗ và dùng dụng cụ thích hợp (móc tù cho dị vật tròn nhẵn hoặc pince/kẹp cho dị vật dẹt) luồn ra sau dị vật để **Gắp dị vật ra ngoài qua đường mũi trước** (C), sau đó hút sạch mủ và nhỏ thuốc sát khuẩn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Đẩy dị vật ra thành sau họng để tự rơi): Sai nghiêm trọng (chống chỉ định tuyệt đối) vì ở trẻ 3 tuổi đang khóc hít sâu, đẩy dị vật xuống họng sẽ làm dị vật rơi vào thanh - khí - phế quản gây ngạt thở cấp.\n- Phương án B (Rửa mũi để dị vật trôi ra ngoài): Sai vì áp lực nước không đẩy được dị vật đồ chơi cứng ra trước mà còn dễ đẩy tụt ra sau hoặc gây sặc mủ vào phổi.\n- Phương án D (Cho kháng sinh đường uống và theo dõi tại nhà): Sai vì dị vật bỏ quên tiếp tục gây viêm loét, hoại tử niêm mạc mũi và nguy cơ rơi vào đường thở."
     },
     {
       "id": "q_29",
@@ -555,10 +555,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chảy máu mũi trước mức độ vừa"
       ],
       "correct_idx": 3,
-      "ans": "1D (Chảy máu mũi trước mức độ vừa)",
+      "ans": "D. Chảy máu mũi trước mức độ vừa",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1D (Chảy máu mũi trước mức độ vừa), 2B (Cầm máu mũi).",
-      "_e": 8,
-      "stem_id": "case_s312_6_tmh_r24"
+      "stem_id": "case_s312_6_tmh_r24",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo tiêu chuẩn phân độ chảy máu mũi (Giáo trình TMH ĐHYHN), bệnh nhân chảy máu xuất phát từ hốc mũi trước, không tự cầm, mạch nhanh 110 lần/phút nhưng huyết áp chưa tụt (100/70 mmHg) và Hb ở mức 90 g/L (nằm trong khoảng 70–100 g/L). Do đó chẩn đoán chính xác là **Chảy máu mũi trước mức độ vừa** (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chảy máu mũi sau mức độ nặng): Sai cả về vị trí (đề bài nêu rõ máu chảy từ hốc mũi trước; máu khạc chỉ do chảy tràn ra sau) lẫn mức độ (mức độ nặng phải có tụt HA < 90 mmHg hoặc Hb < 70 g/L).\n- Phương án B (Chảy máu mũi trước mức độ nhẹ): Sai vì máu không tự cầm, mạch đã nhanh 110 l/p và Hb giảm còn 90 g/L.\n- Phương án C (Chảy máu mũi sau mức độ nhẹ): Sai cả về vị trí lẫn mức độ mất máu."
     },
     {
       "id": "q_30",
@@ -570,13 +570,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Xét nghiệm Dengue",
         "B. Cầm máu mũi",
         "C. Nội soi tai mũi họng",
-        "D. chảy máu mũi từ hốc mũi trước"
+        "D. Chụp CLVT mũi xoang"
       ],
       "correct_idx": 1,
-      "ans": "2B (Cầm máu mũi)",
+      "ans": "B. Cầm máu mũi",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1D (Chảy máu mũi trước mức độ vừa), 2B (Cầm máu mũi).",
       "stem_id": "case_s312_6_tmh_r24",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 19 tuổi, sốt cao 39°C ngày thứ 3, vào viện vì chảy máu mũi từ hốc mũi trước không tự cầm (thỉnh thoảng chảy tràn ra sau nên khạc ra máu), mạch 110 lần/phút, HA 100/70 mmHg, Hb 90 g/L, tiểu cầu giảm sâu còn 32 G/L.\n- Ý 1: Xác định vị trí và mức độ: Máu chảy xuất phát từ hốc mũi trước, không tự cầm được; về toàn trạng huyết áp chưa tụt (100/70 mmHg) nhưng mạch đã nhanh (110 l/p) và Hb giảm xuống 90 g/L (nằm trong khoảng 70-100 g/L). Do đó chẩn đoán chính xác là **Chảy máu mũi trước mức độ vừa (1D)**.\n- Ý 2: Bệnh nhân đang chảy máu mũi không tự cầm trên nền giảm tiểu cầu nặng (32 G/L) nghĩ tới Sốt xuất huyết Dengue. Khi vừa nhập viện, hành động cấp cứu cần ưu tiên thực hiện ngay là **Cầm máu mũi (2B)** (bằng cách đặt Merocel hoặc nhét bấc mũi trước thấm dầu parafin/mỡ kháng sinh thật nhẹ nhàng tránh làm rách thêm niêm mạc), sau đó mới tiến hành xét nghiệm khẳng định Dengue (NS1Ag, IgM) và truyền dịch/tiểu cầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Chảy máu mũi sau mức độ nặng - Sai): Đề bài nêu rõ 'chảy máu mũi từ hốc mũi trước' (máu khạc ra chỉ là một phần chảy tràn xuống họng khi nằm/ngửa đầu), đồng thời HA 100/70 mmHg và Hb 90 g/L là mức độ vừa, chưa phải mức độ nặng (HA tụt < 90 mmHg, Hb < 70 g/L).\n- Ý 1 - Phương án B, C (Mức độ nhẹ - Sai): Chảy máu không tự cầm, mạch 110 l/p và Hb 90 g/L đã vượt quá mức độ nhẹ.\n- Ý 2 - Phương án A (Xét nghiệm Dengue - Chưa phải ưu tiên số 1): Xét nghiệm tìm căn nguyên (Dengue) là cần thiết nhưng phải thực hiện sau khi đã xử trí cầm máu cấp cứu cho bệnh nhân đang chảy máu không tự cầm.\n- D sai (chảy máu mũi từ hốc mũi trước): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Cầm máu mũi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân sốt cao 39°C ngày thứ 3, tiểu cầu giảm nặng (32 G/L) rất gợi ý Sốt xuất huyết Dengue, nhưng hiện tại đang chảy máu mũi không tự cầm với mạch 110 lần/phút và Hb 90 g/L. Theo nguyên tắc cấp cứu, hành động ưu tiên hàng đầu ngay khi nhập viện là **Cầm máu mũi** (B) (đặt Merocel hoặc nhét bấc mũi trước thấm mỡ nhẹ nhàng tránh tổn thương thêm niêm mạc) để chặn ngay nguy cơ tiến triển sang sốc mất máu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Xét nghiệm Dengue): Cần thực hiện để khẳng định căn nguyên nhưng đứng sau bước cầm máu cấp cứu khi bệnh nhân đang chảy máu mũi không tự cầm.\n- Phương án C (Nội soi tai mũi họng): Khi máu đang chảy liên tục trên nền tiểu cầu 32 G/L, cần ưu tiên cầm máu mũi trước và hạn chế thao tác nội soi gây sang chấn thêm niêm mạc.\n- Phương án D (Chụp CLVT mũi xoang): Sai vì không có chỉ định trong cấp cứu chảy máu mũi do sốt xuất huyết giảm tiểu cầu."
     },
     {
       "id": "q_31",
@@ -591,10 +591,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Bệnh nhân chảy máu mũi trước mức độ vừa"
       ],
       "correct_idx": 2,
-      "ans": "1C (Bệnh nhân bị chảy máu mũi do vỡ mạch máu ở mũi trên nền THA - lưu ý 1A cũng đúng về phân độ)",
+      "ans": "C. Bệnh nhân bị chảy máu mũi do vỡ mạch máu ở mũi",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1C (Bệnh nhân bị chảy máu mũi do vỡ mạch máu ở mũi trên nền THA - lưu ý 1A cũng đúng về phân độ), 2B (Dùng thu.",
-      "_e": 9,
-      "stem_id": "case_s312_6_tmh_r25"
+      "stem_id": "case_s312_6_tmh_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ bệnh nhân nữ cao tuổi (80 tuổi) có cơn tăng huyết áp độ 3 (HA 180/100 mmHg), thành các tiểu động mạch ở niêm mạc mũi bị xơ vữa và kém đàn hồi nên khi huyết áp tăng vọt sẽ làm **vỡ mạch máu ở mũi** (C) gây chảy máu mũi (thường được ví như 'van an toàn' cảnh báo tăng huyết áp nguy hiểm).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Bệnh nhân chảy máu mũi trước mức độ nhẹ): Về phân độ lâm sàng (tự cầm, mạch 82 l/p, Hb 100 g/L) nhận định này cũng hợp lý, tuy nhiên câu hỏi tập trung vào cơ chế bệnh sinh tăng huyết áp gây vỡ mạch ở người cao tuổi (C là đáp án trọng tâm theo key Bộ môn TMH).\n- Phương án B (Mất nhiều máu nên huyết áp tăng cao để bù trừ): Sai hoàn toàn về sinh lý bệnh; mất máu nhiều gây tụt huyết áp và mạch nhanh nhỏ, không làm HA vọt lên 180/100 mmHg với mạch 82 l/p.\n- Phương án D (Chảy máu mũi trước mức độ vừa): Sai vì máu chảy 1 bên tự cầm và mạch hoàn toàn bình thường (82 l/p)."
     },
     {
       "id": "q_32",
@@ -609,10 +609,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thắt mạch"
       ],
       "correct_idx": 1,
-      "ans": "2B (Dùng thuốc hạ áp ngay)",
+      "ans": "B. Dùng thuốc hạ áp ngay",
       "hint": "Gợi ý (Lec 2: Chảy máu mũi (Xử trí)): Đối chiếu chuẩn kiến thức Lec 2: Chảy máu mũi (Xử trí) ĐHYHN. Đáp án chuẩn: 1C (Bệnh nhân bị chảy máu mũi do vỡ mạch máu ở mũi trên nền THA - lưu ý 1A cũng đúng về phân độ), 2B (Dùng thu.",
-      "_e": 9,
-      "stem_id": "case_s312_6_tmh_r25"
+      "stem_id": "case_s312_6_tmh_r25",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nHiện tại chảy máu mũi đã tự cầm nhưng huyết áp bệnh nhân đang tăng rất cao ở ngưỡng nguy hiểm (180/100 mmHg - tăng huyết áp độ 3), đe dọa tái chảy máu mũi hoặc tai biến xuất huyết não. Do đó xử trí cấp thiết tiếp theo là **Dùng thuốc hạ áp ngay** (B) để đưa huyết áp xuống mức an toàn một cách có kiểm soát, đồng thời phối hợp chuyên khoa Tim mạch theo dõi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Nhét gạc cầm máu...): Chưa cần thiết vì hiện tại máu mũi đã tự cầm; nhét gạc khi không chảy máu gây đau đớn và kích thích làm huyết áp tăng vọt thêm.\n- Phương án C (Dừng ngay thuốc chống kết tập tiểu cầu): Sai nghiêm trọng vì tự ý ngưng đột ngột thuốc chống kết tập tiểu cầu ở bệnh nhân đặt stent mạch vành có nguy cơ cao gây huyết khối cấp tắc stent dẫn đến nhồi máu cơ tim tử vong, trong khi tác dụng thuốc còn kéo dài 7–10 ngày.\n- Phương án D (Thắt mạch): Sai hoàn toàn vì chảy máu mũi nhẹ đã tự cầm không có chỉ định phẫu thuật thắt mạch."
     },
     {
       "id": "q_33",
@@ -655,7 +655,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 3: Viêm tai giữa mạn",
       "q": "Câu 35 (Câu 26 - K117 - YK đợt 4). Đặc điểm trong viêm tai giữa mạn tính ko nguy hiểm, trừ?",
       "options": [
-        "A. Lỗ thủng màng trùng",
+        "A. Lỗ thủng màng chùng",
         "B. Mủ nhầy",
         "C. Lỗ thủng màng căng, bờ gọn, không sát xương",
         "D. Điếc dẫn truyền nhẹ đến vừa"
@@ -672,10 +672,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 36,
       "part": "Phần II",
       "topic": "Lec 3: Viêm tai giữa mạn",
-      "q": "Câu 36 (Câu 27 - K117 - YK đợt 1). Cho các triệu chứng của viêm tai giữa không nguy hiểm.... chọn đáp án sai:",
+      "q": "Câu 36 (Câu 27 - K117 - YK đợt 1). Về viêm tai giữa mạn tính không nguy hiểm, chọn đáp án sai:",
       "options": [
         "A. Là viêm tai giữa mạn tính không nguy hiểm",
-        "B. Kéo dài trên 2 tháng (3 tháng mới đúng)",
+        "B. Kéo dài trên 2 tháng",
         "C. Bệnh tích chỉ khu trú ở niêm mạc",
         "D. Không gây biến chứng nội sọ"
       ],
@@ -697,7 +697,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Điếc hỗn hợp"
       ],
       "correct_idx": 0,
-      "ans": "A. Điếc dẫn truyền nhẹ (hoặc nhẹ - vừa)",
+      "ans": "A. Điếc dẫn truyền nhẹ",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: A. Điếc dẫn truyền nhẹ (hoặc nhẹ - vừa).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Viêm tai giữa mạn tính không nguy hiểm (VTG mạn tính mủ nhầy), bệnh tích chỉ khu trú ở niêm mạc và gây thủng phần màng căng của màng nhĩ, trong khi chuỗi xương con (búa - đe - bàn đạp) về cơ bản vẫn còn nguyên vẹn và tai trong (ốc tai) chưa bị tổn thương. Do chỉ giảm diện tích rung động của màng nhĩ nên trên thính lực đồ đơn âm (Pure-tone audiometry), bệnh nhân biểu hiện **Nghe kém (điếc) dẫn truyền mức độ nhẹ đến vừa** (đường cốt đạo bình thường nằm trên mức 20-25 dB, đường khí đạo hạ thấp khoảng 25-45 dB tạo khoảng cách khí - xương ABG khoảng 15-30 dB).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Điếc dẫn truyền nặng - Sai): Điếc dẫn truyền nặng (mức mất thính lực đường khí 50-60 dB, ABG > 40 dB) chỉ xảy ra khi có gián đoạn hoặc tiêu hủy chuỗi xương con (như tiêu ngành xuống xương đe, tiêu chỏm xương bàn đạp) - thường gặp trong **Viêm tai giữa mạn tính nguy hiểm (có cholesteatoma)**.\n- Phương án C (Điếc tiếp nhận - Sai): Điếc tiếp nhận là tổn thương ốc tai hoặc dây thần kinh số VIII (lão thính, điếc nghề nghiệp, nhiễm độc tai do thuốc, viêm mê nhĩ).\n- Phương án D (Điếc hỗn hợp - Sai): Điếc hỗn hợp (cả đường khí và đường xương đều hạ thấp, còn khoảng ABG) gặp trong VTG mạn tính nguy hiểm giai đoạn muộn khi độc tố hoặc cholesteatoma đã xâm lấn qua cửa sổ bầu dục/cửa sổ tròn hoặc ăn mòn ống bán khuyên gây tổn thương tai trong.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Đáp án giữ nguyên là A."
     },
@@ -709,9 +709,9 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "q": "Câu 38 (Câu 29 - K117 - PH). đặc điểm của viêm tai giữa mạn tính nguy hiểm, trừ",
       "options": [
         "A. Lỗ thủng màng căng không sát xương",
-        "B. Lỗ thủng màng trùng sát xương",
+        "B. Lỗ thủng màng chùng sát xương",
         "C. Cholesteatoma",
-        "D. Lỗ thủ màng căng bờ nham nhở sát xương"
+        "D. Lỗ thủng màng căng bờ nham nhở sát xương"
       ],
       "correct_idx": 0,
       "ans": "A. Lỗ thủng màng căng không sát xương",
@@ -762,7 +762,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "q": "Câu 41 (Câu 32 - K117 - YK đợt 3). Đặc điểm VTG mạn tính nguy hiểm:",
       "options": [
         "A. Bệnh tích chủ yếu ở thượng nhĩ, sào bào",
-        "B. Nhất định phải có cholestetoma",
+        "B. Nhất định phải có cholesteatoma",
         "C. Có thể phẫu thuật khoét xương chũm đơn thuần",
         "D. Không gây biến chứng nội sọ"
       ],
@@ -818,7 +818,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Vá nhĩ"
       ],
       "correct_idx": 1,
-      "ans": "B. Vá nhĩ + nạo VA (lưu ý: thực hiện nạo VA giải quyết nguyên nhân và làm khô tai trước khi vá nhĩ)",
+      "ans": "B. Vá nhĩ + nạo VA",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: B. Vá nhĩ + nạo VA (lưu ý: thực hiện nạo VA giải quyết nguyên nhân và làm khô tai trước khi vá nhĩ).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nữ 5 tuổi bị chảy dịch tai mủ nhầy 2 năm, nội soi thấy thủng màng căng không sát xương (Viêm tai giữa mạn tính không nguy hiểm / mủ nhầy) trên nền VA quá phát độ III. Theo Giáo trình Tai Mũi Họng - ĐHYHN, nguyên tắc điều trị toàn diện Viêm tai giữa mạn tính không nguy hiểm gồm 3 mục tiêu: (1) **Giải quyết nguyên nhân ở mũi họng**: Nạo VA quá phát độ III để giải phóng lỗ vòi nhĩ và triệt tiêu ổ nhiễm khuẩn vùng vòm mũi họng lan lên tai; (2) **Làm khô tai**: Điều trị nội khoa và làm thuốc tai tại chỗ cho đến khi hòm nhĩ khô, hết viêm; (3) **Phục hồi giải phẫu và chức năng nghe**: Phẫu thuật vá màng nhĩ (Myringoplasty/Tympanoplasty type I) khi tai đã khô ổn định để đóng kín hòm nhĩ, ngăn ngừa tái nhiễm và phục hồi sức nghe.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chỉ điều trị nội khoa - Chưa triệt để): Chỉ làm khô tai tạm thời cho đợt viêm hiện tại; nếu không nạo VA độ III và không đóng lỗ thủng thì bệnh sẽ tái phát liên tục mỗi khi viêm mũi họng.\n- Phương án C (Chỉ nạo VA - Chưa hoàn chỉnh): Giải quyết được nguyên nhân nhưng nếu lỗ thủng màng nhĩ rộng kéo dài 2 năm không tự liền thì vẫn cần vá nhĩ để phục hồi thính lực và bảo vệ hòm nhĩ.\n- Phương án D (Chỉ vá nhĩ - Sai nguyên tắc): Nếu chỉ vá nhĩ mà không nạo VA quá phát độ III và không làm khô tai trước thì vòi nhĩ vẫn tắc và nhiễm trùng, mảnh ghép màng nhĩ chắc chắn sẽ bị bong thủng lại.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi lâm sàng rõ ràng. Cần lưu ý nguyên tắc điều trị ngoại khoa ở trẻ 5 tuổi có VTG mạn mủ nhầy kèm VA quá phát độ III: trước hết phải điều trị nội khoa làm khô tai và **Nạo VA** (giải quyết nguyên nhân gây tắc và viêm vòi nhĩ); đối với phẫu thuật Vá nhĩ ở trẻ 5 tuổi, nhiều quan điểm chờ trẻ lớn hơn (> 6-8 tuổi khi chức năng vòi nhĩ ổn định) hoặc kết hợp vá nhĩ khi tai đã khô hoàn toàn. Trong khuôn khổ câu hỏi trắc nghiệm tổng hợp toàn bộ kế hoạch điều trị nguyên nhân và phục hồi màng nhĩ cho bệnh nhân này, đáp án của đề là B (Vá nhĩ + Nạo VA, sau khi đã điều trị nội khoa làm khô tai)."
     },
@@ -835,10 +835,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thủng màng nhĩ do chấn thương"
       ],
       "correct_idx": 1,
-      "ans": "1B (Lỗ thủng rộng màng căng, đáy nhĩ ẩm)",
+      "ans": "B. Lỗ thủng rộng màng căng, đáy nhĩ ẩm",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (Lỗ thủng rộng màng căng, đáy nhĩ ẩm), 2A (Điều trị nội khoa và làm thuốc tai).",
-      "_e": 10,
-      "stem_id": "case_s312_6_tmh_r38"
+      "stem_id": "case_s312_6_tmh_r38",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nQuan sát hình ảnh nội soi màng nhĩ trong bệnh cảnh viêm tai giữa mạn tính không nguy hiểm (mủ nhầy): có **lỗ thủng rộng ở phần màng căng** (hình quả thận/hạt đậu), bờ lỗ thủng gọn nhẵn, còn vành màng nhĩ ngoại vi không sát khung xương, niêm mạc **đáy hòm nhĩ hồng và ẩm ướt** do dịch nhầy -> chọn **B. Lỗ thủng rộng màng căng, đáy nhĩ ẩm**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Lỗ thủng rộng màng căng, sát xương) và C (Lỗ thủng bờ nham nhở, sát xương): Sai vì trên ảnh vẫn còn viền màng nhĩ ngoại vi bao quanh, bờ rất gọn nhẵn; thủng sát xương và bờ nham nhở là đặc điểm của viêm tai giữa mạn tính nguy hiểm.\n- Phương án D (Thủng màng nhĩ do chấn thương): Sai vì thủng cấp do chấn thương có hình rách nhọn/tam giác, bờ rướm máu trên nền bệnh nhân có tiền sử chấn thương tai, không phải VTG mạn tính."
     },
     {
       "id": "q_46",
@@ -853,10 +853,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Cho BN về theo dõi"
       ],
       "correct_idx": 0,
-      "ans": "2A (Điều trị nội khoa và làm thuốc tai)",
+      "ans": "A. Điều trị nội khoa và làm thuốc tai",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (Lỗ thủng rộng màng căng, đáy nhĩ ẩm), 2A (Điều trị nội khoa và làm thuốc tai).",
-      "_e": 10,
-      "stem_id": "case_s312_6_tmh_r38"
+      "stem_id": "case_s312_6_tmh_r38",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, trên bệnh nhân viêm tai giữa mạn tính mủ nhầy (không nguy hiểm) có lỗ thủng màng căng không sát xương và đáy hòm nhĩ đang ẩm (đang chảy dịch), không được phẫu thuật vá nhĩ ngay vì mảnh ghép dễ bong. Xử trí chuẩn ở giai đoạn này là **Điều trị nội khoa và làm thuốc tai** (A) (hút sạch dịch nhầy và nhỏ thuốc tai không độc tai kết hợp kháng sinh toàn thân khi cần) để làm khô tai hoàn toàn trước khi xét phẫu thuật vá nhĩ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Phẫu thuật): Sai ở thời điểm tai đang ướt; phẫu thuật vá nhĩ trong VTG mạn không nguy hiểm chỉ chỉ định khi tai đã khô ổn định ít nhất 1–3 tháng.\n- Phương án C (Điều trị nội khoa đơn thuần): Chưa đủ vì thiếu bước làm thuốc tai tại chỗ (hút rửa sạch dịch mủ nhầy và nhỏ thuốc tai), vốn giữ vai trò quyết định giúp khô hòm nhĩ.\n- Phương án D (Cho BN về theo dõi): Sai vì hòm nhĩ đang viêm tiết dịch cần điều trị tích cực để tránh bội nhiễm lan rộng."
     },
     {
       "id": "q_47",
@@ -868,13 +868,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Mổ cấp cứu",
         "B. Điều trị nội khoa hết mủ rồi mới mổ",
         "C. Điều trị nội khoa tích cực",
-        "D. Phẫu thuật càng sớm càng tốt (kết hợp điều trị nội khoa trước mổ, không chờ hết mủ mới mổ)"
+        "D. Phẫu thuật càng sớm càng tốt"
       ],
       "correct_idx": 3,
-      "ans": "Phẫu thuật càng sớm càng tốt (kết hợp điều trị nội khoa trước mổ, không chờ hết mủ mới mổ)",
+      "ans": "D. Phẫu thuật càng sớm càng tốt",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1: Phẫu thuật càng sớm càng tốt (kết hợp điều trị nội khoa trước mổ, không chờ hết mủ mới mổ) | 2D (A+C: Lấy b.",
-      "_e": 11,
-      "stem_id": "case_s312_6_tmh_r39"
+      "stem_id": "case_s312_6_tmh_r39",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân chảy dịch tai mùi thối khẳn và nghe kém nhiều năm là bệnh cảnh đặc trưng của **Viêm tai giữa mạn tính nguy hiểm (có cholesteatoma)**. Khác với VTG mạn không nguy hiểm, thuốc nội khoa không thể tiêu diệt được khối cholesteatoma và xương viêm hoại tử nên tai sẽ không bao giờ hết mủ hẳn. Do đó hướng điều trị đúng là **Phẫu thuật càng sớm càng tốt** (D) (kết hợp điều trị nội khoa ngắn ngày giảm bội nhiễm trước mổ, không chờ hết mủ mới mổ) để phòng ngừa biến chứng nội sọ, liệt mặt và viêm mê nhĩ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Mổ cấp cứu): Chỉ chỉ định khi bệnh nhân đã xuất hiện đợt hồi viêm có biến chứng đe dọa tính mạng hoặc chức năng (viêm màng não, áp xe não, viêm tắc tĩnh mạch bên, liệt mặt ngoại biên, viêm mê nhĩ, xuất ngoại).\n- Phương án B (Điều trị nội khoa hết mủ rồi mới mổ): Sai vì đây là nguyên tắc của VTG mạn tính KHÔNG nguy hiểm (mủ nhầy); áp dụng cho cholesteatoma sẽ không bao giờ khô tai và làm tăng nguy cơ biến chứng.\n- Phương án C (Điều trị nội khoa tích cực đơn thuần): Sai vì điều trị nội khoa không thể loại bỏ khối cholesteatoma."
     },
     {
       "id": "q_48",
@@ -889,17 +889,17 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. A+C"
       ],
       "correct_idx": 3,
-      "ans": "2D (A+C: Lấy bệnh tích + Phục hồi chức năng nghe)",
+      "ans": "D. A+C",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1: Phẫu thuật càng sớm càng tốt (kết hợp điều trị nội khoa trước mổ, không chờ hết mủ mới mổ) | 2D (A+C: Lấy b.",
-      "_e": 11,
-      "stem_id": "case_s312_6_tmh_r39"
+      "stem_id": "case_s312_6_tmh_r39",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, phẫu thuật điều trị viêm tai giữa mạn tính nguy hiểm có cholesteatoma nhằm đạt mục tiêu kép theo thứ tự ưu tiên: (1) Mục tiêu số 1 bắt buộc là **Lấy sạch bệnh tích** (A — cholesteatoma, xương viêm, tổ chức hạt) để loại trừ nguy cơ biến chứng nội sọ; (2) Mục tiêu số 2 là **Phục hồi chức năng nghe** (C — chỉnh hình chuỗi xương con và tạo hình màng nhĩ ở thì 1 hoặc thì 2). Do đó chọn **D. A+C**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Lấy bệnh tích) và C (Phục hồi chức năng nghe) đứng riêng lẻ đều đúng nhưng chưa đầy đủ cả 2 mục tiêu của phẫu thuật tai hiện đại.\n- Phương án B (Vá lỗ thủng màng nhĩ đơn thuần): Sai nghiêm trọng nếu không mở lấy sạch bệnh tích cholesteatoma, vì đóng kín màng nhĩ sẽ nhốt khối cholesteatoma bên trong khiến nó phá hủy nhanh vào tai trong và nội sọ."
     },
     {
       "id": "q_49",
       "num": 49,
       "part": "Phần II",
       "topic": "Lec 3: Viêm tai giữa mạn",
-      "q": "Câu 49 (Câu 37 - Ý 1/2 - K117 - YK đợt 1). Hình ảnh nội soi (Ko có ảnh nhưng theo t là bã đậu ở góc sau trên màng căng) -> đọc tổn thương:",
+      "q": "Câu 49 (Câu 37 - Ý 1/2 - K117 - YK đợt 1). Hình ảnh nội soi tai có khối bã đậu ở góc sau trên màng căng. Đọc tổn thương:",
       "options": [
         "A. Tổn thương màng chùng",
         "B. Khối bã đậu phía trên màng căng",
@@ -907,10 +907,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Tổn thương ống tai ngoài lan đến màng nhĩ"
       ],
       "correct_idx": 1,
-      "ans": "1B (Khối bã đậu phía trên màng căng / góc sau trên)",
+      "ans": "B. Khối bã đậu phía trên màng căng",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (Khối bã đậu phía trên màng căng / góc sau trên), 2A (Phẫu thuật càng sớm càng tốt).",
       "stem_id": "case_s312_6_tmh_r40",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử chảy mủ tai mùi thối khẳn kéo dài, nội soi tai thấy khối trắng đục như bã đậu ở phía trên / góc sau trên màng căng (hoặc vùng màng chùng - thượng nhĩ).\n- Ý 1: Khối trắng như bã đậu (hoặc vảy trắng óng ánh như xà cừ) ở vùng thượng nhĩ / góc sau trên màng căng chính là hình ảnh đặc trưng của **Cholesteatoma** trong **Viêm tai giữa mạn tính nguy hiểm (1B)**.\n- Ý 2: Do cholesteatoma có đặc tính tiết ra các enzyme tiêu xương (collagenase, acid phosphatase) và gây áp lực ăn mòn liên tục trần thượng nhĩ, ống bán khuyên ngoài, cống Fallope (dây VII) và máng tĩnh mạch bên, nên một khi đã chẩn đoán VTG mạn tính có cholesteatoma thì hướng xử trí bắt buộc là **Phẫu thuật càng sớm càng tốt (2A)** để lấy bỏ triệt để khối cholesteatoma.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án C (Màng nhĩ dày, đục - Sai): Màng nhĩ dày đục, vôi hóa gặp trong xơ nhĩ hoặc VTG thanh dịch mạn tính, không có chảy mủ thối.\n- Ý 1 - Phương án D (Tổn thương ống tai ngoài... - Sai): Viêm ống tai ngoài ác tính hoặc cholesteatoma ống tai ngoài chủ yếu hủy thành dưới/sau ống tai xương, trong khi bệnh cảnh chảy mủ thối kinh diễn + khối bã đậu phía trên màng căng là cholesteatoma tai giữa.\n- Ý 2 - Phương án B, C, D (Sai): Điều trị nội khoa đơn thuần hoặc chờ điều trị nội khoa khô tai mới mổ đều không giải quyết được cholesteatoma và làm chậm trễ thời gian vàng phòng ngừa biến chứng.\n- A sai (Tổn thương màng chùng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Khối bã đậu phía trên màng căng)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên bệnh nhân có tiền sử chảy mủ tai mùi thối khẳn kéo dài, hình ảnh nội soi thấy khối trắng đục dạng bã đậu (hoặc vảy trắng như xà cừ) ở góc sau trên/phía trên màng căng là biểu hiện kinh điển của **cholesteatoma** trong viêm tai giữa mạn tính nguy hiểm -> mô tả tổn thương chuẩn là **B. Khối bã đậu phía trên màng căng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tổn thương màng chùng): Chưa mô tả đúng hình ảnh khối bã đậu nằm ở góc sau trên/phía trên màng căng được ghi nhận trên nội soi.\n- Phương án C (Màng nhĩ dày, đục): Sai vì màng nhĩ dày đục gặp trong viêm tai giữa thanh dịch mạn hoặc xơ nhĩ, không đi kèm chảy mủ tai thối khẳn và khối bã đậu.\n- Phương án D (Tổn thương ống tai ngoài lan đến màng nhĩ): Sai vì tổn thương xuất phát từ hòm nhĩ/thượng nhĩ (VTG mạn tính nguy hiểm có cholesteatoma), không phải từ ống tai ngoài."
     },
     {
       "id": "q_50",
@@ -925,10 +925,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chỉ điều trị nội khoa"
       ],
       "correct_idx": 0,
-      "ans": "2A (Phẫu thuật càng sớm càng tốt)",
+      "ans": "A. PT càng sớm càng tốt",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (Khối bã đậu phía trên màng căng / góc sau trên), 2A (Phẫu thuật càng sớm càng tốt).",
-      "_e": 12,
-      "stem_id": "case_s312_6_tmh_r40"
+      "stem_id": "case_s312_6_tmh_r40",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, khi đã phát hiện khối bã đậu cholesteatoma trên nền chảy mủ tai mùi thối khẳn (Viêm tai giữa mạn tính nguy hiểm), do cholesteatoma tiết enzyme tiêu xương và chèn ép phá hủy liên tục trần thượng nhĩ, ống bán khuyên, dây VII và tĩnh mạch bên, hướng xử trí bắt buộc là **Phẫu thuật càng sớm càng tốt** (A) để lấy sạch bệnh tích và ngăn ngừa biến chứng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Điều trị nội khoa tích cực) và D (Chỉ điều trị nội khoa): Sai hoàn toàn vì thuốc không làm tiêu được khối cholesteatoma.\n- Phương án C (Điều trị nội khoa sau đó phẫu thuật): Trì hoãn mổ để chờ nội khoa khô tai là nguyên tắc của VTG mạn tính không nguy hiểm, không phù hợp với VTG mạn có cholesteatoma."
     },
     {
       "id": "q_51",
@@ -943,12 +943,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thủng màng nhĩ bờ nham nhở"
       ],
       "correct_idx": 2,
-      "ans": "1C (Thủng màng nhĩ phần căng, để lộ xương con - ở 1/2 sau màng nhĩ TAI PHẢI)",
+      "ans": "C. Thủng màng nhĩ phần căng, để lộ xương con",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1C (Thủng màng nhĩ phần căng, để lộ xương con - ở 1/2 sau màng nhĩ TAI PHẢI), 2D (Tất cả đều đúng).",
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_6_tmh_r41",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết hình ảnh nội soi `S3_12_6_TMH_row40_col4_idx1.png` và bệnh cảnh lâm sàng (BN nữ 27 tuổi, nghe kém, ù tai > 3 tháng):\n1. **Định hướng bên tai và đọc tổn thương (Ý 1)**:\n- Dựa vào mốc giải phẫu bất biến trên nội soi màng nhĩ: Mấu ngắn xương búa nằm ở phía trên - trước, **cán xương búa luôn chạy chếch từ trên - trước xuống dưới - sau** tới rốn nhĩ, và **nón sáng (cone of light) luôn hướng từ rốn nhĩ ra phía trước - dưới**. Trên hình ảnh này, cán xương búa chạy từ góc 11h xuống trung tâm, phần màng căng phía bên phải ảnh (góc 1h-5h) bị vôi hóa trắng (myringosclerosis) chính là **1/2 trước**, còn phía bên trái ảnh (góc 7h-11h) là **1/2 sau**. Vì phía trước nằm bên phải của người quan sát nên đây khẳng định chắc chắn là **Màng nhĩ TAI PHẢI**.\n- Tổn thương: Có một lỗ thủng lớn chiếm gần trọn **1/2 sau của phần màng căng tai phải**, bờ lỗ thủng gọn, nhẵn, còn vành màng nhĩ ở ngoại vi (**không sát xương**), đáy hòm nhĩ khô sạch, niêm mạc ụ nhô hồng nhạt. Qua lỗ thủng ở góc sau trên nhìn thấy lộ rõ **ngành xuống xương đe, khớp đe - bàn đạp (incudostapedial joint), chỏm xương bàn đạp và gân cơ bàn đạp**, phía dưới là hố cửa sổ tròn. Vì vậy mô tả chính xác nhất là **C. Thủng màng nhĩ phần căng, để lộ xương con**.\n2. **Kế hoạch điều trị và quản lý (Ý 2)**:\n- Đây là di chứng thủng màng nhĩ / VTG mạn tính không nguy hiểm giai đoạn tai khô ổn định. Kế hoạch quản lý bao gồm: **Phẫu thuật vá nhĩ (C)** là phương pháp điều trị căn bản để đóng kín lỗ thủng và phục hồi sức nghe dẫn truyền; **Tái khám định kỳ và giữ khô tai (A)** để ngăn ngừa bội nhiễm tái phát gây biến chứng; và có thể sử dụng **Máy trợ thính (B)** nếu bệnh nhân chưa/không có điều kiện phẫu thuật hoặc sau mổ thính lực chưa phục hồi hoàn toàn. Do đó chọn **D. Tất cả đều đúng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Thủng màng nhĩ phần chùng / Thủng sát xương - Sai): Lỗ thủng nằm ở phần màng căng (1/2 sau), vùng màng chùng phía trên mấu ngắn xương búa còn nguyên vẹn, và bờ lỗ thủng cách rõ khung xương ống tai.\n- Ý 1 - Phương án B Đợt 2 (Thủng phần căng 1/2 trước, sát xương - Sai): Lỗ thủng nằm ở 1/2 sau (vì lộ khớp đe - bàn đạp và cửa sổ tròn vốn nằm ở khu sau của hòm nhĩ; 1/2 trước chỉ có lỗ vòi nhĩ), đồng thời không sát xương.\n- Ý 1 - Phương án B Đợt 3 (Thủng màng nhĩ tai bên trái - Sai): Như đã chứng minh qua hướng cán xương búa và vị trí khớp đe - bàn đạp ở phía sau (bên trái ảnh), đây là màng nhĩ **tai phải**. Phương án này chỉ đúng nếu ảnh bị lật ngược gương (mirror) sang bên đối diện.\n- Ý 1 - Phương án D (Thủng màng nhĩ bờ nham nhở - Sai): Bờ lỗ thủng trên ảnh rất tròn đều, gọn nhẵn và viền xơ trắng nhẹ.\n- B sai (Thủng màng nhĩ phần căng 1/2 trước, sát xương): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Thủng màng nhĩ phần căng, để lộ xương con)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên hình ảnh nội soi màng nhĩ tai phải của bệnh nhân (cán xương búa hướng từ góc 11h xuống trung tâm, 1/2 trước vôi hóa nằm bên phải ảnh), có lỗ thủng rộng chiếm 1/2 sau phần màng căng, bờ gọn nhẵn không sát khung xương, đáy hòm nhĩ khô sạch và qua lỗ thủng thấy lộ rõ ngành xuống xương đe, khớp đe - bàn đạp và chỏm xương bàn đạp. Vì vậy mô tả đúng nhất là **C. Thủng màng nhĩ phần căng, để lộ xương con**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Thủng màng nhĩ phần chùng): Sai vì phần màng chùng ở phía trên mấu ngắn xương búa còn nguyên vẹn, lỗ thủng nằm hoàn toàn ở phần màng căng.\n- Phương án B (Thủng màng nhĩ phần căng 1/2 trước, sát xương): Sai cả về vị trí (lỗ thủng ở 1/2 sau nơi có khớp đe - bàn đạp và cửa sổ tròn) lẫn bờ (còn viền màng nhĩ, không sát xương).\n- Phương án D (Thủng màng nhĩ bờ nham nhở): Sai vì bờ lỗ thủng tròn đều, gọn nhẵn, viền xơ nhẹ đặc trưng cho di chứng thủng màng nhĩ mạn tính khô."
     },
     {
       "id": "q_52",
@@ -963,12 +963,12 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Tất cả đều đúng"
       ],
       "correct_idx": 3,
-      "ans": "2D (Tất cả đều đúng)",
+      "ans": "D. Tất cả đều đúng",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1C (Thủng màng nhĩ phần căng, để lộ xương con - ở 1/2 sau màng nhĩ TAI PHẢI), 2D (Tất cả đều đúng).",
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_6_tmh_r41",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết hình ảnh nội soi `S3_12_6_TMH_row40_col4_idx1.png` và bệnh cảnh lâm sàng (BN nữ 27 tuổi, nghe kém, ù tai > 3 tháng):\n1. **Định hướng bên tai và đọc tổn thương (Ý 1)**:\n- Dựa vào mốc giải phẫu bất biến trên nội soi màng nhĩ: Mấu ngắn xương búa nằm ở phía trên - trước, **cán xương búa luôn chạy chếch từ trên - trước xuống dưới - sau** tới rốn nhĩ, và **nón sáng (cone of light) luôn hướng từ rốn nhĩ ra phía trước - dưới**. Trên hình ảnh này, cán xương búa chạy từ góc 11h xuống trung tâm, phần màng căng phía bên phải ảnh (góc 1h-5h) bị vôi hóa trắng (myringosclerosis) chính là **1/2 trước**, còn phía bên trái ảnh (góc 7h-11h) là **1/2 sau**. Vì phía trước nằm bên phải của người quan sát nên đây khẳng định chắc chắn là **Màng nhĩ TAI PHẢI**.\n- Tổn thương: Có một lỗ thủng lớn chiếm gần trọn **1/2 sau của phần màng căng tai phải**, bờ lỗ thủng gọn, nhẵn, còn vành màng nhĩ ở ngoại vi (**không sát xương**), đáy hòm nhĩ khô sạch, niêm mạc ụ nhô hồng nhạt. Qua lỗ thủng ở góc sau trên nhìn thấy lộ rõ **ngành xuống xương đe, khớp đe - bàn đạp (incudostapedial joint), chỏm xương bàn đạp và gân cơ bàn đạp**, phía dưới là hố cửa sổ tròn. Vì vậy mô tả chính xác nhất là **C. Thủng màng nhĩ phần căng, để lộ xương con**.\n2. **Kế hoạch điều trị và quản lý (Ý 2)**:\n- Đây là di chứng thủng màng nhĩ / VTG mạn tính không nguy hiểm giai đoạn tai khô ổn định. Kế hoạch quản lý bao gồm: **Phẫu thuật vá nhĩ (C)** là phương pháp điều trị căn bản để đóng kín lỗ thủng và phục hồi sức nghe dẫn truyền; **Tái khám định kỳ và giữ khô tai (A)** để ngăn ngừa bội nhiễm tái phát gây biến chứng; và có thể sử dụng **Máy trợ thính (B)** nếu bệnh nhân chưa/không có điều kiện phẫu thuật hoặc sau mổ thính lực chưa phục hồi hoàn toàn. Do đó chọn **D. Tất cả đều đúng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Thủng màng nhĩ phần chùng / Thủng sát xương - Sai): Lỗ thủng nằm ở phần màng căng (1/2 sau), vùng màng chùng phía trên mấu ngắn xương búa còn nguyên vẹn, và bờ lỗ thủng cách rõ khung xương ống tai.\n- Ý 1 - Phương án B Đợt 2 (Thủng phần căng 1/2 trước, sát xương - Sai): Lỗ thủng nằm ở 1/2 sau (vì lộ khớp đe - bàn đạp và cửa sổ tròn vốn nằm ở khu sau của hòm nhĩ; 1/2 trước chỉ có lỗ vòi nhĩ), đồng thời không sát xương.\n- Ý 1 - Phương án B Đợt 3 (Thủng màng nhĩ tai bên trái - Sai): Như đã chứng minh qua hướng cán xương búa và vị trí khớp đe - bàn đạp ở phía sau (bên trái ảnh), đây là màng nhĩ **tai phải**. Phương án này chỉ đúng nếu ảnh bị lật ngược gương (mirror) sang bên đối diện.\n- Ý 1 - Phương án D (Thủng màng nhĩ bờ nham nhở - Sai): Bờ lỗ thủng trên ảnh rất tròn đều, gọn nhẵn và viền xơ trắng nhẹ.\n- B sai (Đeo máy trợ thính cải thiện chức năng nghe): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả đều đúng).\n- C sai (Phẫu thuật vá nhĩ phục hồi chức năng nghe): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Tất cả đều đúng)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐây là di chứng thủng màng nhĩ phần căng khô ổn định (VTG mạn tính không nguy hiểm) gây nghe kém và ù tai kéo dài > 3 tháng. Kế hoạch quản lý toàn diện cho bệnh nhân bao gồm: **Phẫu thuật vá nhĩ phục hồi chức năng nghe** (C — phương pháp điều trị căn bản khi tai khô), **tái khám thường xuyên và giữ khô tai** để ngăn ngừa bội nhiễm và biến chứng (A), và có thể **đeo máy trợ thính** (B) nếu bệnh nhân không/chưa phẫu thuật hoặc thính lực sau mổ cải thiện chưa tối ưu. Vì vậy chọn **D. Tất cả đều đúng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án A, B, C đứng riêng lẻ đều đúng một phần trong lộ trình theo dõi và phục hồi thính lực, nhưng chỉ phương án D bao hàm đầy đủ các lựa chọn quản lý bệnh nhân."
     },
     {
       "id": "q_53",
@@ -988,7 +988,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "is_trap": true,
       "_t": 1,
       "stem_id": "case_s312_6_tmh_r41",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH TAI MŨI HỌNG ĐHYHN):\nTrên hình ảnh nội soi, cán xương búa chạy từ góc 11h xuống rốn nhĩ và phần 1/2 trước nằm bên phải ảnh → đây là MÀNG NHĨ TAI PHẢI. Lỗ thủng lớn nằm ở 1/2 sau phần màng căng, bờ tròn gọn nhẵn, còn vành màng nhĩ ngoại vi (không sát xương), qua lỗ thủng thấy lộ rõ ngành xuống xương đe, khớp đe - bàn đạp và chỏm xương bàn đạp → mô tả chính xác là C. Thủng màng căng để lộ xương con.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A. Thủng màng nhĩ bờ sát xương: Sai vì vẫn còn viền màng nhĩ ngoại vi bao quanh; thủng sát xương (marginal perforation) thường gặp trong VTG mạn tính nguy hiểm có cholesteatoma.\n- B. Thủng màng nhĩ tai bên trái: Sai vì theo mốc giải phẫu cán xương búa và vị trí khớp đe - bàn đạp ở 1/2 sau, đây là màng nhĩ TAI PHẢI (chỉ đúng nếu hình lật ngược sang bên trái).\n- D. Thủng màng nhĩ bờ nham nhở: Sai vì bờ lỗ thủng gọn, nhẵn, tròn đều (bờ nham nhở kèm xung huyết/rướm máu gặp trong thủng màng nhĩ cấp do chấn thương áp lực hoặc dị vật)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nMốc nhận diện giải phẫu cốt lõi của màng nhĩ: phần vôi hóa nằm ở nửa trước bên phải khung hình, còn khuyết tròn nằm phía sau (bên trái ảnh) làm bộc lộ trực tiếp ngành xuống xương đe và khớp đe - bàn đạp — cấu trúc đặc thù của hòm nhĩ sau. Hình ảnh này khẳng định **C. Thủng màng căng để lộ xương con** tại tai phải.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai vì quanh lỗ thủng vẫn còn dải màng nhĩ ngoại vi liên tục, không ăn sát khung xương ống tai.\n- B sai vì hướng cán búa từ 11h xuống giữa kèm khu trước ở bên phải ảnh là đặc trưng tai phải, không phải tai trái.\n- D sai vì rìa lỗ thủng trơn láng, đều đặn kiểu mạn tính, trái ngược bờ rách lởm chởm do chấn thương cấp."
     },
     {
       "id": "q_54",
@@ -1012,11 +1012,11 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 55,
       "part": "Phần II",
       "topic": "Lec 3: Viêm tai giữa mạn",
-      "q": "Câu 55 (Câu 40 - K117 - YK đợt 3). BN xx tuổi, có TS chảy mủ tai nhiều năm , thành từng đợt ,…Khám thấy lỗ thủng màng căng, không sát xương, …Hướng điều trị, trừ?",
+      "q": "Câu 55 (Câu 40 - K117 - YK đợt 3). Bệnh nhân có tiền sử chảy mủ tai nhiều năm thành từng đợt, hiện tai khô. Khám thấy lỗ thủng màng căng, không sát xương. Hướng điều trị, trừ:",
       "options": [
         "A. Không cần can thiệp gì vì mủ tai đang khô",
         "B. Phẫu thuật càng sớm càng tốt",
-        "C. Phẫu thuật khi điều trị nội khoa ổn định …",
+        "C. Phẫu thuật khi điều trị nội khoa ổn định",
         "D. Phẫu thuật sớm để cải thiện chức năng nghe."
       ],
       "correct_idx": 1,
@@ -1037,10 +1037,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chọc mủ, vi nấm soi tươi"
       ],
       "correct_idx": 1,
-      "ans": "1B (XQ Schuller)",
+      "ans": "B. XQ Schuller",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (XQ Schuller), 2D (Phẫu thuật sớm).",
-      "_e": 14,
-      "stem_id": "case_s312_6_tmh_r44"
+      "stem_id": "case_s312_6_tmh_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ bệnh nhân nam 20 tuổi chảy mủ tai 15 năm tái diễn nhiều đợt (nghi ngờ VTG mạn tính nguy hiểm / viêm tai xương chũm mạn), chụp **CLVT xương thái dương** độ phân giải cao là tiêu chuẩn vàng đánh giá chi tiết hệ thống thông bào xương chũm, thượng nhĩ, chuỗi xương con và các mốc giải phẫu nguy hiểm. Do đó phim **X-quang Schuller** (B) (hình ảnh 2D chồng lấp, không đánh giá được vi cấu trúc tai giữa) là chỉ định không cần thiết trong thực hành Tai Mũi Họng hiện đại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (CLVT xương thái dương): Rất cần thiết để đánh giá mức độ ăn mòn xương, cholesteatoma và lập bản đồ phẫu thuật.\n- Phương án C (Chọc mủ, làm kháng sinh đồ) và D (Chọc mủ, vi nấm soi tươi): Đều cần thiết vì bệnh nhân chảy mủ vàng xanh 15 năm điều trị kháng sinh nhiều đợt rất dễ nhiễm trực khuẩn mủ xanh đa kháng (Pseudomonas aeruginosa) hoặc bội nhiễm nấm tai."
     },
     {
       "id": "q_57",
@@ -1055,10 +1055,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Phẫu thuật sớm"
       ],
       "correct_idx": 3,
-      "ans": "2D (Phẫu thuật sớm)",
+      "ans": "D. Phẫu thuật sớm",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: 1B (XQ Schuller), 2D (Phẫu thuật sớm).",
-      "_e": 14,
-      "stem_id": "case_s312_6_tmh_r44"
+      "stem_id": "case_s312_6_tmh_r44",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân đã chảy mủ tai kéo dài 15 năm, ù tai, nghe kém và thất bại với nhiều đợt điều trị nội khoa (bệnh cảnh VTG mạn tính nguy hiểm / viêm tai xương chũm mạn tính). Vì điều trị nội khoa không thể loại bỏ tổn thương xương viêm hoặc cholesteatoma, hướng điều trị đúng là **Phẫu thuật sớm** (D) (mở thượng nhĩ - sào bào - xương chũm lấy sạch bệnh tích và tạo hình tai giữa) kết hợp kháng sinh theo kháng sinh đồ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Phẫu thuật vá nhĩ kết hợp điều trị nội khoa): Chưa phù hợp vì nếu chỉ vá nhĩ đơn thuần mà không xử lý bệnh tích xương chũm sẽ để sót bệnh tích nguy hiểm.\n- Phương án B (Điều trị nội khoa tại chỗ) và C (Điều trị nội khoa ổn định rồi mới phẫu thuật): Sai vì bệnh nhân đã điều trị nội khoa nhiều đợt suốt 15 năm không khỏi, chờ khô hẳn mới mổ sẽ bỏ lỡ thời điểm phẫu thuật và tăng nguy cơ biến chứng."
     },
     {
       "id": "q_58",
@@ -1067,13 +1067,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 3: Viêm tai giữa mạn",
       "q": "Câu 58 (Câu 42 - K117 - YK đợt 4). Điều kiện phẫu thuật với các bệnh nhân viêm tai giữa mạn có nguyên nhân (viêm VA, viêm mũi xoang …)",
       "options": [
-        "A. Phẫu thuật tai trước rồi sẽ điều trị nguyên nhân (viêm xoang mạn tính, viêm Amidan mạn tính…).",
-        "B. Phẫu thuật tai và điều trị nguyên nhân (viêm xoang mạn tính, viêm Amidan mạn tính…) cùng một lúc.",
-        "C. Điều trị ổn định nguyên nhân (viêm xoang mạn tính, viêm Amidan mạn tính…) rồi mới phẫu thuật tai.",
+        "A. Phẫu thuật tai trước rồi sẽ điều trị nguyên nhân.",
+        "B. Phẫu thuật tai và điều trị nguyên nhân cùng một lúc.",
+        "C. Điều trị ổn định nguyên nhân rồi mới phẫu thuật tai.",
         "D. Phẫu thuật tai thật tốt là đủ, không cần quan tâm đến yếu tố nguyên nhân."
       ],
       "correct_idx": 2,
-      "ans": "C. Điều trị ổn định nguyên nhân (viêm xoang mạn tính, viêm Amidan mạn tính…) rồi mới phẫu thuật tai.",
+      "ans": "C. Điều trị ổn định nguyên nhân rồi mới phẫu thuật tai.",
       "hint": "Gợi ý (Lec 3: Viêm tai giữa mạn): Đối chiếu chuẩn kiến thức Lec 3: Viêm tai giữa mạn ĐHYHN. Đáp án chuẩn: C. Điều trị ổn định nguyên nhân (viêm xoang mạn tính, viêm Amidan mạn tính…) rồi mới phẫu thuật tai..",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, tai giữa thông trực tiếp với vòm mũi họng qua vòi nhĩ (vòi Eustache). Sự thông khí và dẫn lưu bình thường của vòi nhĩ là điều kiện tiên quyết để phẫu thuật tai (đặc biệt là phẫu thuật vá nhĩ và chỉnh hình tai giữa) thành công. Nếu bệnh nhân còn các ổ viêm mạn tính ở đường hô hấp trên như viêm VA, viêm mũi xoang mạn tính, viêm amidan mạn tính quá phát hoặc dị hình vách ngăn gây ngạt mũi - tắc vòi nhĩ, dịch mủ và vi khuẩn từ mũi họng sẽ tiếp tục trào ngược lên hòm nhĩ làm nhiễm trùng hốc mổ và bong thủng mảnh ghép màng nhĩ. Do đó, điều kiện bắt buộc trước khi phẫu thuật tai có kế hoạch (ở VTG mạn không nguy hiểm hoặc VTG mạn chưa có biến chứng cấp cứu) là phải **Điều trị ổn định nguyên nhân ở mũi xoang, vòm họng trước rồi mới tiến hành phẫu thuật tai (C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Phẫu thuật tai trước rồi điều trị nguyên nhân sau - Sai ở VTG mạn thông thường): Nếu mổ vá nhĩ khi vòi nhĩ đang tắc và mũi xoang đang chảy mủ thì mảnh ghép sẽ hỏng. Phương án A chỉ áp dụng ngoại lệ khi bệnh nhân bị **VTG mạn tính nguy hiểm đang hồi viêm có biến chứng đe dọa tính mạng** (như áp xe não, viêm màng não, liệt dây VII) bắt buộc phải mổ tai cấp cứu ngay lập tức.\n- Phương án B (Phẫu thuật cùng một lúc - Không tối ưu đối với viêm mũi xoang mạn): Sau mổ mũi xoang thường phải nhét Merocel/bấc mũi gây tắc vòi nhĩ tạm thời và phù nề vùng vòm, nếu vá nhĩ cùng lúc sẽ ảnh hưởng xấu đến áp lực hòm nhĩ và sự liền mảnh ghép (chỉ có thể kết hợp nạo VA đơn giản ở trẻ em nếu chỉ đặt ống thông khí).\n- Phương án D (Không cần quan tâm yếu tố nguyên nhân - Sai hoàn toàn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 4):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D, phản ánh đúng nguyên tắc kinh điển của Bộ môn TMH ĐHYHN về trình tự giải quyết nguyên nhân mũi xoang - vòm họng trước khi phẫu thuật tai giữa. Đáp án giữ nguyên là C."
     },
@@ -1099,7 +1099,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 60,
       "part": "Phần II",
       "topic": "Lec 4: Viêm tai giữa mạn (biến chứng)",
-      "q": "Câu 60 (Câu 43 - K117 - PH). Biến chứng xuất ngoại thể thái xương mỏm tiếp, đặc điểm:",
+      "q": "Câu 60 (Câu 43 - K117 - PH). Biến chứng xuất ngoại thể thái dương mỏm tiếp có đặc điểm:",
       "options": [
         "A. Vành tai đẩy lên trên, ra ngoài",
         "B. Hay gặp ở trẻ lớn, người lớn",
@@ -1118,7 +1118,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 61,
       "part": "Phần II",
       "topic": "Lec 4: Viêm tai giữa mạn (biến chứng)",
-      "q": "Câu 61 (Câu 44 - K117 - YK đợt 1). Nguyên nhân hàng đầu gây viêm tắc tĩnh mạch bên?\nĐề khác:\nA. Viêm tai xương chũm\nB. Viêm tai giữa mạn ko nguy hiểm\nC. Viêm tai giữa mạn nguy hiểm giai đoạn hồi viêm\nD. Viêm tai giữa mạn ko nguy hiểm giai đoạn hồi viêm",
+      "q": "Câu 61 (Câu 44 - K117 - YK đợt 1). Nguyên nhân hàng đầu gây viêm tắc tĩnh mạch bên là:",
       "options": [
         "A. Viêm tai giữa mạn tính mủ nhầy",
         "B. Viêm tai giữa có Cholesteatoma",
@@ -1126,7 +1126,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Viêm tai giữa cấp"
       ],
       "correct_idx": 1,
-      "ans": "Đề 1: B (Viêm tai giữa có Cholesteatoma)",
+      "ans": "B. Viêm tai giữa có Cholesteatoma",
       "hint": "Gợi ý (Lec 4: Viêm tai giữa mạn (biến chứng)): Đối chiếu chuẩn kiến thức Lec 4: Viêm tai giữa mạn (biến chứng) ĐHYHN. Đáp án chuẩn: Đề 1: B (Viêm tai giữa có Cholesteatoma) | Đề 2: C (Viêm tai giữa mạn nguy hiểm giai đoạn hồi viêm).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nViêm tắc tĩnh mạch bên (Lateral sinus thrombophlebitis - viêm tắc xoang tĩnh mạch sigma) là một biến chứng nội sọ nguy hiểm của tai. Về giải phẫu, xoang tĩnh mạch bên chạy trong máng tĩnh mạch bên nằm ngay sát thành sau trong của xương chũm, chỉ ngăn cách với các thông bào chũm bởi một vách xương mỏng. Nguyên nhân hàng đầu gây viêm tắc tĩnh mạch bên là **Viêm tai giữa mạn tính nguy hiểm (có Cholesteatoma) trong đợt hồi viêm cấp tính** (hoặc viêm tai xương chũm mạn tính hồi viêm): khối cholesteatoma và quá trình viêm xương mạn tính ăn mòn phá hủy vách xương máng tĩnh mạch bên, khi có đợt bội nhiễm cấp (hồi viêm), vi khuẩn xâm nhập trực tiếp gây áp xe quanh tĩnh mạch bên, viêm thành tĩnh mạch và hình thành huyết khối nhiễm trùng trong lòng xoang tĩnh mạch bên, gây hội chứng nhiễm trùng huyết (sốt cao giao động kèm rét run từng cơn, gan lách to, cấy máu dương tính) và hội chứng tăng áp lực nội sọ (nghiệm pháp Queckenstedt - Tobey - Ayer dương tính).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A Đề 1 / B, D Đề 2 (Viêm tai giữa mạn tính mủ nhầy / không nguy hiểm - Sai): VTG mạn không nguy hiểm chỉ tổn thương niêm mạc, không ăn mòn xương chũm nên không gây biến chứng nội sọ (và không có khái niệm 'hồi viêm' ở VTG mạn không nguy hiểm).\n- Phương án D Đề 1 (Viêm tai giữa cấp - Sai): VTG cấp rất hiếm khi gây viêm tắc tĩnh mạch bên ở kỷ nguyên kháng sinh (chỉ gặp rất hiếm ở trẻ nhỏ suy giảm miễn dịch bị viêm xương chũm cấp hoại tử).\n- Phương án C Đề 1 / A Đề 2 (Viêm tai xương chũm chung chung - Kém chính xác hơn B/C): Cụm từ chuẩn xác nhất theo giáo trình ĐHYHN giải thích cơ chế tiêu xương máng tĩnh mạch bên dẫn đến biến chứng nội sọ là **Viêm tai giữa mạn tính nguy hiểm (có cholesteatoma) giai đoạn hồi viêm**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính câu khuyết đáp án ở Đề 1 và thống nhất với Đề 2: Biến chứng nội sọ mạch máu 'Viêm tắc tĩnh mạch bên (xoang tĩnh mạch cảnh - sigma)' xảy ra khi bệnh tích tiêu hủy vách xương máng tĩnh mạch bên (mặt trong xương chũm). Ở Đề 1 (A. VTG mạn mủ nhầy, B. VTG có Cholesteatoma, C. Viêm tai xương chũm, D. VTG cấp), nguyên nhân hàng đầu là **B. Viêm tai giữa có Cholesteatoma** (tức VTG mạn tính nguy hiểm - đặc biệt trong đợt hồi viêm). Ở Đề 2, đáp án chuẩn xác là **C. Viêm tai giữa mạn nguy hiểm giai đoạn hồi viêm**."
     },
@@ -1143,7 +1143,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Xuất ngoại"
       ],
       "correct_idx": 0,
-      "ans": "A. Áp xe nội sọ (Áp xe đại não / tiểu não)",
+      "ans": "A. Áp xe nội sọ",
       "hint": "Gợi ý (Lec 4: Viêm tai giữa mạn (biến chứng)): Đối chiếu chuẩn kiến thức Lec 4: Viêm tai giữa mạn (biến chứng) ĐHYHN. Đáp án chuẩn: A. Áp xe nội sọ (Áp xe đại não / tiểu não).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong các biến chứng của Viêm tai giữa mạn tính nguy hiểm (bao gồm biến chứng nội sọ và biến chứng ngoại sọ), biến chứng có tỷ lệ tử vong cao nhất, tiên lượng nặng nề nhất và để lại di chứng thần kinh trầm trọng nhất là **Áp xe nội sọ (Áp xe đại não thùy thái dương và Áp xe tiểu não) (A)**. Đặc biệt áp xe tiểu não rất dễ gây tụt kẹt hạnh nhân tiểu não vào lỗ chẩm chèn ép hành não gây ngừng thở đột ngột tử vong. Biểu hiện lâm sàng của áp xe não do tai tuân theo tam chứng Bergman: (1) Hội chứng nhiễm trùng; (2) Hội chứng tăng áp lực nội sọ (đau đầu dữ dội, nôn vọt, mạch chậm huyết áp tăng, phù gai thị); (3) Hội chứng thần kinh khu trú (mất ngôn ngữ Wernicke, bán manh, liệt nửa người trong áp xe thùy thái dương; hoặc thất điều, rối loạn tầm độ, rung giật nhãn cầu trong áp xe tiểu não).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Liệt dây VII - Sai): Là biến chứng ngoại sọ/trong xương đá gây liệt mặt ngoại biên, ảnh hưởng thẩm mỹ và chức năng mắt/miệng nhưng không đe dọa trực tiếp tính mạng.\n- Phương án C (Viêm tĩnh mạch xoang bên - Sai): Tuy là biến chứng nội sọ nặng (gây nhiễm trùng huyết) nhưng tỷ lệ tử vong và nguy cơ tụt kẹt não tức thì thấp hơn áp xe đại não/tiểu não.\n- Phương án D (Xuất ngoại - Sai): Là biến chứng ngoại sọ lành tính nhất trong nhóm biến chứng xương chũm vì mủ đã thoát ra dưới da/cơ bên ngoài thay vì đi vào nội sọ.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Đáp án giữ nguyên là A."
     },
@@ -1177,7 +1177,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nghe kém dẫn truyền"
       ],
       "correct_idx": 1,
-      "ans": "B. Đau đầu, ù tai (hoặc Đau tai sâu, chóng mặt, đau đầu)",
+      "ans": "B. Đau đầu, ù tai",
       "hint": "Gợi ý (Lec 4: Viêm tai giữa mạn (biến chứng)): Đối chiếu chuẩn kiến thức Lec 4: Viêm tai giữa mạn (biến chứng) ĐHYHN. Đáp án chuẩn: B. Đau đầu, ù tai (hoặc Đau tai sâu, chóng mặt, đau đầu).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh cảnh Viêm tai giữa mạn tính nguy hiểm thông thường (chưa có biến chứng), bệnh nhân có triệu chứng chảy mủ tai liên tục (A), mủ có mùi thối khẳn (C) và nghe kém tăng dần, nhưng **thường không đau tai và không đau đầu rõ rệt**. Khi bệnh nhân VTG mạn tính nguy hiểm xuất hiện triệu chứng **Đau đầu (hoặc đau sâu trong tai lan nửa đầu), ù tai tiếng cao, chóng mặt (B)**, đó là dấu hiệu cảnh báo bệnh tích cholesteatoma/viêm xương đang tiến triển ăn mòn trần thượng nhĩ kích thích màng não (đe dọa biến chứng nội sọ) hoặc xâm lấn vào mê nhĩ (biến chứng viêm mê nhĩ / rò ống bán khuyên ngoài), đòi hỏi phải chụp CLVT/MRI và can thiệp phẫu thuật khẩn cấp.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chảy mủ tai liên tục - Sai): Đây là triệu chứng nền mạn tính của bệnh, không phải dấu hiệu báo động biến chứng mới xuất hiện (thậm chí khi đang chảy mủ nhiều mà đột ngột ngừng chảy mủ kèm đau đầu dữ dội lại càng nguy hiểm vì mủ bị bít tắc ứ lại dẫn vào nội sọ).\n- Phương án C (Mủ mùi thối - Sai): Là tính chất mủ kinh điển vốn có của VTG mạn tính có cholesteatoma.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi gốc khuyết phương án D (ví dụ: 'D. Nghe kém dẫn truyền'). Đáp án chuẩn xác là B."
     },
@@ -1188,10 +1188,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 4: Viêm tai giữa mạn (biến chứng)",
       "q": "Câu 65 (Câu 48 - K118 - PH). Bệnh nhân viêm tai giữa mạn tính có triệu chứng đau tai, chóng mặt nghĩ tới gì đầu tiên",
       "options": [
-        "A. Cholestetoma",
+        "A. Cholesteatoma",
         "B. Áp xe tai giữa",
         "C. Tắc vòi nhĩ",
-        "D. Có thể xuất hiện áp xe cạnh họng"
+        "D. Viêm ống tai ngoài đơn thuần"
       ],
       "correct_idx": 0,
       "ans": "A. Cholesteatoma",
@@ -1209,11 +1209,11 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Ổ áp xe trong tai giữa",
         "B. Bị tắc vòi nhĩ",
-        "C. Xương…",
-        "D. Có thể xuất hiện áp xe cạnh họng"
+        "C. Tổn thương tiêu xương ăn mòn mê nhĩ, trần thượng nhĩ",
+        "D. Viêm tai giữa thanh dịch"
       ],
       "correct_idx": 2,
-      "ans": "C. Tổn thương tiêu xương (ăn mòn xương ống bán khuyên / mê nhĩ và trần thượng nhĩ)",
+      "ans": "C. Tổn thương tiêu xương ăn mòn mê nhĩ, trần thượng nhĩ",
       "hint": "Gợi ý (Lec 4: Viêm tai giữa mạn (biến chứng)): Đối chiếu chuẩn kiến thức Lec 4: Viêm tai giữa mạn (biến chứng) ĐHYHN. Đáp án chuẩn: C. Tổn thương tiêu xương (ăn mòn xương ống bán khuyên / mê nhĩ và trần thượng nhĩ).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Viêm tai giữa mạn tính nguy hiểm, bản chất sinh bệnh học dẫn đến các triệu chứng báo động biến chứng như **đau đầu (kích thích màng não hoặc tăng áp lực nội sọ)** và **chóng mặt (kích thích tiền đình - mê nhĩ)** là quá trình **tiêu xương / phá hủy xương (Osteolysis) (C)** do áp lực cơ học và các enzyme tiêu collagen/xương của khối cholesteatoma cùng ổ viêm xương hoại tử. Khi quá trình tiêu xương phá hủy trần thượng nhĩ (tegmen tympani) hoặc trần sào bào (tegmen antri) sẽ lan vào hố sọ giữa gây đau đầu, viêm màng não, áp xe não; khi tiêu xương phá hủy vỏ xương ống bán khuyên ngoài (hoặc xâm nhập qua cửa sổ bầu dục/tròn) sẽ gây rò mê nhĩ / viêm mê nhĩ biểu hiện bằng chóng mặt dữ dội và điếc tiếp nhận.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Ổ áp xe trong tai giữa - Sai): Tai giữa trong VTG mạn đã có lỗ thủng màng nhĩ thông ra ngoài; triệu chứng đau đầu và chóng mặt phản ánh sự lan rộng vượt ra ngoài hòm nhĩ vào nội sọ và tai trong do tiêu xương.\n- Phương án B (Bị tắc vòi nhĩ - Sai): Tắc vòi nhĩ không gây đau đầu nặng và chóng mặt kiểu tiền đình.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nHiệu đính phương án C bị khuyết chữ trong đề recall ('C. Xương…'): Hoàn thiện thành 'C. Tiêu xương / Ăn mòn xương mê nhĩ và trần thượng nhĩ (do Cholesteatoma)'. Đáp án giữ nguyên là C."
     },
@@ -1230,7 +1230,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Sàng"
       ],
       "correct_idx": 3,
-      "ans": "D. Xoang sàng",
+      "ans": "D. Sàng",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: D. Xoang sàng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, hệ thống các xoang cạnh mũi phát triển không đồng thời theo lứa tuổi: (1) **Xoang sàng (Ethmoid sinus) (D)** là xoang hình thành và thông khí sớm nhất, **đã có mặt ngay từ khi trẻ mới sinh** (gồm một vài tế bào sàng nhỏ chứa dịch/khí và phát triển nhanh trong những năm đầu đời) - vì vậy trẻ sơ sinh và nhũ nhi đã có thể bị viêm xoang sàng cấp xuất ngoại góc trong mắt; (2) **Xoang hàm trên (Maxillary sinus)**: lúc mới sinh mới chỉ là một rãnh nhỏ sát thành ngoài hốc mũi, bắt đầu phát triển rõ từ 4-6 tuổi (gắn liền với quá trình mọc răng hàm sữa và răng vĩnh viễn) và hoàn thiện sau tuổi dậy thì; (3) **Xoang trán (Frontal sinus)** và **Xoang bướm (Sphenoid sinus)**: phát triển muộn, chỉ bắt đầu thông khí rõ trên X-quang/CLVT từ khoảng 6-8 tuổi và hoàn thiện ở tuổi thanh thiếu niên (10-15 tuổi).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Xoang bướm - Sai): Hình thành muộn ở phần thân xương bướm, chỉ phát triển rõ sau 6-10 tuổi.\n- Phương án B (Xoang hàm trên - Sai): Tuy xuất hiện mầm phôi sớm nhưng lúc sinh rất nhỏ, chỉ phát triển thực sự từ 4-6 tuổi trở đi.\n- Phương án C (Xoang trán - Sai): Là xoang phát triển muộn nhất từ một tế bào sàng trước xâm lấn lên xương trán (rõ từ 7-12 tuổi), nên trẻ nhỏ dưới 5-6 tuổi chưa có bệnh lý viêm xoang trán.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D về sự phát triển phôi thai học và giải phẫu các xoang cạnh mũi theo tuổi. Đáp án giữ nguyên là D."
     },
@@ -1241,13 +1241,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 5: Viêm xoang (cấp)",
       "q": "Câu 68 (Câu 51 - K117 - YK đợt 4). Đặc điểm giải phẫu đúng của xoang trán là:",
       "options": [
-        "A. Đổ vào khe mũi giữa (ngách mũi giữa)",
+        "A. Đổ vào khe mũi giữa",
         "B. Là xoang lớn nhất trong các xoang cạnh mũi",
         "C. Đổ vào khe mũi trên",
         "D. Đổ trực tiếp vào ngách bướm - sàng"
       ],
       "correct_idx": 0,
-      "ans": "A. Đổ vào khe mũi giữa (ngách mũi giữa)",
+      "ans": "A. Đổ vào khe mũi giữa",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Nếu đề gốc có phương án D là 'Đổ vào ngách/khe mũi giữa' (hoặc điểm đau Ewing): Chọn D | Nếu bắt buộc chọn tro.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH TAI MŨI HỌNG ĐHYHN):\nHệ thống xoang cạnh mũi chia làm 2 nhóm: Nhóm xoang trước gồm xoang hàm trên, xoang sàng trước và XOANG TRÁN — cả ba đều đổ vào KHE MŨI GIỮA (ngách mũi giữa) tại vùng phức hợp lỗ ngách (cụ thể xoang trán đổ vào phần trước trên khe mũi giữa qua ngách trán). Điểm đau kinh điển của xoang trán là điểm Ewing (góc trên trong trần hốc mắt).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- B. Là xoang lớn nhất trong các xoang cạnh mũi: Sai với xoang trán. Sẽ đúng khi đề hỏi về XOANG HÀM TRÊN (hang Highmore, thể tích ~12–15 ml).\n- C. Đổ vào khe mũi trên: Sai với xoang trán. Sẽ đúng khi đề hỏi về XOANG SÀNG SAU.\n- D. Đổ trực tiếp vào ngách bướm - sàng: Sai với xoang trán. Sẽ đúng khi đề hỏi về XOANG BƯỚM.",
       "is_trap": true,
@@ -1258,15 +1258,15 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 69,
       "part": "Phần III",
       "topic": "Lec 5: Viêm xoang (cấp)",
-      "q": "Câu 69 (Câu 52 - K117 - YK đợt 2). Xoang nào sau đây có lỗ đổ vào khe giữa?\nA. a+b+c\nB. a+c+d\nC. a+b+d\nD. b+c+d",
+      "q": "Câu 69 (Câu 52 - K117 - YK đợt 2). Xoang nào sau đây có lỗ đổ vào khe mũi giữa? (a) Xoang hàm trên; (b) Xoang trán; (c) Xoang sàng trước; (d) Xoang sàng sau.",
       "options": [
-        "A. Xoang hàm trên",
-        "B. Xoang trán",
-        "C. Xoang sàng trước",
-        "D. Xoang sàng sau"
+        "A. a + b + c",
+        "B. a + c + d",
+        "C. a + b + d",
+        "D. b + c + d"
       ],
       "correct_idx": 0,
-      "ans": "A. a+b+c (Xoang hàm trên + Xoang trán + Xoang sàng trước)",
+      "ans": "A. a + b + c",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: A. a+b+c (Xoang hàm trên + Xoang trán + Xoang sàng trước).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nVề mặt giải phẫu và sinh lý dẫn lưu mũi xoang, các xoang cạnh mũi được chia thành 2 nhóm dựa trên vị trí lỗ thông tự nhiên đổ vào hốc mũi:\n- **Nhóm xoang trước** gồm 3 xoang: **(a) Xoang hàm trên, (b) Xoang trán và (c) Xoang sàng trước**. Cả 3 xoang này đều đổ vào **khe mũi giữa (ngách mũi giữa - nằm giữa cuốn mũi giữa và cuốn mũi dưới)** thông qua vùng phức hợp lỗ ngách (mỏm móc - bóng sàng - phễu sàng).\n- **Nhóm xoang sau** gồm 2 xoang: **(d) Xoang sàng sau** đổ vào **khe mũi trên** (nằm giữa cuốn mũi trên và cuốn mũi giữa); và **Xoang bướm** đổ vào **ngách bướm - sàng** (phía trên sau cuốn mũi trên). Do đó các xoang đổ vào khe giữa là a + b + c.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (a+c+d), C (a+b+d), D (b+c+d) (Đều sai vì chứa ý d - Xoang sàng sau): Xoang sàng sau không đổ vào khe mũi giữa mà đổ vào **khe mũi trên**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi gốc đầy đủ, rõ ràng, kiểm tra giải phẫu vị trí đổ của các xoang cạnh mũi. Đáp án giữ nguyên là A (a+b+c)."
     },
@@ -1297,7 +1297,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "q": "Câu 71 (Câu 54 - K117 - YK đợt 2). Căn nguyên thường gặp nhất gây viêm mũi xoang ở trẻ em?",
       "options": [
         "A. Streptococcus pyogenes",
-        "B. Hemophilus ìnluenza",
+        "B. Haemophilus influenzae",
         "C. E.coli",
         "D. M.catarrhalis"
       ],
@@ -1306,7 +1306,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: B. Haemophilus influenzae.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Viêm mũi xoang cấp tính nhiễm khuẩn ở trẻ em (và cả người lớn), 3 tác nhân vi khuẩn căn nguyên chiếm tỷ lệ cao nhất (khoảng 70-80% tổng số ca) là: *Streptococcus pneumoniae* (Phế cầu khuẩn) và ***Haemophilus influenzae* (không định týp - NTHi)**, tiếp theo là *Moraxella catarrhalis*. Đặc biệt sau khi vắc-xin phế cầu cộng hợp (PCV) được tiêm chủng rộng rãi ở trẻ em, tỷ lệ *Haemophilus influenzae* ngày càng chiếm ưu thế hàng đầu. Trong 4 phương án của câu hỏi (không có *S. pneumoniae*), **B. *Haemophilus influenzae*** là căn nguyên thường gặp nhất.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (*Streptococcus pyogenes* - Sai): Liên cầu khuẩn nhóm A chỉ chiếm tỷ lệ nhỏ (~3-5%) trong viêm mũi xoang cấp; đây là căn nguyên vi khuẩn hàng đầu của **Viêm họng - amidan cấp mủ** chứ không phải viêm mũi xoang cấp (nếu phương án A là *Streptococcus pneumoniae* thì mới cạnh tranh vị trí số 1 với *H. influenzae*).\n- Phương án C (*E. coli* - Sai): Trực khuẩn đường ruột Gram âm hiếm gặp trong viêm mũi xoang cấp cộng đồng ở trẻ khỏe mạnh.\n- Phương án D (*Moraxella catarrhalis* - Sai): Đứng hàng thứ 3 sau *S. pneumoniae* và *H. influenzae*.",
       "is_trap": true,
-      "trap_note": "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 54 (K117 - YK đợt 2)]: Hiệu đính chính tả ở phương án B: Sửa 'Hemophilus ìnluenza' thành 'Haemophilus influenzae'. Lưu ý dịch tễ vi sinh: bộ ba vi khuẩn gây viêm mũi xoang cấp hàng đầu ở trẻ em là Streptococcus pneumoniae (Phế cầu, ~30-40%), Haemophilus influenzae (~20-30%) và Moraxella catarrhalis (~15-20%). Trong đề thi này không có phương án Streptococcus pneumoniae (chỉ có A. Streptococcus pyogenes - liên cầu tan huyết beta nhóm A), do đó đáp án chuẩn xác nhất trong 4 lựa chọn là B. Haemophilus influenzae."
+      "trap_note": "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 54 (K117 - YK đợt 2)]: Hiệu đính chính tả ở phương án B: Sửa 'Haemophilus influenzae' thành 'Haemophilus influenzae'. Lưu ý dịch tễ vi sinh: bộ ba vi khuẩn gây viêm mũi xoang cấp hàng đầu ở trẻ em là Streptococcus pneumoniae (Phế cầu, ~30-40%), Haemophilus influenzae (~20-30%) và Moraxella catarrhalis (~15-20%). Trong đề thi này không có phương án Streptococcus pneumoniae (chỉ có A. Streptococcus pyogenes - liên cầu tan huyết beta nhóm A), do đó đáp án chuẩn xác nhất trong 4 lựa chọn là B. Haemophilus influenzae."
     },
     {
       "id": "q_72",
@@ -1321,7 +1321,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Ngạt mũi 2 bên"
       ],
       "correct_idx": 1,
-      "ans": "B. Đau các vùng trên mặt tương ứng với các xoang cạnh mũi (nếu hỏi triệu chứng cơ năng đặc trưng) / C. Chảy dịch mủ từ khe giữa (nếu hỏi dấu hiệu thực thể khách quan trên nội soi)",
+      "ans": "B. Đau các vùng trên mặt tương ứng với các xoang cạnh mũi",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: B. Đau các vùng trên mặt tương ứng với các xoang cạnh mũi (nếu hỏi triệu chứng cơ năng đặc trưng) / C. Chảy dị.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, chẩn đoán Viêm mũi xoang cấp tính dựa vào các triệu chứng chính:\n1. **Về triệu chứng cơ năng**: Khác với viêm mũi cấp thông thường (chỉ có ngạt mũi và chảy mũi), triệu chứng cơ năng có giá trị nhất gợi ý tổn thương viêm cấp ở các xoang cạnh mũi là **Đau nhức vùng mặt tương ứng với vị trí giải phẫu của các xoang (B)** (đau vùng má/hố nanh lan lên răng hàm trên trong viêm xoang hàm; đau vùng giữa hai mắt trong viêm xoang sàng trước; đau nhức vùng trán - cung mày có chu kỳ từ 9h sáng đến 14h chiều trong viêm xoang trán), đau tăng khi cúi đầu hoặc ấn vào các điểm đau xoang (hố nanh, Grunwald, Ewing).\n2. **Về triệu chứng thực thể**: Khi soi mũi trước hoặc nội soi Tai Mũi Họng, dấu hiệu thực thể có giá trị chẩn đoán xác định cao nhất là thấy **dịch mủ chảy ra từ khe mũi giữa (C)** (đối với nhóm xoang trước) hoặc khe mũi trên/ngách bướm sàng (đối với nhóm xoang sau).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Sốt cao, biểu hiện nhiễm trùng rõ - Sai): Sốt chỉ là triệu chứng toàn thân không đặc hiệu, gặp trong mọi nhiễm trùng cấp tính và trong VMX cấp do virus hoặc mức độ nhẹ có thể chỉ sốt nhẹ hoặc không sốt.\n- Phương án D (Ngạt mũi 2 bên - Sai): Ngạt mũi 2 bên gặp trong rất nhiều bệnh lý (viêm mũi cấp thông thường, viêm mũi dị ứng, quá phát cuốn dưới, polyp mũi 2 bên) nên độ đặc hiệu thấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nHiệu đính học thuật: Trong câu hỏi 'Triệu chứng có giá trị nhất của viêm mũi xoang cấp': nếu xét về **triệu chứng thực thể khi khám chuyên khoa** thì **C. Chảy dịch mủ từ khe giữa** trên nội soi là dấu hiệu khách quan đặc hiệu nhất khẳng định viêm xoang cấp mủ; còn nếu câu hỏi trong bài giảng hỏi về **triệu chứng cơ năng gợi ý định khu đặc trưng của viêm xoang cấp** (phân biệt với viêm mũi cấp thông thường chỉ có ngạt mũi, chảy mũi) thì giảng viên nhấn mạnh **B. Đau nhức các vùng trên mặt tương ứng với các xoang cạnh mũi** (đau có chu kỳ trong ngày). Ghi nhận cả B (theo đáp án gốc K117-PH về triệu chứng cơ năng đặc trưng) và C (dấu hiệu thực thể vàng trên nội soi) để đảm bảo chính xác tuyệt đối."
     },
@@ -1338,7 +1338,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. viêm dây thần kinh hậu nhãn cầu"
       ],
       "correct_idx": 2,
-      "ans": "C. Viêm tai ngoài",
+      "ans": "C. viêm tai ngoài",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: C. Viêm tai ngoài.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nDo các xoang cạnh mũi có liên quan giải phẫu trực tiếp với hốc mắt (ngăn cách với xoang sàng qua xương giấy mỏng, với xoang trán qua trần ổ mắt, với xoang hàm qua sàn ổ mắt), với nền sọ và xoang tĩnh mạch hang (liên quan sát xoang bướm và xoang sàng sau), với dây thần kinh thị giác (chạy sát thành ngoài xoang bướm và tế bào sàng sau Onodi), và thông với tai giữa qua vòi nhĩ ở vòm mũi họng, nên các biến chứng của Viêm mũi xoang cấp bao gồm: (1) **Biến chứng mắt**: Viêm tấy trước vách, viêm tổ chức hốc mắt, áp xe dưới cốt mạc, **áp xe ổ mắt (B)**, **viêm dây thần kinh thị giác hậu nhãn cầu (D)**; (2) **Biến chứng nội sọ**: Viêm màng não, áp xe ngoài màng cứng/dưới màng cứng, áp xe não thùy trán, **viêm tắc tĩnh mạch xoang hang (A)**; (3) **Biến chứng đường hô hấp và kế cận**: Viêm tai giữa cấp (qua vòi nhĩ), viêm thanh khí phế quản, cốt tủy viêm xương hàm trên/xương trán. **Viêm tai ngoài (C)** hoàn toàn không phải là biến chứng của viêm mũi xoang cấp vì ống tai ngoài ngăn cách với tai giữa bởi màng nhĩ kín.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A, B, D (Đều là các biến chứng kinh điển và nguy hiểm của viêm mũi xoang cấp nên không chọn).\n- Phương án C (Sai - là đáp án cần chọn): Viêm mũi xoang cấp chỉ gây biến chứng **Viêm tai giữa cấp** (do mủ chảy xuống vòm mũi họng lan qua vòi Eustache lên hòm nhĩ), không gây viêm tai ngoài.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Đáp án giữ nguyên là C."
     },
@@ -1355,7 +1355,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nâng cao thể trạng"
       ],
       "correct_idx": 0,
-      "ans": "A. CLVT xoang (trong viêm mũi xoang cấp thông thường chưa có biến chứng không có chỉ định chụp CLVT thường quy)",
+      "ans": "A. CLVT xoang",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: A. CLVT xoang (trong viêm mũi xoang cấp thông thường chưa có biến chứng không có chỉ định chụp CLVT thường quy.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội và hướng dẫn quốc tế (EPOS): Trong **Viêm mũi xoang cấp tính thông thường (chưa có biến chứng)**, chẩn đoán xác định hoàn toàn dựa vào triệu chứng lâm sàng (ngạt mũi, chảy mũi mủ, đau nhức vùng mặt < 12 tuần) kết hợp khám **Nội soi Tai Mũi Họng** (thấy niêm mạc phù nề, xung huyết, có mủ ở khe mũi giữa/khe trên). **Chụp cắt lớp vi tính (CLVT) xoang (A) KHÔNG cần thiết và không được chỉ định thường quy trong viêm mũi xoang cấp**, chỉ chụp CLVT trong VMX cấp khi có dấu hiệu nghi ngờ biến chứng (biến chứng ổ mắt, biến chứng nội sọ), bệnh nhân suy giảm miễn dịch nặng hoặc thất bại sau điều trị nội khoa tích cực cần can thiệp ngoại khoa. Về điều trị VMX cấp, nguyên tắc chuẩn là điều trị nội khoa toàn thân (kháng sinh nếu do vi khuẩn, chống viêm, hạ sốt) kết hợp điều trị tại chỗ (rửa mũi, thuốc co mạch ngắn ngày, corticoid tại chỗ) và nghỉ ngơi, nâng cao thể trạng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Sai / Không cần làm trong VMX cấp thông thường - là đáp án cần chọn): Phương án này sẽ đúng (cần làm) khi hỏi về **Viêm mũi xoang mạn tính** hoặc **Viêm mũi xoang cấp có biến chứng mắt / nội sọ**.\n- Phương án B (Điều trị tại chỗ - Bắt buộc phải làm nên không chọn): Rửa mũi bằng nước muối sinh lý, đặt/nhỏ thuốc co mạch ngắn ngày (< 5-7 ngày) để mở rộng lỗ thông xoang giúp dẫn lưu và thông khí xoang là trụ cột của điều trị VMX cấp.\n- Phương án C (Điều trị nội khoa - Bắt buộc nên không chọn): Viêm mũi xoang cấp về cơ bản là điều trị nội khoa.\n- Phương án D (Nâng cao thể trạng - Đúng trong điều trị hỗ trợ toàn thân giúp tăng sức đề kháng chống nhiễm trùng cấp).",
       "is_trap": true,
@@ -1391,7 +1391,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Chỉ điều trị triệu chứng toàn thân"
       ],
       "correct_idx": 0,
-      "ans": "A. Dẫn lưu và thông khí xoang (kết hợp điều trị tại chỗ và toàn thân)",
+      "ans": "A. Dẫn lưu và thông khí xoang",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: A. Dẫn lưu và thông khí xoang (kết hợp điều trị tại chỗ và toàn thân).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, vòng xoắn bệnh lý cốt lõi của Viêm mũi xoang là tình trạng phù nề niêm mạc gây **bít tắc lỗ thông tự nhiên của xoang (phức hợp lỗ ngách)** -> dẫn đến ứ đọng dịch tiết, giảm áp lực oxy trong lòng xoang, rối loạn vận chuyển hệ thống lông - nhầy (mucociliary clearance) và tạo môi trường cho vi khuẩn nhân lên. Vì vậy, nguyên tắc điều trị hàng đầu và xuyên suốt trong cả viêm mũi xoang cấp và mạn tính là **Phục hồi sự dẫn lưu và thông khí của xoang (A)** (bằng các biện pháp nội khoa tại chỗ như rửa mũi, thuốc co mạch ngắn ngày, corticoid tại chỗ; hoặc phẫu thuật nội soi chức năng mũi xoang FESS khi điều trị nội khoa thất bại trong VMX mạn), phối hợp chặt chẽ giữa điều trị tại chỗ và điều trị toàn thân.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án nhiễu (như chỉ dùng kháng sinh đơn thuần mà không giải quyết dẫn lưu thông khí tại chỗ, hoặc phẫu thuật ngay cho mọi ca viêm xoang cấp) đều sai vì nếu lỗ thông xoang vẫn bít tắc thì mủ không thoát ra được và bệnh không thể khỏi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc khuyết các phương án nhiễu B, C, D (ví dụ: 'B. Phẫu thuật mở thông xoang ngay từ đầu', 'C. Dùng kháng sinh liều cao kéo dài cho mọi trường hợp', 'D. Chỉ điều trị triệu chứng toàn thân'). Đáp án chuẩn xác là A."
     },
@@ -1408,10 +1408,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Viêm mũi xoang cấp do bội nhiễm"
       ],
       "correct_idx": 0,
-      "ans": "Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B)",
+      "ans": "A. Viêm mũi xoang cấp do virus",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi).",
       "stem_id": "case_s312_6_tmh_r64",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n- D sai (Viêm mũi xoang cấp do bội nhiễm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm mũi xoang cấp do virus)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội và hướng dẫn EPOS, trẻ 8 tuổi mới diễn biến 5 ngày (< 10 ngày) với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm virus Cúm A (+), chưa có dấu hiệu nặng lên kép (double sickening) hay mủ đặc sốt cao -> chẩn đoán xác định tại thời điểm ngày thứ 5 là **Viêm mũi xoang cấp do virus** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm mũi xoang cấp do virus + bội nhiễm) và D (Viêm mũi xoang cấp do bội nhiễm): Sai ở ngày thứ 5 vì dịch mũi còn trong và chưa có tiêu chuẩn bội nhiễm vi khuẩn (sốt cao trở lại, chảy mủ vàng xanh sau ngày thứ 5 hoặc kéo dài > 10 ngày).\n- Phương án C (Viêm mũi xoang cấp do virus + dị ứng): Sai vì bệnh sử không có yếu tố dị ứng (hắt hơi thành tràng, ngứa mũi, tiền sử cơ địa dị ứng)."
     },
     {
       "id": "q_78",
@@ -1420,16 +1420,16 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 5: Viêm xoang (cấp)",
       "q": "Câu 78 (Câu 60 - Ý 2/5 - K117 - PH). Sau 4 ngày điều trị BN có xuất hiện chảy mũi mủ vàng xanh, sốt 40 độ. Điều trị hiện tại là:",
       "options": [
-        "A. Kháng sinh+rửa mũi",
+        "A. Kháng sinh + rửa mũi",
         "B. Kháng sinh",
-        "C. Co mạch+rửa mũi",
-        "D. Viêm mũi xoang cấp do virus + bội nhiễm"
+        "C. Co mạch + rửa mũi",
+        "D. Chỉ dùng thuốc kháng histamin đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Kháng sinh+rửa mũi",
+      "ans": "A. Kháng sinh + rửa mũi",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi).",
       "stem_id": "case_s312_6_tmh_r64",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n- D sai (Viêm mũi xoang cấp do virus + bội nhiễm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Kháng sinh+rửa mũi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nSau 4 ngày điều trị (tức đến ngày thứ 9 của bệnh), trẻ xuất hiện tình trạng bệnh nặng lên trở lại ('double sickening') với **chảy mũi mủ vàng xanh** và **sốt cao 40°C** — đáp ứng rõ tiêu chuẩn chẩn đoán **Viêm mũi xoang cấp bội nhiễm vi khuẩn**. Do đó phác đồ điều trị hiện tại bắt buộc phải phối hợp **Kháng sinh + rửa mũi** (A) (diệt vi khuẩn đồng thời rửa sạch mủ, dẫn lưu và thông khí các xoang).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Kháng sinh đơn thuần): Chưa đầy đủ vì thiếu rửa mũi làm sạch dịch mủ để lập lại dẫn lưu và thông khí xoang.\n- Phương án C (Co mạch + rửa mũi): Sai ở giai đoạn đã có bội nhiễm vi khuẩn nặng (sốt 40°C, mủ vàng xanh) vì thiếu kháng sinh toàn thân.\n- Phương án D (Chỉ dùng thuốc kháng histamin đơn thuần): Sai hoàn toàn vì không có tác dụng diệt khuẩn hay dẫn lưu mủ xoang."
     },
     {
       "id": "q_79",
@@ -1447,7 +1447,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "ans": "A. Kháng sinh + rửa mũi",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi).",
       "stem_id": "case_s312_6_tmh_r64",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n- D sai (Chỉ dùng kháng histamin uống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Kháng sinh + rửa mũi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nDiễn biến sốt cao 40°C kèm dịch mũi chuyển mủ đặc vàng xanh sau 4 ngày điều trị từ nền cảm cúm (ngày thứ 9) là bằng chứng điển hình của chuyển giai đoạn sang viêm mũi xoang cấp nhiễm khuẩn. Nguyên tắc điều trị chuẩn Bộ Y tế và ĐHYHN đòi hỏi phối hợp điều trị toàn thân diệt vi khuẩn và tại chỗ làm sạch dẫn lưu xoang, tức **Kháng sinh + rửa mũi** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chỉ dùng kháng sinh đơn thuần): Chưa tối ưu vì không làm sạch dịch mủ đặc ứ đọng trong hốc mũi và khe giữa.\n- Phương án C (Chỉ dùng thuốc co mạch + rửa mũi): Chỉ phù hợp giai đoạn viêm mũi xoang do virus ban đầu, không đủ điều trị khi đã sốt 40°C và chảy mủ vàng xanh.\n- Phương án D (Chỉ dùng kháng histamin uống): Sai vì không giải quyết căn nguyên nhiễm khuẩn mà còn có thể làm khô quánh dịch tiết khó dẫn lưu."
     },
     {
       "id": "q_80",
@@ -1461,11 +1461,11 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "C. Viêm mũi do vi khuẩn",
         "D. Viêm mũi dị ứng"
       ],
-      "correct_idx": 0,
-      "ans": "A. Viêm mũi cấp do virus + bội nhiễm",
+      "correct_idx": 1,
+      "ans": "B. Viêm mũi cấp do virus",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi).",
       "stem_id": "case_s312_6_tmh_r64",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n- D sai (Viêm mũi dị ứng): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm mũi cấp do virus + bội nhiễm)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhi 8 tuổi có xét nghiệm dương tính cúm A, sổ mũi dịch loãng trong suốt kèm ngạt mũi suốt 5 ngày chưa vượt ngưỡng 10 ngày và không có đợt sốt cao trở lại hay mủ vàng xanh. Theo phân loại EPOS áp dụng tại Bộ môn TMH ĐHYHN, thể bệnh tương ứng là **B. Viêm mũi cấp do virus** (cảm cúm thông thường).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- A sai vì chưa xuất hiện dấu hiệu bội nhiễm (double sickening với mủ đặc và sốt cao > 38°C).\n- C sai vì tác nhân đã xác định trực tiếp là virus cúm A, không phải nhiễm khuẩn nguyên phát.\n- D sai vì không có cơ địa dị ứng hay triệu chứng ngứa mũi, hắt hơi từng tràng điển hình."
     },
     {
       "id": "q_81",
@@ -1477,13 +1477,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. KS + rửa mũi",
         "B. KS + giảm ho",
         "C. Co mạch.",
-        "D. Viêm mũi xoang cấp do virus + bội nhiễm"
+        "D. Chỉ dùng thuốc kháng histamin đơn thuần"
       ],
       "correct_idx": 0,
       "ans": "A. KS + rửa mũi",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: Ý 1: Viêm mũi xoang cấp do virus (Đề 1 chọn 1A, Đề 2 chọn 1B) | Ý 2: A (Kháng sinh + rửa mũi).",
       "stem_id": "case_s312_6_tmh_r64",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n- D sai (Viêm mũi xoang cấp do virus + bội nhiễm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. KS + rửa mũi)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐến ngày thứ 9 của bệnh, trẻ chảy dịch mũi vàng đặc và ho nhiều (do dịch mủ chảy xuống thành sau họng kích thích phản xạ ho) — biểu hiện rõ tình trạng viêm mũi xoang cấp bội nhiễm vi khuẩn. Điều trị căn nguyên là **Kháng sinh + rửa mũi** (A) để diệt vi khuẩn và làm sạch dịch mủ mũi xoang, từ đó tự khắc giảm triệu chứng ho do chảy dịch mũi sau.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (KS + giảm ho): Chưa đúng trọng tâm điều trị tại chỗ vì ho ở đây là thứ phát do dịch mủ chảy mũi sau; rửa mũi làm sạch dịch mủ quan trọng hơn dùng thuốc giảm ho ức chế phản xạ tống đờm.\n- Phương án C (Co mạch đơn thuần): Sai vì thiếu kháng sinh điều trị nhiễm khuẩn và thuốc co mạch không được lạm dụng kéo dài.\n- Phương án D (Chỉ dùng thuốc kháng histamin đơn thuần): Sai vì không điều trị căn nguyên vi khuẩn."
     },
     {
       "id": "q_82",
@@ -1494,14 +1494,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Viêm mũi xoang cấp do virus",
         "B. Viêm mũi xoang cấp do vi khuẩn",
-        "C. Viêm mũi xoang sau virus …",
-        "D. Bướm"
+        "C. Viêm mũi xoang cấp sau virus",
+        "D. Viêm mũi xoang mạn tính"
       ],
       "correct_idx": 0,
-      "ans": "1A (Viêm mũi xoang cấp do virus)",
+      "ans": "A. Viêm mũi xoang cấp do virus",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1A (Viêm mũi xoang cấp do virus), 2A (Kháng sinh).",
       "stem_id": "case_s312_6_tmh_r65",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ 32 tuổi, mới khởi phát 2 ngày nay với triệu chứng chảy dịch mũi trong, ngạt mũi và có yếu tố dịch tễ tiếp xúc gần với con gái mắc Cúm A (+) cách 5 ngày.\n- Ý 1: Với thời gian bệnh mới 2 ngày (< 10 ngày), dịch mũi trong và yếu tố dịch tễ cúm A rõ ràng, chẩn đoán xác định là **Viêm mũi xoang cấp do virus (1A)**.\n- Ý 2: Trong điều trị Viêm mũi xoang cấp do virus, phác đồ chuẩn chỉ bao gồm điều trị triệu chứng và tại chỗ: rửa mũi bằng nước muối sinh lý (C), thuốc co mạch ngắn ngày giảm ngạt mũi (B), thuốc hạ sốt giảm đau (Paracetamol) và nghỉ ngơi. **Kháng sinh (2A)** hoàn toàn KHÔNG có tác dụng trên virus cúm và không giúp dự phòng bội nhiễm vi khuẩn, do đó là chỉ định SAI (cần chọn ở câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (VMX cấp do vi khuẩn - Sai): Chỉ chẩn đoán khi triệu chứng kéo dài > 10 ngày không giảm, hoặc nặng lên sau 5 ngày (double sickening) kèm ít nhất 3/5 tiêu chuẩn (mủ đặc đổi màu ưu thế 1 bên, đau mặt dữ dội, sốt > 38°C, CRP/máu lắng tăng).\n- Ý 1 - Phương án C (VMX sau virus - Sai): Viêm mũi xoang cấp sau virus (Post-viral ARS) chỉ chẩn đoán khi triệu chứng tăng lên sau 5 ngày hoặc kéo dài > 10 ngày (nhưng < 12 tuần) mà chưa đủ tiêu chuẩn nhiễm khuẩn nặng.\n- Ý 2 - Phương án A (Sai - là đáp án cần chọn): Kháng sinh chỉ đúng khi đã chuyển sang **Viêm mũi xoang cấp nhiễm khuẩn (do vi khuẩn)**.\n- D sai (Bướm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm mũi xoang cấp do virus)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nữ 32 tuổi mới khởi phát 2 ngày nay (< 10 ngày) với triệu chứng chảy dịch mũi trong, ngạt mũi và có yếu tố dịch tễ tiếp xúc gần với con gái dương tính Cúm A cách 5 ngày -> chẩn đoán xác định là **Viêm mũi xoang cấp do virus** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm mũi xoang cấp do vi khuẩn): Sai vì chưa đủ tiêu chuẩn thời gian (> 10 ngày hoặc nặng lên sau 5 ngày) và chưa có mủ đặc, sốt cao > 38°C, đau mặt nặng.\n- Phương án C (Viêm mũi xoang cấp sau virus): Sai vì chỉ chẩn đoán khi triệu chứng kéo dài > 10 ngày (hoặc tăng lên sau 5 ngày) mà không đủ tiêu chuẩn nhiễm khuẩn nặng.\n- Phương án D (Viêm mũi xoang mạn tính): Sai vì thời gian bệnh mới 2 ngày (mạn tính phải ≥ 12 tuần)."
     },
     {
       "id": "q_83",
@@ -1513,13 +1513,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Kháng sinh",
         "B. Co mạch",
         "C. Rửa mũi",
-        "D. Bướm"
+        "D. Hạ sốt, giảm đau"
       ],
       "correct_idx": 0,
-      "ans": "2A (Kháng sinh)",
+      "ans": "A. Kháng sinh",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1A (Viêm mũi xoang cấp do virus), 2A (Kháng sinh).",
       "stem_id": "case_s312_6_tmh_r65",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ 32 tuổi, mới khởi phát 2 ngày nay với triệu chứng chảy dịch mũi trong, ngạt mũi và có yếu tố dịch tễ tiếp xúc gần với con gái mắc Cúm A (+) cách 5 ngày.\n- Ý 1: Với thời gian bệnh mới 2 ngày (< 10 ngày), dịch mũi trong và yếu tố dịch tễ cúm A rõ ràng, chẩn đoán xác định là **Viêm mũi xoang cấp do virus (1A)**.\n- Ý 2: Trong điều trị Viêm mũi xoang cấp do virus, phác đồ chuẩn chỉ bao gồm điều trị triệu chứng và tại chỗ: rửa mũi bằng nước muối sinh lý (C), thuốc co mạch ngắn ngày giảm ngạt mũi (B), thuốc hạ sốt giảm đau (Paracetamol) và nghỉ ngơi. **Kháng sinh (2A)** hoàn toàn KHÔNG có tác dụng trên virus cúm và không giúp dự phòng bội nhiễm vi khuẩn, do đó là chỉ định SAI (cần chọn ở câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (VMX cấp do vi khuẩn - Sai): Chỉ chẩn đoán khi triệu chứng kéo dài > 10 ngày không giảm, hoặc nặng lên sau 5 ngày (double sickening) kèm ít nhất 3/5 tiêu chuẩn (mủ đặc đổi màu ưu thế 1 bên, đau mặt dữ dội, sốt > 38°C, CRP/máu lắng tăng).\n- Ý 1 - Phương án C (VMX sau virus - Sai): Viêm mũi xoang cấp sau virus (Post-viral ARS) chỉ chẩn đoán khi triệu chứng tăng lên sau 5 ngày hoặc kéo dài > 10 ngày (nhưng < 12 tuần) mà chưa đủ tiêu chuẩn nhiễm khuẩn nặng.\n- Ý 2 - Phương án A (Sai - là đáp án cần chọn): Kháng sinh chỉ đúng khi đã chuyển sang **Viêm mũi xoang cấp nhiễm khuẩn (do vi khuẩn)**.\n- D sai (Bướm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Kháng sinh)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong điều trị viêm mũi xoang cấp do virus (mới 2 ngày, dịch mũi trong, dịch tễ Cúm A), **Kháng sinh** (A) hoàn toàn KHÔNG có tác dụng trên virus và không giúp dự phòng bội nhiễm, do đó không được chỉ định (là đáp án cần chọn cho câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Co mạch): Được dùng ngắn ngày (< 5–7 ngày) để giảm phù nề cuốn mũi, giúp thông thoáng khe giữa và giảm ngạt mũi.\n- Phương án C (Rửa mũi): Rửa mũi bằng nước muối sinh lý giúp làm sạch dịch tiết và cải thiện vận chuyển lông chuyển niêm mạc mũi.\n- Phương án D (Hạ sốt, giảm đau): Được sử dụng điều trị triệu chứng (như Paracetamol) khi bệnh nhân sốt hoặc đau nhức đầu mặt."
     },
     {
       "id": "q_84",
@@ -1534,10 +1534,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Thuốc co mạch"
       ],
       "correct_idx": 1,
-      "ans": "1B (Kháng sinh đường tĩnh mạch)",
+      "ans": "B. Kháng sinh đường tĩnh mạch",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1B (Kháng sinh đường tĩnh mạch), 2A (Rửa mũi nhiều lần hàng ngày).",
       "stem_id": "case_s312_6_tmh_r66",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 3x tuổi, chảy mũi mủ vàng đục, nghẹt mũi 3 ngày kèm sốt 38,5°C, chưa có dấu hiệu biến chứng ổ mắt hay nội sọ (Viêm mũi xoang cấp mủ mức độ nhẹ - trung bình).\n- Ý 1: Ở bệnh nhân viêm mũi xoang cấp nhiễm khuẩn chưa có biến chứng, điều trị ngoại trú bao gồm: kháng sinh toàn thân **đường uống** (A - như Amoxicillin-clavulanate), rửa mũi bằng nước muối sinh lý (C) và thuốc nhỏ/xịt co mạch tại chỗ ngắn ngày (D). **Kháng sinh đường tĩnh mạch (1B)** là không cần thiết ở thời điểm hiện tại.\n- Ý 2: Khi tư vấn sử dụng thuốc tại chỗ cho bệnh nhân viêm mũi xoang, nguyên tắc quan trọng nhất là **Rửa mũi bằng nước muối sinh lý nhiều lần hàng ngày (2A)** (đặc biệt là phải rửa sạch dịch mủ trong hốc mũi TRƯỚC mỗi lần xịt/nhỏ thuốc co mạch và corticoid tại chỗ để thuốc tiếp xúc trực tiếp được với niêm mạc khe giữa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Sai - là đáp án cần chọn): Kháng sinh đường tĩnh mạch chỉ được chỉ định khi bệnh nhân bị **Viêm mũi xoang cấp nặng có biến chứng (biến chứng ổ mắt, biến chứng nội sọ)**, nhiễm trùng toàn thân nặng hoặc không uống được.\n- Ý 2 - Phương án B (Thuốc co mạch dùng kéo dài - Sai nghiêm trọng): Thuốc co mạch tại chỗ (như Xylometazoline, Oxymetazoline) chỉ được dùng tối đa **5 - 7 ngày**; dùng kéo dài sẽ gây hiện tượng quen thuốc, giãn mạch phản hồi và gây **Viêm mũi do thuốc (Rhinitis medicamentosa)** làm ngạt mũi mạn tính không hồi phục.\n- Ý 2 - Phương án C (Pha kháng sinh vào dung dịch rửa mũi - Sai): Kháng sinh không được khuyến cáo pha tự phát vào chai nước muối rửa mũi vì không đạt nồng độ diệt khuẩn trong xoang, làm đơ hệ thống lông chuyển và gây kháng thuốc.\n- Ý 2 - Phương án D (Rửa mũi thì hít mũi vào - Sai): Khi bơm rửa mũi phải há miệng thở ra hoặc kêu 'Kê/A...' để màn hầu nâng lên đóng kín vòm mũi họng; nếu hít mạnh vào khi đang bơm nước sẽ làm nước và mủ sặc vào khí - phế quản hoặc trào qua vòi nhĩ lên tai giữa gây viêm tai giữa cấp.\n- A sai (Kháng sinh toàn thân đường uống): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Kháng sinh đường tĩnh mạch)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam bị chảy mũi vàng đục, nghẹt mũi 3 ngày kèm sốt 38,5°C nhưng không có dấu hiệu nhiễm độc nặng hay biến chứng ổ mắt - nội sọ (viêm mũi xoang cấp nhiễm khuẩn mức độ nhẹ - trung bình). Có thể điều trị ngoại trú bằng kháng sinh đường uống, rửa mũi và thuốc co mạch ngắn ngày; **Kháng sinh đường tĩnh mạch** (B) là KHÔNG cần thiết ở thời điểm hiện tại.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Kháng sinh toàn thân đường uống): Cần thiết để diệt vi khuẩn gây viêm mũi xoang cấp mủ có sốt 38,5°C (thường lựa chọn Amoxicillin-clavulanate).\n- Phương án C (Rửa mũi bằng nước muối sinh lý): Bắt buộc phối hợp để làm sạch mủ, cải thiện dẫn lưu lỗ thông xoang.\n- Phương án D (Thuốc co mạch): Cần thiết dùng ngắn ngày (5–7 ngày) để giảm phù nề khe mũi giữa, tạo điều kiện dẫn lưu mủ xoang."
     },
     {
       "id": "q_85",
@@ -1552,10 +1552,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Rửa mũi thì hít mũi vào để làm sạch các xoang cạnh mũi"
       ],
       "correct_idx": 0,
-      "ans": "2A (Rửa mũi nhiều lần hàng ngày)",
+      "ans": "A. Rửa mũi nhiều lần hàng ngày",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1B (Kháng sinh đường tĩnh mạch), 2A (Rửa mũi nhiều lần hàng ngày).",
-      "_e": 17,
-      "stem_id": "case_s312_6_tmh_r66"
+      "stem_id": "case_s312_6_tmh_r66",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nKhi tư vấn điều trị tại chỗ viêm mũi xoang cấp, lời khuyên đúng và quan trọng nhất là **Rửa mũi nhiều lần hàng ngày** (A) bằng nước muối sinh lý 0,9% (đặc biệt rửa sạch dịch mủ trước khi nhỏ/xịt thuốc co mạch hoặc corticoid mũi để thuốc thấm trực tiếp vào niêm mạc khe giữa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Thuốc co mạch + giảm viêm dùng kéo dài): Sai nghiêm trọng vì thuốc co mạch tại chỗ (Xylometazoline, Oxymetazoline) chỉ được dùng tối đa 5–7 ngày; dùng kéo dài gây giãn mạch phản hồi và viêm mũi do thuốc (Rhinitis medicamentosa).\n- Phương án C (Có thể pha kháng sinh vào dung dịch rửa mũi): Sai vì không đạt nồng độ diệt khuẩn trong xoang, làm liệt hệ thống lông chuyển và tăng nguy cơ kháng thuốc.\n- Phương án D (Rửa mũi thì hít mũi vào): Sai kỹ thuật; khi rửa mũi phải há miệng thở đều để màn hầu đóng kín vòm họng, nếu hít vào sẽ làm nước và mủ sặc vào phổi hoặc trào ngược lên vòi nhĩ gây viêm tai giữa cấp."
     },
     {
       "id": "q_86",
@@ -1570,7 +1570,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Viêm mũi xoang cấp do virus"
       ],
       "correct_idx": 1,
-      "ans": "B. Viêm mũi xoang cấp nhiễm khuẩn",
+      "ans": "B. Viêm mũi xoang nhiễm khuẩn",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: B. Viêm mũi xoang cấp nhiễm khuẩn.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích tiêu chuẩn thời gian và tần suất của các thể Viêm mũi xoang theo Giáo trình TMH - ĐHYHN:\n- Đợt bệnh hiện tại của bệnh nhân kéo dài **3 tuần (> 10 ngày và < 12 tuần)** với triệu chứng **chảy mũi mủ xanh và hội chứng nhiễm trùng (+)** -> Đây là một đợt **Viêm mũi xoang cấp nhiễm khuẩn (B)**.\n- Tại sao KHÔNG chẩn đoán là 'Viêm mũi xoang cấp tái phát / tái diễn (Recurrent Acute Rhinosinusitis)'? Bởi vì theo định nghĩa chuẩn (EPOS & Giáo trình ĐHYHN), **Viêm mũi xoang cấp tái diễn** bắt buộc phải có **từ 4 đợt viêm mũi xoang cấp trở lên trong 1 năm (>= 4 đợt/năm)** và giữa các đợt bệnh nhân phải khỏi hoàn toàn không còn triệu chứng. Bệnh nhân này mới chỉ có 1 đợt cảm cúm tự khỏi cách đây 3 tháng (tức mới chỉ là đợt thứ 2 trong năm) nên chưa đủ tiêu chuẩn chẩn đoán thể tái diễn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Viêm mũi xoang tái phát / tái diễn - Sai): Chỉ đúng khi bệnh nhân có tiền sử bị **>= 4 đợt viêm mũi xoang cấp/năm** và có các khoảng hoàn toàn bình thường giữa các đợt.\n- (Nếu có phương án Viêm mũi xoang mạn tính - Sai): VMX mạn tính đòi hỏi các triệu chứng phải kéo dài liên tục **>= 12 tuần (trên 3 tháng)** không khỏi hoàn toàn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc khuyết phương án C, D (ví dụ: 'C. Viêm mũi xoang mạn tính', 'D. Viêm mũi xoang cấp do virus'). Đáp án chuẩn xác là B."
     },
@@ -1584,13 +1584,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. VMX cấp tái diễn",
         "B. VMX cấp nhiễm khuẩn",
         "C. VMX bên phải",
-        "D. Bướm"
+        "D. Viêm mũi xoang mạn tính"
       ],
       "correct_idx": 1,
-      "ans": "1B (Viêm mũi xoang cấp nhiễm khuẩn)",
+      "ans": "B. VMX cấp nhiễm khuẩn",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1B (Viêm mũi xoang cấp nhiễm khuẩn), 2D (Cả 3: Xoang trán, Xoang hàm, Xoang sàng trước).",
       "stem_id": "case_s312_6_tmh_r68",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ vào viện vì đau vùng trán, chảy mũi, ngạt mũi, nội soi thấy chảy mủ ở khe mũi giữa diễn biến 5 ngày nay; cách đây 3 tháng có 1 đợt tương tự đã khỏi hoàn toàn sau 1 tuần.\n- Ý 1: Do bệnh nhân đã có **chảy mủ thực sự ở khe mũi giữa trên nội soi kèm đau nhức vùng trán**, đây là đợt **Viêm mũi xoang cấp nhiễm khuẩn (1B)**. Tương tự câu 64, vì trong năm qua bệnh nhân mới chỉ bị đợt trước cách 3 tháng và đợt này (tổng 2 đợt/năm < 4 đợt/năm) nên chưa đủ tiêu chuẩn của 'Viêm mũi xoang cấp tái diễn' (A); đồng thời đề bài không nêu tổn thương chỉ khu trú bên phải nên C sai.\n- Ý 2: Khi nội soi thấy **chảy mủ ở khe mũi giữa**, do khe mũi giữa là nơi đổ chung của toàn bộ **nhóm xoang trước** nên phải nghĩ tới tổn thương của **Cả 3 xoang: Xoang trán, Xoang hàm trên và Xoang sàng trước (2D)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (VMX cấp tái diễn - Sai): Chỉ đúng khi có **>= 4 đợt/năm**.\n- Ý 2 - Phương án A, B, C (Chỉ chọn 1 xoang đơn lẻ - Chưa đầy đủ): Cả xoang trán, xoang hàm và xoang sàng trước đều đổ vào khe mũi giữa qua phức hợp lỗ ngách và thường viêm phối hợp (viêm đa xoang nhóm trước).\n- D sai (Bướm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. VMX cấp nhiễm khuẩn)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân đau vùng trán, chảy mũi, ngạt mũi 5 ngày nay và nội soi thấy **chảy mủ ở khe mũi giữa** — khẳng định tình trạng **Viêm mũi xoang cấp nhiễm khuẩn** (B). Mặc dù cách 3 tháng có 1 đợt tương tự đã khỏi, tổng số đợt mới là 2 đợt/năm (< 4 đợt/năm) nên chưa đủ tiêu chuẩn chẩn đoán viêm mũi xoang cấp tái diễn.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (VMX cấp tái diễn): Sai vì tiêu chuẩn của viêm mũi xoang cấp tái diễn đòi hỏi **≥ 4 đợt/năm**, giữa các đợt triệu chứng hết hoàn toàn.\n- Phương án C (VMX bên phải): Sai vì đề bài không nêu tổn thương chỉ khu trú riêng bên phải.\n- Phương án D (Viêm mũi xoang mạn tính): Sai vì đợt bệnh mới diễn biến 5 ngày (mạn tính phải kéo dài liên tục ≥ 12 tuần)."
     },
     {
       "id": "q_88",
@@ -1602,13 +1602,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Xoang trán",
         "B. Xoang hàm",
         "C. Xoang sàng",
-        "D. Cȧ 3"
+        "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "2D (Cả 3: Xoang trán, Xoang hàm, Xoang sàng trước)",
+      "ans": "D. Cả 3",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1B (Viêm mũi xoang cấp nhiễm khuẩn), 2D (Cả 3: Xoang trán, Xoang hàm, Xoang sàng trước).",
-      "_e": 18,
-      "stem_id": "case_s312_6_tmh_r68"
+      "stem_id": "case_s312_6_tmh_r68",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo giải phẫu hệ thống xoang cạnh mũi (Giáo trình TMH ĐHYHN), khe mũi giữa (phức hợp lỗ ngách) là nơi đổ chung của toàn bộ nhóm xoang trước gồm **Xoang trán, Xoang hàm và Xoang sàng trước**. Do đó khi nội soi thấy chảy mủ ở khe mũi giữa, phải nghĩ tới viêm của **Cả 3** xoang này (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Xoang trán), B (Xoang hàm) và C (Xoang sàng) đứng riêng lẻ đều chưa đầy đủ vì cả ba xoang nhóm trước cùng dẫn lưu qua phức hợp lỗ ngách vào khe mũi giữa và thường viêm phối hợp (viêm đa xoang trước)."
     },
     {
       "id": "q_89",
@@ -1623,10 +1623,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Viêm mũi xoang biến chứng viêm tấy phần mềm trước vách"
       ],
       "correct_idx": 2,
-      "ans": "1C (Viêm mũi xoang biến chứng áp xe mắt)",
+      "ans": "C. Viêm mũi xoang biến chứng áp xe mắt",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1C (Viêm mũi xoang biến chứng áp xe mắt), 2A/2B (CLVT mũi xoang - lưu ý nếu đánh giá áp xe phần mềm ổ mắt thì .",
-      "_e": 19,
-      "stem_id": "case_s312_6_tmh_r69"
+      "stem_id": "case_s312_6_tmh_r69",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân độ biến chứng ổ mắt do viêm xoang của Chandler (Giáo trình TMH ĐHYHN), bệnh nhân có sưng mí mắt, kết mạc sung huyết, chảy nước mắt nhưng **vận nhãn 2 bên bình thường và thị lực 2 bên bình thường** — chỉ tương ứng độ I (viêm tấy phần mềm trước vách) hoặc viêm kết mạc/bờ mi kèm theo. Hoàn toàn KHÔNG thể chẩn đoán **Viêm mũi xoang biến chứng áp xe mắt** (C — là đáp án cần chọn cho câu hỏi TRỪ), vì áp xe ổ mắt (Chandler độ IV) bắt buộc có lồi mắt nặng, hạn chế/liệt vận nhãn và giảm thị lực.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (VMX + Viêm kết mạc), B (VMX + Viêm bờ mi mắt) và D (VMX biến chứng viêm tấy phần mềm trước vách): Đều phù hợp với tình trạng tổn thương khu trú phía trước vách ổ mắt trong khi vận nhãn và thị lực hoàn toàn bình thường."
     },
     {
       "id": "q_90",
@@ -1641,10 +1641,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. X quang Blondeau"
       ],
       "correct_idx": 0,
-      "ans": "2A/2B (CLVT mũi xoang - lưu ý nếu đánh giá áp xe phần mềm ổ mắt thì ưu tiên CLVT có tiêm thuốc cản quang 2A; nếu chỉ đánh giá xoang và vách xương thông thường thì 2B)",
+      "ans": "A. CLVT có tiêm thuốc",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1C (Viêm mũi xoang biến chứng áp xe mắt), 2A/2B (CLVT mũi xoang - lưu ý nếu đánh giá áp xe phần mềm ổ mắt thì .",
-      "_e": 19,
-      "stem_id": "case_s312_6_tmh_r69"
+      "stem_id": "case_s312_6_tmh_r69",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nKhi bệnh nhân viêm mũi xoang cấp xuất hiện dấu hiệu nghi ngờ biến chứng ổ mắt (sưng mi mắt, sung huyết kết mạc), cận lâm sàng hình ảnh giá trị nhất cần làm là **CLVT có tiêm thuốc** cản quang vùng mũi xoang - hốc mắt (A), giúp đánh giá đồng thời tổn thương xoang, sự hủy xương giấy và đặc biệt phân biệt chính xác viêm tấy trước vách với áp xe dưới cốt mạc hoặc áp xe trong ổ mắt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (CLVT không tiêm thuốc): Tuy đánh giá tốt khung xương mũi xoang nhưng kém chính xác hơn CLVT có tiêm thuốc cản quang khi cần phân biệt tổ chức viêm tấy phần mềm với ổ áp xe có vỏ ngấm thuốc trong hốc mắt.\n- Phương án C (X-quang Hirtz) và D (X-quang Blondeau): Sai vì X-quang quy ước không thể đánh giá mô mềm hốc mắt hay thành xương giấy."
     },
     {
       "id": "q_91",
@@ -1659,10 +1659,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Nội soi TMH"
       ],
       "correct_idx": 3,
-      "ans": "1D (Nội soi TMH)",
+      "ans": "D. Nội soi TMH",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1D (Nội soi TMH), 2B (Điều trị nội khoa, mổ cấp cứu trì hoãn nếu không đáp ứng).",
-      "_e": 20,
-      "stem_id": "case_s312_6_tmh_r70"
+      "stem_id": "case_s312_6_tmh_r70",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nỞ bệnh nhân vào viện vì đau, sưng mắt sau một đợt chảy mũi mủ (nghi ngờ biến chứng ổ mắt của viêm mũi xoang cấp), bước thăm khám lâm sàng chuyên khoa đầu tay cần làm ngay là **Nội soi TMH** (D) để đánh giá trực tiếp tình trạng khe mũi giữa (mủ chảy từ xoang hàm/sàng, lỗ thông xoang, tình trạng niêm mạc mũi) nhằm định hướng chẩn đoán trước khi chụp CLVT và hội chẩn đa chuyên khoa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chuyển khoa RHM) và B (Chuyển khoa Mắt): Sai nếu chuyển ngay mà chưa khám nội soi TMH xác định ổ viêm mũi xoang nguyên phát (hội chẩn chuyên khoa Mắt/RHM thực hiện phối hợp song song).\n- Phương án C (CLVT): Là cận lâm sàng hình ảnh thực hiện ngay sau bước khám lâm sàng nội soi TMH."
     },
     {
       "id": "q_92",
@@ -1674,13 +1674,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Mổ cấp cứu",
         "B. Điều trị nội khoa, mổ cấp cứu trì hoãn",
         "C. Cho thuốc về",
-        "D. Bướm"
+        "D. Nhổ thêm các răng lân cận"
       ],
       "correct_idx": 1,
-      "ans": "2B (Điều trị nội khoa, mổ cấp cứu trì hoãn nếu không đáp ứng)",
+      "ans": "B. Điều trị nội khoa, mổ cấp cứu trì hoãn",
       "hint": "Gợi ý (Lec 5: Viêm xoang (cấp)): Đối chiếu chuẩn kiến thức Lec 5: Viêm xoang (cấp) ĐHYHN. Đáp án chuẩn: 1D (Nội soi TMH), 2B (Điều trị nội khoa, mổ cấp cứu trì hoãn nếu không đáp ứng).",
       "stem_id": "case_s312_6_tmh_r70",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử nhổ răng 25 (răng hàm nhỏ thứ hai hàm trên bên trái - chân răng nằm sát sàn xoang hàm trái), sau đó xuất hiện chảy mũi mủ và đau, sưng mắt.\n- Ý 1 (Thăm khám đầu tay): Khi bệnh nhân vào viện vì sưng đau mắt kèm bệnh sử chảy mũi mủ trước đó, bước thăm khám lâm sàng đầu tay bắt buộc của bác sĩ Tai Mũi Họng là **Nội soi Tai Mũi Họng (1D)** để kiểm tra ngay khe mũi giữa (xác định có mủ thối từ xoang hàm/xoang sàng chảy ra khe giữa hay không và đánh giá tình trạng lỗ thông xoang) trước khi chỉ định chụp CLVT và hội chẩn chuyên khoa.\n- Ý 2 (Hướng xử trí): Hiện tại mắt bệnh nhân còn sưng nhưng **không nhìn mờ, không giảm thị lực** (tương ứng biến chứng ổ mắt giai đoạn sớm Chandler độ I - II, chưa có áp xe ổ mắt đe dọa mù lòa tức thì). Theo phác đồ của Bộ môn TMH - ĐHYHN, hướng xử trí chuẩn là **Điều trị nội khoa tích cực (kháng sinh phổ rộng đường tĩnh mạch phối hợp kháng kỵ khí do nguyên nhân răng + corticoid giảm phù nề + đặt thuốc co mạch dẫn lưu mũi xoang), theo dõi sát thị lực và vận nhãn mỗi 24-48 giờ; nếu không cải thiện hoặc tiến triển xấu đi thì phẫu thuật cấp cứu trì hoãn (2B)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B (Chuyển khoa RHM / Mắt ngay mà chưa khám nội soi TMH - Sai).\n- Ý 1 - Phương án C (Chụp CLVT - Là cận lâm sàng hình ảnh làm ngay SAU bước khám lâm sàng Nội soi TMH).\n- Ý 2 - Phương án A (Mổ cấp cứu ngay lập tức - Chưa cần thiết ngay ở giờ đầu khi thị lực hoàn toàn bình thường và chưa khẳng định ổ áp xe lớn trên CT): Mổ cấp cứu ngay lập tức chỉ bắt buộc khi bệnh nhân **đã có giảm thị lực, liệt vận nhãn hoặc trên CLVT có ổ áp xe dưới cốt mạc lớn / áp xe ổ mắt (Chandler độ III, IV)**.\n- Ý 2 - Phương án C (Cho thuốc về ngoại trú - Sai nghiêm trọng): Viêm mũi xoang đã có biến chứng sưng mắt bắt buộc phải nhập viện điều trị nội trú bằng kháng sinh tĩnh mạch và theo dõi thị lực sát sao.\n- D sai (Bướm): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Điều trị nội khoa, mổ cấp cứu trì hoãn)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân có tiền sử nhổ răng 25 (nguyên nhân viêm xoang hàm cấp do răng) gây sưng mắt nhưng hiện tại **không nhìn mờ, không giảm thị lực** (tương ứng biến chứng ổ mắt mức độ nhẹ Chandler độ I–II, chưa chèn ép thị thần kinh). Phác đồ xử trí chuẩn là nhập viện **Điều trị nội khoa, mổ cấp cứu trì hoãn** (B): dùng ngay kháng sinh tĩnh mạch phổ rộng (có phủ vi khuẩn kỵ khí do răng), giảm phù nề và theo dõi sát thị lực - vận nhãn mỗi 24–48 giờ; nếu không đáp ứng hoặc tiến triển xấu mới phẫu thuật dẫn lưu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Mổ cấp cứu ngay lập tức): Chỉ bắt buộc khi bệnh nhân đã có giảm thị lực, liệt vận nhãn hoặc hình ảnh CLVT khẳng định ổ áp xe lớn dưới cốt mạc/áp xe ổ mắt (Chandler độ III–IV).\n- Phương án C (Cho thuốc về): Sai nghiêm trọng vì viêm xoang đã có biến chứng ổ mắt bắt buộc nhập viện điều trị nội trú và theo dõi sát thị lực.\n- Phương án D (Nhổ thêm các răng lân cận): Sai vì không có chỉ định nhổ răng lành mà cần kiểm soát nhiễm trùng xoang - ổ mắt."
     },
     {
       "id": "q_93",
@@ -1712,7 +1712,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Siêu âm"
       ],
       "correct_idx": 1,
-      "ans": "B. Cắt lớp vi tính (CLVT)",
+      "ans": "B. CLVT",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: B. Cắt lớp vi tính (CLVT).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong chẩn đoán **Viêm mũi xoang mạn tính (Chronic Rhinosinusitis - CRS)**, cận lâm sàng chẩn đoán hình ảnh có giá trị nhất (tiêu chuẩn vàng về hình ảnh học) là **Chụp cắt lớp vi tính (CLVT / CT scan) mũi xoang (B)** trên hai bình diện Coronal (trán) và Axial (ngang) ở cửa sổ xương. CLVT mũi xoang cho phép: (1) Đánh giá chính xác mức độ dày niêm mạc, ứ đọng dịch/polyp trong từng xoang (thang điểm Lund-Mackay); (2) Khảo sát chi tiết cấu trúc giải phẫu của **phức hợp lỗ ngách (Ostiomeatal complex)** và các dị hình giải phẫu (vẹo vách ngăn, concha bullosa, tế bào Haller, tế bào Onodi); (3) Làm bản đồ giải phẫu bắt buộc (Road-map) cho phẫu thuật viên trước khi tiến hành phẫu thuật nội soi mũi xoang (FESS) để tránh làm tổn thương xương giấy (ổ mắt), trần sàng (nền sọ), động mạch cảnh trong và dây thần kinh thị giác.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (X-quang Blondeau - Sai): Phim X-quang quy ước bị chồng hình nhiều cấu trúc xương sọ mặt, hoàn toàn không nhìn thấy được phức hợp lỗ ngách và xoang sàng trước/sau.\n- Phương án C (MRI - Sai nếu dùng thường quy): MRI không hiển thị rõ các vách xương mỏng của mê đạo sàng và phức hợp lỗ ngách (những mốc xương sống còn cho phẫu thuật nội soi mũi xoang). MRI chỉ được chỉ định bổ sung khi nghi ngờ **khối u mũi xoang**, **viêm xoang do nấm xâm lấn** hoặc **biến chứng nội sọ/ổ mắt**.\n- Phương án D (Siêu âm - Sai): Sóng siêu âm không xuyên qua được các thành xương chứa khí của hệ thống xoang cạnh mũi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Đáp án giữ nguyên là B."
     },
@@ -1746,7 +1746,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. MRI"
       ],
       "correct_idx": 0,
-      "ans": "A. Nội soi Tai Mũi Họng",
+      "ans": "A. Nội soi TMH",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: A. Nội soi Tai Mũi Họng.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhương pháp có giá trị quyết định để chẩn đoán xác định và phân độ **Polyp mũi** trên lâm sàng là **Nội soi Tai Mũi Họng (nội soi mũi xoang bằng ống cứng 0 độ, 30 độ hoặc ống mềm) (A)**. Nội soi mũi xoang cho phép quan sát trực tiếp những khối polyp nhỏ ngay từ giai đoạn sớm (Polyp độ I còn nằm sâu trong khe mũi giữa/phức hợp lỗ ngách mà soi mũi trước bằng banh mũi thông thường không thể nhìn thấy), đánh giá chính xác đặc điểm đại thể của polyp (khối mềm, nhẵn bóng, màu trắng hồng hoặc xám nhạt, mọng nước như chùm nho, ấn bằng que thăm không đau và không dễ chảy máu) và phân độ polyp từ độ I đến độ IV.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Soi mũi trước - Kém chính xác hơn A): Soi mũi trước bằng gương trán và banh mũi chỉ nhìn thấy được polyp khi đã phát triển lớn (độ III, độ IV) thò ra phần trước hốc mũi, rất dễ bỏ sót polyp độ I, độ II nằm sâu trong khe mũi giữa hoặc vùng cửa mũi sau.\n- Phương án C, D (CLVT, MRI - Sai): Trên phim CLVT chỉ thấy hình ảnh mờ đục trong lòng xoang và hốc mũi, không thể nhìn trực tiếp màu sắc, bề mặt nhẵn bóng mọng nước để khẳng định polyp mũi nếu không kết hợp nội soi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi gốc đầy đủ 4 phương án A, B, C, D. Đáp án giữ nguyên là A."
     },
@@ -1755,7 +1755,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "num": 97,
       "part": "Phần III",
       "topic": "Lec 6: Viêm xoang (mạn)",
-      "q": "Câu 97 (Câu 71 - Ý 1/2 - K117 - PH). 1 Đây là:",
+      "q": "Câu 97 (Câu 71 - Ý 1/2 - K117 - PH). Hình ảnh nội soi cho thấy tổn thương:",
       "options": [
         "A. Polyp khe mũi giữa bên trái",
         "B. Polyp khe mũi trên bên trái",
@@ -1763,10 +1763,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Polyp khe mũi giữa bên P"
       ],
       "correct_idx": 3,
-      "ans": "1D (Polyp khe mũi giữa bên phải)",
+      "ans": "D. Polyp khe mũi giữa bên P",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1D (Polyp khe mũi giữa bên phải), 2A (Viêm mũi xoang mạn có polyp - VTG mạn tính mủ nhầy).",
-      "_e": 21,
-      "stem_id": "case_s312_6_tmh_r75"
+      "stem_id": "case_s312_6_tmh_r75",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo quy ước định hướng trên ảnh nội soi mũi, khi vách ngăn mũi nằm ở bên trái màn hình và hệ thống cuốn mũi nằm ở bên phải màn hình thì đây là **hốc mũi bên phải**. Khối tròn màu trắng hồng, nhẵn bóng, mọng nước nằm giữa cuốn mũi giữa và cuốn mũi dưới chính là **Polyp khe mũi giữa bên phải** (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Polyp khe mũi giữa bên trái) và B (Polyp khe mũi trên bên trái): Sai về định hướng bên trên nội soi (ở hốc mũi trái, vách ngăn mũi nằm bên phải màn hình).\n- Phương án C (Polyp khe mũi trên bên phải): Sai về vị trí giải phẫu vì khối polyp nằm dưới cuốn giữa và trên cuốn dưới (tức khe mũi giữa — vị trí xuất phát phổ biến nhất của polyp mũi)."
     },
     {
       "id": "q_98",
@@ -1781,10 +1781,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. VA quá phát"
       ],
       "correct_idx": 0,
-      "ans": "2A (Viêm mũi xoang mạn có polyp - VTG mạn tính mủ nhầy)",
+      "ans": "A. Viêm mũi xoang mạn có polyp- VTG mạn tính mủ nhầy",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1D (Polyp khe mũi giữa bên phải), 2A (Viêm mũi xoang mạn có polyp - VTG mạn tính mủ nhầy).",
       "stem_id": "case_s312_6_tmh_r75",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi `S3_12_6_TMH_row75_col4_idx2.png` và bệnh cảnh lâm sàng:\n- Ý 1: Trên ảnh nội soi hốc mũi, vách ngăn mũi nằm ở phía bên trái màn hình, cuốn mũi nằm ở phía bên phải màn hình -> theo quy ước định hướng nội soi mũi, đây là **hốc mũi bên PHẢI**. Giữa cuốn mũi giữa và cuốn mũi dưới (tức vùng **khe mũi giữa bên phải**) có một khối tròn nhẵn bóng, mọng nước điển hình của **Polyp khe mũi giữa bên phải (1D)**.\n- Ý 2: Bệnh nhân có triệu chứng ngạt mũi tăng dần từ từ kèm polyp khe mũi giữa -> chẩn đoán là **Viêm mũi xoang mạn tính có polyp**. Đồng thời ở tai có chảy mủ, thủng màng nhĩ vị trí trung tâm phần màng căng, bờ không sát xương, niêm mạc hòm nhĩ sưng nề -> chẩn đoán là **Viêm tai giữa mạn tính mủ nhầy (VTG mạn không nguy hiểm)** thứ phát sau bệnh lý mũi xoang mạn tính gây tắc vòi nhĩ. Do đó chẩn đoán đầy đủ là **2A**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B (Bên trái - Sai về định hướng bên trên ảnh nội soi): Hốc mũi trái sẽ có vách ngăn nằm ở bên phải bức ảnh.\n- Ý 1 - Phương án C (Khe mũi trên bên phải - Sai): Khối polyp này nằm ngay dưới cuốn mũi giữa và trên cuốn mũi dưới, tức là ở khe mũi giữa (nơi xuất phát phổ biến nhất của polyp mũi từ sàng trước/phức hợp lỗ ngách).\n- Ý 2 - Phương án B (Viêm mũi xoang cấp - Sai): Polyp mũi là tổn thương thoái hóa mọng nước của niêm mạc mũi xoang qua quá trình viêm mạn tính kéo dài (> 12 tuần, ngạt mũi tăng dần từ từ), không phải viêm mũi xoang cấp.\n- D sai (VA quá phát): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Viêm mũi xoang mạn có polyp- VTG mạn tính mủ nhầy).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi tích hợp hình ảnh nội soi mũi thực tế (`S3_12_6_TMH_row75_col4_idx2.png`). Quan sát ảnh nội soi: Vách ngăn mũi nằm ở bên trái bức ảnh, thành ngoài hốc mũi (cuốn mũi giữa và cuốn mũi dưới) nằm ở bên phải bức ảnh -> Đây là **hốc mũi bên PHẢI**. Tại vùng **khe mũi giữa bên phải** có khối polyp nhẵn bóng, mọng nước, màu trắng xám/hồng nhạt. Kết hợp với bệnh cảnh chảy mủ tai mạn tính có lỗ thủng trung tâm màng căng không sát xương (VTG mạn tính mủ nhầy). Đáp án 1D và 2A hoàn toàn chính xác."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân có ngạt mũi tăng dần từ từ kèm polyp khe mũi giữa bên phải -> **Viêm mũi xoang mạn có polyp**. Đồng thời có chảy mủ tai, thủng màng nhĩ trung tâm phần màng căng không sát xương, niêm mạc hòm nhĩ sưng nề -> **Viêm tai giữa mạn tính mủ nhầy** (thứ phát do bệnh lý mũi xoang mạn gây rối loạn chức năng vòi nhĩ). Chẩn đoán đầy đủ là **A. Viêm mũi xoang mạn có polyp - VTG mạn tính mủ nhầy**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Viêm mũi xoang cấp - VTG mạn tính mủ nhầy): Sai vì polyp mũi là hậu quả của quá trình viêm thoái hóa niêm mạc mạn tính kéo dài (> 12 tuần), không phải viêm mũi xoang cấp.\n- Phương án C (Dị hình vách ngăn) và D (VA quá phát): Sai vì không giải thích được khối polyp mọng nước khe giữa và tình trạng chảy mủ tai thủng màng nhĩ mạn tính."
     },
     {
       "id": "q_99",
@@ -1799,10 +1799,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Độ IV."
       ],
       "correct_idx": 3,
-      "ans": "1D (Độ IV)",
+      "ans": "D. Độ IV.",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1D (Độ IV), 2A/2B (Phẫu thuật nội soi mũi xoang cắt polyp và mở thông xoang).",
-      "_e": 22,
-      "stem_id": "case_s312_6_tmh_r76"
+      "stem_id": "case_s312_6_tmh_r76",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo phân độ polyp mũi 4 độ trong Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, khối polyp phát triển lớn **che lấp toàn bộ hốc mũi** (từ trần đến sàn mũi, lấp kín cửa mũi) được xếp loại là **Độ IV** (D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Độ I): Sai; chỉ khi polyp nhỏ còn khu trú hoàn toàn trong khe mũi giữa, chưa vượt bờ tự do cuốn giữa.\n- Phương án B (Độ II): Sai; chỉ khi polyp vượt bờ tự do cuốn giữa nhưng chưa quá bờ trên cuốn dưới.\n- Phương án C (Độ III): Sai; chỉ khi polyp vượt qua lưng cuốn dưới xuống gần sàn mũi nhưng chưa lấp kín hoàn toàn toàn bộ hốc mũi."
     },
     {
       "id": "q_100",
@@ -1813,14 +1813,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Phẫu thuật nội soi mũi xoang",
         "B. Phẫu thuật cắt polyp",
-        "C. che lấp toàn bộ hốc mũi",
-        "D. Dị hình vách ngăn"
+        "C. Điều trị nội khoa đơn thuần",
+        "D. Theo dõi định kỳ không can thiệp"
       ],
       "correct_idx": 0,
-      "ans": "2A/2B (Phẫu thuật nội soi mũi xoang cắt polyp và mở thông xoang)",
+      "ans": "A. Phẫu thuật nội soi mũi xoang",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1D (Độ IV), 2A/2B (Phẫu thuật nội soi mũi xoang cắt polyp và mở thông xoang).",
       "stem_id": "case_s312_6_tmh_r76",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n**Hướng điều trị (Ý 2)**: Với polyp mũi độ III - IV gây ngạt mũi hoàn toàn kéo dài 2 năm, điều trị nội khoa bằng corticoid đơn thuần không thể làm tiêu hết khối polyp khổng lồ mà bắt buộc phải can thiệp ngoại khoa: **Phẫu thuật nội soi mũi xoang (FESS) để cắt bỏ sạch polyp và mở thông các xoang cạnh mũi (2A/2B)**, kết hợp điều trị corticoid xịt mũi tại chỗ trước và sau phẫu thuật để chống tái phát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C (Độ I, Độ II, Độ III - Sai): Vì đề bài nêu rõ polyp đã 'che lấp toàn bộ hốc mũi', đây là tiêu chuẩn định nghĩa của Polyp độ IV.\n- D sai (Dị hình vách ngăn): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Phẫu thuật nội soi mũi xoang)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐối với viêm mũi xoang mạn tính có polyp lớn độ IV che lấp toàn bộ hốc mũi kéo dài 2 năm, điều trị nội khoa đơn thuần không thể làm tiêu hết khối polyp. Phương pháp điều trị chuẩn theo Giáo trình TMH ĐHYHN hiện đại là **Phẫu thuật nội soi mũi xoang** (FESS) (A) để cắt bỏ sạch polyp kết hợp mở rộng các lỗ thông xoang giải quyết căn nguyên, đồng thời phối hợp corticoid xịt mũi tại chỗ trước và sau mổ chống tái phát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Phẫu thuật cắt polyp đơn thuần): Kém tối ưu hơn FESS vì chỉ cắt phần polyp trong hốc mũi mà không mở thông chỉnh sửa bệnh tích trong các xoang sàng - hàm nên tỷ lệ tái phát rất cao.\n- Phương án C (Điều trị nội khoa đơn thuần): Sai vì polyp độ IV lấp kín hốc mũi 2 bên không đáp ứng đủ với nội khoa đơn thuần.\n- Phương án D (Theo dõi định kỳ không can thiệp): Sai vì bệnh nhân ngạt mũi kéo dài 2 năm và đang chảy mũi tăng, ảnh hưởng nặng chất lượng sống."
     },
     {
       "id": "q_101",
@@ -1830,7 +1830,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "q": "Câu 101 (Câu 73 - K117 - YK đợt 3). BN có tiền sử hen phế quản, tầm 2 năm gần đây có các đợt chảy mũi, ngạt mũi ,…\nNhận xét đúng, trừ:",
       "options": [
         "A. Điều trị cơ bản là kháng sinh toàn thân",
-        "B. Điều trị cơ bản là corticoid (đặc biệt corticoid xịt mũi tại chỗ)",
+        "B. Điều trị cơ bản là corticoid tại chỗ",
         "C. Điều trị kết hợp quản lý đồng thời hen phế quản và viêm mũi xoang",
         "D. Phối hợp rửa mũi thường xuyên bằng nước muối sinh lý"
       ],
@@ -1854,10 +1854,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Dị hình vách ngăn"
       ],
       "correct_idx": 0,
-      "ans": "1A (Viêm mũi xoang mạn tính - polyp mũi phải)",
+      "ans": "A. Viêm mũi xoang mạn tính - polyp mũi phải",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1A (Viêm mũi xoang mạn tính - polyp mũi phải), 2A (CLVT mũi xoang).",
-      "_e": 23,
-      "stem_id": "case_s312_6_tmh_r78"
+      "stem_id": "case_s312_6_tmh_r78",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nữ có ngạt mũi và chảy mũi nhầy đục liên tục 1 năm (> 12 tuần), nội soi thấy khối màu hồng nhạt, bóng, nhẵn ở hốc mũi phải kèm vẹo vách ngăn sang trái. Đây là hình ảnh đại thể điển hình của **Viêm mũi xoang mạn tính - polyp mũi phải** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (U mạch mũi phải): Sai vì u mạch có màu đỏ sẫm hoặc tím, chạm vào dễ chảy máu tươi ồ ạt, không nhẵn bóng màu hồng nhạt như polyp.\n- Phương án C (U vòm mũi): Sai vì tổn thương nằm trong hốc mũi phải, không xuất phát từ vùng vòm mũi họng.\n- Phương án D (Dị hình vách ngăn): Tuy có vẹo vách ngăn sang trái đi kèm nhưng không giải thích được khối polyp nhẵn bóng ở hốc mũi phải và tình trạng chảy dịch nhầy đục liên tục 1 năm."
     },
     {
       "id": "q_103",
@@ -1872,10 +1872,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Sinh thiết khối vùng mũi phải"
       ],
       "correct_idx": 0,
-      "ans": "2A (CLVT mũi xoang)",
+      "ans": "A. CLVT mũi xoang",
       "hint": "Gợi ý (Lec 6: Viêm xoang (mạn)): Đối chiếu chuẩn kiến thức Lec 6: Viêm xoang (mạn) ĐHYHN. Đáp án chuẩn: 1A (Viêm mũi xoang mạn tính - polyp mũi phải), 2A (CLVT mũi xoang).",
-      "_e": 23,
-      "stem_id": "case_s312_6_tmh_r78"
+      "stem_id": "case_s312_6_tmh_r78",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐể đánh giá toàn diện tình trạng bệnh tích trong tất cả các xoang cạnh mũi hai bên (đặc biệt hốc mũi trái đang bị vách ngăn vẹo che khuất không đưa ống soi vào khe giữa được), đánh giá mốc giải phẫu nền sọ - ổ mắt và lập kế hoạch phẫu thuật nội soi mũi xoang - chỉnh hình vách ngăn, cận lâm sàng cần làm ngay là **CLVT mũi xoang** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Cấy mủ, làm kháng sinh đồ): Không phải chỉ định ưu tiên ngay vì bệnh nhân chảy mũi nhầy đục mạn tính, không phải đợt cấp mủ bội nhiễm nặng.\n- Phương án C (X-quang Blondeau, Hirtz): Sai vì phim X-quang thường quy không khảo sát được phức hợp lỗ ngách, xoang sàng và chi tiết dị hình vách ngăn.\n- Phương án D (Sinh thiết khối vùng mũi phải): Cần chụp CLVT mũi xoang trước khi cân nhắc sinh thiết bất kỳ khối nào trong hốc mũi để loại trừ thoát vị màng não - não hoặc u mạch."
     },
     {
       "id": "q_104",
@@ -1884,13 +1884,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "topic": "Lec 7: K thanh quản (chẩn đoán)",
       "q": "Câu 104 (Câu 76 - K117 - PH). Thể mô bệnh học phổ biến nhất của Ung thư thanh quản là:",
       "options": [
-        "A. Ung thư biểu mô tế bào vảy (Carcinoma tế bào vảy)",
+        "A. Ung thư biểu mô tế bào vảy",
         "B. Ung thư biểu mô tế bào tuyến",
         "C. Ung thư biểu mô tế bào đáy",
         "D. Sarcoma"
       ],
       "correct_idx": 0,
-      "ans": "Đề 1: A (K biểu mô tế bào vảy)",
+      "ans": "A. Ung thư biểu mô tế bào vảy",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: Đề 1: A (K biểu mô tế bào vảy) | Đề 2: A (Carcinoma).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, về mặt giải phẫu bệnh học, tuyệt đại đa số các trường hợp Ung thư thanh quản (chiếm từ **90% đến 95%**, thậm chí trên 95%) là **Ung thư biểu mô tế bào vảy (Squamous Cell Carcinoma - SCC)** (thuộc nhóm Carcinoma - ung thư biểu mô), xuất phát từ lớp biểu mô lát tầng không sừng hóa của dây thanh hoặc biểu mô lát tầng/biểu mô trụ giả tầng chuyển sản vảy ở vùng thượng và hạ thanh môn dưới tác động mạn tính của khói thuốc lá và rượu bia. Các thể mô học khác như ung thư biểu mô tuyến (Adenocarcinoma), Sarcoma sụn (Chondrosarcoma), u lympho... chỉ chiếm tỷ lệ rất nhỏ (< 2-5%).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B Đề 1 (K biểu mô tế bào đáy / tế bào tuyến - Sai): Ung thư biểu mô tế bào đáy (Basal cell carcinoma - BCC) chỉ gặp ở da vùng đầu mặt cổ tiếp xúc ánh nắng, không gặp ở niêm mạc thanh quản.\n- Phương án B Đề 2 (Sarcoma - Sai): Sarcoma (ung thư mô liên kết như sarcoma sụn nhẫn/sụn giáp, sarcoma cơ vân) cực kỳ hiếm gặp ở thanh quản (< 1%).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi gốc có 2 phiên bản đề tương đương nhau, đều hỏi về thể mô bệnh học phổ biến nhất của Ung thư thanh quản. Đáp án giữ nguyên là A ở cả 2 đề."
     },
@@ -1907,7 +1907,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Trước khí quản"
       ],
       "correct_idx": 1,
-      "ans": "B. Cảnh giữa (nhóm III) - lưu ý tầng thượng thanh môn đổ nhiều nhất vào hạch cảnh trên (nhóm II) và cảnh giữa (nhóm III)",
+      "ans": "B. Cảnh giữa",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: B. Cảnh giữa (nhóm III) - lưu ý tầng thượng thanh môn đổ nhiều nhất vào hạch cảnh trên (nhóm II) và cảnh giữa .",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nSự dẫn lưu bạch huyết và di căn hạch cổ của Ung thư thanh quản phụ thuộc chặt chẽ vào tầng giải phẫu của khối u:\n1. **Tầng thượng thanh môn (Supraglottis)**: Có mạng lưới bạch huyết cực kỳ phong phú và thông nối hai bên qua đường giữa. Do đó ung thư thượng thanh môn di căn hạch rất sớm (40-60%), đổ trực tiếp qua màng giáp - móng vào **nhóm hạch cảnh trên (nhóm II - hạch cảnh - nhị thân)** và **nhóm hạch cảnh giữa (nhóm III)** thuộc dãy hạch cảnh trong.\n2. **Tầng thanh môn (Glottis - hai dây thanh)**: Dây thanh hầu như không có mạch bạch huyết (vùng vô mạch bạch huyết) nên ở giai đoạn sớm T1, T2 hầu như không có di căn hạch (< 2-5%). Khi u lan rộng ra ngoài dây thanh (T3, T4), bạch huyết chủ yếu đổ vào **nhóm hạch cảnh giữa (nhóm III)** và cảnh trên (nhóm II).\n3. **Tầng hạ thanh môn (Subglottis)**: Đổ qua màng nhẫn - giáp vào **hạch trước thanh - khí quản (hạch Delfian / nhóm VI)**, hạch cạnh khí quản và **nhóm hạch cảnh dưới (nhóm IV)**.\n=> Tính chung cho ung thư thanh quản (trong đó tầng thanh môn và thượng thanh môn chiếm > 95% và hạch nhóm III là trạm trung chuyển chung nhận bạch huyết từ cả tầng thanh môn và từ nhóm II xuống), đáp án theo ngân hàng câu hỏi Bộ môn là **B. Hạch cảnh giữa (nhóm III)** (kế đến là A. Hạch cảnh trên - nhóm II).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Hạch cảnh trên - Nhóm II): Là vị trí di căn đầu tiên nếu câu hỏi hỏi riêng về **Ung thư tầng thượng thanh môn** (hoặc ung thư hạ họng - xoang lê).\n- Phương án C (Hạch cảnh dưới - Nhóm IV) và D (Hạch trước khí quản - Nhóm VI): Chỉ là vị trí di căn ưu tiên khi khối u nằm ở **tầng hạ thanh môn** (tầng hiếm gặp nhất của K thanh quản, chỉ chiếm 1-2%).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nHiệu đính giải thích giải phẫu bạch huyết cổ: Trong Giáo trình TMH ĐHYHN, hệ thống bạch huyết của thanh quản (đặc biệt tầng thượng thanh môn và tầng thanh môn khi đã lan rộng) đổ trực tiếp vào **dãy hạch cảnh trong (Internal jugular chain)**, cụ thể là **nhóm hạch cảnh trên (nhóm II - đặc biệt nhóm IIa dưới cơ nhị thân) và nhóm hạch cảnh giữa (nhóm III)**. Trong đáp án gốc của bộ câu hỏi trắc nghiệm ĐHYHN, phương án được chọn là **B. Hạch cảnh giữa** (hoặc **A. Hạch cảnh trên** đối với tầng thượng thanh môn). Chúng tôi phân tích rõ phân bố di căn hạch của cả 3 tầng thanh quản (Thượng thanh môn -> Cảnh trên II & Cảnh giữa III; Thanh môn -> Cảnh giữa III; Hạ thanh môn -> Trước/cạnh khí quản VI & Cảnh dưới IV) để người học nắm vững tuyệt đối."
     },
@@ -1975,7 +1975,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. U nhú thanh quản"
       ],
       "correct_idx": 0,
-      "ans": "A. Hạt xơ dây thanh (đã hiệu đính từ D sang A vì Lao thanh quản và U nhú thanh quản bắt buộc phải chẩn đoán phân biệt với K thanh quản)",
+      "ans": "A. hạt xơ dây thanh",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: A. Hạt xơ dây thanh (đã hiệu đính từ D sang A vì Lao thanh quản và U nhú thanh quản bắt buộc phải chẩn đoán ph.",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, khi đứng trước một bệnh nhân khàn tiếng kéo dài có tổn thương thực thể tại thanh quản nghi ngờ **Ung thư thanh quản**, các bệnh lý bắt buộc phải đặt ra trong **chẩn đoán phân biệt** (do hình ảnh đại thể trên nội soi dễ nhầm lẫn với K thanh quản) bao gồm:\n1. **Lao thanh quản (C)**: Thường thứ phát sau lao phổi, trên nội soi có thể biểu hiện dưới dạng viêm đỏ một bên dây thanh (thể đơn dây thanh - monocorditis), hoặc thể sùi, thể loét bờ nham nhở ở1/3 sau dây thanh, sụn phễu, liên phễu rất giống ung thư thanh quản (chỉ phân biệt chắc chắn được nhờ sinh thiết thấy nang lao điển hình và XN BK).\n2. **U nhú thanh quản (Papilloma) ở người lớn (D)**: Là tổn thương u lành tính do HPV nhưng có hình ảnh chùm sùi như quả dâu/mào gà trên dây thanh, dễ tái phát và có tỷ lệ ác tính hóa (tiền ung thư), trên đại thể rất giống ung thư thanh quản thể sùi nên bắt buộc phải sinh thiết phân biệt.\n3. **Polyp dây thanh có cuống hoặc phù nề xuất huyết / U hạt dây thanh (B)**: Khi polyp lớn một bên bị loét bề mặt hoặc tăng sinh mạch máu cần phân biệt với u ác tính giai đoạn sớm.\n4. Trong khi đó, **Hạt xơ dây thanh (A)** có hình ảnh đối xứng gương đặc hiệu ở vị trí 1/3 trước - 1/3 giữa bờ tự do hai dây thanh, kích thước nhỏ như hạt tấm, bề mặt nhẵn, không xâm lấn nên là tổn thương lành tính điển hình ít gây nhầm lẫn với K thanh quản nhất (**Đáp án chuẩn là A**).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Sai về mặt cần chẩn đoán phân biệt với K sùi loét - là đáp án cần chọn): Hạt xơ dây thanh chỉ cần phân biệt với nang dây thanh có phản ứng đối diện hoặc polyp nhỏ dây thanh.\n- Phương án B, C, D (Đều là các tổn thương thực thể một bên hoặc sùi/loét cần chẩn đoán phân biệt với K thanh quản, đặc biệt C và D là hai chẩn đoán phân biệt kinh điển nhất trong sách giáo khoa).",
       "is_trap": true,
@@ -2062,7 +2062,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Phù nề mi mắt"
       ],
       "correct_idx": 0,
-      "ans": "A. Dấu hiệu 'Mai rùa' (sụn giáp to bè, biến dạng do u phá vỡ sụn giáp xâm lấn ra ngoài)",
+      "ans": "A. Mai rùa",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: A. Dấu hiệu 'Mai rùa' (sụn giáp to bè, biến dạng do u phá vỡ sụn giáp xâm lấn ra ngoài).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong Ung thư thanh quản giai đoạn muộn (giai đoạn **T4a** theo phân loại TNM của AJCC), khối u phát triển lớn phá hủy và xuyên qua **vỏ sụn giáp (thyroid cartilage)** hoặc màng nhẫn - giáp để xâm lấn ra các cơ dưới móng và tổ chức phần mềm trước thanh quản. Khi khám thực thể vùng cổ (nhìn và sờ nắn thanh quản), thầy thuốc sẽ thấy hai cánh sụn giáp bị đẩy phồng to bè ra hai bên, mất góc nhọn của lồi thanh quản (trái lộ hầu), mật độ cứng chắc, sần sùi, bờ không đều, tạo nên hình ảnh kinh điển gọi là **Dấu hiệu 'Mai rùa' (A)**. Ngoài ra, nếu khối u xâm lấn ra phía sau vào khớp nhẫn - phễu, cơ khít họng và mặt trước cột sống cổ sẽ làm thanh quản bị cố định, khi lắc thanh quản sang hai bên sẽ thấy **mất tiếng lọc cọc thanh quản - cột sống (dấu hiệu Moure âm tính)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Hạn chế vận động cổ - Sai): Hạn chế vận động cột sống cổ gặp trong bệnh lý cột sống cổ, viêm tấy lan tỏa khoang sau họng hoặc khi có khối hạch cổ N3 khổng lồ xâm lấn cơ ức đòn chũm và cơ sâu vùng cổ, không phải dấu hiệu đặc hiệu trực tiếp tại thanh quản khi u phá vỡ sụn giáp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc khuyết phương án C, D (ví dụ: 'C. Khàn tiếng nhẹ', 'D. Phù nề mi mắt'). Lưu ý thuật ngữ kinh điển của Bộ môn TMH ĐHYHN: khi khối u thanh quản phá vỡ sụn giáp lan ra phần mềm trước cổ sẽ tạo nên **dấu hiệu 'Mai rùa' (hoặc sụn giáp to bè như mai rùa/mu rùa)** kèm theo **mất tiếng lọc cọc thanh quản - cột sống (dấu hiệu Moure âm tính)** khi u lan ra phía sau. Đáp án chuẩn xác là A."
     },
@@ -2076,13 +2076,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Ho",
         "B. Nuốt sặc",
         "C. Khó thở",
-        "D. K biểu mô tế bào vảy"
+        "D. Khàn tiếng kéo dài"
       ],
       "correct_idx": 1,
-      "ans": "1B (Nuốt sặc)",
+      "ans": "B. Nuốt sặc",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1B (Nuốt sặc), 2A (Sinh thiết dây thanh - khi tổn thương mạn tính nghi ngờ loạn sản/K sớm cần chẩn đoán mô bện.",
       "stem_id": "case_s312_6_tmh_r90",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi thanh quản `S3_12_6_TMH_row91_col4_idx3.png`:\n- Trên ảnh nội soi gồm 2 thì (thì thở vào bên trái và thì phát âm bên phải): Niêm mạc hai dây thanh xung huyết đỏ, dày và phù nề dọc bờ tự do; tuy nhiên cả hai dây thanh vẫn di động mở rộng tối đa khi hít vào và **khép kín hoàn toàn ở đường giữa khi phát âm**, hai sụn phễu và nếp phễu - thanh thiệt hoàn toàn bình thường.\n- **Ý 1**: Do hai dây thanh và sụn phễu vẫn khép kín hoàn toàn được thanh môn nên phản xạ đóng thanh quản khi nuốt hoàn toàn bình thường, bệnh nhân **KHÔNG bị nuốt sặc (1B là đáp án cần chọn cho câu hỏi TRỪ)**. Các triệu chứng của tổn thương dây thanh bao gồm khàn tiếng, ho khan kích thích (A) và có thể cảm giác hụt hơi/khó thở nhẹ nếu phù nề nhiều (C).\n- **Ý 2**: Giữa hai lựa chọn 'A. Sinh thiết dây thanh' và 'B. Chụp cắt lớp vi tính hạ họng': đối với tổn thương khu trú ở lớp niêm mạc dây thanh (dây thanh vẫn di động bình thường, chưa xâm lấn sâu và không phải u vùng hạ họng), chụp CLVT hạ họng (B) hoàn toàn không có giá trị phát hiện tổn thương niêm mạc mỏng của dây thanh; để chẩn đoán xác định bản chất mô bệnh học (phân biệt viêm thanh quản mạn tính quá sản, lao thanh quản thể viêm đỏ dây thanh hay ung thư biểu mô tại chỗ Tis/T1), phương pháp chuẩn xác là **Sinh thiết dây thanh qua nội soi/vi phẫu thanh quản (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Nuốt sặc - Sai nên là đáp án cần chọn): Nuốt sặc chỉ xảy ra khi có **liệt dây thần kinh quặt ngược (dây thanh cố định ở tư thế mở không khép kín được thanh môn)** hoặc tổn thương phá hủy nắp thanh thiệt, sụn phễu, liệt dây IX, X.\n- Ý 2 - Phương án B (Chụp CLVT hạ họng - Sai): Tổn thương nằm ở tầng thanh môn (dây thanh) chứ không phải hạ họng, và ở giai đoạn tổn thương bề mặt niêm mạc dây thanh còn di động bình thường thì CLVT không đánh giá được.\n- A sai (Ho): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nuốt sặc).\n- C sai (Khó thở): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nuốt sặc).\n- D sai (K biểu mô tế bào vảy): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là B. Nuốt sặc)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên hình ảnh nội soi thanh quản, hai dây thanh sung huyết đỏ và phù nề dọc bờ tự do nhưng vẫn mở tốt khi hít vào và **khép kín hoàn toàn ở đường giữa khi phát âm**, hai sụn phễu và nếp phễu - thanh thiệt bình thường. Nhờ cơ chế đóng thanh môn còn nguyên vẹn khi nuốt, bệnh nhân KHÔNG bị **Nuốt sặc** (B — là đáp án cần chọn cho câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Ho), C (Khó thở) và D (Khàn tiếng kéo dài): Đều là các triệu chứng cơ năng có thể gặp ở bệnh nhân viêm/tổn thương dây thanh (nuốt sặc chỉ xảy ra khi liệt dây thanh ở tư thế mở hoặc tổn thương phá hủy nắp thanh thiệt, sụn phễu, liệt dây IX - X)."
     },
     {
       "id": "q_116",
@@ -2093,14 +2093,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Sinh thiết dây thanh",
         "B. Chụp cắt lớp vi tính hạ họng",
-        "C. K biểu mô tế bào vảy",
-        "D. Carcinoma"
+        "C. Theo dõi thêm 6 tháng không can thiệp",
+        "D. Cắt thanh quản toàn phần ngay lập tức"
       ],
       "correct_idx": 0,
-      "ans": "2A (Sinh thiết dây thanh - khi tổn thương mạn tính nghi ngờ loạn sản/K sớm cần chẩn đoán mô bệnh học)",
+      "ans": "A. Sinh thiết dây thanh",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1B (Nuốt sặc), 2A (Sinh thiết dây thanh - khi tổn thương mạn tính nghi ngờ loạn sản/K sớm cần chẩn đoán mô bện.",
       "stem_id": "case_s312_6_tmh_r90",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi thanh quản `S3_12_6_TMH_row91_col4_idx3.png`:\n- Trên ảnh nội soi gồm 2 thì (thì thở vào bên trái và thì phát âm bên phải): Niêm mạc hai dây thanh xung huyết đỏ, dày và phù nề dọc bờ tự do; tuy nhiên cả hai dây thanh vẫn di động mở rộng tối đa khi hít vào và **khép kín hoàn toàn ở đường giữa khi phát âm**, hai sụn phễu và nếp phễu - thanh thiệt hoàn toàn bình thường.\n- **Ý 1**: Do hai dây thanh và sụn phễu vẫn khép kín hoàn toàn được thanh môn nên phản xạ đóng thanh quản khi nuốt hoàn toàn bình thường, bệnh nhân **KHÔNG bị nuốt sặc (1B là đáp án cần chọn cho câu hỏi TRỪ)**. Các triệu chứng của tổn thương dây thanh bao gồm khàn tiếng, ho khan kích thích (A) và có thể cảm giác hụt hơi/khó thở nhẹ nếu phù nề nhiều (C).\n- **Ý 2**: Giữa hai lựa chọn 'A. Sinh thiết dây thanh' và 'B. Chụp cắt lớp vi tính hạ họng': đối với tổn thương khu trú ở lớp niêm mạc dây thanh (dây thanh vẫn di động bình thường, chưa xâm lấn sâu và không phải u vùng hạ họng), chụp CLVT hạ họng (B) hoàn toàn không có giá trị phát hiện tổn thương niêm mạc mỏng của dây thanh; để chẩn đoán xác định bản chất mô bệnh học (phân biệt viêm thanh quản mạn tính quá sản, lao thanh quản thể viêm đỏ dây thanh hay ung thư biểu mô tại chỗ Tis/T1), phương pháp chuẩn xác là **Sinh thiết dây thanh qua nội soi/vi phẫu thanh quản (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Nuốt sặc - Sai nên là đáp án cần chọn): Nuốt sặc chỉ xảy ra khi có **liệt dây thần kinh quặt ngược (dây thanh cố định ở tư thế mở không khép kín được thanh môn)** hoặc tổn thương phá hủy nắp thanh thiệt, sụn phễu, liệt dây IX, X.\n- Ý 2 - Phương án B (Chụp CLVT hạ họng - Sai): Tổn thương nằm ở tầng thanh môn (dây thanh) chứ không phải hạ họng, và ở giai đoạn tổn thương bề mặt niêm mạc dây thanh còn di động bình thường thì CLVT không đánh giá được.\n- C sai (K biểu mô tế bào vảy): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sinh thiết dây thanh).\n- D sai (Carcinoma): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. Sinh thiết dây thanh)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐối với tổn thương dày đỏ niêm mạc dây thanh kéo dài nghi ngờ loạn sản, viêm thanh quản mạn quá sản hoặc ung thư dây thanh giai đoạn sớm (Tis/T1), phương pháp xác định bản chất mô bệnh học chuẩn xác nhất là **Sinh thiết dây thanh** (A) qua nội soi hoặc vi phẫu thanh quản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Chụp cắt lớp vi tính hạ họng): Sai cả về vùng khảo sát (tổn thương ở dây thanh/thanh môn, không phải hạ họng) lẫn độ nhạy (CLVT không đánh giá được tổn thương nông ở bề mặt niêm mạc dây thanh còn di động bình thường).\n- Phương án C (Theo dõi thêm 6 tháng không can thiệp): Sai vì bỏ sót cơ hội phát hiện sớm tổn thương tiền ung thư hoặc ung thư thanh môn giai đoạn đầu.\n- Phương án D (Cắt thanh quản toàn phần ngay lập tức): Sai hoàn toàn vì tuyệt đối không chỉ định phẫu thuật cắt thanh quản khi chưa có chẩn đoán giải phẫu bệnh."
     },
     {
       "id": "q_117",
@@ -2115,17 +2115,17 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Cả 3"
       ],
       "correct_idx": 3,
-      "ans": "1D (Cả 3: Tiền sử hút thuốc, uống rượu và mức độ hoạt động thanh quản)",
+      "ans": "D. Cả 3",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (Cả 3: Tiền sử hút thuốc, uống rượu và mức độ hoạt động thanh quản), 2A (Tổn thương không rõ ranh giới dây .",
-      "_e": 25,
-      "stem_id": "case_s312_6_tmh_r91"
+      "stem_id": "case_s312_6_tmh_r91",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nĐứng trước bệnh nhân nam ngoài 60 tuổi khàn tiếng tăng dần kéo dài 3 tháng, khai thác bệnh sử đầy đủ cần hỏi cả ba yếu tố: **tiền sử hút thuốc** (A) và **tiền sử uống rượu** (B) là hai yếu tố nguy cơ hàng đầu gây ung thư thanh quản, đồng thời khai thác **mức độ hoạt động thanh quản / tần suất nói nghề nghiệp** (C) để chẩn đoán phân biệt các tổn thương dây thanh lành tính do lạm dụng giọng. Vì vậy chọn **D. Cả 3**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án A, B, C đứng riêng lẻ đều đúng nhưng thiếu sót vì bệnh án Tai Mũi Họng chuẩn đòi hỏi khai thác toàn diện cả yếu tố nguy cơ ác tính lẫn thói quen sử dụng giọng nói."
     },
     {
       "id": "q_118",
       "num": 118,
       "part": "Phần III",
       "topic": "Lec 7: K thanh quản (chẩn đoán)",
-      "q": "Câu 118 (Câu 88 - Ý 2/2 - K117 - YK đợt 1). (Hình ảnh tổn thương dây thanh) -> Đọc tổn thương",
+      "q": "Câu 118 (Câu 88 - Ý 2/2 - K117 - YK đợt 1). Hình ảnh nội soi thanh quản cho thấy tổn thương nào sau đây?",
       "options": [
         "A. Tổn thương không rõ ranh giới dây thanh P",
         "B. Tổn thương không rõ ranh giới dây thanh T",
@@ -2133,10 +2133,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Tổn thương rõ ranh giới dây thanh T"
       ],
       "correct_idx": 0,
-      "ans": "2A (Tổn thương không rõ ranh giới dây thanh phải)",
+      "ans": "A. Tổn thương không rõ ranh giới dây thanh P",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (Cả 3: Tiền sử hút thuốc, uống rượu và mức độ hoạt động thanh quản), 2A (Tổn thương không rõ ranh giới dây .",
-      "_e": 25,
-      "stem_id": "case_s312_6_tmh_r91"
+      "stem_id": "case_s312_6_tmh_r91",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo định hướng ảnh nội soi thanh quản ống cứng (hai sụn phễu phía trên, mép trước phía dưới), nửa bên trái màn hình tương ứng với **dây thanh bên phải** của bệnh nhân. Tổn thương ác tính dây thanh ở nam > 60 tuổi khàn tiếng tăng dần 3 tháng biểu hiện dạng sùi loét thâm nhiễm, **ranh giới không rõ ràng** với niêm mạc lành -> chọn **A. Tổn thương không rõ ranh giới dây thanh P**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Tổn thương không rõ ranh giới dây thanh T): Sai về định hướng bên giải phẫu trên ảnh nội soi thanh quản.\n- Phương án C và D (Tổn thương rõ ranh giới): Sai vì tổn thương bề mặt nhẵn, ranh giới rõ nét là đặc điểm của các u lành tính/giả u dây thanh (polyp, nang, hạt xơ), không phải tổn thương ung thư thâm nhiễm."
     },
     {
       "id": "q_119",
@@ -2151,10 +2151,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. MRI"
       ],
       "correct_idx": 3,
-      "ans": "1D (MRI vùng cổ có tiêm thuốc đối quang từ)",
+      "ans": "D. MRI",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (MRI vùng cổ có tiêm thuốc đối quang từ), 2A (Thượng thanh môn).",
-      "_e": 26,
-      "stem_id": "case_s312_6_tmh_r92"
+      "stem_id": "case_s312_6_tmh_r92",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nKhi giải phẫu bệnh đã xác định ung thư biểu mô tế bào vảy thanh quản lan rộng nhiều tầng, cần chẩn đoán hình ảnh cắt lớp đánh giá xâm lấn sâu (khoang trước nắp thanh thiệt, khoang cạnh thanh môn, sụn thanh quản) và hạch cổ để phân giai đoạn TNM. Trong 4 phương án, **MRI** vùng cổ (có tiêm thuốc đối quang từ) (D) có độ phân giải mô mềm vượt trội nhất để đánh giá xâm lấn khoang sâu và sụn thanh quản.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (CLVT vùng cổ không tiêm thuốc): Sai vì chụp CLVT đánh giá ung thư đầu cổ bắt buộc phải **có tiêm thuốc cản quang** mới phân định được ranh giới u, hạch hoại tử và bó mạch cảnh.\n- Phương án B (PET-CT): Không phải chỉ định đầu tay thường quy đánh giá xâm lấn giải phẫu tại chỗ thanh quản; chỉ dùng khi nghi di căn xa hoặc đánh giá tái phát sau hóa xạ trị.\n- Phương án C (Siêu âm cổ tìm hạch, chọc sinh thiết): Chỉ khảo sát được hạch cổ nông, không đánh giá được độ xâm lấn sâu của u trong khung sụn thanh quản."
     },
     {
       "id": "q_120",
@@ -2166,13 +2166,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Thượng thanh môn",
         "B. Thanh môn",
         "C. Hạ thanh môn",
-        "D. Sụn thượng thiệt (Đề khác: Hạ họng)"
+        "D. Sụn thượng thiệt"
       ],
       "correct_idx": 0,
-      "ans": "2A (Thượng thanh môn)",
+      "ans": "A. Thượng thanh môn",
       "hint": "Gợi ý (Lec 7: K thanh quản (chẩn đoán)): Đối chiếu chuẩn kiến thức Lec 7: K thanh quản (chẩn đoán) ĐHYHN. Đáp án chuẩn: 1D (MRI vùng cổ có tiêm thuốc đối quang từ), 2A (Thượng thanh môn).",
-      "_e": 26,
-      "stem_id": "case_s312_6_tmh_r92"
+      "stem_id": "case_s312_6_tmh_r92",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, với ung thư thanh quản đã lan rộng nhiều tầng, vị trí xuất phát nguyên phát được xác định dựa vào **triệu chứng khởi phát sớm nhất theo thời gian** kết hợp tâm điểm khối u. Bệnh nhân khởi phát đầu tiên bằng triệu chứng **nuốt vướng 3 tháng nay** kèm khối sùi lớn ở nắp thanh thiệt rồi mới xuất hiện khàn tiếng muộn hơn -> khối u xuất phát từ tầng **Thượng thanh môn** (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Thanh môn): Sai vì ung thư thanh môn luôn khởi phát sớm nhất bằng khàn tiếng tăng dần kéo dài, không khởi phát bằng nuốt vướng.\n- Phương án C (Hạ thanh môn): Sai vì ung thư hạ thanh môn thường biểu hiện muộn bằng khó thở thanh quản tăng dần.\n- Phương án D (Sụn thượng thiệt): Không phải tên chuẩn của một trong 3 tầng phân chia giải phẫu ung thư thanh quản (Thượng thanh môn - Thanh môn - Hạ thanh môn)."
     },
     {
       "id": "q_121",
@@ -2200,11 +2200,11 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch",
         "B. Phẫu thuật cắt thanh quản bán phần + nạo vét hạch",
-        "C. Laser …",
+        "C. Phẫu thuật cắt u qua nội soi bằng laser CO2",
         "D. Xạ trị đơn thuần"
       ],
       "correct_idx": 0,
-      "ans": "A. Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch cổ (kết hợp xạ trị/hóa xạ trị bổ trợ sau mổ)",
+      "ans": "A. Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: A. Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch cổ (kết hợp xạ trị/hóa xạ trị bổ trợ sau mổ).",
       "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Hướng dẫn chẩn đoán và điều trị Ung thư thanh quản (Bộ môn TMH - ĐHYHN và NCCN Guidelines), đối với ung thư thanh quản giai đoạn tiến triển tại chỗ **T4aN0M0** (khối u đã phá vỡ vỏ ngoài sụn giáp và/hoặc xâm lấn các cấu trúc ngoài thanh quản như sụn nhẫn, khí quản, cơ dưới móng, tuyến giáp, phần mềm trước cổ), các phương pháp bảo tồn thanh quản (như cắt thanh quản bán phần, cắt laser qua đường miệng hay xạ trị đơn thuần) đều bị chống chỉ định vì tỷ lệ tái phát tại chỗ rất cao và sụn giáp đã bị phá hủy (xạ trị trên sụn bị u xâm lấn dễ gây hoại tử sụn thanh quản nặng nề). Do đó, phương pháp điều trị tiêu chuẩn là **Phẫu thuật cắt thanh quản toàn phần kết hợp nạo vét hạch cổ (dự phòng/chọn lọc nhóm II-IV và nhóm VI) (A)**, sau đó **xạ trị (hoặc hóa - xạ trị) bổ trợ hậu phẫu**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Phẫu thuật cắt thanh quản bán phần + nạo vét hạch - Sai): Cắt thanh quản bán phần chỉ áp dụng cho giai đoạn sớm **T1, T2** (và một số ca T3 chọn lọc rất kỹ khi sụn giáp chưa bị phá hủy và khớp nhẫn - phễu còn bảo tồn được ít nhất 1 đơn vị chức năng).\n- Phương án C (Phẫu thuật Laser CO2 qua đường miệng - Sai): Chỉ định cho ung thư dây thanh giai đoạn rất sớm **Tis, T1a, T1b hoặc T2 nông**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi gốc khuyết phương án D (ví dụ: 'D. Xạ trị đơn thuần'). Đáp án chuẩn xác là A."
     },
@@ -2234,14 +2234,14 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
       "options": [
         "A. U thanh môn",
         "B. U hạ họng",
-        "C. Thanh quản điện",
-        "D. Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch"
+        "C. U hạ thanh môn",
+        "D. Viêm thanh quản cấp"
       ],
       "correct_idx": 0,
-      "ans": "1A (U thanh môn)",
+      "ans": "A. U thanh môn",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1A (U thanh môn), 2C (Mở khí quản cấp cứu).",
       "stem_id": "case_s312_6_tmh_r96",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam có bệnh sử **khàn tiếng tăng dần từ vài tháng trước**, nay vào viện trong tình trạng **thở rít thanh quản, tím tái, nhịp thở chậm 15 lần/phút**.\n- **Ý 1 (Chẩn đoán)**: Khởi phát bằng khàn tiếng tăng dần kéo dài hàng tháng dẫn đến khó thở thanh quản là diễn biến tự nhiên kinh điển của **Khối u tầng thanh môn (Ung thư thanh quản) (1A)** phát triển làm bít tắc khe thanh môn.\n- **Ý 2 (Xử trí cấp cứu đầu tiên)**: Hiện tại bệnh nhân đã có thở rít kèm **tím tái và nhịp thở chậm lại (15 l/p)** -> Đây là **Khó thở thanh quản độ III (giai đoạn suy hô hấp nặng, bắt đầu kiệt sức hô hấp, đe dọa ngừng thở tức thì)**. Hành động đầu tiên bắt buộc để cứu sống bệnh nhân là **Mở khí quản cấp cứu (2C)** (tạo đường thở trực tiếp vào khí quản phía dưới khối u).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (U hạ họng - Sai): U hạ họng khởi phát bằng nuốt vướng, nuốt đau, nuốt nghẹn từ nhiều tháng trước rồi mới lan vào thanh quản gây khàn tiếng và khó thở ở giai đoạn cuối.\n- Ý 2 - Phương án A (Tiêm corticoid, thở oxy - Sai với khó thở thanh quản độ III do u bít tắc): Khó thở thanh quản độ III do khối u thực thể choáng chỗ không thể giải quyết bằng corticoid đơn thuần; trì hoãn mở khí quản sẽ làm bệnh nhân tử vong do ngạt thở (Tiêm corticoid, khí dung và thở oxy chỉ áp dụng cho khó thở thanh quản độ I - IIa do phù nề viêm thanh quản cấp).\n- Ý 2 - Phương án B (Đặt nội khí quản cấp cứu - Chống chỉ định trong u thanh quản bít tắc): Khi khối u sùi loét đã lấp kín thanh môn, cố gắng đẩy ống nội khí quản qua khe thanh môn sẽ không nhìn thấy đường vào, làm vỡ khối u gây **chảy máu ồ ạt tràn vào phế quản**, kích thích co thắt thanh quản hoàn toàn gây ngừng tim ngay trên bàn và làm rụng tế bào ung thư cấy vào khí - phế quản.\n- C sai (Thanh quản điện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. U thanh môn).\n- D sai (Phẫu thuật cắt thanh quản toàn phần + nạo vét hạch): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là A. U thanh môn)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam có bệnh sử **khàn tiếng tăng dần từ vài tháng trước** và hiện vào viện với tình trạng khó thở thanh quản nặng (thở rít, tím tái, nhịp thở chậm 15 lần/phút). Diễn biến khàn tiếng kéo dài tăng dần rồi bít tắc khe thanh môn gây khó thở là bệnh cảnh kinh điển của **U thanh môn** (ung thư thanh quản tầng thanh môn) (A).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (U hạ họng): Sai vì u hạ họng khởi phát sớm bằng nuốt vướng, nuốt đau, nuốt nghẹn rồi mới lan vào thanh quản gây khàn tiếng và khó thở ở giai đoạn muộn.\n- Phương án C (U hạ thanh môn): Sai vì u hạ thanh môn thường gây khó thở sớm trước khi có khàn tiếng rõ.\n- Phương án D (Viêm thanh quản cấp): Sai vì diễn biến cấp tính trong vài ngày kèm sốt/nhiễm virus, không gây khàn tiếng tăng dần kéo dài hàng tháng."
     },
     {
       "id": "q_125",
@@ -2253,13 +2253,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. Tiêm corticoid, thở oxy",
         "B. Đặt NKQ cấp cứu",
         "C. Mở khí quản cấp cứu",
-        "D. Thanh quản điện"
+        "D. Bấm sinh thiết khối u ngay"
       ],
       "correct_idx": 2,
-      "ans": "2C (Mở khí quản cấp cứu)",
+      "ans": "C. Mở khí quản cấp cứu",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1A (U thanh môn), 2C (Mở khí quản cấp cứu).",
       "stem_id": "case_s312_6_tmh_r96",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam có bệnh sử **khàn tiếng tăng dần từ vài tháng trước**, nay vào viện trong tình trạng **thở rít thanh quản, tím tái, nhịp thở chậm 15 lần/phút**.\n- **Ý 1 (Chẩn đoán)**: Khởi phát bằng khàn tiếng tăng dần kéo dài hàng tháng dẫn đến khó thở thanh quản là diễn biến tự nhiên kinh điển của **Khối u tầng thanh môn (Ung thư thanh quản) (1A)** phát triển làm bít tắc khe thanh môn.\n- **Ý 2 (Xử trí cấp cứu đầu tiên)**: Hiện tại bệnh nhân đã có thở rít kèm **tím tái và nhịp thở chậm lại (15 l/p)** -> Đây là **Khó thở thanh quản độ III (giai đoạn suy hô hấp nặng, bắt đầu kiệt sức hô hấp, đe dọa ngừng thở tức thì)**. Hành động đầu tiên bắt buộc để cứu sống bệnh nhân là **Mở khí quản cấp cứu (2C)** (tạo đường thở trực tiếp vào khí quản phía dưới khối u).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (U hạ họng - Sai): U hạ họng khởi phát bằng nuốt vướng, nuốt đau, nuốt nghẹn từ nhiều tháng trước rồi mới lan vào thanh quản gây khàn tiếng và khó thở ở giai đoạn cuối.\n- Ý 2 - Phương án A (Tiêm corticoid, thở oxy - Sai với khó thở thanh quản độ III do u bít tắc): Khó thở thanh quản độ III do khối u thực thể choáng chỗ không thể giải quyết bằng corticoid đơn thuần; trì hoãn mở khí quản sẽ làm bệnh nhân tử vong do ngạt thở (Tiêm corticoid, khí dung và thở oxy chỉ áp dụng cho khó thở thanh quản độ I - IIa do phù nề viêm thanh quản cấp).\n- Ý 2 - Phương án B (Đặt nội khí quản cấp cứu - Chống chỉ định trong u thanh quản bít tắc): Khi khối u sùi loét đã lấp kín thanh môn, cố gắng đẩy ống nội khí quản qua khe thanh môn sẽ không nhìn thấy đường vào, làm vỡ khối u gây **chảy máu ồ ạt tràn vào phế quản**, kích thích co thắt thanh quản hoàn toàn gây ngừng tim ngay trên bàn và làm rụng tế bào ung thư cấy vào khí - phế quản.\n- D sai (Thanh quản điện): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là C. Mở khí quản cấp cứu)."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân có thở rít thanh quản kèm **tím tái và nhịp thở chậm lại còn 15 lần/phút** — đây là dấu hiệu **khó thở thanh quản độ III** (giai đoạn kiệt sức hô hấp, đe dọa ngừng thở tử vong tức thì). Xử trí cấp cứu đầu tiên bắt buộc phải thực hiện ngay là **Mở khí quản cấp cứu** (C) nhằm thiết lập đường thở trực tiếp dưới vị trí khối u bít tắc.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Tiêm corticoid, thở oxy): Sai trong khó thở thanh quản độ III do khối u thực thể bít tắc; chỉ dùng tạm thời cho khó thở độ I–IIa do phù nề viêm thanh quản cấp.\n- Phương án B (Đặt NKQ cấp cứu): Chống chỉ định trong u sùi bít kín thanh môn vì không thấy khe thanh môn, đẩy ống dễ làm vỡ u chảy máu ồ ạt vào phế quản, co thắt thanh quản gây ngừng thở và reo rắc tế bào ung thư.\n- Phương án D (Bấm sinh thiết khối u ngay): Sai nguy hiểm vì gây chảy máu và phù nề làm tắc hoàn toàn đường thở; chỉ sinh thiết sau khi đã mở khí quản an toàn."
     },
     {
       "id": "q_126",
@@ -2274,10 +2274,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Điều trị nội khoa trước khi phẫu thuật"
       ],
       "correct_idx": 2,
-      "ans": "1C (Mở khí quản cấp cứu)",
+      "ans": "C. Mở khí quản cấp cứu",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1C (Mở khí quản cấp cứu), 2B (Cắt thanh quản toàn phần).",
-      "_e": 28,
-      "stem_id": "case_s312_6_tmh_r97"
+      "stem_id": "case_s312_6_tmh_r97",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân có khối sùi chiếm toàn bộ thanh quản đang trong tình trạng thở rít, khó thở nặng, mặt tím tái và co kéo các cơ hô hấp phụ (khó thở thanh quản độ IIb–III). Theo nguyên tắc cấp cứu ABC, ưu tiên tuyệt đối số 1 là giải phóng đường thở bằng **Mở khí quản cấp cứu** (C) trước khi tiến hành bất kỳ thủ thuật chẩn đoán hay điều trị nào khác.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Bấm sinh thiết khối u): Sai nguy hiểm nếu làm trước khi mở khí quản vì thao tác bấm sinh thiết gây chảy máu và phù nề làm bít tắc hoàn toàn khe thở hẹp còn lại.\n- Phương án B (Cắt khối u): Sai vì tuyệt đối không phẫu thuật cắt thanh quản khi chưa đảm bảo đường thở và chưa có kết quả giải phẫu bệnh xác định.\n- Phương án D (Điều trị nội khoa trước khi phẫu thuật): Sai vì không giải quyết được tắc nghẽn cơ học cấp tính đang gây tím tái."
     },
     {
       "id": "q_127",
@@ -2292,10 +2292,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Cắt dây thanh NS laser"
       ],
       "correct_idx": 1,
-      "ans": "2B (Cắt thanh quản toàn phần)",
+      "ans": "B. Cắt thanh môn toàn phần",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1C (Mở khí quản cấp cứu), 2B (Cắt thanh quản toàn phần).",
-      "_e": 28,
-      "stem_id": "case_s312_6_tmh_r97"
+      "stem_id": "case_s312_6_tmh_r97",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nSau khi đã đảm bảo đường thở và có kết quả giải phẫu bệnh khẳng định ung thư thanh quản, đánh giá tổn thương thấy khối u chiếm toàn bộ thanh quản, **cố định dây thanh phải**, dây thanh trái hạn chế di động và xâm lấn tới sụn phễu (giai đoạn T3 muộn / T4a, không thể bảo tồn chức năng thanh quản). Phẫu thuật triệt căn bắt buộc là **Cắt thanh quản toàn phần** (trong đề gốc ghi 'Cắt thanh môn toàn phần') (B) kèm nạo vét hạch cổ và xạ trị hậu phẫu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Cắt khối u đơn thuần): Sai vì không đảm bảo diện cắt ung thư học, chắc chắn tái phát nhanh.\n- Phương án C (Cắt thanh quản bán phần): Chống chỉ định khi u đã lan toàn bộ thanh quản, cố định dây thanh phải và xâm lấn sụn phễu.\n- Phương án D (Cắt dây thanh nội soi laser): Sai vì chỉ áp dụng cho ung thư dây thanh giai đoạn rất sớm (Tis, T1, một số T2 chọn lọc) còn di động tốt."
     },
     {
       "id": "q_128",
@@ -2307,13 +2307,13 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "A. U xơ vòm mũi họng",
         "B. Polyp thanh quản",
         "C. Ung thư thanh quản",
-        "D. Thanh quản điện"
+        "D. Hạt xơ dây thanh"
       ],
       "correct_idx": 2,
-      "ans": "1C (Ung thư thanh quản)",
+      "ans": "C. Ung thư thanh quản",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1C (Ung thư thanh quản), 2A (Phẫu thuật).",
-      "_e": 29,
-      "stem_id": "case_s312_6_tmh_r98"
+      "stem_id": "case_s312_6_tmh_r98",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nam 50 tuổi khàn tiếng và nói khó kéo dài 1 năm, nội soi thấy khối u dây thanh phải xâm lấn qua mép trước sang dây thanh trái, **xâm lấn sụn nhẫn**, làm cố định dây thanh phải và hạn chế di động dây thanh trái. Tính chất xâm lấn hủy cấu trúc sụn và gây cố định dây thanh là đặc trưng điển hình của **Ung thư thanh quản** (C).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (U xơ vòm mũi họng): Sai vì gặp ở nam thiếu niên 12–25 tuổi, u nằm ở vòm mũi họng gây ngạt mũi và chảy máu mũi.\n- Phương án B (Polyp thanh quản): Sai vì polyp là tổn thương lành tính ranh giới rõ, không bao giờ gây cố định dây thanh hay xâm lấn sụn nhẫn.\n- Phương án D (Hạt xơ dây thanh): Sai vì hạt xơ là nốt lành tính đối xứng hai bên ở 1/3 trước - 2/3 sau dây thanh do lạm dụng giọng, không xâm lấn sụn."
     },
     {
       "id": "q_129",
@@ -2328,10 +2328,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Điều trị nội khoa"
       ],
       "correct_idx": 0,
-      "ans": "2A (Phẫu thuật)",
+      "ans": "A. Phẫu thuật",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1C (Ung thư thanh quản), 2A (Phẫu thuật).",
-      "_e": 29,
-      "stem_id": "case_s312_6_tmh_r98"
+      "stem_id": "case_s312_6_tmh_r98",
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTheo Giáo trình Tai Mũi Họng - Đại học Y Hà Nội, khối u thanh quản đã gây cố định dây thanh và **xâm lấn sụn nhẫn** (giai đoạn T4a — phá vỡ khung sụn nâng đỡ thanh quản) không thể điều trị bảo tồn bằng xạ trị hay hóa chất đơn thuần. Can thiệp triệt căn đầu tay là **Phẫu thuật** (cắt thanh quản toàn phần + nạo vét hạch cổ) (A), sau đó phối hợp xạ trị hoặc hóa xạ trị bổ trợ hậu phẫu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án B (Xạ trị đơn thuần): Sai ở giai đoạn u đã xâm lấn sụn nhẫn vì kém hiệu quả tiêu diệt u trong sụn và dễ gây biến chứng hoại tử sụn thanh quản.\n- Phương án C (Hóa chất đơn thuần): Sai vì hóa chất không điều trị khỏi triệt căn ung thư thanh quản T4a.\n- Phương án D (Điều trị nội khoa): Sai hoàn toàn đối với bệnh lý ác tính giai đoạn tiến triển."
     },
     {
       "id": "q_130",
@@ -2346,10 +2346,10 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. Cả ba đáp án trên"
       ],
       "correct_idx": 3,
-      "ans": "1D (Cả ba đáp án trên)",
+      "ans": "D. Cả ba đáp án trên",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1D (Cả ba đáp án trên), 2D (B và C: Xử lý khó thở + Sinh thiết tổn thương làm giải phẫu bệnh).",
       "stem_id": "case_s312_6_tmh_r99",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện ca lâm sàng và hình ảnh nội soi thanh quản `S3_12_6_TMH_row102_col4_idx4.png`:\n**Đọc tổn thương nội soi (Ý 1)**:\n- Định hướng giải phẫu trên ảnh nội soi thanh quản ống cứng (phía trên ảnh là thành sau họng/hai sụn phễu, phía dưới ảnh là mép trước/nắp thanh môn): Bên trái của ảnh tương ứng với **bên PHẢI của bệnh nhân**, bên phải của ảnh tương ứng với **bên TRÁI của bệnh nhân**.\n- Tại **dây thanh bên phải** (bên trái ảnh): Có khối **tổn thương sùi loét, bề mặt phủ lớp giả mạc màu trắng đục (A)**, thâm nhiễm lan dọc suốt chiều dài dây thanh nên **ranh giới không rõ ràng (C)**. Khi yêu cầu bệnh nhân hít thở vào tối đa, trong khi dây thanh trái (bên phải ảnh) mở rộng ra ngoài thì sụn phễu và **dây thanh bên phải hoàn toàn cố định ở đường giữa (B)** (xếp loại khối u tối thiểu ở giai đoạn **T3** do đã cố định dây thanh). Do đó chọn **1D. Cả ba đáp án trên**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C đơn lẻ (Chưa đầy đủ vì cả 3 đặc điểm mô tả đều hiển hiện rõ trên ảnh nội soi).\n- Ý 2 - Phương án A (Chỉ chụp CLVT hạ họng thanh quản đơn thuần - Chưa đủ và không thay thế được xử trí cấp cứu khó thở cũng như tiêu chuẩn vàng sinh thiết làm mô bệnh học).\n- C sai (Tổn thương khó xác định ranh giới): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. Cả ba đáp án trên).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi gắn kèm hình ảnh nội soi thanh quản thực tế (`S3_12_6_TMH_row102_col4_idx4.png`). Quan sát trực tiếp hình ảnh nội soi khi bệnh nhân hít vào tối đa: Hai sụn phễu nằm ở phía trên bức ảnh, mép trước nằm ở phía dưới bức ảnh -> Bên trái màn hình chính là **bên PHẢI của bệnh nhân**, bên phải màn hình là **bên TRÁI của bệnh nhân**. Trên ảnh thấy rõ: (1) Toàn bộ dây thanh bên phải (phía bên trái ảnh) có khối tổn thương sùi loét, phủ giả mạc trắng đục; (2) Ranh giới tổn thương thâm nhiễm lan tỏa không rõ ràng; (3) Khi bệnh nhân hít vào tối đa, dây thanh bên trái (phía bên phải ảnh) mở ra ngoài nhưng sụn phễu và dây thanh bên phải đứng yên cố định ở đường giữa. Đáp án 1D và 2D hoàn toàn chuẩn xác."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrên hình ảnh nội soi thanh quản ống cứng khi bệnh nhân hít thở tối đa (hai sụn phễu ở phía trên ảnh, mép trước ở phía dưới ảnh -> bên trái ảnh là bên phải bệnh nhân): toàn bộ dây thanh bên phải có **tổn thương sùi loét phủ giả mạc trắng đục** (A), thâm nhiễm lan tỏa nên **khó xác định ranh giới** (C), và khi hít vào tối đa trong khi dây thanh trái mở rộng thì **dây thanh bên phải đứng yên cố định** ở đường giữa (B). Do cả ba nhận định đều đúng, chọn **D. Cả ba đáp án trên**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Các phương án A, B, C đứng riêng lẻ đều đúng nhưng chưa mô tả đầy đủ toàn bộ các dấu hiệu ác tính hiện diện đồng thời trên ảnh nội soi."
     },
     {
       "id": "q_131",
@@ -2364,49 +2364,17 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
         "D. B và C"
       ],
       "correct_idx": 3,
-      "ans": "2D (B và C: Xử lý khó thở + Sinh thiết tổn thương làm giải phẫu bệnh)",
+      "ans": "D. B và C",
       "hint": "Gợi ý (Lec 8: K thanh quản (điều trị)): Đối chiếu chuẩn kiến thức Lec 8: K thanh quản (điều trị) ĐHYHN. Đáp án chuẩn: 1D (Cả ba đáp án trên), 2D (B và C: Xử lý khó thở + Sinh thiết tổn thương làm giải phẫu bệnh).",
       "stem_id": "case_s312_6_tmh_r99",
-      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện ca lâm sàng và hình ảnh nội soi thanh quản `S3_12_6_TMH_row102_col4_idx4.png`:\n**Hướng xử trí tiếp theo (Ý 2)**:\n- Bệnh nhân vào viện vì **khó thở** trên nền khối u làm cố định dây thanh phải gây hẹp khe thanh môn, và hiện tại **chưa có kết quả giải phẫu bệnh**. Do đó hai nhiệm vụ ưu tiên thiết yếu cần thực hiện là: **(C) Xử lý khó thở** (theo dõi sát và mở khí quản nếu khó thở thanh quản từ độ IIb trở lên để đảm bảo an toàn đường thở) và **(B) Bấm sinh thiết tổn thương làm giải phẫu bệnh (GPB)** (tiêu chuẩn vàng bắt buộc để chẩn đoán xác định Ung thư thanh quản trước khi thực hiện phẫu thuật cắt thanh quản hay xạ trị), đồng thời chụp CLVT/MRI vùng cổ có tiêm thuốc để đánh giá giai đoạn. Vì vậy chọn **2D (B và C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C đơn lẻ (Chưa đầy đủ vì cả 3 đặc điểm mô tả đều hiển hiện rõ trên ảnh nội soi).\n- Ý 2 - Phương án A (Chỉ chụp CLVT hạ họng thanh quản đơn thuần - Chưa đủ và không thay thế được xử trí cấp cứu khó thở cũng như tiêu chuẩn vàng sinh thiết làm mô bệnh học).\n- C sai (Xử lý khó thở): Không phù hợp với dữ kiện lâm sàng và tiêu chuẩn chuyên môn của câu hỏi này (đáp án đúng là D. B và C).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi gắn kèm hình ảnh nội soi thanh quản thực tế (`S3_12_6_TMH_row102_col4_idx4.png`). Quan sát trực tiếp hình ảnh nội soi khi bệnh nhân hít vào tối đa: Hai sụn phễu nằm ở phía trên bức ảnh, mép trước nằm ở phía dưới bức ảnh -> Bên trái màn hình chính là **bên PHẢI của bệnh nhân**, bên phải màn hình là **bên TRÁI của bệnh nhân**. Trên ảnh thấy rõ: (1) Toàn bộ dây thanh bên phải (phía bên trái ảnh) có khối tổn thương sùi loét, phủ giả mạc trắng đục; (2) Ranh giới tổn thương thâm nhiễm lan tỏa không rõ ràng; (3) Khi bệnh nhân hít vào tối đa, dây thanh bên trái (phía bên phải ảnh) mở ra ngoài nhưng sụn phễu và dây thanh bên phải đứng yên cố định ở đường giữa. Đáp án 1D và 2D hoàn toàn chuẩn xác."
+      "exp": "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nBệnh nhân nhập viện vì **khó thở** do khối u sùi loét cố định dây thanh phải gây hẹp khe thanh môn và hiện chưa có chẩn đoán mô bệnh học. Hai nhiệm vụ ưu tiên cần thực hiện ngay là **xử lý khó thở** (C — theo dõi sát, mở khí quản nếu khó thở thanh quản độ IIb trở lên để bảo vệ đường thở) và **sinh thiết tổn thương làm giải phẫu bệnh** (B — tiêu chuẩn vàng bắt buộc chẩn đoán xác định ung thư trước điều trị triệt căn). Do đó chọn **D. B và C**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Phương án A (Chụp cắt lớp vi tính hạ họng thanh quản): Cần thiết để đánh giá giai đoạn sau đó, nhưng không thể thay thế xử trí đường thở cấp cứu và sinh thiết làm mô bệnh học.\n- Phương án B và C đứng riêng lẻ đều thiếu một trong hai ưu tiên thiết yếu (đảm bảo đường thở và xác lập chẩn đoán mô bệnh học)."
     }
   ],
   "defaultRefLabel": "Giáo trình Tai Mũi Họng - Đại học Y Hà Nội & Hướng dẫn Chẩn đoán, Điều trị các Bệnh Tai Mũi Họng Bộ Y tế (QĐ 5643/QĐ-BYT)",
   "defaultRefUrl": "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-5643-QD-BYT-2015-tai-lieu-chuyen-mon-Huong-dan-chan-doan-dieu-tri-benh-tai-mui-hong-300412.aspx",
-  "_sharedExps": [
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nTrong bệnh Sốt xuất huyết Dengue, cơ chế gây chảy máu mũi là sự phối hợp của 2 yếu tố: tăng tính thấm thành mạch (tổn thương tế bào nội mô mao mạch) và giảm số lượng kèm rối loạn chức năng tiểu cầu (do ức chế tủy xương và kháng thể kháng tiểu cầu). Về lâm sàng, chảy máu mũi trong SXH mang đặc điểm của chảy máu do nguyên nhân toàn thân: thường chảy máu cả 2 bên hốc mũi, máu chảy rỉ rả ở nhiều điểm trên nền niêm mạc mũi xung huyết đỏ rực (không khu trú đơn độc ở một điểm mạch), khó tự cầm, kèm sốt cao và ban xuất huyết/chấm xuất huyết dưới da. Về cận lâm sàng (khi chưa có biến chứng sốc nặng gây đông máu rải rác trong lòng mạch - DIC hay suy gan cấp): số lượng tiểu cầu giảm (< 100 G/L, thường < 50 G/L khi có chảy máu niêm mạc), Hematocrit tăng do thoát huyết tương, trong khi các yếu tố đông máu huyết tương không giảm nên PT và APTT vẫn nằm trong giới hạn bình thường.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Câu 1 - Phương án A (Đúng về SXH nên không chọn): Chảy máu mũi do bệnh toàn thân (SXH) thường chảy cả 2 bên.\n- Câu 2 - Phương án A (Đúng về SXH nên không chọn): Giảm tiểu cầu là dấu hiệu cận lâm sàng đặc trưng nhất của SXH Dengue.\n- Câu 2 - Phương án B (Sai - là đáp án cần chọn): SXH thông thường không làm giảm các yếu tố đông máu huyết tương. Phương án này chỉ đúng trong bệnh lý Hemophilia, suy tế bào gan nặng, thiếu vitamin K hoặc khi SXH đã biến chứng sốc nặng dẫn tới DIC tiêu thụ các yếu tố đông máu.\n- Câu 2 - Phương án C (Đúng về SXH nên không chọn): Do các yếu tố đông máu nội sinh và ngoại sinh bình thường nên PT và APTT trong SXH chưa biến chứng vẫn bình thường.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính: Câu hỏi gốc gồm 2 câu nhỏ thuộc chùm câu hỏi về Chảy máu mũi trong Sốt xuất huyết (SXH) Dengue, trong đó câu 1 bị khuyết các phương án B, C, D. Dựa trên ngân hàng câu hỏi Bộ môn TMH ĐHYHN, câu 1 hỏi: 'Đặc điểm chảy máu mũi trong sốt xuất huyết, TRỪ: A. Chảy máu 2 bên / B. Chảy máu rỉ rả nhiều điểm / C. Kèm theo sốt cao và xuất huyết dưới da / D. Chảy máu 1 bên tại điểm mạch khu trú, tự cầm nhanh' -> Đáp án câu 1 là D. Câu 2 hỏi: 'Biểu hiện cận lâm sàng trong chảy máu mũi do sốt xuất huyết, TRỪ: A. Giảm tiểu cầu / B. Giảm yếu tố đông máu / C. PT, APTT bình thường / D. Hematocrit tăng (cô đặc máu)' -> Đáp án câu 2 là B.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích bệnh cảnh: Bệnh nhân nam 10 tuổi, có tiền sử dễ bầm tím dưới da khi va chạm nhẹ, 1 tháng nay chảy máu mũi rỉ rả vài giọt nhưng không tự cầm. Đây là bệnh cảnh điển hình của bệnh lý rối loạn đông máu huyết tương di truyền lặn liên kết NST X - bệnh Hemophilia (thiếu yếu tố VIII hoặc IX).\n- Ý 1: Do lượng máu chảy mỗi lần chỉ vài giọt nên chưa gây thiếu máu cấp nặng trên tổng phân tích tế bào máu ngoại vi, nhưng tính chất 'không tự cầm' kèm dễ bầm tím đòi hỏi xét nghiệm không thể thiếu để chẩn đoán bản chất bệnh là Đông máu cơ bản (1B).\n- Ý 2: Trong bệnh Hemophilia, sự thiếu hụt yếu tố VIII (Hemophilia A) hoặc yếu tố IX (Hemophilia B) làm rối loạn con đường đông máu nội sinh, biểu hiện đặc trưng trên xét nghiệm là chỉ số APTT (Activated Partial Thromboplastin Time) kéo dài đơn độc (rB/C > 1,25), trong khi PT/INR (đường ngoại sinh) và số lượng tiểu cầu bình thường (2D).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Tổng phân tích máu ngoại vi - Không phải ưu tiên quyết định nhất trong câu hỏi chọn 1 xét nghiệm): CTM chỉ cho biết Hb và số lượng tiểu cầu; ở bệnh nhân chảy vài giọt và gợi ý Hemophilia thì Đông máu cơ bản quan trọng hơn để phát hiện APTT kéo dài. Phương án A sẽ đúng nếu bệnh nhân có hội chứng xuất huyết dạng chấm/nốt nghi xuất huyết giảm tiểu cầu hoặc chảy máu nhiều gây thiếu máu cấp.\n- Ý 2 - Phương án A (Máu lắng - Sai): Tốc độ máu lắng (VSS) chỉ phản ánh tình trạng viêm mạn tính, không đánh giá đông cầm máu.\n- Ý 2 - Phương án B, C (%PT và PT, INR - Sai): Khảo sát con đường đông máu ngoại sinh (yếu tố VII) và đường chung; các chỉ số này chỉ bất thường khi bệnh nhân dùng thuốc kháng vitamin K, suy gan, thiếu vitamin K hoặc thiếu yếu tố VII.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi lâm sàng 2 ý rõ ràng, phản ánh đúng bệnh cảnh rối loạn đông máu nội sinh (Hemophilia) ở trẻ nam 10 tuổi. Đáp án chuẩn xác: 1B, 2D.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 17 tuổi (nằm trong độ tuổi đặc hiệu 12-25 tuổi của u xơ vòm mũi họng), có tam chứng lâm sàng kinh điển: (1) Ngạt mũi tăng dần (ban đầu 1 bên sau đó 2 bên); (2) Chảy máu mũi tái diễn nhiều đợt, mức độ ngày càng nặng, máu đỏ tươi khó cầm dẫn đến thiếu máu mạn/cấp (da xanh, niêm mạc nhợt); (3) Nội soi Tai Mũi Họng (1A) phát hiện khối u lớn choáng chỗ cửa mũi sau và vòm mũi họng, đẩy vồng màn hầu/thành sau họng, bề mặt nhẵn hoặc có giả mạc do hoại tử/bội nhiễm, mật độ chắc, hạn chế di động và rất dễ chảy máu khi chạm vào. Đây là bệnh cảnh điển hình của U xơ vòm mũi họng (Juvenile Nasopharyngeal Angiofibroma - JNA) (2A) - một khối u lành tính về mô học nhưng ác tính về mặt lâm sàng do giàu mạch máu (cấp máu chính từ ĐM hàm trong) và có khả năng ăn mòn xương lan vào hố chân bướm hàm, hốc mắt và nền sọ. Lưu ý tối quan trọng: Tuyệt đối KHÔNG bấm sinh thiết khối u xơ vòm mũi họng tại phòng khám vì sẽ gây chảy máu ồ ạt đe dọa tính mạng.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B, C, D (Sai): Xét nghiệm máu và CT hàm mặt/mũi xoang có tiêm thuốc cản quang là các bước cận lâm sàng làm sau khi đã khám nội soi định hướng; thở oxy chỉ đặt ra khi có suy hô hấp.\n- Ý 2 - Phương án B (Ung thư vòm mũi họng - Sai): Ung thư vòm mũi họng (NPC) thường gặp ở người lớn (40-60 tuổi), triệu chứng điển hình là chảy dịch mũi nhầy lẫn máu ('lờ lờ máu cá') mùi hôi thối, ù tai/nghe kém kiểu dẫn truyền 1 bên, đau đầu âm ỉ và nổi hạch cổ góc hàm sớm (nhóm II), khối u sùi loét dễ mủn nát và bắt buộc phải bấm sinh thiết để chẩn đoán.\n- Ý 2 - Phương án C (Viêm VA quá phát - Sai): VA quá phát gặp ở trẻ nhỏ (1-6 tuổi), thường thoái triển sau tuổi dậy thì, bề mặt có các khe/rãnh dọc, màu hồng nhạt, mềm và không gây chảy máu mũi ồ ạt thiếu máu nặng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nHiệu đính: Ở Ý 1, bệnh nhân nam 17 tuổi vào viện vì đợt này chảy máu mũi không tự cầm, da xanh niêm mạc nhợt: trên thực tế lâm sàng phải ưu tiên cầm máu tạm thời và đánh giá huyết động trước; tuy nhiên trong các phương án đề cho (A. Nội soi TMH, B. XN máu, C. Thở oxy, D. CT hàm mặt) để tìm nguyên nhân chảy máu mũi 1 bên kèm ngạt mũi ở nam thiếu niên thì Nội soi Tai Mũi Họng (1A) giúp phát hiện trực tiếp khối u vòm mũi họng và vị trí chảy máu. Ý 2 chuẩn xác là U xơ vòm mũi họng (2A).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam sau tai nạn giao thông, da xanh, niêm mạc nhợt, mạch nhanh 120 lần/phút, huyết áp tụt sâu 60/40 mmHg (Chỉ số sốc SI = Mạch/HA tâm thu = 120/60 = 2,0 >> 1). Bệnh nhân đang trong tình trạng **Sốc mất máu (sốc giảm thể tích tuần hoàn)**.\n- Ý 1: Theo nguyên tắc cấp cứu ABC, khi bệnh nhân đã có sốc huyết động (HA 60/40 mmHg), ưu tiên sống còn đầu tiên là **A. Truyền dịch, hồi sức** (lập tức đặt 2 đường truyền tĩnh mạch ngoại vi khẩu kính lớn truyền nhanh dịch tinh thể/cao phân tử, lấy máu xét nghiệm chéo truyền hồng cầu khối khẩn cấp, kết hợp cầm máu tại chỗ) để cứu tính mạng bệnh nhân trước khi di chuyển đi chụp CLVT.\n- Ý 2: Trong điều trị chảy máu mũi, tuyệt đối KHÔNG được hướng dẫn bệnh nhân nuốt máu chảy xuống họng (**2A là câu sai cần chọn**), vì nuốt máu vào dạ dày vừa làm không đánh giá được chính xác lượng máu đang tiếp tục chảy, vừa kích thích niêm mạc dạ dày gây buồn nôn, nôn ra máu đen/máu cục dễ dẫn đến sặc vào đường thở (hội chứngMendelson/ngạt thở) hoặc nhầm lẫn với xuất huyết tiêu hóa.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Chụp CLVT sọ não - Sai nếu làm đầu tiên): Đưa bệnh nhân đang sốc nặng (HA 60/40 mmHg) đi chụp CT ngay mà chưa hồi sức nâng huyết áp sẽ dẫn đến ngừng tuần hoàn trong phòng chụp. Chỉ chụp CLVT sọ não - hàm mặt sau khi đã hồi sức huyết động tạm ổn định và cầm máu mũi.\n- Ý 1 - Phương án C, D (Nhét bấc mũi trước/sau đơn thuần - Chưa đủ): Phải tiến hành song song hoặc ngay sau khi thiết lập đường truyền hồi sức chống sốc vì nguyên nhân tụt HA trong đa chấn thương TNGT ngoài chảy máu mũi rỉ rả còn có thể do chấn thương tạng đặc/gãy xương lớn.\n- Ý 2 - Phương án B, C (Loại trừ chấn thương sọ não, chấn thương nơi khác - Đúng nên không chọn): Bệnh nhân TNGT chỉ chảy máu mũi rỉ rả nhưng rơi vào sốc nặng (HA 60/40) bắt buộc phải tầm soát chấn thương sọ não, chấn thương ngực - bụng kín (vỡ gan, vỡ lách) và gãy xương lớn.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi lâm sàng 2 ý rất chuẩn xác, kiểm tra kỹ năng xử trí cấp cứu sốc mất máu do chảy máu mũi sau chấn thương. Đáp án giữ nguyên: 1A, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử chấn thương hàm mặt/sọ mặt cách đây 3 tuần có chảy máu mũi tự cầm. Hiện tại đột ngột chảy máu mũi thành dòng không tự cầm, kèm biến đổi huyết động: mạch nhanh 110 lần/phút, huyết áp giảm 90/60 mmHg.\n- Ý 1 (Mức độ chảy máu): Máu chảy thành dòng không tự cầm kèm ảnh hưởng toàn trạng/huyết động (mạch > 100 l/p, HA tâm thu 90 mmHg) được phân loại là **Chảy máu mũi mức độ nặng (1A)**.\n- Ý 2 (Nguyên nhân): Hiện tượng chảy máu mũi ồ ạt, dữ dội ('chảy máu mũi sét đánh') xuất hiện muộn sau chấn thương sọ mặt từ vài tuần đến vài tháng (điển hình là 2-4 tuần) là bệnh cảnh kinh điển của **Chảy máu mũi do vỡ túi giả phình mạch (Traumatic pseudoaneurysm) (2B)** - thường là giả phình động mạch cảnh trong đoạn trong xoang hang (nứt thành xương bướm làm máu phun qua xoang bướm ra mũi) hoặc giả phình động mạch hàm trong/bướm khẩu cái. Ở thời điểm chấn thương ban đầu, thành động mạch bị rách không hoàn toàn được bao bọc bởi cục máu đông và mô xung quanh tạo thành túi giả phình; sau 3 tuần khối máu tụ tiêu đi hoặc áp lực máu làm vỡ túi giả phình gây chảy máu ồ ạt.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án C, D (Vừa, Nhẹ - Sai): Chảy máu mũi nhẹ/vừa không làm tụt huyết áp (90/60 mmHg) kết hợp mạch nhanh 110 l/p và chảy thành dòng không tự cầm.\n- Ý 2 - Phương án A (Chảy máu mũi do chấn thương trực tiếp - Chưa phản ánh đúng bản chất muộn): Chảy máu mũi do rách niêm mạc/gãy xương trực tiếp xảy ra ngay tại thời điểm chấn thương (hoặc trong vài ngày đầu). Khi đã qua 3 tuần yên lặng rồi chảy lại thành dòng dữ dội thì cơ chế đặc hiệu phải nghĩ tới hàng đầu là vỡ túi giả phình mạch sau chấn thương (cần chụp mạch DSA cấp cứu để nút mạch).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Trẻ nam 8 tuổi, chảy máu mũi tái diễn 1 tháng nay, máu đỏ tươi, tự cầm sau ép cánh mũi/nhét giấy 2 phút, có thói quen ngoáy mũi, khám nội soi thấy giãn điểm mạch ở phần trước vách ngăn mũi trái (điểm mạch Kiesselbach).\n- Ý 1: Các thăm khám và cận lâm sàng cần thiết bao gồm: đo mạch và huyết áp (C), nội soi Tai Mũi Họng đánh giá điểm mạch và loại trừ u/dị vật (D), xét nghiệm công thức máu và đông máu cơ bản (B) để loại trừ bệnh lý rối loạn đông cầm máu ở trẻ chảy máu mũi tái diễn. **X-quang tim phổi (1A)** là xét nghiệm không cần thiết.\n- Ý 2: Khi đã xác định rõ nguyên nhân chảy máu mũi trước mức độ nhẹ tái diễn là do giãn/xước điểm mạch Kiesselbach ở vách ngăn mũi và không có rối loạn đông máu, phương pháp điều trị triệt để, an toàn và hiệu quả nhất tại phòng khám là **Đốt điểm mạch bằng hạt bạc nitrat (AgNO3) hoặc axit trichloroacetic / đốt điện lưỡng cực (2A)**, kết hợp tra thuốc mỡ kháng sinh làm ẩm niêm mạc mũi và tư vấn trẻ bỏ thói quen ngoáy mũi.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B, C, D (Đúng là các bước cần làm nên không chọn).\n- Ý 2 - Phương án B, C, D (Nút mạch, Chụp mạch, Thắt mạch - Sai): Đây là các can thiệp xâm lấn sâu chỉ định cho chảy máu mũi mức độ nặng, chảy máu mũi sau không đáp ứng với nhét bấc, hoặc vỡ giả phình mạch/u mạch lớn; tuyệt đối không chỉ định cho chảy máu điểm mạch Kiesselbach mức độ nhẹ ở trẻ em.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi lâm sàng 2 ý rất rõ ràng, chuẩn kiến thức về chảy máu mũi trước ở trẻ em do ngoáy mũi làm tổn thương điểm mạch Kiesselbach. Đáp án giữ nguyên: 1A, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích: Trẻ nam có thói quen cậy/ngoáy mũi, máu chảy ra cửa mũi trước, lượng ít và tự cầm hoàn toàn sau khi ép/nhét mũi 2 phút, khi đến khám đã ngừng chảy và toàn trạng bình thường.\n- Ý 1: Theo tiêu chuẩn phân độ của Bộ môn TMH - ĐHYHN, chảy máu ra cửa mũi trước, lượng ít (vài giọt đến vài ml), tự cầm hoặc cầm nhanh khi ép cánh mũi, không ảnh hưởng đến mạch và huyết áp được chẩn đoán là **Chảy máu mũi trước mức độ nhẹ (1A)**.\n- Ý 2: Hướng xử trí đặc hiệu nhằm dự phòng tái phát khi soi thấy điểm mạch xung huyết/giãn ở vách ngăn trước (điểm Kiesselbach) là **Đốt điểm mạch bằng bạc nitrat (AgNO3) (2B)** gây đông vón protein bề mặt làm xơ hóa mao mạch nông.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Chảy máu mũi trước mức độ vừa - Sai): Mức độ vừa là khi máu chảy thành dòng, không tự cầm, phải can thiệp nhét bấc mới cầm, lượng máu mất nhiều làm mạch nhanh, da hơi xanh, Hb giảm nhẹ.\n- Ý 2 - Phương án A, C, D (Thắt ĐM, Nút mạch, Chụp mạch - Sai): Chỉ áp dụng cho chảy máu mũi nặng không cầm được bằng nhét bấc mũi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi tương tự câu 18 ở đợt thi khác, khuyết phương án C, D của ý 1 (ví dụ: 'C. Chảy máu mũi trước mức độ nặng', 'D. Chảy máu mũi sau mức độ nhẹ'). Đáp án giữ nguyên: 1A, 2B.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Trẻ nhỏ 3 tuổi, chảy mủ thối một bên mũi (bên trái) kèm chảy máu mũi trước bên trái thành giọt tự cầm. Trong Tai Mũi Họng nhi khoa, triệu chứng **'chảy mủ thối lẳn máu một bên hốc mũi ở trẻ nhỏ'** được coi là do **Dị vật hốc mũi** cho đến khi chứng minh được nguyên nhân khác.\n- Ý 1: Khi trẻ đến khám máu đã tự cầm, không có chỉ định nhét bấc mũi ngay (vì nếu có dị vật mà nhét bấc sẽ đẩy dị vật tụt sâu vào cửa mũi sau/đường thở). Xử trí tiếp theo đúng đắn nhất là **Nội soi Tai Mũi Họng tìm nguyên nhân chảy máu (1B)**.\n- Ý 2: Khi nội soi phát hiện dị vật đồ chơi ở hốc mũi trái, nguyên tắc lấy dị vật hốc mũi là cố định tốt đầu trẻ, đặt thuốc co mạch - gây tê tại chỗ, sử dụng dụng cụ thích hợp (móc tù cho dị vật tròn nhẵn hoặc kẹp/pince cho dị vật dẹt/mềm) luồn qua phía trên và ra sau dị vật để **kéo/gắp dị vật ra ngoài qua đường cửa mũi trước (2C)**, sau đó hút sạch mủ, rửa mũi và dùng kháng sinh/chống viêm tại chỗ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Nhét bấc cầm máu - Sai): Máu chỉ chảy thành giọt và đã tự cầm; hơn nữa nhét bấc khi chưa soi kiểm tra sẽ đẩy dị vật vào họng - thanh khí quản gây tắc nghẽn đường thở cấp tính.\n- Ý 2 - Phương án A (Đẩy dị vật ra thành sau họng để tự rơi - Sai nghiêm trọng): Đẩy dị vật qua cửa mũi sau xuống họng ở trẻ 3 tuổi đang khóc/hít vào sâu sẽ làm dị vật rơi thẳng vào thanh - khí - phế quản gây hội chứng xâm nhập và ngạt thở tối cấp.\n- Ý 2 - Phương án B (Rửa mũi để dị vật trôi ra ngoài - Sai): Bơm rửa nước vào bên mũi có dị vật cứng (đồ chơi) không làm dị vật trôi ra trước được mà còn dễ đẩy dị vật tụt ra sau và gây sặc mủ/dị vật vào phổi.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi tình huống lâm sàng 2 ý rất điển hình về Dị vật hốc mũi ở trẻ nhỏ. Đáp án giữ nguyên: 1B, 2C.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 19 tuổi, sốt cao 39°C ngày thứ 3, vào viện vì chảy máu mũi từ hốc mũi trước không tự cầm (thỉnh thoảng chảy tràn ra sau nên khạc ra máu), mạch 110 lần/phút, HA 100/70 mmHg, Hb 90 g/L, tiểu cầu giảm sâu còn 32 G/L.\n- Ý 1: Xác định vị trí và mức độ: Máu chảy xuất phát từ hốc mũi trước, không tự cầm được; về toàn trạng huyết áp chưa tụt (100/70 mmHg) nhưng mạch đã nhanh (110 l/p) và Hb giảm xuống 90 g/L (nằm trong khoảng 70-100 g/L). Do đó chẩn đoán chính xác là **Chảy máu mũi trước mức độ vừa (1D)**.\n- Ý 2: Bệnh nhân đang chảy máu mũi không tự cầm trên nền giảm tiểu cầu nặng (32 G/L) nghĩ tới Sốt xuất huyết Dengue. Khi vừa nhập viện, hành động cấp cứu cần ưu tiên thực hiện ngay là **Cầm máu mũi (2B)** (bằng cách đặt Merocel hoặc nhét bấc mũi trước thấm dầu parafin/mỡ kháng sinh thật nhẹ nhàng tránh làm rách thêm niêm mạc), sau đó mới tiến hành xét nghiệm khẳng định Dengue (NS1Ag, IgM) và truyền dịch/tiểu cầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Chảy máu mũi sau mức độ nặng - Sai): Đề bài nêu rõ 'chảy máu mũi từ hốc mũi trước' (máu khạc ra chỉ là một phần chảy tràn xuống họng khi nằm/ngửa đầu), đồng thời HA 100/70 mmHg và Hb 90 g/L là mức độ vừa, chưa phải mức độ nặng (HA tụt < 90 mmHg, Hb < 70 g/L).\n- Ý 1 - Phương án B, C (Mức độ nhẹ - Sai): Chảy máu không tự cầm, mạch 110 l/p và Hb 90 g/L đã vượt quá mức độ nhẹ.\n- Ý 2 - Phương án A (Xét nghiệm Dengue - Chưa phải ưu tiên số 1): Xét nghiệm tìm căn nguyên (Dengue) là cần thiết nhưng phải thực hiện sau khi đã xử trí cầm máu cấp cứu cho bệnh nhân đang chảy máu không tự cầm.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi lâm sàng 2 ý kết hợp bệnh cảnh Sốt xuất huyết Dengue có chảy máu mũi. Đáp án giữ nguyên: 1D, 2B.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ 80 tuổi, chảy máu mũi trước 1 bên tự cầm (3 lần/tuần), vào viện khi đã cầm máu, mạch 82 l/p, HA 180/100 mmHg, Hb 100 g/L, tiền sử đặt stent mạch vành đang uống thuốc chống kết tập tiểu cầu.\n- Ý 1: Ở người cao tuổi (80 tuổi) có huyết áp 180/100 mmHg, thành các tiểu động mạch ở hốc mũi bị xơ vữa, thoái hóa lớp áo giữa và giảm đàn hồi; khi huyết áp tăng cao đột ngột sẽ làm **vỡ mạch máu ở mũi gây chảy máu (1C)** (đôi khi được coi là 'van an toàn' cảnh báo cơn tăng huyết áp), hoàn toàn không phải do mất máu làm huyết áp tăng bù trừ. Về mặt phân độ, do máu tự cầm và mạch 82 l/p nên đây là chảy máu mũi mức độ nhẹ.\n- Ý 2: Hiện tại máu mũi đã tự cầm nhưng huyết áp đang ở mức nguy hiểm (180/100 mmHg - tăng huyết áp độ 3). Nếu không kiểm soát huyết áp, bệnh nhân sẽ tái chảy máu mũi hoặc nguy hiểm hơn là xuất huyết não. Do đó hướng xử trí cấp thiết nhất là **Dùng thuốc hạ áp ngay (2B)** (hạ áp từ từ về mức an toàn) và phối hợp chuyên khoa Tim mạch quản lý thuốc chống kết tập tiểu cầu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Sai): Mất nhiều máu cấp tính sẽ gây tụt huyết áp và mạch nhanh nhỏ (sốc giảm thể tích), không bao giờ làm huyết áp tăng lên 180/100 mmHg với mạch 82 l/p.\n- Ý 1 - Phương án D (Mức độ vừa - Sai): Máu chảy tự cầm, mạch 82 l/p không phải mức độ vừa.\n- Ý 2 - Phương án A (Nhét gạc cầm máu... - Không cần thiết nhét bấc khi máu đã tự cầm): Chỉ nhét bấc/gạc khi bệnh nhân đang chảy máu không tự cầm.\n- Ý 2 - Phương án C (Dừng ngay thuốc chống kết tập tiểu cầu - Sai): Tự ý ngừng đột ngột thuốc kháng kết tập tiểu cầu ở bệnh nhân đặt stent mạch vành có nguy cơ cao gây huyết khối cấp tính trong stent dẫn đến nhồi máu cơ tim tử vong; hơn nữa đời sống tiểu cầu là 7-10 ngày nên ngừng thuốc ngay lập tức cũng không có tác dụng cầm máu tức thì.\n- Ý 2 - Phương án D (Thắt mạch - Sai): Chảy máu mũi nhẹ đã tự cầm hoàn toàn không có chỉ định phẫu thuật thắt mạch.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nHiệu đính: Ở Ý 1, cả hai nhận định A ('Bệnh nhân chảy máu mũi trước mức độ nhẹ' - vì chảy 1 bên tự cầm, mạch 82 l/p, Hb 100 g/L) và C ('Bệnh nhân bị chảy máu mũi do vỡ mạch máu ở mũi' - do cơn tăng huyết áp 180/100 mmHg trên nền xơ vữa mạch ở người 80 tuổi) đều có cơ sở. Tuy nhiên, theo đáp án gốc của đợt thi K117 và lập luận sinh lý bệnh đối lập với câu B ('mất máu nhiều nên HA tăng bù trừ' là sai, mà thực chất là HA cao 180/100 mmHg gây vỡ mạch máu mũi), đáp án được chọn là 1C (hoặc 1A tùy câu chữ chính xác của đề). Ở Ý 2, bệnh nhân đang dùng kháng kết tập tiểu cầu sau đặt stent mạch vành và vào viện khi máu mũi đã tự cầm nhưng HA đang rất cao (180/100 mmHg), xử trí ưu tiên ngay là 2B (Dùng thuốc hạ áp ngay) và hội chẩn tim mạch, tuyệt đối không tự ý dừng đột ngột thuốc chống kết tập tiểu cầu.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi tai và xử trí:\n- Ý 1 (Mô tả tổn thương): Trên ảnh nội soi tai, lỗ thủng nằm hoàn toàn ở phần màng căng (hình quả thận/hạt đậu ôm lấy đầu dưới cán xương búa), bờ lỗ thủng gọn nhẵn, không sát khung xương ống tai, niêm mạc đáy hòm nhĩ hồng và ẩm ướt do có lớp dịch nhầy (**1B**). Đây là hình ảnh điển hình của **Viêm tai giữa mạn tính mủ nhầy (VTG mạn không nguy hiểm)** đang trong giai đoạn chảy dịch.\n- Ý 2 (Xử trí): Do hiện tại đáy hòm nhĩ đang ẩm (đang trong đợt tiết dịch/viêm), chưa thể phẫu thuật vá nhĩ ngay (điều kiện vá nhĩ là tai phải khô hoàn toàn ít nhất 1-3 tháng). Do đó xử trí đúng ở thời điểm này là **Điều trị nội khoa toàn thân kết hợp làm thuốc tai tại chỗ (hút rửa sạch dịch nhầy, nhỏ thuốc kháng sinh - chống viêm không gây độc tai) (2A)** để làm khô tai trước, sau khi tai khô ổn định mới xét phẫu thuật vá nhĩ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, C (Sát xương, bờ nham nhở - Sai): Trên ảnh thấy rõ vành màng nhĩ còn nguyên vẹn bao quanh lỗ thủng, bờ rất gọn nhẵn. Phương án A, C chỉ đúng trong VTG mạn tính nguy hiểm.\n- Ý 2 - Phương án B (Phẫu thuật ngay - Sai): Không phẫu thuật vá nhĩ đơn thuần khi đáy nhĩ đang ẩm/chảy dịch vì tỷ lệ thất bại bong mảnh ghép rất cao.\n- Ý 2 - Phương án C (Chỉ điều trị nội khoa toàn thân - Chưa đủ): Trong VTG mạn tính có thủng màng nhĩ chảy mủ nhầy, làm thuốc tai tại chỗ (hút sạch dịch nhầy và nhỏ thuốc tai) đóng vai trò quyết định để làm khô hòm nhĩ.\n- Ý 2 - Phương án D (Cho BN về theo dõi - Sai): Đang có dịch viêm ở đáy nhĩ cần phải điều trị làm khô tai.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi gắn kèm hình ảnh nội soi tai thực tế (`S3_12_6_TMH_row36_col4_idx0.png`). Quan sát trực tiếp hình ảnh nội soi: Màng nhĩ tai phải có lỗ thủng rộng hình hạt đậu ở phần màng căng, bờ lỗ thủng gọn, còn phần màng nhĩ bao quanh (không sát khung xương), cán xương búa thò vào giữa bờ trên lỗ thủng, niêm mạc đáy hòm nhĩ màu hồng nhạt, bóng ẩm có dịch nhầy trong. Đáp án 1B và 2A hoàn toàn chính xác.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam có tiền sử chảy dịch tai nhiều năm mùi thối khẳn, nghe kém nhiều năm -> Chẩn đoán là **Viêm tai giữa mạn tính nguy hiểm (có cholesteatoma)**.\n- Ý 1 (Hướng điều trị): Khác với VTG mạn tính mủ nhầy (phải điều trị nội khoa cho khô tai hoàn toàn rồi mới mổ vá nhĩ), trong VTG mạn tính nguy hiểm có cholesteatoma, thuốc kháng sinh không thể tiêu diệt được khối cholesteatoma và ổ viêm xương nên tai sẽ không bao giờ khô hẳn nếu chưa mổ. Vì vậy, chỉ định **Phẫu thuật là tuyệt đối và cần phẫu thuật sớm** (điều trị nội khoa ngắn ngày trước mổ chỉ nhằm giảm bội nhiễm cấp chứ không chờ hết mủ mới mổ) để ngăn ngừa các biến chứng nội sọ, liệt mặt, viêm mê nhĩ.\n- Ý 2 (Mục tiêu phẫu thuật): Phẫu thuật điều trị VTG mạn tính nguy hiểm có mục tiêu kép theo thứ tự ưu tiên: (1) **Mục tiêu bắt buộc số 1: Lấy sạch toàn bộ bệnh tích** (cholesteatoma, xương viêm hoại tử, tổ chức hạt) để dẫn lưu tốt và ngăn ngừa biến chứng nguy hiểm tính mạng; (2) **Mục tiêu số 2: Phục hồi chức năng nghe** (chỉnh hình chuỗi xương con và vá màng nhĩ ngay trong thì 1 hoặc ở thì 2 sau 6-12 tháng tùy mức độ bệnh tích) (**2D = A + C**).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Mổ cấp cứu - Chỉ đúng khi có biến chứng): Mổ cấp cứu ngay lập tức chỉ đặt ra khi bệnh nhân đang ở giai đoạn **hồi viêm có biến chứng** (viêm màng não, áp xe não, viêm tắc tĩnh mạch bên, liệt mặt ngoại biên, viêm mê nhĩ, xuất ngoại).\n- Ý 1 - Phương án B (Điều trị nội khoa hết mủ rồi mới mổ - Sai): Đây là nguyên tắc của **Viêm tai giữa mạn tính KHÔNG nguy hiểm (mủ nhầy)**; áp dụng vào VTG mạn nguy hiểm là sai vì cholesteatoma gây chảy mủ thối liên tục không thể làm khô hoàn toàn bằng nội khoa.\n- Ý 2 - Phương án B (Chỉ vá lỗ thủng màng nhĩ - Sai nghiêm trọng): Nếu chỉ vá nhĩ đóng kín mà không mở thượng nhĩ - xương chũm lấy sạch cholesteatoma sẽ làm nhốt khối cholesteatoma bên trong, khiến nó phá hủy nhanh vào nội sọ và tai trong.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính: Ở Ý 1, câu hỏi bị khuyết phương án D hoặc câu chữ chưa đầy đủ giữa các phương án (A. Mổ cấp cứu, B. Điều trị nội khoa hết mủ rồi mới mổ, C. Điều trị nội khoa tích cực, D. Phẫu thuật càng sớm càng tốt). Với bệnh nhân chảy mủ tai thối khẳn nhiều năm + nghe kém (Viêm tai giữa mạn tính nguy hiểm / có cholesteatoma) nhưng chưa có biến chứng nội sọ/ngoại sọ cấp tính: nguyên tắc của Bộ môn TMH ĐHYHN là **'Phẫu thuật là bắt buộc và nên phẫu thuật sớm (càng sớm càng tốt)'**, KHÔNG chờ điều trị nội khoa cho hết mủ hoàn toàn rồi mới mổ (vì khối cholesteatoma và xương viêm hoại tử không bao giờ hết mủ hẳn bằng thuốc nội khoa đơn thuần). Nếu đề có phương án 'Phẫu thuật sớm / Phẫu thuật càng sớm càng tốt' thì chọn phương án đó; nếu trong 3 phương án A, B, C mà không có 'Phẫu thuật sớm' thì cần lưu ý khác biệt giữa 'Mổ cấp cứu' (chỉ khi có biến chứng) và 'Mổ có kế hoạch sớm'. Ở Ý 2, đáp án chuẩn xác là 2D (A+C: Lấy sạch bệnh tích là mục tiêu số 1 + Phục hồi chức năng nghe).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử chảy mủ tai mùi thối khẳn kéo dài, nội soi tai thấy khối trắng đục như bã đậu ở phía trên / góc sau trên màng căng (hoặc vùng màng chùng - thượng nhĩ).\n- Ý 1: Khối trắng như bã đậu (hoặc vảy trắng óng ánh như xà cừ) ở vùng thượng nhĩ / góc sau trên màng căng chính là hình ảnh đặc trưng của **Cholesteatoma** trong **Viêm tai giữa mạn tính nguy hiểm (1B)**.\n- Ý 2: Do cholesteatoma có đặc tính tiết ra các enzyme tiêu xương (collagenase, acid phosphatase) và gây áp lực ăn mòn liên tục trần thượng nhĩ, ống bán khuyên ngoài, cống Fallope (dây VII) và máng tĩnh mạch bên, nên một khi đã chẩn đoán VTG mạn tính có cholesteatoma thì hướng xử trí bắt buộc là **Phẫu thuật càng sớm càng tốt (2A)** để lấy bỏ triệt để khối cholesteatoma.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án C (Màng nhĩ dày, đục - Sai): Màng nhĩ dày đục, vôi hóa gặp trong xơ nhĩ hoặc VTG thanh dịch mạn tính, không có chảy mủ thối.\n- Ý 1 - Phương án D (Tổn thương ống tai ngoài... - Sai): Viêm ống tai ngoài ác tính hoặc cholesteatoma ống tai ngoài chủ yếu hủy thành dưới/sau ống tai xương, trong khi bệnh cảnh chảy mủ thối kinh diễn + khối bã đậu phía trên màng căng là cholesteatoma tai giữa.\n- Ý 2 - Phương án B, C, D (Sai): Điều trị nội khoa đơn thuần hoặc chờ điều trị nội khoa khô tai mới mổ đều không giải quyết được cholesteatoma và làm chậm trễ thời gian vàng phòng ngừa biến chứng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi gốc chuẩn xác theo đề thi K117 đợt 1. Ở Ý 1, hình ảnh khối trắng đục như bã đậu/vảy hành ở góc sau trên màng căng hoặc màng chùng trên nền chảy mủ thối là hình ảnh Cholesteatoma (1B). Ở Ý 2, hướng xử trí chuẩn đối với VTG mạn nguy hiểm có cholesteatoma là Phẫu thuật càng sớm càng tốt (2A).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích chi tiết hình ảnh nội soi `S3_12_6_TMH_row40_col4_idx1.png` và bệnh cảnh lâm sàng (BN nữ 27 tuổi, nghe kém, ù tai > 3 tháng):\n1. **Định hướng bên tai và đọc tổn thương (Ý 1)**:\n- Dựa vào mốc giải phẫu bất biến trên nội soi màng nhĩ: Mấu ngắn xương búa nằm ở phía trên - trước, **cán xương búa luôn chạy chếch từ trên - trước xuống dưới - sau** tới rốn nhĩ, và **nón sáng (cone of light) luôn hướng từ rốn nhĩ ra phía trước - dưới**. Trên hình ảnh này, cán xương búa chạy từ góc 11h xuống trung tâm, phần màng căng phía bên phải ảnh (góc 1h-5h) bị vôi hóa trắng (myringosclerosis) chính là **1/2 trước**, còn phía bên trái ảnh (góc 7h-11h) là **1/2 sau**. Vì phía trước nằm bên phải của người quan sát nên đây khẳng định chắc chắn là **Màng nhĩ TAI PHẢI**.\n- Tổn thương: Có một lỗ thủng lớn chiếm gần trọn **1/2 sau của phần màng căng tai phải**, bờ lỗ thủng gọn, nhẵn, còn vành màng nhĩ ở ngoại vi (**không sát xương**), đáy hòm nhĩ khô sạch, niêm mạc ụ nhô hồng nhạt. Qua lỗ thủng ở góc sau trên nhìn thấy lộ rõ **ngành xuống xương đe, khớp đe - bàn đạp (incudostapedial joint), chỏm xương bàn đạp và gân cơ bàn đạp**, phía dưới là hố cửa sổ tròn. Vì vậy mô tả chính xác nhất là **C. Thủng màng nhĩ phần căng, để lộ xương con**.\n2. **Kế hoạch điều trị và quản lý (Ý 2)**:\n- Đây là di chứng thủng màng nhĩ / VTG mạn tính không nguy hiểm giai đoạn tai khô ổn định. Kế hoạch quản lý bao gồm: **Phẫu thuật vá nhĩ (C)** là phương pháp điều trị căn bản để đóng kín lỗ thủng và phục hồi sức nghe dẫn truyền; **Tái khám định kỳ và giữ khô tai (A)** để ngăn ngừa bội nhiễm tái phát gây biến chứng; và có thể sử dụng **Máy trợ thính (B)** nếu bệnh nhân chưa/không có điều kiện phẫu thuật hoặc sau mổ thính lực chưa phục hồi hoàn toàn. Do đó chọn **D. Tất cả đều đúng**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Thủng màng nhĩ phần chùng / Thủng sát xương - Sai): Lỗ thủng nằm ở phần màng căng (1/2 sau), vùng màng chùng phía trên mấu ngắn xương búa còn nguyên vẹn, và bờ lỗ thủng cách rõ khung xương ống tai.\n- Ý 1 - Phương án B Đợt 2 (Thủng phần căng 1/2 trước, sát xương - Sai): Lỗ thủng nằm ở 1/2 sau (vì lộ khớp đe - bàn đạp và cửa sổ tròn vốn nằm ở khu sau của hòm nhĩ; 1/2 trước chỉ có lỗ vòi nhĩ), đồng thời không sát xương.\n- Ý 1 - Phương án B Đợt 3 (Thủng màng nhĩ tai bên trái - Sai): Như đã chứng minh qua hướng cán xương búa và vị trí khớp đe - bàn đạp ở phía sau (bên trái ảnh), đây là màng nhĩ **tai phải**. Phương án này chỉ đúng nếu ảnh bị lật ngược gương (mirror) sang bên đối diện.\n- Ý 1 - Phương án D (Thủng màng nhĩ bờ nham nhở - Sai): Bờ lỗ thủng trên ảnh rất tròn đều, gọn nhẵn và viền xơ trắng nhẹ.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 20 tuổi, tiền sử chảy mủ tai 15 năm, ù tai, nghe kém, điều trị nội khoa nhiều đợt không khỏi, đợt này chảy mủ tai vàng xanh (bệnh cảnh VTG mạn tính nguy hiểm / viêm tai xương chũm mạn tính).\n- Ý 1 (Chỉ định không cần thiết): Hiện nay, **CLVT (CT scan) xương thái dương lớp mỏng (A)** là tiêu chuẩn vàng để đánh giá chi tiết hệ thống thông bào xương chũm, thượng nhĩ, chuỗi xương con, tường dây VII, trần thượng nhĩ và ống bán khuyên. Khi đã có CLVT xương thái dương thì **Chụp X-quang tư thế Schuller (1B)** là hoàn toàn không cần thiết (trên thực hành lâm sàng hiện đại tại ĐHYHN, phim Schuller không còn được chỉ định cho VTG mạn vì hình ảnh chồng lấp 2 chiều, không đánh giá được cấu trúc vi phẫu hòm nhĩ - thượng nhĩ). Quệt mủ làm kháng sinh đồ (C) và soi tươi tìm vi nấm (D) đều cần thiết ở bệnh nhân chảy mủ tai điều trị nội khoa nhiều đợt.\n- Ý 2 (Hướng điều trị): Do đây là VTG mạn tính nguy hiểm kéo dài 15 năm đã thất bại với nhiều đợt điều trị nội khoa, hướng điều trị đúng là **Phẫu thuật sớm (2D)** (phẫu thuật tai xương chũm lấy bệnh tích và tạo hình tai giữa) kết hợp kháng sinh theo kháng sinh đồ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (CLVT xương thái dương - Rất cần thiết nên không chọn): Bắt buộc phải chụp trước mọi ca phẫu thuật VTG mạn nguy hiểm để lập bản đồ phẫu thuật và phát hiện biến chứng.\n- Ý 1 - Phương án C, D (Kháng sinh đồ, soi nấm - Cần thiết nên không chọn): Bệnh nhân chảy mủ xanh kéo dài dùng kháng sinh nhiều đợt rất dễ nhiễm Pseudomonas aeruginosa đa kháng hoặc bội nhiễm nấm ống tai - tai giữa.\n- Ý 2 - Phương án A (Phẫu thuật vá nhĩ đơn thuần... - Sai): VTG mạn nguy hiểm không được chỉ vá nhĩ đơn thuần mà phải mở thượng nhĩ - sào bào - xương chũm lấy sạch bệnh tích.\n- Ý 2 - Phương án B, C (Chỉ điều trị nội khoa hoặc chờ ổn định hẳn mới mổ - Sai): Bệnh nhân đã điều trị nội khoa 15 năm nhiều đợt không khỏi, cần phẫu thuật sớm giải quyết căn nguyên xương viêm/cholesteatoma.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 4):\nCâu hỏi lâm sàng 2 ý đầy đủ, rõ ràng. Đáp án giữ nguyên: 1B, 2D.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích diễn biến sinh bệnh học của Viêm mũi xoang cấp theo thời gian (EPOS & Giáo trình TMH ĐHYHN):\n1. **Giai đoạn ngày thứ 5 (Ý 1)**: Bệnh nhân mới diễn biến 5 ngày với triệu chứng chảy dịch mũi **trong**, ngạt mũi và xét nghiệm Cúm A (+). Theo tiêu chuẩn chẩn đoán, viêm mũi xoang cấp kéo dài dưới 10 ngày với dịch mũi trong và chưa có dấu hiệu nặng lên kép được chẩn đoán là **Viêm mũi xoang cấp do virus (Cảm cúm / Common cold)** (Đề 1 là phương án A, Đề 2 là phương án B). Giai đoạn này tuyệt đối chưa chẩn đoán bội nhiễm vi khuẩn.\n2. **Giai đoạn ngày thứ 9 (Ý 2 - sau 4 ngày điều trị)**: Bệnh nhân xuất hiện hiện tượng **nặng lên sau 5 ngày ('Double sickening')** với các tiêu chuẩn điển hình của **Viêm mũi xoang cấp nhiễm khuẩn (ABRS - bội nhiễm vi khuẩn)**: dịch mũi chuyển sang **mủ đặc vàng xanh** và **sốt cao 40°C**. Do đó, phác đồ điều trị ở thời điểm hiện tại bắt buộc phải bổ sung **Kháng sinh toàn thân phối hợp với rửa mũi và điều trị tại chỗ (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án 'Viêm mũi xoang cấp do virus + bội nhiễm' (B ở Đề 1 / A ở Đề 2 - Sai ở thời điểm ngày thứ 5): Ở ngày thứ 5 dịch mũi vẫn còn trong và chưa sốt cao trở lại nên chưa có bội nhiễm vi khuẩn.\n- Ý 1 - Phương án 'Viêm mũi dị ứng' (Sai): Không có tiền sử dị ứng, không hắt hơi ngứa mũi thành tràng và đã có xét nghiệm Cúm A (+).\n- Ý 2 - Phương án B (Chỉ dùng kháng sinh đơn thuần mà không rửa mũi - Chưa đủ): Trong viêm mũi xoang cấp mủ, rửa mũi làm sạch dịch mủ để dẫn lưu thông khí xoang là nguyên tắc bắt buộc đi kèm kháng sinh.\n- Ý 2 - Phương án C (Chỉ dùng co mạch + rửa mũi - Sai ở giai đoạn đã bội nhiễm): Khi đã có sốt 40°C và chảy mủ vàng xanh ở ngày thứ 9 thì không thể thiếu kháng sinh.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nHIỆU ĐÍNH SỰ KHÁC BIỆT GIỮA 2 ĐỢT REVIEW: Ở Ý 1, bệnh nhân nữ 8 tuổi mới bị chảy dịch mũi **trong** 5 ngày kèm ngạt mũi, xét nghiệm virus cúm A (+), chưa có chảy mũi mủ và chưa quá 10 ngày -> Tại thời điểm ngày thứ 5, đây hoàn toàn là **Viêm mũi xoang cấp do virus** (chưa có bội nhiễm vi khuẩn!). Trong Đề 1, `raw_answer` ghi '1A' (Viêm mũi xoang cấp do virus) là ĐÚNG, còn trong Đề 2 phương án 'Viêm mũi cấp do virus' được đảo xuống vị trí B nên đáp án Đề 2 là '1B' (cùng bản chất là **do virus đơn thuần**, chưa bội nhiễm!). Ở Ý 2, sau 4 ngày điều trị tiếp (tức ngày thứ 9 của bệnh), trẻ xuất hiện **chảy mũi mủ vàng xanh, sốt cao 40°C** (hiện tượng nặng lên kép 'double sickening' sau ngày thứ 5 -> đã chuyển sang **Viêm mũi xoang cấp bội nhiễm vi khuẩn**) -> Lúc này bắt buộc phải chỉ định **Kháng sinh toàn thân + Rửa mũi/điều trị tại chỗ (2A)**.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ 32 tuổi, mới khởi phát 2 ngày nay với triệu chứng chảy dịch mũi trong, ngạt mũi và có yếu tố dịch tễ tiếp xúc gần với con gái mắc Cúm A (+) cách 5 ngày.\n- Ý 1: Với thời gian bệnh mới 2 ngày (< 10 ngày), dịch mũi trong và yếu tố dịch tễ cúm A rõ ràng, chẩn đoán xác định là **Viêm mũi xoang cấp do virus (1A)**.\n- Ý 2: Trong điều trị Viêm mũi xoang cấp do virus, phác đồ chuẩn chỉ bao gồm điều trị triệu chứng và tại chỗ: rửa mũi bằng nước muối sinh lý (C), thuốc co mạch ngắn ngày giảm ngạt mũi (B), thuốc hạ sốt giảm đau (Paracetamol) và nghỉ ngơi. **Kháng sinh (2A)** hoàn toàn KHÔNG có tác dụng trên virus cúm và không giúp dự phòng bội nhiễm vi khuẩn, do đó là chỉ định SAI (cần chọn ở câu hỏi TRỪ).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (VMX cấp do vi khuẩn - Sai): Chỉ chẩn đoán khi triệu chứng kéo dài > 10 ngày không giảm, hoặc nặng lên sau 5 ngày (double sickening) kèm ít nhất 3/5 tiêu chuẩn (mủ đặc đổi màu ưu thế 1 bên, đau mặt dữ dội, sốt > 38°C, CRP/máu lắng tăng).\n- Ý 1 - Phương án C (VMX sau virus - Sai): Viêm mũi xoang cấp sau virus (Post-viral ARS) chỉ chẩn đoán khi triệu chứng tăng lên sau 5 ngày hoặc kéo dài > 10 ngày (nhưng < 12 tuần) mà chưa đủ tiêu chuẩn nhiễm khuẩn nặng.\n- Ý 2 - Phương án A (Sai - là đáp án cần chọn): Kháng sinh chỉ đúng khi đã chuyển sang **Viêm mũi xoang cấp nhiễm khuẩn (do vi khuẩn)**.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nCâu hỏi lâm sàng 2 ý rất rõ ràng, củng cố nguyên tắc không lạm dụng kháng sinh trong viêm mũi xoang cấp do virus. Đáp án giữ nguyên: 1A, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 3x tuổi, chảy mũi mủ vàng đục, nghẹt mũi 3 ngày kèm sốt 38,5°C, chưa có dấu hiệu biến chứng ổ mắt hay nội sọ (Viêm mũi xoang cấp mủ mức độ nhẹ - trung bình).\n- Ý 1: Ở bệnh nhân viêm mũi xoang cấp nhiễm khuẩn chưa có biến chứng, điều trị ngoại trú bao gồm: kháng sinh toàn thân **đường uống** (A - như Amoxicillin-clavulanate), rửa mũi bằng nước muối sinh lý (C) và thuốc nhỏ/xịt co mạch tại chỗ ngắn ngày (D). **Kháng sinh đường tĩnh mạch (1B)** là không cần thiết ở thời điểm hiện tại.\n- Ý 2: Khi tư vấn sử dụng thuốc tại chỗ cho bệnh nhân viêm mũi xoang, nguyên tắc quan trọng nhất là **Rửa mũi bằng nước muối sinh lý nhiều lần hàng ngày (2A)** (đặc biệt là phải rửa sạch dịch mủ trong hốc mũi TRƯỚC mỗi lần xịt/nhỏ thuốc co mạch và corticoid tại chỗ để thuốc tiếp xúc trực tiếp được với niêm mạc khe giữa).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Sai - là đáp án cần chọn): Kháng sinh đường tĩnh mạch chỉ được chỉ định khi bệnh nhân bị **Viêm mũi xoang cấp nặng có biến chứng (biến chứng ổ mắt, biến chứng nội sọ)**, nhiễm trùng toàn thân nặng hoặc không uống được.\n- Ý 2 - Phương án B (Thuốc co mạch dùng kéo dài - Sai nghiêm trọng): Thuốc co mạch tại chỗ (như Xylometazoline, Oxymetazoline) chỉ được dùng tối đa **5 - 7 ngày**; dùng kéo dài sẽ gây hiện tượng quen thuốc, giãn mạch phản hồi và gây **Viêm mũi do thuốc (Rhinitis medicamentosa)** làm ngạt mũi mạn tính không hồi phục.\n- Ý 2 - Phương án C (Pha kháng sinh vào dung dịch rửa mũi - Sai): Kháng sinh không được khuyến cáo pha tự phát vào chai nước muối rửa mũi vì không đạt nồng độ diệt khuẩn trong xoang, làm đơ hệ thống lông chuyển và gây kháng thuốc.\n- Ý 2 - Phương án D (Rửa mũi thì hít mũi vào - Sai): Khi bơm rửa mũi phải há miệng thở ra hoặc kêu 'Kê/A...' để màn hầu nâng lên đóng kín vòm mũi họng; nếu hít mạnh vào khi đang bơm nước sẽ làm nước và mủ sặc vào khí - phế quản hoặc trào qua vòi nhĩ lên tai giữa gây viêm tai giữa cấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi lâm sàng 2 ý đầy đủ, rõ ràng. Đáp án giữ nguyên: 1B, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ vào viện vì đau vùng trán, chảy mũi, ngạt mũi, nội soi thấy chảy mủ ở khe mũi giữa diễn biến 5 ngày nay; cách đây 3 tháng có 1 đợt tương tự đã khỏi hoàn toàn sau 1 tuần.\n- Ý 1: Do bệnh nhân đã có **chảy mủ thực sự ở khe mũi giữa trên nội soi kèm đau nhức vùng trán**, đây là đợt **Viêm mũi xoang cấp nhiễm khuẩn (1B)**. Tương tự câu 64, vì trong năm qua bệnh nhân mới chỉ bị đợt trước cách 3 tháng và đợt này (tổng 2 đợt/năm < 4 đợt/năm) nên chưa đủ tiêu chuẩn của 'Viêm mũi xoang cấp tái diễn' (A); đồng thời đề bài không nêu tổn thương chỉ khu trú bên phải nên C sai.\n- Ý 2: Khi nội soi thấy **chảy mủ ở khe mũi giữa**, do khe mũi giữa là nơi đổ chung của toàn bộ **nhóm xoang trước** nên phải nghĩ tới tổn thương của **Cả 3 xoang: Xoang trán, Xoang hàm trên và Xoang sàng trước (2D)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (VMX cấp tái diễn - Sai): Chỉ đúng khi có **>= 4 đợt/năm**.\n- Ý 2 - Phương án A, B, C (Chỉ chọn 1 xoang đơn lẻ - Chưa đầy đủ): Cả xoang trán, xoang hàm và xoang sàng trước đều đổ vào khe mũi giữa qua phức hợp lỗ ngách và thường viêm phối hợp (viêm đa xoang nhóm trước).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi lâm sàng 2 ý rất rõ ràng. Đáp án giữ nguyên: 1B, 2D.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng dựa theo Phân độ biến chứng ổ mắt do xoang của Chandler (1970):\n- Độ I (**Viêm tấy phần mềm trước vách - Preseptal cellulitis**): Phù nề, sưng đỏ mi mắt, cương tụ kết mạc nhưng tổn thương nằm hoàn toàn phía trước vách ổ mắt (orbital septum); **không lồi mắt, vận nhãn bình thường và thị lực hoàn toàn bình thường**.\n- Độ II (Viêm tổ chức hốc mắt - Orbital cellulitis): Phù nề lan vào sau vách ổ mắt gây lồi mắt nhẹ, bắt đầu hạn chế vận nhãn.\n- Độ III (Áp xe dưới cốt mạc - Subperiosteal abscess): Mủ tụ giữa xương giấy và cốt mạc đẩy nhãn cầu lệch ra ngoài - xuống dưới, hạn chế vận nhãn rõ, thị lực bắt đầu giảm.\n- Độ IV (**Áp xe ổ mắt - Orbital abscess**): Mủ tụ trong mô mỡ hốc mắt gây lồi mắt nặng, liệt vận nhãn hoàn toàn (ophthalmoplegia) và giảm thị lực nặng/mù lòa.\n- Độ V (Viêm tắc tĩnh mạch xoang hang): Biến chứng lan sang cả 2 mắt kèm liệt các dây TK vận nhãn III, IV, VI và hội chứng nhiễm trùng huyết.\n=> Ở bệnh nhân này, **vận nhãn 2 bên bình thường và thị lực 2 bên bình thường** nên chỉ ở mức Độ I (Viêm tấy phần mềm mi mắt trước vách / phản ứng viêm kết mạc - bờ mi), hoàn toàn KHÔNG phải là **Áp xe ổ mắt (1C là câu sai cần chọn)**.\n- Về cận lâm sàng (Ý 2): Chụp X-quang thường quy Blondeau, Hirtz (C, D) không đánh giá được phần mềm hốc mắt và xoang sàng. Phải chỉ định **Chụp CLVT (CT scan) mũi xoang - hốc mắt** (có tiêm thuốc cản quang 2A là tối ưu nhất để khảo sát mô mềm ổ mắt và loại trừ ổ áp xe dưới cốt mạc, hoặc CLVT không tiêm thuốc 2B để đánh giá cấu trúc xương giấy và các xoang).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, D (Đều có thể gặp ở bệnh nhân này vì tổn thương mới khu trú ở mi mắt và kết mạc phía trước vách ổ mắt).\n- Ý 1 - Phương án C (Sai - là đáp án cần chọn): Áp xe mắt chỉ đúng khi bệnh nhân có tam chứng: **Lồi mắt + Hạn chế/liệt vận nhãn + Giảm thị lực**.\n- Ý 2 - Phương án C, D (X-quang Hirtz, Blondeau - Sai): X-quang quy ước đã lỗi thời, không thể đánh giá được các cấu trúc trong ổ mắt và sự phá hủy xương giấy.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính ở Ý 2: Bệnh nhân viêm mũi xoang trán cấp có sưng mí mắt, kết mạc sung huyết, chảy nước mắt nhưng **vận nhãn và thị lực 2 bên hoàn toàn bình thường**. Ở Ý 1, chẩn đoán loại trừ ('Chẩn đoán là, TRỪ') chắc chắn là **1C (Viêm mũi xoang biến chứng áp xe ổ mắt)** vì nếu đã áp xe ổ mắt (Chandler độ IV) thì bắt buộc phải có lồi mắt, liệt vận nhãn và giảm thị lực. Ở Ý 2, khi đứng trước một bệnh nhân viêm xoang cấp có triệu chứng sưng nề vùng mi mắt cần đánh giá biến chứng mắt do xoang, cận lâm sàng hình ảnh đầu tay là **Chụp CLVT (CT scan) mũi xoang - hốc mắt**. Lưu ý: nếu chỉ đánh giá xương mũi xoang thông thường thì dùng CLVT không tiêm thuốc (2B), nhưng khi đánh giá **biến chứng phần mềm hốc mắt / phân biệt viêm tấy trước vách với áp xe dưới cốt mạc / áp xe ổ mắt** thì chỉ định chuẩn là **CLVT mũi xoang - ổ mắt có tiêm thuốc cản quang (2A)** (hoặc MRI nếu nghi biến chứng nội sọ/xoang hang). Chúng tôi ghi rõ cả 2B và 2A theo từng góc độ câu hỏi của Bộ môn.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân có tiền sử nhổ răng 25 (răng hàm nhỏ thứ hai hàm trên bên trái - chân răng nằm sát sàn xoang hàm trái), sau đó xuất hiện chảy mũi mủ và đau, sưng mắt.\n- Ý 1 (Thăm khám đầu tay): Khi bệnh nhân vào viện vì sưng đau mắt kèm bệnh sử chảy mũi mủ trước đó, bước thăm khám lâm sàng đầu tay bắt buộc của bác sĩ Tai Mũi Họng là **Nội soi Tai Mũi Họng (1D)** để kiểm tra ngay khe mũi giữa (xác định có mủ thối từ xoang hàm/xoang sàng chảy ra khe giữa hay không và đánh giá tình trạng lỗ thông xoang) trước khi chỉ định chụp CLVT và hội chẩn chuyên khoa.\n- Ý 2 (Hướng xử trí): Hiện tại mắt bệnh nhân còn sưng nhưng **không nhìn mờ, không giảm thị lực** (tương ứng biến chứng ổ mắt giai đoạn sớm Chandler độ I - II, chưa có áp xe ổ mắt đe dọa mù lòa tức thì). Theo phác đồ của Bộ môn TMH - ĐHYHN, hướng xử trí chuẩn là **Điều trị nội khoa tích cực (kháng sinh phổ rộng đường tĩnh mạch phối hợp kháng kỵ khí do nguyên nhân răng + corticoid giảm phù nề + đặt thuốc co mạch dẫn lưu mũi xoang), theo dõi sát thị lực và vận nhãn mỗi 24-48 giờ; nếu không cải thiện hoặc tiến triển xấu đi thì phẫu thuật cấp cứu trì hoãn (2B)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B (Chuyển khoa RHM / Mắt ngay mà chưa khám nội soi TMH - Sai).\n- Ý 1 - Phương án C (Chụp CLVT - Là cận lâm sàng hình ảnh làm ngay SAU bước khám lâm sàng Nội soi TMH).\n- Ý 2 - Phương án A (Mổ cấp cứu ngay lập tức - Chưa cần thiết ngay ở giờ đầu khi thị lực hoàn toàn bình thường và chưa khẳng định ổ áp xe lớn trên CT): Mổ cấp cứu ngay lập tức chỉ bắt buộc khi bệnh nhân **đã có giảm thị lực, liệt vận nhãn hoặc trên CLVT có ổ áp xe dưới cốt mạc lớn / áp xe ổ mắt (Chandler độ III, IV)**.\n- Ý 2 - Phương án C (Cho thuốc về ngoại trú - Sai nghiêm trọng): Viêm mũi xoang đã có biến chứng sưng mắt bắt buộc phải nhập viện điều trị nội trú bằng kháng sinh tĩnh mạch và theo dõi thị lực sát sao.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K118 - PH):\nCâu hỏi lâm sàng 2 ý rất thực tế về biến chứng mắt của viêm xoang hàm cấp do răng (sau nhổ răng 25). Đáp án giữ nguyên: 1D, 2B.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi `S3_12_6_TMH_row75_col4_idx2.png` và bệnh cảnh lâm sàng:\n- Ý 1: Trên ảnh nội soi hốc mũi, vách ngăn mũi nằm ở phía bên trái màn hình, cuốn mũi nằm ở phía bên phải màn hình -> theo quy ước định hướng nội soi mũi, đây là **hốc mũi bên PHẢI**. Giữa cuốn mũi giữa và cuốn mũi dưới (tức vùng **khe mũi giữa bên phải**) có một khối tròn nhẵn bóng, mọng nước điển hình của **Polyp khe mũi giữa bên phải (1D)**.\n- Ý 2: Bệnh nhân có triệu chứng ngạt mũi tăng dần từ từ kèm polyp khe mũi giữa -> chẩn đoán là **Viêm mũi xoang mạn tính có polyp**. Đồng thời ở tai có chảy mủ, thủng màng nhĩ vị trí trung tâm phần màng căng, bờ không sát xương, niêm mạc hòm nhĩ sưng nề -> chẩn đoán là **Viêm tai giữa mạn tính mủ nhầy (VTG mạn không nguy hiểm)** thứ phát sau bệnh lý mũi xoang mạn tính gây tắc vòi nhĩ. Do đó chẩn đoán đầy đủ là **2A**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B (Bên trái - Sai về định hướng bên trên ảnh nội soi): Hốc mũi trái sẽ có vách ngăn nằm ở bên phải bức ảnh.\n- Ý 1 - Phương án C (Khe mũi trên bên phải - Sai): Khối polyp này nằm ngay dưới cuốn mũi giữa và trên cuốn mũi dưới, tức là ở khe mũi giữa (nơi xuất phát phổ biến nhất của polyp mũi từ sàng trước/phức hợp lỗ ngách).\n- Ý 2 - Phương án B (Viêm mũi xoang cấp - Sai): Polyp mũi là tổn thương thoái hóa mọng nước của niêm mạc mũi xoang qua quá trình viêm mạn tính kéo dài (> 12 tuần, ngạt mũi tăng dần từ từ), không phải viêm mũi xoang cấp.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi tích hợp hình ảnh nội soi mũi thực tế (`S3_12_6_TMH_row75_col4_idx2.png`). Quan sát ảnh nội soi: Vách ngăn mũi nằm ở bên trái bức ảnh, thành ngoài hốc mũi (cuốn mũi giữa và cuốn mũi dưới) nằm ở bên phải bức ảnh -> Đây là **hốc mũi bên PHẢI**. Tại vùng **khe mũi giữa bên phải** có khối polyp nhẵn bóng, mọng nước, màu trắng xám/hồng nhạt. Kết hợp với bệnh cảnh chảy mủ tai mạn tính có lỗ thủng trung tâm màng căng không sát xương (VTG mạn tính mủ nhầy). Đáp án 1D và 2A hoàn toàn chính xác.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n1. **Phân độ Polyp mũi (Ý 1)** theo tiêu chuẩn của Bộ môn Tai Mũi Họng - Đại học Y Hà Nội (chia làm 4 độ dựa trên nội soi mũi):\n- **Độ I**: Polyp nhỏ còn khu trú hoàn toàn trong khe mũi giữa (phức hợp lỗ ngách), chưa vượt quá bờ tự do của cuốn mũi giữa.\n- **Độ II**: Polyp đã vượt ra khỏi khe mũi giữa xuống dưới bờ tự do cuốn mũi giữa nhưng chưa vượt quá bờ trên (lưng) của cuốn mũi dưới.\n- **Độ III**: Polyp phát triển lớn vượt qua lưng cuốn mũi dưới xuống gần sàn mũi, gây bít tắc phần lớn hốc mũi.\n- **Độ IV**: Polyp khổng lồ **che lấp hoàn toàn hốc mũi** (từ trần xuống chạm sàn mũi, có thể lấp kín ra tận cửa mũi trước hoặc cửa mũi sau). Do đó bệnh nhân này có **Polyp mũi độ IV (1D)**.\n2. **Hướng điều trị (Ý 2)**: Với polyp mũi độ III - IV gây ngạt mũi hoàn toàn kéo dài 2 năm, điều trị nội khoa bằng corticoid đơn thuần không thể làm tiêu hết khối polyp khổng lồ mà bắt buộc phải can thiệp ngoại khoa: **Phẫu thuật nội soi mũi xoang (FESS) để cắt bỏ sạch polyp và mở thông các xoang cạnh mũi (2A/2B)**, kết hợp điều trị corticoid xịt mũi tại chỗ trước và sau phẫu thuật để chống tái phát.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C (Độ I, Độ II, Độ III - Sai): Vì đề bài nêu rõ polyp đã 'che lấp toàn bộ hốc mũi', đây là tiêu chuẩn định nghĩa của Polyp độ IV.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 3):\nHiệu đính ở Ý 2: Câu hỏi mô tả bệnh nhân ngạt mũi, chảy mũi 2 năm, khám thấy khối polyp bóng hồng nhẵn **che lấp toàn bộ hốc mũi**. Ở Ý 1, phân độ polyp chắc chắn là **1D (Độ IV)**. Ở Ý 2, giữa hai phương án 'A. Phẫu thuật nội soi mũi xoang' và 'B. Phẫu thuật cắt polyp': trong thực hành và Giáo trình TMH ĐHYHN hiện đại, cắt polyp mũi hiện nay được thực hiện bằng **Phẫu thuật nội soi mũi xoang (FESS - vừa cắt bỏ sạch bệnh tích polyp bằng máy cắt hút Microdebrider vừa mở rộng các lỗ thông xoang sàng - hàm - trán để giải quyết căn nguyên và hạn chế tái phát)** chứ không chỉ cắt polyp đơn thuần bằng thòng lọng như cổ điển. Tuy nhiên trong một số câu hỏi trắc nghiệm phân biệt theo từng bước xử trí đối với polyp độ IV che kín hốc mũi thì có đáp án ghi 'Phẫu thuật cắt polyp' hoặc 'Phẫu thuật nội soi mũi xoang'. Chúng tôi ghi nhận rõ cả 2A (chuẩn toàn diện của FESS) và 2B (theo key học sinh ghi) để hoàn toàn tường minh.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nữ 4x tuổi, ngạt mũi và chảy mũi nhầy đục liên tục 1 năm nay (> 12 tuần). Nội soi mũi thấy khối bóng, hồng, nhẵn ở hốc mũi phải, vách ngăn mũi vẹo sang trái che khuất khe mũi giữa trái.\n- Ý 1: Khối có đặc điểm đại thể 'bóng, hồng nhạt, nhẵn, mọng nước' trên nền chảy mũi nhầy đục và ngạt mũi liên tục 1 năm là hình ảnh điển hình của **Polyp mũi phải** trong bệnh cảnh **Viêm mũi xoang mạn tính có polyp (1A)** (kèm dị hình vẹo vách ngăn mũi sang trái).\n- Ý 2: Để đánh giá toàn diện mức độ tổn thương các xoang cạnh mũi 2 bên (đặc biệt là bên trái đang bị vách ngăn vẹo che khuất không đưa ống nội soi vào khe giữa được) và lập kế hoạch phẫu thuật nội soi mũi xoang - chỉnh hình vách ngăn, cận lâm sàng cần làm ngay và có giá trị nhất là **Chụp cắt lớp vi tính (CLVT) mũi xoang (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (U mạch mũi phải - Sai): U mạch máu (Hemangioma) có màu đỏ sẫm hoặc tím đỏ, chạm vào rất dễ chảy máu tươi ồ ạt, không có màu trắng hồng nhẵn bóng mọng nước như polyp.\n- Ý 1 - Phương án C (U vòm mũi họng - Sai): Khối u nằm ở hốc mũi phải chứ không phải ở vòm mũi họng.\n- Ý 2 - Phương án B (Cấy mủ làm kháng sinh đồ - Sai): Bệnh nhân chảy dịch nhầy đục mạn tính (không phải đợt cấp mủ bội nhiễm nặng).\n- Ý 2 - Phương án C (X-quang Blondeau, Hirtz - Sai): Không đánh giá được chi tiết phức hợp lỗ ngách, mê đạo sàng và dị hình vách ngăn.\n- Ý 2 - Phương án D (Sinh thiết khối vùng mũi phải ngay - Chưa cần thiết ngay trước khi chụp CLVT): Với polyp mũi điển hình vẫn nên chụp CLVT mũi xoang trước để đánh giá toàn bộ hệ thống xoang và loại trừ thoát vị màng não - não (meningoencephalocele) qua trần sàng trước khi bấm/cắt.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi lâm sàng 2 ý đầy đủ, rõ ràng. Đáp án giữ nguyên: 1A, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích hình ảnh nội soi thanh quản `S3_12_6_TMH_row91_col4_idx3.png`:\n- Trên ảnh nội soi gồm 2 thì (thì thở vào bên trái và thì phát âm bên phải): Niêm mạc hai dây thanh xung huyết đỏ, dày và phù nề dọc bờ tự do; tuy nhiên cả hai dây thanh vẫn di động mở rộng tối đa khi hít vào và **khép kín hoàn toàn ở đường giữa khi phát âm**, hai sụn phễu và nếp phễu - thanh thiệt hoàn toàn bình thường.\n- **Ý 1**: Do hai dây thanh và sụn phễu vẫn khép kín hoàn toàn được thanh môn nên phản xạ đóng thanh quản khi nuốt hoàn toàn bình thường, bệnh nhân **KHÔNG bị nuốt sặc (1B là đáp án cần chọn cho câu hỏi TRỪ)**. Các triệu chứng của tổn thương dây thanh bao gồm khàn tiếng, ho khan kích thích (A) và có thể cảm giác hụt hơi/khó thở nhẹ nếu phù nề nhiều (C).\n- **Ý 2**: Giữa hai lựa chọn 'A. Sinh thiết dây thanh' và 'B. Chụp cắt lớp vi tính hạ họng': đối với tổn thương khu trú ở lớp niêm mạc dây thanh (dây thanh vẫn di động bình thường, chưa xâm lấn sâu và không phải u vùng hạ họng), chụp CLVT hạ họng (B) hoàn toàn không có giá trị phát hiện tổn thương niêm mạc mỏng của dây thanh; để chẩn đoán xác định bản chất mô bệnh học (phân biệt viêm thanh quản mạn tính quá sản, lao thanh quản thể viêm đỏ dây thanh hay ung thư biểu mô tại chỗ Tis/T1), phương pháp chuẩn xác là **Sinh thiết dây thanh qua nội soi/vi phẫu thanh quản (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (Nuốt sặc - Sai nên là đáp án cần chọn): Nuốt sặc chỉ xảy ra khi có **liệt dây thần kinh quặt ngược (dây thanh cố định ở tư thế mở không khép kín được thanh môn)** hoặc tổn thương phá hủy nắp thanh thiệt, sụn phễu, liệt dây IX, X.\n- Ý 2 - Phương án B (Chụp CLVT hạ họng - Sai): Tổn thương nằm ở tầng thanh môn (dây thanh) chứ không phải hạ họng, và ở giai đoạn tổn thương bề mặt niêm mạc dây thanh còn di động bình thường thì CLVT không đánh giá được.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 4):\nHiệu đính câu hỏi gắn với hình ảnh nội soi thanh quản `S3_12_6_TMH_row91_col4_idx3.png`: Quan sát trực tiếp hình ảnh nội soi: hai dây thanh xung huyết đỏ, phù nề dọc theo bờ tự do (hình ảnh trái khi hít vào hai dây thanh mở rộng tốt, hình ảnh phải khi phát âm hai dây thanh khép kín hoàn toàn ở đường giữa, sụn phễu hai bên cân đối). Ở Ý 1 ('Bệnh nhân có đặc điểm gì, TRỪ'): bệnh nhân viêm/tổn thương dây thanh có thể có khàn tiếng, ho kích thích (A), cảm giác vướng/khó thở nhẹ khi phù nề (C), nhưng **KHÔNG có Nuốt sặc (1B)** vì trên ảnh nội soi hai dây thanh di động và khép kín hoàn toàn khi phát âm/nuốt nên cơ chế bảo vệ đường thở hoàn toàn nguyên vẹn. Ở Ý 2, tùy theo ngữ cảnh đề bài: nếu đề bài mô tả bệnh nhân lớn tuổi khàn tiếng kéo dài nghi ngờ loạn sản/K thanh quản sớm (thể đơn dây thanh đỏ/phù nề mạn tính không đáp ứng điều trị nội khoa) thì chỉ định **A. Sinh thiết dây thanh** để chẩn đoán mô bệnh học (loại trừ với B. Chụp CLVT hạ họng vì tổn thương bề mặt niêm mạc dây thanh rất mảnh không nhìn thấy trên CT).",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng:\n- **Ý 1 (Khai thác bệnh sử)**: Đứng trước một bệnh nhân nam > 60 tuổi bị khàn tiếng tăng dần kéo dài 3 tháng, người thầy thuốc cần khai thác toàn diện cả 3 nhóm yếu tố: (1) **Tiền sử hút thuốc lá, thuốc lào (A)** (số bao-năm); (2) **Tiền sử uống rượu bia (B)** - đây là hai yếu tố nguy cơ hàng đầu của ung thư thanh quản ở nam giới lớn tuổi; và (3) **Mức độ hoạt động thanh quản / tần suất sử dụng giọng nói nghề nghiệp (C)** để đánh giá toàn diện các yếu tố tác động lên dây thanh. Vì vậy đáp án là **1D. Cả 3**.\n- **Ý 2 (Đọc tổn thương nội soi thanh quản)**: Đặc điểm điển hình của tổn thương ác tính (Ung thư dây thanh) trên nội soi là khối sùi hoặc loét thâm nhiễm có giả mạc, **ranh giới KHÔNG rõ ràng** với niêm mạc lành xung quanh (khác với polyp, nang hay hạt xơ có ranh giới rất rõ, nhẵn). Về định hướng bên trên ảnh nội soi thanh quản ống cứng (khi sụn phễu ở trên, mép trước ở dưới): phía bên trái của bức ảnh tương ứng với **bên PHẢI của bệnh nhân**. Do đó mô tả chính xác là **Tổn thương không rõ ranh giới dây thanh phải (2A)** (nếu ảnh đặt tổn thương ở phía bên phải bức ảnh thì tương ứng với dây thanh trái - 2B).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C đơn lẻ (Chưa đầy đủ vì cả 3 thông tin đều cần khai thác khi hỏi bệnh một ca khàn tiếng mạn tính).\n- Ý 2 - Phương án C, D (Tổn thương rõ ranh giới - Sai): Tổn thương có ranh giới rõ ràng, bề mặt nhẵn bóng trên dây thanh là đặc điểm của các khối u lành tính / giả u (như polyp dây thanh, nang dây thanh, hạt xơ dây thanh), không phải ung thư thanh quản ở nam 6x tuổi khàn tiếng tăng dần 3 tháng.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính bổ sung đáp án Ý 2 bị để dấu '?' trong file gốc: Câu hỏi mô tả bệnh nhân nam 6x tuổi, khàn tiếng tăng dần 3 tháng nay kèm hình ảnh nội soi tổn thương dây thanh (cùng bộ ảnh nội soi thanh quản của Bộ môn TMH ĐHYHN như câu 96, trong đó tổn thương sùi loét nằm ở dây thanh bên trái màn hình tức là **dây thanh bên PHẢI của bệnh nhân**, ranh giới không rõ). Do đó: Ý 1 chọn **1D (Cả 3)**; Ý 2 chọn **2A (Tổn thương không rõ ranh giới dây thanh phải)**.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam, uống rượu bia và hút thuốc nhiều, **khởi phát bằng triệu chứng nuốt vướng 3 tháng nay**, sau đó xuất hiện khàn tiếng. Nội soi thấy khối sùi ở nắp thanh thiệt (thượng thanh môn), lan xuống toàn bộ dây thanh phải (thanh môn), hạ thanh môn phải và 1/3 dây thanh trái; 2 dây thanh còn di động bình thường. Giải phẫu bệnh đã khẳng định: Ung thư biểu mô tế bào vảy.\n- **Ý 1 (Cận lâm sàng tiếp theo)**: Khi đã có kết quả giải phẫu bệnh là Ung thư biểu mô tế bào vảy thanh quản lan rộng nhiều tầng, bước bắt buộc tiếp theo là chẩn đoán hình ảnh cắt lớp để đánh giá chính xác mức độ xâm lấn sâu của khối u (xâm lấn khoang trước nắp thanh thiệt - pre-epiglottic space, khoang cạnh thanh môn - paraglottic space, sụn thanh quản) và đánh giá hệ thống hạch cổ để phân giai đoạn TNM. Lưu ý bẫy của đề: Phương án A là 'CLVT vùng cổ **KHÔNG tiêm thuốc**' -> hoàn toàn SAI vì chụp CLVT đánh giá ung thư đầu mặt cổ và hạch cổ bắt buộc phải **CÓ tiêm thuốc cản quang tĩnh mạch**! Giữa các phương án còn lại, **D. Chụp cộng hưởng từ (MRI) vùng cổ (có tiêm thuốc đối quang từ)** là phương pháp có độ phân giải mô mềm vượt trội nhất giúp đánh giá chính xác sự xâm lấn khoang trước nắp thanh thiệt, khoang cạnh thanh môn, sụn giáp và hạch cổ.\n- **Ý 2 (Vị trí xuất phát của khối u)**: Trong ung thư thanh quản đã lan rộng cả 3 tầng, để xác định khối u nguyên phát xuất phát từ tầng nào, nguyên tắc kinh điển của Bộ môn TMH - ĐHYHN là dựa vào **triệu chứng khởi phát đầu tiên theo trình tự thời gian** kết hợp vị trí tâm điểm của u. Bệnh nhân này khởi phát đầu tiên bằng **nuốt vướng từ 3 tháng trước** (triệu chứng đặc trưng của tầng thượng thanh môn) và có khối sùi lớn ở nắp thanh thiệt, sau đó u mới lan xuống dây thanh gây khàn tiếng muộn hơn. Do đó khối u xuất phát từ tầng **Thượng thanh môn (2A)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (CLVT vùng cổ không tiêm thuốc - Sai): Không tiêm thuốc cản quang thì không thể phân biệt được ranh giới khối u với mô mềm lành, không đánh giá được hoại tử trung tâm hạch hay liên quan với bó mạch cảnh. Phương án A chỉ đúng nếu sửa thành 'CLVT vùng cổ - thanh quản **CÓ tiêm thuốc cản quang**'.\n- Ý 1 - Phương án B (PET-CT - Sai): PET-CT đắt tiền, không phải chỉ định đầu tay thường quy để đánh giá giải phẫu tại chỗ của thanh quản; chỉ dùng khi nghi ngờ di căn xa, đánh giá tái phát sau hóa xạ trị hoặc tìm u nguyên phát chưa rõ.\n- Ý 1 - Phương án C (Siêu âm cổ... - Chưa đủ): Siêu âm chỉ khảo sát được hạch cổ mà không đánh giá được độ xâm lấn sâu của khối u thanh quản.\n- Ý 2 - Phương án B (Thanh môn - Sai): Nếu u xuất phát từ tầng thanh môn thì triệu chứng đầu tiên từ nhiều tháng trước phải là **khàn tiếng** chứ không phải nuốt vướng.\n- Ý 2 - Phương án C (Hạ thanh môn - Sai): Nếu xuất phát từ hạ thanh môn thì triệu chứng nổi bật là khó thở thanh quản.\n- Ý 2 - Phương án D (Sụn thượng thiệt - Không phải tên phân tầng giải phẫu chuẩn của 3 tầng thanh quản: Thượng thanh môn - Thanh môn - Hạ thanh môn).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - PH):\nCâu hỏi lâm sàng 2 ý rất hay và chặt chẽ về chẩn đoán định khu nguyên phát và chỉ định chẩn đoán hình ảnh đánh giá giai đoạn Ung thư thanh quản. Đáp án giữ nguyên: 1D, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam có bệnh sử **khàn tiếng tăng dần từ vài tháng trước**, nay vào viện trong tình trạng **thở rít thanh quản, tím tái, nhịp thở chậm 15 lần/phút**.\n- **Ý 1 (Chẩn đoán)**: Khởi phát bằng khàn tiếng tăng dần kéo dài hàng tháng dẫn đến khó thở thanh quản là diễn biến tự nhiên kinh điển của **Khối u tầng thanh môn (Ung thư thanh quản) (1A)** phát triển làm bít tắc khe thanh môn.\n- **Ý 2 (Xử trí cấp cứu đầu tiên)**: Hiện tại bệnh nhân đã có thở rít kèm **tím tái và nhịp thở chậm lại (15 l/p)** -> Đây là **Khó thở thanh quản độ III (giai đoạn suy hô hấp nặng, bắt đầu kiệt sức hô hấp, đe dọa ngừng thở tức thì)**. Hành động đầu tiên bắt buộc để cứu sống bệnh nhân là **Mở khí quản cấp cứu (2C)** (tạo đường thở trực tiếp vào khí quản phía dưới khối u).\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án B (U hạ họng - Sai): U hạ họng khởi phát bằng nuốt vướng, nuốt đau, nuốt nghẹn từ nhiều tháng trước rồi mới lan vào thanh quản gây khàn tiếng và khó thở ở giai đoạn cuối.\n- Ý 2 - Phương án A (Tiêm corticoid, thở oxy - Sai với khó thở thanh quản độ III do u bít tắc): Khó thở thanh quản độ III do khối u thực thể choáng chỗ không thể giải quyết bằng corticoid đơn thuần; trì hoãn mở khí quản sẽ làm bệnh nhân tử vong do ngạt thở (Tiêm corticoid, khí dung và thở oxy chỉ áp dụng cho khó thở thanh quản độ I - IIa do phù nề viêm thanh quản cấp).\n- Ý 2 - Phương án B (Đặt nội khí quản cấp cứu - Chống chỉ định trong u thanh quản bít tắc): Khi khối u sùi loét đã lấp kín thanh môn, cố gắng đẩy ống nội khí quản qua khe thanh môn sẽ không nhìn thấy đường vào, làm vỡ khối u gây **chảy máu ồ ạt tràn vào phế quản**, kích thích co thắt thanh quản hoàn toàn gây ngừng tim ngay trên bàn và làm rụng tế bào ung thư cấy vào khí - phế quản.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nCâu hỏi lâm sàng 2 ý đầy đủ, kiểm tra xử trí cấp cứu Khó thở thanh quản nặng do Ung thư thanh quản. Đáp án giữ nguyên: 1A, 2C.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân khàn tiếng tăng dần nhiều năm, 1 tuần nay thở rít, khó thở, mặt tím tái, co kéo các cơ hô hấp phụ (Khó thở thanh quản cấp độ IIb - III). Nội soi thấy khối sùi chiếm toàn bộ thanh quản, cố định dây thanh phải, dây thanh trái hạn chế di động, lan tới sụn phễu.\n- **Ý 1 (Ưu tiên xử trí ngay khi vào viện)**: Bệnh nhân đang trong tình trạng suy hô hấp cấp do tắc nghẽn đường thở trên (thở rít, tím tái, co kéo cơ hô hấp). Theo nguyên tắc cấp cứu ABC, ưu tiên tuyệt đối số 1 là giải phóng đường thở bằng **Mở khí quản cấp cứu (1C)**. Tuyệt đối không được bấm sinh thiết khối u ngay khi chưa mở khí quản vì bấm sinh thiết sẽ gây chảy máu và phù nề làm bít tắc hoàn toàn khe thở nhỏ còn lại.\n- **Ý 2 (Xử trí triệt căn sau khi đã có GPB là K thanh quản)**: Khối u đã chiếm toàn bộ thanh quản, gây **cố định dây thanh phải, hạn chế di động dây thanh trái và lan tới sụn phễu 2 bên** (tương ứng giai đoạn **T3 muộn / T4a**, không còn bảo tồn được đơn vị chức năng nhẫn - phễu nào). Do đó phương pháp phẫu thuật bắt buộc là **Phẫu thuật cắt thanh quản toàn phần (Total laryngectomy) (2B)** kèm nạo vét hạch cổ và xạ trị hậu phẫu.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (Bấm sinh thiết khối u trước khi mở khí quản - Sai nguy hiểm): Bấm sinh thiết khi bệnh nhân đang tím tái khó thở thanh quản sẽ gây chảy máu và phù nề thanh môn làm bệnh nhân ngạt thở tử vong. Chỉ bấm sinh thiết SAU KHI đã mở khí quản đảm bảo đường thở an toàn.\n- Ý 1 - Phương án B, D (Cắt khối u ngay khi chưa có GPB / Điều trị nội khoa - Sai).\n- Ý 2 - Phương án C, D (Cắt thanh quản bán phần / Cắt dây thanh nội soi laser - Sai): Khi khối u đã lan toàn bộ thanh quản, cố định dây thanh P và hạn chế di động dây thanh T kèm xâm lấn sụn phễu thì hoàn toàn chống chỉ định cắt bán phần hay cắt laser.\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 1):\nHiệu đính thuật ngữ ở phương án 2B: Trong đề recall ghi 'B. Cắt thanh môn toàn phần', cần hiệu đính chuẩn theo thuật ngữ phẫu thuật Tai Mũi Họng thành **'B. Cắt thanh quản toàn phần (Total laryngectomy)'**. Đáp án giữ nguyên: 1C, 2B.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích ca lâm sàng: Bệnh nhân nam 50 tuổi, khàn tiếng và nói khó 1 năm nay. Nội soi thấy khối u ở dây thanh phải, xâm lấn sang dây thanh trái (qua mép trước), **xâm lấn sụn nhẫn**, cố định dây thanh phải và làm dây thanh trái kém di động.\n- **Ý 1**: Bệnh cảnh nam giới 50 tuổi khàn tiếng tiến triển 1 năm kèm khối u dây thanh có tính chất xâm lấn hủy hoại cấu trúc lân cận (xâm lấn đối bên, xâm lấn sụn nhẫn và gây cố định dây thanh) là hình ảnh điển hình của **Ung thư thanh quản (1C)**.\n- **Ý 2**: Do khối u đã gây cố định dây thanh và **xâm lấn sụn nhẫn (Cricoid cartilage)** (xếp giai đoạn **T4a** hoặc T3 xâm lấn sụn), mà sụn nhẫn là khung đỡ duy nhất hình nhẫn giữ cho lòng đường thở thanh - khí quản không bị xẹp, nên không thể bảo tồn thanh quản bằng xạ trị hay hóa chất đơn thuần. Can thiệp điều trị triệt căn đầu tay cho bệnh nhân này là **Phẫu thuật (Cắt thanh quản toàn phần + nạo vét hạch cổ) (2A)**, sau đó phối hợp xạ trị/hóa xạ trị bổ trợ.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A (U xơ vòm mũi họng - Sai): Nằm ở vòm mũi họng ở nam thiếu niên 12-25 tuổi, gây ngạt mũi và chảy máu mũi.\n- Ý 1 - Phương án B (Polyp thanh quản - Sai): Polyp là tổn thương lành tính có ranh giới rõ, không bao giờ gây cố định dây thanh hay xâm lấn sụn nhẫn.\n- Ý 2 - Phương án B, C (Xạ trị hoặc Hóa chất đầu tay - Sai đối với u đã xâm lấn sụn nhẫn/sụn giáp T4a): Xạ trị trên nền sụn thanh quản đã bị u xâm lấn vừa kém đáp ứng vừa gây biến chứng hoại tử sụn thanh quản.\n- Ý 2 - Phương án D (Điều trị nội khoa - Sai).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi lâm sàng 2 ý đầy đủ, rõ ràng. Đáp án giữ nguyên: 1C, 2A.",
-    "📖 GIẢI THÍCH CHI TIẾT ĐÁP ÁN ĐÚNG (GIÁO TRÌNH ĐHYHN & BỘ Y TẾ):\nPhân tích toàn diện ca lâm sàng và hình ảnh nội soi thanh quản `S3_12_6_TMH_row102_col4_idx4.png`:\n1. **Đọc tổn thương nội soi (Ý 1)**:\n- Định hướng giải phẫu trên ảnh nội soi thanh quản ống cứng (phía trên ảnh là thành sau họng/hai sụn phễu, phía dưới ảnh là mép trước/nắp thanh môn): Bên trái của ảnh tương ứng với **bên PHẢI của bệnh nhân**, bên phải của ảnh tương ứng với **bên TRÁI của bệnh nhân**.\n- Tại **dây thanh bên phải** (bên trái ảnh): Có khối **tổn thương sùi loét, bề mặt phủ lớp giả mạc màu trắng đục (A)**, thâm nhiễm lan dọc suốt chiều dài dây thanh nên **ranh giới không rõ ràng (C)**. Khi yêu cầu bệnh nhân hít thở vào tối đa, trong khi dây thanh trái (bên phải ảnh) mở rộng ra ngoài thì sụn phễu và **dây thanh bên phải hoàn toàn cố định ở đường giữa (B)** (xếp loại khối u tối thiểu ở giai đoạn **T3** do đã cố định dây thanh). Do đó chọn **1D. Cả ba đáp án trên**.\n2. **Hướng xử trí tiếp theo (Ý 2)**:\n- Bệnh nhân vào viện vì **khó thở** trên nền khối u làm cố định dây thanh phải gây hẹp khe thanh môn, và hiện tại **chưa có kết quả giải phẫu bệnh**. Do đó hai nhiệm vụ ưu tiên thiết yếu cần thực hiện là: **(C) Xử lý khó thở** (theo dõi sát và mở khí quản nếu khó thở thanh quản từ độ IIb trở lên để đảm bảo an toàn đường thở) và **(B) Bấm sinh thiết tổn thương làm giải phẫu bệnh (GPB)** (tiêu chuẩn vàng bắt buộc để chẩn đoán xác định Ung thư thanh quản trước khi thực hiện phẫu thuật cắt thanh quản hay xạ trị), đồng thời chụp CLVT/MRI vùng cổ có tiêm thuốc để đánh giá giai đoạn. Vì vậy chọn **2D (B và C)**.\n\n🔍 PHÂN TÍCH TẠI SAO CÁC PHƯƠNG ÁN KHÁC SAI & TRƯỜNG HỢP ÁP DỤNG:\n- Ý 1 - Phương án A, B, C đơn lẻ (Chưa đầy đủ vì cả 3 đặc điểm mô tả đều hiển hiện rõ trên ảnh nội soi).\n- Ý 2 - Phương án A (Chỉ chụp CLVT hạ họng thanh quản đơn thuần - Chưa đủ và không thay thế được xử trí cấp cứu khó thở cũng như tiêu chuẩn vàng sinh thiết làm mô bệnh học).\n\n🛠️ HIỆU ĐÍNH ĐỀ & ĐỐI CHIẾU ĐÁP ÁN GỐC (K117 - YK đợt 2):\nCâu hỏi gắn kèm hình ảnh nội soi thanh quản thực tế (`S3_12_6_TMH_row102_col4_idx4.png`). Quan sát trực tiếp hình ảnh nội soi khi bệnh nhân hít vào tối đa: Hai sụn phễu nằm ở phía trên bức ảnh, mép trước nằm ở phía dưới bức ảnh -> Bên trái màn hình chính là **bên PHẢI của bệnh nhân**, bên phải màn hình là **bên TRÁI của bệnh nhân**. Trên ảnh thấy rõ: (1) Toàn bộ dây thanh bên phải (phía bên trái ảnh) có khối tổn thương sùi loét, phủ giả mạc trắng đục; (2) Ranh giới tổn thương thâm nhiễm lan tỏa không rõ ràng; (3) Khi bệnh nhân hít vào tối đa, dây thanh bên trái (phía bên phải ảnh) mở ra ngoài nhưng sụn phễu và dây thanh bên phải đứng yên cố định ở đường giữa. Đáp án 1D và 2D hoàn toàn chuẩn xác."
-  ],
+  "_sharedExps": [],
   "_sharedTraps": [
-    "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 17 (K117 - YK đợt 2)]: Hiệu đính chính tả ở phương án 2B: Sửa 'vỡ giả phình mạc' thành 'vỡ giả phình mạch (Pseudoaneurysm)'. Đáp án giữ nguyên: 1A, 2B.",
+    "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 17 (K117 - YK đợt 2)]: Đã chuẩn hóa chính tả phương án 2B thành 'vỡ giả phình mạch (Pseudoaneurysm)'. Đáp án giữ nguyên: 1A, 2B.",
     "[Hiệu đính & Phân tích Bẫy Đề thi - Câu 38 (K117 - YK đợt 2)]: HIỆU ĐÍNH QUAN TRỌNG VỀ HÌNH ẢNH NỘI SOI TAI (`S3_12_6_TMH_row40_col4_idx1.png`): Trong ghi chú cũ của sinh viên (`raw_note`) ghi nhầm là 'bên tai T', trong khi review Đợt 3 ghi 'B. Thủng màng nhĩ tai bên trái (sai vì trên hình là tai bên phải)'. Qua đối chiếu trực tiếp ảnh nội soi gốc `S3_12_6_TMH_row40_col4_idx1.png` theo chuẩn giải phẫu nội soi Tai Mũi Họng: Cán xương búa (handle of malleus) chạy chếch từ trên - trước (góc 11-12h) xuống dưới - sau (rốn nhĩ ở trung tâm), phần 1/2 trước màng căng nằm ở bên PHẢI bức ảnh (góc 2-5h, có mảng vôi hóa trắng myringosclerosis và hướng nón sáng ở góc trước dưới 4-5h), còn phần 1/2 sau màng căng nằm ở bên TRÁI bức ảnh (góc 7-11h). Theo quy tắc định hướng màng nhĩ (Cán búa luôn chỉ từ trên - trước xuống dưới - sau; nón sáng luôn hướng ra trước - dưới): khi phía trước nằm ở bên phải ảnh thì đây CHÍNH XÁC 100% LÀ MÀNG NHĨ TAI PHẢI! Lỗ thủng lớn nằm ở 1/2 sau phần màng căng tai phải, bờ gọn nhẵn, không sát khung xương, qua lỗ thủng nhìn thấy cực rõ ngành xuống xương đe, khớp đe - bàn đạp (incudostapedial joint), gân cơ bàn đạp, ụ nhô và hố cửa sổ tròn ở góc sau dưới. Do đó: Đã sửa ghi chú nhầm lẫn 'tai trái' thành 'TAI PHẢI'; đáp án chuẩn xác của Ý 1 (cả Đợt 2 và Đợt 3) là C ('Thủng màng nhĩ phần căng, để lộ xương con'), và Ý 2 là D ('Tất cả đều đúng')."
   ],
   "clusters": {
@@ -2440,7 +2408,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r19": {
       "id": "case_s312_6_tmh_r19",
       "title": "Case lâm sàng Câu 16 (K117 - PH): Lec 2: Chảy máu mũi (Xử trí)",
-      "vignette": "BN nam, bị TNGT,vào viện toàn trạng tỉnh táo, da xanh, niêm mạc nhợt, đang chảy máu mũi rỉ rả 2 bên.Mạch 120l/p, huyết áp 60/40mmHg",
+      "vignette": "Bệnh nhân nam, bị tai nạn giao thông, vào viện toàn trạng tỉnh táo, da xanh, niêm mạc nhợt, đang chảy máu mũi rỉ rả 2 bên. Mạch 120 lần/phút, huyết áp 60/40 mmHg.",
       "qIds": [
         "q_19",
         "q_20"
@@ -2449,7 +2417,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r20": {
       "id": "case_s312_6_tmh_r20",
       "title": "Case lâm sàng Câu 17 (K117 - YK đợt 2): Lec 2: Chảy máu mũi (Xử trí)",
-      "vignette": "Bệnh nhân nam , Cách 3 tuần BN bị tai nạn chấn thương hàm mặt cách chảy máu mũi tự cầm. Nay BN bị chảy máu mũi, thành dòng, mũi trước, không tự cầm. HA 90/60, mạch 110l/p",
+      "vignette": "Bệnh nhân nam, cách 3 tuần bị tai nạn chấn thương hàm mặt có chảy máu mũi tự cầm. Nay bệnh nhân bị chảy máu mũi thành dòng ra cửa mũi trước, không tự cầm. Huyết áp 90/60 mmHg, mạch 110 lần/phút.",
       "qIds": [
         "q_21",
         "q_22"
@@ -2485,7 +2453,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r24": {
       "id": "case_s312_6_tmh_r24",
       "title": "Case lâm sàng Câu 21 (K117 - YK đợt 2): Lec 2: Chảy máu mũi (Xử trí)",
-      "vignette": "BN nam 19 tuổi, tiền sử khỏe mạnh, vào viện vì chảy máu mũi từ hốc mũi trước, không tự cầm, thỉnh thoảng có khạc ra máu. BN vào viện trong tình trạng sốt 39 độ C, mạch 110, HA 100/ 70mmHg. Xét nghiệm Hb 90, tiểu cầu 32.",
+      "vignette": "Bệnh nhân nam 19 tuổi, tiền sử khỏe mạnh, vào viện vì chảy máu mũi từ hốc mũi trước, không tự cầm, thỉnh thoảng có khạc ra máu. Bệnh nhân vào viện trong tình trạng sốt 39°C, mạch 110 lần/phút, huyết áp 100/70 mmHg. Xét nghiệm Hb 90 g/L, tiểu cầu 32 G/L.",
       "qIds": [
         "q_29",
         "q_30"
@@ -2494,7 +2462,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r25": {
       "id": "case_s312_6_tmh_r25",
       "title": "Case lâm sàng Câu 22 (K117 - YK đợt 2): Lec 2: Chảy máu mũi (Xử trí)",
-      "vignette": "BN nữ 80 tuổi, vào viện vì chảy máu mũi 3 lần trong 1 tuần nay, chảy máu ra mũi trước 1 bên, tự cầm. BN nào viện với mạch 82 lần/p, HA 180/100 mmHg, Hb = 100 .",
+      "vignette": "Bệnh nhân nữ 80 tuổi, vào viện vì chảy máu mũi 3 lần trong 1 tuần nay, chảy máu ra mũi trước 1 bên, tự cầm. Bệnh nhân vào viện với mạch 82 lần/phút, huyết áp 180/100 mmHg, Hb 100 g/L.",
       "qIds": [
         "q_31",
         "q_32"
@@ -2512,7 +2480,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r39": {
       "id": "case_s312_6_tmh_r39",
       "title": "Case lâm sàng Câu 36 (K117 - YK đợt 1): Lec 3: Viêm tai giữa mạn",
-      "vignette": "BN nam, bị chảy dịch tai nhiều năm mùi thối khẳm, nghe kém nhiều năm nay",
+      "vignette": "Bệnh nhân nam, bị chảy dịch tai nhiều năm mùi thối khẳn, nghe kém nhiều năm nay.",
       "qIds": [
         "q_47",
         "q_48"
@@ -2549,7 +2517,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r64": {
       "id": "case_s312_6_tmh_r64",
       "title": "Case lâm sàng Câu 60 (K117 - PH): Lec 5: Viêm xoang (cấp)",
-      "vignette": "Bn nữ 8tuổi, bị chảy dịch mũi trong 5 ngày nay, kèm ngạt mũi. XN ra virus cúm A (+)",
+      "vignette": "Bệnh nhân nữ 8 tuổi, bị chảy dịch mũi trong 5 ngày nay, kèm ngạt mũi. Xét nghiệm virus cúm A (+).",
       "qIds": [
         "q_77",
         "q_78",
@@ -2606,7 +2574,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r75": {
       "id": "case_s312_6_tmh_r75",
       "title": "Case lâm sàng Câu 71 (K117 - PH): Lec 6: Viêm xoang (mạn)",
-      "vignette": "BN nam, vào viện vì ngạt mũi P nhiều hơn mũi trái, tăng lên từ từ.Bn có chảy mủ tai, thủng màng nhĩ trung tâm màng căng, ko sát xương, niêm mạc hòm nhĩ sưng nề. Cho HA polyp mũi\n[Hình ảnh nội soi mũi (ghép với câu 71 dòng 75-76): Khối polyp màu trắng hồng, nhẵn bóng, mọng nước nằm ở khe mũi giữa hốc mũi bên phải]",
+      "vignette": "Bệnh nhân nam, vào viện vì ngạt mũi phải nhiều hơn mũi trái, tăng lên từ từ. Bệnh nhân có chảy mủ tai, thủng màng nhĩ trung tâm màng căng, không sát xương, niêm mạc hòm nhĩ sưng nề.\n[Hình ảnh nội soi mũi: Khối polyp màu trắng hồng, nhẵn bóng, mọng nước nằm ở khe mũi giữa hốc mũi bên phải]",
       "qIds": [
         "q_97",
         "q_98"
@@ -2615,7 +2583,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r76": {
       "id": "case_s312_6_tmh_r76",
       "title": "Case lâm sàng Câu 72 (K117 - YK đợt 3): Lec 6: Viêm xoang (mạn)",
-      "vignette": "BN có TS  ngạt mũi, chảy mũi 2 năm nay. Đợt này chảy mũi tăng, …., vv khám  thấy có khối bóng, hồng nhẵn bên phải, che lấp toàn bộ hốc mũi 2 bên.",
+      "vignette": "Bệnh nhân có tiền sử ngạt mũi, chảy mũi 2 năm nay. Đợt này chảy mũi tăng, khám thấy có khối bóng, hồng nhẵn bên phải, che lấp toàn bộ hốc mũi 2 bên.",
       "qIds": [
         "q_99",
         "q_100"
@@ -2687,7 +2655,7 @@ COURSE_BANKS_DATA['s312_6_tmh'] = {
     "case_s312_6_tmh_r99": {
       "id": "case_s312_6_tmh_r99",
       "title": "Case lâm sàng Câu 96 (K117 - YK đợt 2): Lec 8: K thanh quản (điều trị)",
-      "vignette": "BN nam 51 tuổi tiền sử hút thuốc + uống rượu nhiều năm, xuất hiện khàn tiếng + ho ra máu nhiều tháng nay, nay vào viện vì khó thở. BN không nuốt nghẹn. Nội soi họng và thanh  quản, bệnh nhân được yêu cầu hít thở tối đa thì thấy hình ảnh như hình dưới: (ảnh cũng hơi khó nhìn 1 xíu vì dây thanh cố định nên phải dựa vào sụn phễu để xác định trước-sau)",
+      "vignette": "Bệnh nhân nam 51 tuổi, tiền sử hút thuốc và uống rượu nhiều năm, xuất hiện khàn tiếng và ho ra máu nhiều tháng nay, nay vào viện vì khó thở. Bệnh nhân không nuốt nghẹn. Nội soi họng và thanh quản khi yêu cầu hít thở tối đa thấy hình ảnh tổn thương dây thanh.",
       "qIds": [
         "q_130",
         "q_131"

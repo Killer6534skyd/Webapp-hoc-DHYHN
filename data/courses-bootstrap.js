@@ -69,16 +69,16 @@ function sanitizeSingleQuestionAnswer(ans, options, correctIdx) {
   const correctOpt = (Array.isArray(options) && typeof correctIdx === 'number' && options[correctIdx])
     ? String(options[correctIdx]).trim()
     : '';
+  if (correctOpt) return correctOpt;
   let out = String(ans || '').trim();
-  if (!out) return correctOpt;
   if (/Tổng hợp Case/i.test(out)) {
     out = out.replace(/\s*\(Tổng hợp Case[\s\S]*$/i, '').trim();
     out = out.replace(/^(?:Câu\s*\d+(?:\.\d+)?|Ý\s*\d+(?:\/\d+)?|\d+(?:\.\d+)?)\s*(?:\([^)]*\))?\s*[:.]\s*/i, '').trim();
   }
   if ((out.match(/Câu\s*\d+\s*:/gi) || []).length >= 2 || (/\s\|\s/.test(out) && /(?:Câu\s*\d+|Ý\s*\d+)/i.test(out))) {
-    return correctOpt || out.split(/\s*\|\s*/)[0].trim();
+    return out.split(/\s*\|\s*/)[0].trim();
   }
-  return out || correctOpt;
+  return out;
 }
 
 function hydrateCourseData(courseObj) {
