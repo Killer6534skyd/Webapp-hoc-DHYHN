@@ -2,6 +2,25 @@
 
 Tất cả những thay đổi đáng chú ý của dự án **Hệ Thống Ôn Tập Y Khoa Đa Học Phần ĐHYHN (Y1–Y6)** sẽ được ghi nhận tại đây.
 
+## [v2.5.7] - 2026-12-25
+
+### 🧠 Bổ Sung Toàn Bộ 4 Bộ Đề 37HMU Module S2.8 Thần Kinh – Hành Vi (Y3): +346 Câu Hỏi & 26 Hình Ảnh Gốc (`875 → 1.221 Câu`, `45 → 69 Case`)
+- **Nạp mới toàn bộ 4 bộ đề 37HMU chuẩn hóa ĐHYHN** từ `Tong_Hop_Giai_Chi_Tiet_7_Tai_Lieu_37HMU_S28_DHYHN.xlsx` vào [`data/courses/s28_than_kinh_hanh_vi.js`](data/courses/s28_than_kinh_hanh_vi.js) (`#876`–`#1.221`), nâng tổng quy mô toàn hệ thống lên **22 Học phần • 6.242 Câu hỏi • 392 Chùm Case**:
+  - `Phần XIV`: **K117 37HMU** (`81` câu, `#876`–`#956`, `6` chùm Case).
+  - `Phần XV`: **K119 37HMU** (`77` câu, `#957`–`#1.033`, `6` chùm Case).
+  - `Phần XVI`: **K120 37HMU** (`100` câu, `#1.034`–`#1.133`, `7` chùm Case).
+  - `Phần XVII`: **K121 37HMU** (`88` câu, `#1.134`–`#1.221`, `5` chùm Case) và chuyển phần trống tự biên soạn sang `Phần XVIII`.
+  - Đối chiếu chống trùng lặp: 2 sheet PDF tham chiếu (`5_K120_S28_PDF` và `6_K121_S28_PDF`) đã được tích hợp đầy đủ ở `Phần X` & `Phần XI` từ v2.5.6 nên không nạp trùng.
+- **Giữ nguyên 100% hình ảnh gốc & nâng cấp ảnh PDF sắc nét:**
+  - Nhúng nguyên bản **26 hình ảnh gốc** (MRI cột sống T1W/T2W, MRI sọ não DWI/T2W, MRA 3D-TOF đa giác Willis, CTV/MRV xoang tĩnh mạch, CT bản lề sọ cổ, sơ đồ cắt ngang tủy sống `1–11`, sơ đồ dẫn truyền thị giác, ảnh khám vận nhãn 3 tư thế, ảnh slide & sách dịch tễ ĐHYHN) vào đầy đủ **39 câu hỏi trực quan mới** (base64 PNG offline-ready).
+  - Nâng cấp thêm **3 ảnh PDF gốc** sắc nét hơn (`k120-001.png`, `k120-002.png`, `k120-006.png`) cho các câu tương ứng ở `Phần X` (`q_582`, `q_597`, `q_631`).
+- **Chuẩn hóa chuyên môn & bảo toàn dữ liệu theo [`STANDARDS_GUIDE.md`](STANDARDS_GUIDE.md):**
+  - Nhóm chuẩn **24 chùm Case lâm sàng mới** (`clusters` + `stem_id`) với giải thích tách riêng hoàn toàn cho từng tiểu câu (Jaccard `< 0,45`), không rò rỉ đáp án, phân tích chi tiết từng phương án đúng/sai và mẹo ghi nhớ ĐHYHN.
+  - Làm sạch toàn bộ ghi chú hậu trường trong thân câu hỏi/phương án (`K119 Câu 39`, `K119 Case 3 Câu 65`, `K120 Giải phẫu Câu 27.4`), gắn thẻ đính chính `is_trap: true` + `trap_note` cho các câu bẫy/lỗi đề gốc (`K117 #9, #27`, `K119 Case 2 #62, Case 3 #65, Case 6 #71`, `K120 #27.4`, `K121 #5, #56, #77`).
+  - Bảo toàn 100% `id`, `num` cũ (`q_1`–`q_875`) và `storageNamespace`; cập nhật đồng bộ `index.html`, `sw.js`, `package.json`, `README.md`, `js/analytics.js`, `assets/banner-v250.svg`.
+
+---
+
 ## [v2.5.6] - 2026-12-20
 
 ### 🧠 Mở Rộng Học Phần S2.8 Thần Kinh – Hành Vi (Y3): +463 Câu Hỏi & Bảo Toàn Toàn Bộ 20 Hình Ảnh CĐHA / Giải Phẫu (`412 → 875 Câu`, `12 → 45 Case`)
